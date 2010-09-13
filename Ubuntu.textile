@@ -1,17 +1,21 @@
-Dependencies:
+Dependencies (as tested on Ubuntu 10.04):
 * mono-gmcs
-* sdl
 * freetype
 * -nvidia-cg-toolkit-  "Get the latest version here":http://developer.nvidia.com/object/cg_download.html
-* libmono-* (you dont need all, but I dont know which yet)
+* libmono-corlib1.0-cil
+* libmono-winforms2.0-cil
 * libopenal1
 * libalut0
 
 GAC script (run with root permissions)
-
+                                
 #!/bin/sh                                                                       
 gacutil -i thirdparty/Tao/Tao.Cg.dll
 gacutil -i thirdparty/Tao/Tao.OpenGl.dll
 gacutil -i thirdparty/Tao/Tao.OpenAl.dll
 gacutil -i thirdparty/Tao/Tao.Sdl.dll
 gacutil -i thirdparty/Tao/Tao.FreeType.dll
+
+Alternatively, copy the dll's into the same directory as OpenRa.Game.exe.
+
+Once you have copied the packages into the appropriate directories (mods/*/packages), everything should work. 
