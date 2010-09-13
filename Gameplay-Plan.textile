@@ -40,3 +40,5 @@ Possible stuff:
 * Husks on battlefield for dead armor - just take up space, or possibly also recoverable for resources
 * Revamp or cut parabombs
 * Revamp or cut gap generators
+* Wall-mounted defenses?
+* Garrisoning of PBOX/HBOX with infantry for extra firepower & caps
