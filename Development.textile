@@ -33,5 +33,11 @@ To work on something:
 
 	git checkout -b myfeature
 	... hack, add, commit ...
-	git pull --rebase upstream/master
-	git push
+
+Before publishing your changes, it's a good idea to rebase them up to the latest upstream version:
+	git fetch --all
+	git rebase upstream/master
+
+Now test that it still works, and then publish your changes:
+
+	git push myfeature
