@@ -1,0 +1,20 @@
+This page assumes you're going to be building from sources. There is also a [[BinaryOnlyInstall]]
+
+After pulling the OpenRA source, the first thing you'll need to do is to make sure the _Ijw.DirectX_ submodule is updated and the _Ijw.Framework_ submodule inside the _Ijw.DirectX_ submodule is pulled as well. The _Ijw.Framework_ submodule should be built in both release and debug modes and requires "NUnit":http://www.nunit.org/index.php to build unless the _IjwFrameworkTests_ project is unloaded.
+
+After the _Ijw.Framework_ submodule is built, the _Ijw.DirectX_ submodule should be built as well. After that you should be all good to go ahead and build OpenRA.
+
+To run OpenRA, several files from the original game's install need to be copied to the root of the project directory. These are "redalert.mix", "conquer.mix", "general.mix", "sounds.mix", "allies.mix", "russian.mix", "temperat.mix", "interior.mix" and "snow.mix".
+
+Red Alert has been released by EA Games as freeware so it shouldn't be too hard to find a legal copy of the CD images.
+
+*Note for users of 64-bit Windows:* The original RA installer is 16-bit and so won't run on 64-bit operating systems. This can be worked around by using the "Red Alert Setup Manager.":http://ra.afraid.org/html/downloads/utilities-3.html Make sure you apply the no-CD protection fix so all the files needed are installed to the hard drive.
+
+OpenRA supports a few command-line options in key=value format. Here they are, with defaults:
+
+width=[primary desktop width]
+height=[primary desktop height]
+fullscreen=false
+map=scm12ea.ini
+
+Note that we run in windowed mode by default, even at "full screen", because the debugging experience is much nicer (you don't lose your device when you Alt+Tab, etc)
