@@ -35,5 +35,5 @@ Technically anything with git and a text editor, but you probably want at least 
 A C# compiler(Mono's CGC, the windows one)
 An IDE (MonoDevelop, Visual Studio)
 
-<h4>Mac OO X</h4>
+<h4>Mac OS X</h4>
 Install fink, then install glib2-shlibs and glib2-dev. (possibly not the first, try just glib2-dev and pkgconfig)
