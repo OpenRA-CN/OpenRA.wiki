@@ -1,7 +1,7 @@
 <h2> Running the Game </h2>
 
 <h3>Hardware:</h3>
-950GMA or better graphics, With GL extensions X, Y, Z
+950GMA or better graphics, With GL extensions GL_ARB_fragment_program and GL_ARB_vertex_program
 1GB Free Hard Drive Space 
 512MB RAM  (the game itself uses ~100MB)
 Sound
