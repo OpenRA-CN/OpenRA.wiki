@@ -13,3 +13,5 @@ gacutil -i thirdparty/Tao/Tao.Glfw.dll
 gacutil -i thirdparty/Tao/Tao.Cg.dll
 gacutil -i thirdparty/Tao/Tao.OpenGl.dll
 gacutil -i thirdparty/Tao/Tao.OpenAl.dll
+gacutil -i thirdparty/Tao/Tao.Sdl.dll
+gacutil -i thirdparty/Tao/Tao.FreeType.dll
