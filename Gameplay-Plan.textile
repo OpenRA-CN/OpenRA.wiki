@@ -1,11 +1,31 @@
 We're not really just trying to recreate RA. If you want to play RA, go do that. OpenRA aims to be the best RTS we can be, using the CNC/RA art & general style. We've got a lot of new things, a lot of quite radically redesigned things, and will likely cut a bunch of things that appeared in the original game.
 
-So far:
+Done:
 
-- Build queues
-- Rally points
-- 2+ button interface
-- Crates dropped from aircraft
-- Fog of war
-- Paratroopers produce a visible flare
-- Support powers extracted from old build palette and placed together on left (like C&C3)
+* Build queues
+* Rally points
+* 2+ button interface
+* Crates dropped from aircraft
+* Fog of war
+* Paratroopers produce a visible flare
+* Support powers extracted from old build palette and placed together on left (like C&C3)
+* All helicopters go to Allies.
+* Increase Nuke damage & AOE
+
+In progress:
+
+* Rebalancing such that:
+    * Every unit has a defined purpose
+    * Relationships between unit types are *obvious* and *learnable*
+* Cut Thief
+* Increase range & damage on Artillery, but also increase inaccuracy and decrease ROF.
+* New Spy rewards (might be *worth* $500 + risk)
+      Spy+MSLO -> missile explodes in silo on firing
+      Spy+PDOX -> chrono vortex opens in base
+      Spy+WEAP -> produces crippled units (built with 50% HP)
+      Spy+DOME -> steal & reset exploration
+* E1 nerfed vs armor
+* E3 boosted vs armor, nerfed vs infantry
+* E7 to allies only. Soviet can have GNRL, with similar (but not identical) capabilities
+* Time-based damage for flame weapons
+* Radiation damage in nuked areas
