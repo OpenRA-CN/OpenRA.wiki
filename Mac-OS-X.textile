@@ -1,0 +1,41 @@
+*Running a binary redistribution*
+Before you start make sure that you have
+* A copy of OpenRA.app (and optionally OpenRA Server.app)
+* The .MIX files from the original Red Alert cd
+
+Copy the .mix files inside the game by right clicking on the OpenRA.app and selecting "Show Package Contents". The mix files should be copied to OpenRA.app/Contents/Resources/mods/ra/packages
+
+Start a server by running OpenRA Server.app, select the appropriate options, then click Start Server
+Run the game by double clicking OpenRA.app
+
+*Installing the development toolchain*
+In order to build and package OpenRA under osx you will need to install the following dependencies
+* Mono framework: http://www.go-mono.com/mono-downloads/download.html
+* Cg 2.2: http://developer.nvidia.com/object/cg_download.html
+* SDL: http://www.libsdl.org/download-1.2.php
+
+You will also need *git* if you want to take active part in the development process. This can be installed via your favorite method (source, binary, fink, etc).
+
+Steps:
+* Follow [[development]] to set up git and pull a copy of the source
+* Open a terminal in your source directory
+* Build the source
+
+bq. *make clean && make all*
+
+* _(Optional: to run without packaging)_: Install thirdparty dlls to the mono gac (global application cache):
+
+bq. *gacutil -i thirdparty/Tao/Tao.Glfw.dll
+gacutil -i thirdparty/Tao/Tao.Cg.dll
+gacutil -i thirdparty/Tao/Tao.OpenGl.dll
+gacutil -i thirdparty/Tao/Tao.OpenAl.dll*
+
+* _(Optional: to run without packaging)_: Run the game with 
+
+bq. *mono OpenRa.Game.exe*
+
+* Package the game app into OpenRA.app
+
+bq. *make dist-osx*
+
+This produces OpenRA.app and OpenRA Server.app in your source directory. These are self-contained and can be run on any (intel) mac without installing any other dependencies.
