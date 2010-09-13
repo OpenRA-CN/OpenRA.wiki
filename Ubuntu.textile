@@ -2,7 +2,7 @@ Dependencies:
 * mono-gmcs
 * libglfw2
 * nvidia-cg-toolkit
-* libmono-*
+* libmono-* (you dont need all, but I dont know which yet)
 * libopenal1
 
 GAC script (run with root permissions)
