@@ -1,7 +1,7 @@
 Dependencies:
 * mono-gmcs
 * libglfw2
-* nvidia-cg-toolkit
+* -nvidia-cg-toolkit-  "Get the latest version here":http://developer.nvidia.com/object/cg_download.html
 * libmono-* (you dont need all, but I dont know which yet)
 * libopenal1
 * libalut0
