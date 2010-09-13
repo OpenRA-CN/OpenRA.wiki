@@ -23,7 +23,7 @@ Steps:
 
 bq. *make clean && make all*
 
-* _(Optional: to run without packaging)_: Install thirdparty dlls to the mono gac (global application cache):
+* _(Optional: to run without packaging)_: Install thirdparty dlls to the mono gac (global assembly cache):
 
 bq. *gacutil -i thirdparty/Tao/Tao.Glfw.dll
 gacutil -i thirdparty/Tao/Tao.Cg.dll
