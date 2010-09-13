@@ -1,0 +1,14 @@
+Dependencies:
+* mono-gmcs
+* libglfw2
+* nvidia-cg-toolkit
+* libmono-*
+* libopenal1
+
+GAC script (run with root permissions)
+
+#!/bin/sh                                                                       
+gacutil -i thirdparty/Tao/Tao.Glfw.dll
+gacutil -i thirdparty/Tao/Tao.Cg.dll
+gacutil -i thirdparty/Tao/Tao.OpenGl.dll
+gacutil -i thirdparty/Tao/Tao.OpenAl.dll
