@@ -9,17 +9,12 @@ You will also need *git* if you want to take active part in the development proc
 Steps:
 * Follow [[development]] to set up git and pull a copy of the source
 * Open a terminal in your source directory
-* Build the source
-
-bq. *make clean && make all*
-
-Install thirdparty dlls to the mono gac _(Only needs to be done once)_:
-
-bq. *gacutil -i thirdparty/Tao/Tao.Glfw.dll
+* Install thirdparty dlls to the mono gac _(Only needs to be done once)_:
+*gacutil -i thirdparty/Tao/Tao.Glfw.dll
 gacutil -i thirdparty/Tao/Tao.Cg.dll
 gacutil -i thirdparty/Tao/Tao.OpenGl.dll
 gacutil -i thirdparty/Tao/Tao.OpenAl.dll*
-
-Run the game with 
-
-bq. *mono OpenRa.Game.exe*
+* Build the source
+*make clean && make all*
+* Run the game with 
+*mono OpenRa.Game.exe*
