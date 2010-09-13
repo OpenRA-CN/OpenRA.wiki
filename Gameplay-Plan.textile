@@ -1,0 +1,11 @@
+We're not really just trying to recreate RA. If you want to play RA, go do that. OpenRA aims to be the best RTS we can be, using the CNC/RA art & general style. We've got a lot of new things, a lot of quite radically redesigned things, and will likely cut a bunch of things that appeared in the original game.
+
+So far:
+
+- Build queues
+- Rally points
+- 2+ button interface
+- Crates dropped from aircraft
+- Fog of war
+- Paratroopers produce a visible flare
+- Support powers extracted from old build palette and placed together on left (like C&C3)
