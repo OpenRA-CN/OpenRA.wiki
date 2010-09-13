@@ -18,4 +18,4 @@ gacutil -i thirdparty/Tao/Tao.FreeType.dll
 
 Alternatively, copy the dll's into the same directory as OpenRa.Game.exe.
 
-Once you have copied the packages into the appropriate directories (mods/*/packages), everything should work. 
+Once you have copied the packages into the appropriate directories (mods/*/packages) and built the game, everything should work. 
