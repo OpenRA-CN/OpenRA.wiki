@@ -1,0 +1,36 @@
+<h2> Running the Game </h2>
+
+<h3>Hardware:</h3>
+950GMA or better graphics, With GL extensions X, Y, Z
+1GB Free Hard Drive Space 
+512MB RAM  (the game itself uses ~100MB)
+Sound
+3 Button Mouse
+Network Card (desirable)
+
+<h3>Operating Systems and Dependencies:</h3>
+
+<h4>Windows XP, Vista, 7(x86 and x64)</h4>
+* <A href="http://www.microsoft.com/downloads/details.aspx?FamilyID=AB99342F-5D1A-413D-8319-81DA479AB0D7&displaylang=en">.NET Framework >= 3.5-SP1</a>
+* <a href="http://sourceforge.net/projects/taoframework/">Tao Framework >= 2.1.0</a> (required libs: Tao.OpenGL, Tao.Cg, Tao.Platform.Windows)
+* <a href="http://connect.creativelabs.com/openal/Downloads/oalinst.zip">OpenAL >= 1.1</a>
+* <a href="http://developer.download.nvidia.com/cg/Cg_2.2/Cg-2.2_October2009_Setup.exe">Cg Toolkit >= 2.2</a>
+
+<h4>Mac OS X 10.6</h4>
+* "Mono Framework":http://ftp.novell.com/pub/mono/archive/2.6.1/macos-10-x86/1/MonoFramework-2.6.1_1.macos10.novell.x86.dmg
+* "Cg Toolkit":http://developer.download.nvidia.com/cg/Cg_2.2/Cg-2.2_October2009.dmg
+
+<h4>Ubuntu 9.10</h4>
+* libglfw2
+* "Cg Toolkit":http://developer.nvidia.com/object/cg_download.html 
+* libmono-* (Note: you dont need all of them, but it works with all of them)
+* libopenal1
+* libalut0
+
+<h2> Development </h2>
+Technically anything with git and a text editor, but you probably want at least the requirements to run the game, plus:
+
+<h3>Software:</h3>
+"Git":http://git-scm.com/download
+A C# compiler(Mono's CGC, the windows one)
+An IDE (MonoDevelop, Visual Studio)
