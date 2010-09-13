@@ -5,10 +5,12 @@ Before you begin, make sure you have the following packages:
 * Visual C++ 2008 SP1 Runtime
 * .NET Framework 3.5 SP1
 * DirectX 9 Full Redist (including d3dx9_*.dll!)
+* OpenAL 1.1
 
 Installation procedure:
 
 * Install the MS components. You may have to restart your machine after this.
+* Make sure OpenAL is installed
 * Unpack the snapshot somewhere
 * Copy the .MIX files into the snapshot folder.
 
