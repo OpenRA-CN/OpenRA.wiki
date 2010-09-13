@@ -29,3 +29,4 @@ In progress:
 * E7 to allies only. Soviet can have GNRL, with similar (but not identical) capabilities
 * Time-based damage for flame weapons
 * Radiation damage in nuked areas
+* Allow chronoshift on enemy units
