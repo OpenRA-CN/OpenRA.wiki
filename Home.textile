@@ -1,3 +1,8 @@
-This is a forked repository. Have a look at
-        "beedee's OpenRA wiki":/beedee/OpenRA
-        for more information.
+Welcome to the *OpenRA* project.
+
+OpenRA is an open-source, Windows only port of Westwood's Red Alert game engine, updated to use the hardware acceleration of modern video cards using Direct X. Feel free to help fix it or use what we've done to port it to other systems if you feel so inclined.
+
+The bugtracker can be found here: "http://openra.res0l.net":http://openra.res0l.net
+
+* [[Installation]]
+* [[License]]
