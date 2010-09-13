@@ -11,22 +11,25 @@ Done:
 * Support powers extracted from old build palette and placed together on left (like C&C3)
 * All helicopters go to Allies.
 * Increase Nuke damage & AOE
+* Cut THF, GAP, MGG, MRJ
+* Increase range & damage on Artillery, but also increase inaccuracy and decrease ROF.
+* Increase range on V2 slightly
+* Veterancy upgrades for units based on XP from kills
+* E1 nerfed vs armor
+* E3 boosted vs armor, nerfed vs infantry
+* Husks on battlefield for dead armor
 
 In progress:
 
 * Rebalancing such that:
     * Every unit has a defined purpose
     * Relationships between unit types are *obvious* and *learnable*
-* Cut Thief
-* Increase range & damage on Artillery, but also increase inaccuracy and decrease ROF.
 * New Spy rewards (might be *worth* $500 + risk)
       Spy+MSLO -> missile explodes in silo on firing
       Spy+PDOX -> chrono vortex opens in base
       Spy+WEAP -> produces crippled units (built with 50% HP)                  [Ytinasni doesnt like it]
       Spy+DOME -> steal & reset exploration
       Spy+IRON -> EMP at target rather than invuln
-* E1 nerfed vs armor
-* E3 boosted vs armor, nerfed vs infantry
 * E7 to allies only. Soviet can have GNRL, with similar (but not identical) capabilities
 * Time-based damage for flame weapons
 * Radiation damage in nuked areas
@@ -38,8 +41,6 @@ Possible stuff:
 * AA vehicle
 * Split E3 ground/air missile stuff?
 * Crash sequences for planes & helis
-* Husks on battlefield for dead armor - just take up space, or possibly also recoverable for resources
 * Revamp or cut parabombs
-* Revamp or cut gap generators
 * Wall-mounted defenses?
 * Garrisoning of PBOX/HBOX with infantry for extra firepower & caps
