@@ -18,6 +18,7 @@ Done:
 * E1 nerfed vs armor
 * E3 boosted vs armor, nerfed vs infantry
 * Husks on battlefield for dead armor
+* Soviet dome/afld functions merged
 
 In progress:
 
@@ -35,8 +36,10 @@ In progress:
 * Radiation damage in nuked areas
 * Allow chronoshift on enemy units
 * Give both PDOX and IRON small AOE (3x3 cells or so)
+* Convert mig/yak to airstrikes
 
 Possible stuff:
+* Pay-per-use support powers
 * Light vehicle for soviet
 * AA vehicle
 * Split E3 ground/air missile stuff?
