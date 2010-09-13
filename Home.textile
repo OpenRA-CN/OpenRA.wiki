@@ -8,3 +8,4 @@ The bugtracker can be found here: "http://openra.res0l.net":http://openra.res0l.
 * [[License]]
 * [[Development]]
 * [[Ubuntu]]
+* [[Gameplay Plan]]
