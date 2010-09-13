@@ -9,3 +9,4 @@ The bugtracker can be found here: "http://openra.res0l.net":http://openra.res0l.
 * [[Development]]
 * [[Ubuntu]]
 * [[Gameplay Plan]]
+* [[Group pathing]]
