@@ -30,3 +30,4 @@ In progress:
 * Time-based damage for flame weapons
 * Radiation damage in nuked areas
 * Allow chronoshift on enemy units
+* Give both PDOX and IRON small AOE (3x3 cells or so)
