@@ -41,7 +41,7 @@ In progress:
 Possible stuff:
 * Pay-per-use support powers
 * Light vehicle for soviet
-* AA vehicle
+* AA vehicle -- we have some art for this from Arkterus
 * Split E3 ground/air missile stuff?
 * Crash sequences for planes & helis
 * Revamp or cut parabombs
