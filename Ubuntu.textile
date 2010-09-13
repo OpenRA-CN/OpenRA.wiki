@@ -4,6 +4,7 @@ Dependencies:
 * nvidia-cg-toolkit
 * libmono-* (you dont need all, but I dont know which yet)
 * libopenal1
+* libalut0
 
 GAC script (run with root permissions)
 
