@@ -1,33 +1,9 @@
-Before you begin, make sure you have the following packages:
+Download the latest installer from here: http://open-ra.org/releases/windows/latest.php
+Install it, choosing which games you want (RA/CNC/etc). The installer will fetch everything else you need. If you have trouble, make sure you have:
+* A working OpenGL driver
+* .NET 3.5 SP1
 
-* The latest binaries snapshot from the downloads page
-* The .MIX files from the original Red Alert CD.
-* Visual C++ 2008 SP1 Runtime
-* .NET Framework 3.5 SP1
-* DirectX 9 Full Redist (including d3dx9_*.dll!)
-* OpenAL 1.1
+To play, use the start menu shortcuts placed under "OpenRA".
 
-Installation procedure:
-
-* Install the MS components. You may have to restart your machine after this.
-* Make sure OpenAL is installed
-* Unpack the snapshot somewhere
-* Copy the .MIX files into the snapshot folder.
-
-Running a single-player game:
-
-* Run OpenRA.Game.exe
-
-Hosting a multiplayer game:
-
-* Make sure port 1234 is available
-* If you want to accept connections from the internet, set up a port forward for TCP:1234. You can pick any public port.
-* Run OpenRA.Server.exe
-
-Joining a multiplayer game:
-
-* Run OpenRA.Game.exe host=<server hostname or IP> port=<server port>
-* Wait for other players to join
-* Configure your army using /race, /pal, /name commands in the chat.
-* Press F8 to toggle your ready status. When everyone is Ready, the server will start the game.
-* Tell us about whatever crashes your game!
+Firewall stuff:
+* The server listens on TCP:1234. If you're behind a firewall, you'll want to tell it about that. If 1234 is not a convenient port, the settings ListenPort= and ExternalPort= in the INI file control that behavior. ListenPort is the local port we'll actually listen on when you host a game. ExternalPort is the port we'll advertise to the master server. It's important that this matches whatever your router is configured to forward, so that players can join.
