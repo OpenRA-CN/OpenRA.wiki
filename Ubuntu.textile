@@ -1,6 +1,7 @@
 Dependencies:
 * mono-gmcs
-* libglfw2
+* sdl
+* freetype
 * -nvidia-cg-toolkit-  "Get the latest version here":http://developer.nvidia.com/object/cg_download.html
 * libmono-* (you dont need all, but I dont know which yet)
 * libopenal1
@@ -9,7 +10,6 @@ Dependencies:
 GAC script (run with root permissions)
 
 #!/bin/sh                                                                       
-gacutil -i thirdparty/Tao/Tao.Glfw.dll
 gacutil -i thirdparty/Tao/Tao.Cg.dll
 gacutil -i thirdparty/Tao/Tao.OpenGl.dll
 gacutil -i thirdparty/Tao/Tao.OpenAl.dll
