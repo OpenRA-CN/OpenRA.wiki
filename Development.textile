@@ -23,17 +23,10 @@ Now add upstream so you can track it:
 	git remote add upstream -f git://github.com/chrisforbes/OpenRA.git
 
 Do the same for any other repos you want to track.
-Now you probably want a means of fetching *everything* at once:
-
-	cat > ~/fetchall <<EOF
-	#!/bin/bash
-	git remote | xargs -n1 git fetch 
-	EOF
-	chmod u+x ~/fetchall
 
 Now to sync up to upstream:
 
-	~/fetchall
+	git fetch --all
 	git merge upstream/master
 
 To work on something:
