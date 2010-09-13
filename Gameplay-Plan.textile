@@ -31,3 +31,12 @@ In progress:
 * Radiation damage in nuked areas
 * Allow chronoshift on enemy units
 * Give both PDOX and IRON small AOE (3x3 cells or so)
+
+Possible stuff:
+* Light vehicle for soviet
+* AA vehicle
+* Split E3 ground/air missile stuff?
+* Crash sequences for planes & helis
+* Husks on battlefield for dead armor - just take up space, or possibly also recoverable for resources
+* Revamp or cut parabombs
+* Revamp or cut gap generators
