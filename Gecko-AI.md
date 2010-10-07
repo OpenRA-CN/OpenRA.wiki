@@ -1,4 +1,4 @@
-The system is a mix of  YAML definitions and (slightly modified) YJASL (Yet Just Another Scripting Language) scripts.
+ The system is a mix of  YAML definitions and (slightly modified) YJASL (Yet Just Another Scripting Language) scripts.
 
 # Scripting
 
@@ -46,4 +46,3 @@ Clears the assigned Brain for the specified actor
 Assigns the given brain_id to the spcified actor. Make sure that the "Brains" namespace has the required mapped functions that you need.
 
 * Returns the created ScriptedBrain object
-
