@@ -10,3 +10,4 @@ The bugtracker can be found here: "http://red-bull.ijw.co.nz:3690/OpenRA/":http:
 * [[Ubuntu]]
 * [[Gameplay Plan]]
 * [[Group pathing]]
+* [[Controls]]
