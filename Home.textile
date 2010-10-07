@@ -11,3 +11,7 @@ The bugtracker can be found here: "http://redmine.open-ra.chote.net":http://redm
 * [[Gameplay Plan]]
 * [[Group pathing]]
 * [[Controls]]
+
+User projects
+
+* [[Gecko AI]]
