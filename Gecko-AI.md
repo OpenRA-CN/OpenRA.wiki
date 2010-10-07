@@ -2,7 +2,17 @@ The system is a mix of  YAML definitions and (slightly modified) YJASL (Yet Just
 
 # Scripting
 
-## Available functions / methods
+## Core namespaces / functions / methods / globals
+
+### Engine
+#### void debug(message)
+Prints 'message' to the debug log.
+
+#### Player player
+Stores a reference to the bot's Player object.
+ 
+#### Actor actor
+Stores a reference to the bot's PlayerActor object.
 
 ### Player 
 
