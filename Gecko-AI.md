@@ -8,7 +8,7 @@ The system is a mix of  YAML definitions and (slightly modified) YJASL (Yet Just
 #### void debug(message)
 Prints 'message' to the debug log.
 
-#### Player player
+#### »Player player
 Stores a reference to the bot's Player object.
  
 #### Actor actor
