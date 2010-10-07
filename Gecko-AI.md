@@ -4,7 +4,7 @@
 
 ## YJASL (Yet Just Another Scripting Language)
 
-Reference: [[http://yjasl.sourceforge.net/yjasl.php]]
+Reference: http://yjasl.sourceforge.net/yjasl.php
 
 By using a (currently) very buggy preprocessor, I have added support for 'object' function calls.
 
@@ -41,7 +41,7 @@ The Actor namespace contains Actor related functions
 #### string getName(actor)
 #### string getBuildQueue(actor)
 #### int2 getLocation(actor)
-#### Actor[] getOwned(actorName)
+#### Actor[] listOwned(actorName)
 #### bool Move(actor, x, y)
 
 Moves the specified (try) to location x, y.
