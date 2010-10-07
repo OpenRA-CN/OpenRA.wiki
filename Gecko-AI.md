@@ -4,7 +4,7 @@
 
 ## YJASL (Yet Just Another Scripting Language)
 
-Reference: http://yjasl.sourceforge.net/yjasl.php
+Reference: [[http://yjasl.sourceforge.net/yjasl.php]]
 
 By using a (currently) very buggy preprocessor, I have added support for 'object' function calls.
 
