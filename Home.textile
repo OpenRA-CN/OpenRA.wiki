@@ -2,7 +2,7 @@ Welcome to the *OpenRA* project.
 
 OpenRA is an open-source port of Westwood's Red Alert game engine, updated to use the hardware acceleration of modern video cards using OpenGL. It works on Windows, Linux or Mac OS X. Feel free to help fix it or use what we've done to port it to other systems if you feel so inclined.
 
-The bugtracker can be found here: "http://red-bull.ijw.co.nz:3690/OpenRA/":http://red-bull.ijw.co.nz:3690/OpenRA/
+The bugtracker can be found here: "http://redmine.open-ra.chote.net":http://redmine.open-ra.chote.net
 
 * [[Installation]]
 * [[License]]
