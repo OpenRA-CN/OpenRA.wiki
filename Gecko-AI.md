@@ -60,6 +60,14 @@ Assigns the given brain_id to the spcified actor. Make sure that the "Brains" na
 
 * Returns the created ScriptedBrain object
 
+### Order
+
+The Order namespace contains Order related functions
+
+#### Simple(Actor, orderString)
+#### Subject(Actor, orderString, ActorSubject)
+#### SubjectLocation(Actor, orderString, ActorSubject, x, y) -- NOT ADDED YET
+
 ### Type
 
 The Type (Type::*) namespace is a special case, meant to collect alot of utility functions (like Type::getX(int2) to get the X from an int2.
