@@ -14,5 +14,5 @@ The bugtracker can be found here: "http://redmine.open-ra.chote.net":http://redm
 
 User projects
 
-* [[Gecko AI]]
-* [[Hacky AI]]
+* [[Gecko AI]] -- A serious, comprehensive scripted AI system for OpenRA
+* [[Hacky AI]] -- A far less rigorous AI, optimized for bang-for-buck and hack value.
