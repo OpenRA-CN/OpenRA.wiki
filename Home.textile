@@ -15,3 +15,4 @@ The bugtracker can be found here: "http://redmine.open-ra.chote.net":http://redm
 User projects
 
 * [[Gecko AI]]
+* [[Hacky AI]]
