@@ -4,6 +4,7 @@ OpenRA is an open-source port of Westwood's Red Alert game engine, updated to us
 
 The bugtracker can be found here: "http://redmine.open-ra.chote.net":http://redmine.open-ra.chote.net
 
+* [[Branches and Releases]]
 * [[Installation]]
 * [[License]]
 * [[Development]]
