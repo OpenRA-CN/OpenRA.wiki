@@ -6,6 +6,6 @@ The official repository is http://github.com/OpenRA/OpenRA. This has two branche
 
 Our current release cycle is as follows:
 
-* Every Saturday, we make a new public release from the contents of /next. /master will be changed to point to the release, and all the packages are built and uploadd.
+* Every Saturday, we make a new public release from the contents of /next. /master will be changed to point to the release, and all the packages are built and uploaded.
 
 * Several times during the week, we might push playtest versions based on interim contents of /next. These are not recommended for most users -- they may crash horribly, etc.
