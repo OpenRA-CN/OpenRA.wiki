@@ -16,5 +16,5 @@ The bugtracker can be found here: "http://bugs.open-ra.org":http://bugs.open-ra.
 
 User projects
 
-* --[[Gecko AI]] -- A serious, comprehensive scripted AI system for OpenRA--
+* --[[Gecko AI]]-- -- A serious, comprehensive scripted AI system for OpenRA
 * [[Hacky AI]] -- A far less rigorous AI, optimized for bang-for-buck and hack value.
