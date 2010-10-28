@@ -19,3 +19,6 @@ h2. User projects
 h3. AI
 * --[[Gecko AI]]-- -- A serious, comprehensive scripted AI system for OpenRA
 * [[Hacky AI]] -- A far less rigorous AI, optimized for bang-for-buck and hack value.
+
+h3. Mods
+* [[OpenRg]] -- A mix of Renegade and Sole Survivor
