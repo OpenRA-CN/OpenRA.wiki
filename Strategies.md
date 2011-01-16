@@ -69,7 +69,7 @@ To-Do: formatting, wording consistency.
 
 * In case of early transport helicopter rushes, be ready with an anti-infantry structure to place once they unload, to stop the rush.
 If you are attacked by surprise, having this base defense ready can provide extra defense and in some cases stop a rush early.
-* If your Construction Yard is under surprise attack, redeploy to a MCV it can escape.
+* If your Construction Yard is under surprise attack, redeploy to MCV and it can escape.
 
 *Silos Needed (?)*
 
