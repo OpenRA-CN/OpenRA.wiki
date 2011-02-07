@@ -36,28 +36,36 @@ I would like to do some work on the AI.
 
 I would kill two birds with one stone by making the AI pick a rally point once the building has been build, and then again randomly. This will solve the traffic jam issue as well as solving the issue of units bunching up in the middle of a base.
 
-### priority 2: protecting harv
+### priority 2:
+
+I would start out by refactoring the current attack initiation code into a transient agent. The main AI will simply instance one of these attack agents and then try to build the units required for it before giving it a pat on the back and sending it off. Then I would have an opportunity to upgrade this basic behaviour.
+An attack agent could have objectives other than just "attack base". for example they could occupy an orefield until they have enough mass for a real attack.
+
+***2.1 don't abandon attack forces
+
+Once the agent has reached detected that its done, it can return attack forces to base, or join another attack if one is nearby, to serve as a defense force
+
+***2.2 decide who to attack based on a heuristic such as "who is most annoying"
+
+keep track of what stuff each player has done to the AI. a trivial heuristic would be the amount of money they have cost us
+
+***2.2 targets of opportunity
+
+If a target is spotted nearby which is easy to attack, an attack force can be sent.
+
+***2.3 designer defined squads
+
+The AI can choose which squad it wants from a nice list, to build based on tech level - i.e. dont choose a squad for which we cannot build the tech.
+
+### priority 3. protecting harv
 This can be done by sending an "attack" force if there are spare units, or withdrawing an attack if there are not. It is fun for human players to use an attack on an ore field as a diversion. The AI should go slightly insane if we are attacking their harvesters but not enough to prevent human players attacking the AI's economy. I would need a "harvester under attack" notification.
 
-### priority 3:
+### priority 4. make the AI use aircraft.
+an attack agent can be dedicated to aircraft attacks. It would go in a loop; harrass, rearm, wait for a new target. This could be how the AI deals with "targets of opportunity" such as harvesters with nothing nearby. 
 
-1. don't abandon attack forces, 
-
-2. designer defined squads
-
-3. decide who to attack based on a heuristic such as "who is most annoying"
-
-4. targets of opportunity
-
-can be solved (in that order) by having a transient agent for managing each attack. It should go through a sequence: grab enough units for the attack, regroup them before the attack, and regroup them after the attack, then send them back to base. Once back at the base the agent can hang around as a defense force.
-I would start out by refactoring the current attack initiation code into a transient agent. The main AI will simply instance one of these attack agents and then try to build the units required for it before giving it a pat on the back and sending it off.
-
-### priority 4. make the AI use the waterways
+### priority 5. make the AI use the waterways
 as a first step to implementing this we can make the AI build a certain set of water units and spreading them out a bit; subs for soviet, destroyers for allies.
 as a second step, we can create a dedicated attack agent for naval units.
 
-### priority 5. keeping a force in reserve: 
-If we have a stack of these attack agents, we can always prepare n attacks and then send n-1 of them on their way. This provides options for difficulty level configuration: the higher the difficulty level, the higher n will be. if n is zero no force stays behind.
-
 ### priority 6: more intelligent attacking
-Once attacks are refactored into individual attack agents, we can make those agents somewhat more intelligent; for example, putting artillery behind tanks, medics behind infantry, or softening up base defences with artillery before sending in the tanks. The details of doing this will become more apparent as we approach this stage.
+Once attacks are refactored into individual attack agents, we can make those agents somewhat more intelligent; for example, putting artillery behind tanks, medics behind infantry, or softening up base defences with artillery before sending in the tanks. The details of doing this will become more apparent as we approach this stage.you nee
