@@ -36,7 +36,7 @@ I would like to do some work on the AI.
 
 I would kill two birds with one stone by making the AI pick a rally point once the building has been build, and then again randomly. This will solve the traffic jam issue as well as solving the issue of units bunching up in the middle of a base.
 
-### priority 2:
+### priority 2: upgrade the attack system
 
 I would start out by refactoring the current attack initiation code into a transient agent. The main AI will simply instance one of these attack agents and then try to build the units required for it before giving it a pat on the back and sending it off. Then I would have an opportunity to upgrade this basic behaviour.
 An attack agent could have objectives other than just "attack base". for example they could occupy an orefield until they have enough mass for a real attack.
