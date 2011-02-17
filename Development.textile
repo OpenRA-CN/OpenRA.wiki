@@ -1,5 +1,7 @@
 Note: If you just want to run a pre-built version of the code, see [[BinaryOnlyInstall]].
 
 <h2> Articles </h2>
-[[GettingStarted]]
-[[Sequences---Introduction-and-Initialization]]
+[[Getting Started | GettingStarted]]
+[[Sequences: Introduction and Initialization |Sequences---Introduction-and-Initialization]]
+
+(more soon...)
