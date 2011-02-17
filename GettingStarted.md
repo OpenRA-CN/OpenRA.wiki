@@ -1,5 +1,5 @@
-<h2> Getting Started </h2>
-Note: If you just want to run a pre-built version of the code, see [[BinaryOnlyInstall]].
+
+If you just want to run a pre-built version of the code, see [[BinaryOnlyInstall]].
 
 <h3>Setting up a Development Environment </h3>
 
