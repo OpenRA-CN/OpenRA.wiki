@@ -21,7 +21,7 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
    * Tileset 
       `info: which tileset the map use. type: enum (TEMPERAT, INTERIOR, SNOW) `
    * MapSize
-      `info: size of the map. type: 2d-location`
+      `info: size of the map. type: integer. format: int, int`
    * TopLeft 
       `info: where the map start. type: 2d-location`
    * BottomRight 
