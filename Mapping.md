@@ -11,7 +11,7 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
 
 * Standard information
    * Selectable 
-      `info: if the map is selectable in the map menu in-game. type: boolean`
+`info: if the map is selectable in the map menu in-game. type: boolean`
    * MapFormat
       `info: unknown. type: integer`
    * Title 
