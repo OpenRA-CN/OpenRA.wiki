@@ -13,6 +13,7 @@ The bugtracker can be found here: "http://bugs.open-ra.org":http://bugs.open-ra.
 * [[Group pathing]]
 * [[Controls]]
 * [[Modding Guide]]
+* [[Mapping]]
 * [[Strategies]]
 
 h2. User projects
