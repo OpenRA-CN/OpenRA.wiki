@@ -1,13 +1,19 @@
 # Mapping
 
-Table of contents
-1. Introduction
-2. Getting Started
-3. Advanced
+Table of contents <br>
+1. Introduction <br>
+2. Getting Started <br>
+3. Advanced <br>
 
 # 1. Introduction
 
+OpenRA comes with a easy understandable map editor. With this tool you can create or edit maps that already exist. Though there is a limit of what you can do in this program, we'll try to cover the most things in this document.
+
 # 2. Getting started
+
+You will find the editor inside the OpenRA folder. You can start the editor by lunching the executable named 'OpenRA.Editor'. Note that you will need .NET framework installed to run the editor. 
+
+## Navigation
 
 # 3. Advanced
 
