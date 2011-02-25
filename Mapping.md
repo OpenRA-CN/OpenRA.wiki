@@ -1,10 +1,15 @@
 # Mapping
 
-# Introduction
+Table of contents
+1. Introduction
+2. Getting Started
+3. Advanced
 
-# Getting started
+# 1. Introduction
 
-# Advanced
+# 2. Getting started
+
+# 3. Advanced
 
 ## File format
 Maps are created in a '.oramap' extension, these files basically work as a '.zip' archive. You can open these files with a archive program such as WinZip, WinRAR, and more. Each map contains a 'map.yaml' and 'map.bin'. The 'map.yaml' which contains basic information about the map. You can open the .yaml file with just a normal text editor as it only contains text. You can change the data in this file to your own liking.
