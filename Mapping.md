@@ -15,12 +15,12 @@ You will find the editor inside the OpenRA folder. You can start the editor by l
 
 ## Navigation
 
-When you start up the editor you will find 3 mayor areas. The first (middle one) is were the map is represented.
+When you start up the editor you will find 3 mayor areas. The middle area is where the map is represented.
 
 # 3. Advanced
 
 ## File format
-Maps are created in a '.oramap' extension, these files basically work as a '.zip' archive. You can open these files with a archive program such as WinZip, WinRAR, and more. Each map contains a 'map.yaml' and 'map.bin'. The 'map.yaml' which contains basic information about the map. You can open the .yaml file with just a normal text editor as it only contains text. You can change the data in this file to your own liking.
+Maps are created in a '.oramap' extension, these files basically work as a '.zip' archive. You can open these files with a archive program such as WinZip, WinRAR, and more. Each map contains a 'map.yaml' and 'map.bin'. The 'map.yaml' which contains basic information about the map. You can open the '.yaml' file with just a normal text editor as it only contains text. You can change the data in this file to your own liking.
 
 * Standard information
    * Selectable
@@ -91,7 +91,6 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
 
 # Tutorials
 
-* Create your first map
-* Change ownership of units and structures
-
-...
+* Create your first map (need to be done)
+* Change ownership of units and structures (need to be done)
+* Create a simple script (need to be done)
