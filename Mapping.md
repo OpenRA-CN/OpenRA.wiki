@@ -11,10 +11,13 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
 
 * Standard information
    * Selectable 
+
       info: if the map is selectable in the map menu in-game. type: boolean
    * MapFormat
+
       info: unknown. type: integer
    * Title 
+
       info: title of the map. type: string
    * PlayerCount
       info: number of players. type: integer
