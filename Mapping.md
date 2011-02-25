@@ -11,17 +11,45 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
 
 * Standard information
    * Selectable
-* MapFormat
-* Title
-* PlayerCount
-* Tileset
-* MapSize
-* TopLeft
-* BottomRight
-* UserAsShellmap
-* Type
+   * MapFormat
+   * Title
+   * PlayerCount
+   * Tileset
+   * MapSize
+   * TopLeft
+   * BottomRight
+   * UserAsShellmap
+   * Type
 
 * Players
+   * PlayerReference
+      * Name
+      * Palette
+      * OwnsWorld
+      * NonCombatant
+      * Playable
+      * DefaultStartingUnits
+      * AllowBots
+      * LockRace
+      * Race
+      * LockColor
+      * Color
+      * Color2
+      * ColorRamp
+      * InitialCash
+      * Allies
+      * Enemies
+   * Actors
+      * ActorID
+         * Location
+         * Owner
+   * Waypoints
+      * SpawnID [Location]
+   * Smudges
+   * Rules
+   * Sequences
+   * Weapons
+   * Voices
 
 # Tutorials
 
