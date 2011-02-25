@@ -33,21 +33,37 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
 * Players
    * PlayerReference
       * Name
+         `info: name of the player (have nothing to do with in-game). type: string`
       * Palette
+         `info: unknown.`
       * OwnsWorld
+         `info: unknown. type: boolean`
       * NonCombatant
+         `info: unknown. type: boolean`
       * Playable
+         `info: if these player is playable or not. type: boolean`
       * DefaultStartingUnits
+         `info: if this player will start with a MCV or not. type: boolean`
       * AllowBots
+         `info: unknown. type: boolean`
       * LockRace
+         `info: if the race is locked for this player. type: boolean`
       * Race
+         `info: what race that is default selected. enum (allies, soviet)`
       * LockColor
+         `info: if the color for this player is locked or not. type: boolean`
       * Color
+         `info: default color for this player. type: integer. format: int,int,int,int. R,G,B,A`
       * Color2
+         `info: default color for this player. type: integer. format: int,int,int,int. R,G,B,A`
       * ColorRamp
+         `info: default color for this player. type: integer. format: int,int,int,int. R,G,B,A`
       * InitialCash
+         `info: starting cash for this player. format: integer`
       * Allies
+         `info: the allies the player have. type: string (list of player names)`
       * Enemies
+         `info: the enemies the player have. type: string (list of player names)`
    * Actors
       * ActorID
          * Location
