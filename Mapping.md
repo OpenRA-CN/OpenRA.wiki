@@ -13,23 +13,23 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
    * Selectable 
       `info: if the map is selectable in the map menu in-game. type: boolean`
    * MapFormat
-      info: unknown. type: integer
+      `info: unknown. type: integer`
    * Title 
-      info: title of the map. type: string
+      `info: title of the map. type: string`
    * PlayerCount
-      info: number of players. type: integer
+      `info: number of players. type: integer`
    * Tileset 
-      info: which tileset the map use. type: enum (TEMPERAT, INTERIOR, SNOW) 
+      `info: which tileset the map use. type: enum (TEMPERAT, INTERIOR, SNOW) `
    * MapSize
-      info: size of the map. type: 2d-location
+      `info: size of the map. type: 2d-location`
    * TopLeft 
-      info: where the map start. type: 2d-location
+      `info: where the map start. type: 2d-location`
    * BottomRight 
-      info: where the map end. type: 2d-location
+      `info: where the map end. type: 2d-location`
    * UserAsShellmap 
-      info: if you want the map to appear in the main menu background of the game. type: boolean
+      `info: if you want the map to appear in the main menu background of the game. type: boolean`
    * Type
-      info: what type the map is. type: enum (Conquest, ...
+      `info: what type the map is. type: enum (Conquest, ...)`
 * Players
    * PlayerReference
       * Name
