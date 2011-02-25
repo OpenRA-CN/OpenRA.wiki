@@ -11,9 +11,11 @@ OpenRA comes with a easy understandable map editor. With this tool you can creat
 
 # 2. Getting started
 
-You will find the editor inside the OpenRA folder. You can start the editor by lunching the executable named 'OpenRA.Editor'. Note that you will need .NET framework installed to run the editor. 
+You will find the editor inside the OpenRA folder. You can start the editor by lunching the executable named 'OpenRA.Editor'. Note that you will need .NET framework installed to run the editor or the game. 
 
 ## Navigation
+
+When you start up the editor you will find 3 mayor areas. The first (middle one) is were the map is represented.
 
 # 3. Advanced
 
