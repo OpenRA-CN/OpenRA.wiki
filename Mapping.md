@@ -11,13 +11,10 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
 
 * Standard information
    * Selectable 
-
-      info: if the map is selectable in the map menu in-game. type: boolean
+      `info: if the map is selectable in the map menu in-game. type: boolean`
    * MapFormat
-
       info: unknown. type: integer
    * Title 
-
       info: title of the map. type: string
    * PlayerCount
       info: number of players. type: integer
@@ -33,7 +30,6 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
       info: if you want the map to appear in the main menu background of the game. type: boolean
    * Type
       info: what type the map is. type: enum (Conquest, ...
-
 * Players
    * PlayerReference
       * Name
