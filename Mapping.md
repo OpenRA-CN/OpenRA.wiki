@@ -10,60 +10,60 @@
 Maps are created in a '.oramap' extension, these files basically work as a '.zip' archive. You can open these files with a archive program such as WinZip, WinRAR, and more. Each map contains a 'map.yaml' and 'map.bin'. The 'map.yaml' which contains basic information about the map. You can open the .yaml file with just a normal text editor as it only contains text. You can change the data in this file to your own liking.
 
 * Standard information
-   * Selectable 
-`info: if the map is selectable in the map menu in-game. type: boolean`
+   * Selectable
+<br><code>info: if the map is selectable in the map menu in-game. type: boolean</code>
    * MapFormat
-      `info: unknown. type: integer`
+      <br><code>info: unknown. type: integer</code>
    * Title 
-      `info: title of the map. type: string`
+      <br><code>info: title of the map. type: string</code>
    * PlayerCount
-      `info: number of players. type: integer`
+      <br><code>info: number of players. type: integer</code>
    * Tileset 
-      `info: which tileset the map use. type: enum (TEMPERAT, INTERIOR, SNOW) `
+      <br><code>info: which tileset the map use. type: enum (TEMPERAT, INTERIOR, SNOW) </code>
    * MapSize
-      `info: size of the map. type: integer. format: int, int`
+      <br><code>info: size of the map. type: integer. format: int, int</code>
    * TopLeft 
-      `info: where the map start. type: 2d-location`
+      <br><code>info: where the map start. type: 2d-location</code>
    * BottomRight 
-      `info: where the map end. type: 2d-location`
+      <br><code>info: where the map end. type: 2d-location</code>
    * UserAsShellmap 
-      `info: if you want the map to appear in the main menu background of the game. type: boolean`
+      <br><code>info: if you want the map to appear in the main menu background of the game. type: boolean</code>
    * Type
-      `info: what type the map is. type: enum (Conquest, ...)`
+      <br><code>info: what type the map is. type: enum (Conquest, ...)</code>
 * Players
    * PlayerReference
       * Name
-         `info: name of the player (have nothing to do with in-game). type: string`
+         <br><code>info: name of the player (have nothing to do with in-game). type: string</code>
       * Palette
-         `info: unknown.`
+         <br><code>info: unknown.</code>
       * OwnsWorld
-         `info: unknown. type: boolean`
+         <br><code>info: unknown. type: boolean</code>
       * NonCombatant
-         `info: unknown. type: boolean`
+         <br><code>info: unknown. type: boolean</code>
       * Playable
-         `info: if these player is playable or not. type: boolean`
+         <br><code>info: if these player is playable or not. type: boolean</code>
       * DefaultStartingUnits
-         `info: if this player will start with a MCV or not. type: boolean`
+         <br><code>info: if this player will start with a MCV or not. type: boolean</code>
       * AllowBots
-         `info: unknown. type: boolean`
+         <br><code>info: unknown. type: boolean</code>
       * LockRace
-         `info: if the race is locked for this player. type: boolean`
+         <br><code>info: if the race is locked for this player. type: boolean</code>
       * Race
-         `info: what race that is default selected. enum (allies, soviet)`
+         <br><code>info: what race that is default selected. enum (allies, soviet)</code>
       * LockColor
-         `info: if the color for this player is locked or not. type: boolean`
+         <br><code>info: if the color for this player is locked or not. type: boolean</code>
       * Color
-         `info: default color for this player. type: integer. format: int,int,int,int. R,G,B,A`
+         <br><code>info: default color for this player. type: integer. format: int,int,int,int. R,G,B,A</code>
       * Color2
-         `info: default color for this player. type: integer. format: int,int,int,int. R,G,B,A`
+         <br><code>info: default color for this player. type: integer. format: int,int,int,int. R,G,B,A</code>
       * ColorRamp
-         `info: default color for this player. type: integer. format: int,int,int,int. R,G,B,A`
+         <br><code>info: default color for this player. type: integer. format: int,int,int,int. R,G,B,A</code>
       * InitialCash
-         `info: starting cash for this player. format: integer`
+         <br><code>info: starting cash for this player. format: integer</code>
       * Allies
-         `info: the allies the player have. type: string (list of player names)`
+         <br><code>info: the allies the player have. type: string (list of player names)</code>
       * Enemies
-         `info: the enemies the player have. type: string (list of player names)`
+         <br><code>info: the enemies the player have. type: string (list of player names)</code>
    * Actors
       * ActorID
          * Location
