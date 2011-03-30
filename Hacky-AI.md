@@ -8,6 +8,8 @@ Basic behavior:
 
 * Build power plants whenever the excess power is < 20% or < 50.
 
+* Fixes invalidated rallypoints on its buildings, to prevent jamming.
+
 Suggested improvements:
 
 * Try to protect ore trucks
@@ -32,9 +34,7 @@ Suggested improvements:
 I would like to do some work on the AI. 
 
 ## My priorities:
-### priority 1: Bug whereby AI freezes due to factory or barracks getting blocked
-
-I would kill two birds with one stone by making the AI pick a rally point once the building has been build, and then again randomly. This will solve the traffic jam issue as well as solving the issue of units bunching up in the middle of a base.
+### priority 1: rallypoint fix -- done.
 
 ### priority 2: upgrade the attack system
 
