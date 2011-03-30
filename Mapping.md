@@ -15,7 +15,7 @@ You will find the editor inside the OpenRA folder. You can start the editor by l
 
 ## Navigation
 
-When you start up the editor you will find 3 mayor areas. The middle area is where the map is represented.
+When you start up the editor you will find 3 major areas. The middle area is where the map is represented.
 
 # 3. Advanced
 
@@ -48,29 +48,26 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
       * Name
          <br><code>info: name of the player (have nothing to do with in-game). type: string</code>
       * Palette
-         <br><code>info: unknown.</code>
+         <br><code>Name of a palette to use -- see system.yaml for world-defined palettes.</code>
       * OwnsWorld
-         <br><code>info: unknown. type: boolean</code>
+         <br><code>Whether this player owns the world (trees, etc). This is used just for the Neutral player. type: boolean</code>
       * NonCombatant
-         <br><code>info: unknown. type: boolean</code>
+         <br><code>Whether this player should be considered for victory conditions, player listing, etc. type: boolean</code>
       * Playable
          <br><code>info: if these player is playable or not. type: boolean</code>
       * DefaultStartingUnits
          <br><code>info: if this player will start with a MCV or not. type: boolean</code>
       * AllowBots
-         <br><code>info: unknown. type: boolean</code>
+         <br><code>Whether this player can be played by a bot. type: boolean</code>
       * LockRace
          <br><code>info: if the race is locked for this player. type: boolean</code>
       * Race
          <br><code>info: what race that is default selected. enum (allies, soviet)</code>
       * LockColor
          <br><code>info: if the color for this player is locked or not. type: boolean</code>
-      * Color
-         <br><code>info: default color for this player. type: integer. format: int,int,int,int. R,G,B,A</code>
-      * Color2
-         <br><code>info: default color for this player. type: integer. format: int,int,int,int. R,G,B,A</code>
+      * Color, Color2 -- defunct, use an HSLR ColorRamp instead.
       * ColorRamp
-         <br><code>info: default color for this player. type: integer. format: int,int,int,int. R,G,B,A</code>
+         <br><code>info: default color for this player. type: integer. format: int,int,int,int. H,S,L,R</code>
       * InitialCash
          <br><code>info: starting cash for this player. format: integer</code>
       * Allies
@@ -81,8 +78,7 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
       * ActorID
          * Location
          * Owner
-   * Waypoints
-      * SpawnID [Location]
+   * Waypoints -- defunct. Use actors of type 'mpspawn'.
    * Smudges
    * Rules
    * Sequences
