@@ -50,6 +50,7 @@ This trait takes the specified base palette and remap style, and creates a palet
 ### Player color remaps
 OpenRA supports remappable ranges for player colors, supporting ra,cnc, and d2k style palettes.
 
-ra: A ramp of 16 colors, starting at index 80
-d2k: A ramp of 16 colors, starting at index 240
-cnc: Two ramps of 8 colors each, starting at index 176. One ramp is used for buildings, the other for units.
+* ra: A ramp of 16 colors, starting at index 80
+* d2k: A ramp of 16 colors, starting at index 240
+* cnc: Two ramps of 8 colors each, starting at index 176. One ramp is used for buildings, the other for units.
+
