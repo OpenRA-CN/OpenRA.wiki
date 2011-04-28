@@ -2,6 +2,7 @@ OpenRA loads native ra/cnc palettes which are a list of 256 colors in a custom f
 
 Certain color indices have hard-coded meanings as transparent or shadow colors. Index 0 is mapped to transparent. If the Transparent flag (explained below) is true, indices 1 and 3 will be mapped to a light shadow color and index 4 to a darker shadow color.
 
+### Palette Traits
 Palettes must be defined with a trait before they can be used ingame. The Name field is used both by internal palette lookups, and by custom palette overrides on unit Render* traits.
 
 The following traits can be added to the World actor:
@@ -45,3 +46,10 @@ Player palettes work slightly differently to the other palette definitions. The 
 		PaletteFormat: <enum: ra|cnc|d2k>    # Remap style, see below
 		
 This trait takes the specified base palette and remap style, and creates a palette for each player in the game using the color they chose in the lobby.
+
+### Player color remaps
+OpenRA supports remappable ranges for player colors, supporting ra,cnc, and d2k style palettes.
+
+ra: A ramp of 16 colors, starting at index 80
+d2k: A ramp of 16 colors, starting at index 240
+cnc: Two ramps of 8 colors each, starting at index 176. One ramp is used for buildings, the other for units.
