@@ -22,9 +22,4 @@ h2. Development Topics
 * [[Group pathing]]
 
 h2. User projects
-
-h3. AI
 * [[Hacky AI]] -- A far less rigorous AI, optimized for bang-for-buck and hack value.
-
-h3. Mods
-* [[OpenRg]] -- A mix of Renegade and Sole Survivor
