@@ -3,5 +3,5 @@ Note: If you just want to run a pre-built version of the code, see [[BinaryOnlyI
 <h2> Articles </h2>
 [[Getting Started | GettingStarted]]
 [[Sequences: Introduction and Initialization |Sequences---Introduction-and-Initialization]]
-
+[[Palettes and player color remaps | Palettes-and-Remaps]]
 (more soon...)
