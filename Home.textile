@@ -11,6 +11,7 @@ The bugtracker can be found here: "http://bugs.open-ra.org":http://bugs.open-ra.
 * [[Mapping]]
 * [[Strategies]]
 * [[Glossary]]
+* [[Settings]]
 
 h2. Development Topics
 
