@@ -56,7 +56,7 @@ OpenRA supports remappable ranges for player colors, supporting ra,cnc, and d2k 
 ### Required palettes
 TODO: give a list of palettes that the engine and/or core traits are hardcoded to reference - terrain, effect, shadow, player0-N, etc...
 
-### Specifying custom unit palettes
+### Using custom palettes
 Actor rendering is handled by the family of the Render* traits. The behavior for specifying custom palettes is defined in the common base class to these traits, which means that it is the same for all of the Render* traits.
 
 Render* will render the unit with the default player palette by default. This can be overridden with a custom player palette by adding a PlayerPalette override that gives the BaseName of the desired PlayerColorPalette.
