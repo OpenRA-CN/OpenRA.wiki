@@ -18,7 +18,7 @@ Note that XP requirements are expressed in terms of our cost. So if we're a $300
 The sequence-set 'rank' (defined in sequences.yaml) is used to show overlays for each level.
 The sequence-set 'crate-effects' (its animation 'levelup') is used to show the "+1 RANK" text.
 
-LevelUpCrateAction implements a crate action to give one level to the collecting unit. It should be attached to the Crate actor, and has the standard crate action properties: The crate gives the remaining XP to the next level threshold. Its "value" is therefore dependent on how close the unit otherwise is to this threshold, and the cost of the unit.
+*LevelUpCrateAction* implements a crate action to give one level to the collecting unit. It should be attached to the Crate actor, and has the standard crate action properties: The crate gives the remaining XP to the next level threshold. Its "value" is therefore dependent on how close the unit otherwise is to this threshold, and the cost of the unit.
 
 ```
 Crate:
