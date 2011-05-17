@@ -22,6 +22,7 @@ h2. Development Topics
 * [[Modding Guide]]
 * [[Group pathing]]
 * [[Veterancy]]
+* [[Coding Standard]]
 
 h2. User projects
 * [[Hacky AI]] -- A far less rigorous AI, optimized for bang-for-buck and hack value.
