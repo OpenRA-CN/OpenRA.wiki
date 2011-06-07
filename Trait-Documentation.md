@@ -17,8 +17,9 @@ CashTrickler:
 
 ### Quickly document your favorite trait here!
 
-### Documentation of traits (In Progress)
+### Temporary Documentation of traits (In Progress)
 Documentation: Valid as of 6/02 test branch. All entries are default values. These are listed in alphabetical order. 
+I think I will reorganize these once this list starts to get unreadably long. 
 
 ```
 GivesBounty:	# If present, unit will give bounty on death
