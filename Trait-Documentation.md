@@ -17,7 +17,7 @@ CashTrickler:
 
 ### Quickly document your favorite trait here!
 
-### Complete documentation of traits (In Progress)
+### Documentation of traits (In Progress)
 Documentation: Valid as of 6/02 test branch. All entries are default values. These are listed in alphabetical order. 
 
 ```
