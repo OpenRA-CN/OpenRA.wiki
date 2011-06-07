@@ -16,3 +16,39 @@ CashTrickler:
 ```
 
 ### Quickly document your favorite trait here!
+
+### Complete documentation of traits (In Progress)
+Documentation: Valid as of 6/02 test branch. All entries are default values. These are listed in alphabetical order. 
+
+```
+GivesBounty:	# If present, unit will give bounty on death
+  Percentage: 10	# Percent of cost given as bounty
+  LevelMod: 125		# If unit is level k, then gives k*1.25 times the amount of bounty. 
+ # Not sure if this is implemented as desired: as is, implies that a level 4 unit gives 5x the bounty of a level 1 unit, 
+ # as opposed to 1.25^4 = 2.44 times. 
+```
+```
+LimitedAmmo: 	# If present, unit will have limited ammunition specified below
+  Ammo: 0	# amount of ammo
+  PipCount: 0	# number of little squares to display amount of ammo; if 0, defaulted as number of ammo
+```
+```
+StoresOre:	# If present, unit has the ability to store ore
+  PipCount: 0   # number of little squares used to display how filled unit is
+  Capacity: 0	# Amount of ore storable by unit
+```
+```
+SupplyTruck:	# If present, unit has the abilities of a supply truck
+  Payload: 500	# The amount of supplies (money) that will be sent
+```
+```
+Tooltip:	# (in Valued.cs)
+  Name: ""		# Name of unit
+  Description: ""	# Description seen on tooltip
+  Icon: null		#???
+```
+```
+Valued: 
+  Cost: 0	# Cost of producing unit in game
+```
+
