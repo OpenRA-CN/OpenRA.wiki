@@ -30,11 +30,11 @@ LimitedAmmo:
   Ammo: 3
 ```
 
-Sorted traits:
+**Sorted traits**:
 
 [Unit traits: Money-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Money-related)
 
-Unsorted traits below: 
+**Unsorted traits below**: 
 ```
 LimitedAmmo: 	# If present, unit will have limited ammunition specified below
   Ammo: 0	# amount of ammo
