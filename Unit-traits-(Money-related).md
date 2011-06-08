@@ -1,1 +1,23 @@
-est
+The traits listed here all have to do with money, ore, buying the unit, etc. 
+
+```
+GivesBounty:	# If present, unit will give bounty on death
+  Percentage: 10	# Percent of value given as bounty
+  LevelMod: 125		# If unit is level k, then gives k*1.25 times the amount of bounty. 
+
+Related: 'Valued->Cost', or 'CustomSellValue->Value', for bounty calculations.
+  [CustomSellValue->Value takes precedence]
+```
+
+```
+StoresOre:	# If present, unit has the ability to store ore
+  PipCount: 0   # number of little squares used to display how filled unit is
+  Capacity: 0	# Amount of ore storable by unit
+```
+
+```
+SupplyTruck:	# If present, unit has the abilities of a supply truck
+  Payload: 500	# The amount of supplies (money) that will be sent
+
+Related: Buildings which can receive supplies need the 'AcceptSupplies' trait. 
+```
