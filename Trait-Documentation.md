@@ -32,7 +32,7 @@ LimitedAmmo:
 
 Sorted traits:
 
-[Unit traits: Money-related](https://github.com/OpenRA/OpenRA/wiki/Unit-traits-(Money-related))
+[Unit traits: Money-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Money-related)
 
 Unsorted traits below: 
 ```
