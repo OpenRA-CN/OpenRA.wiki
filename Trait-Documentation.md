@@ -17,6 +17,8 @@ CashTrickler:
 
 ### Quickly document your favorite trait here!
 
+
+
 ### Partial Documentation of traits (In Progress)
 Documentation: Valid as of 6/02 test branch. 
 
@@ -46,8 +48,5 @@ Tooltip:	# (in Valued.cs)
   Description: ""	# Description seen on tooltip
   Icon: null		#???
 ```
-```
-Valued: 
-  Cost: 0	# Cost of producing unit in game
-```
+
 
