@@ -42,3 +42,8 @@ Need:
 ☐	Spanish voice actors
 
 ☐	.aud conversion from (mp3,wav,wma)
+
+
+The original games shipped several localized versions with appropriate art and voices. If you can get your hands on these, then you'll be set for art/sound.
+
+The [unofficial c&c 1.06b patch](http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/) has a spanish language pack. This might be a good place to start.
