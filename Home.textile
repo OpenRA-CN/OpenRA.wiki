@@ -26,4 +26,5 @@ h2. Development Topics
 
 h2. User projects
 * [[Hacky AI]] -- A far less rigorous AI, optimized for bang-for-buck and hack value.
-* [[Game Translation (Spanish)]] - Increasing game accessibility.
+* [[Game Translation (Spanish)]] -- Increasing game accessibility.
+* [[Sound]] -- Increasing player interaction.
