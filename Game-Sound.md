@@ -163,7 +163,7 @@ Sonar Online*
 
 Sinking target!*
 
-'Sonar Ping'*
+*Sonar Ping**
 
 ## UI
 
