@@ -133,7 +133,9 @@ Orders?*
 
 Preparing run*
 
-Releasing Payload*
+Releasing payload*
+
+Returning to base*
 
 **Naval:**
 
