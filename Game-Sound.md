@@ -210,3 +210,7 @@ Naval unit lost
 Air unit lost*
 
 Submersible lost*
+
+Our base is under attack
+
+Harvester under attack*
