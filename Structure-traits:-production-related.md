@@ -11,7 +11,7 @@ RallyPoint:			# Defines the rallypoint of a structure which is producing units
       ExitCell: 0,2
 ```
 ```
-   ProductionBar:		# Adds a productionbar when building is built (like CNC)
+   ProductionBar:			# Adds a productionbar when building is built (like CNC)
 ```
 ```
    ProductionQueue:		# States what kind of productionbar will be added
