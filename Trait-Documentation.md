@@ -32,6 +32,10 @@ LimitedAmmo:
   Ammo: 3
 ```
 
+**Quick Tweak Guides**:
+
+[Unit traits: Edit Objects to generate funds in a set periodic time](https://github.com/OpenRA/OpenRA/wiki/Edit Objects to generate funds in a set periodic time)
+
 **Sorted traits**:
 
 [Unit traits: Money-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Money-related)
