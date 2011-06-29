@@ -3,14 +3,14 @@ Everything about weapons, warheads, explosions etc.
 (Description follows)
 
 ```
-	Burst: 2					# If present, the unit fires a burst
+	Burst: 2				# If present, the unit fires a burst
 ```
 ```
 	BurstDelay: 0				# Defines the period of bursts in ticks
 ```
 ```
 	Projectile: Bullet			
-		Speed: 5				# Speed of projectile
+		Speed: 5			# Speed of projectile
 		High: yes			# If it fires on a high tray like artillery does
 		Angle: .1			# The angle of the high tray
 		Inaccuracy: 5			# Inaccuracy of the projectile, the higher the more inaccurate
