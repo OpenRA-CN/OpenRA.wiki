@@ -20,7 +20,7 @@ CashTrickler:
 
 
 ### Partial Documentation of traits (In Progress)
-Documentation: Valid as of 6/02 test branch. 
+Documentation: Valid as of 6/02 test branch. (Plus some out of 6/28)
 
 All entries are default values. 
 These are sorted and in alphabetical order in each of the groups.
@@ -50,7 +50,7 @@ Reloads:		# If present, unit will reload its limited ammo itself
 ```
 
 ```
-Tooltip:	# (in Valued.cs)
+Tooltip:		# (in Valued.cs)
   Name: ""		# Name of unit
   Description: ""	# Description seen on tooltip
   Icon: null		#???
