@@ -10,3 +10,5 @@ CashTrickler:
   TickLifetime: 30  # how long the cash tick indicator should be shown for
   TickVelocity: 1   # pixels/tick upward movement of the cash tick indicator
 ```
+
+[Back](https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation)
