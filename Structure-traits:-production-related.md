@@ -1,15 +1,13 @@
 This branch is about strucutres, which are able to produce units in any way.
 
-To make a building produce units like RA add trait number 1,3,4, and 5
-
-To make a bulding produce units like CNC add trait number 1,3,4, and 5
-
 Give each building the possibility to have it's own productionqueue. (Like in CNC)
 
 1. Open up /ra/rules/system
 2. Right at the beginning there are productionqueue's for everything you need. (Infantry, Vehicle, etc...)
 3. Delete them
-4. Add this to all structure in /ra/rules/structures
+4. Add this to all structure in /ra/rules/structures which should produce.
+Rallypoint-trait, Production-trait, ProductionQueue-trait, ProductionBar-trait (some might be already there)
+5. Make sure it also got the other traits like:
 
 ```
 Code:
