@@ -1,6 +1,6 @@
 This information can all be extracted from the source code, but that's not very accessible for modders. Some bits that have been asked about:
 
-### Things that give you money periodically.
+### Edit Units/Structures to generate funds in a set periodic time
 
 Attach the CashTrickler trait to the actor which should give money. It will give a fixed amount every N ticks to the player which owns it.
 
