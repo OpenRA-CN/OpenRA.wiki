@@ -17,7 +17,7 @@ RallyPoint:			# Defines the rallypoint of a structure which is producing units
    ProductionQueue:		# States what kind of productionbar will be added
       Type: Infantry		# In this example we got "infantry"
       BuildSpeed: .4		# Buildspeed factor
-      LowPowerSlowdown: 3			# When you got low power, how much the building will slow down
+      LowPowerSlowdown: 3		# When you got low power, how much the building will slow down
 ```
 ```	
    Production:			# Structure is able to produce
