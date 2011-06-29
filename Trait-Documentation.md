@@ -47,22 +47,3 @@ Tooltip:		# (in Valued.cs)
   Name   Ticks: 5		# How many gameticks between healing
     HealIfBelow: 0.5 	# heal unit if below N % of health
 ```
-
-```
-RallyPoint:			# Defines the rallypoint of a structure which is producing units
-   Exit@1:			
-      SpawnOffset: -1,19
-      ExitCell: 0,2
-   Exit@2:
-      SpawnOffset: -17,15
-      ExitCell: 0,2
-   ProductionBar:		# Adds a productionbar when building is built (like CNC)
-   ProductionQueue:		# States what kind of productionbar will be added
-      Type: Infantry		# In this example we got "infantry"
-      BuildSpeed: .4		# Buildspeed factor
-      LowPowerSlowdown: 3	# When you got low power, how much the building will slow down	
-   Production:			# Structure is able to produce
-      Produces: Infantry	# States what the structure is able to produce
-   PrimaryBuilding: 		# Can this building be selected to be a primary building?
-
-```
