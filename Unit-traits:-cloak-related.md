@@ -2,7 +2,7 @@ This is all about being cloaked, detect cloak etc.
 
 ```
 	DetectCloaked:				# If present, unit/structure is able to detect cloak
-		Range: 6				# Defines the range of detect cloaked units/structures
+		Range: 6			# Defines the range of detect cloaked units/structures
 ```
 
 ```
