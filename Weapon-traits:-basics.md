@@ -59,3 +59,5 @@ Everything about weapons, warheads, explosions etc.
 		InfDeath: 3			# How does infantry die? By fire? chem?
 		ImpactSound: xplobig4
 ```
+
+[Back](https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation)
