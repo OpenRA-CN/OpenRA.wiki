@@ -36,6 +36,8 @@ LimitedAmmo:
 
 [Edit Objects to generate funds in a set periodic time](https://github.com/OpenRA/OpenRA/wiki/Edit Objects to generate funds in a set periodic time)
 
+[Give each building the possibility to have it's own productionqueue. (Like in CNC)](https://github.com/OpenRA/OpenRA/wiki/Give each building the possibility to have it's own productionqueue. (Like in CNC))
+
 **Sorted traits**:
 
 [Unit traits: Money-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Money-related)
