@@ -7,6 +7,11 @@ Related: 'SupplyTruck' trait, to specify supply units.
 ```
 
 ```
+CustomSellValue:
+  Value: 0	# Defines what you get when you sell by a specified number. (Mostly used by walls)
+```
+
+```
 GivesBounty:		# If present, unit will give bounty on death
   Percentage: 10	# Percent of value given as bounty
   LevelMod: 125		# If unit is level k, then gives k*1.25 times the amount of bounty. 
@@ -31,8 +36,4 @@ Related: Buildings which can receive supplies need the 'AcceptSupplies' trait.
 ```
 Valued: 
   Cost: 0	# Cost of producing unit in game
-```
-```
-CustomSellValue:
-  Value: 0	# Defines what you get when you sell by a specified number. (Mostly used by walls)
 ```
