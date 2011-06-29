@@ -37,3 +37,5 @@ Related: Buildings which can receive supplies need the 'AcceptSupplies' trait.
 Valued: 
   Cost: 0	# Cost of producing unit in game
 ```
+
+[Back](https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation)
