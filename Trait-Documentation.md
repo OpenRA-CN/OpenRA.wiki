@@ -40,6 +40,8 @@ LimitedAmmo:
 
 [Structure traits: Production-related](https://github.com/OpenRA/OpenRA/wiki/Structure-Traits:-Production-related)
 
+[Unit traits: Cloak-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Cloak-related)
+
 **Unsorted traits below**: 
 
 ```
