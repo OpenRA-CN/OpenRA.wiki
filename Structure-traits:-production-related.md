@@ -4,7 +4,24 @@ To make a building produce units like RA add trait number 1,3,4, and 5
 
 To make a bulding produce units like CNC add trait number 1,3,4, and 5
 
-To make RA-producing like CNC-Producing (will follow soon)
+Give each building the possibility to have it's own productionqueue. (Like in CNC)
+
+1. Open up /ra/rules/system
+2. Right at the beginning there are productionqueue's for everything you need. (Infantry, Vehicle, etc...)
+3. Delete them
+4. Add this to all structure in /ra/rules/structures
+
+```
+Code:
+   ProductionQueue:
+      Type: Vehicle		# Edit this to fit with the original productiontype of the building (list is below)
+      BuildSpeed: .4
+      LowPowerSlowdown: 3
+```
+
+You can change the type to whatever you want.
+There is: Infantry, Aircraft, Vehicle, Building, Defense
+
 
 ```
 RallyPoint:			# Defines the rallypoint of a structure which is producing units
