@@ -4,7 +4,7 @@ This information can all be extracted from the source code, but that's not very 
 
 Attach the CashTrickler trait to the actor which should give money. It will give a fixed amount every N ticks to the player which owns it.
 
-**Requires**: Nothing, although you possibly want Capturable to make it useful.  
+**Requires**: Nothing, although you possibly want add the trait "Capturable" to make it useful.  
 **Conflicts with**: Nothing
 ```
 CashTrickler:
