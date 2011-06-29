@@ -16,6 +16,7 @@ There is: Infantry, Aircraft, Vehicle, Building, Defense
 
 If you just want to make a building/unit in RA produce units and not have its own productionqueue leave this trait away.
 
+**Traits-description**
 
 ```
 RallyPoint:			# Defines the rallypoint of a structure which is producing units
