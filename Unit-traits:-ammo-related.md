@@ -1,0 +1,1 @@
+The traits listed here all have to do with ammo, reloading and where to reload.
