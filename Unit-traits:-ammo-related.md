@@ -10,3 +10,5 @@ Reloads:		# If present, unit will reload its limited ammo itself
 	Count: 10	# How much ammo is reloaded after a certain period
 	Period: 200	# How long the period takes
 ```
+
+[Back](https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation)
