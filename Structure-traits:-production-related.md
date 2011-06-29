@@ -6,10 +6,12 @@ Give each building the possibility to have it's own productionqueue. (Like in CN
 2. Right at the beginning there are productionqueue's for everything you need. (Infantry, Vehicle, etc...)
 3. Delete them
 4. Add this to all structure in /ra/rules/structures which should produce.
+
 Rallypoint-trait, Production-trait, ProductionQueue-trait, ProductionBar-trait (some might be already there)
-5. Make sure it also got the other traits like:
+
 
 At ProductionBar-trait change type to whatever you like.
+
 There is: Infantry, Aircraft, Vehicle, Building, Defense
 
 If you just want to make a building/unit in RA produce units and not have its own productionqueue leave this trait away.
