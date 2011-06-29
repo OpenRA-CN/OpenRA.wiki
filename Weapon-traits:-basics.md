@@ -10,14 +10,8 @@ Everything about weapons, warheads, explosions etc.
 			Wood: 60%
 			Light: 60%
 			Heavy: 25%
-```
-```
 		Explosion: 6
-```
-```
 		InfDeath: 4
-```
-```
 		ImpactSound: nukexplo
 ```
 ```
