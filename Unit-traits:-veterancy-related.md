@@ -12,3 +12,5 @@ GainsExperience:
   ArmorModifier: 110%,120%,130%,150%
   SpeedModifier: 110%,115%,120%,150%
 ```
+
+[Back](https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation)
