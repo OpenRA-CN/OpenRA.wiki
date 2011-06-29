@@ -50,7 +50,7 @@ Everything about weapons, warheads, explosions etc.
 	Warhead:
 		Damage: 500
 		Spread: 10
-		Versus: 				# Defines the power against certain armortypes.
+		Versus: 			# Defines the power against certain armortypes.
 			None: 90%
 			Wood: 75%
 			Light: 60%
