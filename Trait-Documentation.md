@@ -34,7 +34,7 @@ LimitedAmmo:
 
 **Quick Tweak Guides**:
 
-[Unit traits: Edit Objects to generate funds in a set periodic time](https://github.com/OpenRA/OpenRA/wiki/Edit Objects to generate funds in a set periodic time)
+[Edit Objects to generate funds in a set periodic time](https://github.com/OpenRA/OpenRA/wiki/Edit Objects to generate funds in a set periodic time)
 
 **Sorted traits**:
 
