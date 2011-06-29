@@ -43,7 +43,7 @@ LimitedAmmo:
 **Unsorted traits below**: 
 
 ```
-Tooltip:			# (in Valued.cs)
+Tooltip:		# (in Valued.cs)
   Name: ""		# Name of unit
   Description: ""	# Description seen on tooltip
   Icon: null		# ???
