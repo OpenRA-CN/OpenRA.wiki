@@ -25,3 +25,5 @@ RallyPoint:			# Defines the rallypoint of a structure which is producing units
 ```
    PrimaryBuilding: 		# Can this building be selected to be a primary building?
 ```
+
+[Back](https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation)
