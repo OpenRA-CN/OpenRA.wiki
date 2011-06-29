@@ -1,22 +1,4 @@
-This branch is about strucutres, which are able to produce units in any way.
-
-Give each building the possibility to have it's own productionqueue. (Like in CNC)
-
-1. Open up /ra/rules/system
-2. Right at the beginning there are productionqueue's for everything you need. (Infantry, Vehicle, etc...)
-3. Delete them
-4. Add this to all structure in /ra/rules/structures which should produce.
-
-Rallypoint-trait, Production-trait, ProductionQueue-trait, ProductionBar-trait (some might be already there)
-
-
-At ProductionBar-trait change type to whatever you like.
-
-There is: Infantry, Aircraft, Vehicle, Building, Defense
-
-If you just want to make a building/unit in RA produce units and not have its own productionqueue leave this trait away.
-
-**Traits-description**
+This branch is about structures, which are able to produce units in any way.
 
 ```
 RallyPoint:			# Defines the rallypoint of a structure which is producing units
