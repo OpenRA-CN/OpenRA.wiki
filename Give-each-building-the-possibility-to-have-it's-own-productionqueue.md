@@ -19,3 +19,5 @@ To make RA-Production work like in CNC edit like this:
 5. At ProductionBar-trait change type to whatever you like.
 
 There is: Infantry, Aircraft, Vehicle, Building, Defense
+
+[Back](https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation)
