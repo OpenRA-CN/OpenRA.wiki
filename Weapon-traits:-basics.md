@@ -1,26 +1,10 @@
 Everything about weapons, warheads, explosions etc.
 
 ```
-	Warhead:
-		Damage: 500
-		Spread: 10
-		Versus: 
-			None: 90%
-			Wood: 75%
-			Light: 60%
-			Heavy: 25%
-		Explosion: 8
-		InfDeath: 3
-		ImpactSound: xplobig4
+	Burst: 2
 ```
 ```
-	Report: RAMGUN2
-```
-```
-	ROF: 40
-```
-```
-	Range: 7
+	BurstDelay: 0
 ```
 ```
 	Projectile: Bullet
@@ -49,11 +33,27 @@ Everything about weapons, warheads, explosions etc.
 		UsePlayerColor: true
 ```
 ```
-	Burst: 2
+	Report: RAMGUN2
 ```
 ```
-	BurstDelay: 0
+	ROF: 40
+```
+```
+	Range: 7
 ```
 ```
 	ValidTargets: Ground, Air
+```
+```
+	Warhead:
+		Damage: 500
+		Spread: 10
+		Versus: 
+			None: 90%
+			Wood: 75%
+			Light: 60%
+			Heavy: 25%
+		Explosion: 8
+		InfDeath: 3
+		ImpactSound: xplobig4
 ```
