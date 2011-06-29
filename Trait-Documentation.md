@@ -44,6 +44,6 @@ LimitedAmmo:
 
 ```
 Tooltip:		# (in Valued.cs)
-  Name   Ticks: 5		# How many gameticks between healing
+  Name   Ticks: 5	# How many gameticks between healing
     HealIfBelow: 0.5 	# heal unit if below N % of health
 ```
