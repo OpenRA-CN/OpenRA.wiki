@@ -1,10 +1,10 @@
 This branch is about strucutres, which are able to produce units in any way.
 
 To make a building produce units like RA add trait number 1,3,4, and 5
+
 To make a bulding produce units like CNC add trait number 1,3,4, and 5
 
-To make RA-producing like CNC-Producing 	
-(will follow soon)
+To make RA-producing like CNC-Producing (will follow soon)
 
 ```
 RallyPoint:			# Defines the rallypoint of a structure which is producing units
