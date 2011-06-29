@@ -38,13 +38,9 @@ LimitedAmmo:
 
 [Unit traits: Ammo-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Ammo-related)
 
-**Unsorted traits below**: 
+[Structure traits: Production-related](https://github.com/OpenRA/OpenRA/wiki/Structure-Traits:-Production-related)
 
-```
-Reloads:		# If present, unit will reload its limited ammo itself
-	Count: 10	# How much ammo is reloaded after a certain period
-	Period: 200	# How long the period takes
-```
+**Unsorted traits below**: 
 
 ```
 Tooltip:		# (in Valued.cs)
