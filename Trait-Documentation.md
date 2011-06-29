@@ -39,11 +39,6 @@ LimitedAmmo:
 [Unit traits: Ammo-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Ammo-related)
 
 **Unsorted traits below**: 
-```
-LimitedAmmo: 	# If present, unit will have limited ammunition specified below
-  Ammo: 0	# amount of ammo
-  PipCount: 0	# number of little squares to display amount of ammo; if 0, defaulted as number of ammo
-```
 
 ```
 Reloads:		# If present, unit will reload its limited ammo itself
@@ -53,15 +48,7 @@ Reloads:		# If present, unit will reload its limited ammo itself
 
 ```
 Tooltip:		# (in Valued.cs)
-  Name: ""		# Name of unit
-  Description: ""	# Description seen on tooltip
-  Icon: null		#???
-```
-
-```
-SelfHealing:		# If present, unit will heal itself
-    Step: 5		# Heal amount
-    Ticks: 5		# How many gameticks between healing
+  Name   Ticks: 5		# How many gameticks between healing
     HealIfBelow: 0.5 	# heal unit if below N % of health
 ```
 
