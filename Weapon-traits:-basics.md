@@ -1,5 +1,7 @@
 Everything about weapons, warheads, explosions etc.
 
+(Description follows)
+
 ```
 	Burst: 2
 ```
