@@ -12,3 +12,5 @@ This is all about being cloaked, detect cloak etc.
 		CloakSound: appear1.aud		# The sound of cloaking
 		UncloakSound: appear1.aud	# The sound of uncloaking
 ```
+
+[Back](https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation)
