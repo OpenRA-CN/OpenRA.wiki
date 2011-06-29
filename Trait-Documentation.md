@@ -50,3 +50,15 @@ Tooltip:		# (in Valued.cs)
   Description: ""	# Description seen on tooltip
   Icon: null		# ???
 ```
+
+**Requires**: Set animation-sequences for specified unit in sequences.yaml
+
+```
+	Transforms:						# If present, the unit is able to transform
+		IntoActor: fact					# Defines in what to transform
+		Offset:-1,-1					# 
+		Facing: 108					# Facing before transforming animation
+		TransformSounds: constru2.aud, hvydoor1.aud	# Transform sounds
+		NoTransformSounds: deploy1.aud			# Sound if not able to transform
+```
+
