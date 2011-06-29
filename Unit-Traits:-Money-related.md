@@ -32,3 +32,7 @@ Related: Buildings which can receive supplies need the 'AcceptSupplies' trait.
 Valued: 
   Cost: 0	# Cost of producing unit in game
 ```
+```
+CustomSellValue:
+  Value: 0	# Defines what you get when you sell by a specified number. (Mostly used by walls)
+```
