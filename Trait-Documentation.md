@@ -42,6 +42,8 @@ LimitedAmmo:
 
 [Unit traits: Cloak-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Cloak-related)
 
+[Weapon traits: Basics](https://github.com/OpenRA/OpenRA/wiki/Weapon-Traits:-Basics)
+
 **Unsorted traits below**: 
 
 ```
