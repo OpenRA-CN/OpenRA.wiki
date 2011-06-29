@@ -20,19 +20,19 @@ Everything about weapons, warheads, explosions etc.
 	Projectile: Missile
 		Arm: 5
 		High: yes
-		Shadow: no
-		Proximity: yes
-		Inaccuracy: 3
-		Image: DRAGON
-		ROT: 6
-		Trail: smokey
+		Shadow: no			# Projectile got shadow?
+		Proximity: yes			# Projectile follows its target?
+		Inaccuracy: 3			
+		Image: DRAGON´			# Image of projectile
+		ROT: 6				# Rate of Turning, how fast the projectile can turn (?)
+		Trail: smokey			# Difenes the trail of the projectile
 		Speed: 35
-		RangeLimit: 40
+		RangeLimit: 40			# The projectile not further than 40 and then explodes
 ```
 ```
 	Projectile: LaserZap
 		BeamRadius: 1
-		UsePlayerColor: true
+		UsePlayerColor: true		# The Beam uses the playercolor
 ```
 ```
 	Report: RAMGUN2				# Sound (?)
@@ -50,12 +50,12 @@ Everything about weapons, warheads, explosions etc.
 	Warhead:
 		Damage: 500
 		Spread: 10
-		Versus: 
+		Versus: 				# Defines the power against certain armortypes.
 			None: 90%
 			Wood: 75%
 			Light: 60%
 			Heavy: 25%
 		Explosion: 8
-		InfDeath: 3
+		InfDeath: 3			# How does infantry die? By fire? chem?
 		ImpactSound: xplobig4
 ```
