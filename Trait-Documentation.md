@@ -23,6 +23,8 @@ LimitedAmmo:
 
 [Give each building the possibility to have it's own productionqueue](https://github.com/OpenRA/OpenRA/wiki/Give each building the possibility to have it's own productionqueue)
 
+[Enable a unit to automatically heal allies](https://github.com/OpenRA/OpenRA/wiki/Enable a unit to automatically heal allies)
+
 **Sorted traits**:
 
 [Inherits: Basics](https://github.com/OpenRA/OpenRA/wiki/Inherits:-Basics)
