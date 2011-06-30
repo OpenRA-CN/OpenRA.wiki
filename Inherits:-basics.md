@@ -16,6 +16,8 @@ An Inherit starts with
 ^Name:
 ```
 
+[Back](https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation)
+
 Afterwards any kind of trait can be added.
 
 ```
