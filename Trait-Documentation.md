@@ -25,6 +25,8 @@ LimitedAmmo:
 
 **Sorted traits**:
 
+[Inherits: Basics](https://github.com/OpenRA/OpenRA/wiki/Inherits:-Basics)
+
 [Unit traits: Money-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Money-related)
 
 [Unit traits: Ammo-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Ammo-related)
