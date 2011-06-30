@@ -1,14 +1,8 @@
 
 
-
 **Requires**: A "Heal-Weapon" (can be found in mods/ra/weapons.yaml name is "heal")  
 
-**Conflicts with**:
- 
-Units who already got a weapon 
-
-(even making the heal a secondary weapon results in the unit attack and heal allies at the same time)  
-Units who already got a weapontrait
+**Conflicts with**:  Units who already got a weapon  (even making the heal a secondary weapon results in the unit attack and heal allies at the same time)  Units who already got a weapontrait
 
 
 If you want a unit/structure become a healer edit like this
