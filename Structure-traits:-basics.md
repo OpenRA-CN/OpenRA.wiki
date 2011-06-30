@@ -13,12 +13,12 @@ Here you can find the basics of any Structure-Related-Traits.
 
 	BaseBuilding:					#
 
-	Capturable:				#
+	Capturable:					#
 
-	EmitInfantryOnSell:			#
-		ActorTypes: ""			#
+	EmitInfantryOnSell:				#
+		ActorTypes: ""				#
 
-	GivesBuildableArea:			#
+	GivesBuildableArea:				#
 
 	LineBuild:				#
 		Range: 8				#
