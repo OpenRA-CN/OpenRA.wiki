@@ -1,11 +1,12 @@
 
 
 
-
 **Requires**: A "Heal-Weapon" (can be found in mods/ra/weapons.yaml name is "heal")  
 
-**Conflicts with**: 
+**Conflicts with**:
+ 
 Units who already got a weapon 
+
 (even making the heal a secondary weapon results in the unit attack and heal allies at the same time)  
 Units who already got a weapontrait
 
