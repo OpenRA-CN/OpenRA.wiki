@@ -23,8 +23,8 @@ Here you can find the basics of any Structure-Related-Traits.
 	LineBuild:				#
 		Range: 8				#
 
-	Sellable:				#
+	Sellable:					#
 
-	SoundOnDamageTransition:			#
-		DamagedSound: "".aud		#
-		DestroyedSound: "".aud		#
+	SoundOnDamageTransition:				#
+		DamagedSound: "".aud			#
+		DestroyedSound: "".aud			#
