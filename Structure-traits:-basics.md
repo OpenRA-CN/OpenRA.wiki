@@ -13,7 +13,7 @@ Here you can find the basics of any Structure-Related-Traits.
 
 	BaseBuilding:					#
 
-	Capturable:					#
+	Capturable:						#
 
 	EmitInfantryOnSell:				#
 		ActorTypes: ""				#
