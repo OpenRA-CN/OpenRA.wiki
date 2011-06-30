@@ -8,7 +8,9 @@ Units who already got a weapon
 
 (even making the heal a secondary weapon results in the unit attack and heal allies at   the same time)
    
-Units who already got a weapontrait  
+Units who already got a weapontrait
+
+(due to engine-limitaitions differentiating between for example an "attackfrontal" and an "attackmedic" is not possible yet)  
 
 
 **If you want a unit/structure become a healer edit like this:**
