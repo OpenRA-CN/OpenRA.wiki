@@ -8,7 +8,7 @@ Here you can find the basics of any Structure-Related-Traits.
 ```
 ```
 	Building:
-		Power: 0				#
+		Power: 0			#
 		Footprint: xxx xxx xxx		#
 		Dimensions: 3,3			#
 		Adjacent: 2			#
@@ -29,13 +29,13 @@ Here you can find the basics of any Structure-Related-Traits.
 ```
 ```
 	LineBuild:				#
-		Range: 8				#
+		Range: 8			#
 ```
 ```
 	Sellable:				#
 ```
 ```
-	SoundOnDamageTransition:			#
+	SoundOnDamageTransition:		#
 		DamagedSound: "".aud		#
 		DestroyedSound: "".aud		#
 ```
