@@ -25,6 +25,6 @@ Here you can find the basics of any Structure-Related-Traits.
 
 	Sellable:						#
 
-	SoundOnDamageTransition:			#
+	SoundOnDamageTransition:		#
 		DamagedSound: "".aud		#
 		DestroyedSound: "".aud		#
