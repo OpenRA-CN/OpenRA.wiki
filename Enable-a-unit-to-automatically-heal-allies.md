@@ -1,4 +1,6 @@
-**Requires**: A "Heal-Weapon" (can be found in mods/ra/weapons.yaml name is "heal")  
+**Requires**: 
+
+A "Heal-Weapon" (can be found in mods/ra/weapons.yaml name is "heal")  
 
 **Conflicts with**:
 
@@ -9,7 +11,7 @@ Units who already got a weapon
 Units who already got a weapontrait  
 
 
-If you want a unit/structure become a healer edit like this
+**If you want a unit/structure become a healer edit like this:**
 
 1. Open up mods/ra(or /cnc)/weapons.yaml
 2. Make a heal weapon (if Ra it already exists)
