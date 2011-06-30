@@ -4,38 +4,38 @@ Here you can find the basics of any Structure-Related-Traits.
 	AllowsBuildingRepair:			#
 ```
 ```
-	AutoTargetIgnore:				#
+	AutoTargetIgnore:			#
 ```
 ```
 	Building:
-		Power: 0					#
+		Power: 0				#
 		Footprint: xxx xxx xxx		#
-		Dimensions: 3,3				#
-		Adjacent: 2					#
-		BuildSounds: "".aud			#
+		Dimensions: 3,3			#
+		Adjacent: 2			#
+		BuildSounds: "".aud		#
 ```
 ```
-	BaseBuilding:					#
+	BaseBuilding:				#
 ```
 ```
-	Capturable:						#
+	Capturable:				#
 ```
 ```
-	EmitInfantryOnSell:				#
-		ActorTypes: ""				#
+	EmitInfantryOnSell:			#
+		ActorTypes: ""			#
 ```
 ```
-	GivesBuildableArea:				#
+	GivesBuildableArea:			#
 ```
 ```
-	LineBuild:						#
-		Range: 8					#
+	LineBuild:				#
+		Range: 8				#
 ```
 ```
-	Sellable:						#
+	Sellable:				#
 ```
 ```
-	SoundOnDamageTransition:		#
+	SoundOnDamageTransition:			#
 		DamagedSound: "".aud		#
 		DestroyedSound: "".aud		#
 ```
