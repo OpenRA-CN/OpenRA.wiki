@@ -8,7 +8,7 @@ Here you can find the basics of any Structure-Related-Traits.
 		Power: 0					#
 		Footprint: xxx xxx xxx		#
 		Dimensions: 3,3				#
-		Adjacent: 2				#
+		Adjacent: 2					#
 		BuildSounds: "".aud			#
 
 	BaseBuilding:					#
