@@ -61,3 +61,6 @@ Tooltip:		# (in Valued.cs)
 		NoTransformSounds: deploy1.aud			# Sound if not able to transform
 ```
 
+[Home](https://github.com/OpenRA/OpenRA/wiki)
+
+
