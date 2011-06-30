@@ -16,8 +16,6 @@ An Inherit starts with
 ^Name:
 ```
 
-[Back](https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation)
-
 Afterwards any kind of trait can be added.
 
 ```
@@ -35,5 +33,7 @@ If you add a inherit but don't want certain traits he comes with you can just ty
 ```
 
 This building won't emit infantry on sell anymore.
+
+[Back](https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation)
 
 
