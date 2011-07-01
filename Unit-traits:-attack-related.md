@@ -52,12 +52,12 @@ Requieres: The Turreted-Trait
 ```
 
 ```
-	AttackTurreted:					# This is for units/structures which got or simulate a turret. 
-		PrimaryWeapon: ""			# Primary weapon
-		SecondaryWeapon: ""			# Secondary weapon
-		PrimaryLocalOffset: ""			# Offset coordinates
-		SecondaryLocalOffset: ""		# Offset coordinates
-		Recoil: ""				# Makes the turret move back when fired.
+	AttackTurreted:				# This is for units/structures which got or simulate a turret. 
+		PrimaryWeapon: ""		# Primary weapon
+		SecondaryWeapon: ""		# Secondary weapon
+		PrimaryLocalOffset: ""		# Offset coordinates
+		SecondaryLocalOffset: ""	# Offset coordinates
+		Recoil: ""			# Makes the turret move back when fired.
 ```
 
 [Back](https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation)
