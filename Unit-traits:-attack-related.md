@@ -1,28 +1,63 @@
 This site is all about different kind of attack-traits.
 
+**Basic-Information**
+
 ```
-	AttackLeap:				#
-		PrimaryWeapon: DogJaw		#
-		CanAttackGround: no		#
+	Attack"":				# States the kind of attack (Look below for examples)
+		PrimaryWeapon: ""		# Primary weapon
+		ReloadTime: 120			# Reloadtime of Burst or Weapon
+		CanAttackGround: no		# You can't attack bare ground
 ```
+
+**In the following code-fields are different AttackTraits documentated.**
+
+###AttackLeap###
+
 ```
-	AttackFrontal:				#
-		PrimaryWeapon: M1Carbine	#
+	AttackLeap:				# This is the leapattack 
+		PrimaryWeapon: DogJaw		# Primary weapon
+		CanAttackGround: no		# You can't attack bare ground
 ```
+
+###AttackFrontal###
+
 ```
-	AttackMedic:				#
-		PrimaryWeapon: Heal		#
+	AttackFrontal:				# Unit got to face the target
+		PrimaryWeapon: M1Carbine	# Primary weapon
 ```
+
+###AttackMedic###
+
 ```
-	AttackTesla:				#
-		PrimaryWeapon: TeslaZap		#
-		ReloadTime: 120			#
-		PrimaryOffset: 0,0,0,-10	#
+	AttackMedic:				# Unit attacks friendly targets if they are damaged
+		PrimaryWeapon: Heal		# Primary weapon
 ```
+
+###AttackTesla###
+
 ```
-	AttackTurreted:				#
-		PrimaryWeapon: ZSU-23		#
-		SecondaryWeapon: ZSU-23		#
+	AttackTesla:				# This attack was
+		PrimaryWeapon: TeslaZap		# Primary weapon
+		ReloadTime: 120			# This was made to simulate a break between bursts
+		PrimaryOffset: 0,0,0,-10		# Offset coordinates
+```
+
+###AttackTurreted###
+
+Requieres: The Turreted-Trait
+
+```
+	Turreted:
+		ROT: ""
+```
+
+```
+	AttackTurreted:					# This is for units/structures which got or simulate a turret. 
+		PrimaryWeapon: ""			# Primary weapon
+		SecondaryWeapon: ""			# Secondary weapon
+		PrimaryLocalOffset: ""			# Offset coordinates
+		SecondaryLocalOffset: ""			# Offset coordinates
+		Recoil: ""				# Makes the turret move back when fired.
 ```
 
 [Back](https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation)
