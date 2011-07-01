@@ -38,8 +38,8 @@ This site is all about different kind of attack-traits.
 ```
 	AttackTesla:				# This attack was
 		PrimaryWeapon: TeslaZap		# Primary weapon
-		ReloadTime: 120		# This was made to simulate a break between bursts
-		PrimaryOffset: 0,0,0,-10		# Offset coordinates
+		ReloadTime: 120			# This was made to simulate a break between bursts
+		PrimaryOffset: 0,0,0,-10	# Offset coordinates
 ```
 
 ###AttackTurreted###
