@@ -38,7 +38,7 @@ This site is all about different kind of attack-traits.
 ```
 	AttackTesla:				# This attack was
 		PrimaryWeapon: TeslaZap		# Primary weapon
-		ReloadTime: 120			# This was made to simulate a break between bursts
+		ReloadTime: 120		# This was made to simulate a break between bursts
 		PrimaryOffset: 0,0,0,-10		# Offset coordinates
 ```
 
@@ -56,7 +56,7 @@ Requieres: The Turreted-Trait
 		PrimaryWeapon: ""			# Primary weapon
 		SecondaryWeapon: ""			# Secondary weapon
 		PrimaryLocalOffset: ""			# Offset coordinates
-		SecondaryLocalOffset: ""			# Offset coordinates
+		SecondaryLocalOffset: ""		# Offset coordinates
 		Recoil: ""				# Makes the turret move back when fired.
 ```
 
