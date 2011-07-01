@@ -1,6 +1,6 @@
 This site is all about different kind of attack-traits.
 
-**Basic-Information**
+##Basic-Information##
 
 ```
 	Attack"":				# States the kind of attack (Look below for examples)
@@ -9,7 +9,7 @@ This site is all about different kind of attack-traits.
 		CanAttackGround: no		# You can't attack bare ground
 ```
 
-**In the following code-fields are different AttackTraits documentated.**
+##In the following code-fields are different AttackTraits documentated.##
 
 ###AttackLeap###
 
