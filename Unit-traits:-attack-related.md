@@ -14,7 +14,7 @@ This site is all about different kind of attack-traits.
 ###AttackLeap###
 
 ```
-	AttackLeap:				# This is the leapattack 
+	AttackLeap:				# This is the leapattack (Dog uses this)
 		PrimaryWeapon: DogJaw		# Primary weapon
 		CanAttackGround: no		# You can't attack bare ground
 ```
