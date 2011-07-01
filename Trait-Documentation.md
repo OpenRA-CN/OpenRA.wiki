@@ -41,6 +41,8 @@ LimitedAmmo:
 
 [Unit traits: Veterancy-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Veterancy-related)
 
+[Unit traits: Attack-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Attack-related)
+
 [Weapon traits: Basics](https://github.com/OpenRA/OpenRA/wiki/Weapon-Traits:-Basics)
 
 **Unsorted traits below**: 
