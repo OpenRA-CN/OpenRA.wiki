@@ -213,6 +213,8 @@ Air unit lost*
 
 Submersible lost*
 
-Our base is under attack
+Our base is under attack!
 
-Harvester under attack*
+Ally's base is under attack!*
+
+Harvester is under attack!*
