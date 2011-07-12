@@ -15,9 +15,9 @@ public class MyScriptInfo : ... whatever
     
     [FieldLoader.LoadUsing( "LoadObjs" )] public Obj[] Objs;
     
-    static object LoadObjs( MiniYaml y )
+    static object LoadObjs( MiniYaml yaml )
     {
-        return y.Nodes.Where( y => y.Key.Split('@')[0] == "Obj" )
+        return yaml.Nodes.Where( y => y.Key.Split('@')[0] == "Obj" )
             .Select( y => FieldLoader.Load<Obj>( y.Value )
             .ToArray();
     }
