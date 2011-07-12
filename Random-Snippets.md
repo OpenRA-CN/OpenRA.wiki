@@ -18,7 +18,7 @@ public class MyScriptInfo : ... whatever
     static object LoadObjs( MiniYaml yaml )
     {
         return yaml.Nodes.Where( y => y.Key.Split('@')[0] == "Obj" )
-            .Select( y => FieldLoader.Load<Obj>( y.Value )
+            .Select( y => FieldLoader.Load<Obj>( y.Value ) )
             .ToArray();
     }
 }
