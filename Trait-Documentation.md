@@ -37,6 +37,8 @@ LimitedAmmo:
 
 [Structure traits: Basics](https://github.com/OpenRA/OpenRA/wiki/Structure-Traits:-Basics)
 
+[Unit traits: Move-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Move-related)
+
 [Unit traits: Basics](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Basics)
 
 [Unit traits: Cloak-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Cloak-related)
