@@ -29,7 +29,7 @@ LimitedAmmo:
 
 [Inherits: Basics](https://github.com/OpenRA/OpenRA/wiki/Inherits:-Basics)
 
-[Object traits: Render-Related](https://github.com/OpenRA/OpenRA/wiki/Object-Traits:-Render-Related)
+[Object traits: Render-related](https://github.com/OpenRA/OpenRA/wiki/Object-Traits:-Render-related)
 
 [Structure traits: Production-related](https://github.com/OpenRA/OpenRA/wiki/Structure-Traits:-Production-related)
 
