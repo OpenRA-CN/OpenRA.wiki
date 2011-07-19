@@ -10,7 +10,7 @@ Turning, Moving, Crushing. All you need to know should be covered here.
 			Rough: 40		#
 			Road: 100		#
 			Tiberium: 40		#
-			BlueTiberium: 40		#
+			BlueTiberium: 40	#
 			Beach: 40		#
 ```
 
