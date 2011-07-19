@@ -31,17 +31,17 @@ LimitedAmmo:
 
 [Object traits: Render-related](https://github.com/OpenRA/OpenRA/wiki/Object-Traits:-Render-related)
 
+[Structure traits: Basics](https://github.com/OpenRA/OpenRA/wiki/Structure-Traits:-Basics)
+
 [Structure traits: Production-related](https://github.com/OpenRA/OpenRA/wiki/Structure-Traits:-Production-related)
 
-[Structure traits: Basics](https://github.com/OpenRA/OpenRA/wiki/Structure-Traits:-Basics)
+[Unit traits: Basics](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Basics)
 
 [Unit traits: Money-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Money-related)
 
 [Unit traits: Ammo-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Ammo-related)
 
 [Unit traits: Move-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Move-related)
-
-[Unit traits: Basics](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Basics)
 
 [Unit traits: Cloak-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Cloak-related)
 
