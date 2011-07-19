@@ -11,7 +11,8 @@ Turning, Moving, Crushing. All you need to know should be covered here.
 			Road: 100		
 			Tiberium: 40		
 			BlueTiberium: 40	
-			Beach: 40		
+			Beach: 40
+			Water: 100		# If existing, the unit is able to move on water
 ```
 
 [Back](https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation)
