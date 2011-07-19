@@ -9,6 +9,14 @@ This site is all about different kind of attack-traits.
 		CanAttackGround: no		# You can't attack bare ground
 ```
 
+##Coordinates and Offsets:##
+
+PrimaryOffset specifies the firing offsets relative to the center of the unit.
+PrimaryLocalOffset specifies individual firing offsets relative to the PrimaryOffset.
+On turreted units, it specifies where the turret is positioned relative to the center of the unit.
+On non-turreted units, it's the origin for weapon firing.
+The first two numbers are relative to the front/side of the unit, the second two are absolute screen-space offsets for x/y.
+
 ##In the following code-fields are different AttackTraits documentated.##
 
 ###AttackLeap###
