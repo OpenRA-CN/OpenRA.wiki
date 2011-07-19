@@ -4,7 +4,7 @@ This section describes the different render*-traits.
 	RenderUnitTurreted:		# Render the unit with its turret
 ```
 ```
-	RenderUnitTurretedAim:		# Render the unit with aim-animation (MLRS, V2 both use this to higher their weapon)
+	RenderUnitTurretedAim:		# Render with aim-animation (MLRS, V2 use this to higher their weapon)
 ```
 ```
 	RenderUnit:			# Render unit without turret
