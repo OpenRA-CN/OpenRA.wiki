@@ -29,13 +29,15 @@ LimitedAmmo:
 
 [Inherits: Basics](https://github.com/OpenRA/OpenRA/wiki/Inherits:-Basics)
 
-[Unit traits: Money-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Money-related)
-
-[Unit traits: Ammo-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Ammo-related)
+[Object traits: Render-Related](https://github.com/OpenRA/OpenRA/wiki/Object-Traits:-Render-Related)
 
 [Structure traits: Production-related](https://github.com/OpenRA/OpenRA/wiki/Structure-Traits:-Production-related)
 
 [Structure traits: Basics](https://github.com/OpenRA/OpenRA/wiki/Structure-Traits:-Basics)
+
+[Unit traits: Money-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Money-related)
+
+[Unit traits: Ammo-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Ammo-related)
 
 [Unit traits: Move-related](https://github.com/OpenRA/OpenRA/wiki/Unit-Traits:-Move-related)
 
