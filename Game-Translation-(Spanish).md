@@ -2,7 +2,7 @@
 
 The main purpose of this modification is for easier access and playabilty of the game for the native Spanish speakers of the OpenRA community. The translation of the game will be broken down into different sections for easier management and completion. When possible, the page will be modified to keep an approximate percentage of the tranlsation completion. 
 
-###Visual (UI) | (0%)
+###Visual (UI) | (25%)
 Current Objective: None
 
 In this translation, the user interface will be modified to display all of the information in Spanish, although this would be classified as a primary concern for gameplay the translation of basic words and phrases can be completed by a smaller group than the other objectives. 
@@ -11,7 +11,7 @@ Need:
 
 ☑	English to Spanish translator
 
-☐	Coding specialist to guide the translator
+☑	Coding specialist to guide the translator
 
 ###Visual (Images) | (0%)
 Current Objective: None
