@@ -25,7 +25,7 @@ LimitedAmmo:
 
 [Enable a unit to automatically heal allies](https://github.com/OpenRA/OpenRA/wiki/Enable a unit to automatically heal allies)
 
-[Give a free unit when building is placed](https://github.com/OpenRA/OpenRA/wiki/Give a free unit when building is placed)
+[Get a free unit when building is placed](https://github.com/OpenRA/OpenRA/wiki/Give a free unit when building is placed)
 
 **Sorted traits**:
 
