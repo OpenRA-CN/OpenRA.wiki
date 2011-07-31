@@ -12,7 +12,6 @@ The bugtracker can be found here: "http://bugs.open-ra.org":http://bugs.open-ra.
 * [[Strategies]]
 * [[Glossary]]
 * [[Settings]]
-* [[Playtest or Release Checklist]]
 
 h2. Development Topics
 
@@ -25,8 +24,10 @@ h2. Development Topics
 * [[Veterancy]]
 * [[Coding Standard]]
 * [[Random Snippets]]
+* [[Playtest or Release Checklist]]
+* [[Hacky AI]] -- Thoughts on OpenRA's AI and where to go next with it.
 
 h2. User projects
-* [[Hacky AI]] -- A far less rigorous AI, optimized for bang-for-buck and hack value.
+
 * [[Game Translation (Spanish)]] -- Increasing game accessibility.
 * [[Game Sound]] -- Increasing player interaction.
