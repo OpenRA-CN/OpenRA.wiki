@@ -10,7 +10,7 @@ This site will tell you how to add a free unit when a structure is placed.
 	FreeActor:
 		Actor: HARV				# Name of actor
 		InitialActivity: FindResources		# What the unit should do. 
-		SpawnOffset: 1,2				# Offset relative to structure-center
+		SpawnOffset: 1,2			# Offset relative to structure-center
 		Facing: 64				# Which direction the unit should face
 ```
 
