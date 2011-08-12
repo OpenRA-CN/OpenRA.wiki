@@ -2,6 +2,7 @@ Attach the CashTrickler trait to the actor which should give money. It will give
 
 **Requires**: Nothing, although you possibly want add the trait "Capturable" to make it useful.  
 **Conflicts with**: Nothing
+
 ````
 CashTrickler:
   Amount: 10        # amount of money to give each time
