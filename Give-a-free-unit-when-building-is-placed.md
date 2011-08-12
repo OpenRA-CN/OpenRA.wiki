@@ -6,13 +6,13 @@ Requires: Nothing
 
 Conflicts with: Everything that is blocking the unit when placed.
 
-``
+````
     FreeActor:
         Actor: HARV             # Name of actor
         InitialActivity: FindResources      # What the unit should do. 
         SpawnOffset: 1,2            # Offset relative to structure-center
         Facing: 64              # Which direction the unit should face
-``
+````
 
 Warning: If this is no harvester it will break, when you add "FindResources" to "InitialActivity"
 
