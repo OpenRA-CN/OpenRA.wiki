@@ -23,20 +23,16 @@
 * If that's all good:
   - Tag the commit you intend to release.
   - Push the tag to OpenRA/OpenRA, and advance either the `next` or `master` branch as appropriate for the release type.
-  - Login to the build server, switch to `openra` user, and deploy it.
+  - Login to the build server, and deploy it.
 
 ```
-    $ sudo -u openra
-    $ cd
+    $ ssh build@build.open-ra.org
+    
+    $ cd openra-package/
     $ ./checkout-and-build.sh yourtag
 ```
 
-* Update the topic on #openra
-
-Current template is as follows:
-```
-open-source RTS | playtest:20110727 | stable release:20110511 | http://open-ra.org | bugs: http://bugs.open-ra.org
-```
+If it's a playtest, you're done. If it's a release:
 
 * Announce the release in a news post on the website
 
