@@ -3,6 +3,7 @@ We try to support the usual RTS controls:
 * **Left-click** (or drag for band-box): Select units
 * **Right-click** to issue the default order, depending on context.
 * **Shift + right-click**: queue orders to be executed in sequence (most things support this)
+* **Ctrl + right-click**: Force attack
 * **Middle-drag** to scroll accurately.
 
 * **0-9**: Select control group
@@ -22,9 +23,13 @@ We try to support the usual RTS controls:
 * **Left-click** on build palette: Add to queue / resume paused
 * **Right-click** on build palette: Pause production / cancel production
 * **Shift+leftclick** / **Shift+rightclick**: Queue/unqueue 5x
+* **Double-click** on a unit: Select all onscreen units of the same type, and owner.
+
+Implemented, but not in a released version:
+
+* **Z**: Cycle selected units through HoldFire / ReturnFire / AttackAnything stances.
 
 To be implemented:
 
-* Double-click on a unit: Select all onscreen units of the same type
 * Double-tap 0-9: select and center the control group
 * The internal plumbing for all this will change radically when opal is merged -- and this will also give us discoverability of the shortcuts.
