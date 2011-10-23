@@ -110,6 +110,11 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
 			Range: 99999    -> This setting for the building/unit to reveal all map
 
 
+# Other
+-Waypoint is just a way to help the scripters find a spot
+-Coordinates is first horizontal then vertical from upper left corner
+
+
 # Questions
 Feel free to ask us in IRC and the forum
 
