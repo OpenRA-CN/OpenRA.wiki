@@ -134,8 +134,8 @@ Type: Minigame
 
 
 # Other
--Waypoint is just a way to help the scripters find a spot
--Coordinates is first horizontal then vertical from upper left corner
+* Waypoint is just a way to help the scripters find a spot
+* Coordinates is first horizontal then vertical from upper left corner
 
 
 # Questions
