@@ -20,7 +20,7 @@ When you start up the editor you will find 3 major areas. The middle area is whe
 # 3. Advanced
 
 ## File format
-Maps are created in a '.oramap' extension, these files basically work as a '.zip' archive. You can open these files with a archive program such as WinZip, WinRAR, and more. Each map contains a 'map.yaml' and 'map.bin'. The 'map.yaml' which contains basic information about the map. You can open the '.yaml' file with just a normal text editor as it only contains text. You can change the data in this file to your own liking.
+Maps are created in a '.oramap' extension, these files basically work as a '.zip' archive. You can open these files with a archive program such as WinZip, WinRAR, and more. Each map contains a 'map.ya* ````````> > ml' and 'map.bin'. The 'map.yaml' which contains basic information about the map. You can open the '.yaml' file with just a normal text editor as it only contains text. You can change the data in this file to your own liking.
 
 * Standard information
    * Selectable
@@ -87,6 +87,27 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
 
 # Tutorials
 
-* Create your first map (need to be done)
+* Create your first map
+-Open Openraeditor, file new, 
 * Change ownership of units and structures (need to be done)
 * Create a simple script (need to be done)
+
+
+# Examples
+## Setting units and building
+
+# Questions
+Feel free to ask us in IRC and the forum
+
+	WEAP:
+		Building:
+			Power: 0     -> Means it use no power
+		Health:
+			HP: 3000     -> Means its harder to destruct
+		Valued:
+			Cost: 8000  
+	AFLD:
+		Health:
+			HP: 1000
+		RevealsShroud:
+			Range: 99999 -> If one building/unit should reveal more of map. 99999=all map
