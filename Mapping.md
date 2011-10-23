@@ -113,8 +113,8 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
 
 ##setting players
 
-`   
-    Type: Minigame
+`  
+  Type: Minigame
 
      Players:
 	PlayerReference@Neutral:
