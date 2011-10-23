@@ -12,7 +12,7 @@ OpenRA comes with a easy understandable map editor. With this tool you can creat
 
 # 2. Getting started
 
-You will find the editor inside the OpenRA folder. You can start the editor by lunching the executable named 'OpenRA.Editor'. Note that you will need .NET framework installed to run the editor or the game. 
+You will find the editor inside the OpenRA folder. You can start the editor by launching the executable named 'OpenRA.Editor'. Note that you will need .NET framework installed to run the editor or the game. 
 
 ## Navigation
 
@@ -21,7 +21,7 @@ When you start up the editor you will find 3 major areas. The middle area is whe
 # 3. Advanced
 
 ## File format
-Maps are created in a '.oramap' extension, these files basically work as a '.zip' archive. You can open these files with a archive program such as WinZip, WinRAR, and more. Each map contains a 'map.ya* ````````> > ml' and 'map.bin'. The 'map.yaml' which contains basic information about the map. You can open the '.yaml' file with just a normal text editor as it only contains text. You can change the data in this file to your own liking.
+Maps are created in a '.oramap' extension, these files basically work as a '.zip' archive. You can open these files with an archive program such as WinZip, WinRAR, and more. Each map contains a 'map.yaml' and 'map.bin'. The 'map.yaml' which contains basic information about the map. You can open the '.yaml' file with just a normal text editor as it only contains text. You can change the data in this file to your own liking.
 
 * Standard information
    * Selectable
@@ -33,13 +33,13 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
    * PlayerCount
       <br><code>info: number of players. type: integer</code>
    * Tileset 
-      <br><code>info: which tileset the map use. type: enum (TEMPERAT, INTERIOR, SNOW) </code>
+      <br><code>info: which tileset the map uses. type: enum (TEMPERAT, INTERIOR, SNOW) </code>
    * MapSize
       <br><code>info: size of the map. type: integer. format: int, int</code>
    * TopLeft 
-      <br><code>info: where the map start. type: 2d-location</code>
+      <br><code>info: where the map starts. type: 2d-location</code>
    * BottomRight 
-      <br><code>info: where the map end. type: 2d-location</code>
+      <br><code>info: where the map ends. type: 2d-location</code>
    * UserAsShellmap 
       <br><code>info: if you want the map to appear in the main menu background of the game. type: boolean</code>
    * Type
