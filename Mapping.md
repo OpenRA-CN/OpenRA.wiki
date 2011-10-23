@@ -91,6 +91,17 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
 * Create your first map
 -Open Openraeditor, file new, Size 64 -64 , 16, 16 , 48, 48
 ![Start up](http://www.etterskudd.net/openra/start1.png)
+Put starting positions and some or, enter map and properties and fill out
+![Start up2](http://www.etterskudd.net/openra/start2.png)
+Save map
+![Start up3](http://www.etterskudd.net/openra/start3.png)
+The map are a little hard to find, in vista its in C:\Users\*username*\AppData\Local\VirtualStore\Program Files\OpenRA\mods\ra\maps
+The file is zipped as a .oramap file. (Use 7-zip if you need) Then unzip the file of your map there)
+The .yaml file you unzipped can be open in wordpad or simmilar. 
+It is in this map you can change more settings, have a look at it opened in wordpress:
+![yaml file](http://www.etterskudd.net/openra/start4.png)
+
+
 * Change ownership of units and structures (need to be done)
 * Create a simple script (need to be done)
 
