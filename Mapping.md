@@ -93,21 +93,23 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
 * Create a simple script (need to be done)
 
 
+
 # Examples
 ## Setting units and building
-
-# Questions
-Feel free to ask us in IRC and the forum
-
 	WEAP:
 		Building:
-			Power: 0     -> Means it use no power
+			Power: 0  -> means how much power it uses
 		Health:
-			HP: 3000     -> Means its harder to destruct
-		Valued:
-			Cost: 8000  
+			HP: 3000  ->makes it harder to destroy
+		Valued: 
+			Cost: 8000 
 	AFLD:
 		Health:
 			HP: 1000
 		RevealsShroud:
-			Range: 99999 -> If one building/unit should reveal more of map. 99999=all map
+			Range: 99999    -> This setting for the building/unit to reveal all map
+
+
+# Questions
+Feel free to ask us in IRC and the forum
+
