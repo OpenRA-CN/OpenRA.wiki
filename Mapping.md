@@ -122,6 +122,7 @@ Then save and extract the files into a zip with extension= .oramap
 Copy it to the place you found it, and find it in openra when you press create game. Other players without the map cannot join, so you need to send it to them. (The oramap file)
 
 ---------This map is not working, not showing up, and now crashing the openraeditor ftp://etterskudd.net@ftp.etterskudd.net/openra/tutorial%20map.oramap ---
+
 * Change ownership of units and structures (need to be done)
 * Create a simple script (need to be done)
 
