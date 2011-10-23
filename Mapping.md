@@ -111,6 +111,27 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
 			Range: 99999    -> This setting for the building/unit to reveal all map
 
 
+##setting players
+Type: Minigame
+
+Players:
+	PlayerReference@Neutral:   ->The default user if you want buildings to capture
+		Name: Neutral
+		OwnsWorld: True
+		NonCombatant: True
+		Race: allies
+	PlayerReference@Creeps:   ->Not sure what that means
+		Name: Creeps
+		NonCombatant: True
+		Race: allies
+	PlayerReference@Multi0:   ->Do this for all players, like Multi-0-7=8players
+		Name: Multi0
+		Playable: True
+		LockRace: True   -> If only one race is to be selected
+		Race: soviet
+		Enemies: Multi1,Multi2,Multi3,Multi4,Multi5,Multi6,Multi17 
+
+
 # Other
 -Waypoint is just a way to help the scripters find a spot
 -Coordinates is first horizontal then vertical from upper left corner
