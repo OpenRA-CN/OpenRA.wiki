@@ -112,7 +112,7 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
 
 
 ##setting players
-`
+
 Type: Minigame
 
  Players:
@@ -131,7 +131,7 @@ Type: Minigame
  		LockRace: True   -> If only one race is to be selected
 		Race: soviet
  		Enemies: Multi1,Multi2,Multi3,Multi4,Multi5,Multi6,Multi17 
-`
+
 
 
 # Other
