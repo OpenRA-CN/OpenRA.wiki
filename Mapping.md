@@ -90,7 +90,7 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
 
 * Create your first map
 -Open Openraeditor, file new, Size 64 -64 , 16, 16 , 48, 48
-![Start up](https://picasaweb.google.com/lh/photo/qE3ghNbLuHtpFOVQe0JbzJ9OjpEausSk0IF2RIdmBFo?feat=directlink)
+![Start up](http://picasaweb.google.com/lh/photo/qE3ghNbLuHtpFOVQe0JbzJ9OjpEausSk0IF2RIdmBFo?feat=directlink)
 * Change ownership of units and structures (need to be done)
 * Create a simple script (need to be done)
 
