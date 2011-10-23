@@ -100,7 +100,26 @@ The file is zipped as a .oramap file. (Use 7-zip if you need) Then unzip the fil
 The .yaml file you unzipped can be open in wordpad or simmilar. 
 It is in this map you can change more settings, have a look at it opened in wordpress:
 ![yaml file](http://www.etterskudd.net/openra/start4.png)
+as you can see there is noe player-settings. And that needs to be set, along with other options.
+You need to change map to Minigame, and also insert the settings for players
+`	PlayerReference@Multi1:
+		Name: Multi0
+		Playable: True
+		LockRace: True     --->if you only want soviet
+		Race: soviet       --> only soviet here
+		Enemies: Multi1 ---->Seperated by comma
+`
 
+Under rules you deside how much they start with:
+`
+         Player:
+		PlayerResources:
+			InitialCash: 4000`
+![yaml file](http://www.etterskudd.net/openra/start5.png)
+
+Then save and extract the files into a zip with extension= .oramap
+![yaml file](http://www.etterskudd.net/openra/start6.png)
+Copy it to the place you found it, and find it in openra when you press create game. Other players without the map cannot join, so you need to send it to them. (The oramap file)
 
 * Change ownership of units and structures (need to be done)
 * Create a simple script (need to be done)
