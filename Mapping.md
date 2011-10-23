@@ -115,7 +115,8 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
 
 Type: Minigame
 
- Players:
+
+` Players:
  	PlayerReference@Neutral:   ->The default user if you want buildings to capture
  		Name: Neutral
  		OwnsWorld: True
@@ -130,8 +131,7 @@ Type: Minigame
  		Playable: True
  		LockRace: True   -> If only one race is to be selected
 		Race: soviet
- 		Enemies: Multi1,Multi2,Multi3,Multi4,Multi5,Multi6,Multi17 
-
+ 		Enemies: Multi1,Multi2,Multi3,Multi4,Multi5,Multi6,Multi17 `
 
 
 # Other
