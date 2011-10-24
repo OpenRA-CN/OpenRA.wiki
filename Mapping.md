@@ -40,7 +40,7 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
       <br><code>info: where the map starts. type: 2d-location</code>
    * BottomRight 
       <br><code>info: where the map ends. type: 2d-location</code>
-   * UserAsShellmap 
+   * UseAsShellmap 
       <br><code>info: if you want the map to appear in the main menu background of the game. type: boolean</code>
    * Type
       <br><code>info: what type the map is. type: enum (Conquest, ...)</code>
@@ -98,9 +98,9 @@ Save map
 The map are a little hard to find, in vista its in C:\Users\*username*\AppData\Local\VirtualStore\Program Files\OpenRA\mods\ra\maps
 The file is zipped as a .oramap file. (Use 7-zip if you need) Then unzip the file of your map there)
 The .yaml file you unzipped can be open in wordpad or simmilar. 
-It is in this map you can change more settings, have a look at it opened in wordpress:
+It is in this map you can change more settings, have a look at it opened in wordpad:
 ![yaml file](http://www.etterskudd.net/openra/start4.png)
-as you can see there is noe player-settings. And that needs to be set, along with other options.
+as you can see there is now player-settings. And that needs to be set, along with other options.
 You need to change map to Minigame, and also insert the settings for players
 `	PlayerReference@Multi1:
 		Name: Multi0
@@ -110,7 +110,7 @@ You need to change map to Minigame, and also insert the settings for players
 		Enemies: Multi1 ---->Seperated by comma
 `
 
-Under rules you deside how much they start with:
+Under rules you decide how much they start with:
 `
          Player:
 		PlayerResources:
@@ -120,6 +120,8 @@ Under rules you deside how much they start with:
 Then save and extract the files into a zip with extension= .oramap
 ![yaml file](http://www.etterskudd.net/openra/start6.png)
 Copy it to the place you found it, and find it in openra when you press create game. Other players without the map cannot join, so you need to send it to them. (The oramap file)
+
+Upload your maps to the forum!
 
 ---------This map is not working, not showing up, and now crashing the openraeditor www.etterskudd.net/openra/tutorial%20map.oramap ---
 
