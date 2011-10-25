@@ -7,3 +7,5 @@ There's a bunch of odd things the developers talk about.
 **UOG**: UnitOrderGenerator, which provides the "default" input mode. This does all the hard work to figure out what orders should be issued when the player has a bunch of units selected and right-clicks on something.
 
 **RUOG**: RestrictedUnitOrderGenerator, an object which provides an input mode restricted to a particular order. This is used by opal when an order button is clicked which requires a target to be specified. For example, when the Move button is clicked, opal binds a RUOG which will only accept OTs with an OrderID of "Move".
+
+**Shellmap**: A map running behind the game UI (the "shell").
