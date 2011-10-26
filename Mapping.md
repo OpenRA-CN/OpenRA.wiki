@@ -21,7 +21,7 @@ When you start up the editor you will find 3 major areas. The middle area is whe
 # 3. Advanced
 
 ## File format
-Maps are created in a '.oramap' extension, these files basically work as a '.zip' archive. You can open these files with an archive program such as WinZip, WinRAR, and more. Each map contains a 'map.yaml' and 'map.bin'. The 'map.yaml' which contains basic information about the map. You can open the '.yaml' file with just a normal text editor as it only contains text. You can change the data in this file to your own liking.
+Maps are created in a '.oramap' extension, these files basically work as a '.zip' archive. You can open these files with an arch````ive program such as WinZip, WinRAR, and more. Each map contains a 'map.yaml' and 'map.bin'. The 'map.yaml' which contains basic information about the map. You can open the '.yaml' file with just a normal text editor as it only contains text. You can change the data in this file to your own liking.
 
 * Standard information
    * Selectable
@@ -99,23 +99,17 @@ The map are a little hard to find, in vista its in C:\Users\*username*\AppData\L
 The file is zipped as a .oramap file. (Use 7-zip if you need) Then unzip the file of your map there)
 The .yaml file you unzipped can be open in wordpad or simmilar. 
 It is in this map you can change more settings, have a look at it opened in wordpad:
-![yaml file](http://www.etterskudd.net/openra/start4.png)
+![yaml file](http://www.etterskudd.net/openra/start41.png)
 as you can see there is now player-settings. And that needs to be set, along with other options.
-You need to change map to Minigame, and also insert the settings for players
-`	PlayerReference@Multi1:
-		Name: Multi0
-		Playable: True
-		LockRace: True     --->if you only want soviet
-		Race: soviet       --> only soviet here
-		Enemies: Multi1 ---->Seperated by comma
-`
+You should change map to Minigame, and also insert the settings for players
+
 
 Under rules you decide how much they start with:
 `
          Player:
 		PlayerResources:
 			InitialCash: 4000`
-![yaml file](http://www.etterskudd.net/openra/start5.png)
+![yaml file](http://www.etterskudd.net/openra/start51.png)
 
 Then save and extract the files into a zip with extension= .oramap
 ![yaml file](http://www.etterskudd.net/openra/start6.png)
@@ -151,7 +145,7 @@ Upload your maps to the forum!
 `  
   Type: Minigame
 
-     Players:
+Players:
 	PlayerReference@Neutral:
 		Name: Neutral
 		OwnsWorld: True
@@ -161,12 +155,20 @@ Upload your maps to the forum!
 		Name: Creeps
 		NonCombatant: True
 		Race: allies
+		Enemies: Multi0,Multi1
 	PlayerReference@Multi0:
 		Name: Multi0
 		Playable: True
-		LockRace: True
-		Race: soviet
-		Enemies: Multi1,Multi2,Multi3,Multi4,Multi5,Multi6,Multi17
+		DefaultStartingUnits: True
+		Race: Random
+		Enemies: Creeps
+	PlayerReference@Multi1:
+		Name: Multi1
+		Playable: True
+		DefaultStartingUnits: True
+		Race: Random
+		Enemies: Creeps
+
 `
 
 
