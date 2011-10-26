@@ -154,30 +154,29 @@ This map can be downloaded [here](http://www.etterskudd.net/openra/buildings.ora
 
 Type: Minigame
 
-'Players:
-	PlayerReference@Neutral:
-		Name: Neutral
-		OwnsWorld: True
-		NonCombatant: True
-		Race: allies
-	PlayerReference@Creeps:
-		Name: Creeps
-		NonCombatant: True
-		Race: allies
-		Enemies: Multi0,Multi1
-	PlayerReference@Multi0:
-		Name: Multi0
-		Playable: True
-		DefaultStartingUnits: True
-		Race: Random
-		Enemies: Creeps
-	PlayerReference@Multi1:
-		Name: Multi1
-		Playable: True
-		DefaultStartingUnits: True
-		Race: Random
-		Enemies: Creeps'
-
+	Players:
+		PlayerReference@Neutral:
+			Name: Neutral
+			OwnsWorld: True
+			NonCombatant: True
+			Race: allies
+		PlayerReference@Creeps:
+			Name: Creeps
+			NonCombatant: True
+			Race: allies
+			Enemies: Multi0,Multi1
+		PlayerReference@Multi0:
+			Name: Multi0
+			Playable: True
+			DefaultStartingUnits: True
+			Race: Random
+			Enemies: Creeps
+		PlayerReference@Multi1:
+			Name: Multi1
+			Playable: True
+			DefaultStartingUnits: True
+			Race: Random
+			Enemies: Creeps
 
 
 
