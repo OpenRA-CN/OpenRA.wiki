@@ -5,6 +5,9 @@ Table of contents <br>
 1. Introduction <br>
 2. Getting Started <br>
 3. Advanced <br>
+4. Examplers <br>
+5. Other <br>
+6. Questions <br>
 
 # 1. Introduction
 
@@ -86,9 +89,11 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
    * Weapons
    * Voices
 
+
 # Tutorials
 
-* Create your first map
+## Create your first map
+
 -Open Openraeditor, file new, Size 64 -64 , 16, 16 , 48, 48
 ![Start up](http://www.etterskudd.net/openra/start1.png)
 Put starting positions and some or, enter map and properties and fill out
@@ -112,7 +117,9 @@ Under rules you decide how much they start with:
 ![yaml file](http://www.etterskudd.net/openra/start51.png)
 
 Then save and extract the files into a zip with extension= .oramap
+
 ![yaml file](http://www.etterskudd.net/openra/start61.png)
+
 ![yaml file](http://www.etterskudd.net/openra/start71.png)
 
 Copy it to the place you found it, and find it in openra when you press create game. Other players without the map cannot join, so you need to send it to them. (The oramap file)
@@ -122,16 +129,20 @@ This map can be downloaded [here](http://www.etterskudd.net/openra/tutorial%20ma
 
 
 ## Change ownership of units and structures
+
 It's more fun if you start with som building. It's even possible to have neutral or civilian buildings
+
 ![picture](http://www.etterskudd.net/openra/buildmap.png)
 
 I also change the starting money to get less money in the start, to stop a rush in the start
+
 ![picture](http://www.etterskudd.net/openra/buildyaml.png)
 
 This map can be downloaded [here](http://www.etterskudd.net/openra/buildings.oramap)
 
 
 * Create a simple script (need to be done)
+
 
 
 # Examples
@@ -183,6 +194,7 @@ Type: Minigame
 # Other
 * Waypoint is just a way to help the scripters find a spot
 * Coordinates is first horizontal then vertical from upper left corner
+
 
 
 # Questions
