@@ -120,9 +120,17 @@ Copy it to the place you found it, and find it in openra when you press create g
 This map can be downloaded [here](http://www.etterskudd.net/openra/tutorial%20map.oramap)
 
 
-* Change ownership of units and structures (need to be done)
-* Create a simple script (need to be done)
 
+## Change ownership of units and structures
+It's more fun if you start with som building. It's even possible to have neutral or civilian buildings
+![picture](http://www.etterskudd.net/openra/buildmap.png)
+I also change the starting money to get less money in the start, to stop a rush in the start
+![pciture](http://www.etterskudd.net/openra/buildyaml.png)
+
+This map can be downloaded [here](http://www.etterskudd.net/openra/buildings.oramap)
+
+
+* Create a simple script (need to be done)
 
 
 # Examples
