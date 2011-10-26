@@ -99,7 +99,7 @@ The map are a little hard to find, in vista its in C:\Users\*username*\AppData\L
 The file is zipped as a .oramap file. (Use 7-zip if you need) Then unzip the file of your map there)
 The .yaml file you unzipped can be open in wordpad or simmilar. 
 It is in this map you can change more settings, have a look at it opened in wordpad:
-![yaml file](http://www.etterskudd.net/openra/start88.png)
+![yaml file](http://www.etterskudd.net/openra/start4.png)
 as you can see there is now player-settings. And that needs to be set, along with other options.
 You need to change map to Minigame, and also insert the settings for players
 `	PlayerReference@Multi1:
