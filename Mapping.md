@@ -124,8 +124,9 @@ This map can be downloaded [here](http://www.etterskudd.net/openra/tutorial%20ma
 ## Change ownership of units and structures
 It's more fun if you start with som building. It's even possible to have neutral or civilian buildings
 ![picture](http://www.etterskudd.net/openra/buildmap.png)
+
 I also change the starting money to get less money in the start, to stop a rush in the start
-![pciture](http://www.etterskudd.net/openra/buildyaml.png)
+![picture](http://www.etterskudd.net/openra/buildyaml.png)
 
 This map can be downloaded [here](http://www.etterskudd.net/openra/buildings.oramap)
 
