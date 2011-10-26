@@ -112,7 +112,9 @@ Under rules you decide how much they start with:
 ![yaml file](http://www.etterskudd.net/openra/start51.png)
 
 Then save and extract the files into a zip with extension= .oramap
-![yaml file](http://www.etterskudd.net/openra/start6.png)
+![yaml file](http://www.etterskudd.net/openra/start61.png)
+![yaml file](http://www.etterskudd.net/openra/start71.png)
+
 Copy it to the place you found it, and find it in openra when you press create game. Other players without the map cannot join, so you need to send it to them. (The oramap file)
 
 Upload your maps to the forum!
