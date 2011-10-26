@@ -143,7 +143,7 @@ This map can be downloaded [here](http://www.etterskudd.net/openra/tutorial%20ma
 
 ##setting players
 
-`  Type: Minigame
+Type: Minigame
 
 Players:
 	PlayerReference@Neutral:
@@ -167,7 +167,7 @@ Players:
 		Playable: True
 		DefaultStartingUnits: True
 		Race: Random
-		Enemies: Creeps`
+		Enemies: Creeps
 
 
 
