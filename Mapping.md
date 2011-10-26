@@ -154,7 +154,7 @@ This map can be downloaded [here](http://www.etterskudd.net/openra/buildings.ora
 
 Type: Minigame
 
-Players:
+'Players:
 	PlayerReference@Neutral:
 		Name: Neutral
 		OwnsWorld: True
@@ -176,7 +176,7 @@ Players:
 		Playable: True
 		DefaultStartingUnits: True
 		Race: Random
-		Enemies: Creeps
+		Enemies: Creeps'
 
 
 
