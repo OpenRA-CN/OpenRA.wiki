@@ -21,7 +21,7 @@ When you start up the editor you will find 3 major areas. The middle area is whe
 # 3. Advanced
 
 ## File format
-Maps are created in a '.oramap' extension, these files basically work as a '.zip' archive. You can open these files with an arch````ive program such as WinZip, WinRAR, and more. Each map contains a 'map.yaml' and 'map.bin'. The 'map.yaml' which contains basic information about the map. You can open the '.yaml' file with just a normal text editor as it only contains text. You can change the data in this file to your own liking.
+Maps are created in a '.oramap' extension, these files basically work as a '.zip' archive. You can open these files with an archive program such as WinZip, WinRAR, and more. Each map contains a 'map.yaml' and 'map.bin'. The 'map.yaml' which contains basic information about the map. You can open the '.yaml' file with just a normal text editor as it only contains text. You can change the data in this file to your own liking.
 
 * Standard information
    * Selectable
@@ -117,9 +117,9 @@ Then save and extract the files into a zip with extension= .oramap
 
 Copy it to the place you found it, and find it in openra when you press create game. Other players without the map cannot join, so you need to send it to them. (The oramap file)
 
-Upload your maps to the forum!
 
----------This map is not working, not showing up, and now crashing the openraeditor www.etterskudd.net/openra/tutorial%20map.oramap ---
+
+
 
 * Change ownership of units and structures (need to be done)
 * Create a simple script (need to be done)
@@ -183,4 +183,5 @@ Players:
 
 # Questions
 Feel free to ask us in IRC and the forum
+Upload your maps to the [forum](http://www.sleipnirstuff.com/forum/viewforum.php?f=83) for feedback!
 
