@@ -194,7 +194,7 @@ Type: Minigame
 # Other
 * Waypoint is just a way to help the scripters find a spot
 * Coordinates is first horizontal then vertical from upper left corner
-
+* More hints can be found in the [system.yaml file](https://github.com/OpenRA/OpenRA/blob/master/mods/ra/rules/system.yaml)
 
 
 # Questions
