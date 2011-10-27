@@ -188,6 +188,109 @@ Type: Minigame
 			Race: Random
 			Enemies: Creeps
 
+## Oil setting
+The Green Field settings from Hamb and DraLUSAD, all past [here](http://pastebin.com/MU4tmrkY):
+First of remove the buildings not wanted:
+     Rules:
+	PROC:
+		Buildable:
+			-Owner:
+	SILO:
+		Buildable:
+			-Owner:
+	HARV:
+		Buildable:
+			-Owner:
+	WEAP:
+		Buildable:
+			Prerequisites: Faction Center
+-Means you need to have faction center to build
+	DOME:
+		Buildable:
+         OILB:
+		Buildable:
+			Queue: Building
+			BuildPaletteOrder: 10
+			Owner: allies,soviet
+			Prerequisites: anypower
+			HotKey: e
+		Valued:
+			Cost: 1400
+		Tooltip:
+			Name: Oil Derrick
+			Description: Supplies a steady income
+			Icon: miss
+		Building:
+			Power: -30
+		Sellable:
+		RepairableBuilding:
+		GivesBuildableArea:
+		RevealsShroud:
+			Range: 6
+		IronCurtainable:
+		CashTrickler:
+			Period: 50
+			Amount: 30
+		ProvidesCustomPrerequisite:
+			Prerequisite: Faction Center
+
+But to balance you should also make so the AI builds them, and how much they should fokus on building them.
+This settings works, and they get really big so they also could get the "crowded no route to xx,xx" debug.
+	Player:
+		PlayerResources:
+			InitialCash: 5000
+		HackyAI@EasyAI:
+			Name: Easy AI
+			BuildingFractions:
+				oilb: 35%
+		HackyAI@NormalAI:
+			Name: Normal AI
+			BuildingFractions:
+				oilb: 35%
+		HackyAI@HardAI:
+			Name: Hard AI
+			BuildingFractions:
+				oilb: 35%
+
+
+## FCOM with super view
+The strange soviet building, and also with view that covers the whole map
+	FCOM:
+		Buildable:
+			Queue: Building
+			BuildPaletteOrder: 10
+			Owner: soviet
+			Prerequisites: anypower
+			Hotkey: e
+		Valued:
+			Cost: 1500
+		Tooltip:
+			Name: Super Research Center
+			Description: Soviet Research Center
+			Icon: fcom
+		Building:
+			Power: -50
+		Sellable:
+		RepairableBuilding:
+		GivesBuildableArea:
+		RevealsShroud:
+			Range: 99999
+		ProvidesCustomPrerequisite:
+			Prerequisite: Faction Center
+The icons/names can you find in the editor by holding the mouse over the actors you can set out
+
+## Building that gives you power
+When ore stores in the refinery there, the radiation can give you some power
+	PROC:
+		Building:
+			Power: 50
+put -50 if it uses 50 power.
+
+
+
+
+
+
 
 
 # Other
