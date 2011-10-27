@@ -456,6 +456,25 @@ Under rules/players
 * Grand theft: drive around in all the vehicles you want
 * Drive by: Players only have flak trucks
 * Support the support: Make sure the support trucks reaches you base
+* Flag capture civillians villages as in Battlefield
+* Scrapyard: You need crates(metal) to be able to build your base
+* Minecraft: make tanks out of crates with different kind of color
+* Harry Pothead: attack with one wizard, civilians will try to kill him
+* One oil well each, more money, cannot be destroyed: attack each other
+* Mururoia. The players who kills most enemies troops with nukes winns the game.
+* Apocolypse: One man and his dog must survieve civilians that try to kill him
+* Zombies: Enemies attack your troops, 50 men must survieve the whole attack
+* Engineers take each others bases, with captured buildings must be sold/selt
+* Air born: One engineer and one chopper each, find yourself a base
+* Macgyver: One engineer can build whatever wherever he wants
+* Chick Norris, One tanya each, kill as many dogs as possible in 4 minuttes
+* Leningrad: one sniper and 30 troops each, 10player, 2 teams
+* Palli: fence in many civilians, some arties are hidden within the units
+* Russki : Troops are drunk, help them with medics and get them back to the barracks
+* Hard general: Shoot all your own units that run back to base from the frontline. They spread bad moral
+* Jiiiiihad - Attack with troops and cars with bombs
+* Iran: Build and hide your nukes before the attack comes.
+* N.K.: Attack with 800 men against a great defence
 
 
 # Questions
