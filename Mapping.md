@@ -452,6 +452,10 @@ Under rules/players
 * Tora: Use drones to find and kill Osama (he is hiding)
 * Flies: run over the map to kill pigs
 * Carpet: Carpet bomb each others
+* Escort: the president must survive.
+* Grand theft: drive around in all the vehicles you want
+* Drive by: Players only have flak trucks
+* Support the support: Make sure the support trucks reaches you base
 
 
 # Questions
