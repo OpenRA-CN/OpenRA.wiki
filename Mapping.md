@@ -1,4 +1,3 @@
----Under construction, first add codes and examples, then clean up---
 # Mapping
 
 Table of contents <br>
@@ -198,6 +197,7 @@ Type: Minigame
 
 
 # Questions
-Feel free to ask us in IRC and the forum
+Feel free to ask us in [IRC](http://webchat.freenode.net/?channels=openra&uio=d4) and the forum
+(People in IRC have been only but helpful)
 Upload your maps to the [forum](http://www.sleipnirstuff.com/forum/viewforum.php?f=83) for feedback!
 
