@@ -161,6 +161,7 @@ This map can be downloaded [here](http://www.etterskudd.net/openra/buildings.ora
 
 
 ##setting players
+###2player
 
 Type: Minigame
 
@@ -188,6 +189,47 @@ Type: Minigame
 			Race: Random
 			Enemies: Creeps
 
+
+### 3 players
+
+Players:
+	PlayerReference@Neutral:
+		Name: Neutral
+		Palette: neutral
+		OwnsWorld: True
+		NonCombatant: True
+		Race: allies
+	PlayerReference@Multi0:
+		Name: Multi0
+		Playable: True
+		DefaultStartingUnits: True
+		Race: Random
+		Enemies: Creeps
+	PlayerReference@Multi1:
+		Name: Multi1
+		Playable: True
+		DefaultStartingUnits: True
+		Race: Random
+		Enemies: Creeps
+	PlayerReference@Multi2:
+		Name: Multi2
+		Playable: True
+		DefaultStartingUnits: True
+		Race: Random
+		Enemies: Creeps
+	PlayerReference@Creeps:
+		Name: Creeps
+		NonCombatant: True
+		Race: Random
+		Enemies: Multi0,Multi1,Multi2
+
+The creeps can get units and you can fight with it
+Give units like this
+
+	Actor31: e1
+		Location: 57,56
+		Owner: Creeps
+
 ## Oil setting
 The Green Field settings from Hamb and DraLUSAD, all past [here](http://pastebin.com/MU4tmrkY):
 First of remove the buildings not wanted:
@@ -204,7 +246,9 @@ First of remove the buildings not wanted:
 	WEAP:
 		Buildable:
 			Prerequisites: Faction Center
+
 -Means you need to have faction center to build
+
 	DOME:
 		Buildable:
          OILB:
@@ -255,7 +299,8 @@ This settings works, and they get really big so they also could get the "crowded
 
 ## FCOM with super view
 The strange soviet building, and also with view that covers the whole map
-	FCOM:
+	
+            FCOM:
 		Buildable:
 			Queue: Building
 			BuildPaletteOrder: 10
@@ -277,6 +322,7 @@ The strange soviet building, and also with view that covers the whole map
 			Range: 99999
 		ProvidesCustomPrerequisite:
 			Prerequisite: Faction Center
+
 The icons/names can you find in the editor by holding the mouse over the actors you can set out
 
 ## Building that gives you power
@@ -287,7 +333,18 @@ When ore stores in the refinery there, the radiation can give you some power
 put -50 if it uses 50 power.
 
 
+## Harder players settings
 
+		HackyAI@HardAI:
+			BuildingFractions:
+				proc: 10%
+				ftur: 50%
+				powr: 20%
+				fcom: 10%
+			Squadsize: 5
+			InitialCash: 3000
+
+Note: The initialCash is said to not work, test it yourself
 
 
 
