@@ -133,6 +133,10 @@ It's more fun if you start with som building. It's even possible to have neutral
 
 ![picture](http://www.etterskudd.net/openra/buildmap.png)
 
+The coordinates can you calculate, or look in editor in the corner
+![picture](http://www.etterskudd.net/openra/map.png)
+
+
 I also change the starting money to get less money in the start, to stop a rush in the start
 
 ![picture](http://www.etterskudd.net/openra/buildyaml.png)
