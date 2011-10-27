@@ -294,9 +294,12 @@ But to balance you should also make so the AI builds them, and how much they sho
 This settings works, and they get really big so they also could get the "crowded no route to xx,xx" debug.
 
 Update from DraLUSA: The powr should give 50 instead of 30 in this level, to let AI's fokus more on building.
+
       "its Two Derricks to 1 small power station, so -50"
+        1 small PP is +100 so its Two derricks -50, OR, 1 large APP is +200 will support 4 oil derricks which is -50
 
 
+Settings fokusbuild:
 
 	Player:
 		PlayerResources:
