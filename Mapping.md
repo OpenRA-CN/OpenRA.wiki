@@ -139,6 +139,11 @@ I also change the starting money to get less money in the start, to stop a rush 
 
 This map can be downloaded [here](http://www.etterskudd.net/openra/buildings.oramap)
 
+More advanced version of this game, with custom buildings, different sound, HackAI (change in AI production), natives can be found here as [file](http://www.etterskudd.net/openra/tutorial%20plus1.oramap), and here the [source](http://pastebin.com/WqwzQVTU)
+
+
+
+
 
 * Create a simple script (need to be done)
 
@@ -192,7 +197,7 @@ Type: Minigame
 
 ### 3 players
 
-Players:
+     Players:
 	PlayerReference@Neutral:
 		Name: Neutral
 		Palette: neutral
@@ -224,15 +229,17 @@ Players:
 		Enemies: Multi0,Multi1,Multi2
 
 The creeps can get units and you can fight with it
-Give units like this
+Give units like this:
 
 	Actor31: e1
 		Location: 57,56
 		Owner: Creeps
 
 ## Oil setting
-The Green Field settings from Hamb and DraLUSAD, all past [here](http://pastebin.com/MU4tmrkY):
-First of remove the buildings not wanted:
+
+The Green Field settings from Hamb and DraLUSAD, all past [here](http://pastebin.com/MU4tmrkY):<br>
+First of remove the buildings not wanted:<br>
+
      Rules:
 	PROC:
 		Buildable:
@@ -247,7 +254,7 @@ First of remove the buildings not wanted:
 		Buildable:
 			Prerequisites: Faction Center
 
--Means you need to have faction center to build
+-Means you need to have faction center to build<br>
 
 	DOME:
 		Buildable:
@@ -278,8 +285,9 @@ First of remove the buildings not wanted:
 		ProvidesCustomPrerequisite:
 			Prerequisite: Faction Center
 
-But to balance you should also make so the AI builds them, and how much they should fokus on building them.
+But to balance you should also make so the AI builds them, and how much they should fokus on building them.<br>
 This settings works, and they get really big so they also could get the "crowded no route to xx,xx" debug.
+
 	Player:
 		PlayerResources:
 			InitialCash: 5000
@@ -326,10 +334,12 @@ The strange soviet building, and also with view that covers the whole map
 The icons/names can you find in the editor by holding the mouse over the actors you can set out
 
 ## Building that gives you power
-When ore stores in the refinery there, the radiation can give you some power
+When ore stores in the refinery there, the radiation can give you some power<br>
+
 	PROC:
 		Building:
 			Power: 50
+
 put -50 if it uses 50 power.
 
 
@@ -347,6 +357,15 @@ put -50 if it uses 50 power.
 Note: The initialCash is said to not work, test it yourself
 
 
+## Winners loose, and loosers win
+
+		ConquestVictoryConditions:
+			WinNotification: misnlst1.aud
+			LoseNotification: misnwon1.aud
+
+Under rules/players
+
+
 
 
 
@@ -361,3 +380,7 @@ Feel free to ask us in [IRC](http://webchat.freenode.net/?channels=openra&uio=d4
 (People in IRC have been only but helpful)
 Upload your maps to the [forum](http://www.sleipnirstuff.com/forum/viewforum.php?f=83) for feedback!
 
+##not working
+*initial cash for each player
+*creeps do not build units (howto fix that?)
+*howto set only build one of each building / units?
