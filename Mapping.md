@@ -381,6 +381,6 @@ Feel free to ask us in [IRC](http://webchat.freenode.net/?channels=openra&uio=d4
 Upload your maps to the [forum](http://www.sleipnirstuff.com/forum/viewforum.php?f=83) for feedback!
 
 ##not working
-*initial cash for each player
-*creeps do not build units (howto fix that?)
-*howto set only build one of each building / units?
+*initial cash for each player<br>
+*creeps do not build units (howto fix that?)<br>
+*howto set only build one of each building / units?<br>
