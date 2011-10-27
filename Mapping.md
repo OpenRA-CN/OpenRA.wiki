@@ -6,7 +6,8 @@ Table of contents <br>
 3. Advanced <br>
 4. Examplers <br>
 5. Other <br>
-6. Questions <br>
+6. Ideas <br>
+7. Questions <br>
 
 # 1. Introduction
 
@@ -379,12 +380,87 @@ Under rules/players
 * More hints can be found in the [system.yaml file](https://github.com/OpenRA/OpenRA/blob/master/mods/ra/rules/system.yaml)
 
 
+# Ideas and brainstorming
+* Map with one defending and one attacking with different income
+* Map with only air
+* Commandoes mission, only tanyas
+* offshore oildrilling, first come first serve
+* Gulf: Map with many forces and many oil wells
+* Driving mission, drive against your opponents
+* Map with custom audio and music when you reach different positions
+* A strong poor country attacks a small oil country
+* Finland : withstand the big attack from a big country with your great defence
+* Trenches. Fight in trenches with only soldiers for a loooong time
+* Medivac: Find and heal one all you units
+* Black hawk down. Go and rescue your guys, they cannot be killed, but must be rescued sooon
+* Artillery. Only fight with long range artillery and scouts
+* Noob's game. make som the Noobs have the possibility to take out the top players in this
+* Blitz: One country have faster units
+* No radar mission
+* All vs 1: one with base, 20 players with only some troops each.
+* Capture the flag
+* Turn based movement : 30 seconds for each player
+* Drone war -One country have the map, but no ground troops
+* Libya : Support one AI with airsupport in their attack of their leader
+* Chrone war: One player have to chrone units around the map to attack or survive
+* Arocknofobia: Many spiders/bots attack you base
+* Chicken map: chickens attack all players all the time
+* Rebel uprising: Be a civilian and get more and more units to rebel with
+* Grenades up: only grenades
+* Find willy: and kill him, but not all the other civilians
+* Hard: destroy a village Un tries to protect
+* Food delivery: Deliver help and food to civilians fast
+* Sandworm: beware of the sandworm: and kill it 
+* Bermuda: Sea battle with sea monsters
+* Awacs: use air support to reveal the map with you awac
+* Rescue the AI, from the opponents
+* Siberia: Units coop with cold weather and forces dies in the weather as well
+* 2 ppl on one team. Micromanagement it the best
+* Wall street: First to get 10 000 by crates and steal from the civilians
+* Toy's are us: Map that looks like a garden, floor etc.
+* Sandstorm: No air and short sight
+* Assasin: Sniper/Tanya can hide/discuse
+* Rebels and Nato: One player only air, another only pickup-trucks with rockets
+* Dallas: Oil wells
+* War of the world: What is that? Aliens? With the oooooooooouuu sound from the movie
+* King of the hill. A map where you have to try to be on the top in the middle
+* London: Build coalmines and get smog, short view
+* UN: protect the civilians inside your fence against rebels and spys within
+* Crate plane: Spectators deliver crates to the weakest player
+* Chronosphere the enemy out and kill them
+* Big Bertha: Fight against one player with a big cannon and recon units
+* Choose money and defence, or units and attack
+* Minefield: Disarm all the mines
+* Battleship: Lock positions of cruisers and let them fire in round in chosen spots
+* Oil spill: Attack big oilships (cruisers) with small boats
+* Chemical: Chemical warfare
+* Rewneable: Destroy the oilrigs before nukes destroy the world at random
+* 1800; Cannons and men who do not lay down, 15 players
+* The escape: Escape from bears (dogs)
+* Sim city war: Make houses and defence your civilian town
+* Red vs blue: Red tanyas vs blue tanyas. 20 players
+* Halo: One driver, one shooter, destroy base
+* Crate: Be a plane and deliver crates to players
+* Package drop: crates drop and each have 1 man and a chopper, lets race...
+* Mineify: 30 secons to mine your base before attack
+* Sauron: Fight with one tesla troop each
+* Prison break: one controls prison guards, the other players try to escape
+* Red october: Fight with subs
+* Inuits: Fight with your cilvilians among the igloos
+* Hunt: Kill all the civilians dog before they kill you
+* Syndicate: Recruite and controll the civilians with your tesla men
+* Tora: Use drones to find and kill Osama (he is hiding)
+* Flies: run over the map to kill pigs
+* Carpet: Carpet bomb each others
+
+
 # Questions
 Feel free to ask us in [IRC](http://webchat.freenode.net/?channels=openra&uio=d4) and the forum
 (People in IRC have been only but helpful)
 Upload your maps to the [forum](http://www.sleipnirstuff.com/forum/viewforum.php?f=83) for feedback!
 
-##not working
+
+## not working
 * initial cash for each player
 * creeps do not build units (howto fix that?)
 * howto set only build one of each building / units?
