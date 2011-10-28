@@ -378,6 +378,27 @@ Note: The initialCash is said to not work, test it yourself
 
 Under rules/players
 
+## Remove crate drops from the map
+World:
+    -CrateDrop:
+
+## Increase value of gems and ore
+World:
+    ResourceType@ore:
+        ValuePerUnit: 50
+    ResourceType@gem:
+        ValuePerUnit: 200
+        Name: Crystals
+
+## Turn off EvaAlerts
+World:
+    -EvaAlerts:
+
+## Increase build speed of vehicles
+World:
+    Player:
+        ClassicProductionQueue@Vehicle:
+	    BuildSpeed: .1
 
 
 
@@ -491,7 +512,10 @@ Feel free to ask us in [IRC](http://webchat.freenode.net/?channels=openra&uio=d4
 Upload your maps to the [forum](http://www.sleipnirstuff.com/forum/viewforum.php?f=83) for feedback!
 
 
-## not working
-* initial cash for each player
-* creeps do not build units (howto fix that?)
-* howto set only build one of each building / units?
+## Not working at the moment
+* Initial cash for each individual player
+* Creeps do not build units (howto fix that?)
+* How to set only build one of each building / units?
+
+## If you are interested to be able to script for you maps
+You want to check out https://github.com/Holloweye/Your-Freedom this mod gives you access to use LUA scripting language for your maps.
