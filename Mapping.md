@@ -379,26 +379,26 @@ Note: The initialCash is said to not work, test it yourself
 Under rules/players
 
 ## Remove crate drops from the map
-World:
-    -CrateDrop:
+`World:
+    -CrateDrop:`
 
 ## Increase value of gems and ore
-World:
+`World:
     ResourceType@ore:
         ValuePerUnit: 50
     ResourceType@gem:
         ValuePerUnit: 200
-        Name: Crystals
+        Name: Crystals`
 
 ## Turn off EvaAlerts
-World:
-    -EvaAlerts:
+`World:
+    -EvaAlerts:`
 
 ## Increase build speed of vehicles
-World:
+`World:
     Player:
         ClassicProductionQueue@Vehicle:
-	    BuildSpeed: .1
+	    BuildSpeed: .1`
 
 
 
