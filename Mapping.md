@@ -100,7 +100,7 @@ Put starting positions and some or, enter map and properties and fill out
 ![Start up2](http://www.etterskudd.net/openra/start2.png)
 Save map
 ![Start up3](http://www.etterskudd.net/openra/start3.png)
-The map are a little hard to find, in vista its in C:\Users\*username*\AppData\Local\VirtualStore\Program Files\OpenRA\mods\ra\maps
+The map are a little hard to find, in vista its in C:\Users\*username*\AppData\Local\VirtualStore\Program Files\OpenRA\mods\ra\maps. In Mac you have to Right click the openra icon -> Show package contents -> go Resources/mods/ra etc, and put maps where you find the other maps..
 The file is zipped as a .oramap file. (Use 7-zip if you need) Then unzip the file of your map there)
 The .yaml file you unzipped can be open in wordpad or simmilar. 
 It is in this map you can change more settings, have a look at it opened in wordpad:
@@ -390,7 +390,7 @@ Under rules/players
         ValuePerUnit: 200
         Name: Crystals`
 
-## Turn off EvaAlerts
+## Turn off EvaAlerts  (what is EvaAlerts?)
 `World:
     -EvaAlerts:`
 
@@ -504,6 +504,7 @@ Under rules/players
 * Jiiiiihad - Attack with troops and cars with bombs
 * Iran: Build and hide your nukes before the attack comes.
 * N.K.: Attack with 800 men against a great defence
+* Antz: 30 players, ants can fight or build together..
 
 
 # Questions
@@ -518,4 +519,4 @@ Upload your maps to the [forum](http://www.sleipnirstuff.com/forum/viewforum.php
 * How to set only build one of each building / units?
 
 ## If you are interested to be able to script for you maps
-You want to check out https://github.com/Holloweye/Your-Freedom this mod gives you access to use LUA scripting language for your maps.
+You want to check out https://github.com/Holloweye/Your-Freedom this mod gives you access to use LUA scripting language for your maps. (please make manual for this)
