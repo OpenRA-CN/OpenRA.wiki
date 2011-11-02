@@ -506,6 +506,9 @@ Under rules/players
 * N.K.: Attack with 800 men against a great defence
 * Antz: 30 players, ants can fight or build together..
 * VietCong: players attack with small boats on a river, another defends
+* Open Sea: Build on water around small islands, create oilrigs and shipyards
+
+
 
 
 # Questions
