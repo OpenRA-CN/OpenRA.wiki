@@ -505,6 +505,7 @@ Under rules/players
 * Iran: Build and hide your nukes before the attack comes.
 * N.K.: Attack with 800 men against a great defence
 * Antz: 30 players, ants can fight or build together..
+* VietCong: players attack with small boats on a river, another defends
 
 
 # Questions
