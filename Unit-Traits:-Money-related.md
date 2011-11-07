@@ -12,9 +12,10 @@ CustomSellValue:
 ```
 
 ```
-GivesBounty:		# If present, unit will give bounty on death
-  Percentage: 10	# Percent of value given as bounty
-  LevelMod: 125		# If unit is level k, then gives k*1.25 times the amount of bounty. 
+GivesBounty:		  # If present, unit will give bounty on death
+  Percentage: 10	  # Percent of value given as bounty
+  LevelMod: 125		  # If unit is level k, then gives k*1.25 times the amount of bounty. 
+  Stances: Enemy, Neutral # If the destroyed unit's stance is of Enemy or Neutral, give the bounty.  Supports Enemy, Neutral, and or Ally
 
 Related: 'Valued->Cost', or 'CustomSellValue->Value', for bounty calculations.
   [CustomSellValue->Value takes precedence]
