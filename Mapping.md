@@ -507,8 +507,10 @@ Under rules/players
 * Antz: 30 players, ants can fight or build together..
 * VietCong: players attack with small boats on a river, another defends
 * Open Sea: Build on water around small islands, create oilrigs and shipyards
-
-
+* Chris(f)mas : Find santas plane and get a lot of crates once each fift minute
+* North pole: Find and destroy the THING (zombies)
+* AI-liens vs Predator: Hunt the AI, they run faster than you
+* Grown up: Go to santas lab and destroy it, it's not real..
 
 
 # Questions
@@ -518,6 +520,7 @@ Upload your maps to the [forum](http://www.sleipnirstuff.com/forum/viewforum.php
 
 
 ## Not working at the moment
+* MCV and Harvester husks will make your map crash on load  [bug 1276](http://bugs.open-ra.org/issues/1276)
 * Initial cash for each individual player
 * Creeps do not build units (howto fix that?)
 * How to set only build one of each building / units?
