@@ -14,6 +14,7 @@ The best way to learn how to play this game is by watching players play this.
 * [video 3 commentary](http://www.youtube.com/watch?v=SiAXecvfVEk)
 * [video 4](http://www.youtube.com/watch?v=3FBvv13yjvw)
 
+_note: those videos with commentary are not examples of well-played games. --chrisf_
 
 ## Winning tips
 * Build more ore refineries in the start
