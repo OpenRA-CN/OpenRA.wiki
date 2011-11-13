@@ -12,7 +12,7 @@ The best way to learn how to play this game is by watching players play this.
 * [video 1](http://www.youtube.com/watch?v=jkEbwZEEPCU)
 * [video 2 with commentary](http://www.youtube.com/watch?v=NWm4HAwSJsA)
 * [video 3 commentary](http://www.youtube.com/watch?v=SiAXecvfVEk)
-* [video 4](http://www.youtube.com/watch?v=3FBvv13yjvw))
+* [video 4](http://www.youtube.com/watch?v=3FBvv13yjvw)
 
 
 ## Winning tips
