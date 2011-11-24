@@ -31,3 +31,6 @@ _note: those videos with commentary are not examples of well-played games. --chr
 And if you come to irc and the forum we will help you more.
 Sometimes the game could crash, drop by in IRC and we will tell you why...
 
+## Todo
+* Screenshots ingame
+* inspiration from http://zero-k.info/Wiki/NewbieGuide
