@@ -22,7 +22,7 @@ _note: those videos with commentary are not examples of well-played games. --chr
 * if you want to attack early in game you should do so with long distance weapons. Make sure you can back up those weapons with example Anti-air or anti-tank.
 * always make sure the ore trucks go to the closest ore refineries, and that they are right next to the ore
 * sell unused ore refineries
-* use arrow keys for moving the screen and disable scrolling when touching the edges with mouse. This increase control over the screen and your units.
+* use arrow keys for moving the screen and disable scrolling when touching the edges with mouse. This increase control over the screen and your units. _(Actually, you probably want to use middle-mouse to pan. This is fast and accurate. --chrisf)_
 * have highest resolution and a big screen
 * always search for crates
 * always have a defensive building ready to be deployed. This will give you some time to backup your base when attacked. (Pillbox/Flametower early in game and Tesla/Turret later in game)
