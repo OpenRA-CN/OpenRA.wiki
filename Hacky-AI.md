@@ -10,13 +10,13 @@ Basic behavior:
 
 * Fixes invalidated rallypoints on its buildings, to prevent jamming.
 
+* Keeps track of aggro vs each human player (based on damage dealt), and attacks the one we hate the most.
+
 Suggested improvements:
 
 * Try to protect ore trucks
 
 * Have designer-defined squads of units, and pick a random squad to build, rather than building random individual units.
-
-* Keep track of aggro vs each human player, and attack the one we hate the most.
 
 * Place base defenses around the outside of the base, rather than in a cluster just above and to the left of the FACT.
 
