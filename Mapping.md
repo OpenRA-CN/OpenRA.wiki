@@ -88,7 +88,7 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
    * Sequences
    * Weapons
    * Voices
-
+Mor can be found on https://github.com/OpenRA/OpenRA/blob/master/mods/ra/rules/
 
 # Tutorials
 
