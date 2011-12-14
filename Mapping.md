@@ -1,3 +1,5 @@
+---Big warning: new playtests removes your maps, make backup somewhere safe---
+
 # Mapping
 
 Table of contents <br>
