@@ -99,6 +99,7 @@ More can be found on https://github.com/OpenRA/OpenRA/blob/master/mods/ra/rules/
 
 -Open Openraeditor, file new, Size 64 -64 , 16, 16 , 48, 48
 ![Start up](http://www.etterskudd.net/openra/start1.png)
+(hold middle button(wheel) to scroll around and zoom in and out
 Put starting positions and some or, enter map and properties and fill out
 ![Start up2](http://www.etterskudd.net/openra/start2.png)
 Save map
