@@ -382,10 +382,12 @@ Note: The initialCash is said to not work, test it yourself
 Under rules/players
 
 ## Remove crate drops from the map
+
 `World:
     -CrateDrop:`
 
 ## Increase value of gems and ore
+
 `World:
     ResourceType@ore:
         ValuePerUnit: 50
@@ -394,14 +396,94 @@ Under rules/players
         Name: Crystals`
 
 ## Turn off EvaAlerts  (what is EvaAlerts?)
+
 `World:
     -EvaAlerts:`
 
 ## Increase build speed of vehicles
+
 `World:
     Player:
         ClassicProductionQueue@Vehicle:
 	    BuildSpeed: .1`
+
+
+## Custom sounds
+Get from example http://www.freesound.org/people/acclivity/sounds/27593/, open in audacity, convert with wave2aud, 
+insert like this:
+
+`Rules:
+	E1:
+		Selectable:
+			Voice: VolkovVoice
+	MCV:
+		Transforms:
+			TransformSounds:27593WISHFREESOUNDORG.aud,build5.aud
+	Player:
+		ConquestVictoryConditions:
+			WinNotification:26343MERRYFREESOUNDORG.aud
+			LoseNotification:132414XNEWWISHFREESOUNDORG.aud
+
+Voices:
+	VolkovVoice:
+		Voices:
+			Select: 110642HOHOFREESOUNDORG,80208XMASPLACEMENTFREESOUNDORG,136777TANYABEGINNINGFREESOUNDORG
+			Move: 3069TANYABEGINNINGFREESOUNDORG,110696MERRYHAHAFREESOUNDORG,63271RINGFASTFREESOUNDORG,132414SANTAHEREFREESOUNDORG
+			Die: tandeth1,63271RINGFASTFREESOUNDORG,127552RINGFREESOUNDORG,`
+
+Remember to include the files
+
+## Make snow maps work in 1209 (not testet)
+
+`Sequences:
+	t11:
+		idle:
+			Start: 0
+		burn:
+			Start: 1
+			Length: 9`
+
+At least it works in your sequences.yaml line 1052 for all your snow maps
+
+
+## Make custom units
+
+`Rules:
+	E1:
+		Selectable:
+			Voice: VolkovVoice
+		Tooltip:
+			Name: Volkov
+			Description: Cybernetic Soldier (misses Chitkoi)
+			Icon: e8icon
+		Health:
+			HP: 2000
+		Mobile:
+			Speed: 8
+		RevealsShroud:
+			Range: 6
+		AttackFrontal:
+			PrimaryWeapon: Pistol
+
+Sequences:
+
+Weapons:
+
+Voices:
+	VolkovVoice:
+		Voices:
+			Select: iromsec,iromsee
+			Move: iromata,iromatb,iromatc,iromatd,iromate,irommoc,irommod,irommoe`
+
+Setting from twarpie, remember to add the sound files, and you also NEED DIE sounds, and the icon for the player
+http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=15239
+
+## Tower game with a lot of settings
+
+http://pastebin.com/SL2Vg6P9
+
+
+
 
 
 
