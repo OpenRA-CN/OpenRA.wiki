@@ -31,3 +31,25 @@ The only file which is _absolutely required_ for a mod is `mod.yaml`. This conta
 * `bits` contains various loose in-game assets -- SHPs, etc.
 
 Nothing forces you to lay out a mod this way, but it's easier if everything is consistent.
+
+## Adding a faction to Your mod
+
+(mini-HOWTO:)
+
+1.) Add faction
+
+Add Your faction to the following files: 
+
+ system.yaml
+ voice.yaml
+ chrome.yaml
+
+The faction will now start out with the MCV only.
+
+2.) Add/buildings Units
+
+Modify the respective yaml files for structures, vehicles etc. Note that You need to 
+modify the sequences.yaml file as well and add the corresponding shp files (e.g. bggy.shp
+and bggyicon.shp) to Your 'bits` directory.
+
+
