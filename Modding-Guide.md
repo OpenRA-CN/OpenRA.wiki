@@ -52,4 +52,11 @@ Modify the respective yaml files for structures, vehicles etc. Note that You nee
 modify the sequences.yaml file as well and add the corresponding shp files (e.g. bggy.shp
 and bggyicon.shp) to Your 'bits` directory.
 
+3.) Modify Armor/Weapon Settings:
+
+- Each warhead block can define multipliers against specific armor types. If not specified, you get 100%. Same applies for armor e.g `Armor:Type:ChickenSuit` in unit definition, and then do `Warhead:Versus:ChickenSuit:50%` in weapons.yaml
+- If You set the value to 0%, the weapon is not even considered for firing against that target.
+
+
+
 
