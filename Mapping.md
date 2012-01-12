@@ -26,7 +26,7 @@ When you start up the editor you will find 3 major areas. The middle area is whe
 # 3. Advanced
 
 ## File format
-Maps are created in a '.oramap' extension, these files basically work as a '.zip' archive. You can open these files with an archive program such as WinZip, WinRAR, and more. Each map contains a 'map.yaml' and 'map.bin'. The 'map.yaml' which contains basic information about the map. You can open the '.yaml' file with just a normal text editor as it only contains text. You can change the data in this file to your own liking.
+Maps are created in a '.``oramap' extension, these files basically work as a '.zip' archive. You can open these files with an archive program such as WinZip, WinRAR, and more. Each map contains a 'map.yaml' and 'map.bin'. The 'map.yaml' which contains basic information about the map. You can open the '.yaml' file with just a normal text editor as it only contains text. You can change the data in this file to your own liking.
 
 * Standard information
    * Selectable
@@ -485,8 +485,22 @@ http://pastebin.com/SL2Vg6P9
 
 
 
+##
+ <wuschel> How does armor work? Is each armor type weak against a specific type of weapon, or
+ <wuschel> is heavy armor the uber armor in the game?
+ <chrisf> wuschel: look in weapons.yaml
+ <chrisf> (mods/ra/weapons.yaml)
+ <wuschel> thanks.
+ <chrisf> each warhead block can define multipliers against specific armor types
+ <chrisf> if not specified, you get 100%
+ <chrisf> the armor types themselves are just arbitrary tags
+ <chrisf> you can do `Armor:Type:ChickenSuit` in your unit definition, and then do `Warhead:Versus:ChickenSuit:50%`      in some weapon, etc.
+ <wuschel> I see.
 
+## Wishlist
 
+*Feature #1323 (New): wishlist,  negative prerequisites | http://bugs.open-ra.org/issues/1323
+*Feature #1324 (New): wish:  BuildingLimits: etc: proc: 8 | http://bugs.open-ra.org/issues/1324
 
 
 # Other
@@ -612,6 +626,8 @@ Upload your maps to the [forum](http://www.sleipnirstuff.com/forum/viewforum.php
 * Initial cash for each individual player
 * Creeps do not build units (howto fix that?)
 * How to set only build one of each building / units?
+**Feature #1324 (New): wish:  BuildingLimits: etc: proc: 8 | http://bugs.open-ra.org/issues/1324
+*Feature #1323 (New): wishlist,  negative prerequisites | http://bugs.open-ra.org/issues/1323
 
 ## If you are interested to be able to script for you maps
 You want to check out https://github.com/Holloweye/Your-Freedom this mod gives you access to use LUA scripting language for your maps. (please make manual for this)
