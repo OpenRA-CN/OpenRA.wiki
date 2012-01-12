@@ -597,6 +597,8 @@ http://pastebin.com/SL2Vg6P9
 * North pole: Find and destroy the THING (zombies)
 * AI-liens vs Predator: Hunt the AI, they run faster than you
 * Grown up: Go to santas lab and destroy it, it's not real..
+* crazy dogs, they last more bullets and run faster, a new breed has come. Russian scientists made it, the allies stole it
+* Sonar dolphins help you take out the subs for the Queens visit...
 
 
 # Questions
