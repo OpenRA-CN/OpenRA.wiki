@@ -52,7 +52,7 @@ Ideas for what the designers should make
 
 ##husks (old/destroyed/broken)
 * shipwrecks
-* all units ass wrecks
+* all units as wrecks
 * civilian cars
 * planes and helis
 * broken oilrigs
