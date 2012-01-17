@@ -1,4 +1,4 @@
-# Mapping
+# Pixelart
 
 Table of contents <br>
 1. Introduction <br>
