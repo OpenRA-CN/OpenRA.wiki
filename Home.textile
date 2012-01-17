@@ -24,6 +24,7 @@ h2. Development Topics
 * [[Getting Started | GettingStarted]]
 * [[Sequences: Introduction and Initialization |Sequences---Introduction-and-Initialization]]
 * [[Palettes and player color remaps | Palettes-and-Remaps]]
+* [[pixelart]]
 * [[Trait Documentation]]
 * [[Modding Guide]]
 * [[Group pathing]]
