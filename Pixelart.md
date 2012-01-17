@@ -50,7 +50,7 @@ Ideas for what the designers should make
 * mordor
 * tora bora caves
 
-**husks (old/destroyed/broken)
+##husks (old/destroyed/broken)
 * shipwrecks
 * all units ass wrecks
 * civilian cars
