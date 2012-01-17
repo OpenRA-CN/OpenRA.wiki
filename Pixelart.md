@@ -90,6 +90,7 @@ Ideas for what the designers should make
 * the thing
 * killer bears (for chuck norris maps, big dogs)
 * civilian cars (for transport)
+* vip and vip transport (limo)
 
 ## new buildings (should also be able as husks)
 * offshore oilrigs
