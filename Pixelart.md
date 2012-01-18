@@ -49,6 +49,8 @@ Ideas for what the designers should make
 * train lines
 * mordor
 * tora bora caves
+* ice lakes
+* iced waterfalls
 
 ##husks (old/destroyed/broken)
 * shipwrecks
@@ -63,7 +65,8 @@ Ideas for what the designers should make
 * broken red october
 * presidental cars
 * hangarship wrecks
-
+* glaced/iced units
+* snowmobiles
 
 
 ## new units
