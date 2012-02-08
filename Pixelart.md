@@ -12,7 +12,9 @@ Table of contents <br>
 
 # 1. Introduction
 
-OpenRA comes with a easy understandable map editor. With this tool you can create or edit maps that already exist. Though there is a limit of what you can do in this program, we'll try to cover the most things in this document. Right now openra do not have own tools for shp editing
+OpenRA comes with a easy understandable map editor. With this tool you can create or edit maps that already exist. Though there is a limit of what you can do in this program, we'll try to cover the most things in this document. Right now openra do not have own tools for shp editing.
+
+An short introduction on how to convert PNG files to SHP with the program can be found in the forum: [OpenRA Forum Thread about OpenRa.Utility](http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280992#280992)
 
 # 2. Getting started
 
