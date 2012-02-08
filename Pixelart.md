@@ -24,7 +24,7 @@ Here is a step by step mini guide on how to use Openra.Utilities on the example 
 
 2.) Get a PNG file with the right palette settings by extracting it from a in-game ship file using the extracted palette setting: e.g. OpenRa.Utility --png ttnkicon.shp temperat.pal, with ttnkicon.shp beeing the cameo for the tesla tank. 
 
-3.) Use Photoshop (or any other program that uses the palette formats) to open the newly created ttnkicon.png and save the color table of the picture. This file has been attached as an attachment to this post. 
+3.) Use Photoshop (or any other program that uses the palette formats) to open the newly created ttnkicon.png and save the color table of the picture. This file has been attached as an attachment in the linked forum post.
 
 4.) Use Photoshop (or any other program that uses the palette formats) to convert Your png format to 8bit/channel, using the custom palette saved before. 
 
