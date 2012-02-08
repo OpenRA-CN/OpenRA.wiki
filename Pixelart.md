@@ -14,7 +14,20 @@ Table of contents <br>
 
 OpenRA comes with a easy understandable map editor. With this tool you can create or edit maps that already exist. Though there is a limit of what you can do in this program, we'll try to cover the most things in this document. Right now openra do not have own tools for shp editing.
 
-An short introduction on how to convert PNG files to SHP with the program can be found in the forum: [OpenRA Forum Thread about OpenRa.Utility](http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280992#280992)
+### How to use the OpenRa Utility
+
+An short chat exempt on how to convert PNG files to SHP with the program can be found in the forum: [OpenRA Forum Thread about OpenRa.Utility](http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280992#280992). The procedure not very complicated, although it has it's quirks due to the nature of the SHP format.
+
+Here is a step by step mini guide on how to use Openra.Utilities on the example of a cameo: 
+
+1.) Get the palette of the game, e.g. RA: OpenRa.Utility --extract ra temperat.pal 
+
+2.) Get a PNG file with the right palette settings by extracting it from a in-game ship file using the extracted palette setting: e.g. OpenRa.Utility --png ttnkicon.shp temperat.pal, with ttnkicon.shp beeing the cameo for the tesla tank. 
+
+3.) Use Photoshop (or any other program that uses the palette formats) to open the newly created ttnkicon.png and save the color table of the picture. This file has been attached as an attachment to this post. 
+
+4.) Use Photoshop (or any other program that uses the palette formats) to convert Your png format to 8bit/channel, using the custom palette saved before. 
+
 
 # 2. Getting started
 
