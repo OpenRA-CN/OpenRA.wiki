@@ -24,9 +24,6 @@ We try to support the usual RTS controls:
 * **Right-click** on build palette: Pause production / cancel production
 * **Shift+leftclick** / **Shift+rightclick**: Queue/unqueue 5x
 * **Double-click** on a unit: Select all onscreen units of the same type, and owner.
-
-Implemented, but not in a released version:
-
 * **Z**: Cycle selected units through HoldFire / ReturnFire / AttackAnything stances.
 
 To be implemented:
