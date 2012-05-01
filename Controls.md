@@ -20,7 +20,7 @@ We try to support the usual RTS controls:
 * **A**: Attack-move (will engage any targets found along the way, then resume moving to the destination)
 * **S**: Stop (cancel all orders for selected units)
 * **X**: Scatter selected units
-* **F**: Unload/Deploy selected units
+* **F**: Unload/Deploy selected units/Return aircraft to base
 * **Left-click** on build palette: Add to queue / resume paused
 * **Right-click** on build palette: Pause production / cancel production
 * **Shift+leftclick** / **Shift+rightclick**: Queue/unqueue 5x
