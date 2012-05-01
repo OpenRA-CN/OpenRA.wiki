@@ -12,6 +12,7 @@ We try to support the usual RTS controls:
 * **Alt + 0-9**: Center viewport on control group.
 
 * **Backspace**: Center viewport on  (and cycle through) Construction Yards and MCVs.
+* **Spacebar**: Center viewport on last event (base under attack).
 
 * **Enter**: Chat
 * **Shift + Enter**: Toggle teamchat
@@ -24,7 +25,7 @@ We try to support the usual RTS controls:
 * **Right-click** on build palette: Pause production / cancel production
 * **Shift+leftclick** / **Shift+rightclick**: Queue/unqueue 5x
 * **Double-click** on a unit: Select all onscreen units of the same type, and owner.
-* **Z**: Cycle selected units through HoldFire / ReturnFire / AttackAnything stances.
+* **Z**: Cycle selected units through HoldFire / ReturnFire / AttackAnything / Defend stances.
 
 To be implemented:
 
