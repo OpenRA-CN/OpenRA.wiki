@@ -25,9 +25,26 @@ We try to support the usual RTS controls:
 * **Right-click** on build palette: Pause production / cancel production
 * **Shift+leftclick** / **Shift+rightclick**: Queue/unqueue 5x
 * **Double-click** on a unit: Select all onscreen units of the same type, and owner.
-* **Z**: Cycle selected units through HoldFire / ReturnFire / AttackAnything / Defend stances.
+* **Z**: Cycle selected units through HoldFire / ReturnFire / AttackAnything / Defend <a href="#stances">stances</a>.
 
 To be implemented:
 
 * Double-tap 0-9: select and center the control group
 * The internal plumbing for all this will change radically when opal is merged -- and this will also give us discoverability of the shortcuts.
+
+
+## Stances<a name="stances"></a>
+
+There are a couple of simple things being controlled:
+* whether the unit retaliates when it takes damage
+* whether the unit scans for targets and engages them automatically
+* whether the unit is allowed to move
+
+**HoldFire** turns all of that off, the unit will only accept targets from the player<br />
+**ReturnFire** turns off the scanning, but will engage a unit that fires upon you (provided it does at least 1hp of damage)<br />
+**Defend** enables scanning and retaliation, but prevents the unit from chasing a target<br />
+**AttackAnything** scans, retaliates, and chases things<br />
+
+* Ground units in most cases by default are to set AttackAnything
+* Submarines are set to HoldFire
+* Air units do not support stances
