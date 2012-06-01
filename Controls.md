@@ -26,6 +26,8 @@ We try to support the usual RTS controls:
 * **Shift+leftclick** / **Shift+rightclick**: Queue/unqueue 5x
 * **Double-click** on a unit: Select all onscreen units of the same type, and owner.
 * **Z**: Cycle selected units through HoldFire / ReturnFire / AttackAnything / Defend <a href="#stances">stances</a>.
+* **[**: Select "sell" option (C&C only)
+* **]**: Select "repair" option (C&C only)
 
 To be implemented:
 
