@@ -8,8 +8,6 @@ The bugtracker can be found here: "http://bugs.open-ra.org":http://bugs.open-ra.
 * [[Installation]]
 * [[License]]
 * [[Controls]]
-* [[Mapping]]  -- Learn how to make your own maps with easy and advanced settings
-* [[Strategies]]
 * [[Glossary]]
 * [[Settings]]
 
