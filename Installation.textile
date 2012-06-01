@@ -2,7 +2,7 @@ This page assumes you're going to be building from sources. There is also a [[Bi
 
 1. Get the source
 
-    git clone git://github.com/chrisforbes/OpenRA.git
+    git clone git://github.com/OpenRA/OpenRA.git
 
 2. Build it (with msbuild, Visual Studio, or make)
 
