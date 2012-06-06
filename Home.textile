@@ -36,3 +36,4 @@ h2. User projects
 
 * [[Game Translation (Spanish)]] -- Increasing game accessibility.
 * [[Game Sound]] -- Increasing player interaction.
+* [[Dedicated]] -- OpenRA Dedicated Server
