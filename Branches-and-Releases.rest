@@ -2,7 +2,9 @@ The official repository is http://github.com/OpenRA/OpenRA. This has two branche
 
 * master: Points to the most recent public release. This is theoretically "stable", and a good place to write patches against, if you don't want to deal with half-baked stuff.
 
-* bleed: This is the integration branch which will become the next release after one or more playtest stages. This might contain half-baked experimental stuff, and may be rebuilt on top of /master several times per release cycle, if there are patches that have to be removed. If you want to live on the bleeding edge, you can write patches against this, but there might be messy rebases.
+* next: This is the integration branch which will become the next release after one or more playtest stages based on "bleed".
+
+* bleed: This is the integration branch which will become the next playtest. This might contain half-baked experimental stuff, and may be rebuilt on top of /master several times per release cycle, if there are patches that have to be removed. If you want to live on the bleeding edge, you can write patches against this, but there might be messy rebases.
 
 Our current release cycle is as follows:
 
