@@ -25,5 +25,9 @@ RallyPoint:			# Defines the rallypoint of a structure which is producing units
 ```
    PrimaryBuilding: 		# Can this building be selected to be a primary building?
 ```
+```
+   ProductionAirdrop:           # States what kind of productionbar will be added, and also airdrops any units built
+	Produces: Vehicle       # States what this structure is able to airdrop
+	ActorType: c17          # By default, hardcoded to c17. Can be changed though to any air unit.
 
 [Back](https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation)
