@@ -59,7 +59,7 @@ LimitedAmmo:
 Tooltip:		# (in Valued.cs)
   Name: ""		# Name of unit
   Description: ""	# Description seen on tooltip
-  Icon: null		# ???
+  Icon: null		# Icon in the build menu on the right
 ```
 
 **Requires**: Set animation-sequences for specified unit in sequences.yaml
