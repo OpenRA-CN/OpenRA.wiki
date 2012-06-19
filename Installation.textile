@@ -1,0 +1,10 @@
+Download the latest installer from the "http://open-ra.org/download":official website
+
+The installer will fetch everything else you need. If you have trouble, make sure you have:
+* A working OpenGL driver
+* .NET 3.5 SP1 (or Mono >= 2.6)
+
+To play, use the start menu shortcuts placed under "OpenRA". The game will download (recommended) or rip the content files from an installation CD.
+
+Firewall stuff:
+* The server listens on TCP port 1234. If you're behind a firewall, you'll want to tell it about that. If 1234 is not a convenient port, you can choose to use a different port when creating a game session. ListenPort is the local port we'll actually listen on when you host a game. ExternalPort is the port we'll advertise to the master server. It's important that this matches whatever your router is configured to forward, so that players can join. The master server will check whether your game can be reached.
