@@ -4,8 +4,9 @@ OpenRA is an open-source port of Westwood's Red Alert game engine, updated to us
 
 The bugtracker can be found here: "http://bugs.open-ra.org":http://bugs.open-ra.org
 
-* [[Branches and Releases]]
 * [[Installation]]
+* [[Branches and Releases]]
+* [[Compiling]]
 * [[License]]
 * [[Controls]]
 * [[Glossary]]
