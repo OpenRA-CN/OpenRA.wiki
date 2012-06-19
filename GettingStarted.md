@@ -1,4 +1,4 @@
-If you just want to run a pre-built version of the code, see [[BinaryOnlyInstall]].
+If you just want to run a pre-built version of the code, see [[Installation]].
 
 <h3>Setting up a Development Environment </h3>
 
