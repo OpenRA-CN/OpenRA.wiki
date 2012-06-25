@@ -1,3 +1,5 @@
+Frequently Asked Questions
+
 # Do I need the original RA/C&C game installed?
 No. OpenRA is completely standalone. When you run the game for the first time it will download a minimal copy of the game files that it needs to run or rip the game-files from the CD now.
 
