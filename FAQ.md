@@ -40,9 +40,9 @@ If you are sure that none of the above issues apply, create a forum thread or se
 This error occurs can occur if you have outdated graphics drivers under Windows. See the point above on updating them.
 
 # Transparency is not rendered correctly
-If your mouse cursor, fog or icons do look corrupted Try using the Cg Toolkit renderer. Start OpenRA.Game.exe with the command line parameter `Graphics.Renderer=Cg` or change your [[Settings]].
+If your mouse cursor, fog or icons do look corrupted try using the Cg Toolkit renderer. Start OpenRA.Game.exe with the command line parameter `Graphics.Renderer=Cg` or change your [[Settings]].
 
-# My perfomance sucks Sad
+# My perfomance sucks
 OpenRA is a work in progress, and we are doing our best to improve performance.
 To help us fix this, we will need some information from you.
 
@@ -68,4 +68,4 @@ Get involved. There are a few ways you can do this.
 
 * Fork the repository and start hacking. Fix that issue that's been annoying you.
 * Report bugs and crashes at the bug tracker
-* Join the community. The forums are a great place for future mod discussions and gameplay ideas.
+* Join the community. The forums are a great place for future mod discussions and game-play ideas.
