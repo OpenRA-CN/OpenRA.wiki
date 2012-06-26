@@ -33,6 +33,7 @@ h2. Development Topics
 * [[Random Snippets]]
 * [[Playtest or Release Checklist]]
 * [[Hacky AI]] -- Thoughts on OpenRA's AI and where to go next with it.
+* [[Reverse Engineering]] -- documentation on Westwood game files
 
 h2. User projects
 
