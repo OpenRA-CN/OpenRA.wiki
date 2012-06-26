@@ -4,6 +4,8 @@ This page assumes you're going to be building from sources. If you just want to 
 # Build it (with msbuild, make or Visual Studio 2008 C# Express, MonoDevelop if you like a IDE)
 # Enjoy.
 
+The game won't start if it can't find some external dependencies. You can find them in thirdparty/ folder which has to be copied into in OpenRA root folder. Windows might need some extra DLLs that you can just copy from OpenRA's binary packages.
+
 You will also need the MIX files from the original game CD. These should be placed in $openra/Content/$MOD/.
 
 The easiest way to get these files now is to install the release version of OpenRA (http://open-ra.org/download/) and run it. On the first run the game will ask whether you want to download a stripped down version automatically (this is recommended as there currently is no use for the FMV) or copy them from the original game CD.
