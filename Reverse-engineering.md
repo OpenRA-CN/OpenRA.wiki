@@ -6,7 +6,8 @@
 * [Fonts](http://xhp.xwis.net/documents/ccfonts.txt)
 * [Mix Files](http://xhp.xwis.net/documents/MIX_Format.html)
 * [Mix Format](http://freecnc.org/dev/mix-format/)
-* [Template format](http://freecnc.org/dev/map-format/)
+* [Map format](http://freecnc.org/dev/map-format/)
+* [Template format](http://freecnc.org/dev/template-format/)
 * [CnC & RA Video list](http://freecnc.org/dev/video-lists/)
 * [Dune 2 SHP specifications](https://raw.github.com/OpenRA/OpenRA/master/doc/shp%20dune%202.txt)
 
