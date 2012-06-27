@@ -1,7 +1,7 @@
 This page assumes you're going to be building from sources. If you just want to play the latest stable version without working on the game itself, simple go for the packaged binary [[Installation]].
 
 # Get the source <pre>git clone git://github.com/OpenRA/OpenRA.git</pre>
-# Build it (with msbuild, make or Visual Studio 2008 C# Express, MonoDevelop if you like a IDE)
+# Build it (with msbuild, make or "Visual Studio 2010 C# Express":http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-csharp-express, "http://monodevelop.com/":MonoDevelop if you like a IDE)
 # Enjoy.
 
 The game won't start if it can't find some external dependencies. You can find them in thirdparty/ folder which has to be copied into in OpenRA root folder. Windows might need some extra DLLs that you can just copy from OpenRA's binary packages.
@@ -12,11 +12,11 @@ The easiest way to get these files now is to install the release version of Open
 
 Red Alert and Tiberian Dawn have been released by EA Games as freeware. You can download the CD-Images:
 * Tiberian Dawn:
-** http://na.llnet.cnc3tv.ea.com/u/f/eagames/cnc3/cnc3tv/Classic/GDI95.iso
-** http://na.llnet.cnc3tv.ea.com/u/f/eagames/cnc3/cnc3tv/Classic/NOD95.iso
+** "GDI Disc":http://na.llnet.cnc3tv.ea.com/u/f/eagames/cnc3/cnc3tv/Classic/GDI95.iso
+** "NOD Disc":http://na.llnet.cnc3tv.ea.com/u/f/eagames/cnc3/cnc3tv/Classic/NOD95.iso
 * Red Alert:
-** http://na.llnet.cnc3tv.ea.com/u/f/eagames/cnc3/cnc3tv/RedAlert/RedAlert1_AlliedDisc.rar
-** http://na.llnet.cnc3tv.ea.com/u/f/eagames/cnc3/cnc3tv/RedAlert/RedAlert1_SovietDisc.rar
+** "Allies Disc":http://na.llnet.cnc3tv.ea.com/u/f/eagames/cnc3/cnc3tv/RedAlert/RedAlert1_AlliedDisc.rar
+** "Soviet Disc":http://na.llnet.cnc3tv.ea.com/u/f/eagames/cnc3/cnc3tv/RedAlert/RedAlert1_SovietDisc.rar
 
 *Note for users of 64-bit Windows:* The original RA installer is 16-bit and so won't run on 64-bit operating systems. This can be worked around by using the "Red Alert Setup Manager.":http://ra.afraid.org/html/downloads/utilities-3.html Make sure you apply the no-CD protection fix so all the files needed are installed to the hard drive.
 
