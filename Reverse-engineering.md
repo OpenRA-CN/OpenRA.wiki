@@ -10,6 +10,7 @@
 * [Template format](http://freecnc.org/dev/template-format/)
 * [CnC & RA Video list](http://freecnc.org/dev/video-lists/)
 * [Dune 2 SHP specifications](https://raw.github.com/OpenRA/OpenRA/master/doc/shp%20dune%202.txt)
+* [InstallShield v3](https://github.com/ahnurmi/openiw/wiki/InstallShield-v3)
 
 # Red Alert
 * [The Red Alert File Format Guide](http://openredalert.googlecode.com/svn-history/r687/trunk/doc/raff.txt)
