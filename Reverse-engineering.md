@@ -22,6 +22,7 @@
 * [self-made RULES.INI](https://raw.github.com/OpenRA/OpenRA/master/doc/cncrules.ini)
 * [Command & Conquer Maps](http://vladan.bato.net/cnc/cncmap1f.txt)
 * [single-player maps](https://raw.github.com/OpenRA/OpenRA/master/doc/singleplayermaps.txt)
+* [missions](http://nyerguds.arsaneus-design.com/junk/stuff/ccmanual.txt)
 
 # Dune 2000
 * [Format specifications](http://xhp.xwis.net/cgi-bin/forum.cgi?a=26;mid=11613)
