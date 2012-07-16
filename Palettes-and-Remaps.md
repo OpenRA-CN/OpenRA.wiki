@@ -1,3 +1,5 @@
+TODO: This is not hardcoded anymore since playtest-20120630-2.
+
 OpenRA loads native ra/cnc palettes which are a list of 256 colors in a custom format (TODO: explain the color format).
 
 Certain color indices have hard-coded meanings as transparent or shadow colors. Index 0 is mapped to transparent. If the Transparent flag (explained below) is true, indices 1 and 3 will be mapped to a light shadow color and index 4 to a darker shadow color.
