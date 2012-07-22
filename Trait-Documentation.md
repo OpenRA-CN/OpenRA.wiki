@@ -13,8 +13,8 @@ These are sorted and in alphabetical order in each of the groups.
 Any -> means that the second trait is listed inside the first, i.e. LimitedAmmo->Ammo looks like: 
 
 ```
-LimitedAmmo:
-  Ammo: 3
+	LimitedAmmo:
+		Ammo: 3
 ```
 
 **Quick Tweak Guides**:
@@ -56,10 +56,10 @@ LimitedAmmo:
 **Unsorted traits below**: 
 
 ```
-Tooltip:		# (in Valued.cs)
-  Name: ""		# Name of unit
-  Description: ""	# Description seen on tooltip
-  Icon: null		# Icon in the build menu on the right
+	Tooltip:		# (in Valued.cs)
+		Name: ""	# Name of unit
+		Description: ""	# Description seen on tooltip
+		Icon: null	# Icon in the build menu on the right
 ```
 
 **Requires**: Set animation-sequences for specified unit in sequences.yaml
