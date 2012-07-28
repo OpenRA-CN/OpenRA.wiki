@@ -26,11 +26,11 @@ Before you post this information on the forum or IRC, please READ THE FIRST LINE
 
 If the exception mentions a `desync', please also post sync.log, which you will find in the same directory, and get everyone else who was playing the game to post it too. the sync log is only useful if we have multiple players submit their log.
 
-#"No Valid Techniques"
+#"No Valid Techniques" or "Unsupported GPU"
 This error occurs if the game cannot start OpenGL.
 This could occur for a number of reasons, depending on your operating system and graphics card
 
-* You need the most up to date graphics drivers, EXCEPT if you have an ATI card. In particular, the Intel drivers that are bundled with windows do not include *any* OpenGL support. See your graphics card vendor website to download the latest drivers.
+* You need the most up to date graphics drivers, EXCEPT if you have an ATI card. In particular, the Intel drivers that are bundled with Windows ("Vendor: Microsoft Corporation") do not include *any* OpenGL support. See your graphics card manufacturer website to download the latest drivers.
 * You have an old graphics card that doesn't support OpenRA. Although OpenRA may look like an old game, we make use of modern hardware capabilities. We require Shader Model 2.0, which means that nothing before about 2004, and some more recent cards WILL NOT WORK.
 * Compiz causes issues with OpenGL applications on Linux. This is a bug in Compiz itself, which they appear to have no interest in fixing. You will need to disable Compiz before running OpenRA.
 
@@ -47,11 +47,11 @@ If your mouse cursor, fog or icons do look corrupted try using the Cg Toolkit re
 
 Known issue with 64-bit Catalyst 10.8 driver. Try downgrading to 10.7 to fix the problem.
 
-# My perfomance sucks
+# My performance sucks
 OpenRA is a work in progress, and we are doing our best to improve performance.
 To help us fix this, we will need some information from you.
 
-* Enable the perfomance graph (from the main menu → Settings → Debug → Show Perfomance Information) and note your average Tick and Render times in a game.
+* Enable the performance graph (from the main menu → Settings → Debug → Show Performance Information) and note your average Tick and Render times in a game.
 * Your perf.log from the logs directory above
 * Your computer specs (CPU and Graphics card are most important).
 
@@ -66,7 +66,7 @@ Please report yours to http://bugs.open-ra.org with the following crucial detail
 * If it's a crash, the contents of exception.log.
 
 # Can the server and clients be running different versions?
-No. While there are currently no checks in place for this, it is advised that you only run identical versions of the game when playing multi-player games. While the network protocol may not change, differences in unit behavior between versions can cause desynchronisation between clients.
+No. While there are currently no checks in place for this, it is advised that you only run identical versions of the game when playing multi-player games. While the network protocol may not change, differences in unit behavior between versions can cause desynchronization between clients.
 
 # How can I help?
 Get involved. There are a few ways you can do this.
