@@ -49,6 +49,8 @@ Maps are created in a '.``oramap' extension, these files basically work as a '.z
       <br><code>info: if you want the map to appear in the main menu background of the game. type: boolean</code>
    * Type
       <br><code>info: what type the map is. type: enum (Conquest, ...)</code>
+   * RequiresMod
+      <br><code>info: what mod the map is (optional). type: string</code>
 * Players
    * PlayerReference
       * Name
