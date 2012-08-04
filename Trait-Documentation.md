@@ -1,8 +1,6 @@
-This information can all be extracted from the source code, but that's not very accessible for modders. 
+This information can all be extracted from the source code or by browsing the *.yaml files in https://github.com/OpenRA/OpenRA/blob/master/mods/ra/ or your local files, but that's not very accessible for modders.
 
 ### Quickly tell us which trait you want to get explained!
-
-
 
 ### Partial Documentation of traits (In Progress)
 Documentation: Valid as of 6/02 test branch. (Plus some out of 6/28)
