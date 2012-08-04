@@ -24,7 +24,7 @@ Need:
 
 ☑	Translator
 
-☐	Original Images
+☑	[textless icons](http://www.sleipnirstuff.com/forum/viewtopic.php?t=15353)
 
 ###Audio | (5%)
 Current Objective: Synchronizing Schedules
