@@ -1,6 +1,6 @@
 To load subobjects in your trait class, while using as much of the FieldLoader machinery as possible, do something like this:
 
-```C#
+```
 // the subobject -- needs to be trivially constructible, and its fields should be understood by FL.
 public class Obj
 { 
@@ -23,4 +23,3 @@ public class MyScriptInfo : ... whatever
     }
 }
 ```
-
