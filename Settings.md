@@ -1,7 +1,7 @@
 ### Default settings.yaml values
 As of playtest-20110501, the following settings.yaml values were supported and had the specified defaults:
 
-
+```
 	Player:
 		Name: Newbie
 		Color1: 255,255,160,238
@@ -49,16 +49,17 @@ As of playtest-20110501, the following settings.yaml values were supported and h
 
 	Keyboard:
 		ControlGroupModifier: Ctrl
-
+```
 
 ### Setting a custom fullscreen resolution
-Under the Graphics: category, set
-
+```
+	Graphics:
 		Mode: Fullscreen
 		FullscreenSize: <CUSTOM WIDTH>,<CUSTOM HEIGHT>
+```
 
 ### Using the Cg Renderer
-
-Under the Graphics: category, set
-
+```
+	Graphics:
 		Renderer: Cg
+```
