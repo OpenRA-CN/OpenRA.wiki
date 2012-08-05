@@ -58,78 +58,44 @@ This map can be downloaded [here](http://www.etterskudd.net/openra/buildings.ora
 More advanced version of this game, with custom buildings, different sound, HackAI (change in AI production), natives can be found here as [file](http://www.etterskudd.net/openra/tutorial%20plus1.oramap), and here the [source](http://pastebin.com/WqwzQVTU)
 
 # Map.yaml Documentation
-* Standard information
-   * Selectable
-      <br><code>info: if the map should be listed in-game. type: boolean</code>
-   * MapFormat
-      <br><code>info: unknown. type: integer</code>
-   * Title 
-      <br><code>info: title of the map. type: string</code>
-   * PlayerCount
-      <br><code>info: number of players. type: integer</code>
-   * Tileset 
-      <br><code>info: which tileset the map uses. type: enum (TEMPERAT, INTERIOR, SNOW) </code>
-   * MapSize
-      <br><code>info: size of the map. type: integer. format: int, int</code>
-   * TopLeft 
-      <br><code>info: where the map starts. type: 2d-location</code>
-   * BottomRight 
-      <br><code>info: where the map ends. type: 2d-location</code>
-   * UseAsShellmap 
-      <br><code>info: if you want the map to appear in the main menu background of the game. type: boolean</code>
-   * Type
-      <br><code>info: what type the map is. type: enum (Conquest, ...)</code>
-   * RequiresMod
-      <br><code>info: what mod the map is (optional). type: string</code>
-* Players
-   * PlayerReference
-      * Name
-         <br><code>info: name of the player (have nothing to do with in-game). type: string</code>
-      * Palette
-         <br><code>Name of a palette to use -- see system.yaml for world-defined palettes.</code>
-      * OwnsWorld
-         <br><code>Whether this player owns the world (trees, etc). This is used just for the Neutral player. type: boolean</code>
-      * NonCombatant
-         <br><code>Whether this player should be considered for victory conditions, player listing, etc. type: boolean</code>
-      * Playable
-         <br><code>info: if these player is playable or not. type: boolean</code>
-      * DefaultStartingUnits
-         <br><code>info: if this player will start with a MCV or not. type: boolean</code>
-      * AllowBots
-         <br><code>Whether this player can be played by a bot, set to false on island maps. type: boolean</code>
-      * LockRace
-         <br><code>info: if the race is locked for this player. type: boolean</code>
-      * Race
-         <br><code>info: what race that is default selected. enum (allies, soviet)</code>
-      * LockColor
-         <br><code>info: if the color for this player is locked or not. type: boolean</code>
-      * Color, Color2 -- defunct, use an HSLR ColorRamp instead.
-      * ColorRamp
-         <br><code>info: default color for this player. type: integer. format: int,int,int,int. H,S,L,R</code>
-      * InitialCash
-         <br><code>info: starting cash for this player. format: integer</code>
-      * Allies
-         <br><code>info: the allies the player have. type: string (list of player names)</code>
-      * Enemies
-         <br><code>info: the enemies the player have. type: string (list of player names)</code>
-   * Actors
-      * ActorID
-         * Location
-         * Owner
-   * Waypoints -- defunct. Use actors of type 'mpspawn'.
-   * Smudges
-   * Rules
-   * Sequences
-   * Weapons
-   * Voices
+* `Selectable:` if the map should be listed in-game (true/false)
+* `MapFormat:` current version is 5, if the editor detects a lower number it will try to upgrade it
+* `Title:` Name of the map shown in map selector.
+* `PlayerCount:` Number of players
+* `Tileset:` for RA it can be either TEMPERAT, INTERIOR or SNOW; CnC has TEMPERAT, DESERT, WINTER
+* `MapSize:` size of the map which has to be two integers dividable by eight separated by commas
+* `TopLeft:` where the map starts (type: 2D-location)
+* `BottomRight:` where the map ends (type: 2D-location)
+* `UseAsShellmap:` set to `true` if you want the map to appear in the main menu background of the game
+* `Type:` can be Conquest (default), King of the Hill (KotH), Minigame or Mission
+* `RequiresMod:` can be set to the mod string (optional)
+```
+Players:
+	PlayerReference:
+```
+* `Name:` internal name of the player (mostly for single player mission)
+* `Palette:` name of a palette to use -- see system.yaml for world-defined palettes.
+* `OwnsWorld:` Whether this player owns the world (trees, etc). This should be only set to `true` for the Neutral player.
+* `NonCombatant:` Whether this player should be considered for victory conditions, player listing (type: boolean)
+* `Playable:` set to `true` to make human players be able to choose in lobby
+* `DefaultStartingUnits:` if this player will start with a MCV or not (type: boolean)
+* `AllowBots:` Whether this player can be played by a bot, set to `false` on island maps to avoid massive lag because of the broken pathfinder and the AIs inability to use aircraft or ships.
+* `LockRace:` if the faction is locked for this player. (type: boolean)
+* `Race:` what faction that is default selected, e.g. `allies` or `soviet` for RA
+* `LockColor:` if the color for this player is locked or not. Useful for singleplayer missions (type: boolean)
+* `ColorRamp:` default color for this player. (type: integer; format: int,int,int,int = H,S,L,R)
+* `InitialCash:` starting cash for this player. (format: integer) default is 5000
+* `Allies:` list of player names the player is allied with (type: string)
+* `Enemies:` list of player names the player has to defeat (type: string)
 
-More can be found at the [ Trait Documentation]( Trait Documentation).
+More can be found at the [Trait Documentation](Trait Documentation). You can define new units and override all game rules. Some examples are collected below.
 
 ## Oil setting
 
 The Green Field settings from Hamb and DraLUSAD, all pasted [here](http://pastebin.com/MU4tmrkY):<br>
-First of remove the buildings not wanted:<br>
+First of remove the buildings not wanted with `-` being a negation. The `Prerequisites:` adds a new dependency to the tech tree.
 
+```
 Rules:
 	PROC:
 		Buildable:
@@ -143,11 +109,11 @@ Rules:
 	WEAP:
 		Buildable:
 			Prerequisites: Faction Center
+```
 
-The `-` means you need to have faction center to build<br>
+This adds a new building to the tech tree:
 
-	DOME:
-		Buildable:
+```
 	OILB:
 		Buildable:
 			Queue: Building
@@ -174,8 +140,10 @@ The `-` means you need to have faction center to build<br>
 			Amount: 30
 		ProvidesCustomPrerequisite:
 			Prerequisite: Faction Center
+```
 
-But to balance you should also make so the AI builds them, and how much they should focus on building them.<br>
+But to balance you should also make so the AI builds them, and how much they should focus on building them.
+
 ```
 	Player:
 		PlayerResources:
@@ -195,7 +163,7 @@ But to balance you should also make so the AI builds them, and how much they sho
 ```
 
 ## FCOM with super view
-The strange soviet building, and also with view that covers the whole map
+Adds the strange soviet building which can be only found in RA's single-player mission to the build menu and allows it to reveal the whole map.
 
 ```
 	FCOM:
