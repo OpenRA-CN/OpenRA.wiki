@@ -17,7 +17,7 @@ After the `Game.Mods=` you should declare which mod(s) you want to load, as expl
 
 The Game.Mods argument lets you specify a list of mods to load. The order they are specified is important; they are loaded in order, so the ones later in the list override earlier items.
 
-For example, to load the game with the `ra_perf' mod, which adds some debugging maps to ra, you would use `Game.Mods=ra,ra_perf`
+For example, to load the game with the `ra_perf` mod, which adds some debugging maps to ra, you would use `Game.Mods=ra,ra_perf`
 
 ra_perf simply adds maps to ra, it can not be run as a stand alone mod.
 For example, the game will crash if you try to launch it with `Game.Mods=ra_perf`
