@@ -1,0 +1,18 @@
+Download the latest installer from the [official website](http://open-ra.org/download)
+
+The installer will fetch everything else you need. If you have trouble, make sure you have:
+* A working OpenGL driver
+* .NET 3.5 SP1 (or Mono >= 2.6)
+
+To play, use the start menu shortcuts placed under "OpenRA". The game will download (recommended) or rip the content files from an installation CD.
+
+### Firewalls:
+* The server listens on TCP port 1234. If you're behind a firewall, you'll want to tell it about that. If 1234 is not a convenient port, you can choose to use a different port when creating a game session. ListenPort is the local port we'll actually listen on when you host a game. ExternalPort is the port we'll advertise to the master server. It's important that this matches whatever your router is configured to forward, so that players can join. The master server will check whether your game can be reached.
+
+### Folders:
+* Put custom maps into `My Documents\OpenRA\maps\ra`
+* Gamefiles are put into `My Documents\OpenRA\Content\ra`
+* Logfiles can be found at `My Documents\OpenRA\Logs`
+* Replays are saved into `My Documents\OpenRA\Replays`
+* OpenRA.TilesetBuilder.exe will save to `My Documents\OpenRA\Tilesets`
+* [Settings](Settings) are stored at `My Documents\OpenRA\settings.yaml`
