@@ -21,7 +21,7 @@ Save map
 Maps are created in a '.oramap' extension, these files basically work as a '.zip' archive. You can open these files with an archive program such as [http://www.7-zip.org/](7-Zip). Each map contains a 'map.yaml' and 'map.bin'. The 'map.yaml' which contains basic information about the map. You can open the '.yaml' file with just a normal text editor as it only contains text. You can change the data in this file to your own liking. The maps are a little hard to find, in Windows Vista its in `C:\Users\*username*\AppData\Local\VirtualStore\Program Files\OpenRA\mods\ra\maps`. On Mac you have to Right click the openra icon -> Show package contents -> go Resources/mods/ra etc, and put maps where you find the other maps.
 
 # Advanced Editing
-The .yaml file you unzipped can be open in Wordpad or another editor that does not mess up with tab indention. (notepad++ is suggested a lot better than wordpad) It is in this map you can change more settings, have a look at it opened:
+The .yaml file you unzipped can be open in Wordpad or another editor that does not mess up with tab indention. ([http://notepad-plus-plus.org/](notepad++) is suggested a lot better than wordpad) It is in this map you can change more settings, have a look at it opened:
 ![yaml file](http://www.etterskudd.net/openra/start41.png)
 as you can see there is now player-settings. And that needs to be set, along with other options.
 You should change map to Minigame, and also insert the settings for players
