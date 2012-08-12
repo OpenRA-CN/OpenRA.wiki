@@ -62,7 +62,7 @@ More advanced version of this game, with custom buildings, different sound, Hack
 * `MapFormat:` current version is 5, if the editor detects a lower number it will try to upgrade it
 * `Title:` Name of the map shown in map selector.
 * `PlayerCount:` Number of players
-* `Tileset:` for RA it can be either TEMPERAT, INTERIOR or SNOW; CnC has TEMPERAT, DESERT, WINTER
+* `Tileset:` for RA it can be either TEMPERAT, INTERIOR or SNOW; CnC has TEMPERAT, DESERT, WINTER; D2K has ARRAKIS
 * `MapSize:` size of the map which has to be two integers dividable by eight separated by commas
 * `TopLeft:` where the map starts (type: 2D-location)
 * `BottomRight:` where the map ends (type: 2D-location)
