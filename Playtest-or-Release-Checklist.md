@@ -26,7 +26,7 @@
   - Login to the build server, and deploy it.
 
 ```
-    $ ssh build@build.open-ra.org
+    $ ssh -A build@build.open-ra.org
     
     $ cd openra-package/
     $ ./checkout-and-build.sh yourtag
