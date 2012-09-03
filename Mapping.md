@@ -328,5 +328,8 @@ Have a look at https://github.com/OpenRA/OpenRA/blob/bleed/OpenRA.Mods.RA/Missio
 * Coordinates is the first horizontal then vertical from upper left corner
 * More hints can be found in the [system.yaml file](https://github.com/OpenRA/OpenRA/blob/master/mods/ra/rules/system.yaml)
 
+## Inspiration / Ideas
+Have a look at [[Mapping modding Ideas]] for 100+ ideas for mods and maps.
+
 # Questions
 Feel free to ask us in [IRC](http://webchat.freenode.net/?channels=openra&uio=d4) and the [forums](http://www.sleipnirstuff.com/forum/viewforum.php?f=83). Upload your maps to the http://content.open-ra.org for feedback!
