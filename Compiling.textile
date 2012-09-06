@@ -4,6 +4,6 @@ This page assumes you're going to be building from sources. If you just want to 
 # Build it (with msbuild, make or "Visual Studio 2010 C# Express":http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-csharp-express, "MonoDevelop":http://monodevelop.com/ if you like a IDE)
 # Enjoy.
 
-The game won't start if it can't find some "external dependencies":MinimumSystemRequirements. You can find them in thirdparty/ folder which has to be copied into in OpenRA root folder. Windows might need some extra DLLs that you can just copy from OpenRA's binary packages. See " Game Content": Game Content on how to obtain the content files.
+The game won't start if it can't find some "external dependencies":MinimumSystemRequirements. You can find them in thirdparty/ folder which has to be copied into in OpenRA root folder. Windows might need some extra DLLs that you can just copy from OpenRA's binary packages. See "Game Content":Game Content on how to obtain the content files.
 
 We run in windowed mode by default, even at "full screen", because the debugging experience is much nicer (you don't lose your device when you Alt+Tab, etc)
