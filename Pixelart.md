@@ -1,11 +1,14 @@
 OpenRA comes with a easy understandable [map editor](Mapping). With this tool you can create or edit maps that already exist. Though there is a limit of what you can do in this program, we'll try to cover the most things in this document. Right now OpenRA does not provide graphical tools for SHP editing, however it's command line tools allow you to convert 8-bit PNGs with an indexed palette (this is important) to SHP files so you can use the image editor of your choice to do the actually editing and OpenRA's tool for conversion. You can even use scripts or interface it with source code from OpenRA.Game.exe to automatize this. There are also other tools like [SHP Builder](http://www.ppmsite.com/?go=shpbuilderinfo) (can only view/edit, but not save in RA1/TD SHP) or [XCC Utilities](http://xhp.xwis.net/) that have a graphical interface.
 
 # How to use OpenRA Utility?
-While Linux user should be familiar with the command line and simply add `mono` or `mono --debug` (additional information if something goes wrong) in front of all the following commands. Windows user run **cmd.exe**. Simply double clicking OpenRA.Utility.exe will not work as it is not GUI tool.
+Linux users are normally familiar with the command line ("terminal" application), so they should simply add `mono` or `mono --debug` (additional information if something goes wrong) in front of all the following commands. Another note for Linux is that the files are normally found in `/usr/share/openra`. `cd` to there instead. 
+
+Windows users should run **cmd.exe**. Simply double clicking OpenRA.Utility.exe **will not work** as it is not a GUI-capable application. 
 
 Navigate to your OpenRA directory: `cd Program Files` `cd OpenRA`
 Execute OpenRA.Utility.exe to see a help windows with it's syntax: `OpenRA.Utility.exe`
 ```
+
 Usage: OpenRA.Utility.exe [OPTION] [ARGS]
 
   --settings-value KEY     Get value of KEY from settings.yaml
