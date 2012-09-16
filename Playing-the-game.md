@@ -5,7 +5,7 @@ The best way to learn how to play this game is by watching players play this.
 
 ## Short
 
-[controls](https://github.com/OpenRA/OpenRA/wiki/Controls)
+[Controls](https://github.com/OpenRA/OpenRA/wiki/Controls)
 
 ## Videos
 
@@ -30,7 +30,3 @@ _note: those videos with commentary are not examples of well-played games. --chr
 ## Others
 And if you come to irc and the forum we will help you more.
 Sometimes the game could crash, drop by in IRC and we will tell you why...
-
-## Todo
-* Screenshots ingame
-* inspiration from http://zero-k.info/Wiki/NewbieGuide
