@@ -5,5 +5,6 @@ This page assumes you're going to be building from sources. If you just want to 
 # Enjoy.
 
 The game won't start if it can't find some "external dependencies":MinimumSystemRequirements. You can find them in thirdparty/ folder which has to be copied into in OpenRA root folder. Windows might need some extra DLLs that you can just copy from OpenRA's binary packages. See "Game Content":https://github.com/OpenRA/OpenRA/wiki/Game-Content on how to obtain the content files.
+Under Linux you can use `gacutil` tool (root permissions are required) to cache all DLLs so you will not have to care about them next time when you compile OpenRA: ```gacutil -i <*.dll>``` Where <*.dll> is every .dll file you can find in thirdparty/.
 
 We run in windowed mode by default, even at "full screen", because the debugging experience is much nicer (you don't lose your device when you Alt+Tab, etc)
