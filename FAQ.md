@@ -24,7 +24,7 @@ Crash Log: Depending on your operating system, this will be in a different locat
 
 Before you post this information on the forum or IRC, please READ THE FIRST LINE OF THE EXCEPTION LOG and CHECK THE COMMON ISSUES BELOW. If you have a problem that is not mentioned here, please let us know on the forum or in IRC.
 
-If the exception mentions a `desync', please also post sync.log, which you will find in the same directory, and get everyone else who was playing the game to post it too. the sync log is only useful if we have multiple players submit their log.
+If the exception mentions a `out of sync', please also post sync.log, which you will find in the same directory, and get everyone else who was playing the game to post it too. the sync log is only useful if we have multiple players submit their log.
 
 #"No Valid Techniques" or "Unsupported GPU"
 This error occurs if the game cannot start OpenGL.
