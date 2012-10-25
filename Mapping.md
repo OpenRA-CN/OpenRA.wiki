@@ -1,4 +1,4 @@
-**Warning:** new playtests removes your maps, make backup somewhere safe.
+**Warning:** new versions can remove your maps, make backup somewhere safe.
 
 OpenRA comes with a easy understandable map editor. With this tool you can create or edit maps that already exist. Though there is a limit of what you can do in this program, we'll try to cover the most things in this document. You may want to have a look at [Pixelart](Pixelart) or the [Modding Guide](Modding Guide) to dig deeper as OpenRA allows heavily modified maps with new units or new game modes.
 
@@ -18,7 +18,8 @@ Save map
 ![Start up3](http://www.etterskudd.net/openra/start3.png)
 
 # File Format
-Maps are created in a '.oramap' extension, these files basically work as a '.zip' archive. You can open these files with an archive program such as [http://www.7-zip.org/](7-Zip). Each map contains a 'map.yaml' and 'map.bin'. The 'map.yaml' which contains basic information about the map. You can open the '.yaml' file with just a normal text editor as it only contains text. You can change the data in this file to your own liking. The maps are a little hard to find, in Windows Vista its in `C:\Users\*username*\AppData\Local\VirtualStore\Program Files\OpenRA\mods\ra\maps`. On Mac you have to Right click the openra icon -> Show package contents -> go Resources/mods/ra etc, and put maps where you find the other maps.
+Maps are created in a '.oramap' extension, these files basically work as a '.zip' archive. You can open these files with an archive program such as [http://www.7-zip.org/](7-Zip). Each map contains a 'map.yaml' and 'map.bin'. The 'map.yaml' which contains basic information about the map. You can open the '.yaml' file with just a normal text editor as it only contains text. You can change the data in this file to your own liking. The maps are a little hard to find, in Windows Vista its in `C:\Users\*username*\AppData\Local\VirtualStore\Program Files\OpenRA\mods\ra\maps`. On Mac you have to Right click the openra icon -> Show package contents -> go Resources/mods/ra etc, and put maps where you find the other maps.<br>
+When you create a map, make sure it's ```<name>.oramap``` does not contain spaces. Spaces bring troubles while packaging or at content sites.
 
 # Advanced Editing
 The .yaml file you unzipped can be open in any editor that does not mess up with tab indention. [notepad++](http://notepad-plus-plus.org)(note:Notepad++ will insert tabs as indent by default, making YAML not valid (it will mark the invalid line in red). If you use it as .yml editor you should setup "substitute with spaces" in preferences.) is suggested a lot better than wordpad It is in this map you can change more settings, have a look at it opened:
@@ -330,6 +331,9 @@ Have a look at https://github.com/OpenRA/OpenRA/blob/bleed/OpenRA.Mods.RA/Missio
 
 ## Inspiration / Ideas
 Have a look at [[Mapping modding Ideas]] for 100+ ideas for mods and maps.
+
+## Updates
+Since release-20121019, Copy/Paste selection tool is supported in Editor.
 
 # Questions
 Feel free to ask us in [IRC](http://webchat.freenode.net/?channels=openra&uio=d4) and the [forums](http://www.sleipnirstuff.com/forum/viewforum.php?f=83). Upload your maps to the http://content.open-ra.org for feedback!
