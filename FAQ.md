@@ -18,9 +18,9 @@ We're sorry to hear that
 Telling us "my game crashed, you suck" is not helpful. Please follow the steps below to collect the basic information we need to help you.
 Game Version: You can see this on the main menu
 Crash Log: Depending on your operating system, this will be in a different location
-* Windows: My Documents\OpenRA\Logs\exception.log
-* Mac OSX: ~/Library/Application Support/OpenRA/Logs/exception.log
-* Linux: ~/.openra/Logs/exception.log
+* Windows: `My Documents\OpenRA\Logs\exception.log`
+* Mac OSX: `~/Library/Application Support/OpenRA/Logs/exception.log`
+* Linux: `~/.openra/Logs/exception.log`
 
 Before you post this information on the forum or IRC, please READ THE FIRST LINE OF THE EXCEPTION LOG and CHECK THE COMMON ISSUES BELOW. If you have a problem that is not mentioned here, please let us know on the forum or in IRC.
 
