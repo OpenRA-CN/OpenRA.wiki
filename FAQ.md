@@ -40,7 +40,7 @@ If you are sure that none of the above issues apply, create a forum thread or se
 This error occurs can occur if you have outdated graphics drivers under Windows. See the point above on updating them.
 
 # Transparency is not rendered correctly
-If your mouse cursor, fog or icons do look corrupted try using the Cg Toolkit renderer. Start OpenRA.Game.exe with the command line parameter `Graphics.Renderer=Cg` or change your [[Settings]]. It turned out that this was a but in the Gl renderer which has been fixed in release-20121019.
+If your mouse cursor, fog or icons do look corrupted try using the Cg Toolkit renderer. Start OpenRA.Game.exe with the command line parameter `Graphics.Renderer=Cg` or change your [[Settings]]. It turned out that this was a bug in the GL renderer which has been fixed in release-20121019.
 
 # Strange rendering bugs with ATI card
 > CnC is unplayable and in RA trees, submarines, shock troopers, tesla tanks, badger bombers and all ballistic stuff like missiles, cannon shells ... won't render properly. Instead there are random animations of stuff being blown up or infantry replacing trees. The badger bomber being replaced with 4 burning infantry...
