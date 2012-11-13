@@ -13,6 +13,7 @@ The best way to learn how to play this game is by watching players play this.
 * [video 2 with commentary](http://www.youtube.com/watch?v=NWm4HAwSJsA)
 * [video 3 commentary](http://www.youtube.com/watch?v=SiAXecvfVEk)
 * [video 4](http://www.youtube.com/watch?v=3FBvv13yjvw)
+* [Guide] (https://github.com/OpenRA/OpenRA/wiki/The-New-Player's-Guide-to-OpenRA)
 
 _note: those videos with commentary are not examples of well-played games. --chrisf_
 
