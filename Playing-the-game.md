@@ -1,4 +1,3 @@
-## Introduction
 The best way to learn how to play this game is by watching other players [recorded games](http://content.open-ra.org/?p=replays).
 
 ## Winning tips
