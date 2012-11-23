@@ -3,7 +3,6 @@
   - Each patch should have been *tested* by its author, on at least the platform they run. If the patch is fixing something platform-specific on some *other* platform, it *must* have been tested there, otherwise you're just making stuff up.
   - Check for interactions between features. Many of these have been wrong, at least historically -- build/sell sell/capture etc.
   - Check for copypasta with simian and/or eyeballs.
-  - 
 
 * Does it build?
   - Check on both Windows and Mac/Linux.
