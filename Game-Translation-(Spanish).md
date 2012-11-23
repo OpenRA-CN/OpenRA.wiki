@@ -20,15 +20,13 @@ The objective of this translation is to change the images in the game interface 
 
 Need:
 
-☑	
-
 ☑	Translator
 
 ☑	[textless icons](http://www.sleipnirstuff.com/forum/viewtopic.php?t=15353)
 
-☑       render text with FreeType everywhere (START/STOP/00:10 etc. is already)
+☑       render text with FreeType everywhere (like START/STOP/00:10 etc. is already, requires programmer)
 
-☑       or paint the text on the icons and replace them
+☑       or paint the text on the icons and replace them (requires artist)
 
 alternatively 
 
