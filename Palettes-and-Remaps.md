@@ -16,9 +16,11 @@ The following traits can be added to the World actor. This is the most basic pal
 
 RA/CnC ShadowIndex is both at 4, the color does not matter as it is replaced by the engine. 3 is used by the GPS dots that were introduced in OpenRA.
 
-The index that is mapped to a transparent shadow can also be defined in `cursors.yaml`:
+```
+ShadowIndex: <integer>
+```
 
-        ShadowIndex: <integer>
+The index that is mapped to a transparent shadow can also be defined in `cursors.yaml`:
 
 	PaletteFromCurrentTileset:
 		Name: <string>                    # Internal palette name
@@ -53,9 +55,9 @@ This trait takes the specified base palette and remap index. It and creates a pa
 
 OpenRA supports remappable ranges for player colors that can be defined RemapIndex with .
 
-* ra: A ramp of 16 colors, starting at index 80 (default): `80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95`
-* d2k: A reversed ramp of 16 colors, starting at index 255: `255, 254, 253, 252, 251, 250, 249, 248, 247, 246, 245, 244, 243, 242, 241, 240`
-* cnc: Two ramps of 8 colors each, starting at index 176: `176, 178, 180, 182, 184, 186, 189, 191, 177, 179, 181, 183, 185, 187, 188, 190`
+* **ra:** A ramp of 16 colors, starting at index 80 (default): `80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95`
+* **d2k:** A reversed ramp of 16 colors, starting at index 255: `255, 254, 253, 252, 251, 250, 249, 248, 247, 246, 245, 244, 243, 242, 241, 240`
+* **cnc:** Two ramps of 8 colors each, starting at index 176: `176, 178, 180, 182, 184, 186, 189, 191, 177, 179, 181, 183, 185, 187, 188, 190`
 
 
 ### Required palettes
