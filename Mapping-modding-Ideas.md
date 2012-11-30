@@ -1,4 +1,4 @@
-## Ideas and brainstorming
+Ideas and brainstorming:
 *     Map with one defending and one attacking with different income
 *     Map with only air
 *     Commandoes mission, only tanyas
@@ -103,3 +103,4 @@
 *     crazy dogs, they last more bullets and run faster, a new breed has come. Russian scientists made it, the allies stole it
 *     Sonar dolphins help you take out the subs for the Queens visit...
 *     A mother ant in role of a transporter, with 30 units to deploy
+*     Defense of the Allies (DotA) mimicking the popular Warcraft 3 mod [Defense of the Ancients](http://en.wikipedia.org/wiki/Defense_of_the_Ancients)
