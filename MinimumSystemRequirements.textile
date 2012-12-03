@@ -7,6 +7,7 @@ Shader Model 2.0 capable GPU (Radeon 9500+ / GeForce FX5200+ / GMA X3100+)
 Sound
 3 Button Mouse
 Network Card (desirable)
+Display capable of at least 1024x768
 
 <h3>Operating Systems and Dependencies:</h3>
 
@@ -21,7 +22,7 @@ Network Card (desirable)
 * "Cg Toolkit":http://developer.download.nvidia.com/cg/Cg_2.2/Cg-2.2_October2009.dmg
 
 <h4>Ubuntu 9.10</h4>
-* libglfw2
+* libsdl*
 * "Cg Toolkit":http://developer.nvidia.com/object/cg_download.html 
 * libmono-* (Note: you dont need all of them, but it works with all of them)
 * libopenal1
