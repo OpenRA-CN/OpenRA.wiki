@@ -68,6 +68,15 @@ Please report yours to http://bugs.open-ra.org with the following crucial detail
 # Can the server and clients be running different versions?
 No. While there are currently no checks in place for this, it is advised that you only run identical versions of the game when playing multi-player games. While the network protocol may not change, differences in unit behavior between versions can cause desynchronization between clients.
 
+# Will there be a Tiberian Sun/Red Alert 2 Yuris Revenge Mod?
+This depends on:
+
+1. [Voxel](http://en.wikipedia.org/wiki/Voxel) support
+1. Isometry
+1. SHP file format changes (see https://github.com/katzsmile/OpenRA)
+
+which is a huge lot of work and currently not on the agenda. You patches are welcome however.
+
 # How can I help?
 Get involved. There are a few ways you can do this.
 
