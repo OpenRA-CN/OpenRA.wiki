@@ -35,14 +35,14 @@ Some Voice are currently extracted from [Arda 0.1](http://www.stuffhost.de/files
 * Russian: outdated, broken, based on [translation by Riderr3, OpenRA version 20110906](http://riderr3.ucoz.ru/index/perevod/0-20)
 
 # Command & Conquer
-Nyerguds provides many language addons at his [Command & Conquer Gold: Project 1.06](http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/)
+Nyerguds provides many language addons for his [Command & Conquer Gold: Project 1.06](http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/) that are contributed by various fans.
 ## Voices
 * British English: ?% (Nyerguds)
 * English: 100% (OpenRA)
 * French: 100% (Nyerguds)
 * German: 100% (Nyerguds)
 * Japanese: 100% (Nyerguds)
-* Spanish: 100% (Nyerguds)OpenRA 
+* Spanish: 100% (Nyerguds)
 * Portugese: ?% (Nyerguds)
 
 ## Tooltips
