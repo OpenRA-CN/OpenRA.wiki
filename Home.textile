@@ -37,5 +37,5 @@ h2. Development Topics
 
 h2. User projects
 
-* [[Game Translation (Spanish)]] -- Increasing game accessibility.
+* [[Translation]] -- Increasing game accessibility.
 * [[Game Sound]] -- Increasing player interaction.
