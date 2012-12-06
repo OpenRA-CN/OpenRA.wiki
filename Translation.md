@@ -24,15 +24,15 @@ Some Voice are currently extracted from [Arda 0.1](http://www.stuffhost.de/files
 
 ## Tooltips
 * English: 100% (OpenRA)
-* French: 90% based on [release 2012-03-15 fan translation](http://www.timeofwar.com/downloads.php?id=1156)
+* French: 90% based on [OpenRA release 2012-03-15 translation by Psychoyuri](http://www.timeofwar.com/downloads.php?id=1156)
 * German: 1% (just some strings to test things)
-* Russian: 90% based on [fan translation by Riderr3, OpenRA version 20110906](http://riderr3.ucoz.ru/index/perevod/0-20)
+* Russian: 90% based on [translation by Riderr3, OpenRA version 20110906](http://riderr3.ucoz.ru/index/perevod/0-20)
 
 ## Menus
 * English: 100% (OpenRA)
-* French: outdated, broken, based on [fan translation by Riderr3, OpenRA version 20110906](http://riderr3.ucoz.ru/index/perevod/0-20)
+* French: outdated, broken, based on [OpenRA release 2012-03-15 translation by Psychoyuri](http://www.timeofwar.com/downloads.php?id=1156)
 * German: 5% (just some strings to test things)
-* Russian: outdated, broken, based on [release 2012-03-15 fan translation](http://www.timeofwar.com/downloads.php?id=1156)
+* Russian: outdated, broken, based on [translation by Riderr3, OpenRA version 20110906](http://riderr3.ucoz.ru/index/perevod/0-20)
 
 # Command & Conquer
 Nyerguds provides many language addons at his [Command & Conquer Gold: Project 1.06](http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/)
@@ -42,13 +42,13 @@ Nyerguds provides many language addons at his [Command & Conquer Gold: Project 1
 * French: 100% (Nyerguds)
 * German: 100% (Nyerguds)
 * Japanese: 100% (Nyerguds)
-* Spanish: 100% (Nyerguds)
+* Spanish: 100% (Nyerguds)OpenRA 
 * Portugese: ?% (Nyerguds)
 
 ## Tooltips
 * English: 100% (OpenRA)
-* Russian: 100% based on [release 2012-03-15 fan translation](http://www.timeofwar.com/downloads.php?id=1156)
+* Russian: 100% based on [translation by Riderr3, OpenRA version 20110906](http://riderr3.ucoz.ru/index/perevod/0-20)
 
 ## Menus
 * English: 100% (OpenRA)
-* Russian: outdated, broken, based on [release 2012-03-15 fan translation](http://www.timeofwar.com/downloads.php?id=1156)
+* Russian: outdated, broken, based on [translation by Riderr3, OpenRA version 20110906](http://riderr3.ucoz.ru/index/perevod/0-20)
