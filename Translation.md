@@ -47,8 +47,8 @@ Nyerguds provides many language addons at his [Command & Conquer Gold: Project 1
 
 ## Tooltips
 * English: 100% (OpenRA)
-* French: 100% based on [release 2012-03-15 fan translation](http://www.timeofwar.com/downloads.php?id=1156)
+* Russian: 100% based on [release 2012-03-15 fan translation](http://www.timeofwar.com/downloads.php?id=1156)
 
 ## Menus
 * English: 100% (OpenRA)
-* French: outdated, broken, based on [fan translation by Riderr3, OpenRA version 20110906](http://riderr3.ucoz.ru/index/perevod/0-20)
+* Russian: outdated, broken, based on [release 2012-03-15 fan translation](http://www.timeofwar.com/downloads.php?id=1156)
