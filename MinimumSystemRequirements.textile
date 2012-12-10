@@ -13,9 +13,10 @@ Display capable of at least 1024x768
 
 <h4>Windows XP, Vista, 7(x86 and x64)</h4>
 * <A href="http://www.microsoft.com/downloads/details.aspx?FamilyID=AB99342F-5D1A-413D-8319-81DA479AB0D7&displaylang=en">.NET Framework >= 3.5-SP1</a>
-* Tao Framework (included in thirdparty/Tao/) (Tao.OpenGL, Tao.OpenAL, Tao.SDL, Tao.FreeType, Tao.Cg are used)
+* Tao Framework (included in thirdparty/Tao/) (Tao.OpenGL, Tao.OpenAL, Tao.SDL, customized Tao.FreeType, Tao.Cg are used)
 * <a href="http://connect.creativelabs.com/openal/Downloads/oalinst.zip">OpenAL >= 1.1</a>
 * <a href="http://developer.download.nvidia.com/cg/Cg_2.2/Cg-2.2_October2009_Setup.exe">Cg Toolkit >= 2.1</a>
+* <a href="http://www.libsdl.org/release/SDL-1.2.15.zip">SDL >= 1.2</a>
 
 <h4>Mac OS X 10.6</h4>
 * "Mono Framework":http://ftp.novell.com/pub/mono/archive/2.6.1/macos-10-x86/1/MonoFramework-2.6.1_1.macos10.novell.x86.dmg
