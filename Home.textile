@@ -34,8 +34,4 @@ h2. Development Topics
 * [[Playtest or Release Checklist]]
 * [[Hacky AI]] -- Thoughts on OpenRA's AI and where to go next with it.
 * [[Reverse Engineering]] -- documentation on Westwood game files
-
-h2. User projects
-
 * [[Translation]] -- Increasing game accessibility.
-* [[Game Sound]] -- Increasing player interaction.
