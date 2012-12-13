@@ -16,7 +16,7 @@ Completed:
 # Red Alert
 
 ## Voices
-Some Voice are currently extracted from [Arda 0.1](http://www.stuffhost.de/files/redalert/manual/ArdaManual.html). There is also a source at http://redalert95.tk/ (not evaluated yet)
+Some Voice are currently extracted from [Arda 0.1](http://www.stuffhost.de/files/redalert/manual/ArdaManual.html). There is also a source at http://redalert95.tk/ (not evaluated yet). See [The Red Alert: Single Player Mission Creation Guide](http://web.textfiles.com/games/racg110.txt) for the list of speech fragments.
 * English: 100% (OpenRA)
 * German: 100% (Arda)
 * French: 100% (Arda)
