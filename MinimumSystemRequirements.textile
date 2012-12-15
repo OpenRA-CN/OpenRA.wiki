@@ -23,6 +23,7 @@ Display capable of at least 1024x768
 <h4>Mac OS X 10.6</h4>
 * "Mono Framework":http://ftp.novell.com/pub/mono/archive/2.6.1/macos-10-x86/1/MonoFramework-2.6.1_1.macos10.novell.x86.dmg
 * "Cg Toolkit":http://developer.download.nvidia.com/cg/Cg_2.2/Cg-2.2_October2009.dmg
+* "XQuartz":http://xquartz.macosforge.org
 
 <h4>Ubuntu 9.10</h4>
 * libsdl*
