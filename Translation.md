@@ -4,7 +4,7 @@ Translation is currently being worked on at https://github.com/Mailaender/OpenRA
 
 Some strings are hard-coded and not exposed to YAML editing (yet):
 * "HOLD", "READY" (already printed as text)
-* "Requires:" (dirty hack exclusively for ra techtree weirdness)
+* "Requires:" (dirty hack, partly fixed in https://github.com/OpenRA/OpenRA/pull/2525)
 * "Primary" (check if this is still an SHP)
 * Tabs mouseover ("Buildings", "Defense", "Infrantry", ...)
 
@@ -33,6 +33,7 @@ Some Voice are currently extracted from [Arda 0.1](http://www.stuffhost.de/files
 * French: outdated, broken, based on [OpenRA release 2012-03-15 translation by Psychoyuri](http://www.timeofwar.com/downloads.php?id=1156)
 * German: 5% (just some strings to test things)
 * Russian: outdated, broken, based on [translation by Riderr3, OpenRA version 20110906](http://riderr3.ucoz.ru/index/perevod/0-20)
+* Polish: 99% (by Nerus)
 
 # Command & Conquer
 Nyerguds provides many language addons for his [Command & Conquer Gold: Project 1.06](http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/) that are contributed by various fans.
