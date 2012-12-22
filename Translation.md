@@ -3,16 +3,17 @@ Translation is currently being worked on at https://github.com/Mailaender/OpenRA
 * Allow separation of widgets layout (in folder `chrome`) from text string. Otherwise this is hard to maintain as outdated translations will crash the game.
 
 Some strings are hard-coded and not exposed to YAML editing (yet):
-* "HOLD", "READY" (already printed as text, fixed in https://github.com/OpenRA/OpenRA/pull/2526)
-* "Requires:" (dirty hack, fixed in https://github.com/OpenRA/OpenRA/pull/2525 and https://github.com/OpenRA/OpenRA/pull/2526)
 * "Primary" (check if this is still an SHP)
 * Tabs mouseover ("Buildings", "Defense", "Infrantry", ...)
 * Text in *LoadScreen, *InstallLogic, ...
+* Singleplayer objectives
 
 Completed:
 * [textless icons](http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=15353) nearly finished
 * be able to print RA style fonts with [FreeType](http://www.freetype.org/)
 * easy translation of tooltips (in folder `rules`)
+* "HOLD", "READY" are translatable via YAML
+* "Requires:" and CustomPrerequisites are translatable via YAML
 
 # Red Alert
 
