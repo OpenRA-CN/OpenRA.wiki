@@ -32,12 +32,20 @@ Display capable of at least 1024x768
 * libopenal1
 * libalut0
 
+<h4>openSUSE 11.4</h4>
+* mono-devel
+* cg
+* libopenal0-soft
+* freetype2
+* SDL
+* Mesa-libGL1 (for openSUSE > 12.2)
+
 <h2> Development </h2>
 Technically anything with git and a text editor, but you probably want at least the requirements to run the game, plus:
 
 <h3>Software:</h3>
 "Git":http://git-scm.com/download
-A C# compiler(Mono's CGC, the windows one)
+A C# compiler (Mono's CGC, xbuild/msbuild)
 An IDE (MonoDevelop, Visual Studio)
 
 <h4>Mac OS X</h4>
