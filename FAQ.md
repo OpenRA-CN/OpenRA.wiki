@@ -13,7 +13,7 @@ Maybe. EA have released both C&C and RA as freeware. The files are already avail
 See [[Branches and Releases]] for more information about the release process.
 
 #Nobody can join my online game!
-For others to join your game, you must forward a port in your router for them to connect to. By default, OpenRA uses TCP port 1234. This can be be configured in the Create Server dialog. If you have a router that supports Universal Plug and Play tick the allow UPnP checkbox.
+For others to join your game, you must forward a port in your router for them to connect to. By default, OpenRA uses TCP port 1234. This can be be configured in the Create Server dialog. If you have a router that supports Universal Plug and Play tick the allow UPnP checkbox. Please keep in mind that you also need to allow connections in your software firewall.
 
 #My game just crashed!
 We're sorry to hear that
