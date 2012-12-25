@@ -1,6 +1,7 @@
 Translation is currently being worked on at https://github.com/Mailaender/OpenRA/tree/localisation Some coding needs to be done:
 * Add a language selector to settings GUI
 * Allow separation of widgets layout (in folder `chrome`) from text string. Otherwise this is hard to maintain as outdated translations will crash the game.
+* Voice/Icon gamefile downloader GUI
 
 Some strings are hard-coded and not exposed to YAML editing (yet):
 * "Primary" (check if this is still an SHP)
