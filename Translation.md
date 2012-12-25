@@ -18,11 +18,12 @@ Completed:
 # Red Alert
 
 ## Voices
-Some Voice are currently extracted from [Arda 0.1](http://www.stuffhost.de/files/redalert/manual/ArdaManual.html). There is also a source at http://redalert95.tk/ (not evaluated yet). See [The Red Alert: Single Player Mission Creation Guide](http://web.textfiles.com/games/racg110.txt) for the list of speech fragments.
+Some Voice are currently extracted from [Arda 0.1](http://www.stuffhost.de/files/redalert/manual/ArdaManual.html). See [The Red Alert: Single Player Mission Creation Guide](http://web.textfiles.com/games/racg110.txt) for the list of speech fragments.
 * English: 100% (OpenRA)
 * German: 100% (Arda)
 * French: 100% (Arda)
-* Spanish: not tested, but should be complete for multiplayer, based on spanish TS, provided by [FunkyFr3sh](http://forums.cncnz.com/topic/17225-red-alert-1-spanish-translation-espanol-language-pack/)
+* Spanish: ?% should be complete for multiplayer, based on spanish TS, provided by [FunkyFr3sh](http://forums.cncnz.com/topic/17225-red-alert-1-spanish-translation-espanol-language-pack/)
+* Russian: ?% fandub? by "Boris" via http://redalert95.tk/
 
 ## Tooltips
 * English: 100% (OpenRA)
@@ -35,7 +36,7 @@ Some Voice are currently extracted from [Arda 0.1](http://www.stuffhost.de/files
 * French: outdated, broken, based on [OpenRA release 2012-03-15 translation by Psychoyuri](http://www.timeofwar.com/downloads.php?id=1156)
 * German: 5% (just some strings to test things)
 * Russian: outdated, broken, based on [translation by Riderr3, OpenRA version 20110906](http://riderr3.ucoz.ru/index/perevod/0-20)
-* Polish: 99% (by Nerus)
+* Polish: 90% (by Nerus)
 
 # Command & Conquer
 Nyerguds provides many language addons for his [Command & Conquer Gold: Project 1.06](http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/) that are contributed by various fans.
@@ -46,11 +47,11 @@ Nyerguds provides many language addons for his [Command & Conquer Gold: Project 
 * German: 100% (Nyerguds)
 * Japanese: 100% (Nyerguds)
 * Spanish: 100% (Nyerguds)
-* Portugese: ?% (Nyerguds)
+* Brazilian/Portugese: ?% (Nyerguds)
 
 ## Tooltips
 * English: 100% (OpenRA)
-* Russian: 100% based on [translation by Riderr3, OpenRA version 20110906](http://riderr3.ucoz.ru/index/perevod/0-20)
+* Russian: 90% based on [translation by Riderr3, OpenRA version 20110906](http://riderr3.ucoz.ru/index/perevod/0-20)
 
 ## Menus
 * English: 100% (OpenRA)
