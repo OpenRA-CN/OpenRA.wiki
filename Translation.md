@@ -1,5 +1,5 @@
 Translation is currently being worked on at https://github.com/Mailaender/OpenRA/tree/localisation Some coding needs to be done:
-* Add a language selector to settings
+* Add a language selector to settings GUI
 * Allow separation of widgets layout (in folder `chrome`) from text string. Otherwise this is hard to maintain as outdated translations will crash the game.
 
 Some strings are hard-coded and not exposed to YAML editing (yet):
@@ -14,6 +14,8 @@ Completed:
 * easy translation of tooltips (in folder `rules`)
 * "HOLD", "READY" are translatable via YAML
 * "Requires:" and CustomPrerequisites are translatable via YAML
+* Added a variable `Game.Language` which defaults to `en` (modify via command line or `settings.yaml`)
+* Load particular `language.yaml` from `l10n` folder if `mod.yaml` has `Languages:` trait
 
 # Red Alert
 
