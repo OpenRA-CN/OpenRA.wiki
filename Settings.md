@@ -1,54 +1,66 @@
 ### Default settings.yaml values
-As of playtest-20110501, the following settings.yaml values were supported and had the specified defaults:
+As of playtest-20121104, the following settings.yaml values were supported and had the specified defaults:
 
 ```
-	Player:
-		Name: Newbie
-		Color1: 255,255,160,238
-		Color2: 255,68,0,56
-		ColorRamp: 75,255,180,25
-		LastServer: localhost:1234
+Player:
+	Name: Newbie
+	ColorRamp: 75,255,180,25
+	LastServer: localhost:1234
 
-	Game:
-		Mods: ra
-		MatchTimer: True
-		TeamChatToggle: False
-		ViewportEdgeScroll: True
-		InverseDragScroll: False
-		ViewportEdgeScrollStep: 10
-		Timestep: 40
-		SheetSize: 2048
+Game:
+	Mods: ra
+	TeamChatToggle: False
+	ShowShellmap: True
+	ViewportEdgeScroll: True
+	MouseScroll: Standard
+	ViewportEdgeScrollStep: 10
+	Timestep: 40
+	ConnectTo:
 
-	Sound:
-		SoundVolume: 0.5
-		MusicVolume: 0.5
-		VideoVolume: 0.5
-		Shuffle: False
-		Repeat: False
+Sound:
+	SoundVolume: 0.5
+	MusicVolume: 0.5
+	VideoVolume: 0.5
+	Shuffle: False
+	Repeat: False
+	ShellmapMusic: True
+	Engine: AL
+	SoundCashTickType: Extreme
 
-	Graphics:
-		Renderer: Gl
-		Mode: PseudoFullscreen
-		FullscreenSize: 1440,900
-		WindowedSize: 1024,768
-		MinResolution: 800,600
+Graphics:
+	Renderer: Gl
+	Mode: PseudoFullscreen
+	FullscreenSize: 0,0
+	WindowedSize: 1024,768
+	PixelDouble: False
+	CapFramerate: False
+	MaxFramerate: 60
+	BatchSize: 8192
+	NumTempBuffers: 8
+	SheetSize: 2048
 
-	Server:
-		Name: OpenRA Game
-		ListenPort: 1234
-		ExternalPort: 1234
-		AdvertiseOnline: True
-		MasterServer: http://master.open-ra.org/
-		AllowCheats: False
+Server:
+	Name: OpenRA Game
+	ListenPort: 1234
+	ExternalPort: 1234
+	AdvertiseOnline: True
+	MasterServer: http://master.open-ra.org/
+	AllowUPnP: False
+	AllowCheats: False
+	Map:
+	Ban:
+	TimeOut: 0
+	Dedicated: False
+	DedicatedLoop: True
+	DedicatedMOTD:
 
-	Debug:
-		BotDebug: False
-		PerfGraph: False
-		LongTickThreshold: 0.001
-		SanityCheckUnsyncedCode: False
-
-	Keyboard:
-		ControlGroupModifier: Ctrl
+Debug:
+	BotDebug: False
+	PerfText: False
+	PerfGraph: False
+	LongTickThreshold: 0.001
+	SanityCheckUnsyncedCode: False
+	Samples: 25
 ```
 
 ### Setting a custom fullscreen resolution
