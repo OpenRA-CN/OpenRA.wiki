@@ -16,8 +16,8 @@ The bugtracker can be found here: "http://bugs.open-ra.org":http://bugs.open-ra.
 h2. Guides
 * [[Playing the game]] - Learn the basic of gameplay
 * [[Making maps guide|Mapping]]  -- Learn how to make your own maps with easy and advanced settings
-* [[Modding Guide]] -- learn how to make mods for the game, like RA and C&C
-
+* [[Modding Guide]] -- Learn how to make mods for the game, like RA and C&C
+* [[Dedicated]] -- Instruction how to run a Dedicated OpenRA server
 
 h2. Development Topics
 
