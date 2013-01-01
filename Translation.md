@@ -30,15 +30,15 @@ Some Voice are currently extracted from [Arda 0.1](http://www.stuffhost.de/files
 
 ## Tooltips
 * English: 100% (OpenRA)
-* French: 90% based on [OpenRA release 2012-03-15 translation by Psychoyuri](http://www.timeofwar.com/downloads.php?id=1156)
+* French: 100% based on [OpenRA release 2012-03-15 translation by Psychoyuri](http://www.timeofwar.com/downloads.php?id=1156), completed by [rnk](https://github.com/romainhk)
 * German: 1% (just some strings to test things)
-* Russian: 90% based on [translation by Riderr3, OpenRA version 20110906](http://riderr3.ucoz.ru/index/perevod/0-20)
+* Russian: 100% based on [translation by Riderr3, OpenRA version 20110906](http://riderr3.ucoz.ru/index/perevod/0-20), completed by [ihptru](https://github.com/ihptru)
 
 ## Menus
 * English: 100% (OpenRA)
-* French: outdated, broken, based on [OpenRA release 2012-03-15 translation by Psychoyuri](http://www.timeofwar.com/downloads.php?id=1156)
+* French: 100% based on [OpenRA release 2012-03-15 translation by Psychoyuri](http://www.timeofwar.com/downloads.php?id=1156), completed by [rnk](https://github.com/romainhk)
 * German: 5% (just some strings to test things)
-* Russian: outdated, broken, based on [translation by Riderr3, OpenRA version 20110906](http://riderr3.ucoz.ru/index/perevod/0-20)
+* Russian: 100% based on [translation by Riderr3, OpenRA version 20110906](http://riderr3.ucoz.ru/index/perevod/0-20), completed by [ihptru](https://github.com/ihptru)
 * Polish: 90% (by Nerus)
 
 # Command & Conquer
