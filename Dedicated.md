@@ -10,6 +10,11 @@ Requirements:<br />
 Linux - _**works**_<br />
 Windows - _**help testing**_<br />
 Mac OSX - _**help testing**_<br />
+<br />
+Mods supporting dedicated:<br />
+RA - _**yes**_<br />
+CNC - _**yes**_<br />
+D2k - _**yes**_<br />
 ***
 
 To run:<br />
