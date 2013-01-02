@@ -51,7 +51,7 @@ You need to modify following files:
 The faction will now start out with the MCV only.
 
 ## Adding units
-Have a look https://github.com/OpenRA/OpenRA/tree/bleed/mods/example to see a minimal mod that adds a truck that carries infantry to the soviets.
+Have a look https://github.com/OpenRA/OpenRA/tree/bleed/mods/example to see a minimal mod that adds a truck that carries infantry to the soviets. There is also a blog post on [OpenRA Weapon Positioning](http://blogs.ijw.co.nz/chris/index.php/2010/04/openra-weapon-positioning/) that explains the various offset variables.
 
 ### Importing units from Tiberian Sun and Red Alert 2
 Voxels are not supported and the SHP files differ. http://openra-modding.tumblr.com/ has a tutorial how to import and adapt them.
