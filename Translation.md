@@ -1,3 +1,5 @@
+After the discussion at http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=15948 work has started on OpenRA i18n.
+
 Translation is currently being worked on at https://github.com/Mailaender/OpenRA/tree/localisation Some coding needs to be done:
 * Add a language selector to settings GUI
 * Allow separation of widgets layout (in folder `chrome`) from text string. Otherwise this is hard to maintain as outdated translations will crash the game.
