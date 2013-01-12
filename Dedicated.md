@@ -60,3 +60,4 @@ Special abilities:<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `Server.Ban: IP1,IP2,IP3,...,IPn`<br />
 
 ***
+You can add a MOTD on your server by creating file `motd_<modname>.txt` (where _\<modname\>_ is ra, cnc or d2k) in OpenRA Support Directory, which is `/home/<user>/.openra/` in Linux.
