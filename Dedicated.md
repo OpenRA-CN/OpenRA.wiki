@@ -37,8 +37,7 @@ Map="ba403f6bcb4cae934335b78be42f714992b3a71a"
 while true; do
      mono OpenRA.Game.exe Game.Mods=$Mod Server.Dedicated=$Dedicated Server.DedicatedLoop=$DedicatedLoop \
      Server.Name=My\ Dedicated\ Server Server.ListenPort=$ListenPort Server.ExternalPort=$ExternalPort \
-     Server.AdvertiseOnline=$AdvertiseOnline Server.Map=$Map \
-     Server.DedicatedMOTD=Welcome\ to\ my\ Dedicated\ Server!
+     Server.AdvertiseOnline=$AdvertiseOnline Server.Map=$Map
 done
 ```
 
