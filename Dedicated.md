@@ -3,7 +3,7 @@ Original developer [keks-n](https://github.com/kekekeks)<br />
 Ported into OpenRA by [ihptru](https://github.com/ihptru)
 
 ***
-State: **working**; 1 remaining [bug](https://github.com/OpenRA/OpenRA/issues/2193) known
+State: **working**; search for dedicated related [bug reports](https://github.com/OpenRA/OpenRA/issues/search?q=dedicated)
 
 ***
 Requirements:<br />
