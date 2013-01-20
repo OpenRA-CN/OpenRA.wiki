@@ -35,3 +35,4 @@ h2. Development Topics
 * [[Hacky AI]] -- Thoughts on OpenRA's AI and where to go next with it.
 * [[Reverse Engineering]] -- documentation on Westwood game files
 * [[Translation]] -- Increasing game accessibility.
+* [[Adding startingunits]] -- Guide on how to add starting units.
