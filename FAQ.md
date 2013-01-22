@@ -74,8 +74,8 @@ No. While there are currently no checks in place for this, it is advised that yo
 # Will there be a Tiberian Sun/Red Alert 2 Yuris Revenge Mod?
 This depends on:
 
-1. [Voxel](http://en.wikipedia.org/wiki/Voxel) support
-1. Isometry
+1. [Voxel](http://en.wikipedia.org/wiki/Voxel) support (have a look at http://svn.ppmsite.com/listing.php?repname=OS Voxel Tools)
+1. Isometry (have a look at https://github.com/zzattack/ccmaps-net)
 1. SHP file format changes (see https://github.com/katzsmile/OpenRA)
 
 which is a huge lot of work and currently not on the agenda. You patches are welcome however.
