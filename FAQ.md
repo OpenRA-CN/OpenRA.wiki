@@ -71,14 +71,19 @@ Please report yours to http://bugs.open-ra.org with the following crucial detail
 # Can the server and clients be running different versions?
 No. While there are currently no checks in place for this, it is advised that you only run identical versions of the game when playing multi-player games. While the network protocol may not change, differences in unit behavior between versions can cause desynchronization between clients.
 
-# Will there be a Tiberian Sun/Red Alert 2 Yuris Revenge Mod?
+# Will there be a Tiberian Sun/Red Alert 2 Mod?
 This depends on:
 
-1. [Voxel](http://en.wikipedia.org/wiki/Voxel) support (have a look at http://svn.ppmsite.com/listing.php?repname=OS Voxel Tools)
-1. Isometry (have a look at https://github.com/zzattack/ccmaps-net)
-1. SHP file format changes (see https://github.com/katzsmile/OpenRA)
+1. [Voxel](http://en.wikipedia.org/wiki/Voxel) support
+1. Isometry and 3D terrain
+1. SHP file format changes
 
 which is a huge lot of work and currently not on the agenda. You patches are welcome however.
+
+Have a look at:
+* http://svn.ppmsite.com/ for Voxel and SHP Renderer
+* https://github.com/zzattack/ccmaps-net for the 3D terrain rendering
+* https://github.com/katzsmile/OpenRA for SHP(TS) rendering
 
 # How can I help?
 Get involved. There are a few ways you can do this.
