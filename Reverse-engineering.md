@@ -1,3 +1,5 @@
+Thanks to the community there is now an exhaustive documentation on the game files available:
+
 * [Audio specifications](http://vladan.bato.net/cnc/aud3.txt)
 * [Command & Conquer File Formats](http://vladan.bato.net/cnc/ccfiles4.txt)
 * [VQA File Format](http://vladan.bato.net/cnc/vqa_frmt.txt)
