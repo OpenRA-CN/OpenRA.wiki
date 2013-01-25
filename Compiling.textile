@@ -1,7 +1,8 @@
 This page assumes you're going to be building from sources. If you just want to play the latest stable version without working on the game itself, simple go for the packaged binary [[Installation]].
 
+# Install "Git":http://git-scm.com/. Refer to the "official documentation":http://git-scm.com/doc and "GitHub Help":https://help.github.com/ if you are new to it.
 # Get the source <pre>git clone git://github.com/OpenRA/OpenRA.git</pre>
-# Build it (with msbuild, make or "Visual Studio 2010 C# Express":http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-csharp-express, "MonoDevelop":http://monodevelop.com/ if you like a IDE)
+# Build it (with msbuild, make or "Visual Studio 2010 C# Express":http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-csharp-express, "MonoDevelop":http://monodevelop.com/ if you like an IDE)
 # Enjoy.
 
 The game won't start if it can't find some "external dependencies":MinimumSystemRequirements. You can find them in thirdparty/ folder which has to be copied into in OpenRA root folder. Windows might need some extra DLLs that you can just copy from OpenRA's binary packages. See "Game Content":https://github.com/OpenRA/OpenRA/wiki/Game-Content on how to obtain the content files.
