@@ -4,37 +4,53 @@ Frequently Asked Questions
 Download the [external dependencies](MinimumSystemRequirements) and extract them into the main OpenRA folder.
 
 # Do I need the original RA/C&C game installed?
-No. OpenRA is completely standalone. When you run the game for the first time it will download a minimal copy of the game files that it needs to run or rip the game-files from the CD now.
+No. OpenRA is completely standalone. When you run the game for the first time it will download a minimal copy of the game files that it needs to run or extract the game-files from the CD.
 
 # Is that legal?
-Maybe. EA have released both C&C and RA as freeware. The files are already available for free; we are saving EA bandwidth by hosting only the ~15MB of files that we need to run the game, instead of making everyone download the 700MB game ISO CD image.
+OpenRA is a clean-room implementation of the original Westwood engine based on [reverse engineering](Reverse Engineering) the game-files without any disassembling, DLL injections or binary patches of the original executables. This is a completely Free/Libre and Open Source real-time strategy engine whose default mods depend on the original game files.
+
+Since Electronic Arts have released both C&C and RA as Freeware we mirror stripped down version separately therefore saving EA bandwidth by hosting only the ~15MB of files that we need to run the game, instead of making everyone download the 700MB game ISO CD image. Those game assets are not covered by OpenRA's GNU General Public License. We assume the files are available for individual use and may not be put for commercial gain.
+
+# This is not true to the original!
+You are right. This is in fact intended. OpenRA is not a clone. We introduced many features found in today's RTS games. The changes include:
+
+* Careful rebalance of the factions and units
+* Power YAML game logic parser instead of simple INI rules
+* New units: such as sniper, flak truck and Volkov
+* Right-click orders to avoid miss-clicks
+* Fog of War hides enemy units
+* Spectator mode and replays for e-Sport events
+* Support for mods and mini-games
+* Tabbed build palette which allows queuing
+* New effects: e.g. tank husks and aircraft trails
+
+If you want the true legacy experience visit our friends at [Play Red Alert 1 Online](http://redalert1.com/) and [Command & Conquer Gold: Project 1.06](http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/).
 
 # When will you release the next version?
 See [[Branches and Releases]] for more information about the release process.
 
-#Nobody can join my online game!
+# Nobody can join my online game!
 For others to join your game, you must forward a port in your router for them to connect to. By default, OpenRA uses TCP port 1234. This can be be configured in the Create Server dialog. If you have a router that supports Universal Plug and Play tick the allow UPnP checkbox. Please keep in mind that you also need to allow connections in your software firewall.
 
-#My game just crashed!
-We're sorry to hear that
+# My game just crashed!
+We're sorry to hear that. Please follow the steps below to collect the basic information we need to help you.
 
-Telling us "my game crashed, you suck" is not helpful. Please follow the steps below to collect the basic information we need to help you.
-Game Version: You can see this on the main menu
-Crash Log: Depending on your operating system, this will be in a different location
+1. Game Version: You can see this on the main menu
+1. Crash Log: Depending on your operating system, this will be in a different location
 * Windows: `My Documents\OpenRA\Logs\exception.log`
 * Mac OSX: `~/Library/Application Support/OpenRA/Logs/exception.log`
 * Linux: `~/.openra/Logs/exception.log`
 
-Before you post this information on the forum or IRC, please READ THE FIRST LINE OF THE EXCEPTION LOG and CHECK THE COMMON ISSUES BELOW. If you have a problem that is not mentioned here, please let us know on http://bugs.open-ra.org.
+Before you post this information on the forum or IRC, please **read the first line of the exception.log** and **check the common issues below**. If you have a problem that is not mentioned here, please let us know on http://bugs.open-ra.org.
 
 If the exception mentions a **out of sync**, please also post `syncreport.log`, which you will find in the same directory, and get everyone else who was playing the game to post it, too. The sync log is only useful if we have multiple players submit their log. You can use http://www.quickdiff.com/ to find the part that caused the desync exception.
 
-#"No Valid Techniques" or "Unsupported GPU"
+# "No Valid Techniques" or "Unsupported GPU"
 This error occurs if the game cannot start OpenGL.
 This could occur for a number of reasons, depending on your operating system and graphics card
 
-* You need the most up to date graphics drivers, EXCEPT if you have an ATI card. In particular, the Intel drivers that are bundled with Windows ("Vendor: Microsoft Corporation") do not include *any* OpenGL support. See your graphics card manufacturer website to download the latest drivers.
-* You have an old graphics card that doesn't support OpenRA. Although OpenRA may look like an old game, we make use of modern hardware capabilities. We require Shader Model 2.0, which means that nothing before about 2004, and some more recent cards WILL NOT WORK.
+* You need the most up to date graphics drivers, **except** if you have an ATI card. In particular, the Intel drivers that are bundled with Windows ("Vendor: Microsoft Corporation") do not include *any* OpenGL support. See your graphics card manufacturer website to download the latest drivers.
+* You have an old graphics card that doesn't support OpenRA. Although OpenRA may look like an old game, we make use of modern hardware capabilities. We require Shader Model 2.0, which means that nothing before about 2004, and some more recent cards will not work.
 * Compiz causes issues with OpenGL applications on Linux. This is a bug in Compiz itself, which they appear to have no interest in fixing. You will need to disable Compiz before running OpenRA.
 
 If you are sure that none of the above issues apply, create a forum thread or see us on IRC.
