@@ -49,7 +49,7 @@ If the exception mentions a **out of sync**, please also post `syncreport.log`, 
 This error occurs if the game cannot start OpenGL.
 This could occur for a number of reasons, depending on your operating system and graphics card
 
-* You need the most up to date graphics drivers, **except** if you have an ATI card. In particular, the Intel drivers that are bundled with Windows ("Vendor: Microsoft Corporation") do not include *any* OpenGL support. See your graphics card manufacturer website to download the latest drivers.
+* Update your graphics card driver to a recent version. In particular, the Intel drivers that are bundled with Windows ("Vendor: Microsoft Corporation") do not include *any* OpenGL support. See your graphics card manufacturer website to download the latest drivers.
 * You have an old graphics card that doesn't support OpenRA. Although OpenRA may look like an old game, we make use of modern hardware capabilities. We require Shader Model 2.0, which means that nothing before about 2004, and some more recent cards will not work.
 * Compiz causes issues with OpenGL applications on Linux. This is a bug in Compiz itself, which they appear to have no interest in fixing. You will need to disable Compiz before running OpenRA.
 
