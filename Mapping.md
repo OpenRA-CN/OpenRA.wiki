@@ -63,12 +63,12 @@ More advanced version of this game, with custom buildings, different sound, Hack
 * `MapFormat:` current version is 5, if the editor detects a lower number it will try to upgrade it
 * `Title:` Name of the map shown in map selector.
 * `PlayerCount:` Number of players
-* `Tileset:` for RA it can be either TEMPERAT, INTERIOR or SNOW; CnC has TEMPERAT, DESERT, WINTER; D2K has ARRAKIS
+* `Tileset:` for RA it can be either TEMPERAT, INTERIOR, DESERT, or SNOW; CnC has TEMPERAT, DESERT, WINTER, or SNOW; D2K has ARRAKIS
 * `MapSize:` size of the map which has to be two integers dividable by eight separated by commas
 * `TopLeft:` where the map starts (type: 2D-location)
 * `BottomRight:` where the map ends (type: 2D-location)
 * `UseAsShellmap:` set to `true` if you want the map to appear in the main menu background of the game
-* `Type:` can be Conquest (default), King of the Hill (KotH), Minigame or Mission
+* `Type:` This organizes the map into a certain game mode in the map selection screen. Currently used are Conquest (default), King of the Hill (KotH), Minigame or Mission
 * `RequiresMod:` can be set to the mod string (optional)
 ```
 Players:
