@@ -37,3 +37,7 @@ h2. Development Topics
 * [[Hacky AI]] -- Thoughts on OpenRA's AI and where to go next with it.
 * [[Reverse Engineering]] -- documentation on Westwood game files
 * [[Translation]] -- Increasing game accessibility.
+
+h2. Community resources
+
+* "http://openra.ipdx.ru/graphs.html":http://openra.ipdx.ru/graphs.html -- Players activity graphs
