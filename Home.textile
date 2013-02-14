@@ -20,15 +20,14 @@ h2. Guides
 * [[Modding Guide]] -- Learn how to make mods for the game, like RA and C&C
 * [[Dedicated]] -- Instruction how to run a Dedicated OpenRA server
 * [[Audio guide]] -- how to edit, convert to aud and implement it on maps, units, and mods
+* [[Pixelart]]
 
 h2. Development Topics
 
 * [[Getting Started | GettingStarted]]
 * [[Sequences: Introduction and Initialization |Sequences---Introduction-and-Initialization]]
 * [[Palettes and player color remaps | Palettes-and-Remaps]]
-* [[pixelart]]
 * [[Trait Documentation]]
-* [[Modding Guide]]
 * [[Group pathing]]
 * [[Veterancy]]
 * [[Coding Standard]]
