@@ -1,4 +1,4 @@
-The official repository is http://github.com/OpenRA/OpenRA. This has two branches:
+The official repository is http://github.com/OpenRA/OpenRA. It has three branches:
 
 * master: Points to the most recent public release. This is theoretically "stable", and a good place to write patches against, if you don't want to deal with half-baked stuff.
 
@@ -11,3 +11,5 @@ Our current release cycle is as follows:
 * About every month, we make a new public release from the contents of /bleed. /master will be changed to point to the release, and all the packages are built and uploaded.
 
 * Several times during this cycling period, we might push playtest versions based on interim contents of /bleed. These are not recommended for most users -- they may crash horribly, etc.
+
+For quality assurance follow the [[Playtest or Release Checklist]].
