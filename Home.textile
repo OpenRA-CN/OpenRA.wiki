@@ -16,7 +16,7 @@ h2. Guides
 * [[Modding Guide]] -- Learn how to make mods for the game, like RA and C&C
 * [[Dedicated]] -- Instruction how to run a Dedicated OpenRA server
 * [[Audio guide]] -- how to edit, convert to aud and implement it on maps, units, and mods
-* [[Pixelart]]
+* [[Pixelart]] -- 3D models to sprite tutorials and other fileformat conversions
 
 h2. Development Topics
 
@@ -30,8 +30,8 @@ h2. Development Topics
 * [[Random Snippets]]
 * [[Playtest or Release Checklist]]
 * [[Hacky AI]] -- Thoughts on OpenRA's AI and where to go next with it.
-* [[Reverse Engineering]] -- documentation on Westwood game files
-* [[Translation]] -- Increasing game accessibility.
+* [[Reverse Engineering]] -- Documentation on Westwood game files
+* [[Translation]] -- Localisation
 
 h2. Community resources
 
