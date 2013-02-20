@@ -52,20 +52,13 @@ This could occur for a number of reasons, depending on your operating system and
 
 * Update your graphics card driver to a recent version. In particular, the Intel drivers that are bundled with Windows ("Vendor: Microsoft Corporation") do not include *any* OpenGL support. See your graphics card manufacturer website to download the latest drivers.
 * You have an old graphics card that doesn't support OpenRA. Although OpenRA may look like an old game, we make use of modern hardware capabilities. We require Shader Model 2.0, which means that nothing before about 2004, and some more recent cards will not work.
+* Start OpenRA.Game.exe with the command line parameter `Graphics.Renderer=Cg` or change your [[Settings]] to use the [Cg Toolkit](https://developer.nvidia.com/cg-toolkit) which might lower the required OpenGL API version a bit.
 * Compiz causes issues with OpenGL applications on Linux. This is a bug in Compiz itself, which they appear to have no interest in fixing. You will need to disable Compiz before running OpenRA.
 
 If you are sure that none of the above issues apply, create a forum thread or see us on IRC.
 
 # Unable to find an entry point named 'glGenBuffers' in DLL 'opengl32.dll'.
 This error occurs can occur if you have outdated graphics drivers under Windows. See the point above on updating them.
-
-# Transparency is not rendered correctly
-If your mouse cursor, fog or icons do look corrupted try using the Cg Toolkit renderer. Start OpenRA.Game.exe with the command line parameter `Graphics.Renderer=Cg` or change your [[Settings]]. It turned out that this was a bug in the GL renderer which has been fixed in release-20121019.
-
-# Strange rendering bugs with ATI card
-> CnC is unplayable and in RA trees, submarines, shock troopers, tesla tanks, badger bombers and all ballistic stuff like missiles, cannon shells ... won't render properly. Instead there are random animations of stuff being blown up or infantry replacing trees. The badger bomber being replaced with 4 burning infantry...
-
-Known issue with 64-bit Catalyst 10.8 driver. Try downgrading to 10.7 to fix the problem.
 
 # My performance sucks
 OpenRA is a work in progress, and we are doing our best to improve performance.
