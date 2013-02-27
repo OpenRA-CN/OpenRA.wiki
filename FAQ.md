@@ -11,7 +11,7 @@ We're sorry to hear that. Please follow the steps below to collect the basic inf
 
 Before you post this information on the forum or IRC, please **read the first line of the exception.log** and **check the common issues below**. If you have a problem that is not mentioned here, please let us know on http://bugs.open-ra.org.
 
-If the exception mentions a **out of sync**, please also post `syncreport.log`, which you will find in the same directory, and get everyone else who was playing the game to post it, too. The sync log is only useful if we have multiple players submit their log. You can use http://www.quickdiff.com/ to find the part that caused the desync exception.
+If the exception mentions a **out of sync**, please also post `syncreport.log`, which you will find in the same directory, and get everyone else who was playing the game to post it, too. The sync log is only useful if we have multiple players submit their log. You can use http://www.diffchecker.com/ to find and post the trait that caused the desync exception.
 
 ## "No Valid Techniques" or "Unsupported GPU"
 This error occurs if the game cannot start OpenGL.
