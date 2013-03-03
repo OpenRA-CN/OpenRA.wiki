@@ -8,7 +8,6 @@
   - Check on both Windows and Mac/Linux.
   - There should be no warnings.
   - RALint should be clean, or at least no worse than at the previous tag.
-  - simian [copypasta detector] shouldn't be any worse than at the previous tag.
 
 * Does it work?
   - Everything should work, in all mods that will be included -- at least no worse than the previous tag.
@@ -20,7 +19,7 @@
   - All infrastructure changes MUST be backwards-compatible; there are various old client versions still in use, which you must not break.
 
 * If that's all good:
-  - Tag the commit you intend to release.
+  - Tag the commit you intend to release. `checkout openra/bleed` `git tag playtest-yyyymmdd` `git push openra playtest-yyyymmdd bleed:next`
   - Push the tag to OpenRA/OpenRA, and advance either the `next` or `master` branch as appropriate for the release type.
   - Login to the build server, and deploy it.
 
@@ -28,7 +27,7 @@
     $ ssh -A build@build.open-ra.org
     
     $ cd openra-package/
-    $ ./checkout-and-build.sh yourtag
+    $ ./checkout-and-build.sh playtest-yyyymmdd
 ```
 
 If it's a playtest, you're done. If it's a release:
