@@ -19,8 +19,8 @@
   - All infrastructure changes MUST be backwards-compatible; there are various old client versions still in use, which you must not break.
 
 * If that's all good:
-  - Tag the commit you intend to release. `checkout openra/bleed` `git tag playtest-yyyymmdd` `git push openra playtest-yyyymmdd bleed:next`
-  - Push the tag to OpenRA/OpenRA, and advance either the `next` or `master` branch as appropriate for the release type.
+  - Tag the commit you intend to release. `checkout openra/bleed` `git tag playtest-yyyymmdd` / `git tag release-yyyymmdd`
+  - Push the tag to OpenRA/OpenRA, and advance either the `next` or `master` branch as appropriate for the release type. `git push openra playtest-yyyymmdd bleed:next`
   - Login to the build server, and deploy it.
 
 ```
