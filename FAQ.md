@@ -3,7 +3,7 @@ Frequently Asked Questions
 # My game just crashed!
 We're sorry to hear that. Please follow the steps below to collect the basic information we need to help you.
 
-1. Game Version: You can see this on the main menu
+1. Game Version: You can see this in the mod selection.
 1. Crash Log: Depending on your operating system, this will be in a different location
 * Windows: `My Documents\OpenRA\Logs\exception.log`
 * Mac OSX: `~/Library/Application Support/OpenRA/Logs/exception.log`
