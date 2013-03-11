@@ -36,11 +36,17 @@ For others to join your game, you must forward a port in your router for them to
 # Can the server and clients be running different versions?
 No. While there are currently no checks in place for this, it is advised that you only run identical versions of the game when playing multi-player games. While the network protocol may not change, differences in unit behavior between versions can cause desynchronization between clients.
 
-# My performance sucks
+# My FPS is way too low!
 OpenRA is a work in progress, and we are doing our best to improve performance.
-To help us fix this, we will need some information from you.
 
-* Enable the performance graph (from the main menu → Settings → Debug → Show Performance Information) and note your average Tick and Render times in a game.
+Some hints on what you can do:
+* On Linux spawn a separate XServer to launch OpenRA in.
+* If you are running KDE press **SHIFT+ALT+F12** to temporarily turn composition effects.
+* Upgrade to [Mono 3.0](http://www.mono-project.com/Release_Notes_Mono_3.0) on Linux/Mac and start with `mono-sgen OpenRA.Game.exe` or `mono --gc=sgen OpenRA.Game.exe` to use the new and improved garbage collector.
+
+Still not getting better? To help us fix this, we will need some information from you.
+
+* Enable the performance graph (from the Main Menu → Settings → Debug → Show Performance Information) and note your average Tick and Render times in a game.
 * Your perf.log from the logs directory above
 * Your computer specs (CPU and Graphics card are most important).
 
