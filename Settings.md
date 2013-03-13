@@ -1,3 +1,8 @@
+### Location
+* Windows: `My Documents\OpenRA\settings.yaml`
+* Mac OSX: `~/Library/Application Support/OpenRA/settings.yaml`
+* Linux: `~/.openra/settings.yaml`
+
 ### Default settings.yaml values
 As of playtest-20121104, the following settings.yaml values were supported and had the specified defaults:
 
