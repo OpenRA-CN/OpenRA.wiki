@@ -4,7 +4,8 @@ Frequently Asked Questions
 We're sorry to hear that. Please follow the steps below to collect the basic information we need to help you.
 
 1. Game Version: You can see this in the mod selection.
-1. Crash Log: Depending on your operating system, this will be in a different location
+1. Crash Log: Depending on your operating system, this will be in a different location:
+
 * Windows: `My Documents\OpenRA\Logs\exception.log`
 * Mac OSX: `~/Library/Application Support/OpenRA/Logs/exception.log`
 * Linux: `~/.openra/Logs/exception.log`
