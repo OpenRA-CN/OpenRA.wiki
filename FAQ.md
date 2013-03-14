@@ -31,8 +31,14 @@ This error occurs can occur if you have outdated graphics drivers under Windows.
 ## Unable to load DLL - System.DllNotFoundException
 Download the [external dependencies](MinimumSystemRequirements) and extract them into the main OpenRA folder.
 
+# The Downloads during Windows Installation and First-Time Start-Up don't work!
+Our website http://www.open-ra.org might be down. [Check http://www.open-ra.org uptime and response latency](http://stats.pingdom.com/syygqlg6525r/788293). The mirror system that full-fills the requests to deliver the dependencies is donated by fans and might also get overloaded. Please try again later.
+
 # Nobody can join my online game!
 For others to join your game, you must forward a port in your router for them to connect to. By default, OpenRA uses TCP port 1234. This can be be configured in the Create Server dialog. If you have a router that supports Universal Plug and Play tick the allow UPnP checkbox. Please keep in mind that you also need to allow connections in your software firewall.
+
+# I can't see any available servers!
+The OpenRA OpenRA Master Server might be down. [Check http://master.open-ra.org uptime and response latency](http://stats.pingdom.com/zaegmvlagqpe/788265).
 
 # Can the server and clients be running different versions?
 No. While there are currently no checks in place for this, it is advised that you only run identical versions of the game when playing multi-player games. While the network protocol may not change, differences in unit behavior between versions can cause desynchronization between clients.
