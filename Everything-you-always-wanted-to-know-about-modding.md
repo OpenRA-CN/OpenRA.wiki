@@ -121,8 +121,8 @@ Before starting to create your mod, there are file formats you should know:
 >- more links to come (forum posts?)
 
 **How to create a map ?**
->- Just launch "OpenRA.Editor.exe" that is located in your game installation folder
->- Follow this tutorial: https://github.com/OpenRA/OpenRA/wiki/Mapping
+>Just launch "OpenRA.Editor.exe" that is located in your game installation folder and follow this tutorial: 
+>- https://github.com/OpenRA/OpenRA/wiki/Mapping
 
 **How to create a unit with 3DS MAX and export it to OpenRA ?**
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart
