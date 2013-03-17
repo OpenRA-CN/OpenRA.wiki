@@ -71,28 +71,34 @@ Before starting to create your mod, there are file formats you should know:
 # Which tools (softwares) are needed to create a mod ?
 
 **OpenRA.Editor:** 
+>OpenRA comes with a easy understandable map editor. With this tool you can create or edit maps that already exist. 
 >- https://github.com/OpenRA/OpenRA/wiki/Mapping
 >- more links to come
 >- more links to come
 
 **SHP Viewer**
+>This tool can preview your sprite in the way it will look in-game, with applying TS/RA2 shadows, turrets with offsets and custom color remaps. 
 >- http://www.ppmsite.com/forum/viewtopic.php?t=28686 (download page)
 >- https://github.com/katzsmile/OpenRA/tree/master/SHPViewer (source code)
 >- https://github.com/OpenRA/OpenRA/issues/2532 (alternatives ?)
 
 **OS SHP Builder**
+> Description goes here
 >- http://www.ppmsite.com/?go=shpbuilderinfo (download page)
 >- http://www.ppmsite.com/forum/index.php?f=121 (support forum)
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?t=15980&highlight=shp (not compatible with RA1/TD)
 
 **XCC Mixer**
+> Description goes here
 >- http://xhp.xwis.net/ (Home page)
 >- http://xhp.xwis.net/documents/guide_XCC_Mixer.html (Tutorial - how to use it)
 
 **OpenRA Utility**
+> Description goes here
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart
 
 **OpenRA TileSet Builder**
+> Description goes here
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart
 
