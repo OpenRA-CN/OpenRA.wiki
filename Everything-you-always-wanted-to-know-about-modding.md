@@ -1,8 +1,5 @@
 Here are some informations, links, tutorials that you might need to know before starting the creation of a mod for OpenRA. 
 
-
-
-
 # Installation
 First of all, you must have installed OpenRA.
 There are three kind of versions you might be interested in:
@@ -23,7 +20,6 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 # Lexical
 
 Before starting to create your mod, there are file formats you should know:
-
 
 **AUD**
 >- http://vladan.bato.net/cnc/aud3.txt (Audio file format)
@@ -71,8 +67,6 @@ Before starting to create your mod, there are file formats you should know:
 >- more links to come
 
 
-
-
 ***
 # Which tools (softwares) are needed to create a mod ?
 
@@ -102,8 +96,14 @@ Before starting to create your mod, there are file formats you should know:
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart
 
+
 ***
 # Tutorials
+
+**Where to start? I am lost!**
+First of all, you can have a look at these pages:
+>- https://github.com/OpenRA/OpenRA/wiki/Reverse-engineering
+>- more links to come (forum posts?)
 
 **How to create a map ?**
 >- Just launch "OpenRA.Editor.exe" that is located in your game installation folder
@@ -118,12 +118,17 @@ Before starting to create your mod, there are file formats you should know:
 
 
 ***
-# Resources
+# Resources (Graphics)
 >- http://content.open-ra.org/
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?t=7114&highlight=explosion
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?t=7482&highlight=explosion
 >- http://tinyurl.com/opengameart-org
 >- http://www.reinerstilesets.de/2d-grafiken/2d-environment/
+
+
+***
+# Lacking ideas ?
+>- https://github.com/OpenRA/OpenRA/wiki/Mapping-modding-Ideas
 
 
 ***
