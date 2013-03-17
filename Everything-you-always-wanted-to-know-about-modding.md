@@ -151,7 +151,7 @@ Before starting to create your mod, there are file formats you should know:
 
 
 ***
-#Other links (from the emodding community)
+#Other links (from the modding community)
 >- http://d2kplus.com
 >- http://www.moddb.com/games/openra
 >- http://www.cncnz.com
