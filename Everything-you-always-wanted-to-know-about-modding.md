@@ -71,7 +71,7 @@ Before starting to create your mod, there are file formats you should know:
 # Which tools (softwares) are needed to create a mod ?
 
 **OpenRA.Editor:** 
->- more links to come
+>- https://github.com/OpenRA/OpenRA/wiki/Mapping
 >- more links to come
 >- more links to come
 
@@ -111,6 +111,10 @@ Before starting to create your mod, there are file formats you should know:
 
 **How to create a unit with 3DS MAX and export it to OpenRA ?
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart
+
+**How to set up the camera angle view correctly in 3DS MAX ?**
+>You can use this maxscript file:
+>- http://www.2shared.com/file/NwbTyGSf/TDRA_SHP_TOOLS_0042ms.html
 
 **How to create a new tileset ?**
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
