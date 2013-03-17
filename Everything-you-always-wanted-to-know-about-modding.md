@@ -1,4 +1,3 @@
-
 Here are some informations, links, tutorials that you might need to know before starting the creation of a mod for OpenRA. 
 
 
@@ -54,7 +53,7 @@ Before starting to create your mod, there are file formats you should know:
 
 **R8, R16**
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart
->- more links to come
+>- http://forum.dune2k.com/topic/18622-dune-2000-r8-r16-format-dune-2-pak-format/
 
 **SHP**
 >The .SHP files contain almost all the graphics : units, structures, trees, etc.
@@ -68,7 +67,7 @@ Before starting to create your mod, there are file formats you should know:
 >- [How to: import units from Red Alert 2 / TS to OpenRA](http://openra-modding.tumblr.com/)
 
 **YAML**
->- more links to come
+>- https://github.com/OpenRA/OpenRA/wiki/Mapping
 >- more links to come
 
 
@@ -114,7 +113,7 @@ Before starting to create your mod, there are file formats you should know:
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart
 
 **How to create a new tileset ?**
->- more links to come
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
 >- more links to come
 
 
