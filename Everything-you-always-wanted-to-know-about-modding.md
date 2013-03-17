@@ -1,0 +1,133 @@
+
+Here are some informations, links, tutorials that you might need to know before starting the creation of a mod for OpenRA. 
+
+
+
+
+# Installation
+First of all, you must have installed OpenRA.
+There are three kind of versions you might be interested in:
+- the official release, always available from here: http://openra.res0l.net.
+- the playtest (a pre-compiled development version): http://openra.res0l.net/download/ 
+
+More information about the installation can be found [here](https://github.com/OpenRA/OpenRA/wiki/Installation).
+
+If you are a developer, you might also be interested in browsing these pages: 
+- https://github.com/OpenRA/OpenRA/wiki/Branches-and-Releases
+- https://github.com/OpenRA/OpenRA/wiki/Compiling
+- https://github.com/OpenRA/OpenRA
+
+IMPORTANT: Once you have installed OpenRA, make sure to install games contents too : [more information](https://github.com/OpenRA/OpenRA/wiki/Game-Content).
+
+
+***
+# Lexical
+
+Before starting to create your mod, there are file formats you should know:
+
+
+**AUD**
+>- http://vladan.bato.net/cnc/aud3.txt (Audio file format)
+>- more links to come
+
+**BIN**
+>- more links to come
+>- more links to come
+
+**FNT**
+>- http://xhp.xwis.net/documents/ccfonts.txt
+>- more links to come
+
+**MIX** (outdated file format)
+>- http://xhp.xwis.net/documents/MIX_Format.html
+>- http://xhp.xwis.net/documents/cncmap1f.txt
+>- http://xhp.xwis.net/documents/ccfiles4.txt
+>- http://freecnc.org/dev/template-format/
+
+**ORAMAP**
+>- more links to come
+>- more links to come
+
+**PAL**
+>- https://github.com/OpenRA/OpenRA/wiki/Palettes-and-Remaps
+>- http://freecnc.org/dev/pal-format/
+
+**R8, R16**
+>- https://github.com/OpenRA/OpenRA/wiki/Pixelart
+>- more links to come
+
+**SHP**
+>The .SHP files contain almost all the graphics : units, structures, trees, etc.
+>- http://xhp.xwis.net/documents/ccfiles4.txt
+>- https://raw.github.com/OpenRA/OpenRA/master/doc/shp%20dune%202.txt (Dune 2000 SHP file format)
+
+**VXL**
+>- http://xhp.xwis.net/documents/VXL_Format.txt (Tiberian Sun voxel animation)
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&p=281901#281901 (Adding voxel support)
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?t=15327&highlight=isometry (Adding isometry)
+>- [How to: import units from Red Alert 2 / TS to OpenRA](http://openra-modding.tumblr.com/)
+
+**YAML**
+>- more links to come
+>- more links to come
+
+
+
+
+***
+# Which tools (softwares) are needed to create a mod ?
+
+**OpenRA.Editor:** 
+>- more links to come
+>- more links to come
+>- more links to come
+
+**SHP Viewer**
+>- http://www.ppmsite.com/forum/viewtopic.php?t=28686 (download page)
+>- https://github.com/katzsmile/OpenRA/tree/master/SHPViewer (source code)
+>- https://github.com/OpenRA/OpenRA/issues/2532 (alternatives ?)
+
+**OS SHP Builder**
+>- http://www.ppmsite.com/?go=shpbuilderinfo (download page)
+>- http://www.ppmsite.com/forum/index.php?f=121 (support forum)
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?t=15980&highlight=shp (not compatible with RA1/TD)
+
+**XCC Mixer**
+>- http://xhp.xwis.net/ (Home page)
+>- http://xhp.xwis.net/documents/guide_XCC_Mixer.html (Tutorial - how to use it)
+
+**OpenRA Utility**
+>- https://github.com/OpenRA/OpenRA/wiki/Pixelart
+
+**OpenRA TileSet Builder**
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
+>- https://github.com/OpenRA/OpenRA/wiki/Pixelart
+
+***
+# Tutorials
+
+**How to create a map ?**
+>- Just launch "OpenRA.Editor.exe" that is located in your game installation folder
+>- Follow this tutorial: https://github.com/OpenRA/OpenRA/wiki/Mapping
+
+**How to create a unit with 3DS MAX and export it to OpenRA ?
+>- https://github.com/OpenRA/OpenRA/wiki/Pixelart
+
+**How to create a new tileset ?**
+>- more links to come
+>- more links to come
+
+
+***
+# Resources
+>- http://content.open-ra.org/
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?t=7114&highlight=explosion
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?t=7482&highlight=explosion
+>- http://tinyurl.com/opengameart-org
+>- http://www.reinerstilesets.de/2d-grafiken/2d-environment/
+
+
+***
+# Credits
+Thanks to all OpenRA developers.
+Many documents where taken from the [XCC Home page](http://xhp.xwis.net/), thanks to Olaf van der Spek.
