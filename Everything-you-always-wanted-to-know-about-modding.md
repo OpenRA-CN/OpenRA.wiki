@@ -101,7 +101,7 @@ Before starting to create your mod, there are file formats you should know:
 # Tutorials
 
 **Where to start? I am lost!**
-First of all, you can have a look at these pages:
+>First of all, you can have a look at these pages:
 >- https://github.com/OpenRA/OpenRA/wiki/Reverse-engineering
 >- more links to come (forum posts?)
 
