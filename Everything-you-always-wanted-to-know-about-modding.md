@@ -22,32 +22,39 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 Before starting to create your mod, there are file formats you should know:
 
 **AUD**
+> AUD is a file extension for an audio file using AUD compression. AUD compression was created by Westwood Studios and is used in several computer games, including Command and Conquer and Red Alert. 
 >- http://vladan.bato.net/cnc/aud3.txt (Audio file format)
 >- more links to come
 
 **BIN**
+> Contains graphics for a map.
 >- more links to come
 >- more links to come
 
 **FNT**
+> Font file format used in Command&Conquer and Red Alert.
 >- http://xhp.xwis.net/documents/ccfonts.txt
 >- more links to come
 
 **MIX** (outdated file format)
+> MIX files are used to store other files, in the same way as ZIP files, but without compression. Used in Command&Conquer: Tiberian Dawn, Red Alert and Tiberian Sun.
 >- http://xhp.xwis.net/documents/MIX_Format.html
 >- http://xhp.xwis.net/documents/cncmap1f.txt
 >- http://xhp.xwis.net/documents/ccfiles4.txt
 >- http://freecnc.org/dev/template-format/
 
 **ORAMAP**
+> Maps are created in a .oramap extension, these files basically work as a .zip archive. Each map contains a map.yaml and map.bin. The map.yaml which contains basic information about the map.
 >- https://github.com/OpenRA/OpenRA/wiki/Mapping
 >- more links to come
 
 **PAL**
+> OpenRA loads native RA/CnC palettes (.pal files) which are a list of 256 colors in the Westwood PAL format.
 >- https://github.com/OpenRA/OpenRA/wiki/Palettes-and-Remaps
 >- http://freecnc.org/dev/pal-format/
 
 **R8, R16**
+> File format used to store Dune2000 tilesets.
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart
 >- http://forum.dune2k.com/topic/18622-dune-2000-r8-r16-format-dune-2-pak-format/
 
@@ -57,12 +64,14 @@ Before starting to create your mod, there are file formats you should know:
 >- https://raw.github.com/OpenRA/OpenRA/master/doc/shp%20dune%202.txt (Dune 2000 SHP file format)
 
 **VXL**
+> Tiberian Sun Voxel Animation Format
 >- http://xhp.xwis.net/documents/VXL_Format.txt (Tiberian Sun voxel animation)
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&p=281901#281901 (Adding voxel support)
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?t=15327&highlight=isometry (Adding isometry)
 >- [How to: import units from Red Alert 2 / TS to OpenRA](http://openra-modding.tumblr.com/)
 
 **YAML**
+> The map.yaml file contains basic information about the (.oramap) map file. 
 >- https://github.com/OpenRA/OpenRA/wiki/Mapping
 >- more links to come
 
@@ -139,6 +148,13 @@ Before starting to create your mod, there are file formats you should know:
 ***
 # Lacking ideas ?
 >- https://github.com/OpenRA/OpenRA/wiki/Mapping-modding-Ideas
+
+
+***
+#Other links (from the emodding community)
+>- http://d2kplus.com
+>- http://www.moddb.com/games/openra
+>- http://www.cncnz.com
 
 
 ***
