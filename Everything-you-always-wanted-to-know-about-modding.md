@@ -40,7 +40,7 @@ Before starting to create your mod, there are file formats you should know:
 >- http://freecnc.org/dev/template-format/
 
 **ORAMAP**
->- more links to come
+>- https://github.com/OpenRA/OpenRA/wiki/Mapping
 >- more links to come
 
 **PAL**
