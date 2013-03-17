@@ -36,7 +36,7 @@ Before starting to create your mod, there are file formats you should know:
 >- http://xhp.xwis.net/documents/ccfonts.txt
 >- more links to come
 
-**MIX** (outdated file format)
+**MIX** 
 > MIX files are used to store other files, in the same way as ZIP files, but without compression. Used in Command&Conquer: Tiberian Dawn, Red Alert and Tiberian Sun.
 >- http://xhp.xwis.net/documents/MIX_Format.html
 >- http://xhp.xwis.net/documents/cncmap1f.txt
