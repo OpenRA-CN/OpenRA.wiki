@@ -11,6 +11,7 @@
 
 h3. Community Resources
 
+* "Serverbrowser":http://mailaender.name/openra/ -- List of current OpenRA games
 * "Master Server Stats":http://openra.ipdx.ru/graphs.html -- Player activity graphs
 * "OpenRA - Resources":http://content.open-ra.org -- Exchange units, maps and replays
 * IRC: "#openra":irc://chat.freenode.net/openra on freenode ("webchat":http://webchat.freenode.net/?channels=openra, "logs":http://logs.ihptru.net/)
