@@ -104,7 +104,7 @@ Before starting to create your mod, there are file formats you should know:
 >- http://xhp.xwis.net/documents/guide_XCC_Mixer.html (Tutorial - how to use it)
 
 **OpenRA Utility**
-> Description goes here
+>  A command line tool that allows you to convert 8-bit PNGs with an indexed palette to SHP files.
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart
 
 **OpenRA TileSet Builder**
