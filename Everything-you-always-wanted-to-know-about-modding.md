@@ -13,7 +13,7 @@ If you are a developer, you might also be interested in browsing these pages:
 - https://github.com/OpenRA/OpenRA/wiki/Compiling
 - https://github.com/OpenRA/OpenRA
 
-IMPORTANT: Once you have installed OpenRA, make sure to install games contents too : [more information](https://github.com/OpenRA/OpenRA/wiki/Game-Content).
+IMPORTANT: Once you have installed OpenRA, make sure to install games contents too: [more information](https://github.com/OpenRA/OpenRA/wiki/Game-Content).
 
 
 ***
@@ -73,8 +73,8 @@ Before starting to create your mod, there are file formats you should know:
 **YAML**
 > The map.yaml file contains basic information about the (.oramap) map file. 
 >- https://github.com/OpenRA/OpenRA/wiki/Mapping
->- more links to come
-
+>- https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation
+>- https://github.com/OpenRA/OpenRA/wiki/Traits
 
 ***
 # Which tools (softwares) are needed to create a mod ?
@@ -107,7 +107,7 @@ Before starting to create your mod, there are file formats you should know:
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart
 
 **OpenRA TileSet Builder**
-> Description goes here
+> This tool allows you to edit/create Tilesets.
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart
 
@@ -123,6 +123,10 @@ Before starting to create your mod, there are file formats you should know:
 **How to create a map ?**
 >Just launch "OpenRA.Editor.exe" that is located in your game installation folder and follow this tutorial: 
 >- https://github.com/OpenRA/OpenRA/wiki/Mapping
+
+**What do all these lines in the .yaml file mean?**
+>- https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation
+>- https://github.com/OpenRA/OpenRA/wiki/Traits
 
 **How to create a unit with 3DS MAX and export it to OpenRA ?**
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart
