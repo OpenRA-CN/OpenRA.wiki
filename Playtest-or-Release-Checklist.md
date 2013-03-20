@@ -24,7 +24,7 @@
   - Login to the build server, and deploy it.
 
 ```
-    $ ssh -A build@build.open-ra.org
+    $ ssh-add && ssh -A build@build.open-ra.org
     
     $ cd openra-package/
     $ ./checkout-and-build.sh playtest-yyyymmdd
