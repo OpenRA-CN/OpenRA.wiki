@@ -52,6 +52,7 @@ Before starting to create your mod, there are file formats you should know:
 > OpenRA loads native RA/CnC palettes (.pal files) which are a list of 256 colors in the Westwood PAL format.
 >- https://github.com/OpenRA/OpenRA/wiki/Palettes-and-Remaps
 >- http://freecnc.org/dev/pal-format/
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16176 (Tiberian Dawn and Red Alert Palette Files)
 
 **R8, R16**
 > File format used to store Dune2000 tilesets.
@@ -120,7 +121,7 @@ Before starting to create your mod, there are file formats you should know:
 >- https://github.com/OpenRA/OpenRA/wiki/Reverse-engineering
 >- more links to come (forum posts?)
 
-**How to create a map ?**
+**How to create a map?**
 >Just launch "OpenRA.Editor.exe" that is located in your game installation folder and follow this tutorial: 
 >- https://github.com/OpenRA/OpenRA/wiki/Mapping
 
@@ -128,16 +129,19 @@ Before starting to create your mod, there are file formats you should know:
 >- https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation
 >- https://github.com/OpenRA/OpenRA/wiki/Traits
 
-**How to create a unit with 3DS MAX and export it to OpenRA ?**
+**How to create a unit with 3DS MAX and export it to OpenRA?**
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart
 
-**How to set up the camera angle view correctly in 3DS MAX ?**
+**How to set up the camera angle view correctly in 3DS MAX?**
 >You can use this maxscript file:
 >- http://www.2shared.com/file/NwbTyGSf/TDRA_SHP_TOOLS_0042ms.html
 
-**How to create a new tileset ?**
+**How to create a new tileset?**
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
 >- more links to come
+
+**How can I change sound effects?**
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16196
 
 
 ***
