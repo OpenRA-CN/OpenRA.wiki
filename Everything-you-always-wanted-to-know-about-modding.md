@@ -144,6 +144,8 @@ Before starting to create your mod, there are file formats you should know:
 **How can I change sound effects?**
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16196
 
+**How can I add a new vehicle ingame?**
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=278149#278149
 
 ***
 # Resources (Graphics)
