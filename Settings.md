@@ -6,7 +6,7 @@
 ### Default settings.yaml values
 As of playtest-20121104, the following settings.yaml values were supported and had the specified defaults:
 
-```
+```yaml
 Player:
 	Name: Newbie
 	ColorRamp: 75,255,180,25
@@ -69,14 +69,14 @@ Debug:
 ```
 
 ### Setting a custom fullscreen resolution
-```
+```yaml
 	Graphics:
 		Mode: Fullscreen
 		FullscreenSize: <CUSTOM WIDTH>,<CUSTOM HEIGHT>
 ```
 
 ### Using the Cg Renderer
-```
+```yaml
 	Graphics:
 		Renderer: Cg
 ```
