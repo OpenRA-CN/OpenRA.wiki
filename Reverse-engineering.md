@@ -11,7 +11,7 @@ Thanks to the community there is now an exhaustive documentation on the game fil
 * [Map format](http://freecnc.org/dev/map-format/)
 * [Template format](http://freecnc.org/dev/template-format/)
 * [CnC & RA Video list](http://freecnc.org/dev/video-lists/)
-* [Dune 2 SHP specifications](https://raw.github.com/OpenRA/OpenRA/master/doc/shp%20dune%202.txt)
+* [Dune 2 SHP specification](Dune 2 SHP specification)
 * [InstallShield v3](https://github.com/ahnurmi/openiw/wiki/InstallShield-v3)
 
 # Red Alert
@@ -21,12 +21,14 @@ Thanks to the community there is now an exhaustive documentation on the game fil
 
 # Tiberian Dawn
 * [C&C Gold extracted INI rules](http://nyerguds.arsaneus-design.com/cnc95upd/inirules/)
-* [self-made RULES.INI](https://raw.github.com/OpenRA/OpenRA/master/doc/cncrules.ini)
+* [self-made RULES.INI](C&C RULES.INI)
 * [Command & Conquer Maps](http://vladan.bato.net/cnc/cncmap1f.txt)
-* [single-player maps](https://raw.github.com/OpenRA/OpenRA/master/doc/singleplayermaps.txt)
+* [single-player maps](C&C Singleplayer Maps)
 * [missions](http://nyerguds.arsaneus-design.com/junk/stuff/ccmanual.txt)
 
 # Dune 2000
 * [Format specifications](http://xhp.xwis.net/cgi-bin/forum.cgi?a=26;mid=11613)
 * [Map specifications](http://code.google.com/p/dune2000plusone/wiki/mapFileSpec)
 * [Tileset specifications](http://code.google.com/p/dune2000plusone/wiki/tileSetFileSpec)
+
+Links that are 404 should be mirrored on this wiki.
