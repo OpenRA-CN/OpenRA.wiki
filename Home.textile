@@ -35,15 +35,15 @@ h2. Guides
 
 h2. Development Topics
 
-* [[Getting Started | GettingStarted]]
-* [[Sequences: Introduction and Initialization |Sequences---Introduction-and-Initialization]]
-* [[Palettes and player color remaps | Palettes-and-Remaps]]
-* [[Trait Documentation]]
-* [[Group pathing]]
-* [[Veterancy]]
-* [[Coding Standard]]
-* [[Random Snippets]]
-* [[Playtest or Release Checklist]]
+* [[Getting Started | GettingStarted]] -- Setting up a Development Environment 
+* [[Sequences   Introduction and Initialization]] -- How to define sprite animation sequences
+* [[Palettes and Remaps]] -- how player colors are applied to sprites
+* [[Traits]] -- documentation of the available YAML rules
+* [[Group pathing]] -- ideas how to do less costly path-finding 
+* [[Veterancy]] -- how the unit promotion system works
+* [[Coding Standard]] -- please follow those when contributing patches
+* [[Random Snippets]] -- get an idea how things are done in the OpenRA engine
+* [[Playtest or Release Checklist]] -- how to fire up the build server and quality assurance
 * [[Hacky AI]] -- Thoughts on OpenRA's AI and where to go next with it.
 * [[Reverse Engineering]] -- Documentation on Westwood game files
 * [[Translation]] -- Localisation
