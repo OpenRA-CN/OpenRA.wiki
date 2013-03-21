@@ -1,1241 +1,1225 @@
 ## Documentation
-This documentation is aimed at modders and contributers of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 21.03.2013 13:01:47. Type `make docs` to create a new one and put it on https://github.com/OpenRA/OpenRA/wiki/Traits afterwards. A copy of this is compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributers of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 21.03.2013 14:18:59. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
-EditorAppearance:
-	RelativeToTopLeft: False # Type: Boolean
-	UseTerrainPalette: False # Type: Boolean
-Selectable:
-	Priority: 10 # Type: Int32
-	Bounds:  # Type: Int32[]
-	Voice:  # Type: String
-PlayerColorPalette:
-	BasePalette:  # Type: String
-	BaseName: player # Type: String
-	RemapIndex:  # Type: Int32[]
-	AllowModifiers: True # Type: Boolean
-ResourceLayer:
-SpatialBins:
-	BinSize: 8 # Type: Int32
-ResourceType:
-	SpriteNames:  # Type: String[]
-	Palette: terrain # Type: String
-	ResourceType: 1 # Type: Int32
-	ValuePerUnit: 0 # Type: Int32
-	Name:  # Type: String
-	TerrainType: Ore # Type: String
-	AllowedTerrainTypes:  # Type: String[]
-	AllowUnderActors: False # Type: Boolean
-	Sprites:  # Type: Sprite[][]
-	PaletteRef:  # Type: PaletteReference
-	PipColor: Yellow # Type: PipType
-ScreenShaker:
-Fog:
-Country:
-	Name:  # Type: String
-	Race:  # Type: String
-	Selectable: True # Type: Boolean
-Shroud:
-CreatesShroud:
-	Range: 0 # Type: Int32
-DrawLineToTarget:
-	Ticks: 60 # Type: Int32
-RenderSimple:
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-EditorTilesetFilter:
-	RequireTilesets:  # Type: String[]
-	ExcludeTilesets:  # Type: String[]
-RevealsShroud:
-	Range: 0 # Type: Int32
-Waypoint:
-Health:
-	HP: 0 # Type: Int32
-	Radius: 10 # Type: Single
-Armor:
-	Type:  # Type: String
-SelectionDecorations:
-PlayerResources:
-	InitialCash: 10000 # Type: Int32
-	InitialOre: 0 # Type: Int32
-	AdviceInterval: 250 # Type: Int32
-DebugResourceCash:
-DebugResourceOre:
-DebugResourceOreCapacity:
-DeveloperMode:
-	Cash: 20000 # Type: Int32
-	FastBuild: False # Type: Boolean
-	FastCharge: False # Type: Boolean
-	DisableShroud: False # Type: Boolean
-	PathDebug: False # Type: Boolean
-	UnlimitedPower: False # Type: Boolean
-	BuildAnywhere: False # Type: Boolean
-ValidateOrder:
-CaptureNotification:
-	Race:  # Type: String
-	Notification:  # Type: String
-Harvester:
-	Capacity: 28 # Type: Int32
-	UnloadTicksPerBale: 4 # Type: Int32
-	PipCount: 7 # Type: Int32
-	Resources:  # Type: String[]
-	FullyLoadedSpeed: 0,85 # Type: Decimal
-	SearchFromProcRadius: 24 # Type: Int32
-	SearchFromOrderRadius: 12 # Type: Int32
-FreeActor:
-	# Player recives a unit for free once the building is placed. This also works for structures.
-	# If you want more than one unit to appear copy this section and assign IDs like FreeActor@2, ...
-	Actor:  # Type: String. Name of actor (use HARV if this trait is for refineries)
-	InitialActivity:  # Type: String
-	# What the unit should start doing. Warning: If this is not a harvester
-	# it will break if you use FindResources.
-	SpawnOffset: 0,0 # Type: int2. Offset relative to structure-center in 2D (e.g. 1, 2)
-	Facing: 0 # Type: Int32. Which direction the unit should face.
-CrushableInfantry:
-	CrushSound: squish2.aud # Type: String
-	CorpseSequence: die-crushed # Type: String
-	CrushClasses: infantry # Type: String[]
-	WarnProbability: 75 # Type: Int32
-SupplyTruck: # Donate money to building if it has the AcceptSupplies: trait.
-	Payload: 500 # Type: Int32. The amount of cash the owner of the building recieves.
-TargetableSubmarine:
-	CloakedTargetTypes:  # Type: String[]
-	TargetTypes:  # Type: String[]
-GpsDot:
-	String: Infantry # Type: String
-	IndicatorPalettePrefix: player # Type: String
-Contrail:
-	ContrailOffset: 0,0 # Type: Int32[]
-	TrailLength: 25 # Type: Int32
-	Color: 255,255,255,255 # Type: Color
-	UsePlayerColor: True # Type: Boolean
-FrozenUnderFog:
-HiddenUnderFog:
-Passenger:
-	CargoType:  # Type: String
-	PipType: Green # Type: PipType
-	Weight: 1 # Type: Int32
-Burns:
-	Anim: 1 # Type: String
-	Damage: 1 # Type: Int32
-	Interval: 8 # Type: Int32
-Explodes:
-	Weapon: UnitExplode # Type: String
-	EmptyWeapon: UnitExplode # Type: String
-	Chance: 100 # Type: Int32
-	InfDeath:  # Type: Int32[]
-CashTrickler: # Let's the object generate cash in a set periodic time.
-	Period: 50 # Type: Int32. Amount of money to give each time.
-	Amount: 15 # Type: Int32. Number of ticks to wait between giving money.
-	ShowTicks: True # Type: Boolean. Whether to show the cash tick indicators (+$15 rising from actor).
-	TickLifetime: 30 # Type: Int32. How long the cash tick indicator should be shown for.
-	TickVelocity: 1 # Type: Int32. Pixels/tick upward movement of the cash tick indicator.
-GainsExperience:
-	CostThreshold: 2,4,8,16 # Type: Single[]. XP requirements for each level, as multiples of our own cost.
-	FirepowerModifier: 1,1,1,15,1,2,1,5 # Type: Single[]
-	ArmorModifier: 1,1,1,2,1,3,1,5 # Type: Single[]
-	SpeedModifier: 1,1,1,15,1,2,1,5 # Type: Decimal[]
-OreRefinery:
-	DockOffset: 1,2 # Type: int2
-	ShowTicks: True # Type: Boolean
-	TickLifetime: 30 # Type: Int32
-	TickVelocity: 2 # Type: Int32
-	TickRate: 10 # Type: Int32
-	DockAngle: 64 # Type: Int32
-C4Demolition:
-	C4Delay: 45 # Type: Int32
-C4Demolishable:
-Sellable: # Building can be sold
-	RefundPercent: 50 # Type: Int32
-TakeCover:
-	ProneTime: 100 # Type: Int32
-	ProneDamage: 0.5 # Type: Single
-	ProneSpeed: 0,5 # Type: Decimal
-	BarrelOffset:  # Type: Int32[]
-RenderInfantryProne:
-	MinIdleWaitTicks: 30 # Type: Int32
-	MaxIdleWaitTicks: 110 # Type: Int32
-	IdleAnimations:  # Type: String[]
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-ProvidesRadar:
-JamsRadar:
-	Range: 0 # Type: Int32
-Cloak:
-	InitialDelay: 10 # Type: Int32
-	CloakDelay: 30 # Type: Int32
-	CloakSound: subshow1.aud # Type: String
-	UncloakSound: subshow1.aud # Type: String
-	Palette: cloak # Type: String
-	UncloakOnMove: False # Type: Boolean
-Bridge:
-	Long: False # Type: Boolean
-	Template: 0 # Type: UInt16
-	DamagedTemplate: 0 # Type: UInt16
-	DestroyedTemplate: 0 # Type: UInt16
-	DestroyedPlusNorthTemplate: 0 # Type: UInt16
-	DestroyedPlusSouthTemplate: 0 # Type: UInt16
-	DestroyedPlusBothTemplate: 0 # Type: UInt16
-	ShorePieces: br1,br2 # Type: String[]
-	NorthOffset:  # Type: Int32[]
-	SouthOffset:  # Type: Int32[]
-ScaredyCat:
-	PanicLength: 250 # Type: Int32
-	PanicSpeedModifier: 2 # Type: Decimal
-	AttackPanicChance: 20 # Type: Int32
-ChronoshiftPaletteEffect:
-ContainsCrate:
-DebugOverlay:
-ResourceClaimLayer:
-SmudgeLayer:
-	Type: Scorch # Type: String
-	Types: sc1,sc2,sc3,sc4,sc5,sc6 # Type: String[]
-	Depths: 1,1,1,1,1,1 # Type: Int32[]
-	SmokePercentage: 25 # Type: Int32
-	SmokeType: smoke_m # Type: String
-PlayMusicOnMapLoad:
-	Music:  # Type: String
-	Loop: False # Type: Boolean
-ChooseBuildTabOnSelect:
-Invulnerable:
-ProductionBar: # Visualizes the remaining build time of actor produced here.
-PaletteFromCurrentTileset:
-	Name:  # Type: String
-	ShadowIndex:  # Type: Int32[]
-	AllowModifiers: True # Type: Boolean
-Survival01Script:
-Allies02Script:
-Allies01Script:
-Allies04Script:
-Allies04Hijackable:
-Allies04RenderHijacked:
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-Allies04TrivialBuilding:
-Allies04MaintainBuilding:
-	Player:  # Type: String
-Allies04TransformOnLabInfiltrate:
-	ToActor:  # Type: String
-Allies04HazyPaletteEffect:
-DefaultShellmapScript:
-MonsterTankMadnessScript:
-	FirstStartUnits:  # Type: String[]
-	SecondStartUnits:  # Type: String[]
-	ThirdStartUnits:  # Type: String[]
-	FirstBaseUnits:  # Type: String[]
-	CivilianEvacuees:  # Type: String[]
-Allies03Script:
-MissionObjectivesPanel:
-	ObjectivesPanel:  # Type: String
-Soviet01ClassicScript:
-Soviet01ClassicContainsActors:
-	Actors:  # Type: String[]
-Fake:
-StoresOre:
-	PipCount: 0 # Type: Int32. Number of little squares used to display how filled unit is.
-	PipColor: Yellow # Type: PipType
-	Capacity: 0 # Type: Int32
-NukePaletteEffect:
-RadarColorFromTerrain:
-	Terrain:  # Type: String
-Mine:
-	CrushClasses:  # Type: String[]
-	Weapon: ATMine # Type: String
-	AvoidFriendly: True # Type: Boolean
-	DetonateClasses:  # Type: String[]
-MineImmune:
-OpenWidgetAtGameStart:
-	Widget: INGAME_ROOT # Type: String
-	ObserverWidget:  # Type: String
-LoadWidgetAtGameStart:
-	Widget:  # Type: String
-	ClearRoot: True # Type: Boolean
-TransformOnCapture:
-	IntoActor:  # Type: String
-	ForceHealthPercentage: 0 # Type: Int32
-	SkipMakeAnims: True # Type: Boolean
-PathFinder:
-Mobile: # Unit is able to move.
-	TerrainSpeeds:  # Type: Dictionary<String,TerrainInfo>. Set Water: 0 for ground units and lower the value on rough terrain.
-	Crushes:  # Type: String[]. e.g. crate, wall, infantry
-	WaitAverage: 60 # Type: Int32
-	WaitSpread: 20 # Type: Int32
-	InitialFacing: 128 # Type: Int32
-	ROT: 255 # Type: Int32. Rate of Turning
-	Speed: 1 # Type: Int32
-	OnRails: False # Type: Boolean
-	SharesCell: False # Type: Boolean. Allow multiple (infantry) units in one cell.
-	Altitude: 0 # Type: Int32
-	SubCellOffsets: System.Collections.Generic.Dictionary`2[OpenRA.SubCell,OpenRA.PVecInt] # Type: Dictionary<SubCell,PVecInt>
-HackyAI:
-	Name: Unnamed Bot # Type: String
-	SquadSize: 8 # Type: Int32
-	AssignRolesInterval: 20 # Type: Int32
-	RushInterval: 600 # Type: Int32
-	AttackForceInterval: 30 # Type: Int32
-	RallypointTestBuilding: fact # Type: String
-	UnitQueues: Vehicle,Infantry,Plane,Ship,Aircraft # Type: String[]
-	ShouldRepairBuildings: True # Type: Boolean
-	UnitsToBuild:  # Type: Dictionary<String,Single>
-	BuildingFractions:  # Type: Dictionary<String,Single>
-	UnitsCommonNames:  # Type: Dictionary<String,String[]>
-	BuildingCommonNames:  # Type: Dictionary<String,String[]>
-	BuildingLimits:  # Type: Dictionary<String,Int32>
-ActorLostNotification:
-	Race:  # Type: String
-	Notification:  # Type: String
-	NotifyAll: False # Type: Boolean
-BaseBuilding: # Tag trait for construction yard and MCVs. Used by the cycle bases hotkey to identify actors.
-HarvesterHuskModifier:
-	FullHuskActor:  # Type: String
-	FullnessThreshold: 50 # Type: Int32
-ThrowsParticle:
-	Anim:  # Type: String
-	Offset: 0,0,0,0 # Type: Int32[]
-	Spread: 0,0 # Type: Int32[]
-	Speed: 20 # Type: Single
-	AnimKey:  # Type: String
-	ROT: 15 # Type: Single
-ParachuteAttachment:
-	ParachuteSprite: parach # Type: String
-	Offset: 0,0 # Type: int2
-Production: # This unit has access to build queues.
-	Produces:  # Type: String[]. e.g. Infantry, Vehicles, Aircraft, Buildings
-Exit: # Where the unit should leave the building. Multiples are allowed if IDs are added: Exit@2, ...
-	SpawnOffset: 0,0 # Type: int2
-	ExitCell: 0,0 # Type: int2
-	Facing: -1 # Type: Int32
-SupportPowerChargeBar:
-ChronoshiftPower:
-	Range: 1 # Type: Int32
-	Duration: 30 # Type: Int32
-	KillCargo: True # Type: Boolean
-	ChargeTime: 0 # Type: Int32
-	Image:  # Type: String
-	Description:  # Type: String
-	LongDesc:  # Type: String
-	AllowMultiple: False # Type: Boolean
-	OneShot: False # Type: Boolean
-	BeginChargeSound:  # Type: String
-	EndChargeSound:  # Type: String
-	SelectTargetSound:  # Type: String
-	LaunchSound:  # Type: String
-	OrderName: ChronoshiftPowerInfoOrder # Type: String
-ParatroopersPower:
-	DropItems:  # Type: String[]
-	UnitType: badr # Type: String
-	FlareType: flare # Type: String
-	FlareTime: 3000 # Type: Int32
-	ChargeTime: 0 # Type: Int32
-	Image:  # Type: String
-	Description:  # Type: String
-	LongDesc:  # Type: String
-	AllowMultiple: False # Type: Boolean
-	OneShot: False # Type: Boolean
-	BeginChargeSound:  # Type: String
-	EndChargeSound:  # Type: String
-	SelectTargetSound:  # Type: String
-	LaunchSound:  # Type: String
-	OrderName: ParatroopersPowerInfoOrder # Type: String
-IronCurtainPower:
-	Duration: 10 # Type: Int32
-	Range: 1 # Type: Int32
-	ChargeTime: 0 # Type: Int32
-	Image:  # Type: String
-	Description:  # Type: String
-	LongDesc:  # Type: String
-	AllowMultiple: False # Type: Boolean
-	OneShot: False # Type: Boolean
-	BeginChargeSound:  # Type: String
-	EndChargeSound:  # Type: String
-	SelectTargetSound:  # Type: String
-	LaunchSound:  # Type: String
-	OrderName: IronCurtainPowerInfoOrder # Type: String
-SpyPlanePower:
-	RevealTime: 6 # Type: Int32
-	ChargeTime: 0 # Type: Int32
-	Image:  # Type: String
-	Description:  # Type: String
-	LongDesc:  # Type: String
-	AllowMultiple: False # Type: Boolean
-	OneShot: False # Type: Boolean
-	BeginChargeSound:  # Type: String
-	EndChargeSound:  # Type: String
-	SelectTargetSound:  # Type: String
-	LaunchSound:  # Type: String
-	OrderName: SpyPlanePowerInfoOrder # Type: String
-GpsWatcher:
-GpsPower:
-	RevealDelay: 0 # Type: Int32
-	ChargeTime: 0 # Type: Int32
-	Image:  # Type: String
-	Description:  # Type: String
-	LongDesc:  # Type: String
-	AllowMultiple: False # Type: Boolean
-	OneShot: False # Type: Boolean
-	BeginChargeSound:  # Type: String
-	EndChargeSound:  # Type: String
-	SelectTargetSound:  # Type: String
-	LaunchSound:  # Type: String
-	OrderName: GpsPowerInfoOrder # Type: String
-SonarPulsePower:
-	ChargeTime: 0 # Type: Int32
-	Image:  # Type: String
-	Description:  # Type: String
-	LongDesc:  # Type: String
-	AllowMultiple: False # Type: Boolean
-	OneShot: False # Type: Boolean
-	BeginChargeSound:  # Type: String
-	EndChargeSound:  # Type: String
-	SelectTargetSound:  # Type: String
-	LaunchSound:  # Type: String
-	OrderName: SonarPulsePowerInfoOrder # Type: String
-SupportPowerManager:
-NukePower:
-	MissileWeapon:  # Type: String
-	SpawnOffset: 0,0 # Type: int2
-	ChargeTime: 0 # Type: Int32
-	Image:  # Type: String
-	Description:  # Type: String
-	LongDesc:  # Type: String
-	AllowMultiple: False # Type: Boolean
-	OneShot: False # Type: Boolean
-	BeginChargeSound:  # Type: String
-	EndChargeSound:  # Type: String
-	SelectTargetSound:  # Type: String
-	LaunchSound:  # Type: String
-	OrderName: NukePowerInfoOrder # Type: String
-AirstrikePower:
-	UnitType: badr.bomber # Type: String
-	FlareType:  # Type: String
-	FlareTime: 3000 # Type: Int32
-	ChargeTime: 0 # Type: Int32
-	Image:  # Type: String
-	Description:  # Type: String
-	LongDesc:  # Type: String
-	AllowMultiple: False # Type: Boolean
-	OneShot: False # Type: Boolean
-	BeginChargeSound:  # Type: String
-	EndChargeSound:  # Type: String
-	SelectTargetSound:  # Type: String
-	LaunchSound:  # Type: String
-	OrderName: AirstrikePowerInfoOrder # Type: String
-GiveCashCrateAction:
-	Amount: 2000 # Type: Int32
-	UseCashTick: False # Type: Boolean
-	SelectionShares: 10 # Type: Int32
-	Effect:  # Type: String
-	Notification:  # Type: String
-	ExcludedActorTypes:  # Type: String[]
-SupportPowerCrateAction:
-	Proxy:  # Type: String
-	SelectionShares: 10 # Type: Int32
-	Effect:  # Type: String
-	Notification:  # Type: String
-	ExcludedActorTypes:  # Type: String[]
-HideMapCrateAction:
-	SelectionShares: 10 # Type: Int32
-	Effect:  # Type: String
-	Notification:  # Type: String
-	ExcludedActorTypes:  # Type: String[]
-RevealMapCrateAction:
-	IncludeAllies: False # Type: Boolean
-	SelectionShares: 10 # Type: Int32
-	Effect:  # Type: String
-	Notification:  # Type: String
-	ExcludedActorTypes:  # Type: String[]
-GiveUnitCrateAction:
-	Unit:  # Type: String
-	Owner:  # Type: String
-	SelectionShares: 10 # Type: Int32
-	Effect:  # Type: String
-	Notification:  # Type: String
-	ExcludedActorTypes:  # Type: String[]
-LevelUpCrateAction:
-	Levels: 1 # Type: Int32
-	SelectionShares: 10 # Type: Int32
-	Effect:  # Type: String
-	Notification:  # Type: String
-	ExcludedActorTypes:  # Type: String[]
-GiveMcvCrateAction:
-	NoBaseSelectionShares: 1000 # Type: Int32
-	Unit:  # Type: String
-	Owner:  # Type: String
-	SelectionShares: 10 # Type: Int32
-	Effect:  # Type: String
-	Notification:  # Type: String
-	ExcludedActorTypes:  # Type: String[]
-ExplodeCrateAction:
-	Weapon:  # Type: String
-	SelectionShares: 10 # Type: Int32
-	Effect:  # Type: String
-	Notification:  # Type: String
-	ExcludedActorTypes:  # Type: String[]
-HealUnitsCrateAction:
-	SelectionShares: 10 # Type: Int32
-	Effect:  # Type: String
-	Notification:  # Type: String
-	ExcludedActorTypes:  # Type: String[]
-CloakCrateAction:
-	InitialDelay: 10 # Type: Int32
-	CloakDelay: 30 # Type: Int32
-	CloakSound: subshow1.aud # Type: String
-	UncloakSound: subshow1.aud # Type: String
-	SelectionShares: 10 # Type: Int32
-	Effect:  # Type: String
-	Notification:  # Type: String
-	ExcludedActorTypes:  # Type: String[]
-AcceptsCloakCrate:
-RenderRangeCircle:
-	RangeCircleType:  # Type: String
-CarpetBomb:
-	Weapon:  # Type: String
-	Range: 3 # Type: Int32
-SpawnMapActors:
-ConquestVictoryConditions:
-	NotificationDelay: 1500 # Type: Int32
-MustBeDestroyed:
-ConquestObjectivesPanel:
-	ObjectivesPanel:  # Type: String
-TransformOnPassenger:
-	PassengerTypes:  # Type: String[]
-	OnEnter:  # Type: String
-	OnExit:  # Type: String
-	SkipMakeAnims: False # Type: Boolean
-	BecomeNeutral: False # Type: Boolean
-SelfHealing:
-	Step: 5 # Type: Int32
-	Ticks: 5 # Type: Int32
-	HealIfBelow: 0.5 # Type: Single
-	DamageCooldown: 0 # Type: Int32
-AcceptsSupplies: # Tag trait for SupplyTruck: actors.
-PaletteFromRGBA:
-	Name:  # Type: String
-	Tileset:  # Type: String
-	R: 0 # Type: Int32
-	G: 0 # Type: Int32
-	B: 0 # Type: Int32
-	A: 255 # Type: Int32
-	AllowModifiers: True # Type: Boolean
-RenderBuildingSeparateTurret:
-	HasMakeAnimation: True # Type: Boolean
-	Origin: (0,0) # Type: float2
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-WithShadow:
-RenderUnitSpinner:
-	Offset: 0,0 # Type: Int32[]
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-RenderUnitReload:
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-RenderUnitTurretedAim:
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-RenderBuildingCharge:
-	ChargeAudio: tslachg2.aud # Type: String
-	HasMakeAnimation: True # Type: Boolean
-	Origin: (0,0) # Type: float2
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-RenderBuildingWarFactory:
-	HasMakeAnimation: True # Type: Boolean
-	Origin: (0,0) # Type: float2
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-RenderUnit:
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-RenderBuildingSilo:
-	FillSteps: 49 # Type: Int32
-	HasMakeAnimation: True # Type: Boolean
-	Origin: (0,0) # Type: float2
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-RenderUnitTurreted:
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-RenderBuildingWall:
-	HasMakeAnimation: True # Type: Boolean
-	Origin: (0,0) # Type: float2
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-RenderInfantryPanic:
-	MinIdleWaitTicks: 30 # Type: Int32
-	MaxIdleWaitTicks: 110 # Type: Int32
-	IdleAnimations:  # Type: String[]
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-RenderHarvester:
-	ImagesByFullness: harvempty,harvhalf,harv # Type: String[]
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-WithMuzzleFlash:
-WithBuildingExplosion:
-RenderFlare:
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-RenderEditorOnly:
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-RenderBuilding:
-	HasMakeAnimation: True # Type: Boolean
-	Origin: (0,0) # Type: float2
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-WithRotor:
-	Id: rotor # Type: String
-	Offset: 0,0 # Type: Int32[]
-RenderInfantry:
-	MinIdleWaitTicks: 30 # Type: Int32
-	MaxIdleWaitTicks: 110 # Type: Int32
-	IdleAnimations:  # Type: String[]
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-RenderBuildingTurreted:
-	HasMakeAnimation: True # Type: Boolean
-	Origin: (0,0) # Type: float2
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-WithSmoke:
-RenderSpy:
-	MinIdleWaitTicks: 30 # Type: Int32
-	MaxIdleWaitTicks: 110 # Type: Int32
-	IdleAnimations:  # Type: String[]
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-AutoHeal: # Used together with AttackMedic: to make the healer do it's job automatically to nearby units.
-AnnounceOnBuild:
-ParaDrop:
-	LZRange: 4 # Type: Int32
-	ChuteSound: chute1.aud # Type: String
-SeedsResource:
-	Interval: 75 # Type: Int32
-	ResourceType: Ore # Type: String
-	MaxRange: 100 # Type: Int32
-	AnimationInterval: 750 # Type: Int32
-Reloads: # Unit will reload its limited ammo itself.
-	Count: 0 # Type: Int32. How much ammo is reloaded after a certain period.
-	Period: 50 # Type: Int32. How long it takes to do so.
-ShroudPalette:
-	Name: shroud # Type: String
-TargetableBuilding:
-	TargetTypes:  # Type: String[]
-DemoTruck:
-AttackFrontal:
-	FacingTolerance: 1 # Type: Int32
-	PrimaryWeapon:  # Type: String. Has to be defined here and in weapons.yaml.
-	SecondaryWeapon:  # Type: String
-	PrimaryRecoil: 0 # Type: Int32
-	SecondaryRecoil: 0 # Type: Int32
-	PrimaryRecoilRecovery: 0.2 # Type: Single
-	SecondaryRecoilRecovery: 0.2 # Type: Single
-	PrimaryLocalOffset:  # Type: Int32[]
-	SecondaryLocalOffset:  # Type: Int32[]
-	PrimaryOffset: 0,0 # Type: Int32[]
-	SecondaryOffset:  # Type: Int32[]
-	FireDelay: 0 # Type: Int32
-	AlignIdleTurrets: False # Type: Boolean
-	CanAttackGround: True # Type: Boolean
-	MinimumScanTimeInterval: 30 # Type: Int32
-	MaximumScanTimeInterval: 60 # Type: Int32
-AttackLeap:
-	FacingTolerance: 1 # Type: Int32
-	PrimaryWeapon:  # Type: String. Has to be defined here and in weapons.yaml.
-	SecondaryWeapon:  # Type: String
-	PrimaryRecoil: 0 # Type: Int32
-	SecondaryRecoil: 0 # Type: Int32
-	PrimaryRecoilRecovery: 0.2 # Type: Single
-	SecondaryRecoilRecovery: 0.2 # Type: Single
-	PrimaryLocalOffset:  # Type: Int32[]
-	SecondaryLocalOffset:  # Type: Int32[]
-	PrimaryOffset: 0,0 # Type: Int32[]
-	SecondaryOffset:  # Type: Int32[]
-	FireDelay: 0 # Type: Int32
-	AlignIdleTurrets: False # Type: Boolean
-	CanAttackGround: True # Type: Boolean
-	MinimumScanTimeInterval: 30 # Type: Int32
-	MaximumScanTimeInterval: 60 # Type: Int32
-AttackMedic:
-	# Give the unit a "heal-weapon".
+
+	EditorAppearance:
+		RelativeToTopLeft: False  # Type: Boolean
+		UseTerrainPalette: False  # Type: Boolean
+	Selectable:
+		Priority: 10  # Type: Int32
+		Bounds:   # Type: Int32[]
+		Voice:   # Type: String
+	PlayerColorPalette:
+		BasePalette:   # Type: String
+		BaseName: player  # Type: String
+		RemapIndex:   # Type: Int32[]
+		AllowModifiers: True  # Type: Boolean
+	ResourceLayer:
+	SpatialBins:
+		BinSize: 8  # Type: Int32
+	ResourceType:
+		SpriteNames:   # Type: String[]
+		Palette: terrain  # Type: String
+		ResourceType: 1  # Type: Int32
+		ValuePerUnit: 0  # Type: Int32
+		Name:   # Type: String
+		TerrainType: Ore  # Type: String
+		AllowedTerrainTypes:   # Type: String[]
+		AllowUnderActors: False  # Type: Boolean
+		Sprites:   # Type: Sprite[][]
+		PaletteRef:   # Type: PaletteReference
+		PipColor: Yellow  # Type: PipType
+	ScreenShaker:
+	Fog:
+	Country:
+		Name:   # Type: String
+		Race:   # Type: String
+		Selectable: True  # Type: Boolean
+	Shroud:
+	CreatesShroud:
+		Range: 0  # Type: Int32
+	DrawLineToTarget:
+		Ticks: 60  # Type: Int32
+	RenderSimple:
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	EditorTilesetFilter:
+		RequireTilesets:   # Type: String[]
+		ExcludeTilesets:   # Type: String[]
+	RevealsShroud:
+		Range: 0  # Type: Int32
+	Waypoint:
+	Health:
+		HP: 0  # Type: Int32
+		Radius: 10  # Type: Single
+	Armor:
+		Type:   # Type: String
+	SelectionDecorations:
+	PlayerResources:
+		InitialCash: 10000  # Type: Int32
+		InitialOre: 0  # Type: Int32
+		AdviceInterval: 250  # Type: Int32
+	DebugResourceCash:
+	DebugResourceOre:
+	DebugResourceOreCapacity:
+	DeveloperMode:
+		Cash: 20000  # Type: Int32
+		FastBuild: False  # Type: Boolean
+		FastCharge: False  # Type: Boolean
+		DisableShroud: False  # Type: Boolean
+		PathDebug: False  # Type: Boolean
+		UnlimitedPower: False  # Type: Boolean
+		BuildAnywhere: False  # Type: Boolean
+	ValidateOrder:
+	CaptureNotification:
+		Race:   # Type: String
+		Notification:   # Type: String
+	Harvester:
+		Capacity: 28  # Type: Int32
+		UnloadTicksPerBale: 4  # Type: Int32
+		PipCount: 7  # Type: Int32
+		Resources:   # Type: String[]
+		FullyLoadedSpeed: 0,85  # Type: Decimal
+		SearchFromProcRadius: 24  # Type: Int32
+		SearchFromOrderRadius: 12  # Type: Int32
+	FreeActor: # Player recives a unit for free once the building is placed. This also works for structures.
+	 # If you want more then one unit to appear copy this section and assign IDs like FreeActor@2, ...
+		Actor:   # Type: String, Name of actor (HARV for refineries)
+		InitialActivity:   # Type: String, What the unit should start doing. Warning: If this is no harvester
+	 # it will break, when you add FindResources here.
+		SpawnOffset: 0,0  # Type: int2, Offset relative to structure-center in 2D (e.g. 1, 2)
+		Facing: 0  # Type: Int32, Which direction the unit should face.
+	CrushableInfantry:
+		CrushSound: squish2.aud  # Type: String
+		CorpseSequence: die-crushed  # Type: String
+		CrushClasses: infantry  # Type: String[]
+		WarnProbability: 75  # Type: Int32
+	SupplyTruck: # Donate money to building if it has the AcceptSupplies: trait.
+		Payload: 500  # Type: Int32, The amount of cash the owner of the building recieves.
+	TargetableSubmarine:
+		CloakedTargetTypes:   # Type: String[]
+		TargetTypes:   # Type: String[]
+	GpsDot:
+		String: Infantry  # Type: String
+		IndicatorPalettePrefix: player  # Type: String
+	Contrail:
+		ContrailOffset: 0,0  # Type: Int32[]
+		TrailLength: 25  # Type: Int32
+		Color: 255,255,255,255  # Type: Color
+		UsePlayerColor: True  # Type: Boolean
+	FrozenUnderFog:
+	HiddenUnderFog:
+	Passenger:
+		CargoType:   # Type: String
+		PipType: Green  # Type: PipType
+		Weight: 1  # Type: Int32
+	Burns:
+		Anim: 1  # Type: String
+		Damage: 1  # Type: Int32
+		Interval: 8  # Type: Int32
+	Explodes:
+		Weapon: UnitExplode  # Type: String
+		EmptyWeapon: UnitExplode  # Type: String
+		Chance: 100  # Type: Int32
+		InfDeath:   # Type: Int32[]
+	CashTrickler: # Let's the object generate cash in a set periodic time.
+		Period: 50  # Type: Int32, Amount of money to give each time.
+		Amount: 15  # Type: Int32, Number of ticks to wait between giving money.
+		ShowTicks: True  # Type: Boolean, Whether to show the cash tick indicators (+$15 rising from actor).
+		TickLifetime: 30  # Type: Int32, How long the cash tick indicator should be shown for.
+		TickVelocity: 1  # Type: Int32, Pixels/tick upward movement of the cash tick indicator.
+	GainsExperience:
+		CostThreshold: 2,4,8,16  # Type: Single[], XP requirements for each level, as multiples of our own cost.
+		FirepowerModifier: 1,1,1,15,1,2,1,5  # Type: Single[]
+		ArmorModifier: 1,1,1,2,1,3,1,5  # Type: Single[]
+		SpeedModifier: 1,1,1,15,1,2,1,5  # Type: Decimal[]
+	OreRefinery:
+		DockOffset: 1,2  # Type: int2
+		ShowTicks: True  # Type: Boolean
+		TickLifetime: 30  # Type: Int32
+		TickVelocity: 2  # Type: Int32
+		TickRate: 10  # Type: Int32
+		DockAngle: 64  # Type: Int32
+	C4Demolition:
+		C4Delay: 45  # Type: Int32
+	C4Demolishable:
+	Sellable: # Building can be sold
+		RefundPercent: 50  # Type: Int32
+	TakeCover:
+		ProneTime: 100  # Type: Int32
+		ProneDamage: 0.5  # Type: Single
+		ProneSpeed: 0,5  # Type: Decimal
+		BarrelOffset:   # Type: Int32[]
+	RenderInfantryProne:
+		MinIdleWaitTicks: 30  # Type: Int32
+		MaxIdleWaitTicks: 110  # Type: Int32
+		IdleAnimations:   # Type: String[]
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	ProvidesRadar:
+	JamsRadar:
+		Range: 0  # Type: Int32
+	Cloak:
+		InitialDelay: 10  # Type: Int32
+		CloakDelay: 30  # Type: Int32
+		CloakSound: subshow1.aud  # Type: String
+		UncloakSound: subshow1.aud  # Type: String
+		Palette: cloak  # Type: String
+		UncloakOnMove: False  # Type: Boolean
+	Bridge:
+		Long: False  # Type: Boolean
+		Template: 0  # Type: UInt16
+		DamagedTemplate: 0  # Type: UInt16
+		DestroyedTemplate: 0  # Type: UInt16
+		DestroyedPlusNorthTemplate: 0  # Type: UInt16
+		DestroyedPlusSouthTemplate: 0  # Type: UInt16
+		DestroyedPlusBothTemplate: 0  # Type: UInt16
+		ShorePieces: br1,br2  # Type: String[]
+		NorthOffset:   # Type: Int32[]
+		SouthOffset:   # Type: Int32[]
+	ScaredyCat:
+		PanicLength: 250  # Type: Int32
+		PanicSpeedModifier: 2  # Type: Decimal
+		AttackPanicChance: 20  # Type: Int32
+	ChronoshiftPaletteEffect:
+	ContainsCrate:
+	DebugOverlay:
+	ResourceClaimLayer:
+	SmudgeLayer:
+		Type: Scorch  # Type: String
+		Types: sc1,sc2,sc3,sc4,sc5,sc6  # Type: String[]
+		Depths: 1,1,1,1,1,1  # Type: Int32[]
+		SmokePercentage: 25  # Type: Int32
+		SmokeType: smoke_m  # Type: String
+	PlayMusicOnMapLoad:
+		Music:   # Type: String
+		Loop: False  # Type: Boolean
+	ChooseBuildTabOnSelect:
+	Invulnerable:
+	ProductionBar: # Visualizes the remaining build time of actor produced here.
+	PaletteFromCurrentTileset:
+		Name:   # Type: String
+		ShadowIndex:   # Type: Int32[]
+		AllowModifiers: True  # Type: Boolean
+	Survival01Script:
+	Allies02Script:
+	Allies01Script:
+	Allies04Script:
+	Allies04Hijackable:
+	Allies04RenderHijacked:
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	Allies04TrivialBuilding:
+	Allies04MaintainBuilding:
+		Player:   # Type: String
+	Allies04TransformOnLabInfiltrate:
+		ToActor:   # Type: String
+	Allies04HazyPaletteEffect:
+	DefaultShellmapScript:
+	MonsterTankMadnessScript:
+		FirstStartUnits:   # Type: String[]
+		SecondStartUnits:   # Type: String[]
+		ThirdStartUnits:   # Type: String[]
+		FirstBaseUnits:   # Type: String[]
+		CivilianEvacuees:   # Type: String[]
+	Allies03Script:
+	MissionObjectivesPanel:
+		ObjectivesPanel:   # Type: String
+	Soviet01ClassicScript:
+	Soviet01ClassicContainsActors:
+		Actors:   # Type: String[]
+	Fake:
+	StoresOre:
+		PipCount: 0  # Type: Int32, Number of little squares used to display how filled unit is.
+		PipColor: Yellow  # Type: PipType
+		Capacity: 0  # Type: Int32
+	NukePaletteEffect:
+	RadarColorFromTerrain:
+		Terrain:   # Type: String
+	Mine:
+		CrushClasses:   # Type: String[]
+		Weapon: ATMine  # Type: String
+		AvoidFriendly: True  # Type: Boolean
+		DetonateClasses:   # Type: String[]
+	MineImmune:
+	OpenWidgetAtGameStart:
+		Widget: INGAME_ROOT  # Type: String
+		ObserverWidget:   # Type: String
+	LoadWidgetAtGameStart:
+		Widget:   # Type: String
+		ClearRoot: True  # Type: Boolean
+	TransformOnCapture:
+		IntoActor:   # Type: String
+		ForceHealthPercentage: 0  # Type: Int32
+		SkipMakeAnims: True  # Type: Boolean
+	PathFinder:
+	Mobile: # Unit is able to move.
+		TerrainSpeeds:   # Type: Dictionary<String,TerrainInfo>, Set Water: 0 for ground units and lower the value on rough terrain.
+		Crushes:   # Type: String[], e.g. crate, wall, infantry
+		WaitAverage: 60  # Type: Int32
+		WaitSpread: 20  # Type: Int32
+		InitialFacing: 128  # Type: Int32
+		ROT: 255  # Type: Int32, Rate of Turning
+		Speed: 1  # Type: Int32
+		OnRails: False  # Type: Boolean
+		SharesCell: False  # Type: Boolean, Allow multiple (infantry) units in one cell.
+		Altitude: 0  # Type: Int32
+		SubCellOffsets: System.Collections.Generic.Dictionary`2[OpenRA.SubCell,OpenRA.PVecInt]  # Type: Dictionary<SubCell,PVecInt>
+	HackyAI:
+		Name: Unnamed Bot  # Type: String
+		SquadSize: 8  # Type: Int32
+		AssignRolesInterval: 20  # Type: Int32
+		RushInterval: 600  # Type: Int32
+		AttackForceInterval: 30  # Type: Int32
+		RallypointTestBuilding: fact  # Type: String
+		UnitQueues: Vehicle,Infantry,Plane,Ship,Aircraft  # Type: String[]
+		ShouldRepairBuildings: True  # Type: Boolean
+		UnitsToBuild:   # Type: Dictionary<String,Single>
+		BuildingFractions:   # Type: Dictionary<String,Single>
+		UnitsCommonNames:   # Type: Dictionary<String,String[]>
+		BuildingCommonNames:   # Type: Dictionary<String,String[]>
+		BuildingLimits:   # Type: Dictionary<String,Int32>
+	ActorLostNotification:
+		Race:   # Type: String
+		Notification:   # Type: String
+		NotifyAll: False  # Type: Boolean
+	BaseBuilding: # Tag trait for construction yard and MCVs. Used by the cycle bases hotkey to identify actors.
+	HarvesterHuskModifier:
+		FullHuskActor:   # Type: String
+		FullnessThreshold: 50  # Type: Int32
+	ThrowsParticle:
+		Anim:   # Type: String
+		Offset: 0,0,0,0  # Type: Int32[]
+		Spread: 0,0  # Type: Int32[]
+		Speed: 20  # Type: Single
+		AnimKey:   # Type: String
+		ROT: 15  # Type: Single
+	ParachuteAttachment:
+		ParachuteSprite: parach  # Type: String
+		Offset: 0,0  # Type: int2
+	Production: # This unit has access to build queues.
+		Produces:   # Type: String[], e.g. Infantry, Vehicles, Aircraft, Buildings
+	Exit: # Where the unit should leave the building. Multiples are allowed if IDs are added: Exit@2, ...
+		SpawnOffset: 0,0  # Type: int2
+		ExitCell: 0,0  # Type: int2
+		Facing: -1  # Type: Int32
+	SupportPowerChargeBar:
+	ChronoshiftPower:
+		Range: 1  # Type: Int32
+		Duration: 30  # Type: Int32
+		KillCargo: True  # Type: Boolean
+		ChargeTime: 0  # Type: Int32
+		Image:   # Type: String
+		Description:   # Type: String
+		LongDesc:   # Type: String
+		AllowMultiple: False  # Type: Boolean
+		OneShot: False  # Type: Boolean
+		BeginChargeSound:   # Type: String
+		EndChargeSound:   # Type: String
+		SelectTargetSound:   # Type: String
+		LaunchSound:   # Type: String
+		OrderName: ChronoshiftPowerInfoOrder  # Type: String
+	ParatroopersPower:
+		DropItems:   # Type: String[]
+		UnitType: badr  # Type: String
+		FlareType: flare  # Type: String
+		FlareTime: 3000  # Type: Int32
+		ChargeTime: 0  # Type: Int32
+		Image:   # Type: String
+		Description:   # Type: String
+		LongDesc:   # Type: String
+		AllowMultiple: False  # Type: Boolean
+		OneShot: False  # Type: Boolean
+		BeginChargeSound:   # Type: String
+		EndChargeSound:   # Type: String
+		SelectTargetSound:   # Type: String
+		LaunchSound:   # Type: String
+		OrderName: ParatroopersPowerInfoOrder  # Type: String
+	IronCurtainPower:
+		Duration: 10  # Type: Int32
+		Range: 1  # Type: Int32
+		ChargeTime: 0  # Type: Int32
+		Image:   # Type: String
+		Description:   # Type: String
+		LongDesc:   # Type: String
+		AllowMultiple: False  # Type: Boolean
+		OneShot: False  # Type: Boolean
+		BeginChargeSound:   # Type: String
+		EndChargeSound:   # Type: String
+		SelectTargetSound:   # Type: String
+		LaunchSound:   # Type: String
+		OrderName: IronCurtainPowerInfoOrder  # Type: String
+	SpyPlanePower:
+		RevealTime: 6  # Type: Int32
+		ChargeTime: 0  # Type: Int32
+		Image:   # Type: String
+		Description:   # Type: String
+		LongDesc:   # Type: String
+		AllowMultiple: False  # Type: Boolean
+		OneShot: False  # Type: Boolean
+		BeginChargeSound:   # Type: String
+		EndChargeSound:   # Type: String
+		SelectTargetSound:   # Type: String
+		LaunchSound:   # Type: String
+		OrderName: SpyPlanePowerInfoOrder  # Type: String
+	GpsWatcher:
+	GpsPower:
+		RevealDelay: 0  # Type: Int32
+		ChargeTime: 0  # Type: Int32
+		Image:   # Type: String
+		Description:   # Type: String
+		LongDesc:   # Type: String
+		AllowMultiple: False  # Type: Boolean
+		OneShot: False  # Type: Boolean
+		BeginChargeSound:   # Type: String
+		EndChargeSound:   # Type: String
+		SelectTargetSound:   # Type: String
+		LaunchSound:   # Type: String
+		OrderName: GpsPowerInfoOrder  # Type: String
+	SonarPulsePower:
+		ChargeTime: 0  # Type: Int32
+		Image:   # Type: String
+		Description:   # Type: String
+		LongDesc:   # Type: String
+		AllowMultiple: False  # Type: Boolean
+		OneShot: False  # Type: Boolean
+		BeginChargeSound:   # Type: String
+		EndChargeSound:   # Type: String
+		SelectTargetSound:   # Type: String
+		LaunchSound:   # Type: String
+		OrderName: SonarPulsePowerInfoOrder  # Type: String
+	SupportPowerManager:
+	NukePower:
+		MissileWeapon:   # Type: String
+		SpawnOffset: 0,0  # Type: int2
+		ChargeTime: 0  # Type: Int32
+		Image:   # Type: String
+		Description:   # Type: String
+		LongDesc:   # Type: String
+		AllowMultiple: False  # Type: Boolean
+		OneShot: False  # Type: Boolean
+		BeginChargeSound:   # Type: String
+		EndChargeSound:   # Type: String
+		SelectTargetSound:   # Type: String
+		LaunchSound:   # Type: String
+		OrderName: NukePowerInfoOrder  # Type: String
+	AirstrikePower:
+		UnitType: badr.bomber  # Type: String
+		FlareType:   # Type: String
+		FlareTime: 3000  # Type: Int32
+		ChargeTime: 0  # Type: Int32
+		Image:   # Type: String
+		Description:   # Type: String
+		LongDesc:   # Type: String
+		AllowMultiple: False  # Type: Boolean
+		OneShot: False  # Type: Boolean
+		BeginChargeSound:   # Type: String
+		EndChargeSound:   # Type: String
+		SelectTargetSound:   # Type: String
+		LaunchSound:   # Type: String
+		OrderName: AirstrikePowerInfoOrder  # Type: String
+	GiveCashCrateAction:
+		Amount: 2000  # Type: Int32
+		UseCashTick: False  # Type: Boolean
+		SelectionShares: 10  # Type: Int32
+		Effect:   # Type: String
+		Notification:   # Type: String
+		ExcludedActorTypes:   # Type: String[]
+	SupportPowerCrateAction:
+		Proxy:   # Type: String
+		SelectionShares: 10  # Type: Int32
+		Effect:   # Type: String
+		Notification:   # Type: String
+		ExcludedActorTypes:   # Type: String[]
+	HideMapCrateAction:
+		SelectionShares: 10  # Type: Int32
+		Effect:   # Type: String
+		Notification:   # Type: String
+		ExcludedActorTypes:   # Type: String[]
+	RevealMapCrateAction:
+		IncludeAllies: False  # Type: Boolean
+		SelectionShares: 10  # Type: Int32
+		Effect:   # Type: String
+		Notification:   # Type: String
+		ExcludedActorTypes:   # Type: String[]
+	GiveUnitCrateAction:
+		Unit:   # Type: String
+		Owner:   # Type: String
+		SelectionShares: 10  # Type: Int32
+		Effect:   # Type: String
+		Notification:   # Type: String
+		ExcludedActorTypes:   # Type: String[]
+	LevelUpCrateAction:
+		Levels: 1  # Type: Int32
+		SelectionShares: 10  # Type: Int32
+		Effect:   # Type: String
+		Notification:   # Type: String
+		ExcludedActorTypes:   # Type: String[]
+	GiveMcvCrateAction:
+		NoBaseSelectionShares: 1000  # Type: Int32
+		Unit:   # Type: String
+		Owner:   # Type: String
+		SelectionShares: 10  # Type: Int32
+		Effect:   # Type: String
+		Notification:   # Type: String
+		ExcludedActorTypes:   # Type: String[]
+	ExplodeCrateAction:
+		Weapon:   # Type: String
+		SelectionShares: 10  # Type: Int32
+		Effect:   # Type: String
+		Notification:   # Type: String
+		ExcludedActorTypes:   # Type: String[]
+	HealUnitsCrateAction:
+		SelectionShares: 10  # Type: Int32
+		Effect:   # Type: String
+		Notification:   # Type: String
+		ExcludedActorTypes:   # Type: String[]
+	CloakCrateAction:
+		InitialDelay: 10  # Type: Int32
+		CloakDelay: 30  # Type: Int32
+		CloakSound: subshow1.aud  # Type: String
+		UncloakSound: subshow1.aud  # Type: String
+		SelectionShares: 10  # Type: Int32
+		Effect:   # Type: String
+		Notification:   # Type: String
+		ExcludedActorTypes:   # Type: String[]
+	AcceptsCloakCrate:
+	RenderRangeCircle:
+		RangeCircleType:   # Type: String
+	CarpetBomb:
+		Weapon:   # Type: String
+		Range: 3  # Type: Int32
+	SpawnMapActors:
+	ConquestVictoryConditions:
+		NotificationDelay: 1500  # Type: Int32
+	MustBeDestroyed:
+	ConquestObjectivesPanel:
+		ObjectivesPanel:   # Type: String
+	TransformOnPassenger:
+		PassengerTypes:   # Type: String[]
+		OnEnter:   # Type: String
+		OnExit:   # Type: String
+		SkipMakeAnims: False  # Type: Boolean
+		BecomeNeutral: False  # Type: Boolean
+	SelfHealing:
+		Step: 5  # Type: Int32
+		Ticks: 5  # Type: Int32
+		HealIfBelow: 0.5  # Type: Single
+		DamageCooldown: 0  # Type: Int32
+	AcceptsSupplies: # Tag trait for SupplyTruck: actors.
+	PaletteFromRGBA:
+		Name:   # Type: String
+		Tileset:   # Type: String
+		R: 0  # Type: Int32
+		G: 0  # Type: Int32
+		B: 0  # Type: Int32
+		A: 255  # Type: Int32
+		AllowModifiers: True  # Type: Boolean
+	RenderBuildingSeparateTurret:
+		HasMakeAnimation: True  # Type: Boolean
+		Origin: (0,0)  # Type: float2
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	WithShadow:
+	RenderUnitSpinner:
+		Offset: 0,0  # Type: Int32[]
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	RenderUnitReload:
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	RenderUnitTurretedAim:
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	RenderBuildingCharge:
+		ChargeAudio: tslachg2.aud  # Type: String
+		HasMakeAnimation: True  # Type: Boolean
+		Origin: (0,0)  # Type: float2
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	RenderBuildingWarFactory:
+		HasMakeAnimation: True  # Type: Boolean
+		Origin: (0,0)  # Type: float2
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	RenderUnit:
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	RenderBuildingSilo:
+		FillSteps: 49  # Type: Int32
+		HasMakeAnimation: True  # Type: Boolean
+		Origin: (0,0)  # Type: float2
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	RenderUnitTurreted:
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	RenderBuildingWall:
+		HasMakeAnimation: True  # Type: Boolean
+		Origin: (0,0)  # Type: float2
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	RenderInfantryPanic:
+		MinIdleWaitTicks: 30  # Type: Int32
+		MaxIdleWaitTicks: 110  # Type: Int32
+		IdleAnimations:   # Type: String[]
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	RenderHarvester:
+		ImagesByFullness: harvempty,harvhalf,harv  # Type: String[]
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	WithMuzzleFlash:
+	WithBuildingExplosion:
+	RenderFlare:
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	RenderEditorOnly:
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	RenderBuilding:
+		HasMakeAnimation: True  # Type: Boolean
+		Origin: (0,0)  # Type: float2
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	WithRotor:
+		Id: rotor  # Type: String
+		Offset: 0,0  # Type: Int32[]
+	RenderInfantry:
+		MinIdleWaitTicks: 30  # Type: Int32
+		MaxIdleWaitTicks: 110  # Type: Int32
+		IdleAnimations:   # Type: String[]
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	RenderBuildingTurreted:
+		HasMakeAnimation: True  # Type: Boolean
+		Origin: (0,0)  # Type: float2
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	WithSmoke:
+	RenderSpy:
+		MinIdleWaitTicks: 30  # Type: Int32
+		MaxIdleWaitTicks: 110  # Type: Int32
+		IdleAnimations:   # Type: String[]
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	AutoHeal: # Used together with AttackMedic: to make the healer do it's job automatically to nearby units.
+	AnnounceOnBuild:
+	ParaDrop:
+		LZRange: 4  # Type: Int32
+		ChuteSound: chute1.aud  # Type: String
+	SeedsResource:
+		Interval: 75  # Type: Int32
+		ResourceType: Ore  # Type: String
+		MaxRange: 100  # Type: Int32
+		AnimationInterval: 750  # Type: Int32
+	Reloads: # Unit will reload its limited ammo itself.
+		Count: 0  # Type: Int32, How much ammo is reloaded after a certain period.
+		Period: 50  # Type: Int32, How long it takes to do so.
+	ShroudPalette:
+		Name: shroud  # Type: String
+	TargetableBuilding:
+		TargetTypes:   # Type: String[]
+	DemoTruck:
+	AttackFrontal: # Unit got to face the target
+		FacingTolerance: 1  # Type: Int32
+		PrimaryWeapon:   # Type: String, Has to be defined here and in weapons.yaml.
+		SecondaryWeapon:   # Type: String
+		PrimaryRecoil: 0  # Type: Int32
+		SecondaryRecoil: 0  # Type: Int32
+		PrimaryRecoilRecovery: 0.2  # Type: Single
+		SecondaryRecoilRecovery: 0.2  # Type: Single
+		PrimaryLocalOffset:   # Type: Int32[], Firing offsets relative to the center of the unit.
+		SecondaryLocalOffset:   # Type: Int32[]
+		PrimaryOffset: 0,0  # Type: Int32[], Individual firing offsets relative to the PrimaryOffset.
+		SecondaryOffset:   # Type: Int32[]
+		FireDelay: 0  # Type: Int32
+		AlignIdleTurrets: False  # Type: Boolean
+		CanAttackGround: True  # Type: Boolean
+		MinimumScanTimeInterval: 30  # Type: Int32
+		MaximumScanTimeInterval: 60  # Type: Int32
+	AttackLeap:
+		FacingTolerance: 1  # Type: Int32
+		PrimaryWeapon:   # Type: String, Has to be defined here and in weapons.yaml.
+		SecondaryWeapon:   # Type: String
+		PrimaryRecoil: 0  # Type: Int32
+		SecondaryRecoil: 0  # Type: Int32
+		PrimaryRecoilRecovery: 0.2  # Type: Single
+		SecondaryRecoilRecovery: 0.2  # Type: Single
+		PrimaryLocalOffset:   # Type: Int32[], Firing offsets relative to the center of the unit.
+		SecondaryLocalOffset:   # Type: Int32[]
+		PrimaryOffset: 0,0  # Type: Int32[], Individual firing offsets relative to the PrimaryOffset.
+		SecondaryOffset:   # Type: Int32[]
+		FireDelay: 0  # Type: Int32
+		AlignIdleTurrets: False  # Type: Boolean
+		CanAttackGround: True  # Type: Boolean
+		MinimumScanTimeInterval: 30  # Type: Int32
+		MaximumScanTimeInterval: 60  # Type: Int32
+	AttackMedic: # Give the unit a "heal-weapon" that attacks friendly targets if they are damaged.
 	# It conflicts with any other weapon or Attack*: trait because it will hurt friendlies during the
-	# heal process then. It also won't work with buildings (use RepairsUnits: for them)
-	FacingTolerance: 1 # Type: Int32
-	PrimaryWeapon:  # Type: String. Has to be defined here and in weapons.yaml.
-	SecondaryWeapon:  # Type: String
-	PrimaryRecoil: 0 # Type: Int32
-	SecondaryRecoil: 0 # Type: Int32
-	PrimaryRecoilRecovery: 0.2 # Type: Single
-	SecondaryRecoilRecovery: 0.2 # Type: Single
-	PrimaryLocalOffset:  # Type: Int32[]
-	SecondaryLocalOffset:  # Type: Int32[]
-	PrimaryOffset: 0,0 # Type: Int32[]
-	SecondaryOffset:  # Type: Int32[]
-	FireDelay: 0 # Type: Int32
-	AlignIdleTurrets: False # Type: Boolean
-	CanAttackGround: True # Type: Boolean
-	MinimumScanTimeInterval: 30 # Type: Int32
-	MaximumScanTimeInterval: 60 # Type: Int32
-AttackPopupTurreted:
-	CloseDelay: 125 # Type: Int32
-	DefaultFacing: 0 # Type: Int32
-	ClosedDamageMultiplier: 0.5 # Type: Single
-	PrimaryWeapon:  # Type: String. Has to be defined here and in weapons.yaml.
-	SecondaryWeapon:  # Type: String
-	PrimaryRecoil: 0 # Type: Int32
-	SecondaryRecoil: 0 # Type: Int32
-	PrimaryRecoilRecovery: 0.2 # Type: Single
-	SecondaryRecoilRecovery: 0.2 # Type: Single
-	PrimaryLocalOffset:  # Type: Int32[]
-	SecondaryLocalOffset:  # Type: Int32[]
-	PrimaryOffset: 0,0 # Type: Int32[]
-	SecondaryOffset:  # Type: Int32[]
-	FireDelay: 0 # Type: Int32
-	AlignIdleTurrets: False # Type: Boolean
-	CanAttackGround: True # Type: Boolean
-	MinimumScanTimeInterval: 30 # Type: Int32
-	MaximumScanTimeInterval: 60 # Type: Int32
-AttackTurreted:
-	PrimaryWeapon:  # Type: String. Has to be defined here and in weapons.yaml.
-	SecondaryWeapon:  # Type: String
-	PrimaryRecoil: 0 # Type: Int32
-	SecondaryRecoil: 0 # Type: Int32
-	PrimaryRecoilRecovery: 0.2 # Type: Single
-	SecondaryRecoilRecovery: 0.2 # Type: Single
-	PrimaryLocalOffset:  # Type: Int32[]
-	SecondaryLocalOffset:  # Type: Int32[]
-	PrimaryOffset: 0,0 # Type: Int32[]
-	SecondaryOffset:  # Type: Int32[]
-	FireDelay: 0 # Type: Int32
-	AlignIdleTurrets: False # Type: Boolean
-	CanAttackGround: True # Type: Boolean
-	MinimumScanTimeInterval: 30 # Type: Int32
-	MaximumScanTimeInterval: 60 # Type: Int32
-AttackLoyalty:
-	FacingTolerance: 1 # Type: Int32
-	PrimaryWeapon:  # Type: String. Has to be defined here and in weapons.yaml.
-	SecondaryWeapon:  # Type: String
-	PrimaryRecoil: 0 # Type: Int32
-	SecondaryRecoil: 0 # Type: Int32
-	PrimaryRecoilRecovery: 0.2 # Type: Single
-	SecondaryRecoilRecovery: 0.2 # Type: Single
-	PrimaryLocalOffset:  # Type: Int32[]
-	SecondaryLocalOffset:  # Type: Int32[]
-	PrimaryOffset: 0,0 # Type: Int32[]
-	SecondaryOffset:  # Type: Int32[]
-	FireDelay: 0 # Type: Int32
-	AlignIdleTurrets: False # Type: Boolean
-	CanAttackGround: True # Type: Boolean
-	MinimumScanTimeInterval: 30 # Type: Int32
-	MaximumScanTimeInterval: 60 # Type: Int32
-AttackTesla:
-	MaxCharges: 3 # Type: Int32
-	ReloadTime: 120 # Type: Int32
-	PrimaryWeapon:  # Type: String. Has to be defined here and in weapons.yaml.
-	SecondaryWeapon:  # Type: String
-	PrimaryRecoil: 0 # Type: Int32
-	SecondaryRecoil: 0 # Type: Int32
-	PrimaryRecoilRecovery: 0.2 # Type: Single
-	SecondaryRecoilRecovery: 0.2 # Type: Single
-	PrimaryLocalOffset:  # Type: Int32[]
-	SecondaryLocalOffset:  # Type: Int32[]
-	PrimaryOffset: 0,0 # Type: Int32[]
-	SecondaryOffset:  # Type: Int32[]
-	FireDelay: 0 # Type: Int32
-	AlignIdleTurrets: False # Type: Boolean
-	CanAttackGround: True # Type: Boolean
-	MinimumScanTimeInterval: 30 # Type: Int32
-	MaximumScanTimeInterval: 60 # Type: Int32
-AttackOmni:
-	PrimaryWeapon:  # Type: String. Has to be defined here and in weapons.yaml.
-	SecondaryWeapon:  # Type: String
-	PrimaryRecoil: 0 # Type: Int32
-	SecondaryRecoil: 0 # Type: Int32
-	PrimaryRecoilRecovery: 0.2 # Type: Single
-	SecondaryRecoilRecovery: 0.2 # Type: Single
-	PrimaryLocalOffset:  # Type: Int32[]
-	SecondaryLocalOffset:  # Type: Int32[]
-	PrimaryOffset: 0,0 # Type: Int32[]
-	SecondaryOffset:  # Type: Int32[]
-	FireDelay: 0 # Type: Int32
-	AlignIdleTurrets: False # Type: Boolean
-	CanAttackGround: True # Type: Boolean
-	MinimumScanTimeInterval: 30 # Type: Int32
-	MaximumScanTimeInterval: 60 # Type: Int32
-AttackWander:
-	MoveRadius: 4 # Type: Int32
-LimitedAmmo:
-	Ammo: 0 # Type: Int32
-	PipCount: 0 # Type: Int32. Defaults to value in Ammo.
-	ReloadTicks: 50 # Type: Int32. Time to reload measured in ticks.
-CreateMPPlayers:
-StrategicPoint:
-StrategicVictoryConditions:
-	TicksToHold: 7500 # Type: Int32
-	ResetOnHoldLost: True # Type: Boolean
-	RatioRequired: 0.5 # Type: Single
-AttackPlane:
-	FacingTolerance: 1 # Type: Int32
-	PrimaryWeapon:  # Type: String. Has to be defined here and in weapons.yaml.
-	SecondaryWeapon:  # Type: String
-	PrimaryRecoil: 0 # Type: Int32
-	SecondaryRecoil: 0 # Type: Int32
-	PrimaryRecoilRecovery: 0.2 # Type: Single
-	SecondaryRecoilRecovery: 0.2 # Type: Single
-	PrimaryLocalOffset:  # Type: Int32[]
-	SecondaryLocalOffset:  # Type: Int32[]
-	PrimaryOffset: 0,0 # Type: Int32[]
-	SecondaryOffset:  # Type: Int32[]
-	FireDelay: 0 # Type: Int32
-	AlignIdleTurrets: False # Type: Boolean
-	CanAttackGround: True # Type: Boolean
-	MinimumScanTimeInterval: 30 # Type: Int32
-	MaximumScanTimeInterval: 60 # Type: Int32
-Helicopter:
-	IdealSeparation: 40 # Type: Int32
-	LandWhenIdle: True # Type: Boolean
-	MinimalLandAltitude: 0 # Type: Int32
-	CruiseAltitude: 30 # Type: Int32
-	RepairBuildings: fix # Type: String[]
-	RearmBuildings: hpad,afld # Type: String[]
-	InitialFacing: 128 # Type: Int32
-	ROT: 255 # Type: Int32
-	Speed: 1 # Type: Int32
-	LandableTerrainTypes:  # Type: String[]
-ReturnOnIdle:
-FlyAwayOnIdle:
-AttackHeli:
-	FacingTolerance: 1 # Type: Int32
-	PrimaryWeapon:  # Type: String. Has to be defined here and in weapons.yaml.
-	SecondaryWeapon:  # Type: String
-	PrimaryRecoil: 0 # Type: Int32
-	SecondaryRecoil: 0 # Type: Int32
-	PrimaryRecoilRecovery: 0.2 # Type: Single
-	SecondaryRecoilRecovery: 0.2 # Type: Single
-	PrimaryLocalOffset:  # Type: Int32[]
-	SecondaryLocalOffset:  # Type: Int32[]
-	PrimaryOffset: 0,0 # Type: Int32[]
-	SecondaryOffset:  # Type: Int32[]
-	FireDelay: 0 # Type: Int32
-	AlignIdleTurrets: False # Type: Boolean
-	CanAttackGround: True # Type: Boolean
-	MinimumScanTimeInterval: 30 # Type: Int32
-	MaximumScanTimeInterval: 60 # Type: Int32
-Plane:
-	CruiseAltitude: 30 # Type: Int32
-	RepairBuildings: fix # Type: String[]
-	RearmBuildings: hpad,afld # Type: String[]
-	InitialFacing: 128 # Type: Int32
-	ROT: 255 # Type: Int32
-	Speed: 1 # Type: Int32
-	LandableTerrainTypes:  # Type: String[]
-DebugAircraftFacing:
-DebugAircraftSubPxX:
-DebugAircraftSubPxY:
-DebugAircraftAltitude:
-Aircraft:
-	CruiseAltitude: 30 # Type: Int32
-	RepairBuildings: fix # Type: String[]
-	RearmBuildings: hpad,afld # Type: String[]
-	InitialFacing: 128 # Type: Int32
-	ROT: 255 # Type: Int32
-	Speed: 1 # Type: Int32
-	LandableTerrainTypes:  # Type: String[]
-TargetableAircraft:
-	GroundedTargetTypes:  # Type: String[]
-	TargetTypes:  # Type: String[]
-FallsToEarth:
-	Explosion:  # Type: String
-	Spins: True # Type: Boolean
-	Moves: False # Type: Boolean
-EjectOnDeath:
-	PilotActor: E1 # Type: String
-	SuccessRate: 50 # Type: Int32
-	ChuteSound: chute1.aud # Type: String
-AutoTarget: # The actor will automatically engage the enemy when it is in range.
-	AllowMovement: True # Type: Boolean. It will try to hunt down the enemy if it is not set to defend.
-	ScanRadius: -1 # Type: Int32
-	InitialStance: AttackAnything # Type: UnitStance
-AutoTargetIgnore: # Will not get automatically targeted by enemy (like walls)
-ProximityCapturable:
-	Permanent: False # Type: Boolean
-	Range: 5 # Type: Int32
-	MustBeClear: False # Type: Boolean
-	CaptorTypes: Vehicle,Tank,Infantry # Type: String[]
-PrimaryBuilding: # Used together with ClassicProductionQueue.
-CrateAction:
-	SelectionShares: 10 # Type: Int32
-	Effect:  # Type: String
-	Notification:  # Type: String
-	ExcludedActorTypes:  # Type: String[]
-InfiltrateForSupportPower:
-	Proxy:  # Type: String
-LightPaletteRotator:
-ProximityCaptor:
-	Types:  # Type: String[]
-BelowUnits:
-DetectCloaked:
-	Range: 5 # Type: Int32
-CaptureNotification:
-	Race:  # Type: String
-	Notification:  # Type: String
-TargetableUnit:
-	TargetTypes:  # Type: String[]
-ShakeOnDeath:
-	Intensity: 10 # Type: Int32
-CustomBuildTimeValue: # Overrides the build time calculated by actor value.
-	Value: 0 # Type: Int32
-SoundOnDamageTransition:
-	DamagedSound:  # Type: String
-	DestroyedSound:  # Type: String
-CanPowerDown:
-PowerManager:
-	AdviceInterval: 250 # Type: Int32
-DeadBuildingState:
-	LingerTime: 20 # Type: Int32
-BuildingInfluence:
-GivesBuildableArea: # Remove this trait to limit base-walking by cheap or defensive buildings.
-Building:
-	Power: 0 # Type: Int32. If negative, it will drain power, if positive, it will provide power.
-	TerrainTypes:  # Type: String[]. Where you are allowed to place the building (Water, Clear, ...)
-	Adjacent: 2 # Type: Int32. The range to the next building it can be constructed. Set it higher for walls.
-	Footprint: x # Type: String. x means space it blocks, _ is a part that is passable by actors (like bridges).
-	Dimensions: 1,1 # Type: int2
-	BuildSounds: placbldg.aud,build5.aud # Type: String[]
-	SellSounds: cashturn.aud # Type: String[]
-LineBuild: # Place the second actor in line to build more of the same at once (used for walls).
-	Range: 5 # Type: Int32. The maximum allowed length of the line.
-RequiresPower:
-CustomSellValue: # Allow a non-standard sell/repair value to avoid buy-sell exploits.
-	Value: 0 # Type: Int32
-BibLayer:
-	BibTypes: bib3,bib2,bib1 # Type: String[]
-	BibWidths: 2,3,4 # Type: Int32[]
-Bib:
-Wall:
-	CrushClasses:  # Type: String[]
-	CrushSound:  # Type: String
-RepairableBuilding: # Building can be repaired by the repair button.
-	RepairPercent: 20 # Type: Int32
-	RepairInterval: 24 # Type: Int32
-	RepairStep: 7 # Type: Int32
-	IndicatorPalettePrefix: player # Type: String
-EmitCargoOnSell:
-InfiltrateForCash:
-	Percentage: 50 # Type: Int32
-	Minimum: 500 # Type: Int32
-	SoundToVictim: credit1.aud # Type: String
-SmokeTrailWhenDamaged:
-	Offset: 0,0 # Type: Int32[]
-	Interval: 3 # Type: Int32
-RepairsUnits:
-	ValuePercentage: 20 # Type: Int32
-	HpPerStep: 10 # Type: Int32
-	Interval: 24 # Type: Int32
-CrateDrop:
-	Minimum: 1 # Type: Int32
-	Maximum: 255 # Type: Int32
-	ValidGround: Clear,Rough,Road,Ore,Beach # Type: String[]
-	ValidWater: Water # Type: String[]
-	SpawnInterval: 180 # Type: Int32
-	WaterChance: 0.2 # Type: Single
-Cargo:
-	MaxWeight: 0 # Type: Int32
-	PipCount: 0 # Type: Int32
-	Types:  # Type: String[]
-	UnloadFacing: 0 # Type: Int32
-	InitialUnits:  # Type: String[]
-	minimalUnloadAltitude: 0 # Type: Int32
-BridgeLayer:
-	Bridges: bridge1,bridge2 # Type: String[]
-PaletteFromFile:
-	Name:  # Type: String
-	Tileset:  # Type: String
-	Filename:  # Type: String
-	ShadowIndex:  # Type: Int32[]
-	AllowModifiers: True # Type: Boolean
-SpawnMPUnits:
-	InitialUnit: mcv # Type: String
-	Faction:  # Type: String
-Transforms:
-	IntoActor:  # Type: String
-	Offset: 0,0 # Type: int2
-	Facing: 96 # Type: Int32
-	TransformSounds:  # Type: String[]
-	NoTransformSounds:  # Type: String[]
-Husk:
-AppearsOnRadar:
-	UseLocation: False # Type: Boolean
-Buildable:
-	Prerequisites:  # Type: String[]
-	BuiltAt:  # Type: String[]
-	Owner:  # Type: String[]
-	Queue:  # Type: String
-	Hidden: False # Type: Boolean
-	BuildLimit: 0 # Type: Int32
-	BuildPaletteOrder: 9999 # Type: Int32
-	Hotkey:  # Type: String
-Turreted:
-	ROT: 255 # Type: Int32
-	InitialFacing: 128 # Type: Int32
-CapturableBar: # Visualize the remaining CaptureCompleteTime from Capturable: trait.
-WaterPaletteRotation:
-	ExcludePalettes:  # Type: String[]
-Repairable:
-	RepairBuildings: fix # Type: String[]
-SpyToolTip:
-	Description:  # Type: String
-	Name:  # Type: String
-	Icon:  # Type: String. Defaults to actor name + icon suffix.
-Spy:
-IgnoresDisguise:
-DontDestroyWhenInfiltrating:
-EmitInfantryOnSell:
-	ValuePercent: 40 # Type: Single
-	MinHpPercent: 30 # Type: Single
-	ActorTypes: e1 # Type: String[]
-CrateSpawner:
-	Minimum: 1 # Type: Int32
-	Maximum: 255 # Type: Int32
-	ValidGround: Clear,Rough,Road,Ore,Beach # Type: String[]
-	ValidWater: Water # Type: String[]
-	SpawnInterval: 180 # Type: Int32
-	WaterChance: 0.2 # Type: Single
-MPStartLocations:
-	InitialExploreRange: 5 # Type: Int32
-AttackMove:
-	JustMove: False # Type: Boolean
-Captures:
-	CaptureTypes: building # Type: String[]
-	WastedAfterwards: True # Type: Boolean
-	Sabotage: False # Type: Boolean
-FogPalette:
-	Name: fog # Type: String
-GivesBounty: # You get money for playing this actor.
-	Percentage: 10 # Type: Int32. Calculated by Cost or CustomSellValue so they have to be set to avoid crashes.
-	LevelMod: 125 # Type: Int32. Higher ranked units give higher bounties.
-	Stances: Neutral,Enemy # Type: Stance[]. Destroying creeps and enemies is rewarded.
-Minelayer:
-	Mine: minv # Type: String
-	RearmBuildings: fix # Type: String[]
-	MinefieldDepth: 1.5 # Type: Single
-Chronoshiftable:
-	ExplodeInstead: False # Type: Boolean
-InvisibleToEnemy:
-PlayerPaletteFromCurrentTileset:
-	Name:  # Type: String
-	ShadowIndex:  # Type: Int32[]
-	AllowModifiers: True # Type: Boolean
-GivesExperience:
-	Experience: -1 # Type: Int32. If -1, use the value of the unit cost.
-LeavesHusk:
-	HuskActor:  # Type: String
-InfiltrateForExploration:
-RallyPoint: # Used to waypoint units after production or repair is finished.
-	RallyPoint: 1,3 # Type: Int32[]
-	IndicatorPalettePrefix: player # Type: String
-RenderShroudCircle:
-Valued: # How much the unit is worth.
-	Cost: 0 # Type: Int32. Used in production, but also for bounties so remember to set it > 0 even for NPCs.
-Tooltip: # Shown in the build palette widget.
-	Description:  # Type: String
-	Name:  # Type: String
-	Icon:  # Type: String. Defaults to actor name + icon suffix.
-RenderDetectionCircle:
-IronCurtainable:
-Capturable: # This actor can be captured by a unit with Captures: trait.
-	Type: building # Type: String
-	AllowAllies: False # Type: Boolean
-	AllowNeutral: True # Type: Boolean
-	AllowEnemies: True # Type: Boolean
-	CaptureCompleteTime: 10 # Type: Int32
-	# Seconds it takes to change the owner.
+	# heal process then. It also won't work with buildings (use RepairsUnits: for them).
+		FacingTolerance: 1  # Type: Int32
+		PrimaryWeapon:   # Type: String, Has to be defined here and in weapons.yaml.
+		SecondaryWeapon:   # Type: String
+		PrimaryRecoil: 0  # Type: Int32
+		SecondaryRecoil: 0  # Type: Int32
+		PrimaryRecoilRecovery: 0.2  # Type: Single
+		SecondaryRecoilRecovery: 0.2  # Type: Single
+		PrimaryLocalOffset:   # Type: Int32[], Firing offsets relative to the center of the unit.
+		SecondaryLocalOffset:   # Type: Int32[]
+		PrimaryOffset: 0,0  # Type: Int32[], Individual firing offsets relative to the PrimaryOffset.
+		SecondaryOffset:   # Type: Int32[]
+		FireDelay: 0  # Type: Int32
+		AlignIdleTurrets: False  # Type: Boolean
+		CanAttackGround: True  # Type: Boolean
+		MinimumScanTimeInterval: 30  # Type: Int32
+		MaximumScanTimeInterval: 60  # Type: Int32
+	AttackPopupTurreted:
+		CloseDelay: 125  # Type: Int32
+		DefaultFacing: 0  # Type: Int32
+		ClosedDamageMultiplier: 0.5  # Type: Single
+		PrimaryWeapon:   # Type: String, Has to be defined here and in weapons.yaml.
+		SecondaryWeapon:   # Type: String
+		PrimaryRecoil: 0  # Type: Int32
+		SecondaryRecoil: 0  # Type: Int32
+		PrimaryRecoilRecovery: 0.2  # Type: Single
+		SecondaryRecoilRecovery: 0.2  # Type: Single
+		PrimaryLocalOffset:   # Type: Int32[], Firing offsets relative to the center of the unit.
+		SecondaryLocalOffset:   # Type: Int32[]
+		PrimaryOffset: 0,0  # Type: Int32[], Individual firing offsets relative to the PrimaryOffset.
+		SecondaryOffset:   # Type: Int32[]
+		FireDelay: 0  # Type: Int32
+		AlignIdleTurrets: False  # Type: Boolean
+		CanAttackGround: True  # Type: Boolean
+		MinimumScanTimeInterval: 30  # Type: Int32
+		MaximumScanTimeInterval: 60  # Type: Int32
+	AttackTurreted:
+		PrimaryWeapon:   # Type: String, Has to be defined here and in weapons.yaml.
+		SecondaryWeapon:   # Type: String
+		PrimaryRecoil: 0  # Type: Int32
+		SecondaryRecoil: 0  # Type: Int32
+		PrimaryRecoilRecovery: 0.2  # Type: Single
+		SecondaryRecoilRecovery: 0.2  # Type: Single
+		PrimaryLocalOffset:   # Type: Int32[], Firing offsets relative to the center of the unit.
+		SecondaryLocalOffset:   # Type: Int32[]
+		PrimaryOffset: 0,0  # Type: Int32[], Individual firing offsets relative to the PrimaryOffset.
+		SecondaryOffset:   # Type: Int32[]
+		FireDelay: 0  # Type: Int32
+		AlignIdleTurrets: False  # Type: Boolean
+		CanAttackGround: True  # Type: Boolean
+		MinimumScanTimeInterval: 30  # Type: Int32
+		MaximumScanTimeInterval: 60  # Type: Int32
+	AttackLoyalty:
+		FacingTolerance: 1  # Type: Int32
+		PrimaryWeapon:   # Type: String, Has to be defined here and in weapons.yaml.
+		SecondaryWeapon:   # Type: String
+		PrimaryRecoil: 0  # Type: Int32
+		SecondaryRecoil: 0  # Type: Int32
+		PrimaryRecoilRecovery: 0.2  # Type: Single
+		SecondaryRecoilRecovery: 0.2  # Type: Single
+		PrimaryLocalOffset:   # Type: Int32[], Firing offsets relative to the center of the unit.
+		SecondaryLocalOffset:   # Type: Int32[]
+		PrimaryOffset: 0,0  # Type: Int32[], Individual firing offsets relative to the PrimaryOffset.
+		SecondaryOffset:   # Type: Int32[]
+		FireDelay: 0  # Type: Int32
+		AlignIdleTurrets: False  # Type: Boolean
+		CanAttackGround: True  # Type: Boolean
+		MinimumScanTimeInterval: 30  # Type: Int32
+		MaximumScanTimeInterval: 60  # Type: Int32
+	AttackTesla:
+		MaxCharges: 3  # Type: Int32
+		ReloadTime: 120  # Type: Int32
+		PrimaryWeapon:   # Type: String, Has to be defined here and in weapons.yaml.
+		SecondaryWeapon:   # Type: String
+		PrimaryRecoil: 0  # Type: Int32
+		SecondaryRecoil: 0  # Type: Int32
+		PrimaryRecoilRecovery: 0.2  # Type: Single
+		SecondaryRecoilRecovery: 0.2  # Type: Single
+		PrimaryLocalOffset:   # Type: Int32[], Firing offsets relative to the center of the unit.
+		SecondaryLocalOffset:   # Type: Int32[]
+		PrimaryOffset: 0,0  # Type: Int32[], Individual firing offsets relative to the PrimaryOffset.
+		SecondaryOffset:   # Type: Int32[]
+		FireDelay: 0  # Type: Int32
+		AlignIdleTurrets: False  # Type: Boolean
+		CanAttackGround: True  # Type: Boolean
+		MinimumScanTimeInterval: 30  # Type: Int32
+		MaximumScanTimeInterval: 60  # Type: Int32
+	AttackOmni:
+		PrimaryWeapon:   # Type: String, Has to be defined here and in weapons.yaml.
+		SecondaryWeapon:   # Type: String
+		PrimaryRecoil: 0  # Type: Int32
+		SecondaryRecoil: 0  # Type: Int32
+		PrimaryRecoilRecovery: 0.2  # Type: Single
+		SecondaryRecoilRecovery: 0.2  # Type: Single
+		PrimaryLocalOffset:   # Type: Int32[], Firing offsets relative to the center of the unit.
+		SecondaryLocalOffset:   # Type: Int32[]
+		PrimaryOffset: 0,0  # Type: Int32[], Individual firing offsets relative to the PrimaryOffset.
+		SecondaryOffset:   # Type: Int32[]
+		FireDelay: 0  # Type: Int32
+		AlignIdleTurrets: False  # Type: Boolean
+		CanAttackGround: True  # Type: Boolean
+		MinimumScanTimeInterval: 30  # Type: Int32
+		MaximumScanTimeInterval: 60  # Type: Int32
+	AttackWander:
+		MoveRadius: 4  # Type: Int32
+	LimitedAmmo:
+		Ammo: 0  # Type: Int32
+		PipCount: 0  # Type: Int32, Defaults to value in Ammo.
+		ReloadTicks: 50  # Type: Int32, Time to reload measured in ticks.
+	CreateMPPlayers:
+	StrategicPoint:
+	StrategicVictoryConditions:
+		TicksToHold: 7500  # Type: Int32
+		ResetOnHoldLost: True  # Type: Boolean
+		RatioRequired: 0.5  # Type: Single
+	AttackPlane:
+		FacingTolerance: 1  # Type: Int32
+		PrimaryWeapon:   # Type: String, Has to be defined here and in weapons.yaml.
+		SecondaryWeapon:   # Type: String
+		PrimaryRecoil: 0  # Type: Int32
+		SecondaryRecoil: 0  # Type: Int32
+		PrimaryRecoilRecovery: 0.2  # Type: Single
+		SecondaryRecoilRecovery: 0.2  # Type: Single
+		PrimaryLocalOffset:   # Type: Int32[], Firing offsets relative to the center of the unit.
+		SecondaryLocalOffset:   # Type: Int32[]
+		PrimaryOffset: 0,0  # Type: Int32[], Individual firing offsets relative to the PrimaryOffset.
+		SecondaryOffset:   # Type: Int32[]
+		FireDelay: 0  # Type: Int32
+		AlignIdleTurrets: False  # Type: Boolean
+		CanAttackGround: True  # Type: Boolean
+		MinimumScanTimeInterval: 30  # Type: Int32
+		MaximumScanTimeInterval: 60  # Type: Int32
+	Helicopter:
+		IdealSeparation: 40  # Type: Int32
+		LandWhenIdle: True  # Type: Boolean
+		MinimalLandAltitude: 0  # Type: Int32
+		CruiseAltitude: 30  # Type: Int32
+		RepairBuildings: fix  # Type: String[]
+		RearmBuildings: hpad,afld  # Type: String[]
+		InitialFacing: 128  # Type: Int32
+		ROT: 255  # Type: Int32
+		Speed: 1  # Type: Int32
+		LandableTerrainTypes:   # Type: String[]
+	ReturnOnIdle:
+	FlyAwayOnIdle:
+	AttackHeli:
+		FacingTolerance: 1  # Type: Int32
+		PrimaryWeapon:   # Type: String, Has to be defined here and in weapons.yaml.
+		SecondaryWeapon:   # Type: String
+		PrimaryRecoil: 0  # Type: Int32
+		SecondaryRecoil: 0  # Type: Int32
+		PrimaryRecoilRecovery: 0.2  # Type: Single
+		SecondaryRecoilRecovery: 0.2  # Type: Single
+		PrimaryLocalOffset:   # Type: Int32[], Firing offsets relative to the center of the unit.
+		SecondaryLocalOffset:   # Type: Int32[]
+		PrimaryOffset: 0,0  # Type: Int32[], Individual firing offsets relative to the PrimaryOffset.
+		SecondaryOffset:   # Type: Int32[]
+		FireDelay: 0  # Type: Int32
+		AlignIdleTurrets: False  # Type: Boolean
+		CanAttackGround: True  # Type: Boolean
+		MinimumScanTimeInterval: 30  # Type: Int32
+		MaximumScanTimeInterval: 60  # Type: Int32
+	Plane:
+		CruiseAltitude: 30  # Type: Int32
+		RepairBuildings: fix  # Type: String[]
+		RearmBuildings: hpad,afld  # Type: String[]
+		InitialFacing: 128  # Type: Int32
+		ROT: 255  # Type: Int32
+		Speed: 1  # Type: Int32
+		LandableTerrainTypes:   # Type: String[]
+	DebugAircraftFacing:
+	DebugAircraftSubPxX:
+	DebugAircraftSubPxY:
+	DebugAircraftAltitude:
+	Aircraft:
+		CruiseAltitude: 30  # Type: Int32
+		RepairBuildings: fix  # Type: String[]
+		RearmBuildings: hpad,afld  # Type: String[]
+		InitialFacing: 128  # Type: Int32
+		ROT: 255  # Type: Int32
+		Speed: 1  # Type: Int32
+		LandableTerrainTypes:   # Type: String[]
+	TargetableAircraft:
+		GroundedTargetTypes:   # Type: String[]
+		TargetTypes:   # Type: String[]
+	FallsToEarth:
+		Explosion:   # Type: String
+		Spins: True  # Type: Boolean
+		Moves: False  # Type: Boolean
+	EjectOnDeath:
+		PilotActor: E1  # Type: String
+		SuccessRate: 50  # Type: Int32
+		ChuteSound: chute1.aud  # Type: String
+	AutoTarget: # The actor will automatically engage the enemy when it is in range.
+		AllowMovement: True  # Type: Boolean, It will try to hunt down the enemy if it is not set to defend.
+		ScanRadius: -1  # Type: Int32
+		InitialStance: AttackAnything  # Type: UnitStance
+	AutoTargetIgnore: # Will not get automatically targeted by enemy (like walls)
+	ProximityCapturable:
+		Permanent: False  # Type: Boolean
+		Range: 5  # Type: Int32
+		MustBeClear: False  # Type: Boolean
+		CaptorTypes: Vehicle,Tank,Infantry  # Type: String[]
+	PrimaryBuilding: # Used together with ClassicProductionQueue.
+	CrateAction:
+		SelectionShares: 10  # Type: Int32
+		Effect:   # Type: String
+		Notification:   # Type: String
+		ExcludedActorTypes:   # Type: String[]
+	InfiltrateForSupportPower:
+		Proxy:   # Type: String
+	LightPaletteRotator:
+	ProximityCaptor:
+		Types:   # Type: String[]
+	BelowUnits:
+	DetectCloaked:
+		Range: 5  # Type: Int32
+	CaptureNotification:
+		Race:   # Type: String
+		Notification:   # Type: String
+	TargetableUnit:
+		TargetTypes:   # Type: String[]
+	ShakeOnDeath:
+		Intensity: 10  # Type: Int32
+	CustomBuildTimeValue: # Overrides the build time calculated by actor value.
+		Value: 0  # Type: Int32
+	SoundOnDamageTransition:
+		DamagedSound:   # Type: String
+		DestroyedSound:   # Type: String
+	CanPowerDown:
+	PowerManager:
+		AdviceInterval: 250  # Type: Int32
+	DeadBuildingState:
+		LingerTime: 20  # Type: Int32
+	BuildingInfluence:
+	GivesBuildableArea: # Remove this trait to limit base-walking by cheap or defensive buildings.
+	Building:
+		Power: 0  # Type: Int32, If negative, it will drain power, if positive, it will provide power.
+		TerrainTypes:   # Type: String[], Where you are allowed to place the building (Water, Clear, ...)
+		Adjacent: 2  # Type: Int32, The range to the next building it can be constructed. Set it higher for walls.
+		Footprint: x  # Type: String, x means space it blocks, _ is a part that is passable by actors (like bridges).
+		Dimensions: 1,1  # Type: int2
+		BuildSounds: placbldg.aud,build5.aud  # Type: String[]
+		SellSounds: cashturn.aud  # Type: String[]
+	LineBuild: # Place the second actor in line to build more of the same at once (used for walls).
+		Range: 5  # Type: Int32, The maximum allowed length of the line.
+	RequiresPower:
+	CustomSellValue: # Allow a non-standard sell/repair value to avoid buy-sell exploits.
+		Value: 0  # Type: Int32
+	BibLayer:
+		BibTypes: bib3,bib2,bib1  # Type: String[]
+		BibWidths: 2,3,4  # Type: Int32[]
+	Bib:
+	Wall:
+		CrushClasses:   # Type: String[]
+		CrushSound:   # Type: String
+	RepairableBuilding: # Building can be repaired by the repair button.
+		RepairPercent: 20  # Type: Int32
+		RepairInterval: 24  # Type: Int32
+		RepairStep: 7  # Type: Int32
+		IndicatorPalettePrefix: player  # Type: String
+	EmitCargoOnSell:
+	InfiltrateForCash:
+		Percentage: 50  # Type: Int32
+		Minimum: 500  # Type: Int32
+		SoundToVictim: credit1.aud  # Type: String
+	SmokeTrailWhenDamaged:
+		Offset: 0,0  # Type: Int32[]
+		Interval: 3  # Type: Int32
+	RepairsUnits:
+		ValuePercentage: 20  # Type: Int32
+		HpPerStep: 10  # Type: Int32
+		Interval: 24  # Type: Int32
+	CrateDrop:
+		Minimum: 1  # Type: Int32
+		Maximum: 255  # Type: Int32
+		ValidGround: Clear,Rough,Road,Ore,Beach  # Type: String[]
+		ValidWater: Water  # Type: String[]
+		SpawnInterval: 180  # Type: Int32
+		WaterChance: 0.2  # Type: Single
+	Cargo:
+		MaxWeight: 0  # Type: Int32
+		PipCount: 0  # Type: Int32
+		Types:   # Type: String[]
+		UnloadFacing: 0  # Type: Int32
+		InitialUnits:   # Type: String[]
+		minimalUnloadAltitude: 0  # Type: Int32
+	BridgeLayer:
+		Bridges: bridge1,bridge2  # Type: String[]
+	PaletteFromFile:
+		Name:   # Type: String
+		Tileset:   # Type: String
+		Filename:   # Type: String
+		ShadowIndex:   # Type: Int32[]
+		AllowModifiers: True  # Type: Boolean
+	SpawnMPUnits:
+		InitialUnit: mcv  # Type: String
+		Faction:   # Type: String
+	Transforms:
+		IntoActor:   # Type: String
+		Offset: 0,0  # Type: int2
+		Facing: 96  # Type: Int32
+		TransformSounds:   # Type: String[]
+		NoTransformSounds:   # Type: String[]
+	Husk:
+	AppearsOnRadar:
+		UseLocation: False  # Type: Boolean
+	Buildable:
+		Prerequisites:   # Type: String[]
+		BuiltAt:   # Type: String[]
+		Owner:   # Type: String[]
+		Queue:   # Type: String
+		Hidden: False  # Type: Boolean
+		BuildLimit: 0  # Type: Int32
+		BuildPaletteOrder: 9999  # Type: Int32
+		Hotkey:   # Type: String
+	Turreted:
+		ROT: 255  # Type: Int32
+		InitialFacing: 128  # Type: Int32
+	CapturableBar: # Visualize the remaining CaptureCompleteTime from Capturable: trait.
+	WaterPaletteRotation:
+		ExcludePalettes:   # Type: String[]
+	Repairable:
+		RepairBuildings: fix  # Type: String[]
+	SpyToolTip:
+		Description:   # Type: String
+		Name:   # Type: String
+		Icon:   # Type: String, Defaults to actor name + icon suffix.
+	Spy:
+	IgnoresDisguise:
+	DontDestroyWhenInfiltrating:
+	EmitInfantryOnSell:
+		ValuePercent: 40  # Type: Single
+		MinHpPercent: 30  # Type: Single
+		ActorTypes: e1  # Type: String[]
+	CrateSpawner:
+		Minimum: 1  # Type: Int32
+		Maximum: 255  # Type: Int32
+		ValidGround: Clear,Rough,Road,Ore,Beach  # Type: String[]
+		ValidWater: Water  # Type: String[]
+		SpawnInterval: 180  # Type: Int32
+		WaterChance: 0.2  # Type: Single
+	MPStartLocations:
+		InitialExploreRange: 5  # Type: Int32
+	AttackMove:
+		JustMove: False  # Type: Boolean
+	Captures:
+		CaptureTypes: building  # Type: String[]
+		WastedAfterwards: True  # Type: Boolean
+		Sabotage: False  # Type: Boolean
+	FogPalette:
+		Name: fog  # Type: String
+	GivesBounty: # You get money for playing this actor.
+		Percentage: 10  # Type: Int32, Calculated by Cost or CustomSellValue so they have to be set to avoid crashes.
+		LevelMod: 125  # Type: Int32, Higher ranked units give higher bounties.
+		Stances: Neutral,Enemy  # Type: Stance[], Destroying creeps and enemies is rewarded.
+	Minelayer:
+		Mine: minv  # Type: String
+		RearmBuildings: fix  # Type: String[]
+		MinefieldDepth: 1.5  # Type: Single
+	Chronoshiftable:
+		ExplodeInstead: False  # Type: Boolean
+	InvisibleToEnemy:
+	PlayerPaletteFromCurrentTileset:
+		Name:   # Type: String
+		ShadowIndex:   # Type: Int32[]
+		AllowModifiers: True  # Type: Boolean
+	GivesExperience:
+		Experience: -1  # Type: Int32, if -1, use the value of the unit cost.
+	LeavesHusk:
+		HuskActor:   # Type: String
+	InfiltrateForExploration:
+	RallyPoint: # Used to waypoint units after production or repair is finished.
+		RallyPoint: 1,3  # Type: Int32[]
+		IndicatorPalettePrefix: player  # Type: String
+	RenderShroudCircle:
+	Valued: # How much the unit is worth.
+		Cost: 0  # Type: Int32, Used in production, but also for bounties so remember to set it > 0 even for NPCs.
+	Tooltip: # Shown in the build palette widget.
+		Description:   # Type: String
+		Name:   # Type: String
+		Icon:   # Type: String, Defaults to actor name + icon suffix.
+	RenderDetectionCircle:
+	IronCurtainable:
+	Capturable: # This actor can be captured by a unit with Captures: trait.
+		Type: building  # Type: String
+		AllowAllies: False  # Type: Boolean
+		AllowNeutral: True  # Type: Boolean
+		AllowEnemies: True  # Type: Boolean
+		CaptureCompleteTime: 10  # Type: Int32, Seconds it takes to change the owner.
 	# It stays neutral during this period. You might want to add a CapturableBar: trait, too.
-CloakPaletteEffect:
-AnnounceOnKill:
-ChronoshiftDeploy:
-	ChargeTime: 30 # Type: Int32
-	JumpDistance: 10 # Type: Int32
-EngineerRepair:
-EngineerRepairable:
-TeslaInstantKills:
-Infiltrates:
-	InfiltrateTypes: Cash,SupportPower,Exploration # Type: String[]
-RepairableNear:
-	Buildings: spen,syrd # Type: String[]
-	CloseEnough: 4 # Type: Int32
-ActorGroupProxy:
-AllyRepair:
-PlayerStatistics:
-UpdatesPlayerStatistics:
-ClassicProductionQueue:
-	# Attach this to the world actor (not a building!) to define a new shared build queue.
+	CloakPaletteEffect:
+	AnnounceOnKill:
+	ChronoshiftDeploy:
+		ChargeTime: 30  # Type: Int32
+		JumpDistance: 10  # Type: Int32
+	EngineerRepair:
+	EngineerRepairable:
+	TeslaInstantKills:
+	Infiltrates:
+		InfiltrateTypes: Cash,SupportPower,Exploration  # Type: String[]
+	RepairableNear:
+		Buildings: spen,syrd  # Type: String[]
+		CloseEnough: 4  # Type: Int32
+	ActorGroupProxy:
+	AllyRepair:
+	PlayerStatistics:
+	UpdatesPlayerStatistics:
+	ClassicProductionQueue: # Attach this to the world actor (not a building!) to define a new shared build queue.
 	# Will only work together with the Production: trait on the actor that actually does the production.
 	# You will also want to add PrimaryBuildings: to let the user choose where new units should exit.
-	SpeedUp: False # Type: Boolean
-	# If you build more actors of the same type,
-	# the same queue will get its build time lowered for every actor produced there.
-	BuildTimeSpeedUpDivisor: 2 # Type: Int32
-	# Every time another production building of the same queue is
-	# contructed, the build times of all actors in the queue
-	# are divided by this value.
-	MaxBuildTimeReductionSteps: 6 # Type: Int32
-	# You can still build more production buildings
+		SpeedUp: False  # Type: Boolean, If you build more actors of the same type, 
+	# the same queue will get it's build time lowered for every actor produced there.
+		BuildTimeSpeedUpDivisor: 2  # Type: Int32, Everytime another production building of the same queue is
+	# contructed, the build time of all actors in the queue
+	#get divided by this value.
+		MaxBuildTimeReductionSteps: 6  # Type: Int32, You can still build more production buildings
 	# than this value, but the build time won't increase further.
-	Type:  # Type: String. What kind of production will be added (e.g. Building, Infantry, Vehicle, ...)
-	Group:  # Type: String. Group queues from separate buildings together into the same tab.
-	BuildSpeedModifier: 0.4 # Type: Single. This value is used to translate the unit cost into build time.
-	LowPowerSlowdown: 3 # Type: Int32. The build time is multiplied with this value on low power.
-	ReadyAudio: UnitReady # Type: String
-	# Notification played when production is complete.
+		Type:   # Type: String, What kind of production will be added (e.g. Building, Infantry, Vehicle, ...)
+		Group:   # Type: String, Group queues from separate buildings together into the same tab.
+		BuildSpeedModifier: 0.4  # Type: Single, This value is used to translate the unit cost into build time.
+		LowPowerSlowdown: 3  # Type: Int32, The build time is multiplied with this value on low power.
+		ReadyAudio: UnitReady  # Type: String, Notification played when production is complete.
 	# The filename of the audio is defined per faction in notifications.yaml.
-	BlockedAudio: NoBuild # Type: String
-	# Notification played when you can't train another unit
+		BlockedAudio: NoBuild  # Type: String, Notification played when you can't train another unit
 	# when the build limit exceeded or the exit is jammed.
 	# The filename of the audio is defined per faction in notifications.yaml.
-	QueuedAudio: Training # Type: String
-	# Notification played when user clicks on the build palette icon.
+		QueuedAudio: Training  # Type: String, Notification played when user clicks on the build palette icon.
 	# The filename of the audio is defined per faction in notifications.yaml.
-	OnHoldAudio: OnHold # Type: String
-	# Notification played when player right-clicks on the build palette icon.
+		OnHoldAudio: OnHold  # Type: String, Notification played when player right-clicks
+	# on the build palette icon. The filename of the audio is defined per faction in notifications.yaml.
+		CancelledAudio: Cancelled  # Type: String, Notification played when player right-clicks
+	# on a build palette icon that is already on hold.
 	# The filename of the audio is defined per faction in notifications.yaml.
-	CancelledAudio: Cancelled # Type: String
-	# Notification played when player right-clicks on a build palette icon that is already on hold.
-	# The filename of the audio is defined per faction in notifications.yaml.
-ProductionQueue:
-	# Attach this to an actor (usually a building) to let it produce units or construct buildings.
+	ProductionQueue: # Attach this to an actor (usually a building) to let it produce units or construct buildings.
 	# If one builds another actor of this type, he will get a separate queue to create two actors
 	# at the same time. Will only work together with the Production: trait.
-	Type:  # Type: String. What kind of production will be added (e.g. Building, Infantry, Vehicle, ...)
-	Group:  # Type: String. Group queues from separate buildings together into the same tab.
-	BuildSpeedModifier: 0.4 # Type: Single. This value is used to translate the unit cost into build time.
-	LowPowerSlowdown: 3 # Type: Int32. The build time is multiplied with this value on low power.
-	ReadyAudio: UnitReady # Type: String
-	# Notification played when production is complete.
+		Type:   # Type: String, What kind of production will be added (e.g. Building, Infantry, Vehicle, ...)
+		Group:   # Type: String, Group queues from separate buildings together into the same tab.
+		BuildSpeedModifier: 0.4  # Type: Single, This value is used to translate the unit cost into build time.
+		LowPowerSlowdown: 3  # Type: Int32, The build time is multiplied with this value on low power.
+		ReadyAudio: UnitReady  # Type: String, Notification played when production is complete.
 	# The filename of the audio is defined per faction in notifications.yaml.
-	BlockedAudio: NoBuild # Type: String
-	# Notification played when you can't train another unit
+		BlockedAudio: NoBuild  # Type: String, Notification played when you can't train another unit
 	# when the build limit exceeded or the exit is jammed.
 	# The filename of the audio is defined per faction in notifications.yaml.
-	QueuedAudio: Training # Type: String
-	# Notification played when user clicks on the build palette icon.
+		QueuedAudio: Training  # Type: String, Notification played when user clicks on the build palette icon.
 	# The filename of the audio is defined per faction in notifications.yaml.
-	OnHoldAudio: OnHold # Type: String
-	# Notification played when player right-clicks on the build palette icon.
+		OnHoldAudio: OnHold  # Type: String, Notification played when player right-clicks
+	# on the build palette icon. The filename of the audio is defined per faction in notifications.yaml.
+		CancelledAudio: Cancelled  # Type: String, Notification played when player right-clicks
+	# on a build palette icon that is already on hold.
 	# The filename of the audio is defined per faction in notifications.yaml.
-	CancelledAudio: Cancelled # Type: String
-	# Notification played when player right-clicks on a build palette icon that is already on hold.
-	# The filename of the audio is defined per faction in notifications.yaml.
-BaseAttackNotifier:
-	NotifyInterval: 30 # Type: Int32
-TechTree:
-ProvidesCustomPrerequisite:
-	Prerequisite:  # Type: String
-PlaceBuilding:
-HarvesterAttackNotifier:
-	NotifyInterval: 30 # Type: Int32
-Crate:
-	Lifetime: 5 # Type: Int32
-	TerrainTypes:  # Type: String[]
-Reservable:
-RenderCargo:
-	RelativeAltitude: 0 # Type: Int32
-	PassengerTypes:  # Type: String[]
-RenderBuildingRefinery:
-	HasMakeAnimation: True # Type: Boolean
-	Origin: (0,0) # Type: float2
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
-TiberiumRefinery:
-	DockOffset: 1,2 # Type: int2
-	ShowTicks: True # Type: Boolean
-	TickLifetime: 30 # Type: Int32
-	TickVelocity: 2 # Type: Int32
-	TickRate: 10 # Type: Int32
-	DockAngle: 64 # Type: Int32
-WithFire:
-ProductionQueueFromSelection:
-	ProductionTabsWidget:  # Type: String
-PoisonedByTiberium:
-	Weapon: Tiberium # Type: String
-	Resources: Tiberium,BlueTiberium # Type: String[]
-IonCannonPower:
-	ChargeTime: 0 # Type: Int32
-	Image:  # Type: String
-	Description:  # Type: String
-	LongDesc:  # Type: String
-	AllowMultiple: False # Type: Boolean
-	OneShot: False # Type: Boolean
-	BeginChargeSound:  # Type: String
-	EndChargeSound:  # Type: String
-	SelectTargetSound:  # Type: String
-	LaunchSound:  # Type: String
-	OrderName: IonCannonPowerInfoOrder # Type: String
-CncShellmapScript:
-Gdi01Script:
-Nod01Script:
-CncMenuPaletteEffect:
-	FadeLength: 10 # Type: Int32
-SpawnViceroid:
-	ViceroidActor: vice # Type: String
-	Probability: 10 # Type: Int32
-	Owner: Creeps # Type: String
-	InfDeath: 6 # Type: Int32
-ProductionAirdrop: # Deliver the unit in production via skylift.
-	ReadyAudio: Reinforce # Type: String
-	ActorType: c17 # Type: String. Cargo aircraft used.
-	Produces:  # Type: String[]. e.g. Infantry, Vehicles, Aircraft, Buildings
-WithRoof:
-RenderGunboat:
-	Image:  # Type: String. Defaults to the actor name.
-	Palette:  # Type: String
-	PlayerPalette: player # Type: String
-	Scale: 1 # Type: Single
+	BaseAttackNotifier:
+		NotifyInterval: 30  # Type: Int32
+	TechTree:
+	ProvidesCustomPrerequisite:
+		Prerequisite:   # Type: String
+	PlaceBuilding:
+	HarvesterAttackNotifier:
+		NotifyInterval: 30  # Type: Int32
+	Crate:
+		Lifetime: 5  # Type: Int32
+		TerrainTypes:   # Type: String[]
+	Reservable:
+	RenderCargo:
+		RelativeAltitude: 0  # Type: Int32
+		PassengerTypes:   # Type: String[]
+	RenderBuildingRefinery:
+		HasMakeAnimation: True  # Type: Boolean
+		Origin: (0,0)  # Type: float2
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
+	TiberiumRefinery:
+		DockOffset: 1,2  # Type: int2
+		ShowTicks: True  # Type: Boolean
+		TickLifetime: 30  # Type: Int32
+		TickVelocity: 2  # Type: Int32
+		TickRate: 10  # Type: Int32
+		DockAngle: 64  # Type: Int32
+	WithFire:
+	ProductionQueueFromSelection:
+		ProductionTabsWidget:   # Type: String
+	PoisonedByTiberium:
+		Weapon: Tiberium  # Type: String
+		Resources: Tiberium,BlueTiberium  # Type: String[]
+	IonCannonPower:
+		ChargeTime: 0  # Type: Int32
+		Image:   # Type: String
+		Description:   # Type: String
+		LongDesc:   # Type: String
+		AllowMultiple: False  # Type: Boolean
+		OneShot: False  # Type: Boolean
+		BeginChargeSound:   # Type: String
+		EndChargeSound:   # Type: String
+		SelectTargetSound:   # Type: String
+		LaunchSound:   # Type: String
+		OrderName: IonCannonPowerInfoOrder  # Type: String
+	CncShellmapScript:
+	Gdi01Script:
+	Nod01Script:
+	CncMenuPaletteEffect:
+		FadeLength: 10  # Type: Int32
+	SpawnViceroid:
+		ViceroidActor: vice  # Type: String
+		Probability: 10  # Type: Int32
+		Owner: Creeps  # Type: String
+		InfDeath: 6  # Type: Int32
+	ProductionAirdrop: # Deliver the unit in production via skylift.
+		ReadyAudio: Reinforce  # Type: String
+		ActorType: c17  # Type: String, Cargo aircraft used.
+		Produces:   # Type: String[], e.g. Infantry, Vehicles, Aircraft, Buildings
+	WithRoof:
+	RenderGunboat:
+		Image:   # Type: String, Defaults to the actor name.
+		Palette:   # Type: String
+		PlayerPalette: player  # Type: String
+		Scale: 1  # Type: Single
 
 ```
