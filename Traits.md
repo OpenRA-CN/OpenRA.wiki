@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributers of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 21.03.2013 14:18:59. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributers of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 21.03.2013 14:31:43. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
@@ -429,68 +429,68 @@ This documentation is aimed at modders and contributers of OpenRA. It displays a
 	GiveCashCrateAction:
 		Amount: 2000  # Type: Int32
 		UseCashTick: False  # Type: Boolean
-		SelectionShares: 10  # Type: Int32
-		Effect:   # Type: String
-		Notification:   # Type: String
-		ExcludedActorTypes:   # Type: String[]
+		SelectionShares: 10  # Type: Int32, Chance of getting this crate, assuming the collector is compatible.
+		Effect:   # Type: String, An animation from 'crate-effects' in sequences.yaml to draw.
+		Notification:   # Type: String, Audio clip to play when the crate is collected.
+		ExcludedActorTypes:   # Type: String[], Comma-separated list of actor types the crate action should not apply to.
 	SupportPowerCrateAction:
 		Proxy:   # Type: String
-		SelectionShares: 10  # Type: Int32
-		Effect:   # Type: String
-		Notification:   # Type: String
-		ExcludedActorTypes:   # Type: String[]
+		SelectionShares: 10  # Type: Int32, Chance of getting this crate, assuming the collector is compatible.
+		Effect:   # Type: String, An animation from 'crate-effects' in sequences.yaml to draw.
+		Notification:   # Type: String, Audio clip to play when the crate is collected.
+		ExcludedActorTypes:   # Type: String[], Comma-separated list of actor types the crate action should not apply to.
 	HideMapCrateAction:
-		SelectionShares: 10  # Type: Int32
-		Effect:   # Type: String
-		Notification:   # Type: String
-		ExcludedActorTypes:   # Type: String[]
+		SelectionShares: 10  # Type: Int32, Chance of getting this crate, assuming the collector is compatible.
+		Effect:   # Type: String, An animation from 'crate-effects' in sequences.yaml to draw.
+		Notification:   # Type: String, Audio clip to play when the crate is collected.
+		ExcludedActorTypes:   # Type: String[], Comma-separated list of actor types the crate action should not apply to.
 	RevealMapCrateAction:
 		IncludeAllies: False  # Type: Boolean
-		SelectionShares: 10  # Type: Int32
-		Effect:   # Type: String
-		Notification:   # Type: String
-		ExcludedActorTypes:   # Type: String[]
+		SelectionShares: 10  # Type: Int32, Chance of getting this crate, assuming the collector is compatible.
+		Effect:   # Type: String, An animation from 'crate-effects' in sequences.yaml to draw.
+		Notification:   # Type: String, Audio clip to play when the crate is collected.
+		ExcludedActorTypes:   # Type: String[], Comma-separated list of actor types the crate action should not apply to.
 	GiveUnitCrateAction:
 		Unit:   # Type: String
 		Owner:   # Type: String
-		SelectionShares: 10  # Type: Int32
-		Effect:   # Type: String
-		Notification:   # Type: String
-		ExcludedActorTypes:   # Type: String[]
+		SelectionShares: 10  # Type: Int32, Chance of getting this crate, assuming the collector is compatible.
+		Effect:   # Type: String, An animation from 'crate-effects' in sequences.yaml to draw.
+		Notification:   # Type: String, Audio clip to play when the crate is collected.
+		ExcludedActorTypes:   # Type: String[], Comma-separated list of actor types the crate action should not apply to.
 	LevelUpCrateAction:
 		Levels: 1  # Type: Int32
-		SelectionShares: 10  # Type: Int32
-		Effect:   # Type: String
-		Notification:   # Type: String
-		ExcludedActorTypes:   # Type: String[]
+		SelectionShares: 10  # Type: Int32, Chance of getting this crate, assuming the collector is compatible.
+		Effect:   # Type: String, An animation from 'crate-effects' in sequences.yaml to draw.
+		Notification:   # Type: String, Audio clip to play when the crate is collected.
+		ExcludedActorTypes:   # Type: String[], Comma-separated list of actor types the crate action should not apply to.
 	GiveMcvCrateAction:
 		NoBaseSelectionShares: 1000  # Type: Int32
 		Unit:   # Type: String
 		Owner:   # Type: String
-		SelectionShares: 10  # Type: Int32
-		Effect:   # Type: String
-		Notification:   # Type: String
-		ExcludedActorTypes:   # Type: String[]
+		SelectionShares: 10  # Type: Int32, Chance of getting this crate, assuming the collector is compatible.
+		Effect:   # Type: String, An animation from 'crate-effects' in sequences.yaml to draw.
+		Notification:   # Type: String, Audio clip to play when the crate is collected.
+		ExcludedActorTypes:   # Type: String[], Comma-separated list of actor types the crate action should not apply to.
 	ExplodeCrateAction:
 		Weapon:   # Type: String
-		SelectionShares: 10  # Type: Int32
-		Effect:   # Type: String
-		Notification:   # Type: String
-		ExcludedActorTypes:   # Type: String[]
+		SelectionShares: 10  # Type: Int32, Chance of getting this crate, assuming the collector is compatible.
+		Effect:   # Type: String, An animation from 'crate-effects' in sequences.yaml to draw.
+		Notification:   # Type: String, Audio clip to play when the crate is collected.
+		ExcludedActorTypes:   # Type: String[], Comma-separated list of actor types the crate action should not apply to.
 	HealUnitsCrateAction:
-		SelectionShares: 10  # Type: Int32
-		Effect:   # Type: String
-		Notification:   # Type: String
-		ExcludedActorTypes:   # Type: String[]
+		SelectionShares: 10  # Type: Int32, Chance of getting this crate, assuming the collector is compatible.
+		Effect:   # Type: String, An animation from 'crate-effects' in sequences.yaml to draw.
+		Notification:   # Type: String, Audio clip to play when the crate is collected.
+		ExcludedActorTypes:   # Type: String[], Comma-separated list of actor types the crate action should not apply to.
 	CloakCrateAction:
 		InitialDelay: 10  # Type: Int32
 		CloakDelay: 30  # Type: Int32
 		CloakSound: subshow1.aud  # Type: String
 		UncloakSound: subshow1.aud  # Type: String
-		SelectionShares: 10  # Type: Int32
-		Effect:   # Type: String
-		Notification:   # Type: String
-		ExcludedActorTypes:   # Type: String[]
+		SelectionShares: 10  # Type: Int32, Chance of getting this crate, assuming the collector is compatible.
+		Effect:   # Type: String, An animation from 'crate-effects' in sequences.yaml to draw.
+		Notification:   # Type: String, Audio clip to play when the crate is collected.
+		ExcludedActorTypes:   # Type: String[], Comma-separated list of actor types the crate action should not apply to.
 	AcceptsCloakCrate:
 	RenderRangeCircle:
 		RangeCircleType:   # Type: String
@@ -906,10 +906,10 @@ This documentation is aimed at modders and contributers of OpenRA. It displays a
 		CaptorTypes: Vehicle,Tank,Infantry  # Type: String[]
 	PrimaryBuilding: # Used together with ClassicProductionQueue.
 	CrateAction:
-		SelectionShares: 10  # Type: Int32
-		Effect:   # Type: String
-		Notification:   # Type: String
-		ExcludedActorTypes:   # Type: String[]
+		SelectionShares: 10  # Type: Int32, Chance of getting this crate, assuming the collector is compatible.
+		Effect:   # Type: String, An animation from 'crate-effects' in sequences.yaml to draw.
+		Notification:   # Type: String, Audio clip to play when the crate is collected.
+		ExcludedActorTypes:   # Type: String[], Comma-separated list of actor types the crate action should not apply to.
 	InfiltrateForSupportPower:
 		Proxy:   # Type: String
 	LightPaletteRotator:
