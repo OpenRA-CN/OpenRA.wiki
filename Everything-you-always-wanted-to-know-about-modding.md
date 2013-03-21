@@ -24,7 +24,7 @@ Before starting to create your mod, there are file formats you should know:
 **AUD**
 > AUD is a file extension for an audio file using AUD compression. AUD compression was created by Westwood Studios and is used in several computer games, including Command and Conquer and Red Alert. 
 >- http://vladan.bato.net/cnc/aud3.txt (Audio file format)
->- more links to come
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16196 (how to change sound effects)
 
 **BIN**
 > Contains graphics for a map.
