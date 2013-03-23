@@ -60,8 +60,8 @@ Before starting to create your mod, there are file formats you should know:
 >- http://forum.dune2k.com/topic/18622-dune-2000-r8-r16-format-dune-2-pak-format/
 
 **SNO**
-> Description goes here
->- link
+> Seems to store tiles ? or some icons.. 
+>- http://forums.revora.net/topic/52938-tmp-icon-handler/?hl=%2Bsno
 
 **SHP**
 >The .SHP files contain almost all the graphics : units, structures, trees, etc.
