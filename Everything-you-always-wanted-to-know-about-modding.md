@@ -65,6 +65,10 @@ Before starting to create your mod, there are file formats you should know:
 >- https://raw.github.com/OpenRA/OpenRA/master/doc/shp%20dune%202.txt (Dune 2000 SHP file format)
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=15123 (SHP tools)
 
+**TEM**
+> Description goes here
+>- link
+
 **VXL**
 > Tiberian Sun Voxel Animation Format
 >- http://xhp.xwis.net/documents/VXL_Format.txt (Tiberian Sun voxel animation)
