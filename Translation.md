@@ -1,25 +1,3 @@
-After the discussion at http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=15948 work has started on OpenRA i18n.
-
-Translation is currently being worked on at https://github.com/Mailaender/OpenRA/tree/localisation Some coding needs to be done:
-* Add a language selector to settings GUI
-* Allow separation of widgets layout (in folder `chrome`) from text string. Otherwise this is hard to maintain as outdated translations will crash the game.
-* Voice/Icon gamefile downloader GUI
-
-Some strings are hard-coded and not exposed to YAML editing (yet):
-* "Primary" (check if this is still an SHP)
-* Tabs mouseover ("Buildings", "Defense", "Infrantry", ...)
-* Text in *LoadScreen, *InstallLogic, ...
-* Singleplayer objectives
-
-Completed:
-* [textless icons](http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=15353) nearly finished
-* be able to print RA style fonts with [FreeType](http://www.freetype.org/)
-* easy translation of tooltips (in folder `rules`)
-* "HOLD", "READY" are translatable via YAML
-* "Requires:" and CustomPrerequisites are translatable via YAML
-* Added a variable `Game.Language` which defaults to `en` (modify via command line or `settings.yaml`)
-* Load particular `language.yaml` from `l10n` folder if `mod.yaml` has `Languages:` trait
-
 # Red Alert
 
 ## Voices
