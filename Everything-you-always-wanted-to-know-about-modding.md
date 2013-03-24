@@ -172,6 +172,7 @@ Before starting to create your mod, there are file formats you should know:
 ***
 #Other links (from the modding community)
 >- http://revora.net
+>- http://www.ppmsite.com
 >- http://d2kplus.com
 >- http://www.moddb.com/games/openra
 >- http://www.cncnz.com
