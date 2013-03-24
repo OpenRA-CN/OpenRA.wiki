@@ -8,48 +8,57 @@ Palettes must be defined with a trait before they can be used ingame. The Name f
 
 The following traits can be added to the World actor. This is the most basic palette definition:
 
+```yaml
 	PaletteFromFile@chrome:
 		Name: <string>                    # Internal palette name
 		Filename: <string>                # Filename to load
 		Tileset: <string, default null>   # If defined, load the palette only for this tileset
 		ShadowIndex: <list of integers>   # Map listed indices to shadow
+```
 
 RA/CnC ShadowIndex is both at 4, the color does not matter as it is replaced by the engine. 3 is used by the GPS dots that were introduced in OpenRA.
 
-```
-ShadowIndex: <integer>
+```yaml
+		ShadowIndex: <integer>
 ```
 
 The index that is mapped to a transparent shadow can also be defined in `cursors.yaml`:
 
+```yaml
 	PaletteFromCurrentTileset:
 		Name: <string>                    # Internal palette name
 		ShadowIndex: <list of integers>   # Map listed indices to shadow
+```
 
 The `PaletteFromCurrentTileset` trait loads the palette specified in the current tileset definition.
 
+```yaml
 	PaletteFromRGBA:
 		Name: <string> # Internal palette name
 		R: <0-255>     # Red color component
 		G: <0-255>     # Green color component
 		B: <0-255>     # Blue color component
 		A: <0-255>     # Alpha color component
+```
 
 The `PaletteFromRGBA` creates a single color palette without any base palette file. This is used to define the palettes for iron curtain and low-power.
 
+```yaml
 	ShroudPalette:
 		Name: <string> # Internal palette name
 		IsFog: <bool>  # True for for, false for shroud
-
+```
 The `ShroudPalette` adds the hard-coded fog and shroud palettes to the game.
 
 ### Player color palettes
 Player palettes work slightly differently to the other palette definitions. The `PlayerColorPalette` trait is added to the Player actor definition.
 
+```yaml
 	PlayerColorPalette:
 		BasePalette: <string>                # The Name of the palette to base off
 		BaseName: <string, default `player'> # The prefix for the resulting player palettes
 		RemapIndex: <list of integers>       # Remap indices, see below
+```
 
 This trait takes the specified base palette and remap index. It and creates a palette for each player in the game using the color they chose in the lobby. Internally, each definition is mapped to N "normal" palettes named <BaseName>i where i is the player index from [0-N). Multiple per-player palettes can be defined by adding multiple PlayerColorPalette traits to the player actor.
 
@@ -76,21 +85,29 @@ Actor rendering is handled by the family of the Render* traits. The behavior for
 
 Render* will render the unit with the default player palette by default. This can be overridden with a custom player palette by adding a PlayerPalette override that gives the BaseName of the desired PlayerColorPalette.
 
-    Render*:
-        PlayerPalette: <custom PlayerColorPalette BaseName>
+```yaml
+	Render*:
+		PlayerPalette: <custom PlayerColorPalette BaseName>
+```
 
 If you want to disable player colors, you can also specify a static palette by overriding the Palette with the name of the palette to use.
 
-    Render*:
-        Palette: <custom palette Name>
+```yaml
+	Render*:
+		Palette: <custom palette Name>
+```
 
 
 ### Palette Modifiers
-    World:
-         WaterPaletteRotation:
-will add rotating blue pixels starting at `Base: 96` (RA) and `Base: 32` (CnC) for beaches and waterfalls.
+```yaml
+	World:
+		WaterPaletteRotation:
+```
+will add rotating blue pixels starting at `Base: 96` (RA tilesets) and `Base: 32` (C&C tilesets) for beaches and waterfalls.
 
-    World:
-         LightPaletteRotator:
+```yaml
+	World:
+		LightPaletteRotator:
+```
 
-uses the same mechanism to have blinking dots on the RA radar building.
+uses the same mechanism to have blinking dots on the RA radar building. You can define exceptions with `ExcludePalettes`. 
