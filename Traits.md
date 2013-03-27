@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 27.03.2013 09:16:58. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 27.03.2013 09:21:58. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 ```yaml
 
 EditorAppearance:
@@ -30,7 +30,7 @@ ResourceType:
 	PaletteRef:  # Type: PaletteReference
 	PipColor: Yellow # Type: PipType
 ScreenShaker:
-Fog:
+Fog: # This tag trait will enable fog of war in ShroudRenderer. Don't forget about HiddenUnderFog and FrozenUnderFog.
 Country:
 	Name:  # Type: String
 	Race:  # Type: String
@@ -504,9 +504,9 @@ CarpetBomb:
 	Range: 3 # Type: Int32
 SpawnMapActors:
 ConquestVictoryConditions:
-	NotificationDelay: 1500 # Type: Int32
-MustBeDestroyed:
-ConquestObjectivesPanel:
+	NotificationDelay: 1500 # Type: Int32. Milliseconds
+MustBeDestroyed: # Tag trait for things that must be destroyed for a short game to end.
+ConquestObjectivesPanel: # Provides game mode information for players/observers. Goes on WorldActor - observers don't have a player it can live on.
 	ObjectivesPanel:  # Type: String
 TransformOnPassenger:
 	PassengerTypes:  # Type: String[]
