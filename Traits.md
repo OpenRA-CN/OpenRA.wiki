@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 27.03.2013 09:21:58. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 27.03.2013 09:46:03. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 ```yaml
 
 EditorAppearance:
@@ -30,7 +30,9 @@ ResourceType:
 	PaletteRef:  # Type: PaletteReference
 	PipColor: Yellow # Type: PipType
 ScreenShaker:
-Fog: # This tag trait will enable fog of war in ShroudRenderer. Don't forget about HiddenUnderFog and FrozenUnderFog.
+Fog:
+	# This tag trait will enable fog of war in ShroudRenderer.
+	# Don't forget about HiddenUnderFog and FrozenUnderFog.
 Country:
 	Name:  # Type: String
 	Race:  # Type: String
@@ -437,37 +439,37 @@ GiveCashCrateAction:
 	SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
 	Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
 	Notification:  # Type: String. Audio clip to play when the crate is collected.
-	ExcludedActorTypes:  # Type: String[]. Comma-separated list of actor types the crate action should not apply to.
+	ExcludedActorTypes:  # Type: String[]
 SupportPowerCrateAction:
 	Proxy:  # Type: String
 	SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
 	Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
 	Notification:  # Type: String. Audio clip to play when the crate is collected.
-	ExcludedActorTypes:  # Type: String[]. Comma-separated list of actor types the crate action should not apply to.
+	ExcludedActorTypes:  # Type: String[]
 HideMapCrateAction:
 	SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
 	Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
 	Notification:  # Type: String. Audio clip to play when the crate is collected.
-	ExcludedActorTypes:  # Type: String[]. Comma-separated list of actor types the crate action should not apply to.
+	ExcludedActorTypes:  # Type: String[]
 RevealMapCrateAction:
 	IncludeAllies: False # Type: Boolean
 	SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
 	Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
 	Notification:  # Type: String. Audio clip to play when the crate is collected.
-	ExcludedActorTypes:  # Type: String[]. Comma-separated list of actor types the crate action should not apply to.
+	ExcludedActorTypes:  # Type: String[]
 GiveUnitCrateAction:
 	Unit:  # Type: String
 	Owner:  # Type: String
 	SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
 	Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
 	Notification:  # Type: String. Audio clip to play when the crate is collected.
-	ExcludedActorTypes:  # Type: String[]. Comma-separated list of actor types the crate action should not apply to.
+	ExcludedActorTypes:  # Type: String[]
 LevelUpCrateAction:
 	Levels: 1 # Type: Int32
 	SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
 	Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
 	Notification:  # Type: String. Audio clip to play when the crate is collected.
-	ExcludedActorTypes:  # Type: String[]. Comma-separated list of actor types the crate action should not apply to.
+	ExcludedActorTypes:  # Type: String[]
 GiveMcvCrateAction:
 	NoBaseSelectionShares: 1000 # Type: Int32
 	Unit:  # Type: String
@@ -475,18 +477,18 @@ GiveMcvCrateAction:
 	SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
 	Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
 	Notification:  # Type: String. Audio clip to play when the crate is collected.
-	ExcludedActorTypes:  # Type: String[]. Comma-separated list of actor types the crate action should not apply to.
+	ExcludedActorTypes:  # Type: String[]
 ExplodeCrateAction:
 	Weapon:  # Type: String
 	SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
 	Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
 	Notification:  # Type: String. Audio clip to play when the crate is collected.
-	ExcludedActorTypes:  # Type: String[]. Comma-separated list of actor types the crate action should not apply to.
+	ExcludedActorTypes:  # Type: String[]
 HealUnitsCrateAction:
 	SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
 	Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
 	Notification:  # Type: String. Audio clip to play when the crate is collected.
-	ExcludedActorTypes:  # Type: String[]. Comma-separated list of actor types the crate action should not apply to.
+	ExcludedActorTypes:  # Type: String[]
 CloakCrateAction:
 	InitialDelay: 10 # Type: Int32
 	CloakDelay: 30 # Type: Int32
@@ -495,7 +497,7 @@ CloakCrateAction:
 	SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
 	Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
 	Notification:  # Type: String. Audio clip to play when the crate is collected.
-	ExcludedActorTypes:  # Type: String[]. Comma-separated list of actor types the crate action should not apply to.
+	ExcludedActorTypes:  # Type: String[]
 AcceptsCloakCrate:
 RenderRangeCircle:
 	RangeCircleType:  # Type: String
@@ -506,7 +508,9 @@ SpawnMapActors:
 ConquestVictoryConditions:
 	NotificationDelay: 1500 # Type: Int32. Milliseconds
 MustBeDestroyed: # Tag trait for things that must be destroyed for a short game to end.
-ConquestObjectivesPanel: # Provides game mode information for players/observers. Goes on WorldActor - observers don't have a player it can live on.
+ConquestObjectivesPanel:
+	# Provides game mode information for players/observers.
+	# Goes on WorldActor - observers don't have a player it can live on.
 	ObjectivesPanel:  # Type: String
 TransformOnPassenger:
 	PassengerTypes:  # Type: String[]
@@ -797,7 +801,7 @@ CrateAction:
 	SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
 	Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
 	Notification:  # Type: String. Audio clip to play when the crate is collected.
-	ExcludedActorTypes:  # Type: String[]. Comma-separated list of actor types the crate action should not apply to.
+	ExcludedActorTypes:  # Type: String[]
 InfiltrateForSupportPower:
 	Proxy:  # Type: String
 LightPaletteRotator: # Palette effect used for blinking "animations" on actors.
@@ -830,7 +834,7 @@ Building:
 	Power: 0 # Type: Int32. If negative, it will drain power, if positive, it will provide power.
 	TerrainTypes:  # Type: String[]. Where you are allowed to place the building (Water, Clear, ...)
 	Adjacent: 2 # Type: Int32. The range to the next building it can be constructed. Set it higher for walls.
-	Footprint: x # Type: String. x means space it blocks, _ is a part that is passable by actors (like bridges).
+	Footprint: x # Type: String. x means space it blocks, _ is a part that is passable by actors.
 	Dimensions: 1,1 # Type: int2
 	BuildSounds: placbldg.aud,build5.aud # Type: String[]
 	SellSounds: cashturn.aud # Type: String[]
