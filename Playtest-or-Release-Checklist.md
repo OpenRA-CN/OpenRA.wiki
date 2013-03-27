@@ -19,19 +19,19 @@
   - All infrastructure changes MUST be backwards-compatible; there are various old client versions still in use, which you must not break.
 
 * If that's all good:
-  - Tag the commit you intend to release. `checkout openra/bleed` `git tag playtest-yyyymmdd` / `git tag release-yyyymmdd`
-  - Push the tag to OpenRA/OpenRA, and advance either the `next` or `master` branch as appropriate for the release type. `git push openra playtest-yyyymmdd bleed:next`
+  - Assuming you aliased the upstream repository with openra `git fetch openra` then `git checkout bleed && git rebase --hard openra/bleed` (warning this overwrites your own bleed branch)
+  - Tag the commit you intend to release. `git checkout openra/bleed && git tag playtest/release-yyyymmdd`
+  - Push the tag to OpenRA/OpenRA, and advance either the `next` or `master` branch as appropriate for the release type. `git push openra playtest-yyyymmdd bleed:next` or `git push openra release-yyyymmdd next:master`
   - Login to the build server, and deploy it.
 
 ```
     $ ssh-add && ssh -A build@build.open-ra.org
     
     $ cd openra-package/
-    $ ./checkout-and-build.sh playtest-yyyymmdd
+    $ ./checkout-and-build.sh playtest/release-yyyymmdd
 ```
 
 If it's a playtest, you're done. If it's a release:
 
 * Announce the release in a news post on the website
-
 * Announce the release on twitter @openRA, linking to the news post
