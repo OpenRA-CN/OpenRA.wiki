@@ -38,11 +38,11 @@ Before starting to create your mod, there are file formats you should know:
 
 **MIX** 
 > MIX files are used to store other files, in the same way as ZIP files, but without compression. Used in Command&Conquer: Tiberian Dawn, Red Alert and Tiberian Sun. After installing OpenRA (and official mods), you will find .mix files in your "C:\Users\yourusername\Documents\OpenRA\Content\ra\" folder.
+>- https://github.com/OpenRA/OpenRA/wiki/Game%20Content
 >- http://xhp.xwis.net/documents/MIX_Format.html
 >- http://xhp.xwis.net/documents/cncmap1f.txt
 >- http://xhp.xwis.net/documents/ccfiles4.txt
 >- http://freecnc.org/dev/template-format/
->- https://github.com/OpenRA/OpenRA/wiki/Game%20Content
 
 **ORAMAP**
 > Maps are created in a .oramap extension, these files basically work as a .zip archive. Each map contains map.yaml, map.bin and several .shp files. The map.yaml which contains basic information about the map.
@@ -131,9 +131,13 @@ Before starting to create your mod, there are file formats you should know:
 >- https://github.com/OpenRA/OpenRA/wiki/Reverse-engineering
 >- more links to come (forum posts?)
 
-**How to create a map?**
+**How to create a map? (with current graphics) **
 >Just launch "OpenRA.Editor.exe" that is located in your game installation folder and follow this tutorial: 
 >- https://github.com/OpenRA/OpenRA/wiki/Mapping
+
+**How to modify mods graphics (tiles)?**
+>After installing Openra and the 3 official mods (cnc, ra, d2k) you will find .mix files in your "C:\Users\yourusername\Documents\OpenRA\Content\ra\" folder. It seems they are the files to modify to change game graphics.
+>- https://github.com/OpenRA/OpenRA/wiki/Game%20Content
 
 **What do all these lines in the .yaml file mean?**
 >- https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation
