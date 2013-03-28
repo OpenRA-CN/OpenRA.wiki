@@ -9,7 +9,7 @@ We try to support the usual RTS controls:
 * **0-9**: Select control group
 * **Shift + 0-9**: Add control group to selection
 * **Ctrl + 0-9**: Assign control group from selection
-* **Alt + 0-9**: Center viewport on control group.
+* **Alt + 0-9** or double-tap 0-9: Center viewport on control group.
 
 * **Backspace**: Center viewport on  (and cycle through) Construction Yards and MCVs.
 * **Spacebar**: Center viewport on last event (base under attack).
@@ -27,14 +27,11 @@ We try to support the usual RTS controls:
 * **Double-click** on a unit: Select all onscreen units of the same type, and owner.
 * **TAB**: cycles production tab (**Shift+Tab** reverse)
 * **Z**: Cycle selected units through HoldFire / ReturnFire / AttackAnything / Defend <a href="#stances">stances</a>.
-* **[**: Select "sell" option (C&C only)
-* **]**: Select "repair" option (C&C only)
+* **V**: Select "sell" toggle button
+* **B**: Select "power down" toggle button
+* **N**: Select "repair" toggle button
 
-To be implemented:
-
-* Double-tap 0-9: select and center the control group
-* The internal plumbing for all this will change radically when opal is merged -- and this will also give us discoverability of the shortcuts.
-
+The internal plumbing for all this will change radically when opal is merged -- and this will also give us discoverability of the shortcuts.
 
 ## Stances<a name="stances"></a>
 
