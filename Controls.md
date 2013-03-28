@@ -23,15 +23,15 @@ We try to support the usual RTS controls:
 * **F**: Unload/Deploy selected units/Return aircraft to base
 * **Left-click** on build palette: Add to queue / resume paused
 * **Right-click** on build palette: Pause production / cancel production
-* **Shift+leftclick** / **Shift+rightclick**: Queue/unqueue 5x
+* **Shift+left-click** / **Shift+right-click**: Queue/unqueue 5x
 * **Double-click** on a unit: Select all onscreen units of the same type, and owner.
 * **TAB**: cycles production tab - **Shift+Tab** reverse
-* **Z**: Cycle selected units through HoldFire / ReturnFire / AttackAnything / Defend <a href="#wiki-stances">stances</a>.
+* **Z**: Cycle selected units through HoldFire / ReturnFire / AttackAnything / Defend [stances](#stances)
 * **V**: Select "sell" toggle button
 * **B**: Select "power down" toggle button
 * **N**: Select "repair" toggle button
 
-The internal plumbing for all this will change radically when opal is merged -- and this will also give us discoverability of the shortcuts.
+The internal plumbing for all this will change radically when [opal](https://github.com/chrisforbes/OpenRA/tree/opal) is merged -- and this will also give us discoverability of the shortcuts.
 
 ## Stances
 
