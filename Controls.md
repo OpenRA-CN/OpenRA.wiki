@@ -25,7 +25,7 @@ We try to support the usual RTS controls:
 * **Right-click** on build palette: Pause production / cancel production
 * **Shift+leftclick** / **Shift+rightclick**: Queue/unqueue 5x
 * **Double-click** on a unit: Select all onscreen units of the same type, and owner.
-* **TAB**: cycles production tab (**Shift+Tab** reverse)
+* **TAB**: cycles production tab - **Shift+Tab** reverse
 * **Z**: Cycle selected units through HoldFire / ReturnFire / AttackAnything / Defend <a href="#stances">stances</a>.
 * **V**: Select "sell" toggle button
 * **B**: Select "power down" toggle button
@@ -33,7 +33,7 @@ We try to support the usual RTS controls:
 
 The internal plumbing for all this will change radically when opal is merged -- and this will also give us discoverability of the shortcuts.
 
-## Stances<a name="stances"></a>
+## Stances
 
 There are a couple of simple things being controlled:
 * whether the unit retaliates when it takes damage
