@@ -143,6 +143,13 @@ Before starting to create your mod, there are file formats you should know:
 >- https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation
 >- https://github.com/OpenRA/OpenRA/wiki/Traits
 
+**How to create a new tileset?**
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
+>- more links to come
+
+**How can I add a new vehicle ingame?**
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=278149#278149
+
 **How to create a unit with 3DS MAX and export it to OpenRA?**
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart
 
@@ -150,15 +157,9 @@ Before starting to create your mod, there are file formats you should know:
 >You can use this maxscript file:
 >- http://www.2shared.com/file/NwbTyGSf/TDRA_SHP_TOOLS_0042ms.html
 
-**How to create a new tileset?**
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
->- more links to come
-
 **How can I change sound effects?**
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16196
 
-**How can I add a new vehicle ingame?**
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=278149#278149
 
 ***
 # Resources (Graphics)
