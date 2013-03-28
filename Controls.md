@@ -26,7 +26,7 @@ We try to support the usual RTS controls:
 * **Shift+leftclick** / **Shift+rightclick**: Queue/unqueue 5x
 * **Double-click** on a unit: Select all onscreen units of the same type, and owner.
 * **TAB**: cycles production tab - **Shift+Tab** reverse
-* **Z**: Cycle selected units through HoldFire / ReturnFire / AttackAnything / Defend <a href="#stances">stances</a>.
+* **Z**: Cycle selected units through HoldFire / ReturnFire / AttackAnything / Defend <a href="#wiki-stances">stances</a>.
 * **V**: Select "sell" toggle button
 * **B**: Select "power down" toggle button
 * **N**: Select "repair" toggle button
