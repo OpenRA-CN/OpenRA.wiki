@@ -131,12 +131,12 @@ Before starting to create your mod, there are file formats you should know:
 >- https://github.com/OpenRA/OpenRA/wiki/Reverse-engineering
 >- more links to come (forum posts?)
 
-**How to create a map? (with current graphics) **
+**How to create a map? (with current graphics)**
 >Just launch "OpenRA.Editor.exe" that is located in your game installation folder and follow this tutorial: 
 >- https://github.com/OpenRA/OpenRA/wiki/Mapping
 
-**How to modify mods graphics (tiles)?**
->After installing Openra and the 3 official mods (cnc, ra, d2k) you will find .mix files in your "C:\Users\yourusername\Documents\OpenRA\Content\ra\" folder. It seems they are the files to modify to change game graphics.
+**How to modify current graphics (tiles)?**
+>After installing Openra and the 3 official mods (cnc, ra, d2k) you will find .mix files in your "C:\Users\yourusername\Documents\OpenRA\Content\ra\" folder. It seems they contain graphics of these mods. It might be interesting to extract these .mix files and check what they contain.
 >- https://github.com/OpenRA/OpenRA/wiki/Game%20Content
 
 **What do all these lines in the .yaml file mean?**
