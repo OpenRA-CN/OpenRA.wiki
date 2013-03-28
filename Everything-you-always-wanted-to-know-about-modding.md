@@ -42,6 +42,7 @@ Before starting to create your mod, there are file formats you should know:
 >- http://xhp.xwis.net/documents/cncmap1f.txt
 >- http://xhp.xwis.net/documents/ccfiles4.txt
 >- http://freecnc.org/dev/template-format/
+>- https://github.com/OpenRA/OpenRA/wiki/Game%20Content
 
 **ORAMAP**
 > Maps are created in a .oramap extension, these files basically work as a .zip archive. Each map contains map.yaml, map.bin and several .shp files. The map.yaml which contains basic information about the map.
