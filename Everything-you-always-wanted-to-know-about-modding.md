@@ -70,7 +70,7 @@ Before starting to create your mod, there are file formats you should know:
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=15123 (SHP tools)
 
 **TEM**
-> Description goes here
+> It seems to be a file format that stores units, vehicles (not sure)...
 >- link
 
 **VXL**
@@ -144,7 +144,7 @@ Before starting to create your mod, there are file formats you should know:
 
 **How to create a new tileset?**
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
->- more links to come
+>- http://content.open-ra.org/?p=detail&table=guides&id=407
 
 **How can I add a new vehicle ingame?**
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=278149#278149
