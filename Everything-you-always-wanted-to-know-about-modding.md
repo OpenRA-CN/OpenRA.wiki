@@ -70,7 +70,11 @@ Before starting to create your mod, there are file formats you should know:
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=15123 (SHP tools)
 
 **TEM**
-> It seems to be a file format that stores terrain tiles (not sure)...
+>It seems to be a file format that stores units/vehicles images (not sure) 
+>- link
+
+**TMP**
+>Seems to store terrain tiles (not sure)
 >- link
 
 **VXL**
