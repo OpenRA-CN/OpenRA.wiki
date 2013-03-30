@@ -6,7 +6,7 @@ Our website http://www.open-ra.org might be down. Check the [http://www.open-ra.
 # My game just crashed!
 We're sorry to hear that. Please follow the steps below to collect the basic information we need to help you.
 
-1. Game Version: You can see this in the mod selection.
+1. Game Version: You can see this in the mod selection and on the package you just downloaded.
 1. Crash Log: Depending on your operating system, this will be in a different location:
 
 * Windows: `My Documents\OpenRA\Logs\exception.log`
