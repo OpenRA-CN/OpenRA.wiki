@@ -128,6 +128,7 @@ Before starting to create your mod, there are file formats you should know:
 **Where to start? I am lost!**
 >First of all, you can have a look at these pages:
 >- https://github.com/OpenRA/OpenRA/wiki/Reverse-engineering
+>- https://github.com/OpenRA/OpenRA/wiki/Modding%20Guide
 >- more links to come (forum posts?)
 
 **How to create a map? (with current graphics)**
