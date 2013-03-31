@@ -181,6 +181,7 @@ Before starting to create your mod, there are file formats you should know:
 **How to set up the camera angle view correctly in 3DS MAX?**
 >You can use this maxscript file:
 >- http://www.2shared.com/file/NwbTyGSf/TDRA_SHP_TOOLS_0042ms.html
+
 >Or this default .MAX scene:
 >- http://www.4shared.com/file/XIwj98JB/default_scene_with_16_cameras.html
 
