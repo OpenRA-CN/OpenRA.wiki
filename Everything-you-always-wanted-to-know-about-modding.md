@@ -192,7 +192,7 @@ Before starting to create your mod, there are file formats you should know:
 **How to load a .PAL file in Photoshop?**
 >Old Westwood games used different palette files (.PAL) than those used by Microsoft (the file type is the same but not compatible). That's why you get errors like "Could not load the color table because it is not a valid Microsoft palette file" when you try to use the .PAL palette file in Photoshop.
 
->So, I have tried several tools (converters) and it seems that the only one that supports Westwood palettes is ACT2PAL/PAL2ACT: http://randomselect.piiym.net
+>So, I have tried several tools (converters) and it seems that the only one that supports Westwood palettes is ACT2PAL/PAL2ACT: http://randomselect.piiym.net/tools/
 
 >You can test these .ACT files in your Photo Editing Software:
 >- http://www.4shared.com/zip/42F3dCpn/RA_palette_files.html
