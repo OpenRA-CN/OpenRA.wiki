@@ -169,6 +169,10 @@ openra.utility --extract ra temperat.pal && openra.utility --extract ra mig.shp 
 **How can I add a new vehicle ingame?**
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=278149#278149
 
+**How to import RA2 units (Voxel) to openra?**
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&p=281901#281901
+>- http://openra-modding.tumblr.com/
+
 **How to create a unit with 3DS MAX and export it to OpenRA?**
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart
 
