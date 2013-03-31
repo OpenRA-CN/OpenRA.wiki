@@ -180,6 +180,10 @@ openra.utility --extract ra temperat.pal && openra.utility --extract ra mig.shp 
 >You can use this maxscript file:
 >- http://www.2shared.com/file/NwbTyGSf/TDRA_SHP_TOOLS_0042ms.html
 
+**How to correctly export frames of a unit created with 3DSMAX?**
+>Use this script:
+>- http://www.scriptspot.com/3ds-max/scripts/sprite-render-script
+
 **How can I change sound effects?**
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16196
 
