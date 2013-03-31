@@ -137,7 +137,7 @@ Before starting to create your mod, there are file formats you should know:
 >Just launch "OpenRA.Editor.exe" that is located in your game installation folder and follow this tutorial: 
 >- https://github.com/OpenRA/OpenRA/wiki/Mapping
 
-**How to modify current graphics (tiles)?**
+**How to modify current graphics (terrain tiles)?**
 >After installing Openra and the 3 official mods (cnc, ra, d2k) you will find .mix files in your "C:\Users\yourusername\Documents\OpenRA\Content\ra\" folder. It seems they contain graphics of these mods. It might be interesting to extract these .mix files and check what they contain.
 >- https://github.com/OpenRA/OpenRA/wiki/Game%20Content
 
@@ -182,21 +182,22 @@ Before starting to create your mod, there are file formats you should know:
 >You can use this maxscript file:
 >- http://www.2shared.com/file/NwbTyGSf/TDRA_SHP_TOOLS_0042ms.html
 >Or this default .MAX scene:
->- link
+>- http://www.4shared.com/file/XIwj98JB/default_scene_with_16_cameras.html
 
 **How to correctly export frames of a unit created with 3DSMAX?**
 >Use this script:
 >- http://www.scriptspot.com/3ds-max/scripts/sprite-render-script
 
 **How to load a .PAL file in Photoshop?**
->Old Westwood games used different palette files (.PAL) than those used by Microsoft. That's why you get errors like "Could not load the color table because it is not a valid Microsoft palette file" when you try to use the .PAL palette file in Photoshop.
+>Old Westwood games used different palette files (.PAL) than those used by Microsoft (the file type is the same but not compatible). That's why you get errors like "Could not load the color table because it is not a valid Microsoft palette file" when you try to use the .PAL palette file in Photoshop.
 
->I have tried some tools (converters):
+>So, I have tried some tools (converters):
 >- Mdmre's Palette Master: http://cownap.com/~mtmg/trucks/palette.html
->- ACT2PAL/PAL2ACT: http://mtm2.com/~trackville/cockpit/software.htm
+>- Para Palette Converter: http://mtm2.com/~trackville/cockpit/software.htm
+>- ACT2PAL/PAL2ACT: http://randomselect.piiym.net/
 
 >...but they are 16 bits softwares and can't be ran under our newer OSs. So, I ran them in a Virtual Machine (you can also try with VirtualBox or VmWare) and exported the RA palette files to .ACT files. Here they are:
->- link
+>- http://www.4shared.com/zip/42F3dCpn/RA_palette_files.html
 
 **How can I change sound effects?**
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16196
