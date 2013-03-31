@@ -145,15 +145,15 @@ Before starting to create your mod, there are file formats you should know:
 >To do this, you need OpenRA.Utility (command line only).
 >Go to Start menu, and search for "cmd.exe". Run it. You'll notice a black terminal, it's an emulation of MS-DOS. There is no graphical interface yet. But don't worry, here is an example:
 >Go to your OpenRA installation folder with:
-
-`
-cd c:\program files\openra
-`
-
-`
-openra.utility --extract ra temperat.pal && openra.utility --extract ra mig.shp && openra.utility --png mig.shp temperat.pal
-` 
-
+> 
+> `
+> cd c:\program files\openra
+> `
+> 
+> `
+> openra.utility --extract ra temperat.pal && openra.utility --extract ra mig.shp && openra.utility --png mig.shp temperat.pal
+> ` 
+>
 > This command will convert the MIG aircraft to the following files: mig.shp, mig.png and the temperat.pal (palette) file.
 > That's all.
 
