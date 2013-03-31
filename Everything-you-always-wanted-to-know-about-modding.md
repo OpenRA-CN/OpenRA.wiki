@@ -192,12 +192,9 @@ Before starting to create your mod, there are file formats you should know:
 **How to load a .PAL file in Photoshop?**
 >Old Westwood games used different palette files (.PAL) than those used by Microsoft (the file type is the same but not compatible). That's why you get errors like "Could not load the color table because it is not a valid Microsoft palette file" when you try to use the .PAL palette file in Photoshop.
 
->So, I have tried some tools (converters):
->- Mdmre's Palette Master: http://cownap.com/~mtmg/trucks/palette.html
->- Para Palette Converter: http://mtm2.com/~trackville/cockpit/software.htm
->- ACT2PAL/PAL2ACT: http://randomselect.piiym.net/
+>So, I have tried several tools (converters) and it seems that the only one that supports Westwood palettes is ACT2PAL/PAL2ACT: http://randomselect.piiym.net
 
->...but they are 16 bits softwares and can't be ran under our newer OSs. So, I ran them in a Virtual Machine (you can also try with VirtualBox or VmWare) and exported the RA palette files to .ACT files. Here they are:
+>You can test these .ACT files in your Photo Editing Software:
 >- http://www.4shared.com/zip/42F3dCpn/RA_palette_files.html
 
 **How can I change sound effects?**
