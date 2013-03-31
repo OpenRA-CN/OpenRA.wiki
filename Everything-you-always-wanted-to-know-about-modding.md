@@ -138,17 +138,17 @@ Before starting to create your mod, there are file formats you should know:
 >- https://github.com/OpenRA/OpenRA/wiki/Mapping
 
 **How to modify current graphics (terrain tiles)?**
-> 1) Make sure you have downloaded game contents (for ra, cnc, d2k).
+> **1. Make sure you have downloaded game contents (for ra, cnc, d2k).**
 
 >After installing Openra and the 3 official mods (cnc, ra, d2k) you will find .mix files in your "C:\Users\yourusername\Documents\OpenRA\Content\ra\" folder. It seems they contain graphics of these mods. It might be interesting to extract these .mix files and check what they contain.
 >- https://github.com/OpenRA/OpenRA/wiki/Game%20Content
 
-> 2) If you want to extract terrain tiles from the game, use OpenRA.Utility (the following command is an example):
+> **2. If you want to extract terrain tiles from the game, use OpenRA.Utility (the following command is an example):**
 > `
 > OpenRA.Utility.exe --tmp-png ra cliff01
 > `
 
-> 3) Once this done, you might want to know how to create a new tileset?
+> **3. Once this done, you might want to know how to create a new tileset:**
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
 >- http://content.open-ra.org/?p=detail&table=guides&id=407
 
