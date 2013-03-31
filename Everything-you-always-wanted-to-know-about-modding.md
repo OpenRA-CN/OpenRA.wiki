@@ -163,6 +163,9 @@ openra.utility --extract ra temperat.pal && openra.utility --extract ra mig.shp 
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
 >- http://content.open-ra.org/?p=detail&table=guides&id=407
 
+**How can I add a new infantry unit ingame?**
+>- https://github.com/OpenRA/OpenRA/wiki/Pixelart
+
 **How can I add a new vehicle ingame?**
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=278149#278149
 
