@@ -141,6 +141,10 @@ Before starting to create your mod, there are file formats you should know:
 >After installing Openra and the 3 official mods (cnc, ra, d2k) you will find .mix files in your "C:\Users\yourusername\Documents\OpenRA\Content\ra\" folder. It seems they contain graphics of these mods. It might be interesting to extract these .mix files and check what they contain.
 >- https://github.com/OpenRA/OpenRA/wiki/Game%20Content
 
+**Once this done, you might want to know how to create a new tileset?**
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
+>- http://content.open-ra.org/?p=detail&table=guides&id=407
+
 **How to convert SHP to PNG files?**
 >To do this, you need OpenRA.Utility (command line only).
 >Go to Start menu, and search for "cmd.exe". Run it. You'll notice a black terminal, it's an emulation of MS-DOS. There is no graphical interface yet. But don't worry, here is an example:
@@ -160,10 +164,6 @@ Before starting to create your mod, there are file formats you should know:
 **What do all these lines in the .yaml file mean?**
 >- https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation
 >- https://github.com/OpenRA/OpenRA/wiki/Traits
-
-**How to create a new tileset?**
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
->- http://content.open-ra.org/?p=detail&table=guides&id=407
 
 **How can I add a new infantry unit ingame?**
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart
