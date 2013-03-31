@@ -53,6 +53,7 @@ Before starting to create your mod, there are file formats you should know:
 >- https://github.com/OpenRA/OpenRA/wiki/Palettes-and-Remaps
 >- http://freecnc.org/dev/pal-format/
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16176 (Tiberian Dawn and Red Alert Palette Files)
+>- http://cnc-comm.com/community/index.php?action=downloads;sa=view;down=27 (useful palette files)
 
 **R8, R16**
 > File format used to store Dune2000 tilesets.
