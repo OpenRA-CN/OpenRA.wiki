@@ -181,20 +181,22 @@ Before starting to create your mod, there are file formats you should know:
 **How to set up the camera angle view correctly in 3DS MAX?**
 >You can use this maxscript file:
 >- http://www.2shared.com/file/NwbTyGSf/TDRA_SHP_TOOLS_0042ms.html
+>Or this default .MAX scene:
+>- link
 
 **How to correctly export frames of a unit created with 3DSMAX?**
 >Use this script:
 >- http://www.scriptspot.com/3ds-max/scripts/sprite-render-script
 
 **How to load a .PAL file in Photoshop?**
->Ok, you used OpenRA.Utility to convert your SHP files to PNG (and also the RA palette) but you had an error "Could not load the color table because it is not a valid Microsoft palette file"... Old Westwood games used different palette files (.PAL) than those used by Microsoft. 
->Maybe you've tried these tools:
+>Old Westwood games used different palette files (.PAL) than those used by Microsoft. That's why you get errors like "Could not load the color table because it is not a valid Microsoft palette file" when you try to use the .PAL palette file in Photoshop.
+
+>I have tried some tools (converters):
 >- Mdmre's Palette Master: http://cownap.com/~mtmg/trucks/palette.html
->- Para Palette Converter: http://mtm2.com/~trackville/cockpit/software.htm
 >- ACT2PAL/PAL2ACT: http://mtm2.com/~trackville/cockpit/software.htm
 
->...but they are (for many of them) 16 bits softwares and can't be ran under our newer OSs. Maybe you can try them in a Virtual Machine (VirtualBox or VmWare) or you can still try this workaround:
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=279185
+>...but they are 16 bits softwares and can't be ran under our newer OSs. So, I ran them in a Virtual Machine (you can also try with VirtualBox or VmWare) and exported the RA palette files to .ACT files. Here they are:
+>- link
 
 **How can I change sound effects?**
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16196
