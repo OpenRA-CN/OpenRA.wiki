@@ -52,6 +52,7 @@ Before starting to create your mod, there are file formats you should know:
 > OpenRA loads native RA/CnC palettes (.pal files) which are a list of 256 colors in the Westwood PAL format.
 >- https://github.com/OpenRA/OpenRA/wiki/Palettes-and-Remaps
 >- http://freecnc.org/dev/pal-format/
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=279185 (palettes and Photoshop)
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16176 (Tiberian Dawn and Red Alert Palette Files)
 >- http://cnc-comm.com/community/index.php?action=downloads;sa=view;down=27 (useful palette files)
 
@@ -184,6 +185,16 @@ openra.utility --extract ra temperat.pal && openra.utility --extract ra mig.shp 
 **How to correctly export frames of a unit created with 3DSMAX?**
 >Use this script:
 >- http://www.scriptspot.com/3ds-max/scripts/sprite-render-script
+
+**How to load a .PAL file in Photoshop?**
+>Ok, you used OpenRA.Utility to convert your SHP files to PNG (and also the RA palette) but you had an error "Could not load the color table because it is not a valid Microsoft palette file"...
+Yes, old westwood games used different palette files (.PAL) than those used by Microsoft.
+Maybe you've tried these tools:
+>- Mdmre's Palette Master: http://cownap.com/~mtmg/trucks/palette.html
+>- Para Palette Converter: http://mtm2.com/~trackville/cockpit/software.htm
+>- ACT2PAL/PAL2ACT: http://mtm2.com/~trackville/cockpit/software.htm
+> ... but they are (for many of them) 16 bits softwares and can't be ran under our new OSs. Maybe you can try them in a Virtual Machine  (VirtualBox or VmWare) or you can still try this workaround:
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=279185
 
 **How can I change sound effects?**
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16196
