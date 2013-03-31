@@ -49,7 +49,7 @@ Before starting to create your mod, there are file formats you should know:
 >- https://github.com/OpenRA/OpenRA/wiki/Mapping
 
 **PAL**
-> OpenRA loads native RA/CnC palettes (.pal files) which are a list of 256 colors in the Westwood PAL format.
+> OpenRA loads native RA/CnC palettes (.pal files) which are a list of 256 colors in the Westwood PAL format. If you plan to create new units, you will have to use the RA color palette in your Photo/Drawing Editing software.
 >- https://github.com/OpenRA/OpenRA/wiki/Palettes-and-Remaps
 >- http://freecnc.org/dev/pal-format/
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=279185 (palettes and Photoshop)
