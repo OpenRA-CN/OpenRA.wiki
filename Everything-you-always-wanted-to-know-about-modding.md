@@ -187,13 +187,13 @@ Before starting to create your mod, there are file formats you should know:
 >- http://www.scriptspot.com/3ds-max/scripts/sprite-render-script
 
 **How to load a .PAL file in Photoshop?**
->Ok, you used OpenRA.Utility to convert your SHP files to PNG (and also the RA palette) but you had an error "Could not load the color table because it is not a valid Microsoft palette file"...
-Yes, old westwood games used different palette files (.PAL) than those used by Microsoft.
-Maybe you've tried these tools:
+>Ok, you used OpenRA.Utility to convert your SHP files to PNG (and also the RA palette) but you had an error "Could not load the color table because it is not a valid Microsoft palette file"... Old Westwood games used different palette files (.PAL) than those used by Microsoft. 
+>Maybe you've tried these tools:
 >- Mdmre's Palette Master: http://cownap.com/~mtmg/trucks/palette.html
 >- Para Palette Converter: http://mtm2.com/~trackville/cockpit/software.htm
 >- ACT2PAL/PAL2ACT: http://mtm2.com/~trackville/cockpit/software.htm
-> ... but they are (for many of them) 16 bits softwares and can't be ran under our new OSs. Maybe you can try them in a Virtual Machine  (VirtualBox or VmWare) or you can still try this workaround:
+
+>...but they are (for many of them) 16 bits softwares and can't be ran under our newer OSs. Maybe you can try them in a Virtual Machine (VirtualBox or VmWare) or you can still try this workaround:
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=279185
 
 **How can I change sound effects?**
