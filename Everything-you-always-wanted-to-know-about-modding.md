@@ -16,6 +16,128 @@ If you are a developer, you might also be interested in browsing these pages:
 IMPORTANT: Once you have installed OpenRA, make sure to install games contents too: [more information](https://github.com/OpenRA/OpenRA/wiki/Game-Content).
 
 
+
+***
+# Which tools (softwares) are needed to create a mod ?
+
+**OpenRA.Editor** 
+>OpenRA comes with a easy understandable map editor. With this tool you can create or edit maps that already exist. 
+>- https://github.com/OpenRA/OpenRA/wiki/Mapping
+
+**OpenRA Utility**
+>  A command line tool that allows you to convert 8-bit PNGs with an indexed palette to SHP files.
+>- https://github.com/OpenRA/OpenRA/wiki/Pixelart#how-to-use-openra-utility
+
+**OpenRA TileSet Builder**
+> This tool allows you to edit/create Tilesets.
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
+>- https://github.com/OpenRA/OpenRA/wiki/Pixelart#how-to-create-a-new-tileset-using-openra-tilesetbuilder
+
+**SHP Viewer**
+>This tool can preview your sprite in the way it will look in-game, with applying TS/RA2 shadows, turrets with offsets and custom color remaps. 
+>- http://www.ppmsite.com/forum/viewtopic.php?t=28686 (download page)
+>- https://github.com/katzsmile/OpenRA/tree/master/SHPViewer (source code)
+>- https://github.com/OpenRA/OpenRA/issues/2532 (alternatives ?)
+
+**OS SHP Builder**
+> Description goes here
+>- http://www.ppmsite.com/?go=shpbuilderinfo (download page)
+>- http://www.ppmsite.com/forum/index.php?f=121 (support forum)
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?t=15980&highlight=shp (not compatible with RA1/TD)
+
+**XCC Mixer**
+> Many tools used to view/edit/convert game files.
+>- http://xhp.xwis.net/ (Home page)
+>- http://xhp.xwis.net/documents/guide_XCC_Mixer.html (Tutorial - how to use it)
+
+
+***
+# Tutorials
+
+**Where to start? I am lost!**
+>First of all, you can have a look at these pages:
+>- https://github.com/OpenRA/OpenRA/wiki/Reverse-engineering
+>- https://github.com/OpenRA/OpenRA/wiki/Modding%20Guide
+
+**How to create a map? (with current graphics)**
+>Just launch "OpenRA.Editor.exe" that is located in your game installation folder and follow this tutorial: 
+>- https://github.com/OpenRA/OpenRA/wiki/Mapping
+
+**How to modify current graphics (terrain tiles)?**
+> **1. Make sure you have downloaded game contents (for ra, cnc, d2k).**
+
+>After installing Openra and the 3 official mods (cnc, ra, d2k) you will find .mix files in your "C:\Users\yourusername\Documents\OpenRA\Content\ra\" folder. It seems they contain graphics of these mods. It might be interesting to extract these .mix files and check what they contain.
+>- https://github.com/OpenRA/OpenRA/wiki/Game%20Content
+
+> **2. If you want to extract terrain tiles from the game, use OpenRA.Utility (the following command is an example):**
+> `
+> OpenRA.Utility.exe --tmp-png ra cliff01
+> `
+
+> **3. Once this done, you might want to know how to create a new tileset:**
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
+>- http://content.open-ra.org/?p=detail&table=guides&id=407
+
+**How to convert SHP to PNG files (for example, to edit units)?**
+>To do this, you need OpenRA.Utility (command line only).
+>- https://github.com/OpenRA/OpenRA/wiki/Pixelart#how-to-use-openra-utility
+>
+>Go to Start menu, and search for "cmd.exe". Run it. You'll notice a black terminal, it's an emulation of MS-DOS. There is no graphical interface yet. But don't worry, here is an example:
+>Go to your OpenRA installation folder with:
+> 
+> `
+> cd c:\program files\openra
+> `
+> 
+> `
+> openra.utility --extract ra temperat.pal && openra.utility --extract ra mig.shp && openra.utility --png mig.shp temperat.pal
+> ` 
+>
+> This command will convert the MIG aircraft to the following files: mig.shp, mig.png and the temperat.pal (palette) file.
+> That's all.
+
+**What do all these lines in the .yaml file mean?**
+>- https://github.com/OpenRA/OpenRA/wiki/Traits
+
+**Are there tutorials to help me create new units with 3DS MAX?**
+>- https://github.com/OpenRA/OpenRA/wiki/Pixelart#converting-a-3d-infantry-model-to-sprites (infantry)
+>- add here a tutorial for a vehicle for example
+
+**I need help editing the yaml file of my new vehicle**
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=278149#278149 (tank)
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16262 (aircraft carrier)
+
+**How to create a unit with 3DS MAX and export it to OpenRA?**
+>- https://github.com/OpenRA/OpenRA/wiki/Pixelart
+
+**How to set up the camera angle view correctly in 3DS MAX?**
+>You can use this maxscript file:
+>- http://www.2shared.com/file/NwbTyGSf/TDRA_SHP_TOOLS_0042ms.html
+
+>Or this default .MAX scene:
+>- http://www.4shared.com/file/XIwj98JB/default_scene_with_16_cameras.html
+
+**How to correctly export frames of a unit created with 3DSMAX?**
+>Use this script:
+>- http://www.scriptspot.com/3ds-max/scripts/sprite-render-script
+
+**How to load a .PAL file in Photoshop?**
+>Old Westwood games used different palette files (.PAL) than those used by Microsoft (the file type is the same but not compatible). That's why you get errors like "Could not load the color table because it is not a valid Microsoft palette file" when you try to use the .PAL palette file in Photoshop.
+
+>So, I have tried several tools (converters) and it seems that the only one that supports Westwood palettes is ACT2PAL/PAL2ACT: http://randomselect.piiym.net/tools/
+
+>You can test these .ACT files in your Photo Editing Software:
+>- http://www.4shared.com/zip/42F3dCpn/RA_palette_files.html
+
+**How to import RA2 units (Voxel) to openra?**
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&p=281901#281901
+>- http://openra-modding.tumblr.com/
+
+**How can I change sound effects?**
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16196
+
+
+
 ***
 # Lexical
 
@@ -88,126 +210,6 @@ Before starting to create your mod, there are file formats you should know:
 >- https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation
 >- https://github.com/OpenRA/OpenRA/wiki/Traits
 
-***
-# Which tools (softwares) are needed to create a mod ?
-
-**OpenRA.Editor:** 
->OpenRA comes with a easy understandable map editor. With this tool you can create or edit maps that already exist. 
->- https://github.com/OpenRA/OpenRA/wiki/Mapping
->- more links to come
->- more links to come
-
-**SHP Viewer**
->This tool can preview your sprite in the way it will look in-game, with applying TS/RA2 shadows, turrets with offsets and custom color remaps. 
->- http://www.ppmsite.com/forum/viewtopic.php?t=28686 (download page)
->- https://github.com/katzsmile/OpenRA/tree/master/SHPViewer (source code)
->- https://github.com/OpenRA/OpenRA/issues/2532 (alternatives ?)
-
-**OS SHP Builder**
-> Description goes here
->- http://www.ppmsite.com/?go=shpbuilderinfo (download page)
->- http://www.ppmsite.com/forum/index.php?f=121 (support forum)
->- http://www.sleipnirstuff.com/forum/viewtopic.php?t=15980&highlight=shp (not compatible with RA1/TD)
-
-**XCC Mixer**
-> Description goes here
->- http://xhp.xwis.net/ (Home page)
->- http://xhp.xwis.net/documents/guide_XCC_Mixer.html (Tutorial - how to use it)
-
-**OpenRA Utility**
->  A command line tool that allows you to convert 8-bit PNGs with an indexed palette to SHP files.
->- https://github.com/OpenRA/OpenRA/wiki/Pixelart
-
-**OpenRA TileSet Builder**
-> This tool allows you to edit/create Tilesets.
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
->- https://github.com/OpenRA/OpenRA/wiki/Pixelart
-
-
-***
-# Tutorials
-
-**Where to start? I am lost!**
->First of all, you can have a look at these pages:
->- https://github.com/OpenRA/OpenRA/wiki/Reverse-engineering
->- https://github.com/OpenRA/OpenRA/wiki/Modding%20Guide
->- more links to come (forum posts?)
-
-**How to create a map? (with current graphics)**
->Just launch "OpenRA.Editor.exe" that is located in your game installation folder and follow this tutorial: 
->- https://github.com/OpenRA/OpenRA/wiki/Mapping
-
-**How to modify current graphics (terrain tiles)?**
-> **1. Make sure you have downloaded game contents (for ra, cnc, d2k).**
-
->After installing Openra and the 3 official mods (cnc, ra, d2k) you will find .mix files in your "C:\Users\yourusername\Documents\OpenRA\Content\ra\" folder. It seems they contain graphics of these mods. It might be interesting to extract these .mix files and check what they contain.
->- https://github.com/OpenRA/OpenRA/wiki/Game%20Content
-
-> **2. If you want to extract terrain tiles from the game, use OpenRA.Utility (the following command is an example):**
-> `
-> OpenRA.Utility.exe --tmp-png ra cliff01
-> `
-
-> **3. Once this done, you might want to know how to create a new tileset:**
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
->- http://content.open-ra.org/?p=detail&table=guides&id=407
-
-**How to convert SHP to PNG files (for example, to edit units)?**
->To do this, you need OpenRA.Utility (command line only).
->- https://github.com/OpenRA/OpenRA/wiki/Pixelart#how-to-use-openra-utility
->
->Go to Start menu, and search for "cmd.exe". Run it. You'll notice a black terminal, it's an emulation of MS-DOS. There is no graphical interface yet. But don't worry, here is an example:
->Go to your OpenRA installation folder with:
-> 
-> `
-> cd c:\program files\openra
-> `
-> 
-> `
-> openra.utility --extract ra temperat.pal && openra.utility --extract ra mig.shp && openra.utility --png mig.shp temperat.pal
-> ` 
->
-> This command will convert the MIG aircraft to the following files: mig.shp, mig.png and the temperat.pal (palette) file.
-> That's all.
-
-**What do all these lines in the .yaml file mean?**
->- https://github.com/OpenRA/OpenRA/wiki/Trait-Documentation
->- https://github.com/OpenRA/OpenRA/wiki/Traits
-
-**How can I add a new infantry unit ingame?**
->- https://github.com/OpenRA/OpenRA/wiki/Pixelart
-
-**How can I add a new vehicle ingame?**
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=278149#278149
-
-**How to import RA2 units (Voxel) to openra?**
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&p=281901#281901
->- http://openra-modding.tumblr.com/
-
-**How to create a unit with 3DS MAX and export it to OpenRA?**
->- https://github.com/OpenRA/OpenRA/wiki/Pixelart
-
-**How to set up the camera angle view correctly in 3DS MAX?**
->You can use this maxscript file:
->- http://www.2shared.com/file/NwbTyGSf/TDRA_SHP_TOOLS_0042ms.html
-
->Or this default .MAX scene:
->- http://www.4shared.com/file/XIwj98JB/default_scene_with_16_cameras.html
-
-**How to correctly export frames of a unit created with 3DSMAX?**
->Use this script:
->- http://www.scriptspot.com/3ds-max/scripts/sprite-render-script
-
-**How to load a .PAL file in Photoshop?**
->Old Westwood games used different palette files (.PAL) than those used by Microsoft (the file type is the same but not compatible). That's why you get errors like "Could not load the color table because it is not a valid Microsoft palette file" when you try to use the .PAL palette file in Photoshop.
-
->So, I have tried several tools (converters) and it seems that the only one that supports Westwood palettes is ACT2PAL/PAL2ACT: http://randomselect.piiym.net/tools/
-
->You can test these .ACT files in your Photo Editing Software:
->- http://www.4shared.com/zip/42F3dCpn/RA_palette_files.html
-
-**How can I change sound effects?**
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16196
 
 
 ***
