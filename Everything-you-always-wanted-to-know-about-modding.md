@@ -4,7 +4,7 @@ Here are some informations, links, tutorials that you might need to know before 
 First of all, you must have installed OpenRA.
 There are three kind of versions you might be interested in:
 - the official release, always available from here: http://openra.res0l.net.
-- the playtest (a pre-compiled development version): http://openra.res0l.net/download/ 
+- the playtest (recommanded), which is a pre-compiled development version: http://openra.res0l.net/download/ 
 
 More information about the installation can be found [here](https://github.com/OpenRA/OpenRA/wiki/Installation).
 
@@ -66,15 +66,16 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 **How to modify current graphics (terrain tiles)?**
 > **1. Make sure you have downloaded game contents (for ra, cnc, d2k).**
 
->After installing Openra and the 3 official mods (cnc, ra, d2k) you will find .mix files in your "C:\Users\yourusername\Documents\OpenRA\Content\ra\" folder. It seems they contain graphics of these mods. It might be interesting to extract these .mix files and check what they contain.
+>After installing Openra and the 3 official mods (cnc, ra, d2k) you will find .mix files in your "C:\Users\yourusername\Documents\OpenRA\Content\ra\" folder. It seems they contain graphics of these mods. Note that you can't directly edit them, you have to extract/convert them to PNG files first.
 >- https://github.com/OpenRA/OpenRA/wiki/Game%20Content
 
 > **2. If you want to extract terrain tiles from the game, use OpenRA.Utility (the following command is an example):**
+>
 > `
 > OpenRA.Utility.exe --tmp-png ra cliff01
 > `
 
-> **3. Once this done, you might want to know how to create a new tileset:**
+> **3. If you want to create a new tileset, check these pages:**
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
 >- http://content.open-ra.org/?p=detail&table=guides&id=407
 
@@ -94,10 +95,6 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 > ` 
 >
 > This command will convert the MIG aircraft to the following files: mig.shp, mig.png and the temperat.pal (palette) file.
-> That's all.
-
-**What do all these lines in the .yaml file mean?**
->- https://github.com/OpenRA/OpenRA/wiki/Traits
 
 **Are there tutorials to help me create new units with 3DS MAX?**
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart#converting-a-3d-infantry-model-to-sprites (infantry)
@@ -106,6 +103,9 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 **I need help editing the yaml file of my new vehicle**
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=278149#278149 (tank)
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16262 (aircraft carrier)
+
+**I need more information about this .yaml file**
+>- https://github.com/OpenRA/OpenRA/wiki/Traits
 
 **How to create a unit with 3DS MAX and export it to OpenRA?**
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart
