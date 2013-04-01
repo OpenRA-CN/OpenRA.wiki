@@ -100,13 +100,6 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart#converting-a-3d-infantry-model-to-sprites (infantry)
 >- add here a tutorial for a vehicle for example
 
-**I need help editing the yaml file of my new vehicle**
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=278149#278149 (tank)
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16262 (aircraft carrier)
-
-**I need more information about this .yaml file**
->- https://github.com/OpenRA/OpenRA/wiki/Traits
-
 **How to create a unit with 3DS MAX and export it to OpenRA?**
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart
 
@@ -128,6 +121,11 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 
 >You can test these .ACT files in your Photo Editing Software:
 >- http://www.4shared.com/zip/42F3dCpn/RA_palette_files.html
+
+**I need help editing the yaml file of my new vehicle**
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=278149#278149 (tank)
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16262 (aircraft carrier)
+>- https://github.com/OpenRA/OpenRA/wiki/Traits (complete documentation about Traits)
 
 **How to import RA2 units (Voxel) to openra?**
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&p=281901#281901
