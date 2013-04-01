@@ -46,9 +46,17 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?t=15980&highlight=shp (not compatible with RA1/TD)
 
 **XCC Mixer**
-> Many tools used to view/edit/convert game files.
+>Many tools used to view/edit/convert game files.
 >- http://xhp.xwis.net/ (Home page)
 >- http://xhp.xwis.net/documents/guide_XCC_Mixer.html (Tutorial - how to use it)
+
+**Palette tools**
+>- http://randomselect.piiym.net/tools/ (ACT2PAL/PAL2ACT converters)
+>- http://ra2.gamebanana.com/tools/3696 (OS Palette Editor)
+
+**Voxel Section Editor III**
+>Voxel Section Editor III (also known as VXLSE III) is an open source voxel creation and editing tool for Command & Conquer Tiberian Sun and Command & Conquer Red Alert 2 voxel files. 
+>- http://www.ppmsite.com/?go=vxlseinfo 
 
 
 ***
