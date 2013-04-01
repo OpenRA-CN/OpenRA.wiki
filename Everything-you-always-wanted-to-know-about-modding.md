@@ -100,14 +100,11 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart#converting-a-3d-infantry-model-to-sprites (infantry)
 >- add here a tutorial for a vehicle for example
 
-**How to create a unit with 3DS MAX and export it to OpenRA?**
->- https://github.com/OpenRA/OpenRA/wiki/Pixelart
-
 **How to set up the camera angle view correctly in 3DS MAX?**
 >You can use this maxscript file:
 >- http://www.2shared.com/file/NwbTyGSf/TDRA_SHP_TOOLS_0042ms.html
 
->Or this default .MAX scene:
+>Or you can simply use this default .MAX scene:
 >- http://www.4shared.com/file/XIwj98JB/default_scene_with_16_cameras.html
 
 **How to correctly export frames of a unit created with 3DSMAX?**
