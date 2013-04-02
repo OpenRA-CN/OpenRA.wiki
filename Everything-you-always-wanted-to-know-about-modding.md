@@ -53,6 +53,7 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 **Palette tools**
 >- http://randomselect.piiym.net/tools/ (ACT2PAL/PAL2ACT converters)
 >- http://ra2.gamebanana.com/tools/3696 (OS Palette Editor)
+>- http://www.selapa.net/swatchbooker/ (Swatch Booker)
 
 **Voxel Section Editor III**
 >Voxel Section Editor III (also known as VXLSE III) is an open source voxel creation and editing tool for Command & Conquer Tiberian Sun and Command & Conquer Red Alert 2 voxel files. 
