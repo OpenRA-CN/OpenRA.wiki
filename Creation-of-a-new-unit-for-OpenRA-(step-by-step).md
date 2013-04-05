@@ -1,6 +1,7 @@
 This step-by-step tutorial explains the creation of a new unit for OpenRA.
 It assumes that you have 3DSMAX and Photoshop (but the steps can be done with Blender and Gimp). 3DSMAX is available in a student version and Photoshop with an evaluation version during 30 days. 
 
+In this tutorial, I will show you what I did to create the SHP file of my Aircraft Carrier: http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16262
 
 ***
 
@@ -67,6 +68,7 @@ Now you know the optimal dimensions for each frame of your future SHP file. In m
 
 <a href="http://www.hostingpics.net/viewer.php?id=915282ScreenShot002x.png"><img src="http://img15.hostingpics.net/thumbs/mini_915282ScreenShot002x.png" alt="Heberger image" /></a>
     
+
 **How to create a large image that contains all these frames ?** 
 
 ...Because it's how SHP files work, all positions of your unit must look like this: <a href="http://www.hostingpics.net/viewer.php?id=516167aircraftcarrier.png"><img src="http://img15.hostingpics.net/thumbs/mini_516167aircraftcarrier.png" alt="Heberger image" /></a>
@@ -98,7 +100,29 @@ You can't keep these 16 images with their current big dimensions (800x600), you 
 
 9) Do the same for the other layers (as many times as required)
 
-After doing this several times, you'll end up with 16 frames, displayed next to each other on a large image
+After doing this several times, you'll end up with 16 frames, displayed next to each other on a large image:
 
 <a href="http://www.hostingpics.net/viewer.php?id=791496ScreenShot009.png"><img src="http://img15.hostingpics.net/thumbs/mini_791496ScreenShot009.png" alt="Heberger image" /></a>    
     
+
+**How to use the correct color palette ?** 
+
+The large image that you just created (with all positions of your unit) is not ready yet to be converted to SHP. You have to change its color palette and use the one OpenRA supports.
+
+1) Open this image in your Image Editor, you'll notice that the colors are indexed.
+
+<a href="http://www.hostingpics.net/viewer.php?id=882756ca000150.png"><img src="http://img15.hostingpics.net/thumbs/mini_882756ca000150.png" alt="Heberger image" /></a>
+
+2) Expand the canvas size of your image to match your other large image (with all positions of your unit)
+So set the new size to 3440x185 (with Image menu > Canvas size...)
+
+<a href="http://www.hostingpics.net/viewer.php?id=334542ScreenShot010.png"><img src="http://img15.hostingpics.net/thumbs/mini_334542ScreenShot010.png" alt="Heberger image" /></a>
+
+3) Select the empty area with you Magic Wand Tool and fill it with pure black
+
+4. Copy and Paste your other large image over this one (it won't add a layer because it's not a RGB file, but it will replace the current image).
+
+<a href="http://www.hostingpics.net/viewer.php?id=777093ScreenShot011.png"><img src="http://img15.hostingpics.net/thumbs/mini_777093ScreenShot011.png" alt="Heberger image" /></a>
+
+
+
