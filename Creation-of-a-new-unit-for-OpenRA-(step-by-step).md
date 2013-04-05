@@ -50,7 +50,7 @@ There are two problems: their dimensions are too big and the color palette is no
 
 <a href="http://www.hostingpics.net/viewer.php?id=653836ScreenShot003.png"><img src="http://img15.hostingpics.net/thumbs/mini_653836ScreenShot003.png" alt="Heberger image" /></a>
 
-6) Choose the Magic Wand Tool and click on an empty area of your layer (not on the unit !)
+6) Choose the Magic Wand Tool and click on an empty area of your layer (not on units !)
 
 7) Invert Select
 
@@ -90,7 +90,7 @@ You can't keep these 16 images with their current big dimensions (800x600), you 
 
 <a href="http://www.hostingpics.net/viewer.php?id=507464ScreenShot007.png"><img src="http://img15.hostingpics.net/thumbs/mini_507464ScreenShot007.png" alt="Heberger image" /></a>
 
-6) Move your layer by the exact width of your frame 
+6) Move your layer by the exact width of your frame (for me it's 215 pixels)
 
 <a href="http://www.hostingpics.net/viewer.php?id=307128ScreenShot008.png"><img src="http://img15.hostingpics.net/thumbs/mini_307128ScreenShot008.png" alt="Heberger image" /></a>
 
@@ -98,7 +98,7 @@ You can't keep these 16 images with their current big dimensions (800x600), you 
 
 8) Select your 3rd layer and Play your previously recorded action
 
-9) Do the same for the other layers (as many times as required)
+9) Do the same for all other layers (as many times as required)
 
 After doing this several times, you'll end up with 16 frames, displayed next to each other on a large image:
 
@@ -109,7 +109,7 @@ After doing this several times, you'll end up with 16 frames, displayed next to 
 
 The large image that you just created (with all positions of your unit) is not ready yet to be converted to SHP. You have to change its color palette and use the one OpenRA supports.
 
-1) Open this image in your Image Editor, you'll notice that the colors are indexed.
+1) Open the following image in your Image Editor, you'll notice that the colors are indexed.
 
 <a href="http://www.hostingpics.net/viewer.php?id=882756ca000150.png"><img src="http://img15.hostingpics.net/thumbs/mini_882756ca000150.png" alt="Heberger image" /></a>
 
@@ -120,9 +120,18 @@ So set the new size to 3440x185 (with Image menu > Canvas size...)
 
 3) Select the empty area with you Magic Wand Tool and fill it with pure black
 
-4. Copy and Paste your other large image over this one (it won't add a layer because it's not a RGB file, but it will replace the current image).
+4) Copy and Paste the other large image over this one (it won't add a layer because it's an indexed file, it will replace the current image).
 
 <a href="http://www.hostingpics.net/viewer.php?id=777093ScreenShot011.png"><img src="http://img15.hostingpics.net/thumbs/mini_777093ScreenShot011.png" alt="Heberger image" /></a>
 
 
+**How to convert this PNG file to SHP ?** 
 
+1) Launch "cmd.exe" to be able to run command lines 
+2) Go to your openra folder 
+3) Type this command: 
+>`
+OpenRA.Utility.exe --shp aircraftcarrier.png 215
+>`
+
+This will convert the PNG file to SHP.
