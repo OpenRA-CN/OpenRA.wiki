@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 27.03.2013 09:46:03. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 30.03.2013 10:44:40. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 ```yaml
 
 EditorAppearance:
@@ -47,6 +47,8 @@ RenderSimple:
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 EditorTilesetFilter:
 	RequireTilesets:  # Type: String[]
 	ExcludeTilesets:  # Type: String[]
@@ -74,6 +76,7 @@ DeveloperMode:
 	PathDebug: False # Type: Boolean
 	UnlimitedPower: False # Type: Boolean
 	BuildAnywhere: False # Type: Boolean
+	ShowMuzzles: False # Type: Boolean
 ValidateOrder:
 CaptureNotification:
 	Race:  # Type: String
@@ -155,12 +158,12 @@ TakeCover:
 	ProneTime: 100 # Type: Int32
 	ProneDamage: 0.5 # Type: Single
 	ProneSpeed: 0,5 # Type: Decimal
-	ProneOffset: 0,-2,0,4 # Type: Int32[]
+	ProneOffset: 85,0,-171 # Type: WVec
 	Turret: primary # Type: String
 	ROT: 255 # Type: Int32. Rate of Turning
 	InitialFacing: 128 # Type: Int32
-	Offset: 0,0 # Type: Int32[]
 	AlignWhenIdle: False # Type: Boolean
+	Offset: 0,0,0 # Type: WVec. Muzzle position relative to turret or body. (forward, right, up) triples
 RenderInfantryProne:
 	MinIdleWaitTicks: 30 # Type: Int32
 	MaxIdleWaitTicks: 110 # Type: Int32
@@ -169,6 +172,8 @@ RenderInfantryProne:
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 ProvidesRadar:
 JamsRadar:
 	Range: 0 # Type: Int32
@@ -224,6 +229,8 @@ Allies04RenderHijacked:
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 Allies04TrivialBuilding:
 Allies04MaintainBuilding:
 	Player:  # Type: String
@@ -539,6 +546,8 @@ RenderBuildingSeparateTurret:
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 WithShadow:
 RenderUnitSpinner:
 	Offset: 0,0 # Type: Int32[]
@@ -546,16 +555,22 @@ RenderUnitSpinner:
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 RenderUnitReload:
 	Image:  # Type: String. Defaults to the actor name.
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 RenderUnitTurretedAim:
 	Image:  # Type: String. Defaults to the actor name.
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 RenderBuildingCharge:
 	ChargeAudio: tslachg2.aud # Type: String
 	HasMakeAnimation: True # Type: Boolean
@@ -564,6 +579,8 @@ RenderBuildingCharge:
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 RenderBuildingWarFactory:
 	HasMakeAnimation: True # Type: Boolean
 	Origin: (0,0) # Type: float2
@@ -571,11 +588,15 @@ RenderBuildingWarFactory:
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 RenderUnit:
 	Image:  # Type: String. Defaults to the actor name.
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 RenderBuildingSilo:
 	FillSteps: 49 # Type: Int32
 	HasMakeAnimation: True # Type: Boolean
@@ -584,11 +605,15 @@ RenderBuildingSilo:
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 RenderUnitTurreted:
 	Image:  # Type: String. Defaults to the actor name.
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 RenderBuildingWall:
 	HasMakeAnimation: True # Type: Boolean
 	Origin: (0,0) # Type: float2
@@ -596,6 +621,8 @@ RenderBuildingWall:
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 RenderInfantryPanic:
 	MinIdleWaitTicks: 30 # Type: Int32
 	MaxIdleWaitTicks: 110 # Type: Int32
@@ -604,12 +631,16 @@ RenderInfantryPanic:
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 RenderHarvester:
 	ImagesByFullness: harvempty,harvhalf,harv # Type: String[]
 	Image:  # Type: String. Defaults to the actor name.
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 WithMuzzleFlash:
 WithBuildingExplosion:
 RenderFlare:
@@ -617,11 +648,15 @@ RenderFlare:
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 RenderEditorOnly:
 	Image:  # Type: String. Defaults to the actor name.
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 RenderBuilding:
 	HasMakeAnimation: True # Type: Boolean
 	Origin: (0,0) # Type: float2
@@ -629,6 +664,8 @@ RenderBuilding:
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 WithRotor:
 	Id: rotor # Type: String
 	Offset: 0,0 # Type: Int32[]
@@ -640,6 +677,8 @@ RenderInfantry:
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 RenderBuildingTurreted:
 	HasMakeAnimation: True # Type: Boolean
 	Origin: (0,0) # Type: float2
@@ -647,6 +686,8 @@ RenderBuildingTurreted:
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 WithSmoke:
 RenderSpy:
 	MinIdleWaitTicks: 30 # Type: Int32
@@ -656,6 +697,8 @@ RenderSpy:
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 AutoHeal: # Used together with AttackMedic: to make the healer do it's job automatically to nearby units.
 AnnounceOnBuild:
 ParaDrop:
@@ -863,6 +906,7 @@ InfiltrateForCash:
 SmokeTrailWhenDamaged:
 	Offset: 0,0 # Type: Int32[]
 	Interval: 3 # Type: Int32
+DebugMuzzlePositions:
 RepairsUnits:
 	ValuePercentage: 20 # Type: Int32
 	HpPerStep: 10 # Type: Int32
@@ -914,16 +958,18 @@ Turreted:
 	Turret: primary # Type: String
 	ROT: 255 # Type: Int32. Rate of Turning
 	InitialFacing: 128 # Type: Int32
-	Offset: 0,0 # Type: Int32[]
 	AlignWhenIdle: False # Type: Boolean
+	Offset: 0,0,0 # Type: WVec. Muzzle position relative to turret or body. (forward, right, up) triples
 CapturableBar: # Visualize the remaining CaptureCompleteTime from Capturable: trait.
 Armament: # Allows you to attach weapons to the unit (use @IdentifierSuffix for > 1)
 	Weapon:  # Type: String. Has to be defined here and in weapons.yaml.
 	Turret: primary # Type: String
-	Recoil: 0 # Type: Int32. Move the turret backwards when firing.
+	LegacyRecoil: 0 # Type: Int32. Move the turret backwards when firing.
 	FireDelay: 0 # Type: Int32. Time (in frames) until the weapon can fire again.
-	RecoilRecovery: 0.2 # Type: Single
-	LocalOffset:  # Type: Int32[]
+	LocalOffset:  # Type: WRange[]. Muzzle position relative to turret or body. (forward, right, up) triples
+	LocalYaw:  # Type: WAngle[]. Muzzle yaw relative to turret or body.
+	Recoil: 0 # Type: WRange. Move the turret backwards when firing.
+	RecoilRecovery: 9 # Type: WRange. Recoil recovery per-frame
 WaterPaletteRotation: # Palette effect used for sprinkle "animations" on terrain tiles.
 	ExcludePalettes:  # Type: String[]
 Repairable:
@@ -1093,6 +1139,8 @@ RenderBuildingRefinery:
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 TiberiumRefinery:
 	DockOffset: 1,2 # Type: int2
 	ShowTicks: True # Type: Boolean
@@ -1138,5 +1186,7 @@ RenderGunboat:
 	Palette:  # Type: String. custom palette name
 	PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
 	Scale: 1 # Type: Single. Change the sprite image size.
+	QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
+	CameraPitch: 113 # Type: WAngle
 
 ```
