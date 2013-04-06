@@ -134,6 +134,10 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16262 (aircraft carrier)
 >- https://github.com/OpenRA/OpenRA/wiki/Traits (complete documentation about Traits)
 
+**Isn't there a tutorial for all the Photoshop steps?**
+>In fact, you are not obliged to use the script from above, you can just import images from 3DSMAX and start editing them in Photoshop. Here is a step-by-step tutorial to help you:
+>- https://github.com/OpenRA/OpenRA/wiki/Creation-of-a-new-unit-for-OpenRA-%28step-by-step%29
+
 **How to import RA2 units (Voxel) to openra?**
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&p=281901#281901
 >- http://openra-modding.tumblr.com/
