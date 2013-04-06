@@ -4,7 +4,7 @@ It assumes that you have 3DSMAX and Photoshop (but the steps can be done with Bl
 In this tutorial, I will show you what I did to create the SHP file of my Aircraft Carrier: http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16262
 
 
-
+***
 # 3DSMAX
 
 1) Open this 3DS MAX default scene and start modeling:
@@ -31,7 +31,7 @@ There are two problems: their dimensions are too big and the color palette is no
 <a href="http://www.hostingpics.net/viewer.php?id=349112ScreenShot001x.png"><img src="http://img15.hostingpics.net/thumbs/mini_349112ScreenShot001x.png" alt="Heberger image" /></a>
 
 
-    
+***
 # PHOTOSHOP
 
 **How to know the optimal dimensions of each frame of the SHP ?**
