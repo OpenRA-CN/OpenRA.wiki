@@ -113,8 +113,9 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 >You can use this maxscript file:
 >- http://www.2shared.com/file/NwbTyGSf/TDRA_SHP_TOOLS_0042ms.html
 
->Or you can simply use this default .MAX scene:
->- http://www.4shared.com/file/XIwj98JB/default_scene_with_16_cameras.html
+>Or better, you can simply use this default .MAX scene:
+>- http://www.4shared.com/zip/msOdKEh1/aircraft_carrier.html
+>- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=15123 (Raminator's default scene)
 
 **How to correctly export frames of a unit created with 3DSMAX?**
 >Use this script:
