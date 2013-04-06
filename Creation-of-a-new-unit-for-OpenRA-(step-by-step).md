@@ -3,9 +3,9 @@ It assumes that you have 3DSMAX and Photoshop (but the steps can be done with Bl
 
 In this tutorial, I will show you what I did to create the SHP file of my Aircraft Carrier: http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16262
 
-***
 
-**3DSMAX**
+
+# 3DSMAX
 
 1) Open this 3DS MAX default scene and start modeling:
 >- http://www.4shared.com/file/XIwj98JB/default_scene_with_16_cameras.html
@@ -30,9 +30,9 @@ There are two problems: their dimensions are too big and the color palette is no
 
 <a href="http://www.hostingpics.net/viewer.php?id=349112ScreenShot001x.png"><img src="http://img15.hostingpics.net/thumbs/mini_349112ScreenShot001x.png" alt="Heberger image" /></a>
 
-***
+
     
-**PHOTOSHOP**
+# PHOTOSHOP
 
 **How to know the optimal dimensions of each frame of the SHP ?**
 
@@ -68,7 +68,7 @@ Now you know the optimal dimensions for each frame of your future SHP file. In m
 
 <a href="http://www.hostingpics.net/viewer.php?id=915282ScreenShot002x.png"><img src="http://img15.hostingpics.net/thumbs/mini_915282ScreenShot002x.png" alt="Heberger image" /></a>
     
-
+***
 **How to create a large image that contains all these frames ?** 
 
 ...Because it's how SHP files work, all positions of your unit must look like this: <a href="http://www.hostingpics.net/viewer.php?id=516167aircraftcarrier.png"><img src="http://img15.hostingpics.net/thumbs/mini_516167aircraftcarrier.png" alt="Heberger image" /></a>
@@ -104,7 +104,7 @@ After doing this several times, you'll end up with 16 frames, displayed next to 
 
 <a href="http://www.hostingpics.net/viewer.php?id=791496ScreenShot009.png"><img src="http://img15.hostingpics.net/thumbs/mini_791496ScreenShot009.png" alt="Heberger image" /></a>    
     
-
+***
 **How to use the correct color palette ?** 
 
 The large image that you just created (with all positions of your unit) is not ready yet to be converted to SHP. You have to change its color palette and use the one OpenRA supports.
@@ -124,7 +124,7 @@ So set the new size to 3440x185 (with Image menu > Canvas size...)
 
 <a href="http://www.hostingpics.net/viewer.php?id=777093ScreenShot011.png"><img src="http://img15.hostingpics.net/thumbs/mini_777093ScreenShot011.png" alt="Heberger image" /></a>
 
-
+***
 **How to convert this PNG file to SHP ?** 
 
 1) Launch "cmd.exe" to be able to run command lines 
