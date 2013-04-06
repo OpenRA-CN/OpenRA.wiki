@@ -128,7 +128,9 @@ So set the new size to 3440x185 (with Image menu > Canvas size...)
 **How to convert this PNG file to SHP ?** 
 
 1) Launch "cmd.exe" to be able to run command lines 
+
 2) Go to your openra folder 
+
 3) Type this command: 
 >`
 OpenRA.Utility.exe --shp aircraftcarrier.png 215
