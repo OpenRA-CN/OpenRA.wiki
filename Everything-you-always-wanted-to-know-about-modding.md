@@ -118,9 +118,12 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=15123 (Raminator's default scene)
 
 **How to correctly export frames of a unit created with 3DSMAX?**
->Use this script:
+>Here are some maxscripts or plugins:
 >- http://www.scriptspot.com/3ds-max/scripts/sprite-render-script
->- http://dl.dropbox.com/u/4775209/SpriteRenderv0.7readme.html (tutorial)
+>- http://www.scriptspot.com/3ds-max/scripts/sprite-sheet-renderer
+
+>Alternatively (and a simpler option), you can simply compile all rendered images with Sprite Sheet Packer:
+>- http://spritesheetpacker.codeplex.com
 
 **How to load a .PAL file in Photoshop?**
 >Old Westwood games used different palette files (.PAL) than those used by Microsoft (the file type is the same but not compatible). That's why you get errors like "Could not load the color table because it is not a valid Microsoft palette file" when you try to use the .PAL palette file in Photoshop.
