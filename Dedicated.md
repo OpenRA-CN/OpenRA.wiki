@@ -334,6 +334,8 @@ fi
 ```
 
 How are the servers runned:
+
+cat /etc/rc.local 
 ```
 screen -dm -S openrarel_0 chroot /home/openra/chroot su -l openra -c "/home/openra/bin/start.sh 1230 release"
 screen -dm -S openrarel_1 chroot /home/openra/chroot su -l openra -c "/home/openra/bin/start.sh 1231 release"
