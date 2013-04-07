@@ -62,3 +62,33 @@ Special abilities:<br />
 
 ***
 You can add a MOTD on your server by creating file `motd_<modname>.txt` (where _\<modname\>_ is ra, cnc or d2k) in OpenRA Support Directory, which is `/home/<user>/.openra/` in Linux.
+
+***
+Example Scripts:<br />
+
+Below is an example script for automation of OpenRA updates, it is designed to be run daily and could be much more sophisticated. If your server is not running on a Debian based system it should be modified accordingly.
+
+```
+#! /bin/bash
+# Magical OpenRA Server (bleed) update script
+#
+# By Dan9550
+
+# At this point i should stop the current server
+/etc/init.d/openra stop
+
+# Gets date, formatted for the download link of course
+TODAY=$(date +"%Y%m%d")
+
+# Attempts to download new build
+wget http://openra.res0l.net/download/linux/deb/playtest/$TODAY -O /tmp/oraupdate.deb
+
+# Installs new build
+dpkg -i /tmp/oraupdate.deb
+
+# Removes the package
+rm /tmp/oraupdate.deb
+
+# Server restart
+/etc/init.d/openra start
+```
