@@ -66,6 +66,105 @@ You can add a MOTD on your server by creating file `motd_<modname>.txt` (where _
 ***
 Example Scripts:<br />
 
+Here is an example init.d script that uses daemon to run an OpenRA Server (from a shell script within the OpenRA directory) as the user openra.
+
+```
+#!/bin/sh
+### BEGIN INIT INFO
+# Provides:          openra_ded
+# Required-Start:    $remote_fs
+# Required-Stop:     $remote_fs
+# Default-Start:     2 3 4 5
+# Default-Stop:      0 1 6
+# Short-Description: Initscript for an OpenRA server
+# Description:       Starts a dedicated OpenRA server and allows
+# it to be started/stopped/restarted with init.d
+### END INIT INFO
+
+# Author: Dan9550
+
+# Do NOT "set -e"
+
+# PATH should only include /usr/* if it runs after the mountnfs.sh script
+PATH=/sbin:/usr/sbin:/bin:/usr/bin
+DESC="OpenRA dedicated server"
+NAME="openra_ded"
+
+# The executable to use:
+DAEMON=/usr/share/openra/start.sh
+
+SCRIPTNAME=/etc/init.d/$NAME
+
+#The game will be executed as this user. NEVER execute as root
+USERNAME=openra
+
+#USERNAME must have write access to the HOMEDIR
+HOMEDIR=/home/$USERNAME
+
+[ -r /etc/default/$NAME ] && . /etc/default/$NAME
+
+. /lib/init/vars.sh
+
+. /lib/lsb/init-functions
+
+do_start()
+{
+        daemon --name="$NAME" --user=$USERNAME --running && return 1
+        daemon --name="$NAME" --respawn --user=$USERNAME --output=/home/openra/openra_ded.out --env=HOME=$HOMEDIR  $DAEMON > /dev/null
+}
+
+do_stop()
+{
+        daemon --name=$NAME --user=$USERNAME --running ] || return 1
+        daemon --name=$NAME --user=$USERNAME --stop
+
+}
+
+do_reload() {
+        return 0
+}
+
+case "$1" in
+  start)
+        [ "$VERBOSE" != no ] && log_daemon_msg "Starting $DESC" "$NAME"
+        do_start
+        case "$?" in
+                0|1) [ "$VERBOSE" != no ] && log_end_msg 0 ;;
+                2) [ "$VERBOSE" != no ] && log_end_msg 1 ;;
+        esac
+        ;;
+  stop)
+        [ "$VERBOSE" != no ] && log_daemon_msg "Stopping $DESC" "$NAME"
+        do_stop
+        case "$?" in
+                0|1) [ "$VERBOSE" != no ] && log_end_msg 0 ;;
+                2) [ "$VERBOSE" != no ] && log_end_msg 1 ;;
+        esac
+        ;;
+  restart|force-reload)
+        log_daemon_msg "Restarting $DESC" "$NAME"
+        do_stop
+        case "$?" in
+          0|1)
+                do_start
+                case "$?" in
+                        0) log_end_msg 0 ;;
+                        1) log_end_msg 1 ;; # Old process is still running
+                        *) log_end_msg 1 ;; # Failed to start
+                esac
+                ;;
+          *)
+                log_end_msg 1
+                ;;
+        esac
+        ;;
+  *)
+        echo "Usage: $SCRIPTNAME {start|stop|restart|force-reload}" >&2
+        exit 3
+        ;;
+esac
+```
+
 Below is an example script for automation of OpenRA updates, it is designed to be run daily and could be much more sophisticated. If your server is not running on a Debian based system it should be modified accordingly.
 
 ```
