@@ -110,22 +110,30 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 >- add here a tutorial for a vehicle for example
 
 **How to set up the camera angle view correctly in 3DS MAX?**
->You can use this maxscript file:
->- http://www.2shared.com/file/NwbTyGSf/TDRA_SHP_TOOLS_0042ms.html
-
->Or better, you can simply use this default .MAX scene:
+>You can simply use one of these default .MAX scenes:
 >- http://www.4shared.com/zip/msOdKEh1/aircraft_carrier.html
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=15123 (Raminator's default scene)
 
-**How to correctly export frames of a unit created with 3DSMAX?**
->Here are some maxscripts or plugins:
->- http://www.scriptspot.com/3ds-max/scripts/sprite-render-script
->- http://www.scriptspot.com/3ds-max/scripts/sprite-sheet-renderer
+>Or you can also use this maxscript file (not tested):
+>- http://www.2shared.com/file/NwbTyGSf/TDRA_SHP_TOOLS_0042ms.html
 
->Alternatively (and a simpler option), you can simply compile all rendered images with Sprite Sheet Packer:
+**How to correctly export frames of a unit created with 3DSMAX?**
+>You can simply compile all rendered images with Sprite Sheet Packer:
 >- http://spritesheetpacker.codeplex.com
 
-**How to load a .PAL file in Photoshop?**
+>Alternatively, here are some maxscripts or plugins:
+>- http://www.scriptspot.com/3ds-max/scripts/sprite-render-script (not tested)
+>- http://www.scriptspot.com/3ds-max/scripts/sprite-sheet-renderer (not tested)
+
+**How to deal with OpenRA palette files in Photoshop?**
+>**ACT Files**
+>- Open any unit (exported to a png image) in Photoshop
+>- Go to Image - Mode - Color Table - Save the current palette as ACT file
+>- Go to Swatch panel and choose "Replace Swatches"
+>- Load the ACT file in your Swatches panel
+
+>**PAL Files**
+
 >Old Westwood games used different palette files (.PAL) than those used by Microsoft (the file type is the same but not compatible). That's why you get errors like "Could not load the color table because it is not a valid Microsoft palette file" when you try to use the .PAL palette file in Photoshop.
 
 >So, I have tried several tools (converters) and it seems that the only one that supports Westwood palettes is ACT2PAL/PAL2ACT: http://randomselect.piiym.net/tools/
