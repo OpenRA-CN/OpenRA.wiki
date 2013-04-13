@@ -117,6 +117,7 @@ do_stop()
 {
         daemon --name=$NAME --user=$USERNAME --running ] || return 1
         daemon --name=$NAME --user=$USERNAME --stop
+        pkill -f "mono OpenRA*"
 
 }
 
