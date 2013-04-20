@@ -6,7 +6,7 @@ Some Voice are currently extracted from [Arda 0.1](http://www.stuffhost.de/files
 * German: 100% (Arda)
 * French: 100% (Arda)
 * Spanish: ?% should be complete for multiplayer, based on spanish TS, provided by [FunkyFr3sh](http://forums.cncnz.com/topic/17225-red-alert-1-spanish-translation-espanol-language-pack/)
-* Russian: ?% fandub? by "Boris" via http://redalert95.tk/
+* Russian: ?% fandub? by "Boris" via http://redalert95.tk/ and a [better alternative](http://cnc-comm.com/community/index.php?action=dlattach;topic=2166.0;attach=2294) from http://cnc-comm.com
 
 ## Tooltips
 * English: 100% (OpenRA)
