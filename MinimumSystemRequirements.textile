@@ -11,7 +11,7 @@ Display capable of at least 1024x768
 
 <h3>Operating Systems and Dependencies:</h3>
 
-<h4>Windows XP, Vista, 7(x86 and x64)</h4>
+<h4>Windows XP, Vista, 7, 8 (x86 and x64)</h4>
 * <A href="http://www.microsoft.com/downloads/details.aspx?FamilyID=AB99342F-5D1A-413D-8319-81DA479AB0D7&displaylang=en">.NET Framework >= 3.5-SP1</a>
 * Tao Framework which is included in thirdparty/Tao/ (Tao.OpenGL, Tao.OpenAL, Tao.SDL, customized Tao.FreeType, Tao.Cg are used)
 * <a href="http://connect.creativelabs.com/openal/Downloads/oalinst.zip">OpenAL >= 1.1</a>
