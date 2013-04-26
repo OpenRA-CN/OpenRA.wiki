@@ -1,8 +1,10 @@
 OpenRA is designed to be highly moddable. Both RA and C&C are implemented as mods on top of the core engine, and other mods can choose to use as much or as little of that functionality as they like. At the simplest, a mod may just contain some custom MiniYaml definitions. More complex mods may need to introduce some custom traits, which are written in a .NET language (we prefer C#) and compiled into a DLL. At the most complex end of the spectrum, it is possible to use the engine without any of the RA behavior, although this involves an incredible amount of work (reinventing combat, production, resource management etc).
 
+Read the [Trait Documentation](Traits) to see what game rules are available and how they work.
+
 # Running the game with a mod
 
-By default, the game runs the mods listed in `~/OpenRA/settings.yaml` (or similar), under Game:InitialMods:. If this doesn't exist, the default is RA. You can override the settings and run with specific mods by listing them on the command line, or by changing the arguments in the launcher shortcuts.
+By default, the game runs the mods listed in [settings.yaml](Settings), under `Game: InitialMods:`. If this doesn't exist, the default is RA. You can override the settings and run with specific mods by listing them on the command line, or by changing the arguments in the launcher shortcuts.
 
 Under Windows, you can do this by creating a new shortcut to `C:\Program Files\OpenRA\OpenRA.Game.exe`.
 Right click on the shortcut, select properties and go to the Shortcut tab.
