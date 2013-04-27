@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 21/04/2013 5:41:11 PM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 28/04/2013 2:36:50 AM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
@@ -562,12 +562,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		UnloadFacing: 0 # Type: Int32
 		InitialUnits:  # Type: String[]
 		minimalUnloadAltitude: 0 # Type: Int32
-	OpenWidgetAtGameStart:
-		Widget: INGAME_ROOT # Type: String
-		ObserverWidget:  # Type: String
-	LoadWidgetAtGameStart:
-		Widget:  # Type: String
-		ClearRoot: True # Type: Boolean
 	AppearsOnRadar:
 		UseLocation: False # Type: Boolean
 	Explodes:
@@ -710,9 +704,11 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	AttackHeli:
 		FacingTolerance: 1 # Type: Int32
 		CanAttackGround: True # Type: Boolean
+		Cursor: attack # Type: String
 	AttackPlane:
 		FacingTolerance: 1 # Type: Int32
 		CanAttackGround: True # Type: Boolean
+		Cursor: attack # Type: String
 	Helicopter:
 		IdealSeparation: 40 # Type: Int32
 		LandWhenIdle: True # Type: Boolean
@@ -863,6 +859,9 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Name:  # Type: String. internal palette name
 		ShadowIndex:  # Type: Int32[]. Map listed indices to shadow. Ignores previous color.
 		AllowModifiers: True # Type: Boolean
+	LoadWidgetAtGameStart:
+		Widget:  # Type: String
+		ClearRoot: True # Type: Boolean
 	TransformOnPassenger:
 		PassengerTypes:  # Type: String[]
 		OnEnter:  # Type: String
@@ -1074,28 +1073,36 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		# heal process then. It also won't work with buildings (use RepairsUnits: for them)
 		FacingTolerance: 1 # Type: Int32
 		CanAttackGround: True # Type: Boolean
+		Cursor: attack # Type: String
 	AttackOmni:
 		CanAttackGround: True # Type: Boolean
+		Cursor: attack # Type: String
 	AttackPopupTurreted:
 		CloseDelay: 125 # Type: Int32
 		DefaultFacing: 0 # Type: Int32
 		ClosedDamageMultiplier: 0.5 # Type: Single
 		CanAttackGround: True # Type: Boolean
+		Cursor: attack # Type: String
 	AttackLeap:
 		FacingTolerance: 1 # Type: Int32
 		CanAttackGround: True # Type: Boolean
+		Cursor: attack # Type: String
 	AttackTesla:
 		MaxCharges: 3 # Type: Int32
 		ReloadTime: 120 # Type: Int32
 		CanAttackGround: True # Type: Boolean
+		Cursor: attack # Type: String
 	AttackLoyalty:
 		FacingTolerance: 1 # Type: Int32
 		CanAttackGround: True # Type: Boolean
+		Cursor: attack # Type: String
 	AttackTurreted:
 		CanAttackGround: True # Type: Boolean
+		Cursor: attack # Type: String
 	AttackFrontal: # Unit got to face the target
 		FacingTolerance: 1 # Type: Int32
 		CanAttackGround: True # Type: Boolean
+		Cursor: attack # Type: String
 	IronCurtainable:
 	RallyPoint: # Used to waypoint units after production or repair is finished.
 		RallyPoint: 1,3 # Type: Int32[]
