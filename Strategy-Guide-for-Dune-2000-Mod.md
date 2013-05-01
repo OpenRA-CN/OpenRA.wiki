@@ -1,4 +1,4 @@
-It may be hard for new players to know the difference between the 3 houses in Dune 2000. This is mostly because the houses are so similar and share many units in common. The main differences between the houses are their unique units and the differences between their combat tanks, which is an important, well-rounded unit.
+It may be hard for new players to see the difference between the 3 houses in Dune 2000 because the houses share so many units in common. The differences between the houses are their unique units and the differences between their combat tanks. 
 
 ## House Atreides
 Atreides' unique units:
