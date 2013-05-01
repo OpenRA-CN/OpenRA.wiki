@@ -16,15 +16,15 @@ House Harkonnen has the advantage of being able to build a quad from its light v
 
 Harkonnen's unique units:
 * **Harkonnen Tank** The Harkonnen combat tank's advantage is its toughness. It has 25% more hitpoints than other tanks. This comes at the expense of having slower speed and a slower turning rate.
-* **Devastator Tank** The Devastator tank has heavy armor and a very powerful plasma cannon. It is also very slow. Building the Ix research center unlocks this unit. 
-* **Sardaukar Troopers** These powerful heavy troopers have a machine gun that's effective against infantry, and a rocket launchers for vehicles. Building a palace unlocks this unit.
+* **Devastator Tank** The Devastator tank has heavy armor and a very powerful plasma cannon. It is also very slow. Build the Ix research center to unlock this unit. 
+* **Sardaukar Troopers** These powerful heavy troopers have a machine gun that's effective against infantry, and a rocket launcher for vehicles. Building a palace unlocks this unit.
 * **Nuclear strike** After building the Harkonnen palace, you get the ability to launch the Death Hand missile anywhere on the map. It takes some time to arrive at its destination, so it is best suited for destroying enemy structures. 
 
 ## House Ordos
 The Ordos rely on hit-and-run tactics with fast units, and in the late-game use special units like the deviator and saboteur. 
 
 Ordos' unique units:
-* **Raider Trike** The raider trike replaces the standard trike for Ordos. It is a powerful early-game unit, which maintains relevance throughout the game. It costs $300 instead of $250, and its advantages are well worth the cost. It is faster than regular trikes, and its gun does far more damage. The raider trike is powerful enough that it can be used early-game to harass an opponent's harvesters, despite their heavy armor. The raider trike can hold its own against the longer-range quads, as long as it can get close.
+* **Raider Trike** The raider trike replaces the standard trike for Ordos. It is a powerful early-game unit, which maintains relevance throughout the game. It costs $300 instead of $250, but its advantages are well worth the cost. It is faster than regular trikes, and its gun does far more damage. The raider trike is powerful enough that it can be used early-game to harass an opponent's harvesters, despite their heavy armor. Raider trikes can hold their own against longer-range quads, as long as they can get close.
 * **Ordos Tank** The Ordos combat tank's advantage is its speed. It is 50% faster than the Atreides tank, and has a very fast turning rate and fast turret rotation. The Ordos tank's high speed is harder to take advantage of than the Atreides tank's longer range or the Harkonnen tank's extra toughness, but in the hands of a skilled player it can be used to great effect. Its basic tactic is "shoot and scoot".
 The combat tank should be used incessantly for hit-and-run attacks on vulnerable enemy targets. It can travel in a group with faster units like trikes and quads, which are fast units. Ideally you should attack enemy forces and quickly retreat to avoid fighting a large, organized force. The Ordos tank's high speed allows it to avoid artillery fire as long as it keeps moving. Its speed also allows it to go around enemy lines and attack vulnerable units like harvesters, artillery, etc.
 * **Stealth Raider Trike** Once you build a high-tech factory, you can build the stealth raider trike, which is a cloaked raider trike. It can ambush enemy units and then quickly retreat to safety. A large group of stealth raiders can be effective at ambushing harvesters or sneaking into an enemy base. Cloaked units can be detected by turrets and the outpost building.
