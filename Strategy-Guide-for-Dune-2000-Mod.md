@@ -12,7 +12,7 @@ The Atreides also get the airstrike support power after building a palace.
 
 
 ## House Harkonnen
-House Harkonnen has the advantage of being able to build a quad from its light vehicle factory early-game, without having to first build an outpost. The quad is useful against vehicles and tanks, and can be useful at harassing enemy harvesters. The Harkonnen do not have access to the medic unit. 
+House Harkonnen has the advantage of being able to build a quad from its light vehicle factory early-game, without having to first build an outpost. The quad is useful against vehicles and tanks, and can be useful at harassing enemy harvesters. Harkonnen does not have access to the medic unit. 
 
 Harkonnen's unique units:
 * **Harkonnen Tank** The Harkonnen combat tank's advantage is its toughness. It has 25% more hitpoints than other tanks. This comes at the expense of having slower speed and a slower turning rate.
@@ -36,6 +36,7 @@ The Ordos also get the airstrike support power when you build a palace.
 
 
 ## Shared Units
+* **Medic** Heals infantry. Only Atreides and Ordos have this unit. 
 * **Trike** Trikes are fast scouts which are very effective against infantry. They can be fairly effective against quads and artillery units. 
 * **Quad** The quad is built at the light factory, and unlocked by building an outpost. It has missiles with a long range (7) which are effective against vehicles and tanks. Quads are somewhat effective against buildings, and poor versus infantry. The quad's long range makes it effective against artillery and tanks, as long as it can avoid any return fire. 
 * **Siege Tank** The siege tank is built at the heavy factory, and is unlocked by building an outpost. It has a medium-long range of 8. It can outrange a gun turret, but not a rocket turret. It has heavy armor to protect it from light machine gun fire, but still has low hitpoints. Its weapon is very effective against infantry and turrets. It is good against vehicles, and only modest against tanks. It has a minimum range of 3.
