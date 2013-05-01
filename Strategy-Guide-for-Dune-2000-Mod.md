@@ -9,6 +9,8 @@ Atreides' unique units:
 
 The Atreides also get the airstrike support power after building a palace. 
 
+
+
 ## House Harkonnen
 House Harkonnen has the advantage of being able to build a quad from its light vehicle factory early-game, without having to first build an outpost. The quad is useful against vehicles and tanks, and can be useful at harassing enemy harvesters. 
 
@@ -23,7 +25,7 @@ The Ordos rely on hit-and-run tactics with fast units, and in the late-game use 
 
 Ordos' unique units:
 * **Raider Trike** The raider trike is an upgraded trike that is powerful early-game unit. Costing $300 instead of the regular $250, its advantages are well worth the cost. Its gun does far more damage than regular trikes, and it is faster. The raider trike is powerful enough that it can be used early-game to harass an opponent's harvesters, even though they have heavy armor. The raider trike is also fairly effective at going toe-to-toe with quads, as long as it does not get out-ranged by the quad's longer range missiles. 
-* **Ordos Combat Tank** The Ordos combat tank's advantage is its speed, which is 50% faster than the Atreides tank, and with a fast turning rate and a fast turret. This ability is not as obviously strong as the extra range and extra hitpoints that the other houses' combat tanks get, but in the hands of a skilled player can be used to great effect. Strategically, the combat tank should be used for incessant hit-and-run attacks on vulnerable enemy targets, in combination with other fast units like the raider trike and quad. Tactically, you want to "shoot and scoot"--if you can effectively attack and retreat, you can avoid fighting the entire enemy force all at once. The Ordos combat tank's high speed makes it able to avoiding incoming artillery fire, and allows it to go around enemy lines to attack vulnerable units like artillery or light vehicles. 
+* **Ordos Combat Tank** The Ordos combat tank's advantage is its speed, which is 50% faster than the Atreides tank, and with a fast turning rate and a fast turret. This ability is not as obviously strong as the extra range and extra hitpoints that the other houses' combat tanks get, but in the hands of a skilled player can be used to great effect. Strategically, the combat tank should be used for incessant hit-and-run attacks on vulnerable enemy targets. Its high speed allows it to keep up with faster units like the raider trike and quad. For close-in tactics, you'll want to "shoot and scoot": ideally you want to attack and retreat quickly to avoid fighting the a large enemy force all at once. The Ordos tank's high speed can be used to avoid artillery fire (as long as it keeps moving), and allows it to go around enemy lines to attack vulnerable units like artillery and light vehicles. 
 * **Deviator Tank** This rocket launcher hits the opponent with a chemical agent that temporarily gives you control of the unit, which can cause havoc. It is unlocked when you build the Ix research center. 
 * **Saboteur** This is a commando unit that can be used to demolish enemy buildings quickly. It is unlocked with the palace.
 
