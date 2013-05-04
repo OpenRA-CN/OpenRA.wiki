@@ -27,7 +27,7 @@
 Download the package and head over to [Publish on Desura](http://www.desura.com/games/publish/openra/execute). Create a new MCF file from a clean OpenRA installation, upload it and submit it for approval. See the [Notes For Publishing On Desura](https://github.com/lodle/Desurium/wiki/Notes-For-Publishing-On-Desura) if problems arise.
 
 If it's a playtest
-* Post a changelog somewhere [ModDB](www.moddb.com/games/openra/)/[Forums](http://www.sleipnirstuff.com/forum/viewtopic.php?f=81&t=14844) (optional, but nice so that testers know what to check for and to signalize to the internet community that the project is still alive) 
+* Post a changelog somewhere [ModDB](http://www.moddb.com/games/openra/)/[Forums](http://www.sleipnirstuff.com/forum/viewtopic.php?f=81&t=14844) (optional, but nice so that testers know what to check for and to signalize to the internet community that the project is still alive) 
 
 If it's a release:
 * Announce it in a news post on the [website](http://open-ra.org/news).
