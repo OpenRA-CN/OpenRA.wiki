@@ -9,6 +9,6 @@ The best way to learn how to play this game is by watching other players' [recor
 * Always make sure the Harvesters (Ore Trucks) go to the closest Ore Refineries, and that they are as close to the ore as possible.
 * Sell unused Ore Refineries.
 * Use arrow keys for moving the screen and disable scrolling when touching the edges with mouse. This increases control over the screen and player units. (It is recommended to use middle-mouse to pan. This is fast and accurate.)
-* Play on a large screen, at the highest native display resolution, to see more of the map at once.
+* Play on a large screen at the highest native display resolution. This allows the player to see more of the map at once with minimal scrolling, a clear advantage.
 * Constantly search for crates, which provide randomized rewards of bonus units, credits, unit or global repair and more.
 * Always have a defensive building ready to be deployed. This provides some time to fortify the base when attacked by the enemy. For example: Pillbox/Flame Tower early in the game and Tesla Coil/Turret later in game.)
