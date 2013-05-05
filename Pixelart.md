@@ -1,9 +1,9 @@
 OpenRA comes with an easily understandable [map editor](Mapping). This tool allows the creation or editing of maps that already exist. Though there are limits of what can be done with this program, the editor will try to cover the fundamentals. OpenRA does not currently provide graphical tools for SHP editing, however its command line tools allow conversion of 8-bit PNGs with an indexed palette (this is important) to SHP files so a preferred image editor can be used to do the actual editing, with OpenRA's tool for conversion. Scripts can be used, or interface it with source code from OpenRA.Game.exe to automate this. There are also other tools like [SHP Builder](http://www.ppmsite.com/?go=shpbuilderinfo) (can only view/edit, but not save in RA1/TD SHP) or [XCC Utilities](http://xhp.xwis.net/) that have a graphical interface.
 
-# How to use OpenRA Utility?
+# How to use OpenRA Utility
 Linux users are normally familiar with the command line ("terminal" application), so they should simply add `mono` or `mono --debug` (additional information if something goes wrong) in front of all the following commands. Another note for Linux is that the files are normally found in `/usr/share/openra`. `cd` to there instead. 
 
-Windows users should run **cmd.exe**. Simply double clicking OpenRA.Utility.exe **will not work** as it is not a GUI-capable application. 
+Windows users should run **cmd.exe**. Simply double-clicking OpenRA.Utility.exe **will not work** as it is not a GUI-capable application. 
 
 Navigate to your OpenRA directory: `cd Program Files` `cd OpenRA`
 Execute OpenRA.Utility.exe to see a help windows with it's syntax: `OpenRA.Utility.exe`
@@ -20,8 +20,8 @@ Usage: OpenRA.Utility.exe [OPTION] [ARGS]
   --r8 R8FILE PALETTE START END FILENAME [--noshadow] [--infrantry] [--vehicle] [--projectile] [--building] [--wall] [--tileset]     Convert Dune 2000 DATA.R8 to PNGs choosing start- and endframe as well as type for correct offset to append multiple frames to one PNG named by filename optionally removing the shadow.
   --transpose SRCSHP DESTSHP START N M [START N M ...]     Transpose the N*M block of frames starting at START.
 ```
-## How to convert an icon with OpenRA Utility?
-The procedure not very complicated, although it has it's quirks due to the nature of the SHP format.
+## How to convert an icon with OpenRA Utility
+The procedure not very complicated, though there are quirks due to the nature of the SHP format.
 
 1. Get the palette of the game, e.g. Red Alert: `OpenRA.Utility --extract ra temperat.pal`
 1. Extract the SHP file you want to edit or use as a template from the .MIX archives: `OpenRA.Utility --extract ra ttnkicon.shp` with ttnkicon.shp beeing the cameo for the tesla tank. 
@@ -38,7 +38,7 @@ This is automated in `OpenRA.Mods.D2k/Widgets/Logic/D2kExtractGameFilesLogic.cs`
 
 If you want to create a file for use with OpenRA tileset builder use `OpenRA.Utility.exe --r8 BLOXBASE.R8 mods/d2k/bits/d2k.pal 0 799 BASE --tileset` which will append all tiles in a 20x40 (with 32 pixel tile size) PNG.
 
-# How to create a new tileset using OpenRA TilesetBuilder?
+# How to create a new tileset using OpenRA TilesetBuilder
 ![OpenRA.TilesetBuilder slicing a Dune 2000 tileset](http://i.imgur.com/3Cu89.png)
 This one is a user-friendly GUI tool and it is currently distributed in each release. You need to edit `defaults.yaml` in the `OpenRA.Tilesetbuilder` folder if you don't want to edit Dune 2000 tilesets. Once done start `OpenRA.TilesetBuilder.exe` It will ask you for a palette (or extract it from the file itself) and a tile size. RA and CnC use 24 (default) while D2k uses 32. You can select tiles by keeping the mouse pressed and assign terrain types using the buttons on the left. Toggle the overlay in the main toolbar to see which is already marked. Click save to save a *.tsx XML file next to your .png file and export to find them in your `My Documents\OpenRA\Tilesets` folder together with the .yaml file required for OpenRA.
 
