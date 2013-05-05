@@ -1,4 +1,4 @@
-| Welcome to the *OpenRA* project.<br/><br/>OpenRA is an open-source reimplementation of Westwood's Command & Conquer: Red Alert game engine, updated to use the hardware acceleration of modern video cards using OpenGL. It works on Windows, Linux or Mac OS X. Feel free to help fix it or use what we've done to port it to other systems if you feel so inclined.<br/><br/>The bugtracker can be found here: "http://bugs.open-ra.org":http://bugs.open-ra.org | !http://openra.res0l.net/themes/openra/images/soviet-logo.png! |
+| Welcome to the *OpenRA* project.<br/><br/>OpenRA is an open-source reimplementation of Westwood's <i>Command & Conquer: Red Alert</i> game engine, updated to use the hardware acceleration of modern video cards using OpenGL. OpenRA runs on Windows, Linux and OS X. Feel free to improve OpenRA or use what we've done to port it to other systems if you feel so inclined.<br/><br/>The bugtracker can be found here: "http://bugs.open-ra.org":http://bugs.open-ra.org | !http://openra.res0l.net/themes/openra/images/soviet-logo.png! |
 
 * *[[FAQ]]*
 * [[Installation]]
