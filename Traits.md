@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 4/05/2013 9:54:02 PM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 10/05/2013 9:20:29 PM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
@@ -17,10 +17,11 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Race:  # Type: String
 		Selectable: True # Type: Boolean
 	PlayerColorPalette: # Add this to the Player actor definition.
-		BasePalette:  # Type: String. The Name of the palette to base off.
+		BasePalette:  # Type: String. The name of the palette to base off.
 		BaseName: player # Type: String. The prefix for the resulting player palettes
 		RemapIndex:  # Type: Int32[]. Remap these indices to player colors.
-		AllowModifiers: True # Type: Boolean
+		Ramp: 0.05 # Type: Single. Luminosity range to span.
+		AllowModifiers: True # Type: Boolean. Allow palette modifiers to change the palette.
 	Shroud:
 		Shroud: True # Type: Boolean
 		Fog: True # Type: Boolean
@@ -392,7 +393,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		# It stays neutral during this period. You might want to add a CapturableBar: trait, too.
 	Mine:
 		CrushClasses:  # Type: String[]
-		Weapon: ATMine # Type: String
 		AvoidFriendly: True # Type: Boolean
 		DetonateClasses:  # Type: String[]
 	MineImmune:
@@ -982,6 +982,8 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		ValidWater: Water # Type: String[]. Which terrain types count as water?
 		SpawnInterval: 180 # Type: Int32. Average time (seconds) between crate spawn
 		WaterChance: 0.2 # Type: Single. Chance of generating a water crate instead of a land crate
+		CrateActor: crate # Type: String
+		DeliveryAircraft: badr # Type: String
 	ThrowsParticle:
 		Anim:  # Type: String
 		Offset: 0,0,0 # Type: WVec. Initial position relative to body
