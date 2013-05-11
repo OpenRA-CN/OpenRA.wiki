@@ -14,7 +14,7 @@ The Atreides also get the airstrike support power after building a palace.
 
 
 ## House Harkonnen
-House Harkonnen has the advantage of being able to build a quad early, without first teching up by building an outpost. The quad is useful against vehicles and tanks, and can be useful at harassing enemy harvesters. Harkonnen does not have the medic unit. Harkonnen's style is to use slow, tough units. 
+Harkonnen's fighting style is to use slow, tough units. Harkonnen have the advantage of being able to build a quad early, without first teching up by building an outpost. The quad is useful against vehicles and tanks, and can be useful at harassing enemy harvesters. Harkonnen does not have the medic unit. 
 
 Harkonnen's unique units:
 * **Harkonnen Tank** The Harkonnen combat tank's advantage is its toughness. It has 25% more hitpoints than other tanks. This comes at the expense of having slower speed and a slower turning rate.
