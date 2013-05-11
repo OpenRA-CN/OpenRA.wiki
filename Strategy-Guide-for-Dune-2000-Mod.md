@@ -1,6 +1,8 @@
 It may be hard for new players to see the difference between the 3 houses in Dune 2000 because the houses share so many units in common. The main differences between the houses are a) their unique units and b) their respective combat tanks. The unique traits of each house are listed below. 
 
 ## House Atreides
+Atreides's fighting style is to use long-range units with reasonable speed and maneuverability. 
+
 Atreides' unique units:
 * **Grenadier** _(Unfortunately, for technical reasons the D2K mod does not yet support the grenadier unit)_
 * **Atreides Tank** The Atreides combat tank's advantage is its long range. It has a weapon range of 7, while other combat tanks have a range of 5. If utilized properly, its long range can be deadly. The best place to use the range advantage is when a ridge separates your units from your opponent's. Even in open desert, the longer range can sometimes be an advantage. The Atreides tank's speed is modest, but it has good rotation speed and turret rotation speed.
