@@ -23,7 +23,7 @@ Harkonnen's unique units:
 * **Nuclear strike** After building the Harkonnen palace, you get the ability to launch the Death Hand missile anywhere on the map. It takes some time to arrive at its destination, so it is best suited for destroying enemy structures. 
 
 ## House Ordos
-The Ordos rely on hit-and-run tactics with fast units, and in the late-game use special units like the deviator and saboteur. 
+The Ordos rely on hit-and-run tactics with fast and stealth units. In the late-game they use specialist units like the deviator (which can turn enemy units to your side) and the saboteur which can destroy enemy buildings.
 
 Ordos' unique units:
 * **Raider Trike** The raider trike replaces the standard trike for Ordos. It is a powerful early-game unit, which maintains relevance throughout the game. It costs $300 instead of $250, but its advantages are well worth the cost. It is faster than regular trikes, and its gun does far more damage. The raider trike is powerful enough that it can be used early-game to harass an opponent's harvesters, despite their heavy armor. Raider trikes can hold their own against longer-range quads, as long as they can get close.
