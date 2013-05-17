@@ -6,6 +6,7 @@ For the conversion to WAV to AUD you can use:
 * http://www.winamp.com/plugin/xcc-aud-writer/24475
 * http://xhp.xwis.net/utilities/XCC_Mixer.html
 * http://vladan.bato.net/cnc/
+* http://d2kplus.com/audioconverter.php
 
 Listen to AUD files to test them:
 * http://www.videolan.org/vlc/
