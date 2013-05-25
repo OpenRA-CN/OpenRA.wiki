@@ -7,6 +7,6 @@ This page assumes you're going to be building from sources. If you just want to 
 
 You need some CLI libraries which are stored in the *thirdparty* folder. Those DLLs have to be copied into in OpenRA root folder. Just type @make dependencies@ on Linux. Under Linux you can also use @gacutil@ tool (root permissions are required) to cache all DLLs so you will not have to care about them next time when you compile OpenRA: ```gacutil -i <*.dll>``` Where @<*.dll>@ is every .dll file you can find in the *thirdparty* folder.
 
-Windows might need some extra DLLs that you can just copy from OpenRA's binary packages or download the "external dependencies":MinimumSystemRequirements yourself.
+Windows might need some extra native DLLs that you can just copy from OpenRA's binary packages or download the "external dependencies":MinimumSystemRequirements yourself.
 
 *Tip:* It is suggested to run in windowed mode, because the debugging experience is much nicer.
