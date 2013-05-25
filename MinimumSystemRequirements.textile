@@ -17,16 +17,15 @@ This CLI libraries are cross-platform and included in the *thirdparty* folder:
 * "FuzzyLogicLibary":http://sourceforge.net/projects/fuzzynet/
 
 <h4>Windows XP, Vista, 7, 8 (x86 and x64)</h4>
-* "NET Framework >= 3.5-SP1":http://www.microsoft.com/downloads/details.aspx?FamilyID=AB99342F-5D1A-413D-8319-81DA479AB0D7&displaylang=en
-
-* "OpenAL >= 1.1":http://connect.creativelabs.com/openal/Downloads/oalinst.zip
-* "Cg Toolkit >= 2.1":http://developer.download.nvidia.com/cg/Cg_2.2/Cg-2.2_October2009_Setup.exe (optional)
+* "NET Framework":http://www.microsoft.com/downloads/details.aspx?FamilyID=AB99342F-5D1A-413D-8319-81DA479AB0D7 >= 3.5-SP1
+* "OpenAL":http://connect.creativelabs.com/openal/Downloads/oalinst.zip >= 1.1
+* "Cg Toolkit":http://developer.download.nvidia.com/cg/Cg_2.2/Cg-2.2_October2009_Setup.exe >= 2.1 (optional)
 * "SDL 1.2":http://www.libsdl.org/download-1.2.php
 * "freetype6.dll":http://gnuwin32.sourceforge.net/downlinks/freetype-bin-zip.php
 * "zlib1.dll":http://gnuwin32.sourceforge.net/downlinks/zlib-bin-zip.php
 
 <h4>Mac OS X 10.6</h4>
-* "Mono Framework >= 2.10":http://www.go-mono.com/mono-downloads/download.html
+* "Mono Framework":http://www.go-mono.com/mono-downloads/download.html >= 2.10
 * "Cg Toolkit":http://developer.download.nvidia.com/cg/Cg_2.2/Cg-2.2_October2009.dmg (optional)
 * "XQuartz":http://xquartz.macosforge.org
 
