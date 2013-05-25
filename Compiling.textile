@@ -5,7 +5,8 @@ This page assumes you're going to be building from sources. If you just want to 
 # Build it (with msbuild, make or "Visual Studio 2010 C# Express":http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-csharp-express, "MonoDevelop":http://monodevelop.com/ if you like an IDE)
 # Enjoy.
 
-The game won't start if it can't find some "external dependencies":MinimumSystemRequirements. You can find them in thirdparty/ folder which has to be copied into in OpenRA root folder. Windows might need some extra DLLs that you can just copy from OpenRA's binary packages. See "Game Content":https://github.com/OpenRA/OpenRA/wiki/Game-Content on how to obtain the content files.
-Under Linux you can use `gacutil` tool (root permissions are required) to cache all DLLs so you will not have to care about them next time when you compile OpenRA: ```gacutil -i <*.dll>``` Where <*.dll> is every .dll file you can find in thirdparty/.
+You need some CLI libraries which are stored in the *thirdparty* folder. Those DLLs have to be copied into in OpenRA root folder. Just type @make dependencies@ on Linux. Under Linux you can also use @gacutil@ tool (root permissions are required) to cache all DLLs so you will not have to care about them next time when you compile OpenRA: ```gacutil -i <*.dll>``` Where @<*.dll>@ is every .dll file you can find in the *thirdparty* folder.
 
-We run in windowed mode by default, even at "full screen", because the debugging experience is much nicer (you don't lose your device when you Alt+Tab, etc)
+Windows might need some extra DLLs that you can just copy from OpenRA's binary packages or download the "external dependencies":MinimumSystemRequirements yourself.
+
+*Tip:* It is suggested to run in windowed mode, because the debugging experience is much nicer.
