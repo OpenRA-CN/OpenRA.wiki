@@ -9,39 +9,41 @@ Sound
 Network Card (desirable)
 Display capable of at least 1024x768
 
-<h3>Operating Systems and Dependencies:</h3>
+<h3>Software Dependencies:</h3>
+This CLI libraries are cross-platform and included in the *thirdparty* folder:
+* "Tao Framework":https://github.com/mono/tao (Tao.OpenGL, Tao.OpenAL, Tao.SDL, Tao.Cg are used)
+* "SharpFont":https://github.com/Robmaister/SharpFont
+* "Mono.Nat":https://github.com/mono/Mono.Nat
+* "FuzzyLogicLibary":http://sourceforge.net/projects/fuzzynet/
 
 <h4>Windows XP, Vista, 7, 8 (x86 and x64)</h4>
-* <A href="http://www.microsoft.com/downloads/details.aspx?FamilyID=AB99342F-5D1A-413D-8319-81DA479AB0D7&displaylang=en">.NET Framework >= 3.5-SP1</a>
-* Tao Framework which is included in thirdparty/Tao/ (Tao.OpenGL, Tao.OpenAL, Tao.SDL, customized Tao.FreeType, Tao.Cg are used)
-* <a href="http://connect.creativelabs.com/openal/Downloads/oalinst.zip">OpenAL >= 1.1</a>
-* <a href="http://developer.download.nvidia.com/cg/Cg_2.2/Cg-2.2_October2009_Setup.exe">Cg Toolkit >= 2.1</a>
-* <a href="http://www.libsdl.org/download-1.2.php">SDL 1.2</a>
-* <a href="http://gnuwin32.sourceforge.net/downlinks/freetype-bin-zip.php">freetype6.dll</a>
-* <a href="http://gnuwin32.sourceforge.net/downlinks/zlib-bin-zip.php">zlib1.dll</a>
+* "NET Framework >= 3.5-SP1":http://www.microsoft.com/downloads/details.aspx?FamilyID=AB99342F-5D1A-413D-8319-81DA479AB0D7&displaylang=en
+
+* "OpenAL >= 1.1":http://connect.creativelabs.com/openal/Downloads/oalinst.zip
+* "Cg Toolkit >= 2.1":http://developer.download.nvidia.com/cg/Cg_2.2/Cg-2.2_October2009_Setup.exe (optional)
+* "SDL 1.2":http://www.libsdl.org/download-1.2.php
+* "freetype6.dll":http://gnuwin32.sourceforge.net/downlinks/freetype-bin-zip.php
+* "zlib1.dll":http://gnuwin32.sourceforge.net/downlinks/zlib-bin-zip.php
 
 <h4>Mac OS X 10.6</h4>
-* "Mono Framework":http://ftp.novell.com/pub/mono/archive/2.6.1/macos-10-x86/1/MonoFramework-2.6.1_1.macos10.novell.x86.dmg
-* "Cg Toolkit":http://developer.download.nvidia.com/cg/Cg_2.2/Cg-2.2_October2009.dmg
+* "Mono Framework >= 2.10":http://www.go-mono.com/mono-downloads/download.html
+* "Cg Toolkit":http://developer.download.nvidia.com/cg/Cg_2.2/Cg-2.2_October2009.dmg (optional)
 * "XQuartz":http://xquartz.macosforge.org
-* Tao Framework (patched version included in thirdparty/Tao/ remember to also copy the .config files)
 
 <h4>Ubuntu 9.10</h4>
 * libsdl*
-* "Cg Toolkit":http://developer.nvidia.com/object/cg_download.html 
+* "Cg Toolkit":http://developer.nvidia.com/object/cg_download.html (optional)
 * libmono-* (Note: you dont need all of them, but it works with all of them)
 * libopenal1
 * libalut0
-* Tao Framework (patched version included in thirdparty/Tao/ remember to also copy the .config files)
 
 <h4>openSUSE 11.4</h4>
 * mono-devel
-* cg
+* cg (optional)
 * openal-soft
 * freetype2
 * SDL
 * Mesa-libGL1 (for openSUSE > 12.2)
-* Tao Framework (patched version included in thirdparty/Tao/ remember to also copy the .config files)
 
 <h2> Development </h2>
 Technically anything with git and a text editor, but you probably want at least the requirements to run the game, plus:
@@ -49,7 +51,7 @@ Technically anything with git and a text editor, but you probably want at least 
 <h3>Software:</h3>
 "Git":http://git-scm.com/download 
 A C# compiler (Mono's CGC, xbuild/msbuild)
-An IDE (MonoDevelop, Visual Studio)
+An IDE like MonoDevelop/Xamarin Studio, Visual Studio (Express)
 
 <h4>Mac OS X</h4>
 Install fink, then install glib2-shlibs and glib2-dev. (possibly not the first, try just glib2-dev and pkgconfig)
