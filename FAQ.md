@@ -89,8 +89,8 @@ Since Electronic Arts have released both C&C and RA as Freeware we mirror stripp
 You are right. This is in fact intended. OpenRA is not a clone. We introduced many features found in today's RTS games. The changes include:
 
 * Careful rebalance of the factions and units
-* Power YAML game logic parser instead of simple INI rules
-* New units: such as sniper, flak truck and Volkov
+* Power MiniYAML game logic parser instead of simple INI rules
+* New units: such as sniper or flak truck
 * Right-click orders to avoid miss-clicks
 * Fog of War hides enemy units
 * Spectator mode and replays for e-Sport events
@@ -100,17 +100,3 @@ You are right. This is in fact intended. OpenRA is not a clone. We introduced ma
 * New effects: e.g. tank husks and aircraft trails
 
 If you want the true legacy experience, visit our friends at [Play Red Alert 1 Online](http://redalert1.com/) and [Command & Conquer Gold: Project 1.06](http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/). They use the Open Source [CnCNet - Command & Conquer Online Service](http://cncnet.org/) for matches and chatting via the internet.
-
-# Will there be a Tiberian Sun/Red Alert 2 Mod?
-This depends on:
-
-1. [Voxel](http://en.wikipedia.org/wiki/Voxel) support
-1. Isometry and 3D terrain
-1. SHP file format changes
-
-which are a massive undertaking and currently not on the agenda. Your patches are welcome, however.
-
-Have a look at:
-* https://github.com/pchote/OpenRA/tree/voxels for Voxels
-* https://github.com/zzattack/ccmaps-net for the 3D terrain rendering
-* https://github.com/katzsmile/OpenRA for SHP(TS) rendering
