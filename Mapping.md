@@ -91,7 +91,7 @@ Players:
 * `Allies:` list of player names the player is allied with (type: string)
 * `Enemies:` list of player names the player has to defeat (type: string)
 
-More can be found at the [Trait Documentation](Trait Documentation). You can define new units and override all game rules. Some examples are collected below.
+More can be found at the [Trait Documentation](Traits). You can define new units and override all game rules. Some examples are collected below.
 
 ## Oil setting
 
