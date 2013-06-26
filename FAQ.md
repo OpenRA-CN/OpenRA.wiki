@@ -68,7 +68,7 @@ Please report yours to http://bugs.open-ra.org with the following crucial detail
 * If it's a crash, the contents of `exception.log`.
 
 # When will you release the next version?
-See [[Branches and Releases]] for more information about the release process.
+See [[Branches and Releases]] for more information about the release process. Also check the bug tracker for [milestones](https://github.com/OpenRA/OpenRA/issues/milestones) that block the next release.
 
 # How can I help?
 Get involved. There are a few ways you can do this.
