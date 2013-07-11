@@ -1,30 +1,23 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 14/05/2013 3:14:42 AM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 11.07.2013 21:17:15. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
-	RenderSimple:
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	ScreenShaker:
-	ResourceLayer:
-	Country:
-		Name:  # Type: String
-		Race:  # Type: String
+	EditorAppearance:
+		RelativeToTopLeft: False # Type: Boolean
+		UseTerrainPalette: False # Type: Boolean
+	Selectable:
 		Selectable: True # Type: Boolean
+		Priority: 10 # Type: Int32
+		Bounds:  # Type: Int32[]
+		Voice:  # Type: String
 	PlayerColorPalette: # Add this to the Player actor definition.
 		BasePalette:  # Type: String. The name of the palette to base off.
 		BaseName: player # Type: String. The prefix for the resulting player palettes
 		RemapIndex:  # Type: Int32[]. Remap these indices to player colors.
 		Ramp: 0.05 # Type: Single. Luminosity range to span.
 		AllowModifiers: True # Type: Boolean. Allow palette modifiers to change the palette.
-	Shroud:
-		Shroud: True # Type: Boolean
-		Fog: True # Type: Boolean
+	ResourceLayer:
 	SpatialBins:
 		BinSize: 8 # Type: Int32
 	ResourceType:
@@ -39,30 +32,47 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Sprites:  # Type: Sprite[][]
 		PaletteRef:  # Type: PaletteReference
 		PipColor: Yellow # Type: PipType
+	ScreenShaker:
+	Country:
+		Name:  # Type: String
+		Race:  # Type: String
+		Selectable: True # Type: Boolean
+	Shroud:
+		Shroud: True # Type: Boolean
+		Fog: True # Type: Boolean
 	CreatesShroud:
 		Range: 0 # Type: Int32
 	DebugPauseState:
-	Selectable:
-		Selectable: True # Type: Boolean
-		Priority: 10 # Type: Int32
-		Bounds:  # Type: Int32[]
-		Voice:  # Type: String
-	Waypoint:
-	ValidateOrder:
-	SelectionDecorations:
+	DrawLineToTarget:
+		Ticks: 60 # Type: Int32
+	RenderSprites:
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		Scale: 1 # Type: Single. Change the sprite image size.
+	RenderSimple:
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		Scale: 1 # Type: Single. Change the sprite image size.
 	EditorTilesetFilter:
 		RequireTilesets:  # Type: String[]
 		ExcludeTilesets:  # Type: String[]
 	RevealsShroud:
 		Range: 0 # Type: Int32
-	Armor:
-		Type:  # Type: String
-	EditorAppearance:
-		RelativeToTopLeft: False # Type: Boolean
-		UseTerrainPalette: False # Type: Boolean
+	Waypoint:
 	Health:
 		HP: 0 # Type: Int32
 		Radius: 10 # Type: Single
+	Armor:
+		Type:  # Type: String
+	SelectionDecorations:
+	BodyOrientation:
+		CameraPitch: 113 # Type: WAngle. Camera pitch for rotation calculations
+	PlayerResources:
+		InitialCash: 10000 # Type: Int32
+		InitialOre: 0 # Type: Int32
+		AdviceInterval: 250 # Type: Int32
 	DeveloperMode:
 		Cash: 20000 # Type: Int32
 		FastBuild: False # Type: Boolean
@@ -72,211 +82,76 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		UnlimitedPower: False # Type: Boolean
 		BuildAnywhere: False # Type: Boolean
 		ShowMuzzles: False # Type: Boolean
-	PlayerResources:
-		InitialCash: 10000 # Type: Int32
-		InitialOre: 0 # Type: Int32
-		AdviceInterval: 250 # Type: Int32
-	DebugResourceCash:
-	DebugResourceOre:
-	DebugResourceOreCapacity:
-	DrawLineToTarget:
-		Ticks: 60 # Type: Int32
+		ShowDebugGeometry: False # Type: Boolean
+	ValidateOrder:
 	CaptureNotification:
 		Notification: BuildingCaptured # Type: String
-	RepairsUnits:
-		ValuePercentage: 20 # Type: Int32
-		HpPerStep: 10 # Type: Int32
-		Interval: 24 # Type: Int32
-	Armament: # Allows you to attach weapons to the unit (use @IdentifierSuffix for > 1)
-		Weapon:  # Type: String. Has to be defined here and in weapons.yaml.
-		Turret: primary # Type: String
-		LegacyRecoil: 0 # Type: Int32. Move the turret backwards when firing.
-		FireDelay: 0 # Type: Int32. Time (in frames) until the weapon can fire again.
-		LocalOffset:  # Type: WRange[]. Muzzle position relative to turret or body. (forward, right, up) triples
-		LocalYaw:  # Type: WAngle[]. Muzzle yaw relative to turret or body.
-		Recoil: 0 # Type: WRange. Move the turret backwards when firing.
-		RecoilRecovery: 9 # Type: WRange. Recoil recovery per-frame
-	RenderRangeCircle:
-		RangeCircleType:  # Type: String
-	WithSmoke:
-	WithSpinner:
-		Name: spinner # Type: String
-		Offset: 0,0,0 # Type: WVec. Position relative to body
-	RenderUnitReload:
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	RenderUnitTurretedAim:
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	RenderInfantry:
-		MinIdleWaitTicks: 30 # Type: Int32
-		MaxIdleWaitTicks: 110 # Type: Int32
-		IdleAnimations:  # Type: String[]
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	WithBuildingExplosion:
-	RenderFlare:
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	RenderHarvester:
-		ImagesByFullness: harvempty,harvhalf,harv # Type: String[]
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	RenderBuildingWarFactory:
-		HasMakeAnimation: True # Type: Boolean
-		Origin: (0,0) # Type: float2
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	RenderBuildingCharge:
-		ChargeAudio: tslachg2.aud # Type: String
-		HasMakeAnimation: True # Type: Boolean
-		Origin: (0,0) # Type: float2
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	RenderEditorOnly:
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	RenderBuildingSeparateTurret:
-		HasMakeAnimation: True # Type: Boolean
-		Origin: (0,0) # Type: float2
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	WithRotor:
-		Offset: 0,0,0 # Type: WVec. Position relative to body
-		Id: rotor # Type: String
-	RenderBuildingTurreted:
-		HasMakeAnimation: True # Type: Boolean
-		Origin: (0,0) # Type: float2
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	RenderSpy:
-		MinIdleWaitTicks: 30 # Type: Int32
-		MaxIdleWaitTicks: 110 # Type: Int32
-		IdleAnimations:  # Type: String[]
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	RenderInfantryPanic:
-		MinIdleWaitTicks: 30 # Type: Int32
-		MaxIdleWaitTicks: 110 # Type: Int32
-		IdleAnimations:  # Type: String[]
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	WithMuzzleFlash:
-	WithShadow:
-	RenderBuildingSilo:
-		FillSteps: 49 # Type: Int32
-		HasMakeAnimation: True # Type: Boolean
-		Origin: (0,0) # Type: float2
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	RenderUnit:
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	RenderBuilding:
-		HasMakeAnimation: True # Type: Boolean
-		Origin: (0,0) # Type: float2
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	RenderBuildingWall:
-		HasMakeAnimation: True # Type: Boolean
-		Origin: (0,0) # Type: float2
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	RenderUnitTurreted:
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	ParachuteAttachment:
-		ParachuteSprite: parach # Type: String
-		Offset: 0,0 # Type: int2
 	Harvester:
 		Capacity: 28 # Type: Int32
+		LoadTicksPerBale: 4 # Type: Int32
 		UnloadTicksPerBale: 4 # Type: Int32
 		PipCount: 7 # Type: Int32
+		HarvestFacings: 0 # Type: Int32
 		Resources:  # Type: String[]
-		FullyLoadedSpeed: 0.85 # Type: Decimal
+		FullyLoadedSpeed: 0,85 # Type: Decimal
 		SearchFromProcRadius: 24 # Type: Int32
 		SearchFromOrderRadius: 12 # Type: Int32
-	CapturableBar: # Visualize the remaining CaptureCompleteTime from Capturable: trait.
-	AnnounceOnBuild:
-	Chronoshiftable:
-		ExplodeInstead: False # Type: Boolean
-	JamsMissiles:
-		Range: 0 # Type: Int32
-		AlliedMissiles: True # Type: Boolean
+	FreeActor:
+		# Player recives a unit for free once the building is placed. This also works for structures.
+		# If you want more than one unit to appear copy this section and assign IDs like FreeActor@2, ...
+		Actor:  # Type: String. Name of actor (use HARV if this trait is for refineries)
+		InitialActivity:  # Type: String
+		# What the unit should start doing. Warning: If this is not a harvester
+		# it will break if you use FindResources.
+		SpawnOffset: 0,0 # Type: int2. Offset relative to structure-center in 2D (e.g. 1, 2)
+		Facing: 0 # Type: Int32. Which direction the unit should face.
+	CrushableInfantry:
+		CrushSound: squish2.aud # Type: String
+		CorpseSequence: die-crushed # Type: String
+		CrushClasses: infantry # Type: String[]
+		WarnProbability: 75 # Type: Int32
+	SupplyTruck: # Donate money to building if it has the AcceptSupplies: trait.
+		Payload: 500 # Type: Int32. The amount of cash the owner of the building recieves.
+	TargetableSubmarine:
+		CloakedTargetTypes:  # Type: String[]
+		TargetTypes:  # Type: String[]
+	GpsDot:
+		String: Infantry # Type: String
+		IndicatorPalettePrefix: player # Type: String
+	Contrail:
+		Offset: 0,0,0 # Type: WVec. Position relative to body
+		TrailLength: 25 # Type: Int32
+		Color: 255,255,255,255 # Type: Color
+		UsePlayerColor: True # Type: Boolean
+	FrozenUnderFog:
+	HiddenUnderFog:
+	Passenger:
+		CargoType:  # Type: String
+		PipType: Green # Type: PipType
+		Weight: 1 # Type: Int32
+	Burns:
+		Anim: 1 # Type: String
+		Damage: 1 # Type: Int32
+		Interval: 8 # Type: Int32
+	Explodes:
+		Weapon: UnitExplode # Type: String
+		EmptyWeapon: UnitExplode # Type: String
 		Chance: 100 # Type: Int32
-	GivesBounty: # You get money for playing this actor.
-		Percentage: 10 # Type: Int32. Calculated by Cost or CustomSellValue so they have to be set to avoid crashes.
-		LevelMod: 125 # Type: Int32. Higher ranked units give higher bounties.
-		Stances: Neutral,Enemy # Type: Stance[]. Destroying creeps and enemies is rewarded.
-	CreateMPPlayers:
+		InfDeath:  # Type: Int32[]
+	CashTrickler: # Lets the actor generate cash in a set periodic time.
+		Period: 50 # Type: Int32. Amount of money to give each time.
+		Amount: 15 # Type: Int32. Number of ticks to wait between giving money.
+		ShowTicks: True # Type: Boolean. Whether to show the cash tick indicators (+$15 rising from actor).
+		CaptureAmount: 0 # Type: Int32. Amount of money awarded for capturing the actor.
+	LegacyCaptures: # This actor can capture other actors which have the LegacyCapturable: trait.
+		CaptureTypes: building # Type: String[]. Types of actors that it can capture, as long as the type also exists in the LegacyCapturable Type: trait.
+		Sabotage: True # Type: Boolean. Unit will do damage to the actor instead of capturing it. Unit is destroyed when sabotaging.
+		SabotageHPRemoval: 0.5 # Type: Single. Only used if Sabotage=true. Sabotage damage expressed as a percentage of enemy health removed.
+	GainsExperience:
+		CostThreshold: 2,4,8,16 # Type: Single[]. XP requirements for each level, as multiples of our own cost.
+		FirepowerModifier: 1,1,1,15,1,2,1,5 # Type: Single[]
+		ArmorModifier: 1,1,1,2,1,3,1,5 # Type: Single[]
+		SpeedModifier: 1,1,1,15,1,2,1,5 # Type: Decimal[]
 	OreRefinery:
 		DockOffset: 1,2 # Type: int2
 		ShowTicks: True # Type: Boolean
@@ -284,43 +159,38 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		TickVelocity: 2 # Type: Int32
 		TickRate: 10 # Type: Int32
 		DockAngle: 64 # Type: Int32
-	Allies02Script:
-	DesertShellmapScript:
-	DesertShellmapAutoUnload:
-	DefaultShellmapScript:
-	Allies04Script:
-	Allies04Hijackable:
-	Allies04RenderHijacked:
+	C4Demolition:
+		C4Delay: 45 # Type: Int32
+	Sellable: # Building can be sold
+		RefundPercent: 50 # Type: Int32
+	TakeCover:
+		ProneTime: 100 # Type: Int32
+		ProneDamage: 0.5 # Type: Single
+		ProneSpeed: 0,5 # Type: Decimal
+		ProneOffset: 85,0,-171 # Type: WVec
+		Turret: primary # Type: String
+		ROT: 255 # Type: Int32. Rate of Turning
+		InitialFacing: 128 # Type: Int32
+		AlignWhenIdle: False # Type: Boolean
+		Offset: 0,0,0 # Type: WVec. Muzzle position relative to turret or body. (forward, right, up) triples
+	RenderInfantryProne:
+		MinIdleWaitTicks: 30 # Type: Int32
+		MaxIdleWaitTicks: 110 # Type: Int32
+		IdleAnimations:  # Type: String[]
 		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
 		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	Allies04TrivialBuilding:
-	Allies04MaintainBuilding:
-		Player:  # Type: String
-	Allies04TransformOnLabInfiltrate:
-		ToActor:  # Type: String
-	Allies04HazyPaletteEffect:
-	MonsterTankMadnessScript:
-		FirstStartUnits:  # Type: String[]
-		SecondStartUnits:  # Type: String[]
-		ThirdStartUnits:  # Type: String[]
-		FirstBaseUnits:  # Type: String[]
-		CivilianEvacuees:  # Type: String[]
-	Soviet01ClassicScript:
-	Soviet01ClassicContainsActors:
-		Actors:  # Type: String[]
-	Allies03Script:
-	MissionObjectivesPanel:
-		ObjectivesPanel:  # Type: String
-	Survival01Script:
-	Allies01Script:
-	ScaredyCat:
-		PanicLength: 250 # Type: Int32
-		PanicSpeedModifier: 2 # Type: Decimal
-		AttackPanicChance: 20 # Type: Int32
+	ProvidesRadar:
+	JamsRadar:
+		Range: 0 # Type: Int32
+	Cloak:
+		InitialDelay: 10 # Type: Int32
+		CloakDelay: 30 # Type: Int32
+		CloakSound: subshow1.aud # Type: String
+		UncloakSound: subshow1.aud # Type: String
+		Palette: cloak # Type: String
+		UncloakOnMove: False # Type: Boolean
 	Bridge:
 		Long: False # Type: Boolean
 		RepairPropagationDelay: 20 # Type: Int32. Delay (in ticks) between repairing adjacent spans in long bridges
@@ -333,115 +203,135 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		ShorePieces: br1,br2 # Type: String[]
 		NorthOffset:  # Type: Int32[]
 		SouthOffset:  # Type: Int32[]
-	ActorLostNotification:
-		Notification: UnitLost # Type: String
-		NotifyAll: False # Type: Boolean
-	SpyToolTip:
-		Description:  # Type: String
-		Name:  # Type: String
-		Icon:  # Type: String. Defaults to actor name + icon suffix.
-	Spy:
-	IgnoresDisguise:
-	DontDestroyWhenInfiltrating:
-	ParaDrop:
-		LZRange: 4 # Type: Int32
-		ChuteSound: chute1.aud # Type: String
-	BridgeHut:
-	RenderJammerCircle:
-	ProductionBar: # Visualizes the remaining build time of actor produced here.
-	SelfHealing:
-		Step: 5 # Type: Int32
-		Ticks: 5 # Type: Int32
-		HealIfBelow: 0.5 # Type: Single
-		DamageCooldown: 0 # Type: Int32
-	Reloads: # Unit will reload its limited ammo itself.
-		Count: 0 # Type: Int32. How much ammo is reloaded after a certain period.
-		Period: 50 # Type: Int32. How long it takes to do so.
-	CrushableInfantry:
-		CrushSound: squish2.aud # Type: String
-		CorpseSequence: die-crushed # Type: String
-		CrushClasses: infantry # Type: String[]
-		WarnProbability: 75 # Type: Int32
-	AnnounceOnKill:
-	Burns:
-		Anim: 1 # Type: String
-		Damage: 1 # Type: Int32
-		Interval: 8 # Type: Int32
-	Husk:
-	FrozenUnderFog:
-	HiddenUnderFog:
-	AutoHeal: # Used together with AttackMedic: to make the healer do it's job automatically to nearby units.
-	DemoTruck:
+	ScaredyCat:
+		PanicLength: 250 # Type: Int32
+		PanicSpeedModifier: 2 # Type: Decimal
+		AttackPanicChance: 20 # Type: Int32
+	ChronoshiftPaletteEffect:
+	ContainsCrate:
+	DebugOverlay:
+	ResourceClaimLayer:
+	SmudgeLayer:
+		Type: Scorch # Type: String
+		Types: sc1,sc2,sc3,sc4,sc5,sc6 # Type: String[]
+		Depths: 1,1,1,1,1,1 # Type: Int32[]
+		SmokePercentage: 25 # Type: Int32
+		SmokeType: smoke_m # Type: String
+	PlayMusicOnMapLoad:
+		Music:  # Type: String
+		Loop: False # Type: Boolean
+	ChooseBuildTabOnSelect:
 	Invulnerable:
-	Infiltrates:
-		InfiltrateTypes: Cash,SupportPower,Exploration # Type: String[]
-	PaletteFromRGBA: # Creates a single color palette without any base palette file.
+	ProductionBar: # Visualizes the remaining build time of actor produced here.
+	PaletteFromCurrentTileset: # Loads the palette specified in the tileset definition
 		Name:  # Type: String. internal palette name
-		Tileset:  # Type: String. If defined, load the palette only for this tileset.
-		R: 0 # Type: Int32. red color component
-		G: 0 # Type: Int32. green color component
-		B: 0 # Type: Int32. blue color component
-		A: 255 # Type: Int32. alpha channel (transparency)
+		ShadowIndex:  # Type: Int32[]. Map listed indices to shadow. Ignores previous color.
 		AllowModifiers: True # Type: Boolean
-	Capturable: # This actor can be captured by a unit with Captures: trait.
-		Type: building # Type: String
-		AllowAllies: False # Type: Boolean
-		AllowNeutral: True # Type: Boolean
-		AllowEnemies: True # Type: Boolean
-		CaptureCompleteTime: 10 # Type: Int32
-		# Seconds it takes to change the owner.
-		# It stays neutral during this period. You might want to add a CapturableBar: trait, too.
+	FortLonestarScript:
+	Survival01Script:
+	DesertShellmapScript:
+	DesertShellmapAutoUnload:
+	Allies02Script:
+	Allies01Script:
+	Allies04Script:
+	Allies04Hijackable:
+	Allies04RenderHijacked:
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		Scale: 1 # Type: Single. Change the sprite image size.
+	Allies04TrivialBuilding:
+	Allies04MaintainBuilding:
+		Player:  # Type: String
+	Allies04TransformOnLabInfiltrate:
+		ToActor:  # Type: String
+	Allies04HazyPaletteEffect:
+	Survival02Script:
+	DefaultShellmapScript:
+	MonsterTankMadnessScript:
+		FirstStartUnits:  # Type: String[]
+		SecondStartUnits:  # Type: String[]
+		ThirdStartUnits:  # Type: String[]
+		FirstBaseUnits:  # Type: String[]
+		CivilianEvacuees:  # Type: String[]
+	Allies03Script:
+	MissionObjectivesPanel:
+		ObjectivesPanel:  # Type: String
+	Soviet01ClassicScript:
+	Soviet01ClassicContainsActors:
+		Actors:  # Type: String[]
+	Fake:
+	StoresOre:
+		PipCount: 0 # Type: Int32. Number of little squares used to display how filled unit is.
+		PipColor: Yellow # Type: PipType
+		Capacity: 0 # Type: Int32
+	Guard:
+	Guardable:
+		Range: 2 # Type: Int32
+	NukePaletteEffect:
+	RadarColorFromTerrain:
+		Terrain:  # Type: String
 	Mine:
 		CrushClasses:  # Type: String[]
 		AvoidFriendly: True # Type: Boolean
 		DetonateClasses:  # Type: String[]
 	MineImmune:
-	TargetableUnit:
-		TargetTypes:  # Type: String[]
-	Valued: # How much the unit is worth.
-		Cost: 0 # Type: Int32. Used in production, but also for bounties so remember to set it > 0 even for NPCs.
-	Tooltip: # Shown in the build palette widget.
-		Description:  # Type: String
-		Name:  # Type: String
-		Icon:  # Type: String. Defaults to actor name + icon suffix.
-	ProximityCapturable:
-		Permanent: False # Type: Boolean
-		Range: 5 # Type: Int32
-		MustBeClear: False # Type: Boolean
-		CaptorTypes: Vehicle,Tank,Infantry # Type: String[]
-	SeedsResource:
-		Interval: 75 # Type: Int32
-		ResourceType: Ore # Type: String
-		MaxRange: 100 # Type: Int32
-		AnimationInterval: 750 # Type: Int32
-	RepairableNear:
-		Buildings: spen,syrd # Type: String[]
-		CloseEnough: 4 # Type: Int32
-	CaptureNotification:
-		Notification: BuildingCaptured # Type: String
-	TargetableBuilding:
-		TargetTypes:  # Type: String[]
-	ShroudPalette: # Adds the hard-coded shroud palette to the game
-		Name: shroud # Type: String. Internal palette name
-		Type: Combined # Type: ShroudPaletteType. Palette type
-	ChronoshiftDeploy:
-		ChargeTime: 30 # Type: Int32
-		JumpDistance: 10 # Type: Int32
-	NukePaletteEffect:
-	GpsWatcher:
-	GpsPower:
-		RevealDelay: 0 # Type: Int32
-		ChargeTime: 0 # Type: Int32
-		Image:  # Type: String
-		Description:  # Type: String
-		LongDesc:  # Type: String
-		AllowMultiple: False # Type: Boolean
-		OneShot: False # Type: Boolean
-		BeginChargeSound:  # Type: String
-		EndChargeSound:  # Type: String
-		SelectTargetSound:  # Type: String
-		LaunchSound:  # Type: String
-		OrderName: GpsPowerInfoOrder # Type: String
+	TransformOnCapture:
+		IntoActor:  # Type: String
+		ForceHealthPercentage: 0 # Type: Int32
+		SkipMakeAnims: True # Type: Boolean
+	PathFinder:
+	Mobile: # Unit is able to move.
+		TerrainSpeeds:  # Type: Dictionary<String,TerrainInfo>. Set Water: 0 for ground units and lower the value on rough terrain.
+		Crushes:  # Type: String[]. e.g. crate, wall, infantry
+		WaitAverage: 5 # Type: Int32
+		WaitSpread: 2 # Type: Int32
+		InitialFacing: 128 # Type: Int32
+		ROT: 255 # Type: Int32. Rate of Turning
+		Speed: 1 # Type: Int32
+		OnRails: False # Type: Boolean
+		SharesCell: False # Type: Boolean. Allow multiple (infantry) units in one cell.
+		Altitude: 0 # Type: Int32
+	HackyAI:
+		Name: Unnamed Bot # Type: String
+		SquadSize: 8 # Type: Int32
+		AssignRolesInterval: 20 # Type: Int32
+		RushInterval: 600 # Type: Int32
+		AttackForceInterval: 30 # Type: Int32
+		RallypointTestBuilding: fact # Type: String
+		UnitQueues: Vehicle,Infantry,Plane,Ship,Aircraft # Type: String[]
+		ShouldRepairBuildings: True # Type: Boolean
+		UnitsToBuild:  # Type: Dictionary<String,Single>
+		BuildingFractions:  # Type: Dictionary<String,Single>
+		UnitsCommonNames:  # Type: Dictionary<String,String[]>
+		BuildingCommonNames:  # Type: Dictionary<String,String[]>
+		BuildingLimits:  # Type: Dictionary<String,Int32>
+	ActorLostNotification:
+		Notification: UnitLost # Type: String
+		NotifyAll: False # Type: Boolean
+	BaseBuilding: # Tag trait for construction yard and MCVs. Used by the cycle bases hotkey to identify actors.
+	HarvesterHuskModifier:
+		FullHuskActor:  # Type: String
+		FullnessThreshold: 50 # Type: Int32
+	ThrowsParticle:
+		Anim:  # Type: String
+		Offset: 0,0,0 # Type: WVec. Initial position relative to body
+		MinThrowRange: 256 # Type: WRange. Minimum distance to throw the particle
+		MaxThrowRange: 768 # Type: WRange. Maximum distance to throw the particle
+		MinThrowAngle: 85 # Type: WAngle. Minimum angle to throw the particle
+		MaxThrowAngle: 170 # Type: WAngle. Maximum angle to throw the particle
+		Velocity: 75 # Type: Int32. Speed to throw the particle (horizontal WPos/tick)
+		ROT: 15 # Type: Single. Maximum rotation rate
+	ParachuteAttachment:
+		ParachuteSprite: parach # Type: String
+		Offset: 0,0,0 # Type: WVec
+	Production: # This unit has access to build queues.
+		Produces:  # Type: String[]. e.g. Infantry, Vehicles, Aircraft, Buildings
+	Exit: # Where the unit should leave the building. Multiples are allowed if IDs are added: Exit@2, ...
+		SpawnOffset: 0,0 # Type: int2
+		ExitCell: 0,0 # Type: int2
+		Facing: -1 # Type: Int32
+	SupportPowerChargeBar:
 	ChronoshiftPower:
 		Range: 1 # Type: Int32
 		Duration: 30 # Type: Int32
@@ -457,34 +347,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
 		OrderName: ChronoshiftPowerInfoOrder # Type: String
-	NukePower:
-		MissileWeapon:  # Type: String
-		SpawnOffset: 0,0 # Type: int2
-		ChargeTime: 0 # Type: Int32
-		Image:  # Type: String
-		Description:  # Type: String
-		LongDesc:  # Type: String
-		AllowMultiple: False # Type: Boolean
-		OneShot: False # Type: Boolean
-		BeginChargeSound:  # Type: String
-		EndChargeSound:  # Type: String
-		SelectTargetSound:  # Type: String
-		LaunchSound:  # Type: String
-		OrderName: NukePowerInfoOrder # Type: String
-	SupportPowerManager:
-	SpyPlanePower:
-		RevealTime: 6 # Type: Int32
-		ChargeTime: 0 # Type: Int32
-		Image:  # Type: String
-		Description:  # Type: String
-		LongDesc:  # Type: String
-		AllowMultiple: False # Type: Boolean
-		OneShot: False # Type: Boolean
-		BeginChargeSound:  # Type: String
-		EndChargeSound:  # Type: String
-		SelectTargetSound:  # Type: String
-		LaunchSound:  # Type: String
-		OrderName: SpyPlanePowerInfoOrder # Type: String
 	ParatroopersPower:
 		DropItems:  # Type: String[]
 		UnitType: badr # Type: String
@@ -501,6 +363,74 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
 		OrderName: ParatroopersPowerInfoOrder # Type: String
+	IronCurtainPower:
+		Duration: 10 # Type: Int32
+		Range: 1 # Type: Int32
+		ChargeTime: 0 # Type: Int32
+		Image:  # Type: String
+		Description:  # Type: String
+		LongDesc:  # Type: String
+		AllowMultiple: False # Type: Boolean
+		OneShot: False # Type: Boolean
+		BeginChargeSound:  # Type: String
+		EndChargeSound:  # Type: String
+		SelectTargetSound:  # Type: String
+		LaunchSound:  # Type: String
+		OrderName: IronCurtainPowerInfoOrder # Type: String
+	SpyPlanePower:
+		RevealTime: 6 # Type: Int32
+		ChargeTime: 0 # Type: Int32
+		Image:  # Type: String
+		Description:  # Type: String
+		LongDesc:  # Type: String
+		AllowMultiple: False # Type: Boolean
+		OneShot: False # Type: Boolean
+		BeginChargeSound:  # Type: String
+		EndChargeSound:  # Type: String
+		SelectTargetSound:  # Type: String
+		LaunchSound:  # Type: String
+		OrderName: SpyPlanePowerInfoOrder # Type: String
+	GpsWatcher:
+	GpsPower:
+		RevealDelay: 0 # Type: Int32
+		ChargeTime: 0 # Type: Int32
+		Image:  # Type: String
+		Description:  # Type: String
+		LongDesc:  # Type: String
+		AllowMultiple: False # Type: Boolean
+		OneShot: False # Type: Boolean
+		BeginChargeSound:  # Type: String
+		EndChargeSound:  # Type: String
+		SelectTargetSound:  # Type: String
+		LaunchSound:  # Type: String
+		OrderName: GpsPowerInfoOrder # Type: String
+	SonarPulsePower:
+		ChargeTime: 0 # Type: Int32
+		Image:  # Type: String
+		Description:  # Type: String
+		LongDesc:  # Type: String
+		AllowMultiple: False # Type: Boolean
+		OneShot: False # Type: Boolean
+		BeginChargeSound:  # Type: String
+		EndChargeSound:  # Type: String
+		SelectTargetSound:  # Type: String
+		LaunchSound:  # Type: String
+		OrderName: SonarPulsePowerInfoOrder # Type: String
+	SupportPowerManager:
+	NukePower:
+		MissileWeapon:  # Type: String
+		SpawnOffset: 0,0,0 # Type: WVec
+		ChargeTime: 0 # Type: Int32
+		Image:  # Type: String
+		Description:  # Type: String
+		LongDesc:  # Type: String
+		AllowMultiple: False # Type: Boolean
+		OneShot: False # Type: Boolean
+		BeginChargeSound:  # Type: String
+		EndChargeSound:  # Type: String
+		SelectTargetSound:  # Type: String
+		LaunchSound:  # Type: String
+		OrderName: NukePowerInfoOrder # Type: String
 	AirstrikePower:
 		UnitType: badr.bomber # Type: String
 		FlareType:  # Type: String
@@ -516,59 +446,79 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
 		OrderName: AirstrikePowerInfoOrder # Type: String
-	IronCurtainPower:
-		Duration: 10 # Type: Int32
-		Range: 1 # Type: Int32
-		ChargeTime: 0 # Type: Int32
-		Image:  # Type: String
-		Description:  # Type: String
-		LongDesc:  # Type: String
-		AllowMultiple: False # Type: Boolean
-		OneShot: False # Type: Boolean
-		BeginChargeSound:  # Type: String
-		EndChargeSound:  # Type: String
-		SelectTargetSound:  # Type: String
-		LaunchSound:  # Type: String
-		OrderName: IronCurtainPowerInfoOrder # Type: String
-	SupportPowerChargeBar:
-	SonarPulsePower:
-		ChargeTime: 0 # Type: Int32
-		Image:  # Type: String
-		Description:  # Type: String
-		LongDesc:  # Type: String
-		AllowMultiple: False # Type: Boolean
-		OneShot: False # Type: Boolean
-		BeginChargeSound:  # Type: String
-		EndChargeSound:  # Type: String
-		SelectTargetSound:  # Type: String
-		LaunchSound:  # Type: String
-		OrderName: SonarPulsePowerInfoOrder # Type: String
-	GivesExperience:
-		Experience: -1 # Type: Int32. If -1, use the value of the unit cost.
-	CrateSpawner:
-		Minimum: 1 # Type: Int32. Minimum number of crates
-		Maximum: 255 # Type: Int32. Maximum number of crates
-		ValidGround: Clear,Rough,Road,Ore,Beach # Type: String[]. Which terrain types can we drop on?
-		ValidWater: Water # Type: String[]. Which terrain types count as water?
-		SpawnInterval: 180 # Type: Int32. Average time (seconds) between crate spawn
-		WaterChance: 0.2 # Type: Single. Chance of generating a water crate instead of a land crate
-	HarvesterHuskModifier:
-		FullHuskActor:  # Type: String
-		FullnessThreshold: 50 # Type: Int32
-	Cargo:
-		MaxWeight: 0 # Type: Int32
-		PipCount: 0 # Type: Int32
-		Types:  # Type: String[]
-		UnloadFacing: 0 # Type: Int32
-		InitialUnits:  # Type: String[]
-		minimalUnloadAltitude: 0 # Type: Int32
-	AppearsOnRadar:
-		UseLocation: False # Type: Boolean
-	Explodes:
-		Weapon: UnitExplode # Type: String
-		EmptyWeapon: UnitExplode # Type: String
-		Chance: 100 # Type: Int32
-		InfDeath:  # Type: Int32[]
+	GiveCashCrateAction:
+		Amount: 2000 # Type: Int32
+		UseCashTick: False # Type: Boolean
+		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
+		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
+		Notification:  # Type: String. Audio clip to play when the crate is collected.
+		ExcludedActorTypes:  # Type: String[]
+	SupportPowerCrateAction:
+		Proxy:  # Type: String
+		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
+		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
+		Notification:  # Type: String. Audio clip to play when the crate is collected.
+		ExcludedActorTypes:  # Type: String[]
+	HideMapCrateAction:
+		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
+		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
+		Notification:  # Type: String. Audio clip to play when the crate is collected.
+		ExcludedActorTypes:  # Type: String[]
+	RevealMapCrateAction:
+		IncludeAllies: False # Type: Boolean
+		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
+		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
+		Notification:  # Type: String. Audio clip to play when the crate is collected.
+		ExcludedActorTypes:  # Type: String[]
+	GiveUnitCrateAction:
+		Unit:  # Type: String
+		Owner:  # Type: String
+		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
+		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
+		Notification:  # Type: String. Audio clip to play when the crate is collected.
+		ExcludedActorTypes:  # Type: String[]
+	LevelUpCrateAction:
+		Levels: 1 # Type: Int32
+		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
+		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
+		Notification:  # Type: String. Audio clip to play when the crate is collected.
+		ExcludedActorTypes:  # Type: String[]
+	GiveMcvCrateAction:
+		NoBaseSelectionShares: 1000 # Type: Int32
+		Unit:  # Type: String
+		Owner:  # Type: String
+		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
+		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
+		Notification:  # Type: String. Audio clip to play when the crate is collected.
+		ExcludedActorTypes:  # Type: String[]
+	ExplodeCrateAction:
+		Weapon:  # Type: String
+		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
+		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
+		Notification:  # Type: String. Audio clip to play when the crate is collected.
+		ExcludedActorTypes:  # Type: String[]
+	HealUnitsCrateAction:
+		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
+		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
+		Notification:  # Type: String. Audio clip to play when the crate is collected.
+		ExcludedActorTypes:  # Type: String[]
+	CloakCrateAction:
+		InitialDelay: 10 # Type: Int32
+		CloakDelay: 30 # Type: Int32
+		CloakSound: subshow1.aud # Type: String
+		UncloakSound: subshow1.aud # Type: String
+		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
+		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
+		Notification:  # Type: String. Audio clip to play when the crate is collected.
+		ExcludedActorTypes:  # Type: String[]
+	AcceptsCloakCrate:
+	RepairsBridges:
+	RenderRangeCircle:
+		RangeCircleType:  # Type: String
+	CarpetBomb:
+		Weapon:  # Type: String
+		Range: 3 # Type: Int32
+	SpawnMapActors:
 	ConquestVictoryConditions:
 		NotificationDelay: 1500 # Type: Int32. Milliseconds
 	MustBeDestroyed: # Tag trait for things that must be destroyed for a short game to end.
@@ -576,135 +526,235 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		# Provides game mode information for players/observers.
 		# Goes on WorldActor - observers don't have a player it can live on.
 		ObjectivesPanel:  # Type: String
-	LightPaletteRotator: # Palette effect used for blinking "animations" on actors.
-		ExcludePalettes:  # Type: String[]
-	GainsExperience:
-		CostThreshold: 2,4,8,16 # Type: Single[]. XP requirements for each level, as multiples of our own cost.
-		FirepowerModifier: 1.1,1.15,1.2,1.5 # Type: Single[]
-		ArmorModifier: 1.1,1.2,1.3,1.5 # Type: Single[]
-		SpeedModifier: 1.1,1.15,1.2,1.5 # Type: Decimal[]
-	MPStartLocations:
-		InitialExploreRange: 5 # Type: Int32
-	SmudgeLayer:
-		Type: Scorch # Type: String
-		Types: sc1,sc2,sc3,sc4,sc5,sc6 # Type: String[]
-		Depths: 1,1,1,1,1,1 # Type: Int32[]
-		SmokePercentage: 25 # Type: Int32
-		SmokeType: smoke_m # Type: String
-	DebugOverlay:
-	ChooseBuildTabOnSelect:
-	PlayMusicOnMapLoad:
-		Music:  # Type: String
-		Loop: False # Type: Boolean
-	ResourceClaimLayer:
-	RadarColorFromTerrain:
-		Terrain:  # Type: String
-	EngineerRepair:
-	EngineerRepairable:
-	Minelayer:
-		Mine: minv # Type: String
-		RearmBuildings: fix # Type: String[]
-		MinefieldDepth: 1.5 # Type: Single
-	AutoTarget: # The actor will automatically engage the enemy when it is in range.
-		AllowMovement: True # Type: Boolean. It will try to hunt down the enemy if it is not set to defend.
-		ScanRadius: -1 # Type: Int32
-		InitialStance: AttackAnything # Type: UnitStance
-		MinimumScanTimeInterval: 3 # Type: Int32. Ticks to wait until next AutoTarget: attempt.
-		MaximumScanTimeInterval: 8 # Type: Int32. Ticks to wait until next AutoTarget: attempt.
-	AutoTargetIgnore: # Will not get automatically targeted by enemy (like walls)
-	DebugRetiliateAgainstAggressor:
-	DebugNextAutoTargetScanTime:
-	Buildable:
-		Prerequisites:  # Type: String[]
-		BuiltAt:  # Type: String[]
-		Owner:  # Type: String[]
-		Queue:  # Type: String
-		Hidden: False # Type: Boolean
-		BuildLimit: 0 # Type: Int32
-		BuildPaletteOrder: 9999 # Type: Int32
-		Hotkey:  # Type: String
-	HackyAI:
-		Name: Unnamed Bot # Type: String
-		SquadSize: 8 # Type: Int32
-		AssignRolesInterval: 20 # Type: Int32
-		RushInterval: 600 # Type: Int32
-		AttackForceInterval: 30 # Type: Int32
-		RallypointTestBuilding: fact # Type: String
-		UnitQueues: Vehicle,Infantry,Plane,Ship,Aircraft # Type: String[]
-		ShouldRepairBuildings: True # Type: Boolean
-		UnitsToBuild:  # Type: Dictionary<String,Single>
-		BuildingFractions:  # Type: Dictionary<String,Single>
-		UnitsCommonNames:  # Type: Dictionary<String,String[]>
-		BuildingCommonNames:  # Type: Dictionary<String,String[]>
-		BuildingLimits:  # Type: Dictionary<String,Int32>
-	DebugMuzzlePositions:
-	RenderShroudCircle:
-	Sellable: # Building can be sold
-		RefundPercent: 50 # Type: Int32
-	CloakPaletteEffect:
-	InfiltrateForExploration:
-	RenderDetectionCircle:
-	InfiltrateForCash:
-		Percentage: 50 # Type: Int32
-		Minimum: 500 # Type: Int32
-		SoundToVictim: credit1.aud # Type: String
+	TransformOnPassenger:
+		PassengerTypes:  # Type: String[]
+		OnEnter:  # Type: String
+		OnExit:  # Type: String
+		SkipMakeAnims: False # Type: Boolean
+		BecomeNeutral: False # Type: Boolean
+	SelfHealing:
+		Step: 5 # Type: Int32
+		Ticks: 5 # Type: Int32
+		HealIfBelow: 0.5 # Type: Single
+		DamageCooldown: 0 # Type: Int32
+		RequiresTech:  # Type: String
+	SelfHealingTech:
+		Type:  # Type: String
+	LegacyCapturable: # This actor can be captured by a unit with LegacyCaptures: trait.
+		Type: building # Type: String. Type of actor (the LegacyCaptures: trait defines what Types it can capture).
+		AllowAllies: False # Type: Boolean
+		AllowNeutral: True # Type: Boolean
+		AllowEnemies: True # Type: Boolean
+		CaptureThreshold: 0.5 # Type: Single. Health percentage the target must be at (or below) before it can be captured.
+	AcceptsSupplies: # Tag trait for SupplyTruck: actors.
+	PaletteFromRGBA: # Creates a single color palette without any base palette file.
+		Name:  # Type: String. internal palette name
+		Tileset:  # Type: String. If defined, load the palette only for this tileset.
+		R: 0 # Type: Int32. red color component
+		G: 0 # Type: Int32. green color component
+		B: 0 # Type: Int32. blue color component
+		A: 255 # Type: Int32. alpha channel (transparency)
+		AllowModifiers: True # Type: Boolean
+	LoadWidgetAtGameStart:
+		Widget:  # Type: String
+		ClearRoot: True # Type: Boolean
+	WithSpinner:
+		Sequence: spinner # Type: String. Sequence name to use
+		Offset: 0,0,0 # Type: WVec. Position relative to body
+	WithResources:
+		Sequence: resources # Type: String. Sequence name to use
+	WithTurret:
+		Sequence: turret # Type: String. Sequence name to use
+		AimSequence:  # Type: String. Sequence name to use when prepared to fire
+		Turret: primary # Type: String. Turreted 'Turret' key to display
+		Recoils: True # Type: Boolean. Render recoil
+	WithShadow:
+	RenderUnitReload:
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		Scale: 1 # Type: Single. Change the sprite image size.
+	RenderBuildingCharge:
+		ChargeAudio: tslachg2.aud # Type: String
+		HasMakeAnimation: True # Type: Boolean
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		Scale: 1 # Type: Single. Change the sprite image size.
+	RenderBuildingWarFactory:
+		HasMakeAnimation: True # Type: Boolean
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		Scale: 1 # Type: Single. Change the sprite image size.
+	RenderUnit:
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		Scale: 1 # Type: Single. Change the sprite image size.
+	RenderBuildingSilo:
+		HasMakeAnimation: True # Type: Boolean
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		Scale: 1 # Type: Single. Change the sprite image size.
+	RenderBuildingWall:
+		HasMakeAnimation: True # Type: Boolean
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		Scale: 1 # Type: Single. Change the sprite image size.
+	RenderInfantryPanic:
+		MinIdleWaitTicks: 30 # Type: Int32
+		MaxIdleWaitTicks: 110 # Type: Int32
+		IdleAnimations:  # Type: String[]
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		Scale: 1 # Type: Single. Change the sprite image size.
+	RenderHarvester:
+		ImagesByFullness: harv # Type: String[]
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		Scale: 1 # Type: Single. Change the sprite image size.
+	WithMuzzleFlash:
+	WithHarvestAnimation:
+		Sequence: harvest # Type: String. Sequence name to use
+		Offset: 0,0,0 # Type: WVec. Position relative to body
+		ZOffset: 0 # Type: Int32. Additional draw-order offset
+	WithVoxelTurret:
+		Sequence: turret # Type: String. Voxel sequence name to use
+		Turret: primary # Type: String. Turreted 'Turret' key to display
+	WithBuildingExplosion:
+	RenderFlare:
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		Scale: 1 # Type: Single. Change the sprite image size.
+	RenderEditorOnly:
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		Scale: 1 # Type: Single. Change the sprite image size.
+	WithVoxelWalkerBody:
+		TickRate: 5 # Type: Int32
+	RenderBuilding:
+		HasMakeAnimation: True # Type: Boolean
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		Scale: 1 # Type: Single. Change the sprite image size.
+	WithVoxelBody:
+	WithVoxelBarrel:
+		Sequence: barrel # Type: String. Voxel sequence name to use
+		Armament: primary # Type: String. Armament to use for recoil
+		LocalOffset: 0,0,0 # Type: WVec. Visual offset
+	WithRotor:
+		Offset: 0,0,0 # Type: WVec. Position relative to body
+		Id: rotor # Type: String
+	RenderInfantry:
+		MinIdleWaitTicks: 30 # Type: Int32
+		MaxIdleWaitTicks: 110 # Type: Int32
+		IdleAnimations:  # Type: String[]
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		Scale: 1 # Type: Single. Change the sprite image size.
+	RenderBuildingTurreted:
+		HasMakeAnimation: True # Type: Boolean
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		Scale: 1 # Type: Single. Change the sprite image size.
+	WithSmoke:
+	RenderVoxels:
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		NormalsPalette: normals # Type: String
+		Scale: 10 # Type: Single. Change the image size.
+		LightPitch: 142 # Type: WAngle
+		LightYaw: 682 # Type: WAngle
+		LightAmbientColor: 0,6,0,6,0,6 # Type: Single[]
+		LightDiffuseColor: 0,4,0,4,0,4 # Type: Single[]
+	RenderSpy:
+		MinIdleWaitTicks: 30 # Type: Int32
+		MaxIdleWaitTicks: 110 # Type: Int32
+		IdleAnimations:  # Type: String[]
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		Scale: 1 # Type: Single. Change the sprite image size.
+	AutoHeal: # Used together with AttackMedic: to make the healer do it's job automatically to nearby units.
+	AnnounceOnBuild:
+	ParaDrop:
+		LZRange: 4 # Type: Int32
+		ChuteSound: chute1.aud # Type: String
+	SeedsResource:
+		Interval: 75 # Type: Int32
+		ResourceType: Ore # Type: String
+		MaxRange: 100 # Type: Int32
+		AnimationInterval: 750 # Type: Int32
+	Reloads: # Unit will reload its limited ammo itself.
+		Count: 0 # Type: Int32. How much ammo is reloaded after a certain period.
+		Period: 50 # Type: Int32. How long it takes to do so.
+	ShroudPalette: # Adds the hard-coded shroud palette to the game
+		Name: shroud # Type: String. Internal palette name
+		Type: Combined # Type: ShroudPaletteType. Palette type
+	TargetableBuilding:
+		TargetTypes:  # Type: String[]
+	DemoTruck:
+	AttackFrontal: # Unit got to face the target
+		FacingTolerance: 1 # Type: Int32
+		CanAttackGround: True # Type: Boolean
+		Cursor: attack # Type: String
+	AttackLeap:
+		Speed: 426 # Type: WRange. Leap speed (in units/tick).
+		Angle: 56 # Type: WAngle
+		FacingTolerance: 1 # Type: Int32
+		CanAttackGround: True # Type: Boolean
+		Cursor: attack # Type: String
+	AttackMedic:
+		# Give the unit a "heal-weapon" that attacks friendly targets if they are damaged.
+		# It conflicts with any other weapon or Attack*: trait because it will hurt friendlies during the
+		# heal process then. It also won't work with buildings (use RepairsUnits: for them)
+		FacingTolerance: 1 # Type: Int32
+		CanAttackGround: True # Type: Boolean
+		Cursor: attack # Type: String
+	AttackPopupTurreted:
+		CloseDelay: 125 # Type: Int32
+		DefaultFacing: 0 # Type: Int32
+		ClosedDamageMultiplier: 0.5 # Type: Single
+		CanAttackGround: True # Type: Boolean
+		Cursor: attack # Type: String
+	AttackTurreted:
+		CanAttackGround: True # Type: Boolean
+		Cursor: attack # Type: String
+	AttackLoyalty:
+		FacingTolerance: 1 # Type: Int32
+		CanAttackGround: True # Type: Boolean
+		Cursor: attack # Type: String
+	AttackTesla:
+		MaxCharges: 3 # Type: Int32
+		ReloadTime: 120 # Type: Int32
+		CanAttackGround: True # Type: Boolean
+		Cursor: attack # Type: String
+	AttackOmni:
+		CanAttackGround: True # Type: Boolean
+		Cursor: attack # Type: String
+	AttackWander:
+		MoveRadius: 4 # Type: Int32
+	LimitedAmmo:
+		Ammo: 0 # Type: Int32
+		PipCount: 0 # Type: Int32. Defaults to value in Ammo.
+		ReloadTicks: 50 # Type: Int32. Time to reload measured in ticks.
+	CreateMPPlayers:
 	StrategicPoint:
 	StrategicVictoryConditions:
 		TicksToHold: 7500 # Type: Int32
 		ResetOnHoldLost: True # Type: Boolean
 		RatioRequired: 0.5 # Type: Single
-	EmitInfantryOnSell:
-		ValuePercent: 40 # Type: Single
-		MinHpPercent: 30 # Type: Single
-		ActorTypes: e1 # Type: String[]
-	Fake:
-	ChronoshiftPaletteEffect:
-	TeslaInstantKills:
-	C4Demolition:
-		C4Delay: 45 # Type: Int32
-	PaletteFromFile:
-		Name:  # Type: String. internal palette name
-		Tileset:  # Type: String. If defined, load the palette only for this tileset.
-		Filename:  # Type: String. filename to load
-		ShadowIndex:  # Type: Int32[]. Map listed indices to shadow. Ignores previous color.
-		AllowModifiers: True # Type: Boolean
-	FallsToEarth:
-		Explosion:  # Type: String
-		Spins: True # Type: Boolean
-		Moves: False # Type: Boolean
-	ReturnOnIdle:
-	FlyAwayOnIdle:
-	EjectOnDeath:
-		PilotActor: E1 # Type: String
-		SuccessRate: 50 # Type: Int32
-		ChuteSound: chute1.aud # Type: String
-	Plane:
-		CruiseAltitude: 30 # Type: Int32
-		RepairBuildings: fix # Type: String[]
-		RearmBuildings: hpad,afld # Type: String[]
-		InitialFacing: 128 # Type: Int32
-		ROT: 255 # Type: Int32
-		Speed: 1 # Type: Int32
-		LandableTerrainTypes:  # Type: String[]
-	TargetableAircraft:
-		GroundedTargetTypes:  # Type: String[]
-		TargetTypes:  # Type: String[]
-	DebugAircraftFacing:
-	DebugAircraftSubPxX:
-	DebugAircraftSubPxY:
-	DebugAircraftAltitude:
-	Aircraft:
-		CruiseAltitude: 30 # Type: Int32
-		RepairBuildings: fix # Type: String[]
-		RearmBuildings: hpad,afld # Type: String[]
-		InitialFacing: 128 # Type: Int32
-		ROT: 255 # Type: Int32
-		Speed: 1 # Type: Int32
-		LandableTerrainTypes:  # Type: String[]
-	AttackHeli:
-		FacingTolerance: 1 # Type: Int32
-		CanAttackGround: True # Type: Boolean
-		Cursor: attack # Type: String
 	AttackPlane:
 		FacingTolerance: 1 # Type: Int32
 		CanAttackGround: True # Type: Boolean
@@ -720,57 +770,74 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		ROT: 255 # Type: Int32
 		Speed: 1 # Type: Int32
 		LandableTerrainTypes:  # Type: String[]
-	Mobile: # Unit is able to move.
-		TerrainSpeeds:  # Type: Dictionary<String,TerrainInfo>. Set Water: 0 for ground units and lower the value on rough terrain.
-		Crushes:  # Type: String[]. e.g. crate, wall, infantry
-		WaitAverage: 5 # Type: Int32
-		WaitSpread: 2 # Type: Int32
+	ReturnOnIdle:
+	FlyAwayOnIdle:
+	AttackHeli:
+		FacingTolerance: 1 # Type: Int32
+		CanAttackGround: True # Type: Boolean
+		Cursor: attack # Type: String
+	Plane:
+		CruiseAltitude: 30 # Type: Int32
+		RepairBuildings: fix # Type: String[]
+		RearmBuildings: hpad,afld # Type: String[]
 		InitialFacing: 128 # Type: Int32
-		ROT: 255 # Type: Int32. Rate of Turning
+		ROT: 255 # Type: Int32
 		Speed: 1 # Type: Int32
-		OnRails: False # Type: Boolean
-		SharesCell: False # Type: Boolean. Allow multiple (infantry) units in one cell.
-		Altitude: 0 # Type: Int32
-		SubCellOffsets: System.Collections.Generic.Dictionary`2[OpenRA.SubCell,OpenRA.PVecInt] # Type: Dictionary<SubCell,PVecInt>
-	PathFinder:
-	Passenger:
-		CargoType:  # Type: String
-		PipType: Green # Type: PipType
-		Weight: 1 # Type: Int32
+		LandableTerrainTypes:  # Type: String[]
+	Aircraft:
+		CruiseAltitude: 30 # Type: Int32
+		RepairBuildings: fix # Type: String[]
+		RearmBuildings: hpad,afld # Type: String[]
+		InitialFacing: 128 # Type: Int32
+		ROT: 255 # Type: Int32
+		Speed: 1 # Type: Int32
+		LandableTerrainTypes:  # Type: String[]
+	TargetableAircraft:
+		GroundedTargetTypes:  # Type: String[]
+		TargetTypes:  # Type: String[]
+	FallsToEarth:
+		Explosion: UnitExplode # Type: String
+		Spins: True # Type: Boolean
+		Moves: False # Type: Boolean
+	EjectOnDeath:
+		PilotActor: E1 # Type: String
+		SuccessRate: 50 # Type: Int32
+		ChuteSound: chute1.aud # Type: String
+	AutoTarget: # The actor will automatically engage the enemy when it is in range.
+		AllowMovement: True # Type: Boolean. It will try to hunt down the enemy if it is not set to defend.
+		ScanRadius: -1 # Type: Int32. Set to a value >1 to override weapons maximum range for this.
+		InitialStance: AttackAnything # Type: UnitStance
+		MinimumScanTimeInterval: 3 # Type: Int32. Ticks to wait until next AutoTarget: attempt.
+		MaximumScanTimeInterval: 8 # Type: Int32. Ticks to wait until next AutoTarget: attempt.
+	AutoTargetIgnore: # Will not get automatically targeted by enemy (like walls)
+	ProximityCapturable:
+		Permanent: False # Type: Boolean
+		Range: 5 # Type: Int32
+		MustBeClear: False # Type: Boolean
+		CaptorTypes: Vehicle,Tank,Infantry # Type: String[]
+	PrimaryBuilding: # Used together with ClassicProductionQueue.
 	CrateAction:
 		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
 		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
 		Notification:  # Type: String. Audio clip to play when the crate is collected.
 		ExcludedActorTypes:  # Type: String[]
-	LeavesHusk:
-		HuskActor:  # Type: String
-	BridgeLayer:
-		Bridges: bridge1,bridge2 # Type: String[]
-	Production: # This unit has access to build queues.
-		Produces:  # Type: String[]. e.g. Infantry, Vehicles, Aircraft, Buildings
-	Exit: # Where the unit should leave the building. Multiples are allowed if IDs are added: Exit@2, ...
-		SpawnOffset: 0,0 # Type: int2
-		ExitCell: 0,0 # Type: int2
-		Facing: -1 # Type: Int32
-	SpawnMapActors:
-	StoresOre:
-		PipCount: 0 # Type: Int32. Number of little squares used to display how filled unit is.
-		PipColor: Yellow # Type: PipType
-		Capacity: 0 # Type: Int32
-	FreeActor:
-		# Player recives a unit for free once the building is placed. This also works for structures.
-		# If you want more than one unit to appear copy this section and assign IDs like FreeActor@2, ...
-		Actor:  # Type: String. Name of actor (use HARV if this trait is for refineries)
-		InitialActivity:  # Type: String
-		# What the unit should start doing. Warning: If this is not a harvester
-		# it will break if you use FindResources.
-		SpawnOffset: 0,0 # Type: int2. Offset relative to structure-center in 2D (e.g. 1, 2)
-		Facing: 0 # Type: Int32. Which direction the unit should face.
-	CanPowerDown:
-	DeadBuildingState:
-		LingerTime: 20 # Type: Int32
-	PowerManager:
-		AdviceInterval: 250 # Type: Int32
+	InfiltrateForSupportPower:
+		Proxy:  # Type: String
+	LightPaletteRotator: # Palette effect used for blinking "animations" on actors.
+		ExcludePalettes:  # Type: String[]
+	ProximityCaptor:
+		Types:  # Type: String[]
+	BelowUnits:
+	DetectCloaked:
+		Range: 5 # Type: Int32
+	CaptureNotification:
+		Notification: BuildingCaptured # Type: String
+	TargetableUnit:
+		TargetTypes:  # Type: String[]
+	BaseProvider:
+		Range: 10 # Type: Int32
+		Cooldown: 0 # Type: Int32
+		InitialDelay: 0 # Type: Int32
 	ShakeOnDeath:
 		Intensity: 10 # Type: Int32
 	CustomBuildTimeValue: # Overrides the build time calculated by actor value.
@@ -778,8 +845,12 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	SoundOnDamageTransition:
 		DamagedSound:  # Type: String
 		DestroyedSound:  # Type: String
-	LineBuild: # Place the second actor in line to build more of the same at once (used for walls).
-		Range: 5 # Type: Int32. The maximum allowed length of the line.
+	CanPowerDown:
+	PowerManager:
+		AdviceInterval: 250 # Type: Int32
+	DeadBuildingState:
+		LingerTime: 20 # Type: Int32
+	BuildingInfluence:
 	GivesBuildableArea: # Remove this trait to limit base-walking by cheap or defensive buildings.
 	Building:
 		Power: 0 # Type: Int32. If negative, it will drain power, if positive, it will provide power.
@@ -790,191 +861,43 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		RequiresBaseProvider: False # Type: Boolean
 		BuildSounds: placbldg.aud,build5.aud # Type: String[]
 		SellSounds: cashturn.aud # Type: String[]
+	LineBuild: # Place the second actor in line to build more of the same at once (used for walls).
+		Range: 5 # Type: Int32. The maximum allowed length of the line.
+	RequiresPower:
+	CustomSellValue: # Allow a non-standard sell/repair value to avoid buy-sell exploits.
+		Value: 0 # Type: Int32
 	BibLayer:
 		BibTypes: bib3,bib2,bib1 # Type: String[]
 		BibWidths: 2,3,4 # Type: Int32[]
 	Bib:
+	Wall:
+		CrushClasses:  # Type: String[]
+		CrushSound:  # Type: String
 	RepairableBuilding: # Building can be repaired by the repair button.
 		RepairPercent: 20 # Type: Int32
 		RepairInterval: 24 # Type: Int32
 		RepairStep: 7 # Type: Int32
 		IndicatorPalettePrefix: player # Type: String
-	BaseProvider:
-		Range: 10 # Type: Single
-		Cooldown: 0 # Type: Int32
-		InitialDelay: 0 # Type: Int32
-	CustomSellValue: # Allow a non-standard sell/repair value to avoid buy-sell exploits.
-		Value: 0 # Type: Int32
-	Wall:
-		CrushClasses:  # Type: String[]
-		CrushSound:  # Type: String
-	BuildingInfluence:
-	RequiresPower:
-	TransformOnCapture:
-		IntoActor:  # Type: String
-		ForceHealthPercentage: 0 # Type: Int32
-		SkipMakeAnims: True # Type: Boolean
-	PrimaryBuilding: # Used together with ClassicProductionQueue.
-	Reservable:
-	Crate:
-		Lifetime: 5 # Type: Int32
-		TerrainTypes:  # Type: String[]
-	RepairsBridges:
-	TakeCover:
-		ProneTime: 100 # Type: Int32
-		ProneDamage: 0.5 # Type: Single
-		ProneSpeed: 0.5 # Type: Decimal
-		ProneOffset: 85,0,-171 # Type: WVec
-		Turret: primary # Type: String
-		ROT: 255 # Type: Int32. Rate of Turning
-		InitialFacing: 128 # Type: Int32
-		AlignWhenIdle: False # Type: Boolean
-		Offset: 0,0,0 # Type: WVec. Muzzle position relative to turret or body. (forward, right, up) triples
-	RenderInfantryProne:
-		MinIdleWaitTicks: 30 # Type: Int32
-		MaxIdleWaitTicks: 110 # Type: Int32
-		IdleAnimations:  # Type: String[]
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	DetectCloaked:
-		Range: 5 # Type: Int32
-	SupplyTruck: # Donate money to building if it has the AcceptSupplies: trait.
-		Payload: 500 # Type: Int32. The amount of cash the owner of the building recieves.
-	CarpetBomb:
-		Weapon:  # Type: String
-		Range: 3 # Type: Int32
-	ProximityCaptor:
-		Types:  # Type: String[]
-	CashTrickler: # Let's the object generate cash in a set periodic time.
-		Period: 50 # Type: Int32. Amount of money to give each time.
-		Amount: 15 # Type: Int32. Number of ticks to wait between giving money.
-		ShowTicks: True # Type: Boolean. Whether to show the cash tick indicators (+$15 rising from actor).
-		TickLifetime: 30 # Type: Int32. How long the cash tick indicator should be shown for.
-		TickVelocity: 1 # Type: Int32. Pixels/tick upward movement of the cash tick indicator.
-	PaletteFromCurrentTileset: # Loads the palette specified in the tileset definition
-		Name:  # Type: String. internal palette name
-		ShadowIndex:  # Type: Int32[]. Map listed indices to shadow. Ignores previous color.
-		AllowModifiers: True # Type: Boolean
-	LoadWidgetAtGameStart:
-		Widget:  # Type: String
-		ClearRoot: True # Type: Boolean
-	TransformOnPassenger:
-		PassengerTypes:  # Type: String[]
-		OnEnter:  # Type: String
-		OnExit:  # Type: String
-		SkipMakeAnims: False # Type: Boolean
-		BecomeNeutral: False # Type: Boolean
-	ProvidesRadar:
-	JamsRadar:
-		Range: 0 # Type: Int32
-	Transforms:
-		IntoActor:  # Type: String
-		Offset: 0,0 # Type: int2
-		Facing: 96 # Type: Int32
-		TransformSounds:  # Type: String[]
-		NoTransformSounds:  # Type: String[]
-	LimitedAmmo:
-		Ammo: 0 # Type: Int32
-		PipCount: 0 # Type: Int32. Defaults to value in Ammo.
-		ReloadTicks: 50 # Type: Int32. Time to reload measured in ticks.
+	EmitCargoOnSell:
+	InfiltrateForCash:
+		Percentage: 50 # Type: Int32
+		Minimum: 500 # Type: Int32
+		SoundToVictim: credit1.aud # Type: String
 	SmokeTrailWhenDamaged:
 		Offset: 0,0,0 # Type: WVec. Position relative to body
 		Interval: 3 # Type: Int32
 		Sprite: smokey # Type: String
-	TargetableSubmarine:
-		CloakedTargetTypes:  # Type: String[]
-		TargetTypes:  # Type: String[]
-	InfiltrateForSupportPower:
-		Proxy:  # Type: String
-	Turreted:
-		Turret: primary # Type: String
-		ROT: 255 # Type: Int32. Rate of Turning
-		InitialFacing: 128 # Type: Int32
-		AlignWhenIdle: False # Type: Boolean
-		Offset: 0,0,0 # Type: WVec. Muzzle position relative to turret or body. (forward, right, up) triples
-	Cloak:
-		InitialDelay: 10 # Type: Int32
-		CloakDelay: 30 # Type: Int32
-		CloakSound: subshow1.aud # Type: String
-		UncloakSound: subshow1.aud # Type: String
-		Palette: cloak # Type: String
-		UncloakOnMove: False # Type: Boolean
-	BaseBuilding: # Tag trait for construction yard and MCVs. Used by the cycle bases hotkey to identify actors.
-	GiveMcvCrateAction:
-		NoBaseSelectionShares: 1000 # Type: Int32
-		Unit:  # Type: String
-		Owner:  # Type: String
-		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
-		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
-		Notification:  # Type: String. Audio clip to play when the crate is collected.
-		ExcludedActorTypes:  # Type: String[]
-	RevealMapCrateAction:
-		IncludeAllies: False # Type: Boolean
-		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
-		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
-		Notification:  # Type: String. Audio clip to play when the crate is collected.
-		ExcludedActorTypes:  # Type: String[]
-	ExplodeCrateAction:
-		Weapon:  # Type: String
-		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
-		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
-		Notification:  # Type: String. Audio clip to play when the crate is collected.
-		ExcludedActorTypes:  # Type: String[]
-	CloakCrateAction:
-		InitialDelay: 10 # Type: Int32
-		CloakDelay: 30 # Type: Int32
-		CloakSound: subshow1.aud # Type: String
-		UncloakSound: subshow1.aud # Type: String
-		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
-		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
-		Notification:  # Type: String. Audio clip to play when the crate is collected.
-		ExcludedActorTypes:  # Type: String[]
-	AcceptsCloakCrate:
-	SupportPowerCrateAction:
-		Proxy:  # Type: String
-		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
-		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
-		Notification:  # Type: String. Audio clip to play when the crate is collected.
-		ExcludedActorTypes:  # Type: String[]
-	HealUnitsCrateAction:
-		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
-		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
-		Notification:  # Type: String. Audio clip to play when the crate is collected.
-		ExcludedActorTypes:  # Type: String[]
-	LevelUpCrateAction:
-		Levels: 1 # Type: Int32
-		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
-		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
-		Notification:  # Type: String. Audio clip to play when the crate is collected.
-		ExcludedActorTypes:  # Type: String[]
-	HideMapCrateAction:
-		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
-		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
-		Notification:  # Type: String. Audio clip to play when the crate is collected.
-		ExcludedActorTypes:  # Type: String[]
-	GiveUnitCrateAction:
-		Unit:  # Type: String
-		Owner:  # Type: String
-		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
-		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
-		Notification:  # Type: String. Audio clip to play when the crate is collected.
-		ExcludedActorTypes:  # Type: String[]
-	GiveCashCrateAction:
-		Amount: 2000 # Type: Int32
-		UseCashTick: False # Type: Boolean
-		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
-		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
-		Notification:  # Type: String. Audio clip to play when the crate is collected.
-		ExcludedActorTypes:  # Type: String[]
-	ContainsCrate:
-	Captures:
-		CaptureTypes: building # Type: String[]
-		WastedAfterwards: True # Type: Boolean
-		Sabotage: False # Type: Boolean
+		MinDamage: Heavy # Type: DamageState
+	JamsMissiles:
+		Range: 0 # Type: Int32
+		AlliedMissiles: True # Type: Boolean
+		Chance: 100 # Type: Int32
+	RenderJammerCircle:
+	DebugMuzzlePositions:
+	RepairsUnits:
+		ValuePercentage: 20 # Type: Int32
+		HpPerStep: 10 # Type: Int32
+		Interval: 24 # Type: Int32
 	CrateDrop:
 		Minimum: 1 # Type: Int32. Minimum number of crates
 		Maximum: 255 # Type: Int32. Maximum number of crates
@@ -984,48 +907,147 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		WaterChance: 0.2 # Type: Single. Chance of generating a water crate instead of a land crate
 		CrateActor: crate # Type: String
 		DeliveryAircraft: badr # Type: String
-	ThrowsParticle:
-		Anim:  # Type: String
-		Offset: 0,0,0 # Type: WVec. Initial position relative to body
-		ThrowRange: 768 # Type: WRange. Maximum distance to throw the particle
-		ThrowHeight: 256 # Type: WRange. Maximum height to throw the particle
-		Length: 15 # Type: Int32. Number of ticks to animate
-		ROT: 15 # Type: Single. Maximum rotation rate
-	AcceptsSupplies: # Tag trait for SupplyTruck: actors.
-	BaseAttackNotifier:
-		NotifyInterval: 30 # Type: Int32
-	TechTree:
-	ProvidesCustomPrerequisite:
-		Prerequisite:  # Type: String
+	Cargo:
+		MaxWeight: 0 # Type: Int32
+		PipCount: 0 # Type: Int32
+		Types:  # Type: String[]
+		UnloadFacing: 0 # Type: Int32
+		InitialUnits:  # Type: String[]
+		minimalUnloadAltitude: 0 # Type: Int32
+	BridgeLayer:
+		Bridges: bridge1,bridge2 # Type: String[]
+	PaletteFromFile:
+		Name:  # Type: String. internal palette name
+		Tileset:  # Type: String. If defined, load the palette only for this tileset.
+		Filename:  # Type: String. filename to load
+		ShadowIndex:  # Type: Int32[]. Map listed indices to shadow. Ignores previous color.
+		AllowModifiers: True # Type: Boolean
+	SpawnMPUnits:
+		InitialUnit: mcv # Type: String
+		Faction:  # Type: String
+	Transforms:
+		IntoActor:  # Type: String
+		Offset: 0,0 # Type: int2
+		Facing: 96 # Type: Int32
+		TransformSounds:  # Type: String[]
+		NoTransformSounds:  # Type: String[]
+	Husk:
+	AppearsOnRadar:
+		UseLocation: False # Type: Boolean
+	Buildable:
+		Prerequisites:  # Type: String[]
+		Owner:  # Type: String[]
+		Queue:  # Type: String
+		Hidden: False # Type: Boolean
+		BuildLimit: 0 # Type: Int32
+		BuildPaletteOrder: 9999 # Type: Int32
+		Hotkey:  # Type: String
+	Turreted:
+		Turret: primary # Type: String
+		ROT: 255 # Type: Int32. Rate of Turning
+		InitialFacing: 128 # Type: Int32
+		AlignWhenIdle: False # Type: Boolean
+		Offset: 0,0,0 # Type: WVec. Muzzle position relative to turret or body. (forward, right, up) triples
+	CapturableBar: # Visualize the remaining CaptureCompleteTime from Capturable: trait.
+	Armament: # Allows you to attach weapons to the unit (use @IdentifierSuffix for > 1)
+		Name: primary # Type: String
+		Weapon:  # Type: String. Has to be defined here and in weapons.yaml.
+		Turret: primary # Type: String
+		FireDelay: 0 # Type: Int32. Time (in frames) until the weapon can fire again.
+		LocalOffset:  # Type: WRange[]. Muzzle position relative to turret or body. (forward, right, up) triples
+		LocalYaw:  # Type: WAngle[]. Muzzle yaw relative to turret or body.
+		Recoil: 0 # Type: WRange. Move the turret backwards when firing.
+		RecoilRecovery: 9 # Type: WRange. Recoil recovery per-frame
+	WaterPaletteRotation: # Palette effect used for sprinkle "animations" on terrain tiles.
+		ExcludePalettes:  # Type: String[]
+	Repairable:
+		RepairBuildings: fix # Type: String[]
+	SpyToolTip:
+		Description:  # Type: String
+		Name:  # Type: String
+		Icon:  # Type: String. Defaults to actor name + icon suffix.
+	Spy:
+	IgnoresDisguise:
+	EmitInfantryOnSell:
+		ValuePercent: 40 # Type: Single
+		MinHpPercent: 30 # Type: Single
+		ActorTypes: e1 # Type: String[]
+	VoxelNormalsPalette:
+		Name: normals # Type: String
+		Type: TiberianSun # Type: NormalType
+	CrateSpawner:
+		Minimum: 1 # Type: Int32. Minimum number of crates
+		Maximum: 255 # Type: Int32. Maximum number of crates
+		ValidGround: Clear,Rough,Road,Ore,Beach # Type: String[]. Which terrain types can we drop on?
+		ValidWater: Water # Type: String[]. Which terrain types count as water?
+		SpawnInterval: 180 # Type: Int32. Average time (seconds) between crate spawn
+		WaterChance: 0.2 # Type: Single. Chance of generating a water crate instead of a land crate
+	MPStartLocations:
+		InitialExploreRange: 5 # Type: Int32
+	AttackMove:
+		JustMove: False # Type: Boolean
+	Captures: # This actor can capture other actors which have the Capturable: trait.
+		CaptureTypes: building # Type: String[]. Types of actors that it can capture, as long as the type also exists in the Capturable Type: trait.
+		ConsumeActor: False # Type: Boolean. Destroy the unit after capturing.
+	GivesBounty: # You get money for playing this actor.
+		Percentage: 10 # Type: Int32. Calculated by Cost or CustomSellValue so they have to be set to avoid crashes.
+		LevelMod: 125 # Type: Int32. Higher ranked units give higher bounties.
+		Stances: Neutral,Enemy # Type: Stance[]. Destroying creeps and enemies is rewarded.
+	Minelayer:
+		Mine: minv # Type: String
+		RearmBuildings: fix # Type: String[]
+		MinefieldDepth: 1.5 # Type: Single
+	Chronoshiftable:
+		ExplodeInstead: False # Type: Boolean
+	PlayerPaletteFromCurrentTileset:
+		Name:  # Type: String. internal palette name
+		ShadowIndex:  # Type: Int32[]. Map listed indices to shadow.
+		AllowModifiers: True # Type: Boolean. Apply palette rotatotors or not.
+	GivesExperience:
+		Experience: -1 # Type: Int32. If -1, use the value of the unit cost.
+	LeavesHusk:
+		HuskActor:  # Type: String
+	InfiltrateForExploration:
+	RallyPoint: # Used to waypoint units after production or repair is finished.
+		RallyPoint: 1,3 # Type: Int32[]
+		IndicatorPalettePrefix: player # Type: String
+	RenderShroudCircle:
+	Valued: # How much the unit is worth.
+		Cost: 0 # Type: Int32. Used in production, but also for bounties so remember to set it > 0 even for NPCs.
+	Tooltip: # Shown in the build palette widget.
+		Description:  # Type: String
+		Name:  # Type: String
+		Icon:  # Type: String. Defaults to actor name + icon suffix.
+	RenderDetectionCircle:
+	IronCurtainable:
+	Capturable: # This actor can be captured by a unit with Captures: trait.
+		Type: building # Type: String. Type of actor (the Captures: trait defines what Types it can capture).
+		AllowAllies: False # Type: Boolean
+		AllowNeutral: True # Type: Boolean
+		AllowEnemies: True # Type: Boolean
+		CaptureCompleteTime: 15 # Type: Int32
+		# Seconds it takes to change the owner.
+		# You might want to add a CapturableBar: trait, too.
+	CloakPaletteEffect:
+	AnnounceOnKill:
+	ChronoshiftDeploy:
+		ChargeTime: 30 # Type: Int32
+		JumpDistance: 10 # Type: Int32
+	BridgeHut:
+	EngineerRepair:
+	EngineerRepairable:
+	TeslaInstantKills:
+	Infiltratable:
+		Type:  # Type: String
+	Infiltrates:
+		Types: Cash,SupportPower,Exploration # Type: String[]
+	RepairableNear:
+		Buildings: spen,syrd # Type: String[]
+		CloseEnough: 4 # Type: Int32
+	ActorGroupProxy:
+	AllyRepair:
 	PlayerStatistics:
 	UpdatesPlayerStatistics:
-	ProductionQueue:
-		# Attach this to an actor (usually a building) to let it produce units or construct buildings.
-		# If one builds another actor of this type, he will get a separate queue to create two actors
-		# at the same time. Will only work together with the Production: trait.
-		Type:  # Type: String. What kind of production will be added (e.g. Building, Infantry, Vehicle, ...)
-		Group:  # Type: String. Group queues from separate buildings together into the same tab.
-		BuildSpeedModifier: 0.4 # Type: Single. This value is used to translate the unit cost into build time.
-		LowPowerSlowdown: 3 # Type: Int32. The build time is multiplied with this value on low power.
-		ReadyAudio: UnitReady # Type: String
-		# Notification played when production is complete.
-		# The filename of the audio is defined per faction in notifications.yaml.
-		BlockedAudio: NoBuild # Type: String
-		# Notification played when you can't train another unit
-		# when the build limit exceeded or the exit is jammed.
-		# The filename of the audio is defined per faction in notifications.yaml.
-		QueuedAudio: Training # Type: String
-		# Notification played when user clicks on the build palette icon.
-		# The filename of the audio is defined per faction in notifications.yaml.
-		OnHoldAudio: OnHold # Type: String
-		# Notification played when player right-clicks on the build palette icon.
-		# The filename of the audio is defined per faction in notifications.yaml.
-		CancelledAudio: Cancelled # Type: String
-		# Notification played when player right-clicks on a build palette icon that is already on hold.
-		# The filename of the audio is defined per faction in notifications.yaml.
-	HarvesterAttackNotifier:
-		NotifyInterval: 30 # Type: Int32
-	PlaceBuilding:
 	ClassicProductionQueue:
 		# Attach this to the world actor (not a building!) to define a new shared build queue.
 		# Will only work together with the Production: trait on the actor that actually does the production.
@@ -1033,16 +1055,13 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		SpeedUp: False # Type: Boolean
 		# If you build more actors of the same type,
 		# the same queue will get its build time lowered for every actor produced there.
-		BuildTimeSpeedUpDivisor: 2 # Type: Int32
+		BuildTimeSpeedReduction: 100,85,75,65,60,55,50 # Type: Int32[]
 		# Every time another production building of the same queue is
 		# contructed, the build times of all actors in the queue
-		# are divided by this value.
-		MaxBuildTimeReductionSteps: 6 # Type: Int32
-		# You can still build more production buildings
-		# than this value, but the build time won't increase further.
+		# decreased by a percentage of the original time.
 		Type:  # Type: String. What kind of production will be added (e.g. Building, Infantry, Vehicle, ...)
 		Group:  # Type: String. Group queues from separate buildings together into the same tab.
-		BuildSpeedModifier: 0.4 # Type: Single. This value is used to translate the unit cost into build time.
+		BuildSpeed: 0.4 # Type: Single. This value is used to translate the unit cost into build time.
 		LowPowerSlowdown: 3 # Type: Int32. The build time is multiplied with this value on low power.
 		ReadyAudio: UnitReady # Type: String
 		# Notification played when production is complete.
@@ -1060,74 +1079,55 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		CancelledAudio: Cancelled # Type: String
 		# Notification played when player right-clicks on a build palette icon that is already on hold.
 		# The filename of the audio is defined per faction in notifications.yaml.
-	AllyRepair:
-	ActorGroupProxy:
-	AttackMove:
-		JustMove: False # Type: Boolean
-	SpawnMPUnits:
-		InitialUnit: mcv # Type: String
-		Faction:  # Type: String
-	AttackWander:
-		MoveRadius: 4 # Type: Int32
-	AttackMedic:
-		# Give the unit a "heal-weapon" that attacks friendly targets if they are damaged.
-		# It conflicts with any other weapon or Attack*: trait because it will hurt friendlies during the
-		# heal process then. It also won't work with buildings (use RepairsUnits: for them)
-		FacingTolerance: 1 # Type: Int32
-		CanAttackGround: True # Type: Boolean
-		Cursor: attack # Type: String
-	AttackOmni:
-		CanAttackGround: True # Type: Boolean
-		Cursor: attack # Type: String
-	AttackPopupTurreted:
-		CloseDelay: 125 # Type: Int32
-		DefaultFacing: 0 # Type: Int32
-		ClosedDamageMultiplier: 0.5 # Type: Single
-		CanAttackGround: True # Type: Boolean
-		Cursor: attack # Type: String
-	AttackLeap:
-		FacingTolerance: 1 # Type: Int32
-		CanAttackGround: True # Type: Boolean
-		Cursor: attack # Type: String
-	AttackTesla:
-		MaxCharges: 3 # Type: Int32
-		ReloadTime: 120 # Type: Int32
-		CanAttackGround: True # Type: Boolean
-		Cursor: attack # Type: String
-	AttackLoyalty:
-		FacingTolerance: 1 # Type: Int32
-		CanAttackGround: True # Type: Boolean
-		Cursor: attack # Type: String
-	AttackTurreted:
-		CanAttackGround: True # Type: Boolean
-		Cursor: attack # Type: String
-	AttackFrontal: # Unit got to face the target
-		FacingTolerance: 1 # Type: Int32
-		CanAttackGround: True # Type: Boolean
-		Cursor: attack # Type: String
-	IronCurtainable:
-	RallyPoint: # Used to waypoint units after production or repair is finished.
-		RallyPoint: 1,3 # Type: Int32[]
-		IndicatorPalettePrefix: player # Type: String
-	WaterPaletteRotation: # Palette effect used for sprinkle "animations" on terrain tiles.
-		ExcludePalettes:  # Type: String[]
-	Contrail:
-		Offset: 0,0,0 # Type: WVec. Position relative to body
-		TrailLength: 25 # Type: Int32
-		Color: 255,255,255,255 # Type: Color
-		UsePlayerColor: True # Type: Boolean
-	GpsDot:
-		String: Infantry # Type: String
-		IndicatorPalettePrefix: player # Type: String
-	BelowUnits:
-	Repairable:
-		RepairBuildings: fix # Type: String[]
-	EmitCargoOnSell:
-	PlayerPaletteFromCurrentTileset:
-		Name:  # Type: String. internal palette name
-		ShadowIndex:  # Type: Int32[]. Map listed indices to shadow.
-		AllowModifiers: True # Type: Boolean. Apply palette rotatotors or not.
+	ProductionQueue:
+		# Attach this to an actor (usually a building) to let it produce units or construct buildings.
+		# If one builds another actor of this type, he will get a separate queue to create two actors
+		# at the same time. Will only work together with the Production: trait.
+		Type:  # Type: String. What kind of production will be added (e.g. Building, Infantry, Vehicle, ...)
+		Group:  # Type: String. Group queues from separate buildings together into the same tab.
+		BuildSpeed: 0.4 # Type: Single. This value is used to translate the unit cost into build time.
+		LowPowerSlowdown: 3 # Type: Int32. The build time is multiplied with this value on low power.
+		ReadyAudio: UnitReady # Type: String
+		# Notification played when production is complete.
+		# The filename of the audio is defined per faction in notifications.yaml.
+		BlockedAudio: NoBuild # Type: String
+		# Notification played when you can't train another unit
+		# when the build limit exceeded or the exit is jammed.
+		# The filename of the audio is defined per faction in notifications.yaml.
+		QueuedAudio: Training # Type: String
+		# Notification played when user clicks on the build palette icon.
+		# The filename of the audio is defined per faction in notifications.yaml.
+		OnHoldAudio: OnHold # Type: String
+		# Notification played when player right-clicks on the build palette icon.
+		# The filename of the audio is defined per faction in notifications.yaml.
+		CancelledAudio: Cancelled # Type: String
+		# Notification played when player right-clicks on a build palette icon that is already on hold.
+		# The filename of the audio is defined per faction in notifications.yaml.
+	BaseAttackNotifier:
+		NotifyInterval: 30 # Type: Int32
+	TechTree:
+	ProvidesCustomPrerequisite:
+		Prerequisite:  # Type: String
+	PlaceBuilding:
+	HarvesterAttackNotifier:
+		NotifyInterval: 30 # Type: Int32
+	Crate:
+		Lifetime: 5 # Type: Int32
+		TerrainTypes:  # Type: String[]
+	Reservable:
+	TiberiumRefinery:
+		DockOffset: 1,2 # Type: int2
+		ShowTicks: True # Type: Boolean
+		TickLifetime: 30 # Type: Int32
+		TickVelocity: 2 # Type: Int32
+		TickRate: 10 # Type: Int32
+		DockAngle: 64 # Type: Int32
 	WithFire:
+	ProductionQueueFromSelection:
+		ProductionTabsWidget:  # Type: String
+	PoisonedByTiberium:
+		Weapon: Tiberium # Type: String
+		Resources: Tiberium,BlueTiberium # Type: String[]
 	IonCannonPower:
 		ChargeTime: 0 # Type: Int32
 		Image:  # Type: String
@@ -1140,22 +1140,14 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
 		OrderName: IonCannonPowerInfoOrder # Type: String
-	Nod01Script:
-	Gdi01Script:
 	CncShellmapScript:
-	WithRoof:
-	ProductionQueueFromSelection:
-		ProductionTabsWidget:  # Type: String
-	TiberiumRefinery:
-		DockOffset: 1,2 # Type: int2
-		ShowTicks: True # Type: Boolean
-		TickLifetime: 30 # Type: Int32
-		TickVelocity: 2 # Type: Int32
-		TickRate: 10 # Type: Int32
-		DockAngle: 64 # Type: Int32
-	RenderCargo:
-		RelativeAltitude: 0 # Type: Int32
-		PassengerTypes:  # Type: String[]
+	Gdi01Script:
+	Nod01Script:
+	WithCargo:
+		LocalOffset:  # Type: WRange[]. Cargo position relative to turret or body. (forward, right, up) triples
+		DisplayTypes:  # Type: String[]
+	CncMenuPaletteEffect:
+		FadeLength: 10 # Type: Int32
 	SpawnViceroid:
 		ViceroidActor: vice # Type: String
 		Probability: 10 # Type: Int32
@@ -1165,26 +1157,12 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		ReadyAudio: Reinforce # Type: String
 		ActorType: c17 # Type: String. Cargo aircraft used.
 		Produces:  # Type: String[]. e.g. Infantry, Vehicles, Aircraft, Buildings
+	WithRoof:
 	RenderGunboat:
+		Turret: primary # Type: String. Turreted 'Turret' key to display
 		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
 		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	PoisonedByTiberium:
-		Weapon: Tiberium # Type: String
-		Resources: Tiberium,BlueTiberium # Type: String[]
-	RenderBuildingRefinery:
-		HasMakeAnimation: True # Type: Boolean
-		Origin: (0,0) # Type: float2
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. custom palette name
-		PlayerPalette: player # Type: String. custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
-		CameraPitch: 113 # Type: WAngle
-	CncMenuPaletteEffect:
-		FadeLength: 10 # Type: Int32
 
 ```
