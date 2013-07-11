@@ -1,5 +1,7 @@
 As of release-20110511, this is the official coding standard, which should be used as part of the process for reviewing patches. It is based on the [.NET conventions](http://msdn.microsoft.com/en-us/library/czefa0ke), which should be consulted where guidelines are missing here.
 
+For your convenience this repository supports [EditorConfig](http://editorconfig.org/) to set up source code editors according to this projects format convention.
+
 ### Structure:
   * One class per file, except in very special cases. The only common exception is traits, which require a `Foo/FooInfo` pair. TraitsInterfaces is another prominent exception. The rationale here is that having a bunch of largely one-line interfaces all in one file is easier for mod authors. This might change at some point.
 
