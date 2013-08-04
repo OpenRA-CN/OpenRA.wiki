@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 13/07/2013 7:57:53 PM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 4/08/2013 9:18:25 PM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
@@ -28,8 +28,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Ramp: 0.05 # Type: Single. Luminosity range to span.
 		AllowModifiers: True # Type: Boolean. Allow palette modifiers to change the palette.
 	Shroud:
-		Shroud: True # Type: Boolean
-		Fog: True # Type: Boolean
 	SpatialBins:
 		BinSize: 8 # Type: Int32
 	ResourceType:
@@ -53,6 +51,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Bounds:  # Type: Int32[]
 		Voice:  # Type: String
 	BodyOrientation:
+		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
 		CameraPitch: 113 # Type: WAngle. Camera pitch for rotation calculations
 	Waypoint:
 	ValidateOrder:
@@ -139,7 +138,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	WithHarvestAnimation:
 		Sequence: harvest # Type: String. Sequence name to use
 		Offset: 0,0,0 # Type: WVec. Position relative to body
-		ZOffset: 0 # Type: Int32. Additional draw-order offset
 	RenderVoxels:
 		Image:  # Type: String. Defaults to the actor name.
 		Palette:  # Type: String. Custom palette name
@@ -207,6 +205,8 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
 		Scale: 1 # Type: Single. Change the sprite image size.
 	WithMuzzleFlash:
+		Sequence: muzzle # Type: String. Sequence name to use
+		Armament: primary # Type: String. Armament name
 	WithShadow:
 	RenderBuildingSilo:
 		HasMakeAnimation: True # Type: Boolean
@@ -248,6 +248,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	AnnounceOnBuild:
 	Chronoshiftable:
 		ExplodeInstead: False # Type: Boolean
+		ChronoshiftSound: chrono2.aud # Type: String
 	JamsMissiles:
 		Range: 0 # Type: Int32
 		AlliedMissiles: True # Type: Boolean
@@ -323,7 +324,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	Spy:
 	IgnoresDisguise:
 	MPStartUnits:
-		Class: default # Type: String
+		Class: none # Type: String
 		Races:  # Type: String[]
 		BaseActor:  # Type: String
 		SupportActors:  # Type: String[]
@@ -357,7 +358,9 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Damage: 1 # Type: Int32
 		Interval: 8 # Type: Int32
 	Husk:
+		AllowedTerrain:  # Type: String[]
 	FrozenUnderFog:
+		StartsRevealed: False # Type: Boolean
 	HiddenUnderFog:
 	AutoHeal: # Used together with AttackMedic: to make the healer do it's job automatically to nearby units.
 	DemoTruck:
@@ -418,6 +421,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	ChronoshiftDeploy:
 		ChargeTime: 30 # Type: Int32
 		JumpDistance: 10 # Type: Int32
+		ChronoshiftSound: chrotnk1.aud # Type: String
 	NukePaletteEffect:
 	GpsWatcher:
 	GpsPower:
@@ -432,6 +436,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
+		DisplayTimer: False # Type: Boolean
 		OrderName: GpsPowerInfoOrder # Type: String
 	ChronoshiftPower:
 		Range: 1 # Type: Int32
@@ -447,6 +452,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
+		DisplayTimer: False # Type: Boolean
 		OrderName: ChronoshiftPowerInfoOrder # Type: String
 	NukePower:
 		MissileWeapon:  # Type: String
@@ -461,6 +467,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
+		DisplayTimer: False # Type: Boolean
 		OrderName: NukePowerInfoOrder # Type: String
 	SupportPowerManager:
 	SpyPlanePower:
@@ -475,6 +482,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
+		DisplayTimer: False # Type: Boolean
 		OrderName: SpyPlanePowerInfoOrder # Type: String
 	ParatroopersPower:
 		DropItems:  # Type: String[]
@@ -491,6 +499,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
+		DisplayTimer: False # Type: Boolean
 		OrderName: ParatroopersPowerInfoOrder # Type: String
 	AirstrikePower:
 		UnitType: badr.bomber # Type: String
@@ -506,6 +515,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
+		DisplayTimer: False # Type: Boolean
 		OrderName: AirstrikePowerInfoOrder # Type: String
 	IronCurtainPower:
 		Duration: 10 # Type: Int32
@@ -520,6 +530,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
+		DisplayTimer: False # Type: Boolean
 		OrderName: IronCurtainPowerInfoOrder # Type: String
 	SupportPowerChargeBar:
 	SonarPulsePower:
@@ -533,6 +544,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
+		DisplayTimer: False # Type: Boolean
 		OrderName: SonarPulsePowerInfoOrder # Type: String
 	GivesExperience:
 		Experience: -1 # Type: Int32. If -1, use the value of the unit cost.
@@ -552,7 +564,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Types:  # Type: String[]
 		UnloadFacing: 0 # Type: Int32
 		InitialUnits:  # Type: String[]
-		minimalUnloadAltitude: 0 # Type: Int32
+		MaximumUnloadAltitude: 0 # Type: WRange
 	AppearsOnRadar:
 		UseLocation: False # Type: Boolean
 	Explodes:
@@ -668,13 +680,16 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Explosion: UnitExplode # Type: String
 		Spins: True # Type: Boolean
 		Moves: False # Type: Boolean
+		Velocity: 43 # Type: WRange
 	ReturnOnIdle:
 	FlyAwayOnIdle:
 	EjectOnDeath:
 		PilotActor: E1 # Type: String
 		SuccessRate: 50 # Type: Int32
 		ChuteSound: chute1.aud # Type: String
+		MinimumEjectHeight: 427 # Type: WRange
 	Plane:
+		MaximumPitch: 28 # Type: WAngle
 		CruiseAltitude: 30 # Type: Int32
 		RepairBuildings: fix # Type: String[]
 		RearmBuildings: hpad,afld # Type: String[]
@@ -702,9 +717,10 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		CanAttackGround: True # Type: Boolean
 		Cursor: attack # Type: String
 	Helicopter:
-		IdealSeparation: 40 # Type: Int32
+		IdealSeparation: 1706 # Type: WRange
 		LandWhenIdle: True # Type: Boolean
-		MinimalLandAltitude: 0 # Type: Int32
+		LandAltitude: 0 # Type: WRange
+		AltitudeVelocity: 43 # Type: WRange
 		CruiseAltitude: 30 # Type: Int32
 		RepairBuildings: fix # Type: String[]
 		RearmBuildings: hpad,afld # Type: String[]
@@ -722,7 +738,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Speed: 1 # Type: Int32
 		OnRails: False # Type: Boolean
 		SharesCell: False # Type: Boolean. Allow multiple (infantry) units in one cell.
-		Altitude: 0 # Type: Int32
 	PathFinder:
 	Passenger:
 		CargoType:  # Type: String
@@ -788,9 +803,8 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		BuildSounds: placbldg.aud,build5.aud # Type: String[]
 		SellSounds: cashturn.aud # Type: String[]
 	BibLayer:
-		BibTypes: bib3,bib2,bib1 # Type: String[]
-		BibWidths: 2,3,4 # Type: Int32[]
 	Bib:
+		Sprite: bib3 # Type: String
 	RepairableBuilding: # Building can be repaired by the repair button.
 		RepairPercent: 20 # Type: Int32
 		RepairInterval: 24 # Type: Int32
@@ -845,8 +859,8 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	ProximityCaptor:
 		Types:  # Type: String[]
 	CashTrickler: # Lets the actor generate cash in a set periodic time.
-		Period: 50 # Type: Int32. Amount of money to give each time.
-		Amount: 15 # Type: Int32. Number of ticks to wait between giving money.
+		Period: 50 # Type: Int32. Number of ticks to wait between giving money.
+		Amount: 15 # Type: Int32. Amount of money to give each time.
 		ShowTicks: True # Type: Boolean. Whether to show the cash tick indicators (+$15 rising from actor).
 		CaptureAmount: 0 # Type: Int32. Amount of money awarded for capturing the actor.
 	PaletteFromCurrentTileset: # Loads the palette specified in the tileset definition
@@ -1135,6 +1149,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
+		DisplayTimer: False # Type: Boolean
 		OrderName: IonCannonPowerInfoOrder # Type: String
 	Nod01Script:
 	Gdi01Script:
