@@ -74,7 +74,7 @@ See [[Branches and Releases]] for more information about the release process. Al
 Get involved. There are a few ways you can do this.
 
 * [Fork](https://github.com/OpenRA/OpenRA/fork_select) the repository and start hacking. Fix that issue that's been annoying you. Have a look at [Compiling](https://github.com/OpenRA/OpenRA/wiki/Compiling) to get started.
-* Add feature requests to our bug-tracker and place [bounties](https://www.bountysource.com/#repos/OpenRA/OpenRA) on them if you want someone else to work on it.
+* Add feature requests to our bug-tracker and place [bounties](https://www.bountysource.com/trackers/36085-openra) on them if you want someone else to work on it.
 * Join the community: The [forums](http://www.sleipnirstuff.com/forum/viewforum.php?f=80) as well as [IRC chat](irc://chat.freenode.net/openra) are a great place for future mod discussions and game-play ideas.
 
 # Do I need the original RA/C&C game installed?
