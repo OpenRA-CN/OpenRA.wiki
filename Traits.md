@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 4/08/2013 9:18:25 PM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 12/08/2013 9:31:54 PM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
@@ -69,6 +69,8 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	Health:
 		HP: 0 # Type: Int32
 		Radius: 10 # Type: Single
+	FrozenActorLayer:
+		BinSize: 250 # Type: Int32. Size of partition bins (screen pixels)
 	DeveloperMode:
 		Cash: 20000 # Type: Int32
 		FastBuild: False # Type: Boolean
@@ -779,6 +781,9 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		SpawnOffset: 0,0 # Type: int2. Offset relative to structure-center in 2D (e.g. 1, 2)
 		Facing: 0 # Type: Int32. Which direction the unit should face.
 	CanPowerDown:
+	Bib:
+		Sequence: bib # Type: String
+		Palette: terrain # Type: String
 	DeadBuildingState:
 		LingerTime: 20 # Type: Int32
 	PowerManager:
@@ -802,9 +807,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		RequiresBaseProvider: False # Type: Boolean
 		BuildSounds: placbldg.aud,build5.aud # Type: String[]
 		SellSounds: cashturn.aud # Type: String[]
-	BibLayer:
-	Bib:
-		Sprite: bib3 # Type: String
 	RepairableBuilding: # Building can be repaired by the repair button.
 		RepairPercent: 20 # Type: Int32
 		RepairInterval: 24 # Type: Int32
