@@ -3,6 +3,8 @@
 * Mac OSX: `~/Library/Application Support/OpenRA/settings.yaml`
 * Linux: `~/.openra/settings.yaml`
 
+If you create the folder `Support` relative to the OpenRA main directory, everything including settings gets stored there to aid portable installations.
+
 ### Default settings.yaml values
 As of playtest-20121104, the following settings.yaml values were supported and had the specified defaults:
 
