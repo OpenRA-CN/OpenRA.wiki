@@ -16,3 +16,7 @@ To play, use the start menu shortcuts placed under "OpenRA". The game will downl
 * Replays are saved into `My Documents\OpenRA\Replays`
 * OpenRA.TilesetBuilder.exe will save to `My Documents\OpenRA\Tilesets`
 * [Settings](Settings) are stored at `My Documents\OpenRA\settings.yaml`
+
+Note: You can force to store those files in a portable installation mode by creating the folder `Support` in the folder relative to where `OpenRA.Game.exe` is located which is `C:\Program Files\OpenRA` by default on Windows.
+
+For Linux users the directory is not My Documents\OpenRA but `~/.openra`.
