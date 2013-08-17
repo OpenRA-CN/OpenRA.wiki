@@ -2,7 +2,7 @@ Download the latest installer from the [official website](http://open-ra.org/dow
 
 The installer will fetch everything else you need. If you have trouble, make sure you have:
 * A working OpenGL driver
-* .NET 3.5 SP1 (or Mono >= 2.6)
+* .NET 3.5 SP1 (or Mono >= 2.10)
 
 To play, use the start menu shortcuts placed under "OpenRA". The game will download (recommended) or rip the content files from an installation CD. If the system does not allow you to do any of mentioned above, you can get content files in advance ([ra](http://open-ra.org/get-dependency.php?file=ra-packages), [cnc](http://open-ra.org/get-dependency.php?file=cnc-packages) and [d2k](http://open-ra.org/get-dependency.php?file=d2k-packages)) and have them saved somewhere. After you have installed this game, you can put content into your HOME directory ($OpenRA/Content/$MOD/).
 
