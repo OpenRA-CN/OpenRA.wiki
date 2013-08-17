@@ -11,7 +11,7 @@ To play, use the start menu shortcuts placed under "OpenRA". The game will downl
 
 ### Folders:
 * Put custom maps into `My Documents\OpenRA\maps\ra`
-* [Game Content](Game Content) are put into `My Documents\OpenRA\Content\ra`
+* [Game Content](Game Content) is put into `My Documents\OpenRA\Content\ra`
 * Logfiles can be found at `My Documents\OpenRA\Logs`
 * Replays are saved into `My Documents\OpenRA\Replays`
 * OpenRA.TilesetBuilder.exe will save to `My Documents\OpenRA\Tilesets`
