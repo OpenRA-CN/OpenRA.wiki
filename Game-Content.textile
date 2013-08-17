@@ -1,4 +1,4 @@
-You will also need the *.MIX files from the original game CD. These should be placed in $openra/Content/$MOD/. On the first run the game will ask whether you want to download a stripped down version automatically (this is recommended as there currently is no use for the FMV) or copy them from the original game CD. Red Alert and Tiberian Dawn have been released by EA Games as freeware. You can download the CD-Images:
+You will also need the *.MIX files from the original game CD. These should be placed in $openra/Content/$MOD/. On the first run the game will ask whether you want to download a stripped down version automatically (this is recommended as there currently is few use for the FMV) or copy them from the original game CD. Red Alert and Tiberian Dawn have been released by EA Games as freeware. You can download the CD-Images:
 * Tiberian Dawn:
 ** "GDI Disc":http://na.llnet.cnc3tv.ea.com/u/f/eagames/cnc3/cnc3tv/Classic/GDI95.iso
 ** "NOD Disc":http://na.llnet.cnc3tv.ea.com/u/f/eagames/cnc3/cnc3tv/Classic/NOD95.iso
@@ -10,4 +10,13 @@ Please keep in mind that the CD extracting algorithm is hard-coded to those CD-I
 
 *Note for users of 64-bit Windows:* The original RA installer is 16-bit and so won't run on 64-bit operating systems. This can be worked around by using the "Red Alert Setup Manager.":http://ra.afraid.org/html/downloads/utilities-3.html Make sure you apply the no-CD protection fix so all the files needed are installed to the hard drive.
 
-As the Dune 2000 file format (*.R8) is different, it will be converted to C&C compatible file formats. The ripping algorithm is currently hard-coded to the 1.02 Dune 2000 US installation. This is the version provided by abandon ware sites. Latest patch version is 1.06 which changes the game files thus crashing the extractor. Extracting the content directly from the CDs (setup.z) won't work. Only the Soundtrack can be copied.
+There are various other distributions of Red Alert already where you can also grab the content from:
+* "PortableRA":http://iran.cnc-comm.com
+* "Red Alert 1 Installer":http://funkyfr3sh.cncnet.org
+
+same goes for Command & Conquer Tiberian Dawn:
+* "Command & Conquer bundled with CnCNet":http://cnc95.tk/
+* "Command & Conquer Gold: Project 1.06":http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/
+
+You can also still buy it in collections with other modern C&C titles:
+* "Command & Conquer - The Ultimate Collection":http://www.amazon.de/gp/product/B000CPKIT6/ref=as_li_tf_tl?ie=UTF8&camp=1638&creative=6742&creativeASIN=B000CPKIT6&linkCode=as2&tag=milanium-21
