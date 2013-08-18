@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 12/08/2013 9:45:54 PM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 18/08/2013 5:24:03 PM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
@@ -82,11 +82,13 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		ShowMuzzles: False # Type: Boolean
 		ShowDebugGeometry: False # Type: Boolean
 	PlayerResources:
-		InitialCash: 10000 # Type: Int32
-		InitialOre: 0 # Type: Int32
+		SelectableCash: 2500,5000,10000,20000 # Type: Int32[]
+		DefaultCash: 5000 # Type: Int32
 		AdviceInterval: 250 # Type: Int32
 	DrawLineToTarget:
 		Ticks: 60 # Type: Int32
+	WithCrumbleOverlay:
+		Sequence: crumble-overlay # Type: String. Sequence name to use
 	CaptureNotification:
 		Notification: BuildingCaptured # Type: String
 	RepairsUnits:
@@ -105,9 +107,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	RenderRangeCircle:
 		RangeCircleType:  # Type: String
 	WithSmoke:
-	WithSpinner:
-		Sequence: spinner # Type: String. Sequence name to use
-		Offset: 0,0,0 # Type: WVec. Position relative to body
 	WithVoxelWalkerBody:
 		TickRate: 5 # Type: Int32
 	RenderUnitReload:
@@ -150,6 +149,9 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		LightYaw: 682 # Type: WAngle
 		LightAmbientColor: 0.6,0.6,0.6 # Type: Single[]
 		LightDiffuseColor: 0.4,0.4,0.4 # Type: Single[]
+	WithIdleOverlay:
+		Sequence: idle-overlay # Type: String. Sequence name to use
+		Offset: 0,0,0 # Type: WVec. Position relative to body
 	RenderBuildingWarFactory:
 		HasMakeAnimation: True # Type: Boolean
 		Image:  # Type: String. Defaults to the actor name.
@@ -322,7 +324,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	SpyToolTip:
 		Description:  # Type: String
 		Name:  # Type: String
-		Icon:  # Type: String. Defaults to actor name + icon suffix.
+		Icon: icon # Type: String. Sequence of the actor that contains the cameo.
 	Spy:
 	IgnoresDisguise:
 	MPStartUnits:
@@ -332,6 +334,10 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		SupportActors:  # Type: String[]
 		InnerSupportRadius: 2 # Type: Int32. Inner radius for spawning support actors
 		OuterSupportRadius: 4 # Type: Int32. Outer radius for spawning support actors
+	Tooltip: # Shown in the build palette widget.
+		Description:  # Type: String
+		Name:  # Type: String
+		Icon: icon # Type: String. Sequence of the actor that contains the cameo.
 	ParaDrop:
 		LZRange: 4 # Type: Int32
 		ChuteSound: chute1.aud # Type: String
@@ -396,10 +402,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		TargetTypes:  # Type: String[]
 	Valued: # How much the unit is worth.
 		Cost: 0 # Type: Int32. Used in production, but also for bounties so remember to set it > 0 even for NPCs.
-	Tooltip: # Shown in the build palette widget.
-		Description:  # Type: String
-		Name:  # Type: String
-		Icon:  # Type: String. Defaults to actor name + icon suffix.
 	ProximityCapturable:
 		Permanent: False # Type: Boolean
 		Range: 5 # Type: Int32
@@ -429,7 +431,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	GpsPower:
 		RevealDelay: 0 # Type: Int32
 		ChargeTime: 0 # Type: Int32
-		Image:  # Type: String
+		Icon:  # Type: String
 		Description:  # Type: String
 		LongDesc:  # Type: String
 		AllowMultiple: False # Type: Boolean
@@ -445,7 +447,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Duration: 30 # Type: Int32
 		KillCargo: True # Type: Boolean
 		ChargeTime: 0 # Type: Int32
-		Image:  # Type: String
+		Icon:  # Type: String
 		Description:  # Type: String
 		LongDesc:  # Type: String
 		AllowMultiple: False # Type: Boolean
@@ -460,7 +462,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		MissileWeapon:  # Type: String
 		SpawnOffset: 0,0,0 # Type: WVec
 		ChargeTime: 0 # Type: Int32
-		Image:  # Type: String
+		Icon:  # Type: String
 		Description:  # Type: String
 		LongDesc:  # Type: String
 		AllowMultiple: False # Type: Boolean
@@ -475,7 +477,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	SpyPlanePower:
 		RevealTime: 6 # Type: Int32
 		ChargeTime: 0 # Type: Int32
-		Image:  # Type: String
+		Icon:  # Type: String
 		Description:  # Type: String
 		LongDesc:  # Type: String
 		AllowMultiple: False # Type: Boolean
@@ -492,7 +494,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		FlareType: flare # Type: String
 		FlareTime: 3000 # Type: Int32
 		ChargeTime: 0 # Type: Int32
-		Image:  # Type: String
+		Icon:  # Type: String
 		Description:  # Type: String
 		LongDesc:  # Type: String
 		AllowMultiple: False # Type: Boolean
@@ -508,7 +510,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		FlareType:  # Type: String
 		FlareTime: 3000 # Type: Int32
 		ChargeTime: 0 # Type: Int32
-		Image:  # Type: String
+		Icon:  # Type: String
 		Description:  # Type: String
 		LongDesc:  # Type: String
 		AllowMultiple: False # Type: Boolean
@@ -523,7 +525,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Duration: 10 # Type: Int32
 		Range: 1 # Type: Int32
 		ChargeTime: 0 # Type: Int32
-		Image:  # Type: String
+		Icon:  # Type: String
 		Description:  # Type: String
 		LongDesc:  # Type: String
 		AllowMultiple: False # Type: Boolean
@@ -537,7 +539,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	SupportPowerChargeBar:
 	SonarPulsePower:
 		ChargeTime: 0 # Type: Int32
-		Image:  # Type: String
+		Icon:  # Type: String
 		Description:  # Type: String
 		LongDesc:  # Type: String
 		AllowMultiple: False # Type: Boolean
@@ -1142,7 +1144,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	WithFire:
 	IonCannonPower:
 		ChargeTime: 0 # Type: Int32
-		Image:  # Type: String
+		Icon:  # Type: String
 		Description:  # Type: String
 		LongDesc:  # Type: String
 		AllowMultiple: False # Type: Boolean
