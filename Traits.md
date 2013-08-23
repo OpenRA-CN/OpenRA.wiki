@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 18/08/2013 5:24:03 PM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 24/08/2013 3:11:05 AM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
@@ -440,6 +440,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
+		IncomingSound:  # Type: String
 		DisplayTimer: False # Type: Boolean
 		OrderName: GpsPowerInfoOrder # Type: String
 	ChronoshiftPower:
@@ -456,6 +457,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
+		IncomingSound:  # Type: String
 		DisplayTimer: False # Type: Boolean
 		OrderName: ChronoshiftPowerInfoOrder # Type: String
 	NukePower:
@@ -471,6 +473,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
+		IncomingSound:  # Type: String
 		DisplayTimer: False # Type: Boolean
 		OrderName: NukePowerInfoOrder # Type: String
 	SupportPowerManager:
@@ -486,6 +489,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
+		IncomingSound:  # Type: String
 		DisplayTimer: False # Type: Boolean
 		OrderName: SpyPlanePowerInfoOrder # Type: String
 	ParatroopersPower:
@@ -503,6 +507,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
+		IncomingSound:  # Type: String
 		DisplayTimer: False # Type: Boolean
 		OrderName: ParatroopersPowerInfoOrder # Type: String
 	AirstrikePower:
@@ -519,6 +524,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
+		IncomingSound:  # Type: String
 		DisplayTimer: False # Type: Boolean
 		OrderName: AirstrikePowerInfoOrder # Type: String
 	IronCurtainPower:
@@ -534,6 +540,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
+		IncomingSound:  # Type: String
 		DisplayTimer: False # Type: Boolean
 		OrderName: IronCurtainPowerInfoOrder # Type: String
 	SupportPowerChargeBar:
@@ -548,6 +555,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
+		IncomingSound:  # Type: String
 		DisplayTimer: False # Type: Boolean
 		OrderName: SonarPulsePowerInfoOrder # Type: String
 	GivesExperience:
@@ -915,10 +923,11 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	Cloak:
 		InitialDelay: 10 # Type: Int32
 		CloakDelay: 30 # Type: Int32
+		UncloakOnMove: False # Type: Boolean
+		RequiresCrate: False # Type: Boolean
 		CloakSound: subshow1.aud # Type: String
 		UncloakSound: subshow1.aud # Type: String
 		Palette: cloak # Type: String
-		UncloakOnMove: False # Type: Boolean
 	BaseBuilding: # Tag trait for construction yard and MCVs. Used by the cycle bases hotkey to identify actors.
 	GiveMcvCrateAction:
 		NoBaseSelectionShares: 1000 # Type: Int32
@@ -941,15 +950,10 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Notification:  # Type: String. Audio clip to play when the crate is collected.
 		ExcludedActorTypes:  # Type: String[]
 	CloakCrateAction:
-		InitialDelay: 10 # Type: Int32
-		CloakDelay: 30 # Type: Int32
-		CloakSound: subshow1.aud # Type: String
-		UncloakSound: subshow1.aud # Type: String
 		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
 		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
 		Notification:  # Type: String. Audio clip to play when the crate is collected.
 		ExcludedActorTypes:  # Type: String[]
-	AcceptsCloakCrate:
 	SupportPowerCrateAction:
 		Proxy:  # Type: String
 		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
@@ -1153,6 +1157,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
 		LaunchSound:  # Type: String
+		IncomingSound:  # Type: String
 		DisplayTimer: False # Type: Boolean
 		OrderName: IonCannonPowerInfoOrder # Type: String
 	Nod01Script:
