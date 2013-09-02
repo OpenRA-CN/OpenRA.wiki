@@ -55,9 +55,6 @@ The faction will now start out with the MCV only.
 ## Adding units
 Have a look https://github.com/OpenRA/OpenRA/tree/bleed/mods/example to see a minimal mod that adds a truck that carries infantry to the soviets. There is also a blog post on [OpenRA Weapon Positioning](http://blogs.ijw.co.nz/chris/index.php/2010/04/openra-weapon-positioning/) that explains the various offset variables.
 
-### Importing units from Tiberian Sun and Red Alert 2
-Voxels are not supported and the SHP files differ. http://openra-modding.tumblr.com/ has a tutorial how to import and adapt them.
-
 ## Modify Armor/Weapon Settings:
 * Each warhead block can define multipliers against specific armor types. If not specified, you get 100%. Same applies for armor e.g `Armor:Type:ChickenSuit` in unit definition, and then do `Warhead:Versus:ChickenSuit:50%` in weapons.yaml
 * If You set the value to 0%, the weapon is not even considered for firing against that target.
