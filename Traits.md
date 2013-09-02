@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 30/08/2013 7:15:30 AM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 3/09/2013 7:48:05 AM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
