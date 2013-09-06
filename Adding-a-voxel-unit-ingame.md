@@ -8,6 +8,8 @@ The files we will edit are.
 * A unit yaml file (i.ex. rules/aircraft.yaml)
 * A Sequence yaml file (i.ex. sequences/aircraft.yaml)
 * voxels.yaml (i.ex. sequences/voxels.yaml)
+* system.yaml
+* mod.yaml
 
 All these files should be added to the mod.yaml file. Otherwise our game will crash when we try out the unit.
 
@@ -95,7 +97,7 @@ We need to add this line of code inside the aircraft.yaml (at the top, bottom or
 ### What have we accomplished?
 Added the icon (cameo) for our unit and gaved it a rotor so it wont look stupid when it flies. :)
 
-Save the aircraft.yaml file in sequences and close it down. Almost done now.
+Save the aircraft.yaml file in sequences and close it down. Lets head on.
 
 # Voxels.yaml
 Create a new file if you do not have a voxels.yaml and name it exactly that. Adding voxel is a rather new function and this file is needed for voxel. in the voxels.yaml you add all your voxels. If we did a tank we would add the tank voxel first, then bind it together with the turret voxel and the turret voxel with the barrel voxel.
@@ -113,3 +115,73 @@ If you are interested in how the code for a tank should look like then here's an
 		barrel: 4tnkbarl
 
 That would be the code for Tibsun Mammoth tank.
+
+### What have we accomplished?
+We just made the game understand that our helicopter is a voxel and not a shp. If we made a tank we also made it understand what is what. (what voxel is the body, the turret and the barrel)
+
+Save and close voxels.yaml down. It's time to move on.
+
+# System.yaml
+Okay, open up system.yaml inside the rules folder. inside this file search for "Country@0". Depending on what game the first country will be diffrent for RA it would be Allies. Above this post this little bit of code in.
+
+		VoxelNormalsPalette@normals:
+			Name: normals
+			Type: TiberianSun
+
+Your code should look like this when its done.
+
+		VoxelNormalsPalette@normals:
+			Name: normals
+			Type: TiberianSun
+		Country@0:
+			Name: Allies
+			Race: allies
+		Country@1:
+			Name: Soviet
+			Race: soviet
+
+### What have we accomplished?
+We fixed the normals palette so your voxel unit wont turn up colored like a rainbow... And thats a good thing.
+
+Lets save the system.yaml file and close it down. Almost done here.
+
+# Mod.yaml
+The Mod.yaml file is a very important file, the game reads this and the file tells the game what files to read, so you need to add all the files that are new. Search after sequences, something like this should pop up:
+
+	Sequences:
+		mods/yourmod/sequences/ships.yaml
+		mods/yourmod/sequences/vehicles.yaml
+		mods/yourmod/sequences/structures.yaml
+		mods/yourmod/sequences/infantry.yaml
+		mods/yourmod/sequences/aircraft.yaml
+		mods/yourmod/sequences/misc.yaml
+		mods/yourmod/sequences/decorations.yaml
+
+Create this under sequences but above cursors:
+
+	VoxelSequences:
+		mods/yormod/sequences/voxels.yaml
+
+Your code should look like this:
+
+		...s/ra/sequences/decorations.yaml
+
+		VoxelSequences:
+			mods/yourmod/sequences/voxels.yaml
+
+		Cursors:
+			mods/yourmod/cursors.yaml
+
+		Chrome:
+			mods/yourmod/ch...
+
+### What have we accomplished?
+We added the voxels sequences file to the mod.yaml file. The game will now load that file when it starts up!
+
+Save and close down mod.yaml.
+
+
+# What now?
+Start the game and test your new faction, when this guide is complete it will work flawlessly.
+
+In depth guide by HSFOutcast.
