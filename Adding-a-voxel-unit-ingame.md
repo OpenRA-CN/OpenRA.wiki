@@ -16,6 +16,7 @@ Before we start editing our unit (i.ex. our helicopter) we need to add the voxel
 
 	Example:
 	Apache.vxl
+	Apache.hva
 	Apacheicon.shp
 
 Lets start with the code for the unit. Open up our unit yaml file, in this example we would open the aircraft.yaml inside the rules folder. For simplicity you can just add this code at the bottom of the file, The most important part is that the name APACHE is the same name as the voxel.
