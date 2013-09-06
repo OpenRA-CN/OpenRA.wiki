@@ -65,6 +65,7 @@ Lets start with the code for the unit. Open up our unit yaml file, in this examp
 			Offset: 85,0,384
 		RenderSprites:
 		RenderVoxels:
+			Scale: 0.87
 		WithVoxelBody:
 
 The name should be the same as the voxel. If we use a custom name we need to add a trait to RenderVoxels: like this
@@ -72,7 +73,7 @@ The name should be the same as the voxel. If we use a custom name we need to add
 		RenderVoxels:
 			Image: APACHE
 
-Thats it for the unit, everything here should be straight forward. If something is unclear you can check my **future guide about creating a unit here**.
+Thats it for the unit, you might need to play around with the Scale trait to get your unit in the right size. Everything else here should be straight forward. If something is unclear you can always check my [creating a new unit guide here](https://github.com/OpenRA/OpenRA/wiki/Creating-a-new-unit).
 
 ### What have we accomplished?
 Added the base code for the unit. What building does ited, how much should it cost, what weapon to use et.c.
