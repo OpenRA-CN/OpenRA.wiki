@@ -182,6 +182,6 @@ Save and close down mod.yaml.
 
 
 # What now?
-Start the game and test your new faction, when this guide is complete it will work flawlessly.
+Start the game and test your new voxel unit, when this guide is complete it will work flawlessly.
 
 In depth guide by HSFOutcast.
