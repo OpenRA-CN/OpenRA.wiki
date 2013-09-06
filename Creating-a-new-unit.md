@@ -87,7 +87,7 @@ We aren't going to change anything here, but now you got some basic understandin
 			FireDelay: 2
 		AttackFrontal:
 
-* -TargetableUnit: = Not sure.
+* -TargetableUnit: = I am not targetable (the - before trait stands for trait removal)
 * TargetableSubmarine / TargetTypes: = What can i attack?
 * CloakedTargetTypes: = Not sure.
 * Cloak / Initial Delay = Not sure.
@@ -117,7 +117,7 @@ Again, lets not change anything here.
 * Chronoshiftable = Allies can chronoshift me.
 * IronCurtainable = Soviet can Ironcurtain me.
 * RepairableNear = I am repairable.
-* -DetectCloaked = I can detect cloaked/submerged units
+* -DetectCloaked = I can't detect cloaked/submerged units (the - before trait stands for trait removal)
 * AutoTarget = Do i auto pick targets?
 * InitialStance = What is my standard stance (Hold Fire)
 * AttackMove = Can i attack move
