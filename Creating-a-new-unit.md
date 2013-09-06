@@ -195,6 +195,7 @@ This will add a range circle around your unit so you know exactly how far your u
 There are alot of code that the Missile Sub is not using, some might work, some might not. But i will post it here anyways.
 
 Turret code example:
+
 		Turreted:
 			ROT: 7
 			Offset: 341,0,128
