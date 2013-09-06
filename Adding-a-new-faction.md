@@ -1,4 +1,6 @@
-This is a step by step guide on how to add a new faction to your mod. I will try to go into as much detail as possible and i know this works as of the 2013-09-02 release.
+This guide was created 2013-09-06 and works for the 2013-0902 release.
+
+This is a step by step guide on how to add a new faction to your mod. I will try to go into as much detail as possible.
 
 I also strongly recommend using Notepad++ to edit the .yaml files. The easiest way to create a new faction (and anything else for that mather) is to copy something that already works and use that as a base. Lets begin! (I assume you already made a copied of a mod to start from, in this example we use Red Alert). In this example mod we will add Great Britain (the Brits) as a playable faction.
 
