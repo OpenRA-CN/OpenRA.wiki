@@ -89,9 +89,9 @@ We aren't going to change anything here, but now you got some basic understandin
 
 * -TargetableUnit: = I am not targetable (the - before trait stands for trait removal)
 * TargetableSubmarine / TargetTypes: = What can i attack?
-* CloakedTargetTypes: = Not sure.
-* Cloak / Initial Delay = Not sure.
-* Cloak / CloakDelay = How fast do i cloak? (In milliseconds)
+* CloakedTargetTypes = This is a property of the TargetableSubmarine trait.
+* Cloak / Initial Delay = How fast do i cloak when i'm built/get claok in a crate? (In ticks) (0 = Comes out of factory cloaked)
+* Cloak / CloakDelay = How fast do i cloak? (In ticks)
 * CloakSound = Sound to use when i cloak (put custom files in bits folder)
 * UncloakSound = Sound to use when i uncloak (put custom files in bits folder)
 * Armament = I am armed.
