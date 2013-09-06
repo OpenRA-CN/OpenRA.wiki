@@ -1,5 +1,11 @@
+This guide was created 2013-09-06 and works for the 2013-0902 release.
+
 # WORK IN PROGRESS
-The work in progress header will be removed once all the bugs are fixed in this guide. _**(when i get this to work i will prob' also upload my completed apache model as an example for users to try this out themself)**_
+1. This guide is a work in progress.
+2. I will hopefully upload my apache voxel with a link to download here later.
+3. Voxels palette isen't working correct in 20130902 release. So all units looks like rainbows until its fixed.
+4. You should be able to add a voxel unit with this guide (with wrong palette).
+5. I will complete this guide when the palette problem is fixed. Until then this is the best i can do.
 
 This will be a step by step in depth guide on how to add a voxel unit to your game. As with all my guides i recommend using Notepad++ to edit the yaml file. I will not write a guide how you make a voxel, just how you add a finished voxel into the game. In this guide i will add a voxel Apache helicopter and we will add it to a mod based on Red Alert.
 
