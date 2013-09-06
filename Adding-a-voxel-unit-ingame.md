@@ -1,0 +1,114 @@
+# WORK IN PROGRESS
+The work in progress header will be removed once all the bugs are fixed in this guide. _**(when i get this to work i will prob' also upload my completed apache model as an example for users to try this out themself)**_
+
+This will be a step by step in depth guide on how to add a voxel unit to your game. As with all my guides i recommend using Notepad++ to edit the yaml file. I will not write a guide how you make a voxel, just how you add a finished voxel into the game. In this guide i will add a voxel Apache helicopter and we will add it to a mod based on Red Alert.
+
+The files we will edit are.
+
+* A unit yaml file (i.ex. rules/aircraft.yaml)
+* A Sequence yaml file (i.ex. sequences/aircraft.yaml)
+* voxels.yaml (i.ex. sequences/voxels.yaml)
+
+All these files should be added to the mod.yaml file. Otherwise our game will crash when we try out the unit.
+
+# unit.yaml
+Before we start editing our unit (i.ex. our helicopter) we need to add the voxel to the game. Put the finished vxl into the bits folder. we also need a cameo (icon) for our unit, it should be named the same as the unit with icon writen at the end.
+
+	Example:
+	Apache.vxl
+	Apacheicon.shp
+
+Lets start with the code for the unit. Open up our unit yaml file, in this example we would open the aircraft.yaml inside the rules folder. For simplicity you can just add this code at the bottom of the file, The most important part is that the name APACHE is the same name as the voxel.
+
+	APACHE:
+		Inherits: ^Helicopter
+		Valued:
+			Cost: 2000
+		Tooltip:
+			Name: Apache Longbow
+			Description: Gunship armed with AG Missiles.\n  Strong vs Tanks\n  Weak vs Infantry
+		Buildable:
+			Queue: Air
+			BuildPaletteOrder: 20
+			Prerequisites: hpad, atek
+			Owner: allies
+		Selectable:
+			Bounds: 30,24
+		Helicopter:
+			RearmBuildings: hpad
+			LandWhenIdle: false
+			InitialFacing: 20
+			ROT: 4
+			Speed: 16
+		Health:
+			HP: 200
+		Armor:
+			Type: Light
+		RevealsShroud:
+			Range: 12
+		Armament@PRIMARY:
+			Weapon: HellfireAA
+			LocalOffset: 0,-213,-85
+		Armament@SECONDARY:
+			Weapon: HellfireAG
+			LocalOffset: 0,213,-85
+		AttackHeli:
+			FacingTolerance: 20
+		LimitedAmmo:
+			Ammo: 12
+			PipCount: 4
+		AutoTarget:
+		WithRotor:
+			Offset: 85,0,384
+		RenderSprites:
+		RenderVoxels:
+		WithVoxelBody:
+
+The name should be the same as the voxel. If we use a custom name we need to add a trait to RenderVoxels: like this
+
+		RenderVoxels:
+			Image: APACHE
+
+Thats it for the unit, everything here should be straight forward. If something is unclear you can check my **future guide about creating a unit here**.
+
+### What have we accomplished?
+Added the base code for the unit. What building does ited, how much should it cost, what weapon to use et.c.
+
+Save the file and close it down. Time to move on.
+
+# Sequences yaml
+Now lets open up the Aircraft.yaml file in the sequences folder for our Apache Helicopter.
+
+We need to add this line of code inside the aircraft.yaml (at the top, bottom or somewhere in the middle. Your choice)
+
+	apache:
+		icon: apacheicon
+			Start: 0
+		rotor: lrotor
+			Start: 0
+			Length: 4
+		slow-rotor: lrotor
+			Start: 4
+			Length: 8
+
+### What have we accomplished?
+Added the icon (cameo) for our unit and gaved it a rotor so it wont look stupid when it flies. :)
+
+Save the aircraft.yaml file in sequences and close it down. Almost done now.
+
+# Voxels.yaml
+Create a new file if you do not have a voxels.yaml and name it exactly that. Adding voxel is a rather new function and this file is needed for voxel. in the voxels.yaml you add all your voxels. If we did a tank we would add the tank voxel first, then bind it together with the turret voxel and the turret voxel with the barrel voxel.
+
+Luckily for us, we aren't doing a tank, we are doing a helicopter so all we need to add is this.
+
+	apache:
+		idle:
+
+If you are interested in how the code for a tank should look like then here's an example.
+
+	4tnk:
+		idle:
+		turret: 4tnktur
+		barrel: 4tnkbarl
+
+That would be the code for Tibsun Mammoth tank.
