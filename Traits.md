@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 3/09/2013 7:48:05 AM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 8/09/2013 10:14:34 PM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
@@ -21,12 +21,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Name:  # Type: String
 		Race:  # Type: String
 		Selectable: True # Type: Boolean
-	PlayerColorPalette: # Add this to the Player actor definition.
-		BasePalette:  # Type: String. The name of the palette to base off.
-		BaseName: player # Type: String. The prefix for the resulting player palettes
-		RemapIndex:  # Type: Int32[]. Remap these indices to player colors.
-		Ramp: 0.05 # Type: Single. Luminosity range to span.
-		AllowModifiers: True # Type: Boolean. Allow palette modifiers to change the palette.
 	Shroud:
 	SpatialBins:
 		BinSize: 8 # Type: Int32
@@ -69,8 +63,16 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	Health:
 		HP: 0 # Type: Int32
 		Radius: 10 # Type: Single
+	PlayerHighlightPalette: # Add this to the Player actor definition.
+		BaseName: highlight # Type: String. The prefix for the resulting player palettes
 	FrozenActorLayer:
 		BinSize: 250 # Type: Int32. Size of partition bins (screen pixels)
+	PlayerColorPalette: # Add this to the Player actor definition.
+		BasePalette:  # Type: String. The name of the palette to base off.
+		BaseName: player # Type: String. The prefix for the resulting player palettes
+		RemapIndex:  # Type: Int32[]. Remap these indices to player colors.
+		Ramp: 0.05 # Type: Single. Luminosity range to span.
+		AllowModifiers: True # Type: Boolean. Allow palette modifiers to change the palette.
 	DeveloperMode:
 		Cash: 20000 # Type: Int32
 		FastBuild: False # Type: Boolean
