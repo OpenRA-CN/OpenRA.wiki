@@ -1,7 +1,5 @@
 This guide was created 2013-09-09 and works for the 2013-0908 release.
 
-# WORK IN PROGRESS
-
 This will be a step by step in depth guide on how to add a voxel unit to your game. As with all my guides i recommend using Notepad++ to edit the yaml file. I will not write a guide how you make a voxel, just how you add a finished voxel into the game. In this guide i will add a voxel Apache helicopter and we will add it to a mod based on Red Alert.
 
 The files we will edit are.
@@ -212,6 +210,6 @@ Save and close down mod.yaml.
 
 
 # What now?
-Start the game and test your new voxel unit, when this guide is complete it will work flawlessly.
+Start the game and test your new voxel unit.
 
 In depth guide by HSFOutcast.
