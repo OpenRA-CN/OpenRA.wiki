@@ -59,7 +59,7 @@ Have a look https://github.com/OpenRA/OpenRA/tree/bleed/mods/example to see a mi
 
 [Click here for in depth guide] (https://github.com/OpenRA/OpenRA/wiki/Creating-a-new-unit) (Adding SHP units)
 
-[Click here for in depth guide] (https://github.com/OpenRA/OpenRA/wiki/Adding-a-voxel-unit-ingame) (Adding Voxel units) **WIP**
+[Click here for in depth guide] (https://github.com/OpenRA/OpenRA/wiki/Adding-a-voxel-unit-ingame) (Adding Voxel units)
 
 ## Modify Armor/Weapon Settings:
 * Each warhead block can define multipliers against specific armor types. If not specified, you get 100%. Same applies for armor e.g `Armor:Type:ChickenSuit` in unit definition, and then do `Warhead:Versus:ChickenSuit:50%` in weapons.yaml
