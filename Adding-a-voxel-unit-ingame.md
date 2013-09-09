@@ -1,11 +1,6 @@
 This guide was created 2013-09-09 and works for the 2013-0908 release.
 
 # WORK IN PROGRESS
-1. This guide is a work in progress.
-2. I will hopefully upload my apache voxel with a link to download here later.
-3. Voxels palette isen't working correct in 20130902 release. So all units looks like rainbows until its fixed.
-4. You should be able to add a voxel unit with this guide (with wrong palette).
-5. I will complete this guide when the palette problem is fixed. Until then this is the best i can do.
 
 This will be a step by step in depth guide on how to add a voxel unit to your game. As with all my guides i recommend using Notepad++ to edit the yaml file. I will not write a guide how you make a voxel, just how you add a finished voxel into the game. In this guide i will add a voxel Apache helicopter and we will add it to a mod based on Red Alert.
 
@@ -35,7 +30,7 @@ Lets start with the code for the unit. Open up our unit yaml file, in this examp
 			Cost: 2000
 		Tooltip:
 			Name: Apache Longbow
-			Description: Gunship armed with AG Missiles.\n  Strong vs Tanks\n  Weak vs Infantry
+			Description: Gunship armed with Missiles.\n  Strong vs Tanks\n  Weak vs Infantry
 		Buildable:
 			Queue: Air
 			BuildPaletteOrder: 20
@@ -71,15 +66,13 @@ Lets start with the code for the unit. Open up our unit yaml file, in this examp
 			Offset: 85,0,384
 		RenderSprites:
 		RenderVoxels:
-			Scale: 0.87
+			PlayerPalette:tibsun
+			Scale: 8
+			LightAmbientColor: 0.2, 0.2, 0.2
+			LightDiffuseColor: 0.6, 0.6, 0.6
 		WithVoxelBody:
 
-The name should be the same as the voxel. If we use a custom name we need to add a trait to RenderVoxels: like this
-
-		RenderVoxels:
-			Image: APACHE
-
-Thats it for the unit, you might need to play around with the Scale trait to get your unit in the right size. Everything else here should be straight forward. If something is unclear you can always check my [creating a new unit guide here](https://github.com/OpenRA/OpenRA/wiki/Creating-a-new-unit).
+It's important that the code name of the unit is the same name as the voxel. Thats it for the unit, you might need to play around with the Scale trait to get your unit in the right size, and play around with the rotor offset to get the rotor(s) in the correct position. Everything else here should be straight forward. If something is unclear you can always check my [creating a new unit guide here](https://github.com/OpenRA/OpenRA/wiki/Creating-a-new-unit).
 
 ### What have we accomplished?
 Added the base code for the unit. What building does ited, how much should it cost, what weapon to use et.c.
