@@ -1,4 +1,4 @@
-This guide was created 2013-09-06 and works for the 2013-0902 release.
+This guide was created 2013-09-09 and works for the 2013-0908 release.
 
 # WORK IN PROGRESS
 1. This guide is a work in progress.
@@ -129,14 +129,42 @@ We just made the game understand that our helicopter is a voxel and not a shp. I
 Save and close voxels.yaml down. It's time to move on.
 
 # System.yaml
+The absolut first thing we will do is to insert the palette under the player: trait. Right after Player: insert this code:
+
+		PlayerColorPalette@tibsun:
+			BasePalette: tibsun
+			BaseName: tibsun
+			RemapIndex: 16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31
+
+Your code should look something like something like this in system.yaml (From the beginning of the file):
+
+	Player:
+		PlayerColorPalette@tibsun:
+			BasePalette: tibsun
+			BaseName: tibsun
+			RemapIndex: 16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31
+		TechTree:
+		ClassicProductionQueue@Building:
+			Type: Building
+			...
 Okay, open up system.yaml inside the rules folder. inside this file search for "Country@0". Depending on what game the first country will be diffrent for RA it would be Allies. Above this post this little bit of code in.
 
+		PaletteFromFile@tibsun:
+			Name:tibsun
+			Filename: unittem.pal
+			ShadowIndex: 4
+			AllowModifiers: false
 		VoxelNormalsPalette@normals:
 			Name: normals
 			Type: TiberianSun
 
 Your code should look like this when its done.
 
+		PaletteFromFile@tibsun:
+			Name:tibsun
+			Filename: unittem.pal
+			ShadowIndex: 4
+			AllowModifiers: false
 		VoxelNormalsPalette@normals:
 			Name: normals
 			Type: TiberianSun
@@ -146,6 +174,8 @@ Your code should look like this when its done.
 		Country@1:
 			Name: Soviet
 			Race: soviet
+
+As long as this code is under the world: trait you should be good, by putting the code right above the first country it will be in the very end of the palette code under the world: trait.
 
 ### What have we accomplished?
 We fixed the normals palette so your voxel unit wont turn up colored like a rainbow... And thats a good thing.
