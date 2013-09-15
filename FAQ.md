@@ -1,8 +1,5 @@
 Frequently Asked Questions
 
-## The Downloads during Windows Installation and First Game Start don't work!
-Our website http://www.open-ra.org might be down. Check the [http://www.open-ra.org uptime monitoring](http://stats.pingdom.com/syygqlg6525r/788293). The mirror system that full-fills the requests to deliver the dependencies is donated by fans and might also get overloaded. Please try again later.
-
 # My game just crashed!
 We're sorry to hear that. Please follow the steps below to collect the basic information we need to help you.
 
