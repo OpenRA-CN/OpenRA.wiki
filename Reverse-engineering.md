@@ -27,8 +27,4 @@ Thanks to the community there is now an exhaustive documentation on the game fil
 * [missions](http://nyerguds.arsaneus-design.com/junk/stuff/ccmanual.txt)
 
 # Dune 2000
-* [Format specifications](http://xhp.xwis.net/cgi-bin/forum.cgi?a=26;mid=11613)
-* [Map specifications](http://code.google.com/p/dune2000plusone/wiki/mapFileSpec)
-* [Tileset specifications](http://code.google.com/p/dune2000plusone/wiki/tileSetFileSpec)
-
-Links that are 404 should be mirrored on this wiki.
+The [D2k+ Wiki](http://d2kplus.com/wiki/) has an extensive and growing list of file format specifications.
