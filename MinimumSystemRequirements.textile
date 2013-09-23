@@ -10,7 +10,7 @@ Network Card (desirable)
 Display capable of at least 1024x768
 
 <h3>Software Dependencies:</h3>
-This CLI libraries are cross-platform and included in the *thirdparty* folder:
+These CLI libraries are cross-platform and included in the *thirdparty* folder:
 * "Tao Framework":https://github.com/mono/tao (Tao.OpenGL, Tao.OpenAL, Tao.SDL, Tao.Cg are used)
 * "SharpFont":https://github.com/Robmaister/SharpFont
 * "Mono.Nat":https://github.com/mono/Mono.Nat
