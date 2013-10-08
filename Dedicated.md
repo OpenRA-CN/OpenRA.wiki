@@ -270,9 +270,11 @@ rm -f "builds/openra-bleed.deb-new"
 Auto-updating the servers:
 
 cron:
+```
 * * * * * /usr/local/sbin/openra-bleed-update.sh
 * * * * * /usr/local/sbin/openra-release-update.sh release
 * * * * * /usr/local/sbin/openra-release-update.sh playtest
+```
 
 /usr/local/sbin/openra-bleed-update.sh
 ```
