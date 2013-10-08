@@ -26,7 +26,7 @@ Do the same for any other repos you want to track.
 Now to sync up to upstream:
 
 	git fetch --all
-	git merge upstream/master
+	git merge upstream/bleed
 
 To work on something:
 
@@ -35,7 +35,7 @@ To work on something:
 
 Before publishing your changes, it's a good idea to rebase them up to the latest upstream version:
 	git fetch --all
-	git rebase upstream/master
+	git rebase upstream/bleed
 
 Now test that it still works, and then publish your changes:
 
