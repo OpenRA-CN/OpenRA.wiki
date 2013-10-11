@@ -34,6 +34,7 @@ To work on something:
 	... hack, add, commit ...
 
 Before publishing your changes, it's a good idea to rebase them up to the latest upstream version:
+
 	git fetch --all
 	git rebase upstream/bleed
 
