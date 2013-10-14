@@ -26,7 +26,7 @@ When you create a map, make sure it's ```<name>.oramap``` does not contain space
 # Advanced Editing
 The .yaml file you unzipped can be open in any editor that does not mess up with tab indention. [notepad++](http://notepad-plus-plus.org)(note:Notepad++ will insert tabs as indent by default, making YAML not valid (it will mark the invalid line in red). If you use it as .yml editor you should setup "substitute with spaces" in preferences.) is suggested a lot better than wordpad.<br>
 It's strongly advisable to use standard encodings in your editor (UTF-8 is preferable) as non-standard ones can result in issues at parsing stage in-game or at content sites.<br>
-It is in this map you can change more settings, have a look at it opened:
+It is in this map you can change more settings, have a look at it opened:<br>
 ![yaml file](http://www.etterskudd.net/openra/start41.png)
 as you can see there is now player-settings. And that needs to be set, along with other options.
 You should change map to Minigame, and also insert the settings for players
