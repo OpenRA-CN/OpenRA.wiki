@@ -46,7 +46,6 @@ Special notes:<br />
 * Ignores DEV versions to join<br />
 * A first client is admin; if admin leaves, last connected client becomes a new admin<br />
 * A new instance is spawned once previous game is finished (counting that you are using Server.DedicatedLoop=True). If game is started with 1 client, a new instance is spawned immediately (we can destroy OpenRA process - it will not affect client's game)<br />
-* If you know some coding, you can easily forbid cheats/kick/bots/force-start/spot-clothing on server side.<br />
 
 ***
 Special abilities:<br />
@@ -54,10 +53,11 @@ Special abilities:<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `Server.TimeOut=value`<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _where \<value\> is a digit in miliseconds (1000 miliseconds = 1 second)_<br />
 * You can create a Black-IP-List containing a list of IP addresses which are forbidden to join server. Settings option:<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `Server.Ban: IP1,IP2,IP3,...,IPn`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `Server.Ban=IP1,IP2,IP3,...,IPn`<br />
+* Use `Server.LockBots=True` to forbid bots on your server<br />
 
 ***
-You can add a MOTD on your server by creating file `motd_<modname>.txt` (where _\<modname\>_ is ra, cnc or d2k) in OpenRA Support Directory, which is `/home/<user>/.openra/` in Linux.
+You can add a MOTD on your server by creating file `motd_<modname>.txt` (where _\<modname\>_ is ra, cnc, d2k or any other mod) in OpenRA Support Directory, which is `/home/<user>/.openra/` in Linux.
 
 ***
 Example Scripts:<br />
