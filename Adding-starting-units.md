@@ -1,3 +1,4 @@
+<h2>The article must be rewritten</h2>
 Adding starting units is (currently) not possible. 
 
 However, with careful use of SpawnActor, and a modified MCV, you can set a series of units, each of which spawns the next unit.
@@ -38,4 +39,3 @@ Where [factionMCV] is the name of the unit, referenced in rules/system.yaml, [mc
 You can extend this with more units if necassery. Due to the code behind SpawnOffset, a group of 5 infantry at one cell is currently not possible. All SpawnOffsets must be integers.
 
 It is very important that no unit should spawn itself. This will cause the game to crash at startup.
-
