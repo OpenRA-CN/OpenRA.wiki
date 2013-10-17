@@ -6,12 +6,11 @@
 If you create the folder `Support` relative to the OpenRA main directory, everything including settings gets stored there to aid portable installations.
 
 ### Default settings.yaml values
-As of playtest-20121104, the following settings.yaml values were supported and had the specified defaults:
 
 ```yaml
 Player:
 	Name: Newbie
-	ColorRamp: 75,255,180,25
+	Color: 75,255,180
 	LastServer: localhost:1234
 
 Game:
@@ -21,8 +20,10 @@ Game:
 	ViewportEdgeScroll: True
 	MouseScroll: Standard
 	ViewportEdgeScrollStep: 10
+	UseClassicMouseStyle: False
 	Timestep: 40
-	ConnectTo:
+	AllowDownloading: True
+	MapRepository: http://content.open-ra.org/map/
 
 Sound:
 	SoundVolume: 0.5
@@ -30,8 +31,9 @@ Sound:
 	VideoVolume: 0.5
 	Shuffle: False
 	Repeat: False
-	ShellmapMusic: True
+	MapMusic: True
 	Engine: AL
+	Device: 
 	SoundCashTickType: Extreme
 
 Graphics:
@@ -45,21 +47,29 @@ Graphics:
 	BatchSize: 8192
 	NumTempBuffers: 8
 	SheetSize: 2048
+	Language: english
+	DefaultLanguage: english
 
 Server:
 	Name: OpenRA Game
 	ListenPort: 1234
 	ExternalPort: 1234
 	AdvertiseOnline: True
+	Password:
 	MasterServer: http://master.open-ra.org/
-	AllowUPnP: False
+	DiscoverNatDevices: False
+	AllowPortForward: True
+	NatDeviceAvailable: False
+	NatDiscoveryTimeout: 1000
+	VerboseNatDiscovery: False
 	AllowCheats: False
 	Map:
 	Ban:
 	TimeOut: 0
 	Dedicated: False
 	DedicatedLoop: True
-	DedicatedMOTD:
+	LockBots: False
+	AllowVersionMismatch: False
 
 Debug:
 	BotDebug: False
@@ -68,6 +78,27 @@ Debug:
 	LongTickThreshold: 0.001
 	SanityCheckUnsyncedCode: False
 	Samples: 25
+	IgnoreVersionMismatch: False
+	DeveloperMenu: False
+	ShowFatalErrorDialog: True
+	FatalErrorDialogFaq: http://github.com/OpenRA/OpenRA/wiki/FAQ
+
+Keys:
+	CycleBaseKey: backspace
+	ToLastEventKey: space
+	ToSelectionKey: home
+	PauseKey: f9
+	SellKey: f10
+	PowerDownKey: f11
+	RepairKey: f12
+	AttackMoveKey: a
+	StopKey: s
+	ScatterKey: x
+	DeployKey: f
+	StanceCycleKey: z
+	GuardKey: d
+	CycleTabsKey: tab
+
 ```
 
 ### Setting a custom fullscreen resolution
