@@ -393,8 +393,7 @@ while true; do
         if [ "$2" = "release" ]; then
                 mono OpenRA.Game.exe Game.Mods=$Mod Server.Dedicated=$Dedicated Server.DedicatedLoop=$DedicatedLoop \
                         Server.Name=$Name Server.ListenPort=$ListenPort Server.ExternalPort=$ExternalPort \
-                        Server.AdvertiseOnline=$AdvertiseOnline Server.Map=$Map \
-                        Server.DedicatedMOTD="Greetings to you on this servers! We recommend you to try current playtest version. It is more stable and balanced and with a lot of new features like Mobile Gap."
+                        Server.AdvertiseOnline=$AdvertiseOnline Server.Map=$Map
         else
                 mono OpenRA.Game.exe Game.Mods=$Mod Server.Dedicated=$Dedicated Server.DedicatedLoop=$DedicatedLoop \
                         Server.Name=$Name Server.ListenPort=$ListenPort Server.ExternalPort=$ExternalPort \
