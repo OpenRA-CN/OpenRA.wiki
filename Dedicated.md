@@ -3,18 +3,15 @@ Original developer [keks-n](https://github.com/kekekeks)<br />
 Ported into OpenRA by [ihptru](https://github.com/ihptru)
 
 ***
-State: **working**; search for dedicated related [bug reports](https://github.com/OpenRA/OpenRA/issues/search?q=dedicated)
+Search for dedicated server related [bug reports](https://github.com/OpenRA/OpenRA/issues/search?q=dedicated)
 
 ***
-Requirements:<br />
+Info:<br />
 Linux - _**works**_<br />
-Windows - _**help testing**_<br />
-Mac OSX - _**help testing**_<br />
+Windows - _**works**_<br />
+Mac OSX - _**works**_<br />
 <br />
-Mods supporting dedicated:<br />
-RA - _**yes**_<br />
-CNC - _**yes**_<br />
-D2k - _**yes**_<br />
+You can run any Mod as dedicated.<br />
 ***
 
 To run:<br />
