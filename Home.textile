@@ -30,7 +30,6 @@ h3. Status
 h2. Guides
 * [[Playing the game]] - Learn the basics of gameplay
 * [[Making maps guide|Mapping]]  -- Learn how to make maps with easy and advanced settings
-** [[Adding starting units]] -- Instructions for adding starting units.
 * [[Modding Guide]] -- Learn how to make additional mods for the game, beyond RA and C&C
 * [[Dedicated]] -- Instructions on how to run a Dedicated OpenRA server
 * [[Audio guide]] -- How to edit, convert to aud and implement it on maps, units, and mods
