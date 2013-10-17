@@ -248,7 +248,7 @@ World:
 ```
 
 ## Custom sounds
-Open in [Audacity](http://audacity.sourceforge.net) and convert it to 16bit 22050 Hz .WAV files which you can convert using [XCC AUD Writer (Winamp Plugin)](http://www.winamp.com/plugin/xcc-aud-writer/24475) or [WAV2AUD (command line tool)](http://vladan.bato.net/cnc/).
+Open in [Audacity](http://audacity.sourceforge.net) and convert it to 16bit 22050 Hz .WAV files which you can convert using [XCC AUD Writer (Winamp Plugin)](http://www.winamp.com/plugin/xcc-aud-writer/24475) or [WAV2AUD (command line tool)](http://vladan.bato.net/cnc/). See [[Audio guide]] for more info.
 
 Insert something like this:
 
@@ -324,10 +324,10 @@ Voices:
 http://pastebin.com/SL2Vg6P9
 
 ## Scripts
-If you are interested to be able to script for you maps you want to check out https://github.com/Holloweye/Your-Freedom this mod gives you access to use LUA scripting language for your maps.
+If you are interested to be able to script for you maps you want to check out https://github.com/Holloweye/Your-Freedom this mod gives you access to use LUA scripting language for your maps (outdated).
 
 ## Singleplayer Missions
-Have a look at https://github.com/OpenRA/OpenRA/blob/bleed/OpenRA.Mods.RA/Missions/Allies01Script.cs and https://github.com/OpenRA/OpenRA/blob/bleed/mods/ra/maps/allies-01.oramap to see how it's done. Requires coding so be sure to read [Compiling](Compiling) (and maybe a book on programming or C#).
+Have a look at https://github.com/OpenRA/OpenRA/blob/bleed/OpenRA.Mods.RA/Missions/Allies01Script.cs and https://github.com/OpenRA/OpenRA/blob/bleed/mods/ra/maps/allies-01/ to see how it's done. Requires coding so be sure to read [Compiling](Compiling) (and maybe a book on programming on C#).
 
 * Waypoint is just a way to help the scripters find a spot
 * Coordinates is the first horizontal then vertical from upper left corner
