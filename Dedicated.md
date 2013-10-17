@@ -6,7 +6,6 @@ Ported into OpenRA by [ihptru](https://github.com/ihptru)
 Search for dedicated server related [bug reports](https://github.com/OpenRA/OpenRA/issues/search?q=dedicated)
 
 ***
-Info:<br />
 Linux - _**works**_<br />
 Windows - _**works**_<br />
 Mac OSX - _**works**_<br />
