@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 14/09/2013 10:51:02 PM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 19/10/2013 7:02:15 PM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
@@ -17,13 +17,15 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Except:  # Type: String[]
 	ScreenShaker:
 	ResourceLayer:
+	ScreenMap:
+		BinSize: 250 # Type: Int32. Size of partition bins (world pixels)
 	Country:
 		Name:  # Type: String
 		Race:  # Type: String
 		Selectable: True # Type: Boolean
+	ActorMap:
+		BinSize: 10 # Type: Int32. Size of partition bins (cells)
 	Shroud:
-	SpatialBins:
-		BinSize: 8 # Type: Int32
 	ResourceType:
 		SpriteNames:  # Type: String[]
 		Palette: terrain # Type: String
@@ -66,7 +68,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	PlayerHighlightPalette: # Add this to the Player actor definition.
 		BaseName: highlight # Type: String. The prefix for the resulting player palettes
 	FrozenActorLayer:
-		BinSize: 250 # Type: Int32. Size of partition bins (screen pixels)
 	PlayerColorPalette: # Add this to the Player actor definition.
 		BasePalette:  # Type: String. The name of the palette to base off.
 		BaseName: player # Type: String. The prefix for the resulting player palettes
@@ -346,6 +347,12 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	BridgeHut:
 	RenderJammerCircle:
 	ProductionBar: # Visualizes the remaining build time of actor produced here.
+	EjectOnDeath:
+		PilotActor: E1 # Type: String
+		SuccessRate: 50 # Type: Int32
+		ChuteSound: chute1.aud # Type: String
+		EjectInAir: False # Type: Boolean
+		EjectOnGround: False # Type: Boolean
 	SelfHealing:
 		Step: 5 # Type: Int32
 		Ticks: 5 # Type: Int32
@@ -608,8 +615,8 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Depths: 1,1,1,1,1,1 # Type: Int32[]
 		SmokePercentage: 25 # Type: Int32
 		SmokeType: smoke_m # Type: String
+	PathfinderDebugOverlay:
 	DomainIndex:
-	DebugOverlay:
 	ChooseBuildTabOnSelect:
 	PlayMusicOnMapLoad:
 		Music:  # Type: String
@@ -652,7 +659,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		UnitsCommonNames:  # Type: Dictionary<String,String[]>
 		BuildingCommonNames:  # Type: Dictionary<String,String[]>
 		BuildingLimits:  # Type: Dictionary<String,Int32>
-	DebugMuzzlePositions:
 	RenderShroudCircle:
 	Sellable: # Building can be sold
 		RefundPercent: 50 # Type: Int32
@@ -697,11 +703,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Velocity: 43 # Type: WRange
 	ReturnOnIdle:
 	FlyAwayOnIdle:
-	EjectOnDeath:
-		PilotActor: E1 # Type: String
-		SuccessRate: 50 # Type: Int32
-		ChuteSound: chute1.aud # Type: String
-		MinimumEjectHeight: 427 # Type: WRange
 	Plane:
 		MaximumPitch: 28 # Type: WAngle
 		CruiseAltitude: 30 # Type: Int32
@@ -1014,6 +1015,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		MaxThrowAngle: 170 # Type: WAngle. Maximum angle to throw the particle
 		Velocity: 75 # Type: Int32. Speed to throw the particle (horizontal WPos/tick)
 		ROT: 15 # Type: Single. Maximum rotation rate
+	CombatDebugOverlay:
 	AcceptsSupplies: # Tag trait for SupplyTruck: actors.
 	BaseAttackNotifier:
 		NotifyInterval: 30 # Type: Int32
