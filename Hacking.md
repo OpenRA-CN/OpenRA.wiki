@@ -1,5 +1,3 @@
-# HACKING
-
 There are n main sections to OpenRA: UI, Rendering, unit behaviour, ...
 
 All  units/structures/most things in the map are Actors. Actors contain a  collection of traits.
@@ -45,37 +43,15 @@ you can add multiple mods without problem.
 Everything is a mod  (including RA - which is loaded by default). 
 
 The contents of the mod is defined in a manifest file mod.yaml. This lists the packages 
-containing art assets (typically .mix files), yaml files defining actor defintions, 
-and ini files containing legacy information that have yet to be ported over to 
-the (relatively new) yaml system.
+containing art assets (typically .mix files), yaml files defining actor definitions.
 
 The unit artwork itself must be defined in one or more sequences files. These are specified in the manifest. RA puts everything in mods/ra/sequences.yaml.
 check mod.yaml for a list of what the mod uses); the format is self explanatory. 
 
-Chrome artwork is similarly defined in Chrome.xml. Chrome is already mod dependent. Sortof ;) 
-mod-dependent *behavior* would be nice too, not just skinning. This is a property of the traits
-however; once we port UI into traits this will become a non-issue.
-
-UserSettings stores the data loaded from settings.ini (or defaults). Eventually we need to be 
-able to save values changed in game into settings.ini (not yet implemented)
-
-Bugs: There is a list of known bugs and features at http://bugs.open-ra.org/ .
-
-We also have a website at http://www.open-ra.org/ . 
-
-Our IRC channel is #openra on irc.freenode.net .
-
-As far as using git, get your own repository on github. Push your changes into your git repository, and it will/might :P be merged into http://github.com/OpenRA/OpenRA . 
-See http://help.github.com/ for working with GitHub and see http://progit.org/ for working 
-with Git.
-
-
 Other things we probably want to put in here:
-    - A guide on how to add a generic unit via yaml using existing traits
-        - and then introduce some element that requires a simple trait change.
-    - how to set up a new mod (TC-style or mutator-style)
-    - VFS (OpenRa.FileFormats.FileSystem, Package, Folder classes)
-    - Trait inheritance (and the magicness of ^ActorType)
-    - Removing inherited traits (prepend `-` to the trait name)
-    - Multiple instances of a trait (`@` and all subsequent characters are ignored for 
-        the purposes of looking up the trait.
+- A guide on how to add a generic unit via yaml using existing traits (and then introduce some element that requires a simple trait change).
+- how to set up a new mod (TC-style or mutator-style)
+- VFS (OpenRa.FileFormats.FileSystem, Package, Folder classes)
+- Trait inheritance (and the magicness of ^ActorType)
+- Removing inherited traits (prepend `-` to the trait name)
+- Multiple instances of a trait (`@` and all subsequent characters are ignored for the purposes of looking up the trait).
