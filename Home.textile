@@ -37,7 +37,8 @@ h2. Guides
 
 h2. Development Topics
 
-* [[Getting Started | GettingStarted]] -- Setting up a Development Environment 
+* [[Getting Started | GettingStarted]] -- Setting up a Development Environment
+* [[Hacking]] -- Provides a quick overview
 * [[Sequences   Introduction and Initialization]] -- How to define sprite animation sequences
 * [[Palettes and Remaps]] -- How player colors are applied to sprites
 * *[[Traits]]* -- documentation of the available YAML rules
