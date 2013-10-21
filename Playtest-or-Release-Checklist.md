@@ -31,4 +31,4 @@ If it's a playtest
 
 If it's a release:
 * Announce it in a news post on the [website](http://open-ra.org/news).
-* Announce the release on twitter @openRA, linking to the news post.
+* Announce the release on https://www.facebook.com/openra which gets automatically feeded into http://twitter.com/openra linking to the news post.
