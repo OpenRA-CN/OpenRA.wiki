@@ -127,7 +127,10 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 
 **How to deal with OpenRA palette files in Photoshop?**
 >**ACT Files**
->- Open any unit (exported to a png image) in Photoshop
+>- Open OpenRA and go to Assets Browser (enable it in Settings > Debug)
+>- In the Assets Browser, load a unit and click SELECT TO PNG (to convert it) 
+>- You'll find a new PNG image in your \My Documents\OpenRA\ folder 
+>- Open this (PNG) image in Photoshop 
 >- Go to Image - Mode - Color Table - Save the current palette as ACT file
 >- Go to Swatch panel and choose "Replace Swatches"
 >- Load the ACT file in your Swatches panel
