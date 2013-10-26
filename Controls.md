@@ -33,7 +33,7 @@ We try to support the usual RTS controls:
 
 The internal plumbing for all this will change radically when [opal](https://github.com/chrisforbes/OpenRA/tree/opal) is merged -- and this will also give us discoverability of the shortcuts.
 
-## Stances
+## Stances<a name="stances"></a>
 
 There are a couple of simple things being controlled:
 * whether the unit retaliates when it takes damage
