@@ -1,4 +1,4 @@
-Download the latest installer from the [official website](http://open-ra.org/download)
+⇩ Download the latest installer from the [official website](http://open-ra.org/download)
 
 The installer will fetch everything else you need. If you have trouble, make sure you have:
 * A working OpenGL driver
