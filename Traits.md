@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 26/10/2013 9:45:37 AM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 2/11/2013 10:39:07 PM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
@@ -94,6 +94,11 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Sequence: crumble-overlay # Type: String. Sequence name to use
 	CaptureNotification:
 		Notification: BuildingCaptured # Type: String
+	PaletteFromR8:
+		Name:  # Type: String. Internal palette name
+		Filename:  # Type: String. Filename to load
+		Offset: 0 # Type: Int64. Palette byte offset
+		AllowModifiers: True # Type: Boolean
 	RepairsUnits:
 		ValuePercentage: 20 # Type: Int32
 		HpPerStep: 10 # Type: Int32
@@ -121,6 +126,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		MinIdleWaitTicks: 30 # Type: Int32
 		MaxIdleWaitTicks: 110 # Type: Int32
 		IdleAnimations:  # Type: String[]
+		StandAnimations: stand # Type: String[]
 		Image:  # Type: String. Defaults to the actor name.
 		Palette:  # Type: String. Custom palette name
 		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
@@ -199,6 +205,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		MinIdleWaitTicks: 30 # Type: Int32
 		MaxIdleWaitTicks: 110 # Type: Int32
 		IdleAnimations:  # Type: String[]
+		StandAnimations: stand # Type: String[]
 		Image:  # Type: String. Defaults to the actor name.
 		Palette:  # Type: String. Custom palette name
 		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
@@ -207,6 +214,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		MinIdleWaitTicks: 30 # Type: Int32
 		MaxIdleWaitTicks: 110 # Type: Int32
 		IdleAnimations:  # Type: String[]
+		StandAnimations: stand # Type: String[]
 		Image:  # Type: String. Defaults to the actor name.
 		Palette:  # Type: String. Custom palette name
 		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
@@ -251,7 +259,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		FullyLoadedSpeed: 0.85 # Type: Decimal
 		SearchFromProcRadius: 24 # Type: Int32
 		SearchFromOrderRadius: 12 # Type: Int32
-	CapturableBar: # Visualize the remaining CaptureCompleteTime from Capturable: trait.
 	AnnounceOnBuild:
 	Chronoshiftable:
 		ExplodeInstead: False # Type: Boolean
@@ -399,9 +406,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		AllowAllies: False # Type: Boolean
 		AllowNeutral: True # Type: Boolean
 		AllowEnemies: True # Type: Boolean
-		CaptureCompleteTime: 15 # Type: Int32
-		# Seconds it takes to change the owner.
-		# You might want to add a CapturableBar: trait, too.
+		CaptureThreshold: 0.5 # Type: Single. Health percentage the target must be at (or below) before it can be captured.
 	Mine:
 		CrushClasses:  # Type: String[]
 		AvoidFriendly: True # Type: Boolean
@@ -428,6 +433,9 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Notification: BuildingCaptured # Type: String
 	TargetableBuilding:
 		TargetTypes:  # Type: String[]
+	ExternalCaptures: # This actor can capture other actors which have the ExternalCapturable: trait.
+		CaptureTypes: building # Type: String[]. Types of actors that it can capture, as long as the type also exists in the ExternalCapturable Type: trait.
+		ConsumeActor: False # Type: Boolean. Destroy the unit after capturing.
 	ShroudPalette: # Adds the hard-coded shroud palette to the game
 		Name: shroud # Type: String. Internal palette name
 		Type: Combined # Type: ShroudPaletteType. Palette type
@@ -521,6 +529,10 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		OrderName: ParatroopersPowerInfoOrder # Type: String
 	AirstrikePower:
 		UnitType: badr.bomber # Type: String
+		SquadSize: 1 # Type: Int32
+		SquadOffset: -1536,1536,0 # Type: WVec
+		QuantizedFacings: 32 # Type: Int32
+		Cordon: 5120 # Type: WRange
 		FlareType:  # Type: String
 		FlareTime: 3000 # Type: Int32
 		ChargeTime: 0 # Type: Int32
@@ -659,6 +671,19 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		UnitsCommonNames:  # Type: Dictionary<String,String[]>
 		BuildingCommonNames:  # Type: Dictionary<String,String[]>
 		BuildingLimits:  # Type: Dictionary<String,Int32>
+	MadTank:
+		ThumpSequence: piston # Type: String
+		ThumpInterval: 8 # Type: Int32
+		ThumpDamageWeapon: MADTankThump # Type: String
+		ThumpShakeIntensity: 3 # Type: Int32
+		ThumpShakeMultiplier: (1,0) # Type: float2
+		ThumpShakeTime: 10 # Type: Int32
+		ChargeDelay: 96 # Type: Int32
+		ChargeSound: madchrg2.aud # Type: String
+		DetonationDelay: 42 # Type: Int32
+		DetonationSound: madexplo.aud # Type: String
+		DetonationWeapon: MADTankDetonate # Type: String
+		DriverActor: e1 # Type: String
 	RenderShroudCircle:
 	Sellable: # Building can be sold
 		RefundPercent: 50 # Type: Int32
@@ -666,10 +691,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	Guard:
 	Guardable:
 		Range: 2 # Type: Int32
-	LegacyCaptures: # This actor can capture other actors which have the LegacyCapturable: trait.
-		CaptureTypes: building # Type: String[]. Types of actors that it can capture, as long as the type also exists in the LegacyCapturable Type: trait.
-		Sabotage: True # Type: Boolean. Unit will do damage to the actor instead of capturing it. Unit is destroyed when sabotaging.
-		SabotageHPRemoval: 0.5 # Type: Single. Only used if Sabotage=true. Sabotage damage expressed as a percentage of enemy health removed.
 	InfiltrateForExploration:
 	RenderDetectionCircle:
 	InfiltrateForCash:
@@ -725,11 +746,9 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		LandableTerrainTypes:  # Type: String[]
 	AttackHeli:
 		FacingTolerance: 1 # Type: Int32
-		CanAttackGround: True # Type: Boolean
 		Cursor: attack # Type: String
 	AttackPlane:
 		FacingTolerance: 1 # Type: Int32
-		CanAttackGround: True # Type: Boolean
 		Cursor: attack # Type: String
 	Helicopter:
 		IdealSeparation: 1706 # Type: WRange
@@ -765,12 +784,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		ExcludedActorTypes:  # Type: String[]
 	LeavesHusk:
 		HuskActor:  # Type: String
-	LegacyCapturable: # This actor can be captured by a unit with LegacyCaptures: trait.
-		Type: building # Type: String. Type of actor (the LegacyCaptures: trait defines what Types it can capture).
-		AllowAllies: False # Type: Boolean
-		AllowNeutral: True # Type: Boolean
-		AllowEnemies: True # Type: Boolean
-		CaptureThreshold: 0.5 # Type: Single. Health percentage the target must be at (or below) before it can be captured.
 	BridgeLayer:
 		Bridges: bridge1,bridge2 # Type: String[]
 	Production: # This unit has access to build queues.
@@ -779,6 +792,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		SpawnOffset: 0,0 # Type: int2
 		ExitCell: 0,0 # Type: int2
 		Facing: -1 # Type: Int32
+	ExternalCapturableBar: # Visualize the remaining CaptureCompleteTime from ExternalCapturable: trait.
 	SpawnMapActors:
 	StoresOre:
 		PipCount: 0 # Type: Int32. Number of little squares used to display how filled unit is.
@@ -860,6 +874,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		MinIdleWaitTicks: 30 # Type: Int32
 		MaxIdleWaitTicks: 110 # Type: Int32
 		IdleAnimations:  # Type: String[]
+		StandAnimations: stand # Type: String[]
 		Image:  # Type: String. Defaults to the actor name.
 		Palette:  # Type: String. Custom palette name
 		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
@@ -868,9 +883,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Range: 5 # Type: Int32
 	SupplyTruck: # Donate money to building if it has the AcceptSupplies: trait.
 		Payload: 500 # Type: Int32. The amount of cash the owner of the building recieves.
-	CarpetBomb:
-		Weapon:  # Type: String
-		Range: 3 # Type: Int32
 	ProximityCaptor:
 		Types:  # Type: String[]
 	CashTrickler: # Lets the actor generate cash in a set periodic time.
@@ -996,7 +1008,8 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	ContainsCrate:
 	Captures: # This actor can capture other actors which have the Capturable: trait.
 		CaptureTypes: building # Type: String[]. Types of actors that it can capture, as long as the type also exists in the Capturable Type: trait.
-		ConsumeActor: False # Type: Boolean. Destroy the unit after capturing.
+		Sabotage: True # Type: Boolean. Unit will do damage to the actor instead of capturing it. Unit is destroyed when sabotaging.
+		SabotageHPRemoval: 0.5 # Type: Single. Only used if Sabotage=true. Sabotage damage expressed as a percentage of enemy health removed.
 	CrateDrop:
 		Minimum: 1 # Type: Int32. Minimum number of crates
 		Maximum: 255 # Type: Int32. Maximum number of crates
@@ -1094,38 +1107,30 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		# It conflicts with any other weapon or Attack*: trait because it will hurt friendlies during the
 		# heal process then. It also won't work with buildings (use RepairsUnits: for them)
 		FacingTolerance: 1 # Type: Int32
-		CanAttackGround: True # Type: Boolean
 		Cursor: attack # Type: String
 	AttackOmni:
-		CanAttackGround: True # Type: Boolean
 		Cursor: attack # Type: String
 	AttackPopupTurreted:
 		CloseDelay: 125 # Type: Int32
 		DefaultFacing: 0 # Type: Int32
 		ClosedDamageMultiplier: 0.5 # Type: Single
-		CanAttackGround: True # Type: Boolean
 		Cursor: attack # Type: String
 	AttackLeap:
 		Speed: 426 # Type: WRange. Leap speed (in units/tick).
 		Angle: 56 # Type: WAngle
 		FacingTolerance: 1 # Type: Int32
-		CanAttackGround: True # Type: Boolean
 		Cursor: attack # Type: String
 	AttackTesla:
 		MaxCharges: 3 # Type: Int32
 		ReloadTime: 120 # Type: Int32
-		CanAttackGround: True # Type: Boolean
 		Cursor: attack # Type: String
 	AttackLoyalty:
 		FacingTolerance: 1 # Type: Int32
-		CanAttackGround: True # Type: Boolean
 		Cursor: attack # Type: String
 	AttackTurreted:
-		CanAttackGround: True # Type: Boolean
 		Cursor: attack # Type: String
 	AttackFrontal: # Unit got to face the target
 		FacingTolerance: 1 # Type: Int32
-		CanAttackGround: True # Type: Boolean
 		Cursor: attack # Type: String
 	IronCurtainable:
 	RallyPoint: # Used to waypoint units after production or repair is finished.
@@ -1149,6 +1154,19 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Name:  # Type: String. internal palette name
 		ShadowIndex:  # Type: Int32[]. Map listed indices to shadow.
 		AllowModifiers: True # Type: Boolean. Apply palette rotatotors or not.
+	AttackBomber:
+		Bombs: primary # Type: String. Armament name
+		Guns: secondary # Type: String. Armament name
+		FacingTolerance: 2 # Type: Int32
+		Cursor: attack # Type: String
+	ExternalCapturable: # This actor can be captured by a unit with ExternalCaptures: trait.
+		Type: building # Type: String. Type of actor (the ExternalCaptures: trait defines what Types it can capture).
+		AllowAllies: False # Type: Boolean
+		AllowNeutral: True # Type: Boolean
+		AllowEnemies: True # Type: Boolean
+		CaptureCompleteTime: 15 # Type: Int32
+		# Seconds it takes to change the owner.
+		# You might want to add a ExternalCapturableBar: trait, too.
 	WithFire:
 	IonCannonPower:
 		ChargeTime: 0 # Type: Int32
