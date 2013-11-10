@@ -32,3 +32,4 @@ Download the package and head over to [Publish on Desura](http://www.desura.com/
 * Update the website with the news: https://github.com/OpenRA/OpenRAWeb/pulls
 * Link it on https://www.facebook.com/openra which gets automatically aggregated at http://twitter.com/openra
 * Copy the announcement on http://www.moddb.com/games/openra/ which also updates Desura and IndieDB.
+* Post it on http://www.reddit.com/r/openra/
