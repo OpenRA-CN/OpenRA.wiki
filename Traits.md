@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 2/11/2013 10:55:12 PM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 10/11/2013 7:44:22 PM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
@@ -16,6 +16,8 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	RejectsOrders:
 		Except:  # Type: String[]
 	ScreenShaker:
+		MinMultiplier: (-3,-3) # Type: float2
+		MaxMultiplier: (3,3) # Type: float2
 	ResourceLayer:
 	ScreenMap:
 		BinSize: 250 # Type: Int32. Size of partition bins (world pixels)
@@ -90,15 +92,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		AdviceInterval: 250 # Type: Int32
 	DrawLineToTarget:
 		Ticks: 60 # Type: Int32
-	WithCrumbleOverlay:
-		Sequence: crumble-overlay # Type: String. Sequence name to use
-	CaptureNotification:
-		Notification: BuildingCaptured # Type: String
-	PaletteFromR8:
-		Name:  # Type: String. Internal palette name
-		Filename:  # Type: String. Filename to load
-		Offset: 0 # Type: Int64. Palette byte offset
-		AllowModifiers: True # Type: Boolean
 	RepairsUnits:
 		ValuePercentage: 20 # Type: Int32
 		HpPerStep: 10 # Type: Int32
@@ -189,6 +182,8 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Recoils: True # Type: Boolean. Render recoil
 	WithVoxelBody:
 	WithRotor:
+		Sequence: rotor # Type: String. Sequence name to use when flying
+		GroundSequence: slow-rotor # Type: String. Sequence name to use when landed
 		Offset: 0,0,0 # Type: WVec. Position relative to body
 		Id: rotor # Type: String
 	RenderBuildingTurreted:
@@ -222,6 +217,8 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	WithMuzzleFlash:
 		Sequence: muzzle # Type: String. Sequence name to use
 		Armament: primary # Type: String. Armament name
+		SplitFacings: False # Type: Boolean. Are the muzzle facings split into multiple shps?
+		FacingCount: 8 # Type: Int32. Number of separate facing images that are defined in the sequences.
 	WithShadow:
 	RenderBuildingSilo:
 		HasMakeAnimation: True # Type: Boolean
@@ -354,7 +351,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	BridgeHut:
 	RenderJammerCircle:
 	ProductionBar: # Visualizes the remaining build time of actor produced here.
-	EjectOnDeath:
+	EjectOnDeath: # Eject a ground soldier or a paratrooper while in the air.
 		PilotActor: E1 # Type: String
 		SuccessRate: 50 # Type: Int32
 		ChuteSound: chute1.aud # Type: String
@@ -431,6 +428,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		CloseEnough: 4 # Type: Int32
 	CaptureNotification:
 		Notification: BuildingCaptured # Type: String
+		NewOwnerVoice: True # Type: Boolean
 	TargetableBuilding:
 		TargetTypes:  # Type: String[]
 	ExternalCaptures: # This actor can capture other actors which have the ExternalCapturable: trait.
@@ -656,7 +654,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Hidden: False # Type: Boolean
 		BuildLimit: 0 # Type: Int32
 		BuildPaletteOrder: 9999 # Type: Int32
-		Hotkey:  # Type: String
+		Hotkey: UNKNOWN None # Type: Hotkey
 	HackyAI:
 		Name: Unnamed Bot # Type: String
 		SquadSize: 8 # Type: Int32
@@ -1218,5 +1216,12 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Resources: Tiberium,BlueTiberium # Type: String[]
 	CncMenuPaletteEffect:
 		FadeLength: 10 # Type: Int32
+	WithCrumbleOverlay:
+		Sequence: crumble-overlay # Type: String. Sequence name to use
+	PaletteFromR8:
+		Name:  # Type: String. Internal palette name
+		Filename:  # Type: String. Filename to load
+		Offset: 0 # Type: Int64. Palette byte offset
+		AllowModifiers: True # Type: Boolean
 
 ```
