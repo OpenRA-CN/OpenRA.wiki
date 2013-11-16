@@ -4,29 +4,18 @@ Read the [Trait Documentation](Traits) to see what game rules are available and 
 
 # Running the game with a mod
 
-By default, the game runs the mods listed in [settings.yaml](Settings), under `Game: InitialMods:`. If this doesn't exist, the default is RA. You can override the settings and run with specific mods by listing them on the command line, or by changing the arguments in the launcher shortcuts.
+By default, the game runs the mods listed in [settings.yaml](Settings), under `Game: Mod:`. If this doesn't exist, the default is Red Alert. You can override the settings and run with specific mods by listing them on the command line, or by changing the arguments in the launcher shortcuts.
 
 Under Windows, you can do this by creating a new shortcut to `C:\Program Files\OpenRA\OpenRA.Game.exe`.
 Right click on the shortcut, select properties and go to the Shortcut tab.
-Go to the target box and type a space at the end, then type: `Game.Mods=`
+Go to the target box and type a space at the end, then type: `Game.Mod=`
 
 The target box should now read:
+```text
+C:\Program Files\OpenRA\OpenRA.Game.exe Game.Mod=	
 ```
-C:\Program Files\OpenRA\OpenRA.Game.exe Game.Mods=	
-```
 
-After the `Game.Mods=` you should declare which mod(s) you want to load, as explained below.
-
-The Game.Mods argument lets you specify a list of mods to load. The order they are specified is important; they are loaded in order, so the ones later in the list override earlier items.
-
-For example, to load the game with the `ra_perf` mod, which adds some debugging maps to ra, you would use `Game.Mods=ra,ra_perf`
-
-ra_perf simply adds maps to ra, it can not be run as a stand alone mod.
-For example, the game will crash if you try to launch it with `Game.Mods=ra_perf`
-
-On the other hand, some mods (like cnc) are standalone, and cannot be run with other standalone mods.
-
-To run the cnc mod, you would use `Game.Mods=cnc` but expect a crash if you tried `Game.Mods=cnc,ra`
+After the `Game.Mod=` you should declare which mod you want to load. To run the Tiberian Dawn mod, you would use `Game.Mod=cnc`.
 
 # Mod Directory Layout
 
@@ -52,14 +41,11 @@ You need to modify following files:
 
 The faction will now start out with the MCV only.
 
-[Click here for in depth guide] (https://github.com/OpenRA/OpenRA/wiki/Adding-a-new-faction)
+[Click here for in depth guide](Adding-a-new-faction)
 
 ## Adding units
-Have a look https://github.com/OpenRA/OpenRA/tree/bleed/mods/example to see a minimal mod that adds a truck that carries infantry to the soviets. There is also a blog post on [OpenRA Weapon Positioning](http://blogs.ijw.co.nz/chris/index.php/2010/04/openra-weapon-positioning/) that explains the various offset variables.
-
-[Click here for in depth guide] (https://github.com/OpenRA/OpenRA/wiki/Creating-a-new-unit) (Adding SHP units)
-
-[Click here for in depth guide] (https://github.com/OpenRA/OpenRA/wiki/Adding-a-voxel-unit-ingame) (Adding Voxel units)
+* [Adding SHP units](Creating-a-new-unit)
+* [Adding Voxel units](https://github.com/OpenRA/OpenRA/wiki/Adding-a-voxel-unit-ingame)
 
 ## Modify Armor/Weapon Settings:
 * Each warhead block can define multipliers against specific armor types. If not specified, you get 100%. Same applies for armor e.g `Armor:Type:ChickenSuit` in unit definition, and then do `Warhead:Versus:ChickenSuit:50%` in weapons.yaml
