@@ -32,7 +32,7 @@ AdvertiseOnline="True"
 Map="ba403f6bcb4cae934335b78be42f714992b3a71a"
 
 while true; do
-     mono OpenRA.Game.exe Game.Mods=$Mod Server.Dedicated=$Dedicated Server.DedicatedLoop=$DedicatedLoop \
+     mono OpenRA.Game.exe Game.Mod=$Mod Server.Dedicated=$Dedicated Server.DedicatedLoop=$DedicatedLoop \
      Server.Name=$Name Server.ListenPort=$ListenPort Server.ExternalPort=$ExternalPort \
      Server.AdvertiseOnline=$AdvertiseOnline Server.Map=$Map
 done
@@ -391,11 +391,11 @@ while true; do
         cd "/usr/local/openra/$2/current/usr/share/openra-bleed" 2>/dev/null || 
         cd "/usr/local/openra/$2/current/usr/local/share/openra-bleed"
         if [ "$2" = "release" ]; then
-                mono OpenRA.Game.exe Game.Mods=$Mod Server.Dedicated=$Dedicated Server.DedicatedLoop=$DedicatedLoop \
+                mono OpenRA.Game.exe Game.Mod=$Mod Server.Dedicated=$Dedicated Server.DedicatedLoop=$DedicatedLoop \
                         Server.Name=$Name Server.ListenPort=$ListenPort Server.ExternalPort=$ExternalPort \
                         Server.AdvertiseOnline=$AdvertiseOnline Server.Map=$Map
         else
-                mono OpenRA.Game.exe Game.Mods=$Mod Server.Dedicated=$Dedicated Server.DedicatedLoop=$DedicatedLoop \
+                mono OpenRA.Game.exe Game.Mod=$Mod Server.Dedicated=$Dedicated Server.DedicatedLoop=$DedicatedLoop \
                         Server.Name=$Name Server.ListenPort=$ListenPort Server.ExternalPort=$ExternalPort \
                         Server.AdvertiseOnline=$AdvertiseOnline Server.Map=$Map
         fi
