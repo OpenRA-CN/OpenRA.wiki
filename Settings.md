@@ -14,7 +14,7 @@ Player:
 	LastServer: localhost:1234
 
 Game:
-	Mods: ra
+	Mod: ra
 	TeamChatToggle: False
 	ShowShellmap: True
 	ViewportEdgeScroll: True
