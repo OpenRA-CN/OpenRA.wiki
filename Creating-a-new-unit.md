@@ -5,6 +5,7 @@ This guide will be a in depth guide on how to create a new unit. It will be in t
 # Cloning a unit (The simple way)
 First we need to decide to clone a unit, for this example we will create a missile submarine for the allies based on  real life OHIO-class Ballistic Submarine. First of all lets take a look at the code in parts. Lets open the rules/ships.yaml file now, and search for MSUB. Copy the whole code text and post it at the bottom of the ships.yaml file. Scroll up to the start of your new code and lets get to editing it.
 
+```yaml
 	MSUB:
 		Inherits: ^Ship
 		Buildable:
@@ -18,6 +19,7 @@ First we need to decide to clone a unit, for this example we will create a missi
 		Tooltip:
 			Name: Missile Submarine
 			Description: Submerged anti-ground unit armed with \nlong-range ballistic missiles.\n  Strong vs Buildings\n  Weak vs Everything\n  Special Ability: Submerge
+```
 
 There we go, Now to edit the code. This is what it everything does
 
@@ -35,6 +37,7 @@ There we go, Now to edit the code. This is what it everything does
 
 Our code should be changed to this
 
+```yaml
 	OHIOSUB:
 		Inherits: ^Ship
 		Buildable:
@@ -48,11 +51,13 @@ Our code should be changed to this
 		Tooltip:
 			Name: 'Ohio'-Class Ballistic Sub
 			Description: Submerged anti-ground unit armed with \nlong-range ballistic missiles.\n  Strong vs Buildings\n  Weak vs Everything\n  Special Ability: Submerge
+```
 
-What did we do? We changed the codename for the unit, made the prerequisites so instead of the soviet tech center and subpen, we need the allied tech center and the naval yard. The unit now belongs to the allies. And we changed the ingame name to a very detailed one.
+What did we do? We changed the codename for the unit, made the prerequisites so instead of the soviet tech center and subpen, we need the allied tech center and the naval yard. The unit now belongs to the allies. And we changed the in-game name to a very detailed one.
 
 Lets head on to the next step, shall we.
 
+```yaml
 		Health:
 			HP: 400
 		Armor:
@@ -63,6 +68,7 @@ Lets head on to the next step, shall we.
 		RevealsShroud:
 			Range: 6
 		RenderUnit:
+```
 
 * Health / HP = How much health do i have?
 * Armor / Type = What type of armor do i have? (None, Wood, Light, Heavy, Concrete)
@@ -72,6 +78,7 @@ Lets head on to the next step, shall we.
 
 We aren't going to change anything here, but now you got some basic understanding of what every parameter does.
 
+```yaml
 		-TargetableUnit:
 		TargetableSubmarine:
 			TargetTypes: Ground, Water
@@ -86,6 +93,7 @@ We aren't going to change anything here, but now you got some basic understandin
 			LocalOffset: 0,-171,0, 0,171,0
 			FireDelay: 2
 		AttackFrontal:
+```
 
 * -TargetableUnit: = I am not targetable (the - before trait stands for trait removal)
 * TargetableSubmarine / TargetTypes: = What can i attack?
@@ -102,6 +110,7 @@ We aren't going to change anything here, but now you got some basic understandin
 
 Again, lets not change anything here.
 
+```yaml
 		Selectable:
 			Bounds: 44,44
 		Chronoshiftable:
@@ -111,6 +120,7 @@ Again, lets not change anything here.
 		AutoTarget:
 			InitialStance: HoldFire
 		AttackMove:
+```
 
 * Selectable = I am selectable
 * Bounds = How big is my selection box?
@@ -124,6 +134,7 @@ Again, lets not change anything here.
 
 Thats it for our code. The final code should look like this:
 
+```yaml
 	OHIOSUB:
 		Inherits: ^Ship
 		Buildable:
@@ -137,7 +148,6 @@ Thats it for our code. The final code should look like this:
 		Tooltip:
 			Name: 'Ohio'-Class Ballistic Sub
 			Description: Submerged anti-ground unit armed with \nlong-range ballistic missiles.\n  Strong vs Buildings\n  Weak vs Everything\n  Special Ability: Submerge
-	
 		Health:
 			HP: 400
 		Armor:
@@ -172,23 +182,30 @@ Thats it for our code. The final code should look like this:
 		AutoTarget:
 			InitialStance: HoldFire
 		AttackMove:
+```
 
-Do note, that i've added this line in the above code:
+Do note, that I've added this line in the above code:
 
+```yaml
 		RenderUnit:
 			Image: MSUB
+```
 
 Because we do not want to edit the sequence file we use this line of code to mimic (clone) the Missile Sub. The above code will work and add a ballistic submarine for allies, now there are alot of code that the sub does not use (and cannot use) but there are some codes we can use. For example.
 
 If we remove the -DetectCloaked: and replace it with this:
 
+```yaml
 		DetectCloaked:
 			Range: 4
 		RenderDetectionCircle:
+```
 
 The unit will be able to detect cloaked/submerge units and you will also see a circle ingame (Detection Circle). Or why not add this to the bottom of our code.
 
+```yaml
 		RenderRangeCircle:
+```
 
 This will add a range circle around your unit so you know exactly how far your unit can fire. A nice little function.
 
@@ -196,6 +213,7 @@ There are alot of code that the Missile Sub is not using, some might work, some 
 
 Turret code example:
 
+```yaml
 		Turreted:
 			ROT: 7
 			Offset: 341,0,128
@@ -208,8 +226,9 @@ Turret code example:
 			LocalOffset: 0,-100,0, 0,100,0
 			LocalYaw: 80, -80
 		AttackTurreted:
+```
 
-In this example i've taken the code from the Allied Destroyer. It has a turret, Turret Rotation is 7, and the turret is located at 341,0,128 of this unit. Its Priamry weapon is a stinger and the secondary weapon is depth charges for sub. Now you could give your sub 2 weapons to if you just took that code and put it instead of the weapon code.
+In this example I've taken the code from the Allied Destroyer. It has a turret, Turret Rotation is 7, and the turret is located at 341,0,128 of this unit. Its Primary weapon is a stinger and the secondary weapon is depth charges for sub. Now you could give your sub 2 weapons to if you just took that code and put it instead of the weapon code.
 
 Now you can get most code from units that uses it and add it to your unit, if you want a unit that acts in a specific way try to think of a unit that already exist and mimic that. It's ALWAYS easier to copy something that already works then to make something from scratch.
 
@@ -220,8 +239,10 @@ Either way your done. Save the file and close it down, test your new unit! :)
 # Creating a unit new unit
 The not so simple way to do it. If you want to do this use the above example code of the Ohio Ballistic Sub. But do not add this code:
 
+```yaml
 		RenderUnit:
 			Image: MSUB
+```
 
 Remember if you want to creat a unit from scratch you will need a SHP of the unit and a unit ICON. Put these in the bits folder and make sure they have the same name as your unit name code (In this example OHIOSUB.shp and OHIOSUBICON.shp)
 
@@ -229,23 +250,24 @@ Go into your sequence folder and open the right yaml file (in this case ships.ya
 
 Search for the unit you cloned. In this case i searched for msub and found this, copy and paste it at the bottom. (MSUB was at the bottom but we still need a new entry), Make the last code look like this.
 
+```yaml
 		msub:
 			idle:
 				Start: 0
 				Facings: 16
 			icon: msubicon
-			Start: 0
+				Start: 0
 	
 		ohiosub:
 			idle:
 				Start: 0
 				Facings: 16
 			icon: ohiosubicon
-			Start: 0
+				Start: 0
+```
 
 
 ### What now?
 Well, we gone through two ways to add a new unit. Now it's time for you to save all the edit files and test the game!
 
 In depth guide by HSFOutcast.
-
