@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 12/11/2013 7:45:55 AM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 1/12/2013 8:59:10 AM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
@@ -610,6 +610,9 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		# Provides game mode information for players/observers.
 		# Goes on WorldActor - observers don't have a player it can live on.
 		ObjectivesPanel:  # Type: String
+	LuaScriptEvents:
+	LuaScriptInterface:
+		LuaScripts:  # Type: String[]
 	LightPaletteRotator: # Palette effect used for blinking "animations" on actors.
 		ExcludePalettes:  # Type: String[]
 	GainsExperience:
@@ -686,6 +689,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	Sellable: # Building can be sold
 		RefundPercent: 50 # Type: Int32
 	CloakPaletteEffect:
+	Huntable:
 	Guard:
 	Guardable:
 		Range: 2 # Type: Int32
@@ -938,8 +942,8 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		CloakDelay: 30 # Type: Int32
 		UncloakOnMove: False # Type: Boolean
 		RequiresCrate: False # Type: Boolean
-		CloakSound: subshow1.aud # Type: String
-		UncloakSound: subshow1.aud # Type: String
+		CloakSound:  # Type: String
+		UncloakSound:  # Type: String
 		Palette: cloak # Type: String
 	BaseBuilding: # Tag trait for construction yard and MCVs. Used by the cycle bases hotkey to identify actors.
 	GiveMcvCrateAction:
