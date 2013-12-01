@@ -118,4 +118,4 @@ If you want to use XCC Utilties (might get annoying) you need to do some cutting
 
 Now use the _Guilliotine to Layers_ tool in Gimp. Remove the blank layers and use the _Rename Layers tool_. Press _Export Layers_ to save every layer in a single PNG and use a mass renamer tool of your choice and rename it to filename000.png to filename213.png starting at zero and not using more digits than necessary. In XCC Utility right-click on filename000.png and select _Convert to SHP_. Be sure to have the correct palette set in the menu settings.
 
-Now set up your [sequences](Sequences Introduction and Initialization) in OpenRA and see our [Modding Guide](Modding Guide) on how to create a new unit. You might also want to share your SHP at http://content.open-ra.org/?p=units
+Now set up your [sequences](Sequences---Introduction-and-Initialization) in OpenRA and see our [Modding Guide](Modding Guide) on how to create a new unit. You might also want to share your SHP at http://content.open-ra.org/?p=units
