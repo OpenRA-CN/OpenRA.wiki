@@ -5,7 +5,7 @@ If you just want to run a pre-built version of the code, see [[Installation]].
 You will need a system that satisfies the [[MinimumSystemRequirements]] for running OpenRA.
 
 
-<h2> Git Commands </h2>
+##  Git Commands
 
 Setting up:
 
@@ -61,18 +61,18 @@ Open OpenRA.sln with Visual Studio. Then Build → Build Solution and create sym
 
 Right click on OpenRA project in Solution Explorer → Properties of Visual Studio. Change Single startup project into "OpenRA.Game". And finally you can Debug → Start Without Debugging /  Start Debugging.
 
-### Monodevelop / Linux
+## Monodevelop / Linux / Mac OSX
 
-Compile and install everything in your local git repository path:
+In order to build and package OpenRA you will need to install the following dependencies. Most linux distributions will include packages for these - OSX users should install these manually.
+* [Mono framework](http://www.go-mono.com/mono-downloads/download.html)
+* [SDL (2.0 preferred, 1.2 supported)](http://www.libsdl.org)
 
-	make all
+The preferred method of compiling the code is using make. MonoDevelop / Xamarin Studio are useful IDEs, but the xbuild configuration leaves much to be desired.
 
-Choose in Monodevelop Run → Start Without Debugging /  Start Debugging.
-
-You can also (optionally) setup correct game version before start:
-
-	make version
-
-But you should revert versions back before publish anything:
-
-	git checkout -- mods/{ra,cnc,d2k}/mod.yaml
+From a terminal in the OpenRA source directory:
+* Copy the thirdparty dlls to the working directory:
+`make dependencies`
+* Build the source:
+`make all`
+* Run the game with:
+`mono --debug OpenRA.Game.exe`
