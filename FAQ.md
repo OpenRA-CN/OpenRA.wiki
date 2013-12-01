@@ -4,13 +4,13 @@ Frequently Asked Questions
 We're sorry to hear that. Please follow the steps below to collect the basic information we need to help you.
 
 1. Game Version: You can see this in the mod selection and on the package you just downloaded.
-1. Crash Log: Depending on your operating system, this will be in a different location:
+1. Crash Logs: Depending on your operating system, this will be in a different location:
 
-* Windows: `My Documents\OpenRA\Logs\exception.log`
-* Mac OSX: `~/Library/Application Support/OpenRA/Logs/exception.log`
-* Linux: `~/.openra/Logs/exception.log`
+* Windows: `%USERPROFILE%\My Documents\OpenRA\Logs\` or `%ProgramFiles%\OpenRA\Support\Logs\` (portable installation)
+* Mac OSX: `~/Library/Application Support/OpenRA/Logs/`
+* Linux: `~/.openra/Logs/`
 
-Before you post this information on the forum or IRC, please **read the first line of the exception.log** and **check the common issues below**. If you have a problem that is not mentioned here, please let us know on http://bugs.open-ra.org.
+Before you post this information on the forum or IRC, please **read the first line of the `exception.log`** and **check the common issues below**. If you have a problem that is not mentioned here, please let us know on http://bugs.open-ra.org.
 
 If the exception mentions a **out of sync**, please also post `syncreport.log`, which you will find in the same directory, and get everyone else who was playing the game to post it, too. The sync log is only useful if we have multiple players submit their log. You can use http://www.diffchecker.com/ to find and post the trait that caused the desync exception.
 
@@ -20,7 +20,7 @@ This could occur for a number of reasons, depending on your operating system and
 
 * Update your graphics card driver to a recent version. In particular, the Intel drivers that are bundled with Windows ("Vendor: Microsoft Corporation") do not include *any* OpenGL support. See your graphics card manufacturer website to download the latest drivers.
 * You have an old graphics card that doesn't support OpenRA. Although OpenRA may look like an old game, we make use of modern hardware capabilities. We require Shader Model 2.0, which means that nothing before about 2004, and some more recent cards will not work.
-* Start OpenRA.Game.exe with the command line parameter `Graphics.Renderer=Cg` or change your [[Settings]] to use the [Cg Toolkit](https://developer.nvidia.com/cg-toolkit) which might lower the required OpenGL API version a bit.
+* Install the  [Cg Toolkit](https://developer.nvidia.com/cg-toolkit). Start OpenRA.Game.exe with the command line parameter `Graphics.Renderer=Cg` or change your [[Settings]] to use which might lower the required OpenGL API version a bit.
 * Compiz causes issues with OpenGL applications on Linux. This is a bug in Compiz itself, which they appear to have no interest in fixing. You will need to disable Compiz before running OpenRA.
 
 If you are sure that none of the above issues apply, create a forum thread or see us on IRC.
@@ -32,13 +32,13 @@ This error occurs can occur if you have outdated graphics drivers under Windows.
 Download the [external dependencies](MinimumSystemRequirements) and extract them into the main OpenRA folder.
 
 # Nobody can join my online game!
-For others to join your game, you must forward a port in your router for them to connect to. By default, OpenRA uses TCP port 1234. This can be be configured in the Create Server dialog. If you have a router that supports Universal Plug and Play tick the allow UPnP checkbox. Please keep in mind that you also need to allow connections in your software firewall.
+For others to join your game, you must forward a port in your router for them to connect to. By default, OpenRA uses TCP port 1234. This can be be configured in the Create Server dialog. If you have a router that supports Universal Plug and Play, tick the allow UPnP checkbox. Please keep in mind that you also need to allow connections in your software firewall.
 
 # I can't see any available servers!
 The OpenRA Master Server might be down. Check the [http://master.open-ra.org uptime monitoring](http://stats.pingdom.com/zaegmvlagqpe/788265).
 
 # Can the server and clients be running different versions?
-No. While there are currently no checks in place for this, it is advised that you only run identical versions of the game when playing multi-player games. While the network protocol may not change, differences in unit behavior between versions can cause desynchronization between clients.
+No. While there are currently no checks in place for this exception comparing version strings, it is advised that you only run identical versions of the game when playing multi-player games. While the network protocol may not change, differences in unit behavior between versions can cause desynchronization between clients.
 
 # Old replays crash the game!
 That is intentional. The replay is a raw order stream to debug the engine. Every change makes it incompatible so you can't watch replays from older versions.
@@ -54,7 +54,7 @@ Some hints on what you can do:
 Still not getting better? To help us fix this, we will need some information from you.
 
 * Enable the performance graph (from the Main Menu → Settings → Debug → Show Performance Information) and note your average Tick and Render times in a game.
-* Your perf.log from the logs directory above
+* Your `perf.log` from the logs directory above.
 * Your computer specs (CPU and Graphics card are most important).
 
 Please make a forum post or a bug report with the above information.
@@ -98,6 +98,7 @@ You are right. This is in fact intended. OpenRA is not a clone. We introduced ma
 * Tabbed build palette which allows queuing
 * Bounties for kills and unit ranks
 * New effects: e.g. tank husks and aircraft trails
+* Lua scripting instead of hard-coded mission triggers
 
 If you want the true legacy experience, visit our friends at [Play Red Alert 1 Online](http://redalert1.com/) and [Command & Conquer Gold: Project 1.06](http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/). They use the Open Source [CnCNet - Command & Conquer Online Service](http://cncnet.org/) for matches and chatting via the internet.
 
