@@ -6,7 +6,7 @@ We're sorry to hear that. Please follow the steps below to collect the basic inf
 1. Game Version: You can see this in the mod selection and on the package you just downloaded.
 1. Crash Logs: Depending on your operating system, this will be in a different location:
 
-* Windows: `%USERPROFILE%\My Documents\OpenRA\Logs\` or `%ProgramFiles%\OpenRA\Support\Logs\` (portable installation)
+* Windows: `%USERPROFILE%\Documents\OpenRA\Logs\` or `%ProgramFiles%\OpenRA\Support\Logs\` (portable installation)
 * Mac OSX: `~/Library/Application Support/OpenRA/Logs/`
 * Linux: `~/.openra/Logs/`
 
