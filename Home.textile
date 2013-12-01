@@ -44,7 +44,6 @@ h2. Development Topics
 * *[[Traits]]* -- documentation of the available YAML rules
 * [[Veterancy]] -- how the unit promotion system works
 * [[Coding Standard]] -- please follow those when contributing patches
-* [[Random Snippets]] -- get an idea how things are done in the OpenRA engine
 * [[Playtest or Release Checklist]] -- how to fire up the build server and quality assurance
 * [[Hacky AI]] -- Thoughts on OpenRA's AI and where to go next with it.
 * [[Reverse Engineering]] -- Documentation on Westwood game files
