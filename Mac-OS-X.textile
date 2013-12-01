@@ -11,6 +11,6 @@ Steps:
 * Copy the thirdparty dlls to the working directory:
 *make dependencies*
 * Build the source
-*make clean && make all*
+*make all*
 * Run the game with 
 *mono --debug OpenRa.Game.exe*
