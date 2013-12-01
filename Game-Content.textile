@@ -1,6 +1,6 @@
 You will also need the *.MIX files from the original game CD. These should be placed in 
 
-* Windows: @My Documents\OpenRA\Content\$MOD@
+* Windows: @%USERPROFILE%\My Documents\OpenRA\Content\$MOD@ or @%ProgramFiles%\OpenRA\Support@ (portable installation)
 * Mac OSX: @~/Library/Application Support/OpenRA/Content\$MOD@
 * Linux: @~/.openra/Content/$MOD@
 
