@@ -1,1 +1,0 @@
-For more information, visit the OpenRg wiki @ [[http://geckosoft.wikidot.com/openrg]]
