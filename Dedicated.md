@@ -57,7 +57,7 @@ Special abilities:<br />
 * Use `Server.LockBots=True` to forbid bots on your server<br />
 
 ***
-You can add a MOTD on your server by creating file `motd_<modname>.txt` (where _\<modname\>_ is ra, cnc, d2k or any other mod) in OpenRA Support Directory, which is `/home/<user>/.openra/` in Linux.
+You can add a MOTD on your server by creating file `motd.txt` in OpenRA Support Directory, which is `/home/<user>/.openra/` in Linux.
 
 ***
 Example Scripts:<br />
