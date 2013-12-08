@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 1/12/2013 8:59:10 AM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 9/12/2013 6:11:36 AM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
@@ -29,16 +29,16 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		BinSize: 10 # Type: Int32. Size of partition bins (cells)
 	Shroud:
 	ResourceType:
-		SpriteNames:  # Type: String[]
+		EditorSprite:  # Type: String
+		Variants:  # Type: String[]
 		Palette: terrain # Type: String
 		ResourceType: 1 # Type: Int32
 		ValuePerUnit: 0 # Type: Int32
+		MaxDensity: 10 # Type: Int32
 		Name:  # Type: String
 		TerrainType: Ore # Type: String
 		AllowedTerrainTypes:  # Type: String[]
 		AllowUnderActors: False # Type: Boolean
-		Sprites:  # Type: Sprite[][]
-		PaletteRef:  # Type: PaletteReference
 		PipColor: Yellow # Type: PipType
 	CreatesShroud:
 		Range: 0 # Type: Int32
@@ -1186,7 +1186,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		OrderName: IonCannonPowerInfoOrder # Type: String
 	Nod01Script:
 	Gdi01Script:
-	CncShellmapScript:
 	WithRoof:
 	ProductionQueueFromSelection:
 		ProductionTabsWidget:  # Type: String
@@ -1222,6 +1221,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		FadeLength: 10 # Type: Int32
 	WithCrumbleOverlay:
 		Sequence: crumble-overlay # Type: String. Sequence name to use
+	D2kResourceLayer:
 	PaletteFromR8:
 		Name:  # Type: String. Internal palette name
 		Filename:  # Type: String. Filename to load
