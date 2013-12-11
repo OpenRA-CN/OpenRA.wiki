@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 9/12/2013 6:11:36 AM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 12/12/2013 6:43:17 AM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
@@ -260,6 +260,15 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	Chronoshiftable:
 		ExplodeInstead: False # Type: Boolean
 		ChronoshiftSound: chrono2.aud # Type: String
+	ShroudRenderer:
+		Sequence: shroud # Type: String
+		Variants: shroud # Type: String[]
+		Index: 12,9,8,3,1,6,4,2,13,11,7,14 # Type: Int32[]
+		# Bitfield of shroud directions for each frame. Lower four bits are
+		# corners clockwise from TL; upper four are edges clockwise from top
+		UseExtendedIndex: False # Type: Boolean. Use the upper four bits when calculating frame
+		ShroudColor: 12 # Type: Int32. Palette index for synthesized unexplored tile
+		ShroudBlend: Alpha # Type: BlendMode
 	JamsMissiles:
 		Range: 0 # Type: Int32
 		AlliedMissiles: True # Type: Boolean
@@ -436,7 +445,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		ConsumeActor: False # Type: Boolean. Destroy the unit after capturing.
 	ShroudPalette: # Adds the hard-coded shroud palette to the game
 		Name: shroud # Type: String. Internal palette name
-		Type: Combined # Type: ShroudPaletteType. Palette type
+		Fog: False # Type: Boolean. Palette type
 	ChronoshiftDeploy:
 		ChargeTime: 30 # Type: Int32
 		JumpDistance: 10 # Type: Int32
@@ -624,8 +633,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		InitialExploreRange: 5 # Type: Int32
 	SmudgeLayer:
 		Type: Scorch # Type: String
-		Types: sc1,sc2,sc3,sc4,sc5,sc6 # Type: String[]
-		Depths: 1,1,1,1,1,1 # Type: Int32[]
+		Sequence: scorch # Type: String
 		SmokePercentage: 25 # Type: Int32
 		SmokeType: smoke_m # Type: String
 	PathfinderDebugOverlay:
@@ -1222,10 +1230,17 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	WithCrumbleOverlay:
 		Sequence: crumble-overlay # Type: String. Sequence name to use
 	D2kResourceLayer:
+	FogPaletteFromR8:
+		Name:  # Type: String. Internal palette name
+		Filename:  # Type: String. Filename to load
+		Offset: 0 # Type: Int64. Palette byte offset
+		AllowModifiers: True # Type: Boolean
+		InvertColor: False # Type: Boolean
 	PaletteFromR8:
 		Name:  # Type: String. Internal palette name
 		Filename:  # Type: String. Filename to load
 		Offset: 0 # Type: Int64. Palette byte offset
 		AllowModifiers: True # Type: Boolean
+		InvertColor: False # Type: Boolean
 
 ```
