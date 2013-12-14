@@ -401,3 +401,8 @@ while true; do
         fi
 done
 ```
+
+***
+***
+Another simple script to automatically host OpenRA server (one per Mod) in a separate screen session once new release or playtest version is published: [ihptru/openra-server-hoster](https://github.com/ihptru/openra-server-hoster)
+***
