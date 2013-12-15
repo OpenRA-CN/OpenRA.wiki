@@ -1,4 +1,4 @@
-## Prepare
+### Prepare
 * Have the patches been reviewed?
   - The default should be "no merge"; justify why your patches are worth including, which is more than just "no nits".
   - Each patch should have been *tested* by its author, on at least the platform they run. If the patch is fixing something platform-specific on some *other* platform, it *must* have been tested there, otherwise you're just making stuff up.
@@ -19,7 +19,7 @@
 * If there are master server changes [or any other infrastructure changes], have those been deployed first?
   - All infrastructure changes MUST be backwards-compatible; there are various old client versions still in use, which you must not break.
 
-## Build
+### Build
 * If that's all good:
   - Assuming you aliased the upstream repository with openra `git fetch openra` then `git checkout bleed && git reset --hard openra/bleed` (warning this overwrites your own bleed branch). Check for compilation errors and do some test games.
   - Tag the commit you intend to release. `git checkout openra/bleed && git tag playtest/release-yyyymmdd`
@@ -28,7 +28,7 @@
 
 Download the package and head over to [Publish on Desura](http://www.desura.com/games/publish/openra/execute). Create a new MCF file from a clean OpenRA installation, upload it and submit it for approval. See the [Notes For Publishing On Desura](https://github.com/lodle/Desurium/wiki/Notes-For-Publishing-On-Desura) if problems arise.
 
-## Announce
+### Announce
 * Update the website with the news: https://github.com/OpenRA/OpenRAWeb/pulls
 * Link it on https://www.facebook.com/openra which gets automatically aggregated at http://twitter.com/openra
 * Copy the announcement on http://www.moddb.com/games/openra/ which also updates Desura and IndieDB.
