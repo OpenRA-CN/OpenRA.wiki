@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 12/12/2013 6:43:17 AM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 15/12/2013 8:19:39 PM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
@@ -151,6 +151,9 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		LightYaw: 682 # Type: WAngle
 		LightAmbientColor: 0.6,0.6,0.6 # Type: Single[]
 		LightDiffuseColor: 0.4,0.4,0.4 # Type: Single[]
+	WithCrateBody:
+		Images: crate # Type: String[]
+		XmasImages:  # Type: String[]
 	WithIdleOverlay:
 		Sequence: idle-overlay # Type: String. Sequence name to use
 		Offset: 0,0,0 # Type: WVec. Position relative to body
