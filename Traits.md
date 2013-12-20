@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 15/12/2013 8:19:39 PM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 21/12/2013 7:58:57 AM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
@@ -250,6 +250,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		ParachuteSprite: parach # Type: String
 		Offset: 0,0,0 # Type: WVec
 	Harvester:
+		DeliveryBuildings:  # Type: String[]
 		Capacity: 28 # Type: Int32
 		LoadTicksPerBale: 4 # Type: Int32
 		UnloadTicksPerBale: 4 # Type: Int32
