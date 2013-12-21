@@ -17,7 +17,7 @@ World:
 ```
 `LuaScripts` is a list of Lua script filenames. These script files will be loaded when the map is loaded.
 
-In one of the script files you may have a function named `WorldLoaded`. This function will be called when the game world is loaded. You can place script initialization code inside this function.
+In one of the script files you may have a function named `WorldLoaded`. This function will be called when the game world is loaded. You can place script initialization code that depends on the game state inside this function.
 
 You may also have a function named `Tick`, called 25 times per second during gameplay if you have implemented it. Try to not have long-running code in this function, because it will hold up the game.
 
