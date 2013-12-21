@@ -79,3 +79,9 @@ WorldLoaded = function()
 end
 ```
 This will make the map actor named `FootSoldier` scatter to an adjacent cell immediately after the map is loaded.
+
+Examples
+--------
+
+- [Red Alert mission 1](https://github.com/OpenRA/OpenRA/tree/bleed/mods/ra/maps/allies-01-classic)
+- [Tiberian Dawn shellmap](https://github.com/OpenRA/OpenRA/tree/bleed/mods/cnc/maps/shellmap)
