@@ -33,4 +33,22 @@ Tick = function()
 end
 ```
 
-OpenRA comes with a suite of standard Lua files that are usable from all scripted maps. It is strongly recommended to use these functions over rolling your own, or your mission may stop working in later OpenRA versions if the game engine is updated with breaking changes. 
+You can now go ahead and implement your scripts. You should make use of the standard library in this process, which is explained below.
+
+Standard library
+----------------
+
+OpenRA comes with a suite of standard Lua files that are usable from all scripted maps. It is strongly recommended to use these functions over rolling your own, or your mission may stop working in later OpenRA versions if there are breaking changes.
+
+The standard library is located in mods/common/lua. A short description of each file follows:
+
+- actor.lua - For creating and manipulating game actors.
+- map.lua - For working with maps.
+- media.lua - For media playback.
+- mission.lua - Mission-specific functionality.
+- openra.lua - General game engine functionality.
+- reinforcements.lua - For working with reinforcements.
+- rules.lua - Game rule lookups.
+- supportpowers.lua - For working with support powers.
+- team.lua - Utilities for collectively manipulating teams of actors.
+- utils.lua - Miscellaneous Lua utilities.
