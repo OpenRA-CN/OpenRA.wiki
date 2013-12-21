@@ -78,4 +78,4 @@ WorldLoaded = function()
 	Actor.Scatter(FootSoldier)
 end
 ```
-This would make the map actor named `FootSoldier` scatter to an adjacent cell immediately after the map is loaded.
+This will make the map actor named `FootSoldier` scatter to an adjacent cell immediately after the map is loaded.
