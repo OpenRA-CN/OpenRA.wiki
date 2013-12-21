@@ -324,7 +324,7 @@ Voices:
 http://pastebin.com/SL2Vg6P9
 
 ## Scripts
-See https://github.com/OpenRA/OpenRA/wiki/Map-scripting
+See [[Map scripting]]
 
 ## Inspiration / Ideas
 Have a look at [[Mapping modding Ideas]] for 100+ ideas for mods and maps.
