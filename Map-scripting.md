@@ -59,6 +59,7 @@ Map actor interaction
 ---------------------
 
 You can easily interact with placed actors in your map by giving them a name in `map.yaml` and then referring to them using their names. For example:
+
 `map.yaml`:
 ```
 ...
