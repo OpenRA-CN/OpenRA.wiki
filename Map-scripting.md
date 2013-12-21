@@ -21,7 +21,7 @@ In one of the script files you may have a function named `WorldLoaded`. This fun
 
 You may also have a function named `Tick`, called 25 times per second during gameplay if you have implemented it. Try to not have long-running code in this function, because it will hold up the game.
 
-The following code will display "Hello world" in the game every second:
+The following code will display "Hello world" in the game once per second:
 ```lua
 tick = 0
 
