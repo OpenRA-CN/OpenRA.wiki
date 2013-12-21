@@ -53,7 +53,7 @@ The standard library is located in mods/common/lua. A short description of each 
 - team.lua - Utilities for collectively manipulating teams of actors.
 - utils.lua - Miscellaneous Lua utilities.
 
-TODO: Talk about the function tables themselves
+TODO: Talk about the functions/tables themselves
 
 Map actor interaction
 ---------------------
