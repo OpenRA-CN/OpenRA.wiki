@@ -32,3 +32,5 @@ Tick = function()
 	end
 end
 ```
+
+OpenRA comes with a suite of standard Lua files that are usable from all scripted maps. It is strongly recommended to use these functions over rolling your own, or your mission may stop working in later OpenRA versions if the game engine is updated with breaking changes. 
