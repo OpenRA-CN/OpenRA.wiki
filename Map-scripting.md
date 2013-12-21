@@ -52,3 +52,29 @@ The standard library is located in mods/common/lua. A short description of each 
 - supportpowers.lua - For working with support powers.
 - team.lua - Utilities for collectively manipulating teams of actors.
 - utils.lua - Miscellaneous Lua utilities.
+
+TODO: Talk about the function tables themselves
+
+Map actor interaction
+---------------------
+
+You can easily interact with placed actors in your map by giving them a name in `map.yaml` and then referring to them using their names. For example:
+`map.yaml`:
+```
+...
+FootSoldier: e1
+	Location: 49,59
+	Owner: Soviets
+...
+...
+World:
+	LuaScriptInterface:
+		LuaScripts: map.lua
+```
+`map.lua`:
+```
+WorldLoaded = function()
+	Actor.Scatter(FootSoldier)
+end
+```
+This would make the map actor named `FootSoldier` scatter to an adjacent cell immediately after the map is loaded.
