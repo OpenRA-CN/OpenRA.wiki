@@ -51,7 +51,7 @@ Determine where other players are situated if possible, understand their motives
 
 Those are all great questions to ask your self. Remember, If you know you cannot beat the adjacent player next to you, it is a good idea to either not spawn next to him, or don't attack him in-game. (maybe he won't attack you) 
 
-## Expansion 
+# Expansion 
 
 ![1](http://i.imgur.com/BHdK7QP.png)
 
@@ -72,7 +72,7 @@ um deiner Basis herum aufzudecken und gleichzeitig das nächstgelegenste Erzfeld
 
 Nun geht es zum eigentlichen Expandieren , hierfür stehen dir folgende Optionen zur Verfügung :
 
-# Gebäude Expansion
+## Gebäude Expansion
 
 Wenn du auf deinem Hauptgebäude einen Links-Klick machst , wird dir ein "Bau-Radius" angezeigt , dieser
 makiert den Bereich , in dem du deine Gebäude plazieren darfst.
@@ -87,7 +87,7 @@ Wenn sich nun ein Erzfeld innerhalb deines Bau-Radius befindet , dann baust du d
 in diese Richtung , um dann im besten Fall am Rand des nächsten Erzfeldes eine Raffinerie zu plazieren.
 
 
-# Bau-Radius Expansion
+## Bau-Radius Expansion
 
 Sollte sich kein weiteres Erzfeld innerhalb deines Bauradius befinden , ist es ratsam den Radius zu "verschieben". Das Hauptgebäude fungiert gleichzeitig als "Mobiles Fahrzeug" das sich an jeder Stelle , wenn genug Platz vorhanden ist neu errichten lässt.
 Klicke dazu mit der linken Maustaste auf dein Hauptgebäude , ein grünes Fadenkreuz erscheint , nun mit der rechten Maustaste nocheinmal auf dein Hauptgebäude und es transformiert sich zu einem Fahrzeug das du nun steuern kannst.
