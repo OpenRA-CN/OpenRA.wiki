@@ -83,6 +83,7 @@ Innerhalb dieses Bau-Radius ist es möglich Gebäude zu bauen die einen Abstand 
 
 ![5](http://i.imgur.com/dlojo3C.png)
 
+Tipp:
 Wenn sich nun ein Erzfeld innerhalb deines Bau-Radius befindet , dann baust du deine nächsten Gebäude
 in diese Richtung , um dann im besten Fall am Rand des nächsten Erzfeldes eine Raffinerie zu plazieren.
 
