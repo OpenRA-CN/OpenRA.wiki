@@ -72,6 +72,50 @@ um deiner Basis herum aufzudecken und gleichzeitig das nächstgelegenste Erzfeld
 
 Nun geht es zum eigentlichen Expandieren , hierfür stehen dir folgende Optionen zur Verfügung :
 
+# Gebäude Expansion
+
+Wenn du auf deinem Hauptgebäude einen Links-Klick machst , wird dir ein "Bau-Radius" angezeigt , dieser
+makiert den Bereich , in dem du deine Gebäude plazieren darfst.
+
+![4](http://i.imgur.com/3otRW43.png)
+
+Innerhalb dieses Bau-Radius ist es möglich Gebäude zu bauen die einen Abstand von einer Zelle (vertikal horizontal , diagonal)zueinander haben dürfen. Wenn du über diesen Abstand hinaus versuchst , ein Gebäude zu bauen , wird der Bereich Rot untermalt.
+
+![5](http://i.imgur.com/dlojo3C.png)
+
+Wenn sich nun ein Erzfeld innerhalb deines Bau-Radius befindet , dann baust du deine nächsten Gebäude
+in diese Richtung , um dann im besten Fall am Rand des nächsten Erzfeldes eine Raffinerie zu plazieren.
+
+
+# Bau-Radius Expansion
+
+Sollte sich kein weiteres Erzfeld innerhalb deines Bauradius befinden , ist es ratsam den Radius zu "verschieben". Das Hauptgebäude fungiert gleichzeitig als "Mobiles Fahrzeug" das sich an jeder Stelle , wenn genug Platz vorhanden ist neu errichten lässt.
+Klicke dazu mit der linken Maustaste auf dein Hauptgebäude , ein grünes Fadenkreuz erscheint , nun mit der rechten Maustaste nocheinmal auf dein Hauptgebäude und es transformiert sich zu einem Fahrzeug das du nun steuern kannst.
+
+![6](http://i.imgur.com/T1JtIAJ.png)
+
+Bewege nun dein Mobiles Baufahrzeug zu einer freien Stelle mit angrenzenden Erzfeld , und mach wieder einen Rechtklick darauf , es transformiert sich wieder in ein Hauptgebäude zurück und dein Bau-Radius hat sich nun verschoben. Dieser Vorgang lässt sich beliebig oft wiederholen.
+
+
+![7](http://i.imgur.com/JgJkPnz.png)
+
+
+![8](http://i.imgur.com/DUewjPx.png)
+
+Wichtig:
+Durch das verschieben deines Bau-Radius verlierst du quasi das Baurecht an der alten Stelle , es ist ratsam diese vorher oder nachher mit Verteidigungs-Türmen und oder mobilen Einheiten abzusichern , da sich deine Gegner über jedes ungeschützte Gebäude freuen.
+
+Eine wesentlich unriskantere Methode seinen Bau-Radius zu erweitern ermöglichen dir die Waffenfabrik zusammen mit einem Supply-Depot. Mit diesen zwei Gebäuden schaltest du innerhalb deiner Waffenfabrik das Mobile Baufahrzeug als produzierbare Einheit frei. Dadurch lassen sich mehrere Bau-Radien am Spielfeld plazieren.
+
+![9](http://i.imgur.com/DqwPj6I.png)
+
+![10](http://i.imgur.com/E2dabpj.png)
+
+
+Wichtig:
+Mobile Baufahrzeuge sind ein beliebtes Ziel , da sie schwach gepanzert und langsam sind , solltest du unter Feindbeschuss stehen , plaziere es zügig um die Panzerung des eigentlichen Hauptgebäudes zu erhalten und gegebenfalls Reparatur-Maßnahmen einzuleiten. (Vorher das Gebiet auskundschaften und absichern um Feindliche Aktivitäten zu vermeiden.
+
+![11](http://i.imgur.com/YhlJG0j.png)
 
 ## Economic Building Placement & Expansion 
 
