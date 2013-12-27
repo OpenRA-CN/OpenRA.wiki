@@ -52,30 +52,19 @@ Determine where other players are situated if possible, understand their motives
 Those are all great questions to ask your self. Remember, If you know you cannot beat the adjacent player next to you, it is a good idea to either not spawn next to him, or don't attack him in-game. (maybe he won't attack you) 
 
 ## Expansion 
-One of the best strategies to use in OpenRA. 
+![1](http://i.imgur.com/BHdK7QP.png)
+Nachdem du dein erstes Erzfeld entdeckt und den ersten Sammler zum Ernten
+geschickt hast wirst du bemerken , das ein Erzfeld nicht "unendlich" Ressourcen
+beherbergt , Erzminen lassen es zwar wieder nachwachsen aber dieses Prozedere
+beansprucht einiges an Zeit.
 
-![planning expansions](http://i.imgur.com/Wptnw.jpg)
+Daher ist es ratsam so früh wie möglich in vorher ausgekundschaftetes Gebiet mit weiteren
+Erzfeldern zu Expandieren damit das Geld für Gebäude und Einheiten ständig fließt.
 
-Look at this picture, say you have a base situated at your starting point and have a ample amount of ore to sustain you for a little while. When that ore runs out, what will you do? You will have no ore to build units! You will not even be able to defend your base effectively, let alone attack. 
-There is a solution! 
+Es reicht mit ein paar leichten Einheiten wie z.b Infanterie ,Jeeps oder Yaks das Gebiet
+um deiner Basis herum aufzudecken und gleichzeitig das nächstgelegenste Erzfeld minimal abzusichern.
 
-Expanding - the Ability to expand the boundaries of your base through the action of either MCV Movement (Mobile Construction Vehicle) or through building placement for strategical advances or for economical purposes. 
-
-![base walking](http://i.imgur.com/ukioC.png)
-
-Most intermediate-Veteran players use Expansion for either three main reasons: 
--Expand their base's borders to reach an area of greater ore. 
--Expand to Give a strategical advantage in that map 
-I.E. Claiming most of the ore deposits to force the opposing player(s) into Economical declination or Cutting off others Expansion by creating a Battle Front. 
--Expand to move into enemy player's base while building defense structures to Attack the opposing players. Also known as "Base-walking" 
-
-Expansion is a very great tactic to use and mainly in most games is needed to win. 
-Most maps that are played with large scale teams (8-12 players) Actually have no starting ore to give. You must fight for all of your (and your team's) ore! 
-Very Seldom does a non-expanding player win any games because he will have a lack of ore, No strategic positioning, etc. 
-Remember always to Expand and Expand with your teammates! 
-
-![base walking in a team](http://i.imgur.com/zhR5W.png)
-
+Nun geht es zum eigentlichen Expandieren , hierfür stehen dir folgende Optionen zur Verfügung :
 ## Economic Building Placement & Expansion 
 
 Doesn't it seem like common sense to place an ore refinery CLOSEST to an ore pile? Doing so will improve faster Ore truck path time, higher income of money, AND less overcrowding of your base. ( I only mention because some new players that play 45min- hour long game produce really overcrowded bases) 
