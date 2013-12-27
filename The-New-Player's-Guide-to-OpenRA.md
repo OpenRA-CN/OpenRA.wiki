@@ -52,11 +52,15 @@ Determine where other players are situated if possible, understand their motives
 Those are all great questions to ask your self. Remember, If you know you cannot beat the adjacent player next to you, it is a good idea to either not spawn next to him, or don't attack him in-game. (maybe he won't attack you) 
 
 ## Expansion 
+
 ![1](http://i.imgur.com/BHdK7QP.png)
+
 Nachdem du dein erstes Erzfeld entdeckt und den ersten Sammler zum Ernten
 geschickt hast wirst du bemerken , das ein Erzfeld nicht "unendlich" Ressourcen
 beherbergt , Erzminen lassen es zwar wieder nachwachsen aber dieses Prozedere
 beansprucht einiges an Zeit.
+
+![2](http://i.imgur.com/TOdVFPV.png)
 
 Daher ist es ratsam so früh wie möglich in vorher ausgekundschaftetes Gebiet mit weiteren
 Erzfeldern zu Expandieren damit das Geld für Gebäude und Einheiten ständig fließt.
@@ -64,7 +68,11 @@ Erzfeldern zu Expandieren damit das Geld für Gebäude und Einheiten ständig fl
 Es reicht mit ein paar leichten Einheiten wie z.b Infanterie ,Jeeps oder Yaks das Gebiet
 um deiner Basis herum aufzudecken und gleichzeitig das nächstgelegenste Erzfeld minimal abzusichern.
 
+![3](http://i.imgur.com/Jmv49Vy.png)
+
 Nun geht es zum eigentlichen Expandieren , hierfür stehen dir folgende Optionen zur Verfügung :
+
+
 ## Economic Building Placement & Expansion 
 
 Doesn't it seem like common sense to place an ore refinery CLOSEST to an ore pile? Doing so will improve faster Ore truck path time, higher income of money, AND less overcrowding of your base. ( I only mention because some new players that play 45min- hour long game produce really overcrowded bases) 
