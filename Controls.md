@@ -4,6 +4,7 @@ We try to support the usual RTS controls:
 * **Right-click** to issue the default order, depending on context.
 * **Shift + right-click**: queue orders to be executed in sequence (most things support this)
 * **Ctrl + right-click**: Force attack
+* **Alt + right-click**: Force move
 * **Middle-drag** to scroll accurately.
 
 * **0-9**: Select control group
