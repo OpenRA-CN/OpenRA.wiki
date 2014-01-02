@@ -98,6 +98,7 @@ You are right. This is in fact intended. OpenRA is not a clone. We introduced ma
 * Bounties for kills and unit ranks
 * New effects: e.g. tank husks and aircraft trails
 * Lua scripting instead of hard-coded mission triggers
+* A non-cheating AI that is still challenging
 
 If you want the true legacy experience, visit our friends at [Play Red Alert 1 Online](http://redalert1.com/) and [Command & Conquer Gold: Project 1.06](http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/). They use the Open Source [CnCNet - Command & Conquer Online Service](http://cncnet.org/) for matches and chatting via the internet.
 
