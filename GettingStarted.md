@@ -8,39 +8,50 @@ You will need a system that satisfies the [[MinimumSystemRequirements]] for runn
 ##  Git Commands
 
 Setting up:
-
+```bash
 	git config --global user.name $YOU
 	git config --global user.email you@example.com
+```
 
 Fork the repo on Github, and then clone it locally, and set up your pushurl:
-
+```bash
 	git clone git://github.com/$YOU/OpenRA.git
 	git config remote.origin.pushurl git@github.com:$YOU/OpenRA.git
+```
 
 Now add upstream so you can track it:
-
-	git remote add upstream -f git://github.com/OpenRA/OpenRA.git
+```bash
+	git remote add openra -f git://github.com/OpenRA/OpenRA.git
+```
 
 Do the same for any other repos you want to track.
 
 Now to sync up to upstream:
 
+```bash
 	git fetch --all
-	git merge upstream/bleed
+	git checkout openra/bleed
+```
 
 To work on something:
 
+```bash
 	git checkout -b myfeature
 	... hack, add, commit ...
+```
 
 Before publishing your changes, it's a good idea to rebase them up to the latest upstream version:
 
+```bash
 	git fetch --all
-	git rebase upstream/bleed
+	git rebase openra/bleed
+```
 
 Now test that it still works, and then publish your changes:
 
+```bash
 	git push myfeature
+```
 
 ## Test your changes / Start Debugging
 
