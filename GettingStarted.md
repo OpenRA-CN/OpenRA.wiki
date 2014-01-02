@@ -44,22 +44,11 @@ Now test that it still works, and then publish your changes:
 
 ## Test your changes / Start Debugging
 
-Install OpenRA from http://open-ra.org/download/ or using your system package manager.
-
 ## Visual Studio 2010 (Express) / Windows Vista, Windows 7
 
-Create symlinks for necessary libraries (you may need to start a command prompt as an administrator and change directory to your local git OpenRA repository)
+Copy all native DLLs from `.\packaging\windows\` and common language interface DLLs from `\.thirdparty` into the root folder.
 
-	mklink SDL.dll "%ProgramFiles(x86)%\OpenRA\SDL.dll"
-	mklink freetype6.dll "%ProgramFiles(x86)%\OpenRA\freetype6.dll"
-	mklink zlib1.dll "%ProgramFiles(x86)%\OpenRA\zlib1.dll"
-	mklink OpenAL32.dll "%ProgramFiles(x86)%\OpenRA\OpenAL32.dll"
-
-Open OpenRA.sln with Visual Studio. Then Build → Build Solution and create symlink for the last library:
-
-	mklink Mono.Nat.dll thirdparty\Mono.Nat.dll
-
-Right click on OpenRA project in Solution Explorer → Properties of Visual Studio. Change Single startup project into "OpenRA.Game". And finally you can Debug → Start Without Debugging /  Start Debugging.
+Open OpenRA.sln with Visual Studio. Then Build → Build Solution. Right click on OpenRA project in Solution Explorer → Properties of Visual Studio. Change Single startup project into "OpenRA.Game". And finally you can Debug → Start Without Debugging /  Start Debugging.
 
 ## Monodevelop / Linux / Mac OSX
 
