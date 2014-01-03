@@ -64,7 +64,7 @@ More advanced version of this game, with custom buildings, different sound, Hack
 
 # Map.yaml Documentation
 * `Selectable:` if the map should be listed in-game (true/false)
-* `MapFormat:` current version is 5, if the editor detects a lower number it will try to upgrade it
+* `MapFormat:` current version is 6; if the editor detects a lower number it will try to upgrade it
 * `Title:` Name of the map shown in map selector.
 * `PlayerCount:` Number of players
 * `Tileset:` for RA it can be either TEMPERAT, INTERIOR, DESERT, or SNOW; CnC has TEMPERAT, DESERT, WINTER, or SNOW; D2K has ARRAKIS
@@ -73,7 +73,7 @@ More advanced version of this game, with custom buildings, different sound, Hack
 * `BottomRight:` where the map ends (type: 2D-location)
 * `UseAsShellmap:` set to `true` if you want the map to appear in the main menu background of the game
 * `Type:` This organizes the map into a certain game mode in the map selection screen. Currently used are Conquest (default), King of the Hill (KotH), Minigame or Mission
-* `RequiresMod:` can be set to the mod string (optional)
+* `RequiresMod:` automatically set to the current mod string (required since format 6)
 ```
 Players:
 	PlayerReference:
@@ -279,7 +279,7 @@ Remember to include the files and the filenames are case-sensitve on Linux.
 
 ```
 Rules:
-	TRUK:
+	TRANTRUK:
 		Inherits: ^Vehicle
 		Buildable:
 			Queue: Vehicle
@@ -289,7 +289,7 @@ Rules:
 		Valued:
 			Cost: 500
 		Tooltip:
-			Name: Supply Truck
+			Name: Transport Truck
 			Description: Light infantry transport.\n Weak vs Everything
 		Health:
 			HP: 200
@@ -300,6 +300,7 @@ Rules:
 		RevealsShroud:
 			Range: 5
 		RenderUnit:
+			Image: truk
 		Cargo:
 			Types: Infantry
 			Passengers: 5
