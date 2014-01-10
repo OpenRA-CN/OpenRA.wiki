@@ -113,6 +113,13 @@ The simplest one that is similar to the `ConquestVictoryConditions` in multiplay
 and add the following checks to `mission.lua`:
 
 ```lua
+WorldLoaded = function()
+        player = OpenRA.GetPlayer("GoodGuy")
+        enemy = OpenRA.GetPlayer("BadGuy")
+end
+```
+
+```lua
 Tick = function()
 	if Mission.RequiredUnitsAreDestroyed(player) then
 		MissionFailed()
