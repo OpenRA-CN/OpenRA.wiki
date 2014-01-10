@@ -42,6 +42,7 @@ h2. Development Topics
 * [[Sequences   Introduction and Initialization]] -- How to define sprite animation sequences
 * [[Palettes and Remaps]] -- How player colors are applied to sprites
 * *[[Traits]]* -- documentation of the available YAML rules
+* [[Map scripting]] -- how to write mission scripts in Lua
 * [[Veterancy]] -- how the unit promotion system works
 * [[Coding Standard]] -- please follow those when contributing patches
 * [[Playtest or Release Checklist]] -- how to fire up the build server and quality assurance
