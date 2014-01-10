@@ -40,7 +40,7 @@ Standard library
 
 OpenRA comes with a suite of standard Lua files that are usable from all scripted maps. It is strongly recommended to use these functions over rolling your own, or your mission may stop working in later OpenRA versions if there are breaking changes.
 
-The standard library is located in mods/common/lua. A short description of each file follows:
+The standard library is located in [mods/common/lua](https://github.com/OpenRA/OpenRA/tree/bleed/mods/common/lua). A short description of each file follows:
 
 - actor.lua - For creating and manipulating game actors.
 - map.lua - For working with maps.
@@ -62,16 +62,19 @@ You can easily interact with placed actors in your map by giving them a name in 
 
 `map.yaml`:
 ```
-...
 FootSoldier: e1
 	Location: 49,59
 	Owner: Soviets
+```
+
 ...
-...
+
+```
 World:
 	LuaScriptInterface:
 		LuaScripts: map.lua
 ```
+
 `map.lua`:
 ```
 WorldLoaded = function()
@@ -79,6 +82,117 @@ WorldLoaded = function()
 end
 ```
 This will make the map actor named `FootSoldier` scatter to an adjacent cell immediately after the map is loaded.
+
+It is also possible to attach triggers from the `actors.lua` standard library. Add the following code to `mission.lua` to have the player loose the mission once his special soldier is dead:
+
+```lua
+MissionFailed = function()
+        Mission.MissionOver(nil, { player }, false)
+        Media.PlayMovieFullscreen("gameover.vqa")
+end
+```
+
+...
+
+```lua
+WorldLoaded = function()
+	Actor.OnKilled(FootSoldier, MissionFailed)
+end
+```
+
+Victory conditions
+------------------
+
+The simplest one that is similar to the `ConquestVictoryConditions` in multiplayer is checking if all actors with the `MustBeDestroyed` trait (default is all buildings) have been eliminated. If you want all infantry plus all structures gone to trigger win or loss, add this to you `map.yaml`:
+
+```
+	^Infantry:
+		MustBeDestroyed:
+```
+
+and add the following checks to `mission.lua`:
+
+```lua
+Tick = function()
+	if Mission.RequiredUnitsAreDestroyed(player) then
+		MissionFailed()
+	end
+	if Mission.RequiredUnitsAreDestroyed(enemy) then
+		MissionAccomplished()
+	end
+end
+```
+
+You can also add this trait to a self-defined actor you placed somewhere in a map for assassination missions:
+
+```
+	GNRL:
+		Tooltip:
+			Name: General Archenemy
+		MustBeDestroyed:
+```
+
+Reinforcements
+--------------
+You can use pre-defined functions from the reinforcements.lua standard library which are controlled by waypoint locations set in `map.yaml`:
+
+```
+Actors:
+	ReinforcementsEntryPoint: waypoint
+		Location: 90,44
+		Owner: Neutral
+        McvDeployPoint: waypoint
+                Location: 89,51
+                Owner: Neutral
+```
+
+with the following code in `mission.lua` to send a mobile construction vehicle:
+
+```lua
+SendMcvReinforcements = function()
+	Media.PlaySpeechNotification("ReinforcementsArrived")
+	local mcv = Actor.Create("mcv", { Owner = player, Location = ReinforcementsEntryPoint.Location })
+	Actor.Move(mcv, McvDeployPoint.Location)
+	Actor.DeployTransform(mcv)
+end
+
+Timers
+------
+
+If you want an action like the above reinforcements to get executed after a set time played, try the following code to send them after 30 seconds.
+
+```lua
+WorldLoaded = function()
+	OpenRA.RunAfterDelay(25 * 30, SendMcvReinforcements)
+end
+```
+
+Grant a super weapon
+--------------------
+
+Define a standalone support power in `map.yaml`, e.g.:
+```
+	PowerProxy.AirSupport:
+		AirstrikePower:
+			Icon: airstrike
+			ChargeTime: 30
+			SquadSize: 3
+			QuantizedFacings: 8
+			Description: Air Strike
+			LongDesc: Deploy an aerial napalm strike.
+			EndChargeSound: airredy1.aud
+			SelectTargetSound: select1.aud
+			IncomingSound: enemya.aud
+			UnitType: a10
+```
+
+Then by creating the actor and setting the owner in `mission.lua`
+
+```lua
+	Actor.Create("PowerProxy.AirSupport", { Owner = player })
+```
+
+the player will get access to it. You can wrap this into a triggered function to make it conditional.
 
 Examples
 --------
