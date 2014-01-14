@@ -5,7 +5,6 @@ h1. Welcome to the *☭ OpenRA* project.
 * *[[FAQ]]*
 * [[Installation]]
 * [[Controls]]
-* [[Glossary]]
 * [[Settings]]
 
 h3. Community Resources
@@ -48,3 +47,4 @@ h2. Development Topics
 * [[Hacky AI]] -- Thoughts on OpenRA's AI and where to go next with it.
 * [[Reverse Engineering]] -- Documentation on Westwood game files
 * [[Translation]] -- Localisation
+* [[Glossary]] -- Abbreviations and developer slang explained
