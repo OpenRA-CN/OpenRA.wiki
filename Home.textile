@@ -4,9 +4,6 @@ h1. Welcome to the *☭ OpenRA* project.
 
 * *[[FAQ]]*
 * [[Installation]]
-* [[Branches and Releases]]
-* [[Compiling]]
-* [[License]]
 * [[Controls]]
 * [[Glossary]]
 * [[Settings]]
@@ -37,13 +34,15 @@ h2. Guides
 
 h2. Development Topics
 
-* [[Getting Started | GettingStarted]] -- Setting up a Development Environment
-* [[Hacking]] -- Provides a quick overview
+* *[[Compiling]]* -- How to setup your development environment
+* [[Hacking]] -- Understand the organisation of the source code
+* [[Branches and Releases]] -- Patch review guidelines and release checklist
+* [[License]] -- Legal blurb about Free/Libre Open Source Software
 * [[Sequences   Introduction and Initialization]] -- How to define sprite animation sequences
 * [[Palettes and Remaps]] -- How player colors are applied to sprites
-* *[[Traits]]* -- documentation of the available YAML rules
-* [[Map scripting]] -- how to write mission scripts in Lua
-* [[Veterancy]] -- how the unit promotion system works
+* *[[Traits]]* -- Documentation of the available YAML rules
+* *[[Map scripting]]* -- How to write mission scripts in Lua
+* [[Veterancy]] -- How the unit promotion system works
 * [[Coding Standard]] -- please follow those when contributing patches
 * [[Playtest or Release Checklist]] -- how to fire up the build server and quality assurance
 * [[Hacky AI]] -- Thoughts on OpenRA's AI and where to go next with it.
