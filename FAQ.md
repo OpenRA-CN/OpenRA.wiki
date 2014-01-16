@@ -1,10 +1,7 @@
 Frequently Asked Questions
 
 # My game just crashed!
-We're sorry to hear that. Please follow the steps below to collect the basic information we need to help you.
-
-1. Game Version: You can see this in the mod selection and on the package you just downloaded.
-1. Crash Logs: Depending on your operating system, this will be in a different location:
+We're sorry to hear that. Please have a look at the crash logs to collect the basic information we need to help you. Depending on your operating system, this will be in a different location:
 
 * Windows: `%USERPROFILE%\Documents\OpenRA\Logs\` or `%ProgramFiles%\OpenRA\Support\Logs\` (portable installation)
 * Mac OSX: `~/Library/Application Support/OpenRA/Logs/`
