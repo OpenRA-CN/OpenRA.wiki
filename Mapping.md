@@ -24,6 +24,9 @@ Maps are created in a '.oramap' extension, these files basically work as a '.zip
 When you create a map, make sure it's ```<name>.oramap``` does not contain spaces. Spaces bring troubles while packaging or at content sites.
 
 # Advanced Editing
+
+### Warning: This documentation is outdated, and is incorrect for the latest release.
+
 The .yaml file you unzipped can be open in any editor that does not mess up with tab indention. [notepad++](http://notepad-plus-plus.org) is suggested a lot better than wordpad.<br>
 It's strongly advisable to use standard encodings in your editor (UTF-8 is preferable) as non-standard ones can result in issues at parsing stage in-game or at content sites.<br>
 It is in this map you can change more settings, have a look at it opened:<br>
@@ -63,6 +66,9 @@ This map can be downloaded [here](http://www.etterskudd.net/openra/buildings.ora
 More advanced version of this game, with custom buildings, different sound, HackAI (change in AI production), natives can be found here as [file](http://www.etterskudd.net/openra/tutorial%20plus1.oramap), and here the [source](http://pastebin.com/WqwzQVTU)
 
 # Map.yaml Documentation
+
+### Warning: This documentation is outdated, and is incorrect for the latest release.
+
 * `Selectable:` if the map should be listed in-game (true/false)
 * `MapFormat:` current version is 6; if the editor detects a lower number it will try to upgrade it
 * `Title:` Name of the map shown in map selector.
