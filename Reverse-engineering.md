@@ -14,20 +14,20 @@ Thanks to the community there is now an exhaustive documentation on the game fil
 * [Dune 2 SHP specification](Dune 2 SHP specification)
 * [InstallShield v3](https://github.com/ahnurmi/openiw/wiki/InstallShield-v3)
 
-# Red Alert
+### Red Alert
 * [The Red Alert File Format Guide](http://openredalert.googlecode.com/svn-history/r687/trunk/doc/raff.txt)
 * [The Red Alert Single Player Mission Creation Guide](http://web.textfiles.com/games/racg110.txt)
 * [The Red Alert Internet Map Edit Guide](http://web.textfiles.com/games/mapguide.txt)
 
-# Tiberian Dawn
+### Tiberian Dawn
 * [C&C Gold extracted INI rules](http://nyerguds.arsaneus-design.com/cnc95upd/inirules/)
 * [self-made RULES.INI](C&C RULES.INI)
 * [Command & Conquer Maps](http://vladan.bato.net/cnc/cncmap1f.txt)
 * [single-player maps](C&C Singleplayer Maps)
 * [missions](http://nyerguds.arsaneus-design.com/junk/stuff/ccmanual.txt)
 
-# Dune 2000
+### Dune 2000
 The [D2k+ Wiki](http://d2kplus.com/wiki/) has an extensive and growing list of file format specifications.
 
-# Yuris Revenge
+### Yuris Revenge
 * [YR++ headers](https://github.com/Ares-Developers/YRpp)
