@@ -1,21 +1,18 @@
-Hello All!
-
-Welcome to the wonderful world of OpenRA!
-
+Welcome to the wonderful world of OpenRA online multiplayer!
 
 # Intro 
-This is a Guide to explain HOW TO PLAY OpenRA if you are just a starting novice or a very skilled player. *Note all player's names are based off of Veteran or skilled players that play regularly* 
+This is a Guide to explain _how to play OpenRA_ if you are just a starting novice or a very skilled player.
 
 ## Backstory: 
-OpenRA Is a Clone of the old-school popular RTS Command & Conquer Red Alert. I won't go into explaining it, but if you haven't played Red Alert you probably should because you've missed out on an amazing piece of gaming history and you have also yet to understand the history of the Command & Conquer Universe from it's beginnings. 
+OpenRA is a clone of the old-school popular RTS Command & Conquer Red Alert. If you haven't played Red Alert, you probably should, because you've missed out on an amazing piece of gaming history.
 
 ## Gameplay: 
 Yes, If you have played old-school Red Alert or Aftermath and have come to OpenRA to play, you will notice MANY things are different. 
 Don't Fret! 
 OpenRA was set to balance the Online gaming universe of Command&Conquer. Basically, Allies have certain Units/Infantry/Building/SuperWeapons that the Soviets don't have, and vice-versa. 
 You will also notice different units that were not included in the Original RA such as the Flak Truck and Supply Truck. Many units are also missing, To name a few, Chronotank, M.A.D. Tank, Demo Truck, etc. 
-Game-play is also a bit tricky and difficult to understand if you haven't Played OpenRA at least a couple times, Which I recommend if you haven't already. 
-Well, Lets get crackin' on how to make you an overall better player and team player in OpenRA. 
+Game-play is also a bit tricky and difficult to understand if you haven't played OpenRA at least a couple times, Which I recommend if you haven't already. 
+Well, Lets get cracking on how to make you an overall better player and team player in OpenRA. 
 
 # Chapter one: Game Theory 
 When you get right down to it, the entirety of Game-play can be sub-categorized into two parts: 
@@ -55,66 +52,54 @@ Those are all great questions to ask your self. Remember, If you know you cannot
 
 ![1](http://i.imgur.com/BHdK7QP.png)
 
-Nachdem du dein erstes Erzfeld entdeckt und den ersten Sammler zum Ernten
-geschickt hast wirst du bemerken , das ein Erzfeld nicht "unendlich" Ressourcen
-beherbergt , Erzminen lassen es zwar wieder nachwachsen aber dieses Prozedere
-beansprucht einiges an Zeit.
+After you found your first ore field and your harvester starts collecting, you will notice: those resources won't last forever. Ore mines can regrow gold, but that takes time.
 
 ![2](http://i.imgur.com/TOdVFPV.png)
 
-Daher ist es ratsam so früh wie möglich in vorher ausgekundschaftetes Gebiet mit weiteren
-Erzfeldern zu Expandieren damit das Geld für Gebäude und Einheiten ständig fließt.
+It is therefore recommended to scout new ore patches early and plan new expansions so you never run out of money for new buildings and units.
 
-Es reicht mit ein paar leichten Einheiten wie z.b Infanterie ,Jeeps oder Yaks das Gebiet
-um deiner Basis herum aufzudecken und gleichzeitig das nächstgelegenste Erzfeld minimal abzusichern.
+In the early game it is usually enough to reveal the area around your base with some light units such as infantry, jeeps and yaks. This will also secure the next ore patch a bit.
 
 ![3](http://i.imgur.com/Jmv49Vy.png)
 
-Nun geht es zum eigentlichen Expandieren , hierfür stehen dir folgende Optionen zur Verfügung :
+Now for the actual expanding. You have the following possibilities to do so:
 
-## Gebäude Expansion
+## Base Walking
 
-Wenn du auf deinem Hauptgebäude einen Links-Klick machst , wird dir ein "Bau-Radius" angezeigt , dieser
-makiert den Bereich , in dem du deine Gebäude plazieren darfst.
+When you click on your main building with a left-click, you will notice a build radius which marks the area where you are allowed place buildings.
 
 ![4](http://i.imgur.com/3otRW43.png)
 
-Innerhalb dieses Bau-Radius ist es möglich Gebäude zu bauen die einen Abstand von einer Zelle (vertikal horizontal , diagonal)zueinander haben dürfen. Wenn du über diesen Abstand hinaus versuchst , ein Gebäude zu bauen , wird der Bereich Rot untermalt.
+In the inner of this build radius you can construct buildings at a distant of one cell vertically, horizontally and diagonally. Beyond this distance placement is impossible and the area will be marked red.
 
 ![5](http://i.imgur.com/dlojo3C.png)
 
-Tipp:
-Wenn sich nun ein Erzfeld innerhalb deines Bau-Radius befindet , dann baust du deine nächsten Gebäude
-in diese Richtung , um dann im besten Fall am Rand des nächsten Erzfeldes eine Raffinerie zu plazieren.
+**Tip:** If an ore field is in your build radius, place the next building in that direction so next time you can build a refinery on the edge of the ore field.
 
 
-## Bau-Radius Expansion
+## Base Moving
 
-Sollte sich kein weiteres Erzfeld innerhalb deines Bauradius befinden , ist es ratsam den Radius zu "verschieben". Das Hauptgebäude fungiert gleichzeitig als "Mobiles Fahrzeug" das sich an jeder Stelle , wenn genug Platz vorhanden ist neu errichten lässt.
-Klicke dazu mit der linken Maustaste auf dein Hauptgebäude , ein grünes Fadenkreuz erscheint , nun mit der rechten Maustaste nocheinmal auf dein Hauptgebäude und es transformiert sich zu einem Fahrzeug das du nun steuern kannst.
+Should there be no further ore field within your build radius, you need to move it. Your construction yard can be deployed into a mobile construction vehicle (MCV) that can be redeployed everywhere with enough space. To do so select the main building with the left mouse button. You will see a green crosshair on it. Now click with the right mouse button again on it to start the transformation into a truck than can be ordered to move around.
 
 ![6](http://i.imgur.com/T1JtIAJ.png)
 
-Bewege nun dein Mobiles Baufahrzeug zu einer freien Stelle mit angrenzenden Erzfeld , und mach wieder einen Rechtklick darauf , es transformiert sich wieder in ein Hauptgebäude zurück und dein Bau-Radius hat sich nun verschoben. Dieser Vorgang lässt sich beliebig oft wiederholen.
-
+Drive it next to a new ore field and right-click on it, to convert it into a construction yard again. Your build radius has moved with it. You can repeat this indefinitely.
 
 ![7](http://i.imgur.com/JgJkPnz.png)
 
-
 ![8](http://i.imgur.com/DUewjPx.png)
 
-Wichtig:
-Durch das verschieben deines Bau-Radius verlierst du quasi das Baurecht an der alten Stelle , es ist ratsam diese vorher oder nachher mit Verteidigungs-Türmen und oder mobilen Einheiten abzusichern , da sich deine Gegner über jedes ungeschützte Gebäude freuen.
+**Important:** Moving your build radius with your MCV, will have you lose the right to build on the old place. It is therefore advised to keep some defense turrets ore mobile units there to keep your buildings defended.
 
-Eine wesentlich unriskantere Methode seinen Bau-Radius zu erweitern ermöglichen dir die Waffenfabrik zusammen mit einem Supply-Depot. Mit diesen zwei Gebäuden schaltest du innerhalb deiner Waffenfabrik das Mobile Baufahrzeug als produzierbare Einheit frei. Dadurch lassen sich mehrere Bau-Radien am Spielfeld plazieren.
+A less risky method is building a weapons factory and a supply depot. Together they grant you access to build additional MCVs. Not only will this allow you to construct while one truck is on the move, you will get additional build space on the map and buildings are constructed a little faster with more than one construction yard active.
 
 ![9](http://i.imgur.com/DqwPj6I.png)
 
 ![10](http://i.imgur.com/E2dabpj.png)
 
 
-Wichtig:
-Mobile Baufahrzeuge sind ein beliebtes Ziel , da sie schwach gepanzert und langsam sind , solltest du unter Feindbeschuss stehen , plaziere es zügig um die Panzerung des eigentlichen Hauptgebäudes zu erhalten und gegebenfalls Reparatur-Maßnahmen einzuleiten. (Vorher das Gebiet auskundschaften und absichern um Feindliche Aktivitäten zu vermeiden.
+**Important:**
+Enemy construction vehicles are easy targets, because they have weak armor and drive slowly. You should never leave it undefended and if under attack, deploy it into a construction yard to get better armor and to initiate repairs. It is advised to scout and secure the area before to avoid getting the core unit of the game in trouble.
 
 ![11](http://i.imgur.com/YhlJG0j.png)
 
@@ -122,66 +107,65 @@ Mobile Baufahrzeuge sind ein beliebtes Ziel , da sie schwach gepanzert und langs
 
 Doesn't it seem like common sense to place an ore refinery CLOSEST to an ore pile? Doing so will improve faster Ore truck path time, higher income of money, AND less overcrowding of your base. ( I only mention because some new players that play 45min- hour long game produce really overcrowded bases) 
 At the start of a match, after deploying MCV, You should already understand where you want certain buildings to be placed. 
-I.E. Ore refinery should be placed closest to ore pile, Barracks should be situated where most of the opposing players might attack from, power plants in a safer place until enough time passes where you can build defenses. 
+I.e., ore refinery should be placed closest to ore pile, Barracks should be situated where most of the opposing players might attack from, power plants in a safer place until enough time passes where you can build defenses. 
 
-Upon Expansion Ore refineries should be placed closest to ore with CARE 
-You never know who is on the other side of the ore pile hiding in the Fog Of War trying to take the ore too, Could be a Veteran player, could be the whole team, who knows? Always remember to defend the advancing path of your expansion with defenses or units, Use team chat ( Shift+Enter in-game) To inform your fellow teammates about your expansion goals and motives, Team-chat is Vital for Victory! 
+Upon Expansion Ore refineries should be placed closest to ore with _care_. You never know who is on the other side of the ore pile hiding in the fog of war trying to take the ore too, Could be a veteran player, could be the whole team, who knows? Always remember to defend the advancing path of your expansion with defenses or units. Use team chat to inform your fellow teammates about your expansion goals and motives, team-chat is vital for victory! 
 
-Expansion Also comes with a price, Expanding too early before setting up at-least a base Economy will cause you to suffer minutes later, Be it you run out of Money, or you get attacked very soon 2-4 minutes into the game. Remember to think about expanding before you do it and think of all outcomes, and remember, let your teammates know what is up! 
+Expansion also comes with a price. Expanding too early before setting up at-least a base Economy will cause you to suffer minutes later. Be it you run out of money, or you get attacked very soon 2-4 minutes into the game. Remember to think about expanding before you do it and think of all outcomes, and remember, let your teammates know what is up!
 
-In conclusion, Expansion and Economic building placement is Vital to Macroing and for Victory! Almost All OpenRA veterans use expansion to win Hamb, Buddha, Nuke'm Bro, SchutzStaffel See Top 25 Active OpenRA players http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=15913 
+In conclusion, expansion and strategic building placement is vital to your macro economy and for victory! Almost all OpenRA veterans use base expansions to win. Stay in your base at your starting point and you won't last long. 
 
 # Chapter Two: Time, Build orders, and shortcuts! 
 
-In theory, Time is the single most game-winning aspect of OpenRA. 
-Time determines everything. Whether how fast you built you base, how fast you microed your army into battle, How fast you constructed a Nuke. It Determines the entire outcome of the game. 
+In theory, time is the single most game-winning aspect of OpenRA. 
+Time determines everything. Whether how fast you built you base, how fast you micro-managed your army into battle, How fast you constructed a nuclear missile. It determines the entire outcome of the game. 
 
 ![economy and early harrasment](http://i.imgur.com/FsNLf.jpg)
 
 Look at this picture. Which player do you think will win first? 
 At about 3 minutes, Player "Polish Army" (blue) has expanded to two different ore fields and has a secure base with a Yak. Player "British Army" 
-(Purple) has his ore refinery situated far from the intended ore field and most likely has no money! Ontop of that he also has a Subpen in a small lake which serves no purpose, A waste of time and money! 
-All Polish Army has to do is fly his yak over and attack "British Army's" one Power plant and Bam! Low power for him, Making him even MORE far behind than he already was. Polish Army did A very good job of Planning, Placement, And expanding. He ended up winning that one easy, Another Fine OpenRA Player. 
+(Purple) has his ore refinery situated far from the intended ore field and most likely has no money! On top of that he also has a submarine pen in a small lake which serves no purpose, A waste of time and money! 
+All Polish Army has to do is fly his yak over and attack "British Army's" one power plant and bam! Low power for him, making him even _more_ far behind than he already was. Polish Army did a very good job of planning, placement, and expanding. He ended up winning that one easy. 
 
 ## Time Zones 
-Their are Certain "Time Zones" I like to recognize in-game. 
+Their are certain "Time Zones" you need to recognize in-game. 
 
 "Starting" Timezone - player has just started to build his base, has very limited structures, seldom has defenses and has only a couple infantry. Starts to build economy. (0:00-1:00) 
 
 "Expansion" Timezone - player's base is still under construction, player has some defenses and infantry out. Economy is increasing, 
 Player is expanding to conquer more ore. (1:00-3:00) 
-*In some circumstances if Fast aircraft build order is used the player might have a Yak or Hind.* 
+*In some circumstances if fast aircraft build order is used the player might have a yak or hind.* 
 
-"Production" Timezone -player's Base has decent Defenses and has a small amount of units and infantry. Light tanks, Artillery, V2 Rockets are possible in this time Zone, Player is looking to expand and produce armies for attacking. (3:00-7:00) 
+"Production" Timezone -player's Base has decent Defenses and has a small amount of units and infantry. Light tanks, Artillery, V2 Rockets are possible in this time Zone, player is looking to expand and produce armies for attacking. (3:00-7:00) 
 
-"Standard" Timezone - All Players have Adequate Defenses and Economy. Has an Army built up for attacking, Has successfully expanded. (7:00-13:00) 
+"Standard" Timezone - All Players have adequate defenses and economy. Has an army built up for attacking, Has successfully expanded. (7:00-13:00) 
 
-"Attacking" Timezone -Players Economies are in full time. Player's are Engaged in attacking, Superweapons are possibly used at this point. (13:00-18:00) 
+"Attacking" Timezone -Players Economies are in full time. Player's are engaged in attacking, super weapons are possibly used at this point. (13:00-18:00) 
 
-"Standstill/Endgame" Timezone - The teams at this point are at a standstill, (ore is used up, No armies left, All superweapons used and have been destroyed) Teams are most likely balanced because of this standstill. Endgame point. (18:00 - ~ ) 
+"Standstill/Endgame" Timezone - The teams at this point are at a standstill, (ore is used up, no armies left, all super weapons used and have been destroyed) teams are most likely balanced because of this standstill. Endgame point. (18:00 - ~) 
 
 
 Time most importantly encompasses how fast you build your base and still have a strong structured economy. Almost ALL players have a certain way they build their base. 
-This is called a "Build Order" 
+This is called a "Build Order".
 
-Build Order - A certain order a player uses to create his base, Defenses, Units, And Superweapons in a fast timed manner and still maintain a Structured Economy. 
+Build Order - A certain order a player uses to create his base, defenses, units, and super weapons in a fast timed manner and still maintain a structured economy. 
 
-Most players have perfected their build orders. Players like Hamb, Schutzstaffel, Overkill, Buddha, have several build orders for different factions, which allows the players to be dynamic in Any game and in any circumstances. For Instance, Player "Hamb" is the most Dynamic player in OpenRA. He can play Soviets or Allies. He can Use tanks or just infantry to win. It doesn't matter, players with effective build orders will always win! 
+Most players have perfected their build orders. Experienced players have several build orders for different factions and map layout, which allows the players to be dynamic in any game and in any circumstances.
 
-So you're probably wondering, well whats a good build order? Well I have a few sample ones you can use: 
+So you're probably wondering, well whats a good build order? Well here are a few sample ones you can use: 
 
-For a fast Tank build order (Allies or Soviets) go: 
+For a fast tank build order (allies or soviets) go: 
 Deploy> Power plant >Barrack>Ore Refinery>War Factory>Ore refinery>Service Depot>Start Producing Tanks! 
 
 ![yak rush build order](http://i.imgur.com/ssHzP.png)
 
-For a Fast Aircraft Build order (Soviets) go: 
+For a fast aircraft build order (soviets) go: 
 Deploy> Power plant >Barracks>Ore Refinery>Radar Dome>Airfield> Yaks 
 
-These are just a few simple ones but in order to establish a great Build order you must do some experimenting yourself. Find out which Build order fits you, What kind of player are you? A defensive or offensive Player? Do you like to use Naval or Aircraft? Infantry or vehicles? Find out what works for you! 
+These are just a few simple ones but in order to establish a great Build order you must do some experimenting yourself. Find out which Build order fits you, What kind of player are you? A defensive or offensive Player? Do you like to use naval units or aircraft? Infantry or vehicles? Find out what works for you! 
 
-Lets say you have a build order that works, And you want to Perfect it. 
-First off you should understand the use of Shortcuts. 
+Lets say you have a build order that works, And you want to perfect it. 
+First off you should understand the use of shortcuts. 
 
 ## ShortCuts 
 
@@ -196,18 +180,18 @@ Try doing this build order without the Shortcut keys and record your time, then 
 
 # Chapter Three: Player Personality 
 
-There are MANY OpenRA players From all over the globe, the interesting thing is, they all have different ways of playing, different build orders, and different personalities. 
+There are _many_ OpenRA players from all over the globe. The interesting thing is, they all have different ways of playing, different build orders, and different personalities.
 
 ## Types of OpenRA Players 
 
 ### Offensive Players 
-Hamb, Buddha, Nuke'm Bro, SchutzStaffel are all very dangerously offensive players and build orders are created solely for attacking and destroying other players Early in-game. 
+Players that play dangerously offensive use an aggressive build order solely for attacking and destroying other players early in-game with deadly rushes. Their disadvantage is the middle- and late-game where defensive players have more ore trucks up and running if they defended successfully.
 
 ### Defensive Players 
-Players like Overkill, Mamers, and Bellator like to play defensively, building up their base and defenses and conquering the map forcing the other player to run out of resources and then finally, using Super Weapons (Chronosphere/Nuke) To destroy the player later into the game. 
+Some players like to play defensively, building up their base and defenses and conquering the map forcing the other player to run out of resources and then finally, using Super Weapons (Chronosphere/Nuke) To destroy the player later into the game. 
 
 ### Supporting Players 
-Players like RAGEQUIT and Zypress tend to support other team-players by helping them expand, Attack, Defend, and just helping them out. 
+Some players keep an eye on their friends and tend to support other team-players by helping them expand, Attack, Defend, and just helping them out. This is often the key to success. Having one those characters in your team game is often more helpful than lone wolfs.
 
 ### Power Players 
 These types of players usually go for Fast and Dangerous build orders like getting out tanks and aircraft fast. These players usually need teammates to help them in case of an early attack since they do not build any defenses early game. Nuke'm Bro. and Buddha are good examples. 
@@ -233,7 +217,7 @@ Also DO NOT place two AA's or Sam sites next to each other it is a total waste o
 
 ### Ground Defense 
 
-Flame Turrets/Pillboxes and Turrets/Telsa are good defenses in the "Starting" and "Expanding" time zones. Just like Sams/AA they should be put in places were they are not easily destroyed and should be put down right as the enemy is attacking. Most of the time if you place a flame turret/pillbox right as Enemy infantry approach the base the player sometimes will retreat and find a different approach, when this happens, You will need to make use of the Most ultimate defense in OpenRA. 
+Flame Turrets/Pillboxes and Turrets/Teslas are good defenses in the "Starting" and "Expanding" time zones. Just like Sams/AA they should be put in places were they are not easily destroyed and should be put down right as the enemy is attacking. Most of the time if you place a flame turret/pillbox right as Enemy infantry approach the base the player sometimes will retreat and find a different approach, when this happens, You will need to make use of the Most ultimate defense in OpenRA. 
 
 ### The Almighty Concrete Barrier 
 
@@ -242,7 +226,7 @@ One can go from winning to losing with this defense. It has many uses from Walli
 
 ![mines and concrete walls](http://i.imgur.com/YZ6yF.png)
 
-One can also wall up important Structures like Tech Centers, Superweapons, and MCV's. CB's can also be used to wall up enemies that are basewalking towards you or you can use them to wall up an Enemy's defensive structure like a Flame turret or Turret so they can't attack you. 
+One can also wall up important Structures like Tech Centers, Superweapons and MCV's. CB's can also be used to wall up enemies that are basewalking towards you or you can use them to wall up an Enemy's defensive structure like a Flame turret or Turret so they can't attack you. 
 They can also be used to "Attack" in a sense. 
 
 If a player walls up a bunch of enemy tanks from advancing into his base The enemy has to find another way around! 
@@ -251,22 +235,20 @@ This strategy works even better if you have some Artillery or v2s that you can u
 ### Artillery/V2 
 Artillery is a very good Defense if you know how to use them. If your base isn't totally walled up you might see that if an enemy comes in range the artillery will attack them and follow the enemy if it runs away. In this case, you should highlight the Artillery/V2s you want to be stationary and defend and press "V" to cycle to the Defense stance. 
 This way the arty will attack anything that comes it's way and won't move from it's spot! 
-A Good example of players that Micro their Artillery well is Overkill And Mamers 
-If you see these players be sure to watch how they use their artillery. 
 
 ### Naval Defense 
 I've been playing for a while and there is no real "defense" versus naval attacks other than getting a naval army yourself. That's basically about all you can do. 
 
 ### "Turtling" Up 
-A term used by players In OpenRA. In other words, A player Totally Concrete Barriers up his base and conceals it, Then places many Sam/AA's around his base and defends with lots of Telsas/Turrets/pillboxes/flame turrets. 
+A term used by players In OpenRA. In other words, A player places concrete barriers up his base and conceals it. Then places many Sam/AA's around his base and defends with lots of Teslas/Turrets/pillboxes/flame turrets. 
 Commonly the player will also use Artillery to fire over the wall 
 It is usually very hard to attack this player but one Very well placed Nuke will usually do the trick since the base is usually compact. 
 
 ### Super Weapons 
 If your about to get nuked I am sorry, There is really nothing you can do but estimate where the nuke is coming down at, Move any units in that area away and sell any buildings before the nuke hits. 
-Although getting nuked sucks, There are preventative measures. 
-For one .. Don't put structures so close together, If you put 7 Advanced Power-plants together you going to have a bad time. 
-Also spread all your structures out when you are building. Also be sure to Concrete barrier up all your important structures as I said before. Also, Use Gap generators to hide important structures and AA/Sams, that way the enemy player has to guess at what he nukes and nearby aircraft will get shot down. 
+Although getting nuked sucks, there are preventative measures: 
+Don't put structures so close together, if you put 7 Advanced Power-plants together you going to have a bad time. 
+Also spread all your structures out when you are building. Also be sure to Concrete barrier up all your important structures as I said before. Also, use Gap generators to hide important structures and AA/Sams, that way the enemy player has to guess at what he nukes and nearby aircraft will get shot down. 
 
 ### Mines 
 
@@ -275,13 +257,13 @@ Mines are A easy way to defend from tanks and Vehicles but You have to have very
 ![placing mines properly](http://i.imgur.com/wUUnF.jpg)
 
 ### Geometry 
-Sometimes the use of a level's Geometry can help defend a player's base. If a player's base is surrounded by rivers, lakes, mountains, etc. He can use them to his advantage. 
+Sometimes the use of a level's Geometry can help defend a player's base. If a player's base is surrounded by rivers, lakes or mountains, he can use them to his advantage. 
 
 ### Preventing Engineers 
-Engineers can be easily prevented if a player is keen, watchful, and fast to react. First you could always have a defense structure Queued up to throw down at any given moment an engineer approaches via on foot, or by vehicle or chinook. Always keep a couple of Rifle men handy and always Concrete barrier up your important structures! Remember, there is no avoiding it, You WILL BE Engineered eventually, it happens to all players, so just try to be ready for it at all times! 
+Engineers can be easily prevented if a player is keen, watchful, and fast to react. First you could always have a defense structure Queued up to throw down at any given moment an engineer approaches via on foot, or by vehicle or Chinook. Always keep a couple of Rifle men handy and always Concrete barrier up your important structures! Remember, there is no avoiding it. You _will be_ Engineered eventually, it happens to all players, so just try to be ready for it at all times!
 
 ### How to be a successful Defensive player 
-Remember, A successful defensive player will Never attack early game because it will only hinder Economic production. Therefore, A defensive player will Construct a base with good defenses (Ground/Air/Concrete) and will expand his base as far across the map as possible with maintaining strategic control of that area and being able to still maintain a stable economy. The player will also Construct Super weapons such As Nukes, Chronospheres, and Iron Curtains. When a respectably sized army is constructed, the player will weaken the enemy with his Super-weapons, Then attack directly. Destroying the Enemy player. Most of the time when a Very skilled defensive player expands and conquers a large portion of the map he usually suppresses the enemy's economy by taking all of the ore. 
+Remember, A successful defensive player will Never attack early game because it will only hinder Economic production. Therefore, A defensive player will Construct a base with good defenses (Ground/Air/Concrete) and will expand his base as far across the map as possible with maintaining strategic control of that area and being able to still maintain a stable economy. The player will also construct super weapons such as nukes, chronospheres, and iron curtains. When a respectably sized army is constructed, the player will weaken the enemy with his super-weapons, Then attack directly. Destroying the enemy player. Most of the time when a Very skilled defensive player expands and conquers a large portion of the map he usually suppresses the enemy's economy by taking all of the ore. 
 
 # Chapter Five: Offensive Theory and Common Strategic Knowledge 
 
@@ -293,34 +275,34 @@ This chapter will enlighten you on offensive measures and how to devise perfect 
 Attacking with infantry is a cheap way to offset the player in early game. Although they are inexpensive and motile, they can be easily stopped by a well placed Pillbox/Flameturret early game or by Walling up with concrete in which the enemy player would have to find an alternative way to reach the inside of the base. The use of infantry past the "production" Timezone requires very honed microing skills to evade deadly long-ranged units like Artillery/V2. 
 
 ### Rifle Men 
-Not much to say about Rifle Men. Cheap, easy to use, Motile. In most cases just Canon Fodder. 
+Not much to say about Rifle Men. Cheap, easy to use, motile. In most cases just canon fodder. 
 
 ### Rocket Soldiers 
-Rocket soldiers are a very valuable asset to have on the field in the range of any type of tank attack. Although they are a bit expensive and slow, when they are behind Concrete Walls they are extremely dangerous! I once sent 10 heavy tanks into Scott's base and out of the fog of war appeared 5 or so rocket soldiers, I ended up losing all of my tanks. So remember! Rocket soldiers are deadly versus tanks! 
+Rocket soldiers are a very valuable asset to have on the field in the range of any type of tank attack. Although they are a bit expensive and slow, when they are behind Concrete Walls they are extremely dangerous! You can easily lose a dozen heavy tanks when out of the fog of war a squad of rocket soldiers appears. So remember! Rocket soldiers are deadly versus tanks! 
 
 ### Grenadiers 
 Grenadiers are tricky units to master. If you are in early game and can send a few over to an enemy's base to attack, they can take out a power plant exceptionally fast. In fact 4 grenadiers can take out a single power plant with two grenades thrown by each unit. Very motile and cheap but they also share a "Chain Explosion" much like when you shoot a group of artillery and they all blow up. 
 
 ### Dogs 
-Cheap, Very motile, great range, an Ideal scouting unit. If you are playing soviets you are in for a treat! Producing two dogs at the beginning of the game to scout is a great strategy. If you can make it into an enemy's base fast enough early game, you can move your dog in-front of an enemy's barrack and the dog will auto-attack any units that come out of the barracks. Beware though, dogs can only take one hit from a Rifleman. 
+Cheap, Very motile, great range, an Ideal scouting unit. If you are playing soviets, you are in for a treat! Producing two dogs at the beginning of the game to scout is a great strategy. If you can make it into an enemy's base fast enough early game, you can move your dog in-front of an enemy's barrack and the dog will auto-attack any units that come out of the barracks. Beware though, dogs can only take one hit from a Rifleman.
 
 ### Flamethrower 
 Expensive, Slow, but very dangerous in taking out other units. Have a very far range and can take out some structures in a fast manner. Can't really say I know any players that really use this unit other than Bellator who makes very fine use of flamethrowers. 
 
 ### Shock Trooper 
-Not really the best choice for infantry. Slow, small ranged, and slow Rate of fire. Also can be killed easily. I can't recall any regular players using Shock Troopers. You are better off buying Flamethrowers, Enough said. 
+Not really the best choice for infantry. Slow, small ranged, and slow Rate of fire. Also can be killed easily. I can't recall any regular players using Shock Troopers. You are better off buying flamethrowers, Enough said.
 
 ### Spy 
-A spy is expensive but can be compensated for if it infiltrates an enemy radar dome or ore refinery. Upon use of a spy it disguises itself as an enemy's unit and can be used to infiltrate structures or assassinating other enemy units. Once inside an enemy ore ref the spy takes half of the player's credits (or 500 credits if the player has low cash). If it were to infiltrate a radar it disables an enemy player's radar dome. Dangerous unit. 
+A spy is expensive, but can be compensated for if it infiltrates an enemy radar dome or ore refinery. Upon use of a spy it disguises itself as an enemy's unit and can be used to infiltrate structures or assassinating other enemy units. Once inside an enemy ore ref the spy takes half of the player's credits (or 500 credits if the player has low cash). If it were to infiltrate a radar, it disables an enemy player's radar dome. Dangerous unit.
 
 ### Medic 
-The ultimate test of a great microing player. If you can master the use of a Medic (Keeping him out of harms way to heal infantry) Then it is a very valuable unit to have in the battlefield. 
+The ultimate test of a great microing player. If you can master the use of a medic (keeping him out of harms way to heal infantry), then it is a very valuable unit to have in the battlefield. 
 
 ### Tanya 
-Expensive, Very motile, and Armed with two colt. 45's and c4. A very valuable unit if you have the money. Can mow down units fast at a large range and has much health. Can also blow up buildings with secondary attack. If one where to drop A few off in an enemy base with the help of a Transport Heli the results are catastrophic. Noted Players that use these effectively, Wiston_Leonard & WurstSalat (Kraut) 
+Expensive, Very motile, and Armed with two colt. 45's and c4. A very valuable unit if you have the money. Can mow down units fast at a large range and has much health. Can also blow up buildings with secondary attack. If one where to drop a few off in an enemy base with the help of a transport helicopter, the results are catastrophic.
 
 ### ENGINEERS 
-There will be no personal input from me but I will say this slow moving, easily preventable unit is ultimately the biggest game changer. One can go from losing a game to winning by capturing enemy structures and building off of them in the enemy's own base. Most novices will use engineers as a main strategic move to offset a player in early game. A good counter measure versus these is to wall up structures like MCV's and super weapons. Notable Players that use this strategy effectively: Tiekko, Ripley, Mamers, and Wurstsalat on some rare occasions. Most players use it as a last measure to downfall the opposition. *Read Game Morals* 
+This slow moving, easily preventable unit is ultimately the biggest game changer. One can go from losing a game to winning by capturing enemy structures and building off of them in the enemy's own base. Most novices will use engineers as a main strategic move to offset a player in early game. A good counter measure versus these is to wall up structures like MCV's and super weapons. Most players use it as a last measure to downfall the opposition. Note that some players may feel offended if you focus solely on a tactic that can be considered trolling and have to surrender after a few minutes played, because you have no plan B.
 
 ## Aircraft 
 
@@ -352,7 +334,7 @@ Con Yard
 
 ### MiG 
 
-Yak's Bigger brother. Fastest Aircraft, Most dangerous, and has decent amount of health, but expensive. MiG's can take a while to get used to. When attacking with MiG's notice how if you don't click anywhere else while they attack they will just fly over and circle around still attacking the enemy until it is destroyed. This is fine but there is a better way. Once getting used to it, you can click to attack and once the missiles shoot out to attack, quickly pull your MiGs away to avoid any rocket soldiers or Sam/AA fire. This is the best and most effective way to strike with MiG's. MiG's are also risky, If you see a structure you want destroyed that is across an Enemy(s) base, be aware the enemy may throw down a Sam/AA at any time, so be careful! Always try different approaches every time with the MiGs, try not to attack the same position over and over again as the enemy will recognize this an throw up an AA/Sam. Also MiGs are VERY DEADLY at taking out ore trucks! 
+Yak's Bigger brother. Fastest Aircraft, Most dangerous, and has decent amount of health, but expensive. MiG's can take a while to get used to. When attacking with MiG's notice how if you don't click anywhere else while they attack they will just fly over and circle around still attacking the enemy until it is destroyed. This is fine but there is a better way. Once getting used to it, you can click to attack and once the missiles shoot out to attack, quickly pull your MiGs away to avoid any rocket soldiers or Sam/AA fire. This is the best and most effective way to strike with MiG's. MiG's are also risky, If you see a structure you want destroyed that is across an enemy base, be aware the enemy may throw down a Sam/AA at any time, so be careful! Always try different approaches every time with the MiGs, try not to attack the same position over and over again as the enemy will recognize this an throw up an AA/Sam. Also MiGs are _very deadly_ at taking out ore trucks! 
 
 MiG Damage Calculations 
 *Only Important Structures* 
@@ -382,11 +364,11 @@ Slow moving helicopters, cheap, and have decent health. Mostly used to wipe out 
 
 ### Longbows 
 
-Hind's bigger brother. These Balance out the MiGs. They are moderately fast and shoot rockets. Good for taking out structures, ore trucks, and vehicles. They Can also shoot down Yaks, MiGs, Hinds, chinooks, and other Longbows. Useful for taking out MiG's by hiding in shroud awaiting MiG's to fly by. Notable use of Longbows by Hamb ,SchutzStaffel, and DonB. 
+Hind's bigger brother. These Balance out the MiGs. They are moderately fast and shoot rockets. Good for taking out structures, ore trucks, and vehicles. They Can also shoot down Yaks, MiGs, Hinds, chinooks, and other Longbows. Useful for taking out MiG's by hiding in shroud awaiting MiG's to fly by.
 
 ### Chinooks 
 
-Slow, low health, somewhat cheap. Used to move infantry into battle, can hold up to five infantry. Very useful for dropping Rocket soldiers, Flamethrowers, Tanya's, Engineers into an enemies base. Can deliver A LOT of damage if micro-ed into an enemies base wisely. Notable Players that use Chinooks, Hamb and WurstSalat. 
+Slow, low health, somewhat cheap. Used to move infantry into battle, can hold up to five infantry. Very useful for dropping Rocket soldiers, Flamethrowers, Tanya's, Engineers into an enemies base. Can deliver a _lot_ of damage if micro-ed into an enemies base wisely. Notable Players that use Chinooks, Hamb and WurstSalat. 
 
 Remember to always try to avoid Sam/AA As much as you can and never send Aircraft straight into rocket soldiers or Flak. Only fly-by Sam/AA when it is vital to get by or to destroy something near them. With A little experience with Aircraft you will realize they are VERY valuable in the Battle field. 
-*Note: Aircraft do NOT require money to reload* 
+*Note: Aircraft do _not_ require money to reload* 
