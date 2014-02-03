@@ -83,7 +83,7 @@ end
 ```
 This will make the map actor named `FootSoldier` scatter to an adjacent cell immediately after the map is loaded.
 
-It is also possible to attach triggers from the `actors.lua` standard library. Add the following code to `mission.lua` to have the player loose the mission once his special soldier is dead:
+It is also possible to attach triggers from the `actors.lua` standard library. Add the following code to `mission.lua` to have the player lose the mission once his special soldier is dead:
 
 ```lua
 MissionFailed = function()
