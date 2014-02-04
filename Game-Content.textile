@@ -6,7 +6,7 @@ You will also need the *.MIX files from the original game CD. These should be pl
 
 where @$MOD@ is the mod ID (ra for Red Alert).
 
-On the first run the game will ask whether you want to download a stripped down version automatically (this is recommended as there currently is few use for the FMV) or copy them from the original game CD. Red Alert and Tiberian Dawn have been released by EA Games as freeware. You can download the CD-Images:
+On the first run the game will ask whether you want to download a stripped down version automatically (this is recommended as there currently is few use for the FMV and you play the game without the music soundtrack) or copy them from the original game CD. Red Alert and Tiberian Dawn have been released by EA Games as freeware. You can download the CD-Images:
 * Tiberian Dawn:
 ** "GDI Disc":http://na.llnet.cnc3tv.ea.com/u/f/eagames/cnc3/cnc3tv/Classic/GDI95.iso
 ** "NOD Disc":http://na.llnet.cnc3tv.ea.com/u/f/eagames/cnc3/cnc3tv/Classic/NOD95.iso
