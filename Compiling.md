@@ -2,7 +2,7 @@ If you just want to run a pre-built version of the code, see [[Installation]].
 
 <h3>Setting up a Development Environment </h3>
 
-You will need a system that satisfies the [[MinimumSystemRequirements]] for running OpenRA.
+You will need a system that satisfies the hardware [[requirements]] for running OpenRA.
 
 
 ##  Git Commands
