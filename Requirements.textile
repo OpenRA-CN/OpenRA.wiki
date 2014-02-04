@@ -1,3 +1,5 @@
+Minimum System Requirements
+
 <h2> Running the Game </h2>
 
 <h3>Hardware:</h3>
