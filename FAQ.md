@@ -25,7 +25,7 @@ If you are sure that none of the above issues apply, create a forum thread or se
 This error occurs can occur if you have outdated graphics drivers under Windows. See the point above on updating them.
 
 ## Unable to load DLL - System.DllNotFoundException
-Download the [external dependencies](MinimumSystemRequirements) and extract them into the main OpenRA folder.
+Download the [external dependencies](Requirements) and extract them into the main OpenRA folder.
 
 # Nobody can join my online game!
 For others to join your game, you must forward a port in your router for them to connect to. By default, OpenRA uses TCP port 1234. This can be be configured in the Create Server dialog. If you have a router that supports Universal Plug and Play, tick the allow UPnP checkbox. Please keep in mind that you also need to allow connections in your software firewall.
