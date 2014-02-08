@@ -13,37 +13,12 @@ Mac OSX - _**works**_<br />
 You can run any Mod as dedicated.<br />
 ***
 
-To run:<br />
-* Fetch required version of OpenRA<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _If you compile from sources you will have to edit mods/\<mod name\>/mod.yaml to specify correct version!_ <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a) Compile ( **make all** )<br />
-* It's better if you run OpenRA Dedicated server from bash script with "while loop" because it can crash and you won't even know about it.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;a) Create a file "start.sh" inside of OpenRA root directory<br />
-&nbsp;&nbsp;&nbsp;&nbsp;b) Put next contents into it: <br />
-```
-#!/bin/bash
-Name="My_Dedicated_Server"
-Mod="ra"
-Dedicated="True"
-DedicatedLoop="True"
-ListenPort=1234
-ExternalPort=1234
-AdvertiseOnline="True"
-Map="ba403f6bcb4cae934335b78be42f714992b3a71a"
-
-while true; do
-     mono OpenRA.Game.exe Game.Mod=$Mod Server.Dedicated=$Dedicated Server.DedicatedLoop=$DedicatedLoop \
-     Server.Name=$Name Server.ListenPort=$ListenPort Server.ExternalPort=$ExternalPort \
-     Server.AdvertiseOnline=$AdvertiseOnline Server.Map=$Map
-done
-```
-
-* Change file permissions ( **chmod +x start.sh** ) and run it ( **./start.sh** )<br />
+[Compile](Compiling) or [install](Installation) the game. You will notice that there is a **launch-dedicated.sh** shell script that you can run and use as a template for your own starters.
 
 ***
 Special notes:<br />
 * Using Null Renderer, Null SoundEngine<br />
-* Ignores DEV versions to join<br />
+* Ignores development versions to join<br />
 * A first client is admin; if admin leaves, last connected client becomes a new admin<br />
 * A new instance is spawned once previous game is finished (counting that you are using Server.DedicatedLoop=True). If game is started with 1 client, a new instance is spawned immediately (we can destroy OpenRA process - it will not affect client's game)<br />
 
@@ -64,7 +39,7 @@ Example Scripts:<br />
 
 Here is an example init.d script that uses daemon to run an OpenRA Server (from a shell script within the OpenRA directory) as the user openra.
 
-```
+```sh
 #!/bin/sh
 ### BEGIN INIT INFO
 # Provides:          openra_ded
@@ -164,7 +139,7 @@ esac
 
 Below is an example script for automation of OpenRA updates, it is designed to be run daily and could be much more sophisticated. If your server is not running on a Debian based system it should be modified accordingly.
 
-```
+```bash
 #! /bin/bash
 # Magical OpenRA Server (bleed) update script
 #
@@ -199,7 +174,7 @@ Auto-building the git version:
 cron: *       * * * * chroot /srv/wheezy /usr/src/update-openra.sh
 
 /srv/wheezy/usr/src/update-openra.sh
-```
+```bash
 #!/bin/bash
 cd /usr/src
 
@@ -220,7 +195,7 @@ cd - >/dev/null
 ```
 
 /srv/wheezy/usr/src/update-openra.sh
-```
+```bash
 #!/bin/bash
 cd /usr/src
 
@@ -266,14 +241,14 @@ rm -f "builds/openra-bleed.deb-new"
 Auto-updating the servers:
 
 cron:
-```
+```cron
 * * * * * /usr/local/sbin/openra-bleed-update.sh
 * * * * * /usr/local/sbin/openra-release-update.sh release
 * * * * * /usr/local/sbin/openra-release-update.sh playtest
 ```
 
 /usr/local/sbin/openra-bleed-update.sh
-```
+```bash
 #!/bin/bash
 
 HASHURL='http://openra.ipdx.ru:82/deb/bleed-hash'
@@ -297,7 +272,7 @@ fi
 ```
 
 /usr/local/sbin/openra-release-update.sh
-```
+```bash
 #!/bin/bash
 PATH=/usr/bin:/bin:/sbin:/usr/sbin:/usr/local/sbin:/usr/local/bin
 
@@ -335,7 +310,7 @@ fi
 How are the servers runned:
 
 cat /etc/rc.local 
-```
+```shell
 screen -dm -S openrarel_0 chroot /home/openra/chroot su -l openra -c "/home/openra/bin/start.sh 1230 release"
 screen -dm -S openrarel_1 chroot /home/openra/chroot su -l openra -c "/home/openra/bin/start.sh 1231 release"
 screen -dm -S openrarel_2 chroot /home/openra/chroot su -l openra -c "/home/openra/bin/start.sh 1232 release"
@@ -369,7 +344,7 @@ screen -dm -S openrad2kbleed_1 chroot /home/openra/chroot su -l openra -c "/home
 ```
 
 /home/openra/chroot/home/openra/bin/start.sh 
-```
+```bash
 #!/bin/bash
 Name="xaionaro_hetzner_$2"
 Mod="ra"
