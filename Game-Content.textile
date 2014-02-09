@@ -7,7 +7,7 @@ You will also need the *.MIX files from the original game CD. These should be pl
 where @$MOD@ is the mod ID (ra for Red Alert).
 
 On the first run the game will ask whether you want to download a stripped down version automatically (this is recommended as there currently is few use for the FMV and you play the game without the music soundtrack) or copy them from the original game CD. Red Alert and Tiberian Dawn have been released by EA Games as freeware. You can download the CD-Images:
-* [EA.com: Download Red Alert for free!](http://web.archive.org/web/20080913232303/http://www.ea.com/redalert/news-detail.jsp?id=62)
+* "EA.com: Download Red Alert for free!":http://web.archive.org/web/20080913232303/http://www.ea.com/redalert/news-detail.jsp?id=62
 
 Please keep in mind that the CD extracting algorithm is hard-coded to those CD-Images. Localized installation CDs and expansion packs will not work.
 
