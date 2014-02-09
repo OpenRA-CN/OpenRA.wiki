@@ -1,4 +1,4 @@
-As of release-20110511, this is the official coding standard, which should be used as part of the process for reviewing patches. It is based on the [.NET conventions](http://msdn.microsoft.com/en-us/library/czefa0ke), which should be consulted where guidelines are missing here.
+As of release-20110511, this is the official coding standard, which should be used as part of the process for reviewing patches. It is based on the [.NET conventions](http://msdn.microsoft.com/en-us/library/czefa0ke), which should be consulted where guidelines are missing here. You can use [StyleCop](https://stylecop.codeplex.com/) to check your own code prior to submission.
 
 For your convenience this repository supports [EditorConfig](http://editorconfig.org/) to set up source code editors according to this projects format convention.
 
