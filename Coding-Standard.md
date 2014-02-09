@@ -48,12 +48,12 @@ For your convenience this repository supports [EditorConfig](http://editorconfig
   * Iterator blocks for infinite sequences are *good*. They can be easily composed with a filter such as `.Take(n)`.
   * Iterator blocks which may take an arbitrarily long time to produce an element are *very bad*. For example, this simple iterator for infinitely repeating a sequence is poorly-behaved, since it hangs forever if `ts` is empty:
 
-```
-IEnumerable<T> Cycle<T>( this IEnumerable<T> ts ) 
-{ 
-  for(;;) 
-    foreach( var t in ts ) 
-      yield return t; 
+```csharp
+IEnumerable<T> Cycle<T>(this IEnumerable<T> ts)
+{
+	for(;;)
+		foreach(var t in ts)
+			yield return t;
 }
 ```
 
