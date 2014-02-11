@@ -1,4 +1,4 @@
-```txt
+```
 Chapter II
 
 Editing the .ini file
