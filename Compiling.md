@@ -55,7 +55,7 @@ Now test that it still works, and then publish your changes:
 
 ## Test your changes / Start Debugging
 
-### Visual Studio 2010 (Express) / Windows Vista, Windows 7
+### Visual Studio 2012 (Express) / Windows Vista, Windows 7, Windows 8
 
 Copy all native DLLs from `.\packaging\windows\` and common language interface DLLs from `\.thirdparty` into the root folder.
 
