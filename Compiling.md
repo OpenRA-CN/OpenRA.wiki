@@ -59,7 +59,9 @@ Now test that it still works, and then publish your changes:
 
 Copy all native DLLs from `.\packaging\windows\` and common language interface DLLs from `\.thirdparty` into the root folder.
 
-Open OpenRA.sln with Visual Studio. Then Build → Build Solution. Right click on OpenRA project in Solution Explorer → Properties of Visual Studio. Change Single startup project into "OpenRA.Game". And finally you can Debug → Start Without Debugging /  Start Debugging.
+* Open OpenRA.sln with Visual Studio. Then Build → Build Solution. (F7)
+* Right click on OpenRA project in Solution Explorer → Properties. Change Single startup project into "OpenRA.Game".
+* And finally you can Debug → Start Without Debugging /  Start Debugging. (F5)
 
 ### Monodevelop / Linux / Mac OSX
 
