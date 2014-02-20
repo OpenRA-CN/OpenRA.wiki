@@ -70,11 +70,11 @@ Lets head on to the next step, shall we.
 		RenderUnit:
 ```
 
-* Health / HP = How much health do i have?
-* Armor / Type = What type of armor do i have? (None, Wood, Light, Heavy, Concrete)
-* Mobile / ROT = How fast do i rotate?
-* Mobile / Speed = How fast am i?
-* RevealsShround = How far can i see?
+* Health / HP = How much health do I have?
+* Armor / Type = What type of armor do I have? (None, Wood, Light, Heavy, Concrete)
+* Mobile / ROT = How fast do I rotate?
+* Mobile / Speed = How fast am I?
+* RevealsShroud = How far can I see?
 
 We aren't going to change anything here, but now you got some basic understanding of what every parameter does.
 
@@ -132,7 +132,7 @@ Again, lets not change anything here.
 * InitialStance = What is my standard stance (Hold Fire)
 * AttackMove = Can i attack move
 
-Thats it for our code. The final code should look like this:
+That's it for our code. The final code should look like this:
 
 ```yaml
 	OHIOSUB:
@@ -209,7 +209,7 @@ The unit will be able to detect cloaked/submerge units and you will also see a c
 
 This will add a range circle around your unit so you know exactly how far your unit can fire. A nice little function.
 
-There are alot of code that the Missile Sub is not using, some might work, some might not. But i will post it here anyways.
+There are a lot of code that the Missile Sub is not using, some might work, some might not. But i will post it here anyways.
 
 Turret code example:
 
@@ -236,7 +236,7 @@ You can also replace the original SHP (in this case the MSUB) by adding a SHP to
 
 Either way your done. Save the file and close it down, test your new unit! :)
 
-# Creating a unit new unit
+# Creating a new unit from scratch
 The not so simple way to do it. If you want to do this use the above example code of the Ohio Ballistic Sub. But do not add this code:
 
 ```yaml
@@ -244,11 +244,11 @@ The not so simple way to do it. If you want to do this use the above example cod
 			Image: MSUB
 ```
 
-Remember if you want to creat a unit from scratch you will need a SHP of the unit and a unit ICON. Put these in the bits folder and make sure they have the same name as your unit name code (In this example OHIOSUB.shp and OHIOSUBICON.shp)
+Remember if you want to create a unit from scratch you will need a SHP of the unit and a unit ICON. Put these in the bits folder and make sure they have the same name as your unit name code (In this example OHIOSUB.shp and OHIOSUBICON.shp)
 
 Go into your sequence folder and open the right yaml file (in this case ships.yaml)
 
-Search for the unit you cloned. In this case i searched for msub and found this, copy and paste it at the bottom. (MSUB was at the bottom but we still need a new entry), Make the last code look like this.
+Search for the unit you cloned. In this case I searched for msub and found this, copy and paste it at the bottom. (MSUB was at the bottom but we still need a new entry), Make the last code look like this.
 
 ```yaml
 		msub:
