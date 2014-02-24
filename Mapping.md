@@ -1,6 +1,6 @@
 **Warning:** new versions can remove your maps, make backup somewhere safe.
 
-**Outdated** with the latest bleed many changes (late March) will come for the editor, pictures/text should be updated....
+**Outdated** with the latest bleed many changes (late March) will come for the ingame-editor, pictures/text will be updated....
 
 OpenRA comes with a easy understandable map editor. With this tool you can create or edit maps that already exist. Though there is a limit of what you can do in this program, we'll try to cover the most things in this document. You may want to have a look at [Pixelart](Pixelart) or the [Modding Guide](Modding Guide) to dig deeper as OpenRA allows heavily modified maps with new units or new game modes.
 
