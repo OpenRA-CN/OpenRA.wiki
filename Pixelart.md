@@ -8,20 +8,22 @@ Windows users should run **cmd.exe**. Simply double-clicking OpenRA.Utility.exe 
 Navigate to your OpenRA directory: `cd Program Files` `cd OpenRA`
 Execute OpenRA.Utility.exe to see a help windows with it's syntax: `OpenRA.Utility.exe`
 
-***THIS NEEDS AN UPDATE. MANY COMMANDS HAVE CHANGED SINCE THE 2013 XMAS RELEASE***
-
 ```
-
 Usage: OpenRA.Utility.exe [OPTION] [ARGS]
 
-  --settings-value KEY     Get value of KEY from settings.yaml
-  --shp PNGFILE FRAMEWIDTH     Convert a single PNG with multiple frames appended after another to a SHP
-  --png SHPFILE PALETTE [--noshadow]     Convert a SHP to a PNG containing all of its frames, optionally removing the shadow
-  --extract MOD[,MOD]* FILES     Extract files from mod packages
-  --tmp-png MOD[,MOD]* THEATER FILES      Extract terrain tiles to PNG
-  --remap SRCMOD:PAL DESTMOD:PAL SRCSHP DESTSHP     Remap SHPs to another palette
-  --r8 R8FILE PALETTE START END FILENAME [--noshadow] [--infrantry] [--vehicle] [--projectile] [--building] [--wall] [--tileset]     Convert Dune 2000 DATA.R8 to PNGs choosing start- and endframe as well as type for correct offset to append multiple frames to one PNG named by filename optionally removing the shadow.
-  --transpose SRCSHP DESTSHP START N M [START N M ...]     Transpose the N*M block of frames starting at START.
+  --settings-value KEY    (Get value of KEY from settings.yaml)
+  --shp PNGFILE [PNGFILE ...]    (Combine a list of PNG images into a SHP)
+  --png SPRITEFILE PALETTE [--noshadow] [--nopadding]    (Convert a shp/tmp/R8 to a series of PNGs, optionally removing shadow)
+  --extract MOD FILES    (Extract files from mod packages to the current directory)
+  --remap SRCMOD:PAL DESTMOD:PAL SRCSHP DESTSHP    (Remap SHPs to another palette)
+  --transpose SRCSHP DESTSHP START N M [START N M ...]    (Transpose the N*M block of frames starting at START.)
+  --docs MOD    (Generate trait documentation in MarkDown format.)
+  --map-hash MAPFILE    (Generate hash of specified oramap file.)
+  --map-preview MAPFILE    (Render PNG minimap of specified oramap file.)
+  --map-upgrade-v5 MAPFILE MOD    (Upgrade a version 5 map to version 6.)
+  --upgrade-map MAP CURRENTENGINE    (Upgrade map rules to the latest engine version.)
+  --upgrade-mod MOD CURRENTENGINE    (Upgrade mod rules to the latest engine version.)
+  --map-import MOD FILENAME    (Convert a legacy INI/MPR map to the OpenRA format.)
 ```
 ## How to convert an icon with OpenRA Utility
 The procedure not very complicated, though there are quirks due to the nature of the SHP format.
@@ -30,16 +32,7 @@ The procedure not very complicated, though there are quirks due to the nature of
 1. Extract the SHP file you want to edit or use as a template from the .MIX archives: `OpenRA.Utility --extract ra ttnkicon.shp` with ttnkicon.shp beeing the cameo for the tesla tank. 
 1. Get a PNG file with the right palette settings by extracting it using the right palette setting: `OpenRA.Utility --png ttnkicon.shp temperat.pal`
 1. Use Photoshop, [Paint.NET](http://www.getpaint.net), [GIMP](http://www.gimp.org/) (or any other program that uses the palette formats) to open the newly created ttnkicon.png and save the color table of the picture or edit the PNG file right here. If you want to start from scratch be sure convert your PNG format to 8bit/channel, using the custom palette saved before otherwise the in-game result will be pixel garbage.
-1. `OpenRA.Utility --shp YourPNGfile.png 64` with 64 beeing the width of the cameo file
-
-## How to read Dune 2000 DATA.R8
-This is automated in `OpenRA.Mods.D2k/Widgets/Logic/D2kExtractGameFilesLogic.cs` and there are graphical tools like [Dune2k+ Toolkit](http://code.google.com/p/dune2000plusone/), but I am documenting this anyway. It currently only works with the Dune 2000 1.03 *.R8 files.
-
-1. `OpenRA.Utility.exe --r8 DATA.R8 mods/d2k/bits/d2k.pal 206 457 "rifle" --infantry` will extract the rifleman. The numbers are the frame range to locate the images in the DATA.R8 (you have to adjust the path or copy it into OpenRA's main directory. It will be svfed as rifle.png and the parameter `--infantry` makes sure it calculates the offset values correctly (which is hardcoded into DATA.R8) and reorders the frames so that the units facing rotate counter-clockwise.
-1. `OpenRA.Utility.exe --shp rifle.png 48` to convert this to rifle.shp.
-1. This will still look ugly because Dune 2000 infantry animation still differ in frame order so use `OpenRA.Utility.exe --transpose rifle.shp 8 8 6 56 8 5 112 8 3 136 8 5` to fix this. Only infantry and the ornithopter require this step.
-
-If you want to create a file for use with OpenRA tileset builder use `OpenRA.Utility.exe --r8 BLOXBASE.R8 mods/d2k/bits/d2k.pal 0 799 BASE --tileset` which will append all tiles in a 20x40 (with 32 pixel tile size) PNG.
+1. `OpenRA.Utility --shp YourImage0000.png`
 
 # How to create a new tileset using OpenRA TilesetBuilder
 ![OpenRA.TilesetBuilder slicing a Dune 2000 tileset](http://i.imgur.com/3Cu89.png)
