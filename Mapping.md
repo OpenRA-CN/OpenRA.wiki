@@ -4,7 +4,7 @@
 
 OpenRA comes with a easy understandable map editor. With this tool you can create or edit maps that already exist. Though there is a limit of what you can do in this program, we'll try to cover the most things in this document. You may want to have a look at [Pixelart](Pixelart) or the [Modding Guide](Modding Guide) to dig deeper as OpenRA allows heavily modified maps with new units or new game modes.
 
-Ralint is a way to check the yaml file for errors, find it where you installed the game
+OpenRA.Lint is a way to check the yaml file for errors, find it somewhere.
 
 # Getting started
 You will find the editor inside the OpenRA folder. You can start the editor by launching the link from the start menu. Double clicking the executable named 'OpenRA.Editor.exe' will not work. Note that you will need Microsoft .NET Framework installed (windows) to run the editor or the game. 
