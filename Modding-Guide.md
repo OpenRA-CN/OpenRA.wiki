@@ -44,8 +44,8 @@ The faction will now start out with the MCV only.
 [Click here for in depth guide](Adding-a-new-faction)
 
 ## Adding units
-* [Adding SHP units](Creating-a-new-unit)
-* [Adding Voxel units](https://github.com/OpenRA/OpenRA/wiki/Adding-a-voxel-unit-ingame)
+* [Adding sprite based (SHP) units](Creating-a-new-unit)
+* [Adding 3D voxel (VXL) units](https://github.com/OpenRA/OpenRA/wiki/Adding-a-voxel-unit-ingame)
 
 ## Modify Armor/Weapon Settings:
 * Each warhead block can define multipliers against specific armor types. If not specified, you get 100%. Same applies for armor e.g `Armor:Type:ChickenSuit` in unit definition, and then do `Warhead:Versus:ChickenSuit:50%` in weapons.yaml
