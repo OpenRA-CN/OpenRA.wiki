@@ -24,7 +24,7 @@ Thanks to the community there is now an exhaustive documentation on the game fil
 * [self-made RULES.INI](C&C RULES.INI)
 * [Command & Conquer Maps](http://vladan.bato.net/cnc/cncmap1f.txt)
 * [single-player maps](C&C Singleplayer Maps)
-* [missions](http://nyerguds.arsaneus-design.com/junk/stuff/ccmanual.txt)
+* [missions](http://nyerguds.arsaneus-design.com/cncstuff/cctxt/ccmanual.txt)
 
 ### Dune 2000
 The [D2k+ Wiki](http://d2kplus.com/wiki/) has an extensive and growing list of file format specifications.
