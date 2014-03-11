@@ -32,7 +32,7 @@ For your convenience this repository supports [EditorConfig](http://editorconfig
   * Assign to each local variable exactly once, at its point of definition. Use `var` instead of writing a typename if at all possible (there are a few cases where you can't).
 
 ### Use of types:
-  * Do not declare your own delegate types, unless it is impossible to use `Action<>` or `Func<>`. A rare but valid case where this *is* impossible is if a delegate type must take an `out` or `ref` parameter. To obtain a delegate type which would match `void Foo( ref int x )`, you cannot say `Action<ref int>`, since `ref int` is not a valid type parameter. This occurs in the Blowfish implementation, don't treat it as a good pattern to copy.
+  * Do not declare your own delegate types, unless it is impossible to use `Action<>` or `Func<>`. A rare but valid case where this *is* impossible is if a delegate type must take an `out` or `ref` parameter. To obtain a delegate type which would match `void Foo(ref int x)`, you cannot say `Action<ref int>`, since `ref int` is not a valid type parameter. This occurs in the Blowfish implementation, don't treat it as a good pattern to copy.
 
   * If you need pairs of things, use `Pair<>`. `Pair.New()` enables type inference for this. If at some point you need a third item, don't do `Pair<A,Pair<B,C>>`; that way lies madness. That's a good time to make a real type.
   * If computing some value repeatedly is expensive, don't roll your own caching. Use `Lazy<>`, and use the `Lazy.New()` wrapper to enable type inference.
