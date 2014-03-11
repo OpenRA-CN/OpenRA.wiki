@@ -77,6 +77,6 @@ From a terminal in the OpenRA source directory:
 * Build the source:
 `make all`
 * Run the game with:
-`mono --debug OpenRA.Game.exe`
+`mono --debug OpenRA.Game.exe` Consider adding `Graphics.Renderer=Sdl2` or something else to the end so it starts without using other renderers.
 
 *Tip:* It is suggested to run in windowed mode, because the debugging experience is much nicer.
