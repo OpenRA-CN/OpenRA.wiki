@@ -103,7 +103,7 @@ end
 Victory conditions
 ------------------
 
-The simplest one that is similar to the `ConquestVictoryConditions` in multiplayer is checking if all actors with the `MustBeDestroyed` trait (default is all buildings) have been eliminated. If you want all infantry plus all structures gone to trigger win or loss, add this to you `map.yaml`:
+The simplest one that is similar to the `ConquestVictoryConditions` in multiplayer is checking if all actors with the `MustBeDestroyed` trait (default is all buildings) have been eliminated. If you want all infantry plus all structures gone to trigger a win or loss, add this to your `map.yaml`:
 
 ```
 	^Infantry:
@@ -175,7 +175,7 @@ WorldLoaded = function()
 end
 ```
 
-Grant a super weapon
+Grant a superweapon
 --------------------
 
 Define a standalone support power in `map.yaml`, e.g.:
