@@ -57,7 +57,7 @@ Now test that it still works, and then publish your changes:
 
 ### Visual Studio 2012 (Express) / Windows Vista, Windows 7, Windows 8
 
-Copy all native DLLs from `.\packaging\windows\` and common language interface DLLs from `\.thirdparty` into the root folder.
+Copy all native DLLs from `\packaging\windows\` and common language interface DLLs from `\thirdparty` into the root folder.
 
 * Open **OpenRA.sln** with Visual Studio. Then Build → Build Solution. (F7)
 * Right click on OpenRA project in Solution Explorer → Properties. Change Single startup project into "OpenRA.Game".
@@ -77,6 +77,8 @@ From a terminal in the OpenRA source directory:
 * Build the source:
 `make all`
 * Run the game with:
-`mono --debug OpenRA.Game.exe` Consider adding `Graphics.Renderer=Sdl2` or something else to the end so it starts without using other renderers.
+`mono --debug OpenRA.Game.exe`
+
+*Note:* You can also change [Settings](Settings) via command-line parameters like `Game.Mod=ra`.
 
 *Tip:* It is suggested to run in windowed mode, because the debugging experience is much nicer.
