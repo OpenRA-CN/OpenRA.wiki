@@ -13,9 +13,10 @@ Setting up:
 	git config --global user.email you@example.com
 ```
 
-Fork the repo on Github, and then clone it locally, and set up your pushurl:
+Fork the repo on GitHub, and then clone it locally, and set up your pushurl.
 ```bash
 	git clone git://github.com/$YOU/OpenRA.git
+	cd OpenRA
 	git config remote.origin.pushurl git@github.com:$YOU/OpenRA.git
 ```
 
