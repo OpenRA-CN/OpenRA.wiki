@@ -1,5 +1,5 @@
 ## Documentation
-This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 23/12/2013 7:49:42 AM. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
+This documentation is aimed at modders and contributors of OpenRA. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated on 5/04/2014 8:24:57 p.m.. Type `make docs` to create a new one. A copy of this is uploaded to https://github.com/OpenRA/OpenRA/wiki/Traits as well as compiled to HTML and shipped with every release during the automated packaging process.
 
 ```yaml
 
@@ -41,7 +41,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		AllowUnderActors: False # Type: Boolean
 		PipColor: Yellow # Type: PipType
 	CreatesShroud:
-		Range: 0 # Type: Int32
+		Range: 0 # Type: WRange
 	DebugPauseState:
 	Selectable:
 		Selectable: True # Type: Boolean
@@ -51,14 +51,13 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	BodyOrientation:
 		QuantizedFacings: -1 # Type: Int32. Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence
 		CameraPitch: 113 # Type: WAngle. Camera pitch for rotation calculations
-	Waypoint:
 	ValidateOrder:
 	SelectionDecorations:
 	EditorTilesetFilter:
 		RequireTilesets:  # Type: String[]
 		ExcludeTilesets:  # Type: String[]
 	RevealsShroud:
-		Range: 0 # Type: Int32
+		Range: 0 # Type: WRange
 	Armor:
 		Type:  # Type: String
 	EditorAppearance:
@@ -66,7 +65,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		UseTerrainPalette: False # Type: Boolean
 	Health:
 		HP: 0 # Type: Int32
-		Radius: 10 # Type: Single
+		Radius: 426 # Type: WRange. Physical size of the unit used for damage calculations.  Impacts within this radius apply full damage
 	PlayerHighlightPalette: # Add this to the Player actor definition.
 		BaseName: highlight # Type: String. The prefix for the resulting player palettes
 	FrozenActorLayer:
@@ -78,13 +77,14 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		AllowModifiers: True # Type: Boolean. Allow palette modifiers to change the palette.
 	DeveloperMode:
 		Cash: 20000 # Type: Int32
+		ResourceGrowth: 100 # Type: Int32
 		FastBuild: False # Type: Boolean
 		FastCharge: False # Type: Boolean
 		DisableShroud: False # Type: Boolean
 		PathDebug: False # Type: Boolean
 		UnlimitedPower: False # Type: Boolean
 		BuildAnywhere: False # Type: Boolean
-		ShowMuzzles: False # Type: Boolean
+		ShowCombatGeometry: False # Type: Boolean
 		ShowDebugGeometry: False # Type: Boolean
 	PlayerResources:
 		SelectableCash: 2500,5000,10000,20000 # Type: Int32[]
@@ -105,12 +105,16 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		LocalYaw:  # Type: WAngle[]. Muzzle yaw relative to turret or body.
 		Recoil: 0 # Type: WRange. Move the turret backwards when firing.
 		RecoilRecovery: 9 # Type: WRange. Recoil recovery per-frame
+		MuzzleSequence:  # Type: String. Muzzle flash sequence to render
+		MuzzleSplitFacings: 0 # Type: Int32. Use multiple muzzle images if non-zero
 	RenderRangeCircle:
 		RangeCircleType:  # Type: String
+		FallbackRange: 0 # Type: WRange. Range to draw if no armaments are available
 	WithSmoke:
 	WithVoxelWalkerBody:
 		TickRate: 5 # Type: Int32
 	RenderUnitReload:
+		Armament: primary # Type: String. Armament name
 		Image:  # Type: String. Defaults to the actor name.
 		Palette:  # Type: String. Custom palette name
 		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
@@ -166,8 +170,17 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	WithVoxelTurret:
 		Sequence: turret # Type: String. Voxel sequence name to use
 		Turret: primary # Type: String. Turreted 'Turret' key to display
+	RenderLandingCraft:
+		OpenTerrainTypes: Clear # Type: String[]
+		OpenAnim: open # Type: String
+		UnloadAnim: unload # Type: String
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		Scale: 1 # Type: Single. Change the sprite image size.
 	RenderBuildingCharge:
-		ChargeAudio: tslachg2.aud # Type: String
+		ChargeAudio:  # Type: String. Sound to play when building charges.
+		ChargeSequence: active # Type: String. Sequence to use for building charge animation.
 		HasMakeAnimation: True # Type: Boolean
 		Image:  # Type: String. Defaults to the actor name.
 		Palette:  # Type: String. Custom palette name
@@ -195,19 +208,12 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Palette:  # Type: String. Custom palette name
 		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
 		Scale: 1 # Type: Single. Change the sprite image size.
+	RenderNameTag:
+		MaxLength: 10 # Type: Int32
 	WithVoxelBarrel:
 		Sequence: barrel # Type: String. Voxel sequence name to use
 		Armament: primary # Type: String. Armament to use for recoil
 		LocalOffset: 0,0,0 # Type: WVec. Visual offset
-	RenderSpy:
-		MinIdleWaitTicks: 30 # Type: Int32
-		MaxIdleWaitTicks: 110 # Type: Int32
-		IdleAnimations:  # Type: String[]
-		StandAnimations: stand # Type: String[]
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. Custom palette name
-		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
 	RenderInfantryPanic:
 		MinIdleWaitTicks: 30 # Type: Int32
 		MaxIdleWaitTicks: 110 # Type: Int32
@@ -218,10 +224,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
 		Scale: 1 # Type: Single. Change the sprite image size.
 	WithMuzzleFlash:
-		Sequence: muzzle # Type: String. Sequence name to use
-		Armament: primary # Type: String. Armament name
-		SplitFacings: False # Type: Boolean. Are the muzzle facings split into multiple shps?
-		FacingCount: 8 # Type: Int32. Number of separate facing images that are defined in the sequences.
+		IgnoreOffset: False # Type: Boolean. Ignore the weapon position, and always draw relative to the center of the actor
 	WithShadow:
 	RenderBuildingSilo:
 		HasMakeAnimation: True # Type: Boolean
@@ -241,7 +244,18 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
 		Scale: 1 # Type: Single. Change the sprite image size.
 	RenderBuildingWall:
+		Type: wall # Type: String
+		Sequence: idle # Type: String
 		HasMakeAnimation: True # Type: Boolean
+		Image:  # Type: String. Defaults to the actor name.
+		Palette:  # Type: String. Custom palette name
+		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
+		Scale: 1 # Type: Single. Change the sprite image size.
+	RenderDisguise:
+		MinIdleWaitTicks: 30 # Type: Int32
+		MaxIdleWaitTicks: 110 # Type: Int32
+		IdleAnimations:  # Type: String[]
+		StandAnimations: stand # Type: String[]
 		Image:  # Type: String. Defaults to the actor name.
 		Palette:  # Type: String. Custom palette name
 		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
@@ -289,39 +303,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		TickVelocity: 2 # Type: Int32
 		TickRate: 10 # Type: Int32
 		DockAngle: 64 # Type: Int32
-	Allies02Script:
-	DesertShellmapScript:
-	DesertShellmapAutoUnload:
-	Survival02Script:
-	DefaultShellmapScript:
-	Allies04Script:
-	Allies04Hijackable:
-	Allies04RenderHijacked:
-		Image:  # Type: String. Defaults to the actor name.
-		Palette:  # Type: String. Custom palette name
-		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
-		Scale: 1 # Type: Single. Change the sprite image size.
-	Allies04TrivialBuilding:
-	Allies04MaintainBuilding:
-		Player:  # Type: String
-	Allies04TransformOnLabInfiltrate:
-		ToActor:  # Type: String
-	Allies04HazyPaletteEffect:
-	MonsterTankMadnessScript:
-		FirstStartUnits:  # Type: String[]
-		SecondStartUnits:  # Type: String[]
-		ThirdStartUnits:  # Type: String[]
-		FirstBaseUnits:  # Type: String[]
-		CivilianEvacuees:  # Type: String[]
-	FortLonestarScript:
-	Soviet01ClassicScript:
-	Soviet01ClassicContainsActors:
-		Actors:  # Type: String[]
-	Allies03Script:
-	MissionObjectivesPanel:
-		ObjectivesPanel:  # Type: String
-	Survival01Script:
-	Allies01Script:
 	ScaredyCat:
 		PanicLength: 250 # Type: Int32
 		PanicSpeedModifier: 2 # Type: Decimal
@@ -341,12 +322,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	ActorLostNotification:
 		Notification: UnitLost # Type: String
 		NotifyAll: False # Type: Boolean
-	SpyToolTip:
-		Description:  # Type: String
-		Name:  # Type: String
-		Icon: icon # Type: String. Sequence of the actor that contains the cameo.
-	Spy:
-	IgnoresDisguise:
 	MPStartUnits:
 		Class: none # Type: String
 		Races:  # Type: String[]
@@ -370,6 +345,11 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		ChuteSound: chute1.aud # Type: String
 		EjectInAir: False # Type: Boolean
 		EjectOnGround: False # Type: Boolean
+	PortableChrono:
+		ChargeTime: 20 # Type: Int32. Cooldown in seconds until the unit can teleport.
+		HasDistanceLimit: True # Type: Boolean. Can the unit teleport only a certain distance?
+		MaxDistance: 12 # Type: Int32. The maximum distance in cells this unit can teleport (only used if HasDistanceLimit = true).
+		ChronoshiftSound: chrotnk1.aud # Type: String. Sound to play when teleporting.
 	SelfHealing:
 		Step: 5 # Type: Int32
 		Ticks: 5 # Type: Int32
@@ -393,6 +373,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Interval: 8 # Type: Int32
 	Husk:
 		AllowedTerrain:  # Type: String[]
+	DisabledOverlay: # Use together with CanPowerDown/RequiresPower on buildings or Husk for vehicles.
 	FrozenUnderFog:
 		StartsRevealed: False # Type: Boolean
 	HiddenUnderFog:
@@ -417,6 +398,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		AllowNeutral: True # Type: Boolean
 		AllowEnemies: True # Type: Boolean
 		CaptureThreshold: 0.5 # Type: Single. Health percentage the target must be at (or below) before it can be captured.
+		CancelActivity: False # Type: Boolean
 	Mine:
 		CrushClasses:  # Type: String[]
 		AvoidFriendly: True # Type: Boolean
@@ -424,6 +406,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	MineImmune:
 	TargetableUnit:
 		TargetTypes:  # Type: String[]
+		RequiresForceFire: False # Type: Boolean
 	Valued: # How much the unit is worth.
 		Cost: 0 # Type: Int32. Used in production, but also for bounties so remember to set it > 0 even for NPCs.
 	ProximityCapturable:
@@ -439,21 +422,15 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	RepairableNear:
 		Buildings: spen,syrd # Type: String[]
 		CloseEnough: 4 # Type: Int32
-	CaptureNotification:
-		Notification: BuildingCaptured # Type: String
-		NewOwnerVoice: True # Type: Boolean
 	TargetableBuilding:
 		TargetTypes:  # Type: String[]
+		RequiresForceFire: False # Type: Boolean
 	ExternalCaptures: # This actor can capture other actors which have the ExternalCapturable: trait.
 		CaptureTypes: building # Type: String[]. Types of actors that it can capture, as long as the type also exists in the ExternalCapturable Type: trait.
 		ConsumeActor: False # Type: Boolean. Destroy the unit after capturing.
 	ShroudPalette: # Adds the hard-coded shroud palette to the game
 		Name: shroud # Type: String. Internal palette name
 		Fog: False # Type: Boolean. Palette type
-	ChronoshiftDeploy:
-		ChargeTime: 30 # Type: Int32
-		JumpDistance: 10 # Type: Int32
-		ChronoshiftSound: chrotnk1.aud # Type: String
 	NukePaletteEffect:
 	GpsWatcher:
 	GpsPower:
@@ -467,9 +444,16 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		BeginChargeSound:  # Type: String
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
+		InsufficientPowerSound:  # Type: String
 		LaunchSound:  # Type: String
 		IncomingSound:  # Type: String
 		DisplayTimer: False # Type: Boolean
+		DisplayBeacon: False # Type: Boolean
+		BeaconDuration: 250 # Type: Int32
+		BeaconPalettePrefix: player # Type: String
+		BeaconPoster:  # Type: String
+		BeaconPosterPalette: chrome # Type: String
+		DisplayRadarPing: False # Type: Boolean
 		OrderName: GpsPowerInfoOrder # Type: String
 	ChronoshiftPower:
 		Range: 1 # Type: Int32
@@ -484,9 +468,16 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		BeginChargeSound:  # Type: String
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
+		InsufficientPowerSound:  # Type: String
 		LaunchSound:  # Type: String
 		IncomingSound:  # Type: String
 		DisplayTimer: False # Type: Boolean
+		DisplayBeacon: False # Type: Boolean
+		BeaconDuration: 250 # Type: Int32
+		BeaconPalettePrefix: player # Type: String
+		BeaconPoster:  # Type: String
+		BeaconPosterPalette: chrome # Type: String
+		DisplayRadarPing: False # Type: Boolean
 		OrderName: ChronoshiftPowerInfoOrder # Type: String
 	NukePower:
 		MissileWeapon:  # Type: String
@@ -500,9 +491,16 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		BeginChargeSound:  # Type: String
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
+		InsufficientPowerSound:  # Type: String
 		LaunchSound:  # Type: String
 		IncomingSound:  # Type: String
 		DisplayTimer: False # Type: Boolean
+		DisplayBeacon: False # Type: Boolean
+		BeaconDuration: 250 # Type: Int32
+		BeaconPalettePrefix: player # Type: String
+		BeaconPoster:  # Type: String
+		BeaconPosterPalette: chrome # Type: String
+		DisplayRadarPing: False # Type: Boolean
 		OrderName: NukePowerInfoOrder # Type: String
 	SupportPowerManager:
 	SpyPlanePower:
@@ -516,9 +514,16 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		BeginChargeSound:  # Type: String
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
+		InsufficientPowerSound:  # Type: String
 		LaunchSound:  # Type: String
 		IncomingSound:  # Type: String
 		DisplayTimer: False # Type: Boolean
+		DisplayBeacon: False # Type: Boolean
+		BeaconDuration: 250 # Type: Int32
+		BeaconPalettePrefix: player # Type: String
+		BeaconPoster:  # Type: String
+		BeaconPosterPalette: chrome # Type: String
+		DisplayRadarPing: False # Type: Boolean
 		OrderName: SpyPlanePowerInfoOrder # Type: String
 	ParatroopersPower:
 		DropItems:  # Type: String[]
@@ -534,9 +539,16 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		BeginChargeSound:  # Type: String
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
+		InsufficientPowerSound:  # Type: String
 		LaunchSound:  # Type: String
 		IncomingSound:  # Type: String
 		DisplayTimer: False # Type: Boolean
+		DisplayBeacon: False # Type: Boolean
+		BeaconDuration: 250 # Type: Int32
+		BeaconPalettePrefix: player # Type: String
+		BeaconPoster:  # Type: String
+		BeaconPosterPalette: chrome # Type: String
+		DisplayRadarPing: False # Type: Boolean
 		OrderName: ParatroopersPowerInfoOrder # Type: String
 	AirstrikePower:
 		UnitType: badr.bomber # Type: String
@@ -544,8 +556,10 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		SquadOffset: -1536,1536,0 # Type: WVec
 		QuantizedFacings: 32 # Type: Int32
 		Cordon: 5120 # Type: WRange
-		FlareType:  # Type: String
-		FlareTime: 3000 # Type: Int32
+		FlareActor:  # Type: String. Actor to spawn when the aircraft first enter the map
+		FlareRemoveDelay: 25 # Type: Int32. Amount of time to keep the flare alive after the aircraft have finished attacking
+		CameraActor:  # Type: String. Actor to spawn when the aircraft start attacking
+		CameraRemoveDelay: 25 # Type: Int32. Amount of time to keep the camera alive after the aircraft have finished attacking
 		ChargeTime: 0 # Type: Int32
 		Icon:  # Type: String
 		Description:  # Type: String
@@ -555,9 +569,16 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		BeginChargeSound:  # Type: String
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
+		InsufficientPowerSound:  # Type: String
 		LaunchSound:  # Type: String
 		IncomingSound:  # Type: String
 		DisplayTimer: False # Type: Boolean
+		DisplayBeacon: False # Type: Boolean
+		BeaconDuration: 250 # Type: Int32
+		BeaconPalettePrefix: player # Type: String
+		BeaconPoster:  # Type: String
+		BeaconPosterPalette: chrome # Type: String
+		DisplayRadarPing: False # Type: Boolean
 		OrderName: AirstrikePowerInfoOrder # Type: String
 	IronCurtainPower:
 		Duration: 10 # Type: Int32
@@ -571,9 +592,16 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		BeginChargeSound:  # Type: String
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
+		InsufficientPowerSound:  # Type: String
 		LaunchSound:  # Type: String
 		IncomingSound:  # Type: String
 		DisplayTimer: False # Type: Boolean
+		DisplayBeacon: False # Type: Boolean
+		BeaconDuration: 250 # Type: Int32
+		BeaconPalettePrefix: player # Type: String
+		BeaconPoster:  # Type: String
+		BeaconPosterPalette: chrome # Type: String
+		DisplayRadarPing: False # Type: Boolean
 		OrderName: IronCurtainPowerInfoOrder # Type: String
 	SupportPowerChargeBar:
 	SonarPulsePower:
@@ -586,19 +614,29 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		BeginChargeSound:  # Type: String
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
+		InsufficientPowerSound:  # Type: String
 		LaunchSound:  # Type: String
 		IncomingSound:  # Type: String
 		DisplayTimer: False # Type: Boolean
+		DisplayBeacon: False # Type: Boolean
+		BeaconDuration: 250 # Type: Int32
+		BeaconPalettePrefix: player # Type: String
+		BeaconPoster:  # Type: String
+		BeaconPosterPalette: chrome # Type: String
+		DisplayRadarPing: False # Type: Boolean
 		OrderName: SonarPulsePowerInfoOrder # Type: String
 	GivesExperience:
 		Experience: -1 # Type: Int32. If -1, use the value of the unit cost.
 	CrateSpawner:
 		Minimum: 1 # Type: Int32. Minimum number of crates
 		Maximum: 255 # Type: Int32. Maximum number of crates
+		SpawnInterval: 180 # Type: Int32. Average time (seconds) between crate spawn
 		ValidGround: Clear,Rough,Road,Ore,Beach # Type: String[]. Which terrain types can we drop on?
 		ValidWater: Water # Type: String[]. Which terrain types count as water?
-		SpawnInterval: 180 # Type: Int32. Average time (seconds) between crate spawn
 		WaterChance: 0.2 # Type: Single. Chance of generating a water crate instead of a land crate
+		DeliveryAircraft:  # Type: String. If a DeliveryAircraft: is specified, then this actor will deliver crates
+		CrateActors: crate # Type: String[]. Crate actors to drop
+		CrateActorShares: 10 # Type: Int32[]. Chance of each crate actor spawning
 	HarvesterHuskModifier:
 		FullHuskActor:  # Type: String
 		FullnessThreshold: 50 # Type: Int32
@@ -606,9 +644,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		MaxWeight: 0 # Type: Int32
 		PipCount: 0 # Type: Int32
 		Types:  # Type: String[]
-		UnloadFacing: 0 # Type: Int32
 		InitialUnits:  # Type: String[]
-		MaximumUnloadAltitude: 0 # Type: WRange
 	AppearsOnRadar:
 		UseLocation: False # Type: Boolean
 	Explodes:
@@ -634,7 +670,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		ArmorModifier: 1.1,1.2,1.3,1.5 # Type: Single[]
 		SpeedModifier: 1.1,1.15,1.2,1.5 # Type: Decimal[]
 	MPStartLocations:
-		InitialExploreRange: 5 # Type: Int32
+		InitialExploreRange: 5120 # Type: WRange
 	SmudgeLayer:
 		Type: Scorch # Type: String
 		Sequence: scorch # Type: String
@@ -642,11 +678,17 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		SmokeType: smoke_m # Type: String
 	PathfinderDebugOverlay:
 	DomainIndex:
+	BuildableTerrainLayer:
 	ChooseBuildTabOnSelect:
 	PlayMusicOnMapLoad:
 		Music:  # Type: String
 		Loop: False # Type: Boolean
 	ResourceClaimLayer:
+	RadarPings:
+		FromRadius: 200 # Type: Int32
+		ToRadius: 15 # Type: Int32
+		ShrinkSpeed: 4 # Type: Int32
+		RotationSpeed: 0.12 # Type: Single
 	RadarColorFromTerrain:
 		Terrain:  # Type: String
 	EngineerRepair:
@@ -661,6 +703,9 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		InitialStance: AttackAnything # Type: UnitStance
 		MinimumScanTimeInterval: 3 # Type: Int32. Ticks to wait until next AutoTarget: attempt.
 		MaximumScanTimeInterval: 8 # Type: Int32. Ticks to wait until next AutoTarget: attempt.
+		TargetWhenIdle: True # Type: Boolean
+		TargetWhenDamaged: True # Type: Boolean
+		EnableStances: True # Type: Boolean
 	AutoTargetIgnore: # Will not get automatically targeted by enemy (like walls)
 	Buildable:
 		Prerequisites:  # Type: String[]
@@ -676,6 +721,12 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		AssignRolesInterval: 20 # Type: Int32
 		RushInterval: 600 # Type: Int32
 		AttackForceInterval: 30 # Type: Int32
+		ExcessPowerFactor: 1.2 # Type: Single. By what factor should power output exceed power consumption.
+		MinimumExcessPower: 50 # Type: Int32. By what minimum amount should power output exceed power consumption.
+		IdleBaseUnitsMaximum: 12 # Type: Int32. Only produce units as long as there are less than this amount of units idling inside the base.
+		RushAttackScanRadius: 15 # Type: Int32. Radius in cells around enemy BaseBuilder (Construction Yard) where AI scans for targets to rush.
+		ProtectUnitScanRadius: 15 # Type: Int32. Radius in cells around the base that should be scanned for units to be protected.
+		RallyPointScanRadius: 8 # Type: Int32. Radius in cells around a factory scanned for rally points by the AI.
 		RallypointTestBuilding: fact # Type: String
 		UnitQueues: Vehicle,Infantry,Plane,Ship,Aircraft # Type: String[]
 		ShouldRepairBuildings: True # Type: Boolean
@@ -707,6 +758,10 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Range: 2 # Type: Int32
 	InfiltrateForExploration:
 	RenderDetectionCircle:
+	MenuPaletteEffect:
+		FadeLength: 10 # Type: Int32
+	Immobile:
+		OccupiesSpace: True # Type: Boolean
 	InfiltrateForCash:
 		Percentage: 50 # Type: Int32
 		Minimum: 500 # Type: Int32
@@ -720,7 +775,20 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		ValuePercent: 40 # Type: Single
 		MinHpPercent: 30 # Type: Single
 		ActorTypes: e1 # Type: String[]
+	GainsUnitUpgrades:
+		FirepowerMaxLevel: 15 # Type: Int32
+		FirepowerModifier: 0.2 # Type: Single
+		ArmorMaxLevel: 15 # Type: Int32
+		ArmorModifier: 0.2 # Type: Single
+		SpeedMaxLevel: 15 # Type: Int32
+		SpeedModifier: 0.2 # Type: Decimal
 	Fake:
+	DisguiseToolTip:
+		Description:  # Type: String
+		Name:  # Type: String
+		Icon: icon # Type: String. Sequence of the actor that contains the cameo.
+	Disguise:
+	IgnoresDisguise:
 	ChronoshiftPaletteEffect:
 	TeslaInstantKills:
 	C4Demolition:
@@ -740,7 +808,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	FlyAwayOnIdle:
 	Plane:
 		MaximumPitch: 28 # Type: WAngle
-		CruiseAltitude: 30 # Type: Int32
+		CruiseAltitude: 1280 # Type: WRange
 		RepairBuildings: fix # Type: String[]
 		RearmBuildings: hpad,afld # Type: String[]
 		InitialFacing: 128 # Type: Int32
@@ -750,8 +818,9 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	TargetableAircraft:
 		GroundedTargetTypes:  # Type: String[]
 		TargetTypes:  # Type: String[]
+		RequiresForceFire: False # Type: Boolean
 	Aircraft:
-		CruiseAltitude: 30 # Type: Int32
+		CruiseAltitude: 1280 # Type: WRange
 		RepairBuildings: fix # Type: String[]
 		RearmBuildings: hpad,afld # Type: String[]
 		InitialFacing: 128 # Type: Int32
@@ -760,16 +829,20 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		LandableTerrainTypes:  # Type: String[]
 	AttackHeli:
 		FacingTolerance: 1 # Type: Int32
+		Armaments: primary,secondary # Type: String[]. Armament names
 		Cursor: attack # Type: String
+		OutsideRangeCursor: attackoutsiderange # Type: String
 	AttackPlane:
 		FacingTolerance: 1 # Type: Int32
+		Armaments: primary,secondary # Type: String[]. Armament names
 		Cursor: attack # Type: String
+		OutsideRangeCursor: attackoutsiderange # Type: String
 	Helicopter:
 		IdealSeparation: 1706 # Type: WRange
 		LandWhenIdle: True # Type: Boolean
 		LandAltitude: 0 # Type: WRange
 		AltitudeVelocity: 43 # Type: WRange
-		CruiseAltitude: 30 # Type: Int32
+		CruiseAltitude: 1280 # Type: WRange
 		RepairBuildings: fix # Type: String[]
 		RearmBuildings: hpad,afld # Type: String[]
 		InitialFacing: 128 # Type: Int32
@@ -803,9 +876,10 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	Production: # This unit has access to build queues.
 		Produces:  # Type: String[]. e.g. Infantry, Vehicles, Aircraft, Buildings
 	Exit: # Where the unit should leave the building. Multiples are allowed if IDs are added: Exit@2, ...
-		SpawnOffset: 0,0 # Type: int2
-		ExitCell: 0,0 # Type: int2
+		SpawnOffset: 0,0,0 # Type: WVec. Offset at which that the exiting actor is spawned
+		ExitCell: 0,0 # Type: CVec. Cell offset where the exiting actor enters the ActorMap
 		Facing: -1 # Type: Int32
+		MoveIntoWorld: True # Type: Boolean
 	ExternalCapturableBar: # Visualize the remaining CaptureCompleteTime from ExternalCapturable: trait.
 	SpawnMapActors:
 	StoresOre:
@@ -822,15 +896,22 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		SpawnOffset: 0,0 # Type: int2. Offset relative to structure-center in 2D (e.g. 1, 2)
 		Facing: 0 # Type: Int32. Which direction the unit should face.
 	CanPowerDown:
+	LaysTerrain:
+		Template: 0 # Type: UInt16. The terrain template to place. If the template is PickAny, thenthe actor footprint will be filled with this tile.
+		TerrainTypes:  # Type: String[]. The terrain types that this template will be placed on
+		Offset: 0,0 # Type: CVec. Offset relative to the actor TopLeft. Not used if the template is PickAny
 	Bib:
 		Sequence: bib # Type: String
 		Palette: terrain # Type: String
+		HasMinibib: False # Type: Boolean
 	DeadBuildingState:
 		LingerTime: 20 # Type: Int32
 	PowerManager:
 		AdviceInterval: 250 # Type: Int32
 	ShakeOnDeath:
 		Intensity: 10 # Type: Int32
+	LineBuildNode: # LineBuild actors attach to LineBuildNodes.
+		Types: wall # Type: String[]. This actor is of LineBuild 'NodeType'...
 	CustomBuildTimeValue: # Overrides the build time calculated by actor value.
 		Value: 0 # Type: Int32
 	SoundOnDamageTransition:
@@ -838,6 +919,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		DestroyedSound:  # Type: String
 	LineBuild: # Place the second actor in line to build more of the same at once (used for walls).
 		Range: 5 # Type: Int32. The maximum allowed length of the line.
+		NodeTypes: wall # Type: String[]. LineBuildNode 'Types' to attach to.
 	GivesBuildableArea: # Remove this trait to limit base-walking by cheap or defensive buildings.
 	Building:
 		Power: 0 # Type: Int32. If negative, it will drain power, if positive, it will provide power.
@@ -846,6 +928,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Footprint: x # Type: String. x means space it blocks, _ is a part that is passable by actors.
 		Dimensions: 1,1 # Type: int2
 		RequiresBaseProvider: False # Type: Boolean
+		AllowInvalidPlacement: False # Type: Boolean
 		BuildSounds: placbldg.aud,build5.aud # Type: String[]
 		SellSounds: cashturn.aud # Type: String[]
 	RepairableBuilding: # Building can be repaired by the repair button.
@@ -862,6 +945,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	Wall:
 		CrushClasses:  # Type: String[]
 		CrushSound:  # Type: String
+	Demolishable: # Handle demolitions from C4 explosives.
 	BuildingInfluence:
 	RequiresPower:
 	TransformOnCapture:
@@ -894,6 +978,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		PlayerPalette: player # Type: String. Custom PlayerColorPalette: BaseName
 		Scale: 1 # Type: Single. Change the sprite image size.
 	DetectCloaked:
+		CloakTypes: Cloak # Type: String[]
 		Range: 5 # Type: Int32
 	SupplyTruck: # Donate money to building if it has the AcceptSupplies: trait.
 		Payload: 500 # Type: Int32. The amount of cash the owner of the building recieves.
@@ -904,6 +989,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Amount: 15 # Type: Int32. Amount of money to give each time.
 		ShowTicks: True # Type: Boolean. Whether to show the cash tick indicators (+$15 rising from actor).
 		CaptureAmount: 0 # Type: Int32. Amount of money awarded for capturing the actor.
+	RemoveImmediately:
 	PaletteFromCurrentTileset: # Loads the palette specified in the tileset definition
 		Name:  # Type: String. internal palette name
 		ShadowIndex:  # Type: Int32[]. Map listed indices to shadow. Ignores previous color.
@@ -941,6 +1027,7 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	TargetableSubmarine:
 		CloakedTargetTypes:  # Type: String[]
 		TargetTypes:  # Type: String[]
+		RequiresForceFire: False # Type: Boolean
 	InfiltrateForSupportPower:
 		Proxy:  # Type: String
 	Turreted:
@@ -953,10 +1040,12 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		InitialDelay: 10 # Type: Int32
 		CloakDelay: 30 # Type: Int32
 		UncloakOnMove: False # Type: Boolean
+		UncloakOnUnload: False # Type: Boolean
 		RequiresCrate: False # Type: Boolean
 		CloakSound:  # Type: String
 		UncloakSound:  # Type: String
 		Palette: cloak # Type: String
+		CloakTypes: Cloak # Type: String[]
 	BaseBuilding: # Tag trait for construction yard and MCVs. Used by the cycle bases hotkey to identify actors.
 	GiveMcvCrateAction:
 		NoBaseSelectionShares: 1000 # Type: Int32
@@ -979,6 +1068,13 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Notification:  # Type: String. Audio clip to play when the crate is collected.
 		ExcludedActorTypes:  # Type: String[]
 	CloakCrateAction:
+		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
+		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
+		Notification:  # Type: String. Audio clip to play when the crate is collected.
+		ExcludedActorTypes:  # Type: String[]
+	UnitUpgradeCrateAction:
+		Upgrade:  # Type: Nullable`1
+		Levels: 1 # Type: Int32
 		SelectionShares: 10 # Type: Int32. Chance of getting this crate, assuming the collector is compatible.
 		Effect:  # Type: String. An animation defined in sequence yaml(s) to draw.
 		Notification:  # Type: String. Audio clip to play when the crate is collected.
@@ -1024,15 +1120,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		CaptureTypes: building # Type: String[]. Types of actors that it can capture, as long as the type also exists in the Capturable Type: trait.
 		Sabotage: True # Type: Boolean. Unit will do damage to the actor instead of capturing it. Unit is destroyed when sabotaging.
 		SabotageHPRemoval: 0.5 # Type: Single. Only used if Sabotage=true. Sabotage damage expressed as a percentage of enemy health removed.
-	CrateDrop:
-		Minimum: 1 # Type: Int32. Minimum number of crates
-		Maximum: 255 # Type: Int32. Maximum number of crates
-		ValidGround: Clear,Rough,Road,Ore,Beach # Type: String[]. Which terrain types can we drop on?
-		ValidWater: Water # Type: String[]. Which terrain types count as water?
-		SpawnInterval: 180 # Type: Int32. Average time (seconds) between crate spawn
-		WaterChance: 0.2 # Type: Single. Chance of generating a water crate instead of a land crate
-		CrateActor: crate # Type: String
-		DeliveryAircraft: badr # Type: String
 	ThrowsParticle:
 		Anim:  # Type: String
 		Offset: 0,0,0 # Type: WVec. Initial position relative to body
@@ -1042,13 +1129,23 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		MaxThrowAngle: 170 # Type: WAngle. Maximum angle to throw the particle
 		Velocity: 75 # Type: Int32. Speed to throw the particle (horizontal WPos/tick)
 		ROT: 15 # Type: Single. Maximum rotation rate
+	CaptureNotification:
+		Notification: BuildingCaptured # Type: String
+		NewOwnerVoice: True # Type: Boolean
 	CombatDebugOverlay:
 	AcceptsSupplies: # Tag trait for SupplyTruck: actors.
 	BaseAttackNotifier:
 		NotifyInterval: 30 # Type: Int32
+		RadarPingColor: 255,255,0,0 # Type: Color
+		RadarPingDuration: 250 # Type: Int32
 	TechTree:
 	ProvidesCustomPrerequisite:
 		Prerequisite:  # Type: String
+	PlaceBeacon:
+		Duration: 750 # Type: Int32
+		NotificationType: Sounds # Type: String
+		Notification: Beacon # Type: String
+		PalettePrefix: player # Type: String
 	PlayerStatistics:
 	UpdatesPlayerStatistics:
 	ProductionQueue:
@@ -1077,6 +1174,8 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		# The filename of the audio is defined per faction in notifications.yaml.
 	HarvesterAttackNotifier:
 		NotifyInterval: 30 # Type: Int32
+		RadarPingColor: 255,255,0,0 # Type: Color
+		RadarPingDuration: 250 # Type: Int32
 	PlaceBuilding:
 	ClassicProductionQueue:
 		# Attach this to the world actor (not a building!) to define a new shared build queue.
@@ -1112,7 +1211,6 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	AllyRepair:
 	ActorGroupProxy:
 	AttackMove:
-		JustMove: False # Type: Boolean
 	SpawnMPUnits:
 	AttackWander:
 		MoveRadius: 4 # Type: Int32
@@ -1121,31 +1219,60 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		# It conflicts with any other weapon or Attack*: trait because it will hurt friendlies during the
 		# heal process then. It also won't work with buildings (use RepairsUnits: for them)
 		FacingTolerance: 1 # Type: Int32
+		Armaments: primary,secondary # Type: String[]. Armament names
 		Cursor: attack # Type: String
+		OutsideRangeCursor: attackoutsiderange # Type: String
 	AttackOmni:
+		Armaments: primary,secondary # Type: String[]. Armament names
 		Cursor: attack # Type: String
+		OutsideRangeCursor: attackoutsiderange # Type: String
 	AttackPopupTurreted:
 		CloseDelay: 125 # Type: Int32
 		DefaultFacing: 0 # Type: Int32
 		ClosedDamageMultiplier: 0.5 # Type: Single
+		Armaments: primary,secondary # Type: String[]. Armament names
 		Cursor: attack # Type: String
+		OutsideRangeCursor: attackoutsiderange # Type: String
 	AttackLeap:
 		Speed: 426 # Type: WRange. Leap speed (in units/tick).
 		Angle: 56 # Type: WAngle
 		FacingTolerance: 1 # Type: Int32
+		Armaments: primary,secondary # Type: String[]. Armament names
 		Cursor: attack # Type: String
-	AttackTesla:
-		MaxCharges: 3 # Type: Int32
-		ReloadTime: 120 # Type: Int32
+		OutsideRangeCursor: attackoutsiderange # Type: String
+	AttackGarrisoned:
+		PortOffsets:  # Type: WRange[]. Fire port offsets in local coordinates
+		PortYaws:  # Type: WAngle[]. Fire port yaw angles
+		PortCones:  # Type: WAngle[]. Fire port yaw cone angle
+		Armaments: primary,secondary # Type: String[]. Armament names
 		Cursor: attack # Type: String
+		OutsideRangeCursor: attackoutsiderange # Type: String
 	AttackLoyalty:
 		FacingTolerance: 1 # Type: Int32
+		Armaments: primary,secondary # Type: String[]. Armament names
 		Cursor: attack # Type: String
+		OutsideRangeCursor: attackoutsiderange # Type: String
 	AttackTurreted:
+		Armaments: primary,secondary # Type: String[]. Armament names
 		Cursor: attack # Type: String
+		OutsideRangeCursor: attackoutsiderange # Type: String
+	AttackCharge:
+		MaxCharges: 1 # Type: Int32
+		ReloadTime: 120 # Type: Int32. Reload time (for all charges).
+		InitialChargeDelay: 22 # Type: Int32. Delay for first charge. Needs to match FireDelay for Obelisk.
+		ChargeDelay: 3 # Type: Int32. Delay for additional charges if MaxCharge is larger than 1.
+		Armaments: primary,secondary # Type: String[]. Armament names
+		Cursor: attack # Type: String
+		OutsideRangeCursor: attackoutsiderange # Type: String
 	AttackFrontal: # Unit got to face the target
 		FacingTolerance: 1 # Type: Int32
+		Armaments: primary,secondary # Type: String[]. Armament names
 		Cursor: attack # Type: String
+		OutsideRangeCursor: attackoutsiderange # Type: String
+	AttackFollow:
+		Armaments: primary,secondary # Type: String[]. Armament names
+		Cursor: attack # Type: String
+		OutsideRangeCursor: attackoutsiderange # Type: String
 	IronCurtainable:
 	RallyPoint: # Used to waypoint units after production or repair is finished.
 		RallyPoint: 1,3 # Type: Int32[]
@@ -1172,7 +1299,9 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		Bombs: primary # Type: String. Armament name
 		Guns: secondary # Type: String. Armament name
 		FacingTolerance: 2 # Type: Int32
+		Armaments: primary,secondary # Type: String[]. Armament names
 		Cursor: attack # Type: String
+		OutsideRangeCursor: attackoutsiderange # Type: String
 	ExternalCapturable: # This actor can be captured by a unit with ExternalCaptures: trait.
 		Type: building # Type: String. Type of actor (the ExternalCaptures: trait defines what Types it can capture).
 		AllowAllies: False # Type: Boolean
@@ -1192,12 +1321,17 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 		BeginChargeSound:  # Type: String
 		EndChargeSound:  # Type: String
 		SelectTargetSound:  # Type: String
+		InsufficientPowerSound:  # Type: String
 		LaunchSound:  # Type: String
 		IncomingSound:  # Type: String
 		DisplayTimer: False # Type: Boolean
+		DisplayBeacon: False # Type: Boolean
+		BeaconDuration: 250 # Type: Int32
+		BeaconPalettePrefix: player # Type: String
+		BeaconPoster:  # Type: String
+		BeaconPosterPalette: chrome # Type: String
+		DisplayRadarPing: False # Type: Boolean
 		OrderName: IonCannonPowerInfoOrder # Type: String
-	Nod01Script:
-	Gdi01Script:
 	WithRoof:
 	ProductionQueueFromSelection:
 		ProductionTabsWidget:  # Type: String
@@ -1229,11 +1363,13 @@ This documentation is aimed at modders and contributors of OpenRA. It displays a
 	PoisonedByTiberium:
 		Weapon: Tiberium # Type: String
 		Resources: Tiberium,BlueTiberium # Type: String[]
-	CncMenuPaletteEffect:
-		FadeLength: 10 # Type: Int32
 	WithCrumbleOverlay:
 		Sequence: crumble-overlay # Type: String. Sequence name to use
 	D2kResourceLayer:
+	DamagedWithoutFoundation:
+		Weapon: weathering # Type: String
+		SafeTerrain: Concrete # Type: String[]
+		DamageThreshold: 50 # Type: Int32
 	FogPaletteFromR8:
 		Name:  # Type: String. Internal palette name
 		Filename:  # Type: String. Filename to load
