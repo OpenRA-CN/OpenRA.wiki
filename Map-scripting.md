@@ -2,6 +2,17 @@ The map scripting feature of OpenRA allows you to create custom shellmaps, minig
 
 The [Lua scripting language](http://lua.org/) is used in OpenRA for scripting maps. There is no need to download Lua from the website; a custom build of Lua is included with recent versions of the game.
 
+IDE support
+-----------
+
+You can use any programmers text editor or [Lua supporting IDE](http://lua-users.org/wiki/LuaIntegratedDevelopmentEnvironments) (integrated development environment). A convenient way is to also use [MonoDevelop](http://monodevelop.com/) for both the C# editing and Lua scripting. Go to _Tools_ - _Add-In-Manager_ and install the [MonoDevelop Lua bindings](https://github.com/KateAdams/LuaBinding).
+
+![MonoDevelop Lua bindings](http://i.imgur.com/TnF5Ra4.png)
+
+You will then get syntax high-lighting and basic code completion for the .lua files referenced in the OpenRA.sln main project file.
+
+![MonoDevelop OpenRA Lua](http://i.imgur.com/S6hN2uU.png)
+
 Setting up Lua for your map
 ---------------------------
 
