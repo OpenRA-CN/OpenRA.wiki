@@ -3,9 +3,12 @@ This page is intended to be a proposal. It describes the technical details of im
 
 Chromium Embedded Framework, hereby abbreviated as CEF, is a library licensed under the New BSD License. CEF provides a full web browser implementation that is customizable, and can be embedded into any application.
 
-OpenRA can benefit from using CEF because? (TODO: Finish this paragraph)
+OpenRA can benefit from using CEF, because it renders onto a framebuffer as if it was the window in your browser, which means that OpenRA can use all the technologies and tricks that have been used to make all websites, and use it for its own UI. This means resources from over a decade of people trying to set up UIs. Along with that, the run-time scripts (Currently Lua) could potentially be powered by the V8 Javascript engine.
+
+CEF does insist on running in multiple threads, which is where the problems come.
 
 Chromium Embedded Framework Google Code website: http://code.google.com/p/chromiumembedded/
+
 New BSD License: http://opensource.org/licenses/BSD-3-Clause
 
 # Implementation
