@@ -10,14 +10,15 @@ New BSD License: http://opensource.org/licenses/BSD-3-Clause
 
 # Implementation
 ## What would OpenRA require CEF to be able to do?
-* Render the GUI
-* Render unit and building icons
-* Get information like the players money, game time and power shortage
-* (TODO: Write all of the stuff)
+* Render the GUI (DONE)
+* Render unit and building icons (DONE)
+* Get information like the player's money, game time and power usage
+* Tell the game to start production, when the player clicks on an icon
+* Tell the game to pause, resume and quit
 
 ## Issues
 CEF is multi threaded. (TODO: Expand on this)
 
 ## Progress
-CEF has been implemented and does render itself and building icons.
+CEF has been implemented and does render itself and Building Icons.
 Current work can be found here - https://github.com/Smilex/OpenRA/tree/CEF
