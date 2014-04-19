@@ -105,6 +105,35 @@
 * Fixed incorrect Red Alert dialog corners.
 * Added a singleplayer mission menu.
 ## Tiberian Dawn:
+* Nuke fixed (was broken and weak). Now it can destroy a Construction yard again, and possibly surrounding smaller buildings.
+* Obelisk of Light now fires continuously every 3.6 seconds instead of its unintentionally much longer delay. First shot only requires 2 second charge-up.
+* Tiberium now hurts veteran units
+* Guard tower nerfed vs. infantry and light vehicles. Does lower damage with higher spread.
+* All advanced towers have had their range reduced to 7.
+* SAM site range reduced to 8.
+* Cloak detection range of guard towers/turret reduced to 3. Cloak detection range of Advanced Guard Tower, Obelisk and Comm. Centers reduced to 5.
+* Mammoth Tank HP reduced 900 -> 800
+* Nod Artillery significantly buffed, especially vs. heavy armor and buildings.
+* Orca reload time reduced from 24 seconds to 12 sec. ROF slightly increased.
+* Orca buffed vs. Heavy armor
+* Flame Tank gets heavy armor, HP adjusted to 300. Buffed vs. light vehicles, cost reduced from $800 to 600. 
+* Humvee/buggy buffed a bit vs. infantry.
+* Flamethrower infantry slowed to same speed as rifleman (making grenadier the only fast basic infantry unit)
+* APC nerfed a bit vs. light vehicles.
+* Sniper can now only fire at infantry
+* Tank HP buffs: Light tank raised from 300 HP -> 360. Medium tank raised from 400 HP -> 450.
+* All tank guns' damage vs. buildings increased from 75% -> 100%
+* Stealth tank damage vs. buildings increased from 50% -> 75%.
+* Guard tower cost increased from $500 -> $600
+* Grenadier range reduced from 5 to 4. Grenade speed lowered. Spread on explosion increased. 
+* Air Strikes can destroy guard towers and turrets again but little else.  
+* Probability of infantry avoiding being crushed raised from 50% to 67%
+* Tiberium damage reduced by a factor of 2 (not enough to kill usually)
+* Infantry more likely to walk through tiberium now, since its damage is lower
+* Refineries can now support 3 harvesters operating nearby instead of only 2. (unloading time was reduced, and in exchange, harvesters spend more time collecting tiberium.)
+* Refinery power consumption increased from 30 -> 50
+* Harvester cost reduced from $1200 -> $1000
+* Power plant cost increased from $300 -> $500 (adv. power plant also proportionately increased)
 * Engineers can now regain control over husks.
 * Chinook rotors now counter-rotate.
 * Commando can now plant C4 on bridges.
@@ -113,16 +142,12 @@
 * Changed Nod Obelisk HP to 600 from 400, same as Advanced Guard Tower
 * Fixed dinosaurs not being able to collect crates.
 * A10 air strike and the ion cannon will now reveal (only) the target area when they strike.
-* Reduced Guard Tower vision from 7 to 6.
 * Increased Guard Tower build time from 12 seconds to 24 seconds.
 * Reduced Gun Turret vision from 7 to 6.
 * Increased Gun Turret build time from 15 seconds to 30 seconds.
 * Increased Sam Site build time from 18 seconds to 36 seconds.
-* Reduced Advanced Guard Tower vision from 9 to 7.
 * Increased Advanced Guard Tower build time from 24 seconds to 48 seconds.
-* Reduced Obelisk vision from 8 to 7.
 * Increased Obelisk build time from 36 seconds to 52 seconds.
-* Decreased Tiberium damage rate by a factor of 3.
 * Decreased Visceroid health by 25% and removed their ability to gain experience.
 * Increased the chance of Tiberium or chemical deaths spawning a Visceroid from 2% to 10%.
 * Increased Obelisk of Light laser damage from 200 to 360.
