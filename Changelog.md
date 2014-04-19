@@ -31,12 +31,10 @@
 * Added a new mod selection window, which now appears on the first game start.
 * Fixed walls not updating when neighboring sections were sold or destroyed.
 * Nuclear missile delay is now independent of map size, and reveals the target area immediately before detonation.
-
 ### Unified the main menu navigation between TD and other mods:
 * Moved Create Game and Direct Connect facilities to the server browser.
 * Added skirmish mode to RA and D2k to complement TD's skirmish mode.
 * Added an Extras submenu for miscellaneous game extras.
-
 ## Dune 2000:
 * Engineers can now regain control over husks.
 * Added the Atreides grenadier from the 1.06 patch.
@@ -50,7 +48,6 @@
 * Fixed unclickable area on the right edge of the production palette.
 * Buildings now throw damaging shrapnel when they explode.
 * Airstrike will now reveal (only) the target area when it strikes.
-
 ## Red Alert:
 * Mechanics can now regain control over husks.
 * Engineers are now remapped to team colors.
@@ -107,37 +104,7 @@
 * Increased the HP of husks from 140 to 280.
 * Fixed incorrect Red Alert dialog corners.
 * Added a singleplayer mission menu.
-
 ## Tiberian Dawn:
-* Nuke fixed (was broken and weak). Now it can destroy a Construction yard again, and possibly surrounding smaller buildings.
-* Obelisk of Light now fires continuously every 3.6 seconds instead of its unintentionally much longer delay. First shot only requires 2 second charge-up.
-* Tiberium now hurts veteran units
-* Guard tower nerfed vs. infantry and light vehicles. Does lower damage with higher spread.
-* All advanced towers have had their range reduced to 7.
-* SAM site range reduced to 8.
-* Cloak detection range of guard towers/turret reduced to 3. Cloak detection range of Advanced Guard Tower, Obelisk and Comm. Centers reduced to 5.
-* Mammoth Tank HP reduced 900 -> 800
-* Nod Artillery significantly buffed, especially vs. heavy armor and buildings.
-* Orca reload time reduced from 24 seconds to 12 sec. ROF slightly increased.
-* Orca buffed vs. Heavy armor
-* Flame Tank gets heavy armor, HP adjusted to 300. Buffed vs. light vehicles, cost reduced from $800 to 600. 
-* Humvee/buggy buffed a bit vs. infantry.
-* Flamethrower infantry slowed to same speed as rifleman (making grenadier the only fast basic infantry unit)
-* APC nerfed a bit vs. light vehicles.
-* Sniper can now only fire at infantry
-* Tank HP buffs: Light tank raised from 300 HP -> 360. Medium tank raised from 400 HP -> 450.
-* All tank guns' damage vs. buildings increased from 75% -> 100%
-* Stealth tank damage vs. buildings increased from 50% -> 75%.
-* Guard tower cost increased from $500 -> $600
-* Grenadier range reduced from 5 to 4. Grenade speed lowered. Spread on explosion increased. 
-* Air Strikes can destroy guard towers and turrets again but little else.  
-* Probability of infantry avoiding being crushed raised from 50% to 67%
-* Tiberium damage reduced by a factor of 2 (not enough to kill usually)
-* Infantry more likely to walk through tiberium now, since its damage is lower
-* Refineries can now support 3 harvesters operating nearby instead of only 2. (unloading time was reduced, and in exchange, harvesters spend more time collecting tiberium.)
-* Refinery power consumption increased from 30 -> 50
-* Harvester cost reduced from $1200 -> $1000
-* Power plant cost increased from $300 -> $500 (adv. power plant also proportionately increased)
 * Engineers can now regain control over husks.
 * Chinook rotors now counter-rotate.
 * Commando can now plant C4 on bridges.
@@ -146,12 +113,16 @@
 * Changed Nod Obelisk HP to 600 from 400, same as Advanced Guard Tower
 * Fixed dinosaurs not being able to collect crates.
 * A10 air strike and the ion cannon will now reveal (only) the target area when they strike.
+* Reduced Guard Tower vision from 7 to 6.
 * Increased Guard Tower build time from 12 seconds to 24 seconds.
 * Reduced Gun Turret vision from 7 to 6.
 * Increased Gun Turret build time from 15 seconds to 30 seconds.
 * Increased Sam Site build time from 18 seconds to 36 seconds.
+* Reduced Advanced Guard Tower vision from 9 to 7.
 * Increased Advanced Guard Tower build time from 24 seconds to 48 seconds.
+* Reduced Obelisk vision from 8 to 7.
 * Increased Obelisk build time from 36 seconds to 52 seconds.
+* Decreased Tiberium damage rate by a factor of 3.
 * Decreased Visceroid health by 25% and removed their ability to gain experience.
 * Increased the chance of Tiberium or chemical deaths spawning a Visceroid from 2% to 10%.
 * Increased Obelisk of Light laser damage from 200 to 360.
@@ -163,7 +134,6 @@
 * Fixed Chinook being unable to land on tiberium.
 * Commando will no longer shoot at vehicles or buildings.
 * Added a singleplayer mission menu.
-
 ## Engine:
 * The contents of OpenRA.FileFormats.dll have been merged into OpenRA.Game.exe, and namespaces reorganized.
 * Converted Aircraft CruiseAltitude to world coordinates.
@@ -199,28 +169,22 @@
 * Added LineBuildNode trait to filter which structure(s) a LineBuild actor can be attached to.
 * Updated to SDL 2.0.3 under OSX, which improves platform integration.
 * Fixed an exploit where you could add control groups on enemy units.
-
 ## Server:
 * Message of the day is now shared between all mods and a default motd.txt gets created in the user directory.
-
 ## Asset Browser:
 * Filenames are now listed in alphabetical order
-
 ## Map Editor:
 * Removed legacy INI/MPR map import.
 * Fixed being unable to use the flood fill tool on similar grass/snow/desert tiles.
-
 ## Utility:
 * Added an improved INI/MPR map import.
 * Added an --upgrade-mod feature to upgrade the yaml of mods to the latest specifications.
-
 ## Build system and packages:
 * Removed portable install option from Windows installer as the game left without write access breaks content download and error log generation.
 * Added HTML documentation to the Windows installer.
 * Fixed broken FreeType 2 dependency for Fedora RPM.
 * Added SDL 2 as a dependency for the RPM package.
 * Added a counterpart to the Makefile for Windows users.
-
 ## Mod / Custom map compatibility:
 * Altitude is no longer parsed from actor templates in maps. Specify CenterPosition instead.
 * system.yaml has been split into four files for all mods: misc.yaml, ai.yaml, player.yaml and world.yaml.
