@@ -31,10 +31,12 @@
 * Added a new mod selection window, which now appears on the first game start.
 * Fixed walls not updating when neighboring sections were sold or destroyed.
 * Nuclear missile delay is now independent of map size, and reveals the target area immediately before detonation.
+
 ### Unified the main menu navigation between TD and other mods:
 * Moved Create Game and Direct Connect facilities to the server browser.
 * Added skirmish mode to RA and D2k to complement TD's skirmish mode.
 * Added an Extras submenu for miscellaneous game extras.
+
 ## Dune 2000:
 * Engineers can now regain control over husks.
 * Added the Atreides grenadier from the 1.06 patch.
@@ -48,6 +50,7 @@
 * Fixed unclickable area on the right edge of the production palette.
 * Buildings now throw damaging shrapnel when they explode.
 * Airstrike will now reveal (only) the target area when it strikes.
+
 ## Red Alert:
 * Mechanics can now regain control over husks.
 * Engineers are now remapped to team colors.
@@ -104,6 +107,7 @@
 * Increased the HP of husks from 140 to 280.
 * Fixed incorrect Red Alert dialog corners.
 * Added a singleplayer mission menu.
+
 ## Tiberian Dawn:
 * Nuke fixed (was broken and weak). Now it can destroy a Construction yard again, and possibly surrounding smaller buildings.
 * Obelisk of Light now fires continuously every 3.6 seconds instead of its unintentionally much longer delay. First shot only requires 2 second charge-up.
@@ -159,6 +163,7 @@
 * Fixed Chinook being unable to land on tiberium.
 * Commando will no longer shoot at vehicles or buildings.
 * Added a singleplayer mission menu.
+
 ## Engine:
 * The contents of OpenRA.FileFormats.dll have been merged into OpenRA.Game.exe, and namespaces reorganized.
 * Converted Aircraft CruiseAltitude to world coordinates.
@@ -194,22 +199,28 @@
 * Added LineBuildNode trait to filter which structure(s) a LineBuild actor can be attached to.
 * Updated to SDL 2.0.3 under OSX, which improves platform integration.
 * Fixed an exploit where you could add control groups on enemy units.
+
 ## Server:
 * Message of the day is now shared between all mods and a default motd.txt gets created in the user directory.
+
 ## Asset Browser:
 * Filenames are now listed in alphabetical order
+
 ## Map Editor:
 * Removed legacy INI/MPR map import.
 * Fixed being unable to use the flood fill tool on similar grass/snow/desert tiles.
+
 ## Utility:
 * Added an improved INI/MPR map import.
 * Added an --upgrade-mod feature to upgrade the yaml of mods to the latest specifications.
+
 ## Build system and packages:
 * Removed portable install option from Windows installer as the game left without write access breaks content download and error log generation.
 * Added HTML documentation to the Windows installer.
 * Fixed broken FreeType 2 dependency for Fedora RPM.
 * Added SDL 2 as a dependency for the RPM package.
 * Added a counterpart to the Makefile for Windows users.
+
 ## Mod / Custom map compatibility:
 * Altitude is no longer parsed from actor templates in maps. Specify CenterPosition instead.
 * system.yaml has been split into four files for all mods: misc.yaml, ai.yaml, player.yaml and world.yaml.
