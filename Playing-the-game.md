@@ -1,5 +1,7 @@
 The best way to learn how to play this game is by watching other players' [recorded games](http://content.open-ra.org/?p=replays).
 
+Visit the Dune 2000 mod's [basic strategy guide](https://github.com/OpenRA/OpenRA/wiki/Strategy-Guide-for-Dune-2000-Mod).
+
 ## Winning tips
 * Read the comprehensive [New Player's Guide To OpenRA](https://github.com/OpenRA/OpenRA/wiki/The-New-Player's-Guide-to-OpenRA).
 * Learn the [Controls](https://github.com/OpenRA/OpenRA/wiki/Controls) and shortcuts.
