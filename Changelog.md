@@ -1,5 +1,8 @@
-# Next Release:
-## All Mods:
+Next Release
+------------
+
+**All Mods:**
+
 * Added the ability to place map beacons for highlighting areas to teammates (Hotkey: F9).
 * The default pause hotkey has changed to F8.
 * Structures under attack and friendly superweapon launch targets will now be highlighted on the radar.
@@ -31,11 +34,15 @@
 * Added a new mod selection window, which now appears on the first game start.
 * Fixed walls not updating when neighboring sections were sold or destroyed.
 * Nuclear missile delay is now independent of map size, and reveals the target area immediately before detonation.
-### Unified the main menu navigation between TD and other mods:
+
+*Unified the main menu navigation between TD and other mods:*
+
 * Moved Create Game and Direct Connect facilities to the server browser.
 * Added skirmish mode to RA and D2k to complement TD's skirmish mode.
 * Added an Extras submenu for miscellaneous game extras.
-## Dune 2000:
+
+***Dune 2000:***
+
 * Engineers can now regain control over husks.
 * Added the Atreides grenadier from the 1.06 patch.
 * Added randomized tiles for Sand and Rock terrain.
@@ -48,7 +55,9 @@
 * Fixed unclickable area on the right edge of the production palette.
 * Buildings now throw damaging shrapnel when they explode.
 * Airstrike will now reveal (only) the target area when it strikes.
-## Red Alert:
+
+**Red Alert:**
+
 * Mechanics can now regain control over husks.
 * Engineers are now remapped to team colors.
 * Added some remap to the bottom edge of SAM sites.
@@ -104,7 +113,8 @@
 * Increased the HP of husks from 140 to 280.
 * Fixed incorrect Red Alert dialog corners.
 * Added a singleplayer mission menu.
-## Tiberian Dawn:
+
+**Tiberian Dawn:**
 * Engineers can now regain control over husks.
 * Chinook rotors now counter-rotate.
 * Commando can now plant C4 on bridges.
@@ -134,7 +144,8 @@
 * Fixed Chinook being unable to land on tiberium.
 * Commando will no longer shoot at vehicles or buildings.
 * Added a singleplayer mission menu.
-## Engine:
+
+**Engine:**
 * The contents of OpenRA.FileFormats.dll have been merged into OpenRA.Game.exe, and namespaces reorganized.
 * Converted Aircraft CruiseAltitude to world coordinates.
 * Converted Health Radius to world coordinates.
@@ -169,23 +180,29 @@
 * Added LineBuildNode trait to filter which structure(s) a LineBuild actor can be attached to.
 * Updated to SDL 2.0.3 under OSX, which improves platform integration.
 * Fixed an exploit where you could add control groups on enemy units.
-## Server:
+
+**Server:**
 * Message of the day is now shared between all mods and a default motd.txt gets created in the user directory.
-## Asset Browser:
+
+**Asset Browser:**
 * Filenames are now listed in alphabetical order
-## Map Editor:
+
+**Map Editor:**
 * Removed legacy INI/MPR map import.
 * Fixed being unable to use the flood fill tool on similar grass/snow/desert tiles.
-## Utility:
+
+**Utility:**
 * Added an improved INI/MPR map import.
 * Added an --upgrade-mod feature to upgrade the yaml of mods to the latest specifications.
-## Build system and packages:
+
+**Build system and packages:**
 * Removed portable install option from Windows installer as the game left without write access breaks content download and error log generation.
 * Added HTML documentation to the Windows installer.
 * Fixed broken FreeType 2 dependency for Fedora RPM.
 * Added SDL 2 as a dependency for the RPM package.
 * Added a counterpart to the Makefile for Windows users.
-## Mod / Custom map compatibility:
+
+**Mod / Custom map compatibility:**
 * Altitude is no longer parsed from actor templates in maps. Specify CenterPosition instead.
 * system.yaml has been split into four files for all mods: misc.yaml, ai.yaml, player.yaml and world.yaml.
 * Run `OpenRA.Utility.exe --upgrade-mod <mod> 20131223` to automatically upgrade mod rules.
@@ -201,8 +218,10 @@
 * Mods can now include a 96x96 logo.png for the mod selector.
 * Mods can now include a 296x196 preview.png for the mod selector.
 
-# 20131223:
-## All mods:
+20131223
+--------
+
+**All mods:**
 * Fixed dead units sometimes exploding or leaving husks when they weren't in the world.
 * Added hover and disabled button states (RA / D2K / TS)
 * Added double click start support to the replay browser.
@@ -221,12 +240,14 @@
 * Added a new hotkey to jump to production buildings (default: TAB).
 * Changed default hotkey (PageUp/Down) for build palette cycling and made reverse user configurable.
 * Improved shroud/fog rendering.
-## Asset Browser:
+
+**Asset Browser:**
 * Fixed crashes when trying to load invalid filenames or sprites with just 1 frame.
 * Added support for all sprite types.
 * Added palette chooser and colorpicker dropdown boxes.
 * Overhauled layout.
-## Red Alert:
+
+**Red Alert:**
 * Added MAD Tank.
 * Fixed a crash in Monster Tank Madness.
 * Fixed medics sometimes healing enemies.
@@ -240,7 +261,9 @@
 * Added two Lua-powered single player missions, ported from Red Alert's single player campaign.
 * Fixed aircraft falling down not revealing shroud.
 * Fixed floating crate artwork.
-### Various balance adjustments:
+
+*Various balance adjustments:*
+
 * Uparmored Mobile Radar Jammer to heavy.
 * Uparmored Mobile Gap Generator to heavy, increased its shroud generation range from 4 to 6, and reduced its price from $1500 to $1200.
 * Reduced Gap Generator price from $1000 to $800.
@@ -264,7 +287,8 @@
 * Athena:
 * Reduced strategic victory timer to 3 minutes.
 * Increased the size of the starting islands.
-## Tiberian Dawn:
+
+**Tiberian Dawn:**
 * C&C mod renamed to Tiberian Dawn to resolve naming ambiguities.
 * Fixed Bio Lab wrongly belonging to a hostile faction in East vs West 3.
 * Added building repair ability to the engineer.
@@ -284,7 +308,8 @@
 * Fixed effect (explosions, etc) saturation when the ingame menu is activated.
 * Added shadow to crate artwork.
 * Fixed build palette tooltip not taking low power slowdown into account when displaying the build time.
-## Dune 2000:
+
+**Dune 2000:**
 * Added buildable concrete walls.
 * Fixed some cliffs being passable.
 * Fixed infantry sometimes using the wrong animation when standing.
@@ -292,7 +317,8 @@
 * Fixed R8 offsets for sprites with embedded palettes.
 * Implemented proper spice rendering.
 * Implemented the original shroud artwork.
-## Engine:
+
+**Engine:**
 * Replays are now saved in per-mod and per-version folders.
 * Added password protection support for servers.
 * Added language translation support.
@@ -312,7 +338,8 @@
 * Added support for the dune 2 shp and pak formats.
 * Map format 6 requires the RequiresMod to be defined.
 * Added a multiplicitive blend mode.
-## Build system and packages:
+
+**Build system and packages:**
 * Added GeoIP to Makefile so it is installed properly.
 * Added desktop shortcut creation support to the Makefile and Windows installer.
 * COPYING and CHANGELOG are now shipped on all platforms.
@@ -320,9 +347,11 @@
 * Renamed Game.Mods launch argument to Game.Mod.
 * Linux packages now install to /usr/lib/openra for consistency with other Mono applications.
 * Added an optional map.yaml check to the OpenRA.Lint.exe command line tool.
-## Map Editor:
+
+**Map Editor:**
 * Fixed custom assets being removed when saving an oramap.
-## Mod / Custom map compatibility:
+
+**Mod / Custom map compatibility:**
 * Mods can now include traits from TD and D2K in RA.
 * Mods can now customize UI text settings like font type/color/contrast for most widgets and set global defaults in metrics.yaml.
 * New sections MapFolders and Translations added to mod.yaml.
@@ -357,8 +386,11 @@
 * Shroud definitions (ShroudRenderer / ShroudPalette) have changed, and now specifies its artwork using sequences.
 * Crater and smudge definitions (SmudgeLayer) have changed, and now specify their artwork using sequences.
 
-# 20130915:
-## All mods:
+20130915
+--------
+
+**All mods:**
+
 * Overhauled Fog of War to freeze the state of resource, smudge, and structures.
 * Overhauled weapon projectile physics, rendering, and sounds.
 * Overhauled firing offsets and muzzle flashes for all units.
@@ -396,7 +428,9 @@
 * Unified the music player between C&C and RA/D2K.
 * Unified tooltip behavior between C&C and RA/D2K.
 * Removed some developer-specific options from the settings menu.
-## Red Alert:
+
+**Red Alert:**
+
 * Added external capturing for engineers (like C&C Generals).
 * Added collection animation for parabomb crate.
 * Added public countdown timers to A-bomb and GPS.
@@ -428,7 +462,9 @@
 * Renamed maps: Ares: National Park -> Dionysus.
 * Removed maps: Hotzone, Mjolnir-2, Seaside.
 * Disabled bots on several maps where they don't work well.
-## C&C:
+
+**C&C:**
+
 * Restored "classic" multi-engineer behavior. Buildings above 50% health will be damaged by 50%; buildings below this will be captured.
 * Improved snow color on snow maps.
 * Fixed mouse cursor colors.
@@ -446,14 +482,18 @@
 * Removed maps: East vs West Redux.
 * Updated maps: Skull Valley, Slippery Slopes, The Hourglass.
 * Renamed maps: Rock Canyon -> Manufacturing Consent, Bialystok -> Lessons from Kosovo.
-## Dune 2000:
+
+**Dune 2000:**
+
 * Removed converted art and sound assets - now uses the original game files.
 * Restored Deviator tank for Ordos.
 * Added new title font.
 * Added maps: Imperial Basin.
 * Fixed statistics tracking.
 * Updated maps: Black Mesa, Brimstone, Death Depths, Dune Boogie.
-## Engine:
+
+**Engine:**
+
 * Fixed a crash with server hosting under Windows.
 * Added a fatal error dialog with options to view logs and read the FAQ.
 * Added sync checking for projectile effects.
@@ -476,17 +516,23 @@
 * Added additional customization options for laser weapons.
 * Added additional logging for server errors.
 * Significant additional work towards TS/RA2 terrain support.
-## Build system and packages:
+
+**Build system and packages:**
+
 * Fix compilation issues under .Net 3.5.
 * Integrated windows dependencies in the installer.
-## Map Editor and Tools:
+
+**Map Editor and Tools:**
+
 * Added an ingame asset viewer / converter to D2K and RA (enable via the Debug tab in the settings menu).
 * Added utility '--map-hash' command for retrieving the hash of a map.
 * Added EditorConfig definitions for editors that support it.
 * Added StyleCop definitions for editors that support it.
 
-# 20130514:
-## All mods:
+20130514
+--------
+
+**All mods:**
 * Destroyed bridges can now be repaired with an engineer.
 * Significantly improved AI.
 * Added (beta) support for left-click mouse orders via the settings menu.
@@ -539,7 +585,9 @@
 * Added duration indicators for units under Chronosphere and Iron Curtain effects.
 * Fixed Tanya shooting buildings and using C4 on barrels.
 * Fixed Chrono Tank being unable to crush infantry/sandbags or trigger mines.
-### Balance changes:
+
+*Balance changes:*
+
 * Base defense damage reduced against structures.
 * Pillbox armor increased from wood to heavy.
 * Construction Yard armor reduced/health increased.
@@ -558,7 +606,9 @@
 * Badger bomber health increased.
 * Cruiser speed increased.
 * Missile Sub accuracy increased.
-## C&C:
+
+**C&C:**
+
 * Building range and a short construction delay added to Construction Yards to prevent base walking.
 * Mobile SAM launcher given to Nod as dedicated mobile AA.
 * Improved explosions.
@@ -577,7 +627,9 @@
 * Added EVA notification for nuclear missile launches.
 * Husk lifetime reduced to 10 seconds.
 * Obelisk is now automatically targeted by units.
-### Balance:
+
+**Balance:**
+
 * Harvester capacity increased.
 * Advanced Comm-Center and Temple of Nod act as a substitute prerequisite of the Comm-Center.
 * Reduced MCV crate probability to 80% to solve Construction Yard sell exploit.
@@ -618,7 +670,9 @@
 * Humvee / Buggy damage increased.
 * MLRS range reduced/ROF reduced/damage reduced.
 * Recon Bike damage increased vs heavy armor/burst delay added/range reduced.
-## Dune 2000:
+
+**Dune 2000:**
+
 * Removed shroud (uses fog-of-war instead). Buildings are hidden under the fog until they are first seen.
 * Added Medic.
 * Added Stealth Raider.
@@ -636,7 +690,9 @@
 * New UI button artwork.
 * Added maps: Black Mesa, Black Mesa (large), Dune Boogie, Dune Boogie (large), Brimstone, Death Depths - Modded, Tuck's Sietch.
 * Complete rebalancing from the ground up.
-## Engine:
+
+**Engine:**
+
 * Fixed several desync crashes.
 * Fixed a crash involving keyboard shortcuts and dead units.
 * Fixed a crash involving replays and multiple game sessions on a single machine.
@@ -659,7 +715,9 @@
 * Allow mods to independently enable/disable shroud and fog of war.
 * Minor pathfinding improvements.
 * Other misc refactoring and code cleanup.
-## Build system and packages:
+
+**Build system and packages:**
+
 * Added a `version` rule to the makefile for setting mod version strings on local development builds.
 * Added a `docs` rule for generating trait documentation.
 * Fixed permission errors in the .deb package.
@@ -673,8 +731,11 @@
 * Fixed legacy map importer.
 * Added a --docs flag for OpenRA.Utility for generating trait documentation.
 
-# 20121019:
-## Engine:
+20121019
+--------
+
+**Engine:**
+
 * Add --transpose option to Utility
 * Allow --transpose to do multiple operations in one pass
 * Added category headers in editor (RA temperate theme only)
@@ -690,7 +751,9 @@
 * Fixed issue where port in direct connect was dumped to default by force
 * Fixed pathfinding for units heading in opposite directions to prevent pathing deadlocks
 * Fixed volume and scrollspeed being different from their saved scale at game start
-## All Mods:
+
+**All Mods:**
+
 * Added basic dedicated server support
 * Added UPnP support for multiplayer
 * Added option to pause the game (F3 key)
@@ -720,13 +783,17 @@
 * Fixed shift-tab keyboard shortcut in build palette
 * Added mouse-wheel support for flipping tabs in build palette
 * Fixed notable issues when trying to play FMVs
-### Harvesters:
+
+*Harvesters:*
+
 * No longer block each other during low-ore contention and wait for a random amount of time to search for more resources.
 * Refineries show which harvesters are linked by holding down the ALT key.
 * Fixed harvesters for AI to search the entire map when no more resources nearby
 * Made search radius configurable for both initial search from refinery, and search from harvest location
 * Harvesters will return to ordered-to location if told to harvest a specific cell while full after delivery instead of the last successfully harvested cell which may be far away
-## Red Alert:
+
+**Red Alert:**
+
 * Added two missions - Allies01 (single player) and Allies02 (co op)
 * Added new tiles for use in the Temperate theatre, made by Harrison
 * Added new crashed helicopter SHPS
@@ -749,7 +816,9 @@
 * Added map: Forest Path (Gnx)
 * Updated map: Free Coasts (Ihptru)
 * Replaced map Baywatch with Hasselhoff (Nukem/Zypres)
-### Balance (General):
+
+*Balance (General):*
+
 * Added a heal crate (heals all of your units on map, rare occurrence)
 * Removed nuke crate
 * Nuke was made a lot more powerful
@@ -761,13 +830,17 @@
 * Sam Site/AA Guns will no longer shoot at crashing aircraft
 * Barrel explosions are now more deadly, and chain explosions explode with a delay
 * Churches made garrisonable by Sniper infantry
-### Balance (Allies):
+
+*Balance (Allies):*
+
 * Added Chronotank - tank that can "jump" within range of itself
 * Tanya - Colt45 attack range increased from 5.75 to 7
 * Transport Heli - Cost lowered from 1200 to 900, increased hp, increased cargo count to 8
 * AA Gun cost increased from 600 to 800
 * Helipad cost increased from 300 to 500
-### Balance (Soviet):
+
+*Balance (Soviet):*
+
 * Added Sniper - cloaked infantry with HoldFire stance by default
 * Added Volkov - elite unit meant to replace Tanya
 * Added Demo Truck - armed with a lower damage nuke
@@ -778,7 +851,9 @@
 * Airfield armor changed from Heavy to Wood
 * Airfield cost increased from 300 to 500
 * Iron Curtain duration increased from 10 to 15 seconds, and can't use on enemy units
-## C&C:
+
+**C&C:**
+
 * Added A10 crash site SHP to terrain (via Nyerguds)
 * Re-added the Snow tileset (via Nyerguds)
 * Sonic Tank moved to end of build menu
@@ -786,14 +861,21 @@
 * Fixed Biolab did providing Visceriod after being captured
 * Fixed tooltips not showing on the build menu
 * Do not shade possible build items in CNC if something else is building
-### Balance:
+
+*Balance:*
+
 * Tank shells do 100% vs armor again, turret buffed
 * MRLS issues fixed
-# Dune 2000:
+
+**Dune 2000:**
+
 * Added Dune 2000!
 
-# 20120603:
-## Engine:
+20120603
+--------
+
+**Engine:**
+
 * General performance improvements
 * Health.MaxHP is no longer read-only
 * #Comments can be used at end of any lines in yaml files
@@ -810,7 +892,9 @@
 * Cannot capture building if yourself or ally is already capturing it
 * Barrels are no longer capturable/sellable
 * Minor AI improvements
-## C&C:
+
+**C&C:**
+
 * Exposed option to toggle shellmap
 * MRLS cost increased to 1200
 * APC gun damage increased
@@ -823,8 +907,10 @@
 * Production hotkeys changed from YUIOP to QWERT
 * Fix crash loading yaml for ArtilleryShell.ContrailLength
 
-# 20120504:
-## Engine:
+20120504
+--------
+
+**Engine:**
 * General performance improvements
 * Added a setting to change sound engine, Sound:Engine: AL ("AL" uses OpenAL, "Null" gives no sound)
 * Both Mods:
@@ -839,7 +925,9 @@
 * Fixed crash selling/capturing buildings simultaneously
 * Fixed crash in StartGame if there were unvalidated connections
 * Improved error messages given with bad MiniYaml indentations
-## Red Alert:
+
+**Red Alert:**
+
 * Added Gap Generator to Allies
 * Tanya made exclusive to Allies
 * Artillery explode chance lowered to 75%
@@ -850,14 +938,20 @@
 * Added map: Tainted Peak (Nukem)
 * Removed maps: Daejeon, Mjolnir, No Fly Zone
 * Fixed bug letting passengers shoot from transports
-### Added Spy to Allies
+
+*Added Spy to Allies*
+
 * Infiltrates refinery to steal 50% of players cash, minimum $500
 * Infiltrates radar dome to reset exploration for enemy team
 * Can assassinate enemy units with force-fire
-### New AI: Rommel and Zhukov
+
+*New AI: Rommel and Zhukov*
+
 * Rommel is a modified Hard AI focusing on artillery and V2, and few light vehicles
 * Zhukov is a turtle, but sends large attacks with artillery and V2
-## C&C:
+
+**C&C:**
+
 * A10s speed increased, Napalm Drop damage increased
 * Chinooks now carry up to 10 passengers
 * Sight of all infantry increased by 1
@@ -876,8 +970,10 @@
 * Fixed crash viewing replays
 * Fixed radar not being shown during replay
 
-# 20120315:
-## Engine:
+20120315
+--------
+
+**Engine:**
 * General performance improvements
 * Added setting for direct connection on game launch (Game:ConnectTo: ip:port)
 * Added setting to limit framerate via startup argument (Graphics:CapFrameRate: false)
@@ -886,7 +982,9 @@
 * Fixed minimap export breaking subsequent actions in the editor
 * Fixed writing of empty replays
 * Fixed issue with LaserZap widths (obelisk shots)
-## Both Mods:
+
+**Both Mods:**
+
 * Always allow buildings to be repaired (removed dependency on Construction Yard)
 * Added a new Defend stance for units
 * Added base under attack notification
@@ -900,12 +998,16 @@
 * Fixed actor priority not being correct for doubleclick
 * Fixed poor stance switching detection
 * Semi-fixed naval units repairing from anywhere on map
-### Bots:
+
+*Bots:*
+
 * Repair their own buildings
 * Maintain a level of aggro on enemy units
 * Moved some bot configuration into system.yaml
 * Fixed being unable to set rallypoints for production buildings
-## Red Alert:
+
+**Red Alert:**
+
 * Fixed crash which occurred when playing an online game with Hard AI
 * Fixed planes stacking more than 1 per airfield
 * Fixed planes being unable to rearm at airfield
@@ -924,7 +1026,9 @@
 * New Map: Poseidon (Wuschel)
 * New Map: Apollo (Wuschel)
 * Removed Maps: Paramount, Pandemonium, Bavarian Redux
-### Balance:
+
+*Balance:*
+
 * MiG fires in bursts of 2 instead of 4, and damage per missile increased
 * Longbow fires in bursts of 2 instead of 1
 * Submarines are set to HoldFire stance by default
@@ -932,15 +1036,22 @@
 * Tesla Tank cost decreased and armor increased
 * Flamethrower now only requires Flame Turret to be built
 * Minelayer (Anti-Tank) mine count reduced from 5 to 3
-## C&C:
+
+**C&C:**
+
 * Changed the bot spawn chooser to match RA's
 * Reduced delay of tooltips
 * Fixed a lobby crash when players joined
-### Balance:
+
+*Balance:*
+
 * Stealth Tanks are set to HoldFire stance by default
 
-# 20111013:
-# Engine:
+20111013
+--------
+
+**Engine:**
+
 * Fixed broken client IDs if players drop before the game starts
 * Converted FileExtractor into --extract cmdlet for Utility.
 * Added --transparent option to --png cmdlet in Utility.
@@ -948,7 +1059,9 @@
 * Fixed launcher crashes on Mac
 * Removed obsolete SequenceEditor tool
 * Added --tmp-png cmdlet in Utility, to convert terrain to PNG.
-## Both Mods:
+
+**Both Mods:**
+
 * Allow building repair by allies
 * Use player color to show who is repairing a building
 * Only units/structures being built or queued are shaded in the production palette
@@ -957,7 +1070,9 @@
 * Added multitap support - double clicking a unit selects all units of the same type on screen
 * Changed map choosers to be a filterable grid of maps
 * Added internal machinery for IFV-style units
-## Red Alert:
+
+**Red Alert:**
+
 * Added naval transport
 * Added an indicator over powered down buildings
 * Aircraft crashing into water now use large_splash
@@ -995,7 +1110,9 @@
 * New map: Mad Scramble (Bellator)
 * New map: Free Coasts (Ihptru)
 * New map: Battle Lake (Bellator)
-## C&C:
+
+**C&C:**
+
 * Slightly increased Tiberium growth rate
 * Increased harvester unload time
 * Reduced Tiberium value by 20%
@@ -1003,8 +1120,10 @@
 * Fixed tank squish animations to show properly
 * New map: Tiberium Oasis (Bellator)
 
-# 20110906:
-## Engine:
+20110906
+--------
+
+**Engine:**
 * Fixed compile failures under Windows
 * Improved platform detection
 * Modding support for custom fonts
@@ -1025,7 +1144,9 @@
 * Fixed husks being created on water
 * Fixed AttackMove trying to send orders to units owned by others
 * Made LaserZap more flexible for modders
-## Both C&C and Red Alert:
+
+**Both C&C and Red Alert:**
+
 * Fixed desync when a player surrenders
 * Fixed installing from CD
 * Changed shortcut for adding units to groups changed from ctrl->cmd on OSX to avoid conflicting with Spaces
@@ -1044,11 +1165,15 @@
 * Fixed husks jumping to the middle of a cell when a unit dies
 * Fixed decloak sound never being used
 * Improved HackyAI power management
-### Added Hotkey support:
+
+*Added Hotkey support:*
+
 * escape to toggle ingame menu
 * escape to go up a level in menus / cancel prompts
 * return to confirm prompts
-## C&C:
+
+**C&C:**
+
 * Completely overhauled UI
 * Added support for installing from original game disks
 * Added support for installing music from original game disks
@@ -1074,7 +1199,9 @@
 * Changed the Refinery tower lights to indicate the amount of stored tiberium
 * Fixed an exploit with Nod airfields on the right side of the map
 * Fixed bot color being saved as player color in lobby
-### Balance changes:
+
+**Balance changes:**
+
 * Refinery footprint changed, price decreased to $1500
 * Flame tank explodes on death, damage reduced by 40%
 * Stealth Tank damage increased, speed decreased
@@ -1098,7 +1225,9 @@
 * Recon Bike damage increased 16%
 * Infantry can be crushed by tanks
 * Removed build area radius around tech structures
-## Red Alert:
+
+**Red Alert:**
+
 * Fixed firing offsets on Flame trooper / Tesla trooper / Telsa tank / Tesla coil / Flame turret
 * Fixed bounties using incorrect unit value
 * Fixed parachute offsets
@@ -1123,7 +1252,9 @@
 * Fixed cursor while dragging selection box
 * Fixed accidental order issuing while dragging selection box
 * Fixed lobby "kick" buttons
-### Balance changes:
+
+**Balance changes:**
+
 * Medic cost reduced to $500
 * Mines are visible to friendlies and spectators
 * Friendly units don't trigger mines
@@ -1134,14 +1265,21 @@
 * Increased cruiser accuracy
 * Increased Longbow missile speed by 50%
 * Increased SAM Site rate of fire
-## Utility:
+
+**Utility:**
+
 * Fixed --png mode for converting shp -> png
-## Editor:
+
+**Editor:**
+
 * Fixed actor rendering on OSX / Linux
 * Fixed crash relating to incorrect mix file location
 
-# 20110511:
-## Engine:
+20110511
+--------
+
+**Engine:**
+
 * Fix hotkeys firing on both key down and key up
 * Allow C4 delay to be configurable
 * Text field support for home and end keys
@@ -1161,25 +1299,33 @@
 * Modding support for multiple player palettes
 * Fix several crashes when installing packages
 * Many other general engine improvements
-## C&C:
+
+**C&C:**
+
 * Fix Viceroid target-scan radius
 * Fix map-placed SAM-sites not being able to attack
 * Commando voice clip when built
 * Commando voice clip after kills
-## RA:
+
+**RA:**
+
 * New unit: Supply truck for donating funds to another player
 * Pilots (sometimes) parachute from shot down planes
 * Bounties on killed units
 * Use RA2 style missile trails
 * New GPS logic
 * New map: Pressure by seru
-## Packaging:
+
+**Packaging:**
+
 * Utility writes a log to support dir when crashing
 * Support for Ubuntu 11.04
 * Fix osx crash when run from a path with spaces
 
-#20110320
-## Engine:
+20110320
+--------
+
+**Engine:**
 * Display range circles when placing defenses
 * Support a hostile creeps player for viceroids / dinosaurs / ants / etc
 * General refactoring and performance fixes
@@ -1218,7 +1364,9 @@
 * Don't change mods if the same one is selected in the dropdown
 * Support for remapping the control group addition modifier (ctrl) to any modifier key
 * Fix helicopters flying 1 cell off the right or bottom of the map
-## C&C:
+
+**C&C:**
+
 * Viceroids! Infantry killed by tiberium or chem warriors may turn into viceroids
 * Fixed death animations
 * Blue tiberium damages infantry
@@ -1232,7 +1380,9 @@
 * Removed Maps: Wargames, Yellowstone II
 * Oil Derricks have a small sight range
 * Apaches have a muzzleflash
-## RA:
+
+**RA:**
+
 * Service depots repair units faster
 * Fix crash when telling a minelayer to create an empty minefield
 * Fixed interior tileset boxes
@@ -1260,7 +1410,9 @@
 * Fix GPS behavior when alliances change.
 * Aircraft now fly to a target location and circle instead of returning to base
 * Aircraft no longer fly off the map if their Airfield is destroyed
-## Editor:
+
+**Editor:**
+
 * New map format (version 5). Maps < Version 4 are no longer supported by the editor or game.
 * Waypoints and MP start locations are now actors
 * Importing C&C/RA maps fixed
@@ -1271,14 +1423,18 @@
 * Maps can be loaded from the commandline
 * Option to show actor names
 * Support for veteran / elite actors to be defined in the map yaml
-## Packaging:
+
+**Packaging:**
+
 * Rename .deb package to use debian naming conventions
 * Improve linux package installation / elevation prompts (uses zenity, require mono >= 2.6.7)
 * Fix package installation crash on windows XP
 * Windowed mode now launches in the center of the screen under Windows
 
 20110207
-## Engine:
+--------
+
+**Engine:**
 * Informative drop messages - user is notified of kick vs game has started vs server unavailable
 * Fixed render errors with the build palette on the first game tick
 * Improved sync check performance
@@ -1298,7 +1454,9 @@
 * Infantry stack 5-to-a-cell like the original games
 * Craters and scorches smoke for a limited time
 * Added a scatter key (bound to `x')
-## C&C:
+
+**C&C:**
+
 * Fixed commando c4
 * Fixed Airfield production notification ("Reinforcements have arrived")
 * Fixed palette bugs with Oil Derricks and walls
@@ -1312,7 +1470,9 @@
 * Increase Weapons Factory health
 * Increase rocket bike damage
 * New Map: Crossing the Rubicon (Arcturus)
-## RA:
+
+**RA:**
+
 * Game assets can be installed from one of the Red Alert cds
 * "Repairing" eva
 * GPS is now shared between allies
@@ -1320,22 +1480,31 @@
 * Fixed paradrop flare, spyplane from capturing KOTH points
 * New Map: Nuclear Winter (nudalz)
 * New Map: Seaside (nudalz)
-## Editor:
+
+**Editor:**
+
 * Ability to switch mods after launch
 * Refactor hardcoded tools into a generic interface
 
 20110109
-## Launchers:
+--------
+
+**Launchers:**
+
 * New GTK based launcher for linux.
 * Mod version, version check, and MOTD moved from the main menu into the launchers.
 * Fixes for non-standard mono installations under OSX.
 * Fixes for filepaths with spaces under OSX.
-## Map Editor / Maps:
+
+**Map Editor / Maps:**
+
 * Fixed crash when using floodfill.
 * New map format (version 4). Open and resave maps with the editor to upgrade them.
 * Added support for compressed (.oramap or .zip) maps.
 * Removed .uid files from maps -- compute the hash on demand now.
-## General:
+
+**General:**
+
 * Mod versions are checked when joining a server. Clients with a different game version / wrong mods will not be able to join.
 * Added 'Stop' command on 'S'.
 * Stop units from autotargeting walls.
@@ -1363,12 +1532,16 @@
 * Fixed potential desyncs in building refund calculation and unit repair.
 * Added black outline to text drawn over the world, so it can be seen in all cases.
 * Many performance improvements.
-## C&C:
+
+**C&C:**
+
 * Fixed footprint of ATWR.
 * Improved harvester docking.
 * Made Oil Derricks capturable.
 * Fixed nuke detonation sound.
-## RA:
+
+**RA:**
+
 * Fixed Tanya not having the correct pip color.
 * Fixed helicopters spawning in the wrong place.
 * Fixed Spy-related crashes when disguising as civilians.
@@ -1386,7 +1559,9 @@
 * Fixed crash when a WEAP is half-destroyed before it finishes deploying.
 
 20101202
-## General:
+--------
+
+**General:**
 * New launcher for Windows and OS X (Linux coming in a later release) for downloading and installing mods, and launching the game.
 * Disable Surrender button when you win or lose.
 * Fix Minimap orders outside viewport.
@@ -1405,7 +1580,9 @@
 * Fix diplomacy cycling shroud exploit.
 * Change the .rpm package to target Fedora.
 * Fixed idle animations
-## RA:
+
+**RA:**
+
 * Added "A Path Beyond" map
 * Fix crash when selling iron curtained buildings.
 * Don't stack multiple Invuln render effect on an actor.
@@ -1421,7 +1598,9 @@
 * Missile silo requires power but can be powered down.
 * Fix shellmap low power and invalid gap generator position.
 * Removed Naval Transport until it's cargo capabilities are fixed
-## CNC:
+
+**CNC:**
+
 * Fix exploit in Ion Cannon, Nuke.
 * Add some basic scripting to the shellmap.
 * Fix invulnerable stealth tanks.
@@ -1429,7 +1608,9 @@
 * New load screen (unfinished).
 * Fix observers.
 * Helicopters automatically target enemy units
-## Engine:
+
+**Engine:**
+
 * Refactored Orders to use less network bandwidth and remove duplication.
 * Dump available extensions to graphics.log when GL Renderer fails to init.
 * Fix Makefile constantly rebuilding, and refactor for readability.
@@ -1444,38 +1625,52 @@
 * Refactor Scale trait to a property on Render*.
 * Refactor idle behavior
 
-# 20101121-2
-## Bug fixes:
+20101121-2
+----------
+
+**Bug fixes:**
+
 * Fixed Tesla causing an out of memory exception
 * Fixed Tesla animations.
 * All players can now see AI players in lobby.
 * Weapon factory sell animation now plays correctly.
 * Utility app now extracts downloaded content packages properly.
 * Fixed helicopters landing in silly places.
-## New Features:
+
+**New Features:**
+
 * New default renderer using GLSL instead of CG. Removes the dependency on the CG toolkit and fixes issues with Radeon graphics cards using latest drivers.
 * Order queuing with <shift>
 * Unlimited power option in dev mode.
 * New King of the Hill game mode with two maps: Crossroads and Island Hoppers
 * Smoke trails for damaged aircraft.
 
-# 20101107
+20101107
+--------
+
 * Fix Engineer/Tanya/etc refusing to enter buildings in 2010-11-06.
 
-# 20101106
-## Bug Fixes:
+20101106
+--------
+
+**Bug Fixes:**
+
 * Fix crash when hosting a second game.
 * Fixed exploit where you could place a building anywhere.
 * Fix aircraft, infantry becoming invincible in some circumstances.
 * Fix a common aircraft desync.
 * Unmuted the shellmap; it's now at 25% volume.
-## Balance Changes:
+
+**Balance Changes:**
+
 * reduce cooldown on Chronosphere to 2 minutes (was 4 minutes)
 * reduce cooldown on Iron Curtain to 2 minutes (was 6 minutes)
 * reduce invulnerable time on Iron Curtain the 30 seconds (was 45 seconds)
 * reduce anti-ground damage of rocket soldier to 50 (was 60) and anti-air damage to 40 (was 50)
 
-# 20101025
+20101025
+--------
+
 * Fix crash in C&C when harvesters return to the refinery (sorry guys)
 * Fix crash in both mods when transports unload
 * Fix ore/tiberium growth not working correctly
@@ -1487,13 +1682,17 @@
 * Fix Tesla not doing the correct amount of damage
 * Lots of internal cleanup
 
-# 20101023
-## New C&C Maps:
+20101023
+--------
+
+**New C&C Maps:**
 * Into the River Below (6p)
 * Algernon (4p)
 * Wargames (4p)
 * Yellowstone II (4p)
-## Bug Fixes:
+
+**Bug Fixes:**
+
 * Client disconnects no longer "double-quit".
 * Units can no longer move over certain water tiles.
 * Checks for destroyed actors to ensure they don't try to perform actions after death.
@@ -1502,7 +1701,9 @@
 * Fix Iron Curtain.
 * Fixes for units entering a building from the east or south
 * MOTD no longer spits out garbage when behind a proxy needing web authentication.
-## RA Balance Tweaks:
+
+**RA Balance Tweaks:**
+
 * Airfield cost reduced from 1100 to 300
 * Yak cost increased from 800 to 1000
 * Mig cost increased from 1200 to 2000
@@ -1512,7 +1713,9 @@
 * Anti-air gun range increased from 6 to 10, spread increased from 3 to 5
 * Flack truck range increased from 6 to 8, spread increased from 3 to 5
 
-# 20101017
+20101017
+--------
+
 * Fix crash when repair indicator was visible, but the building got destroyed or sold
 * Fix crash if an actor got destroyed twice (blown up & sold, etc)
 * Fix putting units back in BADR and C17.
@@ -1551,7 +1754,9 @@
 * Increase speed of most C&C AA missiles
 * Reduce power requirement for RA AFLD from 50 to 20
 
-# 20101013
+20101013
+--------
+
 * Fix crash when ordering a helicopter to move while it was falling out of the sky
 * Add blue tiberium
 * Fix aircraft not showing up on radar
@@ -1571,7 +1776,9 @@
 * Add pchote's 'Tundra' 1v1 C&C SNOW! map
 * Lots of internal engine improvements
 
-# 20101009
+20101009
+--------
+
 * Fix 64bit Linux compatibility
 * Nerf C&C Attack Bike
 * Show mod info in server browser
@@ -1610,14 +1817,17 @@
 * Fix VS2010 compatibility
 * Fix the game getting screwed up when people leave
 
-# 20101002
+20101002
+--------
 * Fix various crashes
 * Fix CNC AI never building anything (it's still crap, but at least it does *something*)
 * Added shader fallbacks for Cg-2.1
 * Fix editor crashing on File->Open on Windows
 * Added scroll speed control (thanks, Gecko)
 
-# 20100922 through 20100922-4
+20100922 through 20100922-4
+---------------------------
+
 * Allow queuing of buildings when a building is ready to place
 * Change the pathfinder to use integers instead of floating point (fixes desync)
 * Create ui widgets on demand instead of at gamestart
@@ -1627,20 +1837,27 @@
 * Fix editor crash
 * Fix crash when a building being repaired is killed
 
-# 20100921 through 20100921-6
+20100921 through 20100921-6
+---------------------------
+
 * Add yet more logging to search for the packaged build desync
 
-# 20100920 through 20100920-7
+20100920 through 20100920-7
+---------------------------
 * Fix crash when building cnc weapons factory
 * Fix crash when harvester and refinery are killed by the same bullet (eg nuke)
 * Move several traits from engine into ra mod
 * Fix several editor bugs
 * Add a lot more logging to search for the packaged build desync
 
-# 20100919-2
+20100919-2
+----------
+
 * Fix crash when un/deploying a damaged mcv
 
-# 20100919
+20100919
+--------
+
 * Cache the power state of buildings for large performance gains
 * Changes to sync logging for large performance gains
 * Changes to shroud and ore rendering for large performace gains
@@ -1650,12 +1867,16 @@
 * Fix team selection in the game lobby
 * Don't change production tab when selecting enemy structures
 
-# 20100918-2 through 20100918-4
+20100918-2 through 20100918-4
+-----------------------------
+
 * Fix crashes in the map editor
 * Include menu and desktop shortcuts to the RPM package
 * Add debugging to track down a desync between packaged versions on .net vs packaged versions on mono
 
-# 20100918
+20100918
+--------
+
 * Fixed lots of crashes
 * AI only tries to attack players that exist (and not itself)
 * Fixed speed of idle animations
@@ -1673,7 +1894,9 @@
 * Fixed walkability of north rivermouth template in RA.
 * Added ability to export minimap as PNG from the editor
 
-# 20100914
+20100914
+--------
+
 * Infantry idle sequences for ra mod
 * Enable music player by default (requires scores.mix to be installed manually)
 * Flak truck for soviets in ra mod
@@ -1684,7 +1907,9 @@
 * Fixed broken rpm package
 * Create Debian packages
 
-# 20100910-2
+20100910-2
+----------
+
 * Fixed attacking helipads
 * Deployed more mirrors
 * Added idle animations in C&C
@@ -1715,7 +1940,9 @@
 * Add a loadscreen for C&C
 * Correctly back up MIX files when upgrading windows installs
 
-# 20100907
+20100907
+--------
+
 * Changed MiG prerequisites to AFLD+STEK
 * Removed KENN, build DOG directly from BARR now
 * Chronotank can only teleport when fully charged
@@ -1730,10 +1957,14 @@
 * If ordered to move to an unpathable cell, move somewhere nearby that is pathable instead
 * Fixed RPM linux package
 
-# 20100906-2
+20100906-2
+----------
+
 * Shows game version in main menu screen for windows and linux
 
-# 20100906
+20100906
+--------
+
 * Improvements to Render performance
 * Improved debugging for performance issues
 * "Give Exploration" developer-mode option
