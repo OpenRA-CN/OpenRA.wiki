@@ -6,10 +6,11 @@ h1. Welcome to the *☭ OpenRA* project.
 * [[Installation]]
 * [[Controls]]
 * [[Settings]]
+* [[Changelog]]
 
 h3. Community Resources
 
-* "Serverbrowser":http://openra.res0l.net/games/ -- List of current OpenRA games
+* "Serverbrowser":http://open-ra.org/games/ -- List of current OpenRA games
 * "Master Server Stats":http://openra.ipdx.ru/graphs.html -- Player activity graphs
 * "Live Server Map":http://res0l.net/src/LiveORA/map.html -- Where are currently online servers hosted?
 * "OpenRA - Resources":http://resource.openra.net -- Exchange units, maps and replays
