@@ -213,6 +213,7 @@ Next Release
 * Run `OpenRA.Utility.exe --upgrade-mod <mod> 20131223` to automatically upgrade mod rules.
 * Run `OpenRA.Utility.exe --upgrade-map <map path> 20131223` to automatically upgrade custom map rules.
 * Mods must add `WithBuildingPlacedAnimation` or `WithBuildingPlacedOverlay` to restore the construction yard crane animation. [#5124]
+* Mods must add the new `StartGameNotification` to restore the "battle control initialized" notification. [#4999]
 * Added a new trait Demolishable for buildings to handle the C4 demolition.
 * Mods that use custom TileSize must specify both width and height.
 * If you spot black tiles in your Dune 2000 ARRAKIS maps, replace them with the remaining sand and rock tiles. Go to Map → Fix Open Areas to randomize them.
