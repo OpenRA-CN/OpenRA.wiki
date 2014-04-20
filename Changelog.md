@@ -41,6 +41,7 @@ Next Release
 * Moved Create Game and Direct Connect facilities to the server browser.
 * Added skirmish mode to RA and D2k to complement TD's skirmish mode.
 * Added an Extras submenu for miscellaneous game extras.
+* Added a singleplayer mission menu.
 
 ***Dune 2000:***
 
@@ -56,7 +57,7 @@ Next Release
 * Fixed unclickable area on the right edge of the production palette.
 * Buildings now throw damaging shrapnel when they explode.
 * Airstrike will now reveal (only) the target area when it strikes.
-* Improved animations for the construction yard crane. [#5124]
+* Improved animations for the construction yard and outpost. [#5124, #5138]
 
 **Red Alert:**
 
@@ -114,7 +115,7 @@ Next Release
 * Removed Mobile Radar Jammer's jamming effect for allied missiles.
 * Increased the HP of husks from 140 to 280.
 * Fixed incorrect Red Alert dialog corners.
-* Added a singleplayer mission menu.
+* Gap generators stop spinning when disabled. [#5138]
 
 **Tiberian Dawn:**
 * Engineers can now regain control over husks.
@@ -145,8 +146,8 @@ Next Release
 * The chance of artillery exploding on death has been reduced from 100% to 75%.
 * Fixed Chinook being unable to land on tiberium.
 * Commando will no longer shoot at vehicles or buildings.
-* Added a singleplayer mission menu.
 * Tech structures no longer count towards victory/loss. [#5146]
+* Comm. Center and Advanced Comm. Center radar dishes stop spinning during low power. [#5138]
 
 **Engine:**
 * The contents of OpenRA.FileFormats.dll have been merged into OpenRA.Game.exe, and namespaces reorganized.
