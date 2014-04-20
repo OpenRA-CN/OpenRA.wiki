@@ -5,6 +5,7 @@ Next Release
 
 * Added the ability to place map beacons for highlighting areas to teammates (Hotkey: F9).
 * The default pause hotkey has changed to F8.
+* Added a hotkey toggle for pixel toggling (default .) [#5142]
 * Structures under attack and friendly superweapon launch targets will now be highlighted on the radar.
 * Fixed unloading passengers moving unnecessarily far from their transport.
 * Fixed the unload cursor sometimes being displayed for transports even when they were unable to unload.
