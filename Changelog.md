@@ -56,6 +56,7 @@ Next Release
 * Fixed unclickable area on the right edge of the production palette.
 * Buildings now throw damaging shrapnel when they explode.
 * Airstrike will now reveal (only) the target area when it strikes.
+* Improved animations for the construction yard crane. [#5124]
 
 **Red Alert:**
 
@@ -209,6 +210,7 @@ Next Release
 * system.yaml has been split into four files for all mods: misc.yaml, ai.yaml, player.yaml and world.yaml.
 * Run `OpenRA.Utility.exe --upgrade-mod <mod> 20131223` to automatically upgrade mod rules.
 * Run `OpenRA.Utility.exe --upgrade-map <map path> 20131223` to automatically upgrade custom map rules.
+* Mods must add `WithBuildingPlacedAnimation` or `WithBuildingPlacedOverlay` to restore the construction yard crane animation. [#5124]
 * Added a new trait Demolishable for buildings to handle the C4 demolition.
 * Mods that use custom TileSize must specify both width and height.
 * If you spot black tiles in your Dune 2000 ARRAKIS maps, replace them with the remaining sand and rock tiles. Go to Map → Fix Open Areas to randomize them.
