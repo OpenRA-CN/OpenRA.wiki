@@ -204,6 +204,7 @@ Next Release
 * Fixed broken FreeType 2 dependency for Fedora RPM.
 * Added SDL 2 as a dependency for the RPM package.
 * Added a counterpart to the Makefile for Windows users.
+* `make clean` will now remove the intermediate files created by MonoDevelop. [#5089, #5128]
 
 **Mod / Custom map compatibility:**
 * Altitude is no longer parsed from actor templates in maps. Specify CenterPosition instead.
