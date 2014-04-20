@@ -145,6 +145,7 @@ Next Release
 * Fixed Chinook being unable to land on tiberium.
 * Commando will no longer shoot at vehicles or buildings.
 * Added a singleplayer mission menu.
+* Tech structures no longer count towards victory/loss. [#5146]
 
 **Engine:**
 * The contents of OpenRA.FileFormats.dll have been merged into OpenRA.Game.exe, and namespaces reorganized.
