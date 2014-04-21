@@ -120,6 +120,42 @@ Next Release
 * Removed redundant AI types: "Test AI", "High-Tech AI", "Long-Range AI", "Tank AI". [#4613]
 
 **Tiberian Dawn:**
+* Nuke fixed (was broken and weak). Now it can destroy a Construction yard again, and possibly surrounding smaller buildings.
+* Obelisk of Light now fires continuously every 3.6 seconds instead of its unintentionally much longer delay. First shot only requires 2 second charge-up.
+* Tiberium now hurts veteran units properly
+
+Balance Changes: (see http://pastebin.com/S80X5Rfe for every detail)
+* Guard tower nerfed vs. infantry and light vehicles. Does much lower damage, but with higher spread.
+* All advanced towers have had their range reduced to 7.
+* Reduced Gun Turret vision from 7 to 6.
+* SAM site range & vision reduced to 8.
+* Cloak detection range of guard towers/turret reduced to 3. Cloak detection range of Advanced Guard Tower, Obelisk and Communication Centers reduced to 5.
+* Mammoth Tank HP reduced 900 -> 800
+* Nod Artillery significantly buffed, especially vs. heavy armor and buildings.
+* Orca reload time reduced from 24 seconds to 12 sec. ROF slightly increased.
+* Orca buffed vs. Heavy armor
+* Flame Tank gets heavy armor, HP adjusted downward from 350 to 300. Buffed vs. light vehicles, cost reduced from $800 to 600.
+* Humvee/buggy buffed a bit vs. infantry.
+* Flamethrower infantry slowed to same speed as rifleman (making grenadier the only fast basic infantry unit)
+* APC nerfed a bit vs. light vehicles.
+* Tank HP buffs: Light tank raised from 300 HP -> 360. Medium tank raised from 400 HP -> 450.
+* All tank guns' damage vs. buildings increased from 75% -> 100%
+* Stealth tank damage vs. buildings increased from 50% -> 75%.
+* Guard tower cost increased from $500 -> $600
+* Grenadier range reduced from 5 to 4. Grenade speed lowered. Spread on explosion increased.
+* Air Strikes can now destroy guard towers and turrets again, but little else.
+* Probability of infantry avoiding being crushed raised from 50% to 67%
+* Infantry more likely to walk through tiberium now, since its damage is lower than before
+* Refineries can now support 3 harvesters operating nearby instead of only 2. (unloading time was reduced, and in exchange, harvesters spend more time collecting tiberium.)
+* Refinery power consumption increased from 30 -> 50
+* Harvester cost reduced from $1200 -> $1000
+* Barracks/Hand of Nod cost increased from $300 -> $500.
+* Power plant cost increased from $300 -> $500 (adv. power plant also proportionately increased)
+* Low-power slowdown of Construction Yard's building queue made 1/2 instead of 1/3
+* The chance of artillery exploding on death has been reduced from 100% to 75%.
+
+* Fixed Chinook being unable to land on tiberium.
+* Commando will no longer shoot at vehicles or buildings.
 * Engineers can now regain control over husks.
 * Chinook rotors now counter-rotate.
 * Commando can now plant C4 on bridges.
@@ -128,16 +164,12 @@ Next Release
 * Changed Nod Obelisk HP to 600 from 400, same as Advanced Guard Tower
 * Fixed dinosaurs not being able to collect crates.
 * A10 air strike and the ion cannon will now reveal (only) the target area when they strike.
-* Reduced Guard Tower vision from 7 to 6.
 * Increased Guard Tower build time from 12 seconds to 24 seconds.
-* Reduced Gun Turret vision from 7 to 6.
 * Increased Gun Turret build time from 15 seconds to 30 seconds.
 * Increased Sam Site build time from 18 seconds to 36 seconds.
-* Reduced Advanced Guard Tower vision from 9 to 7.
 * Increased Advanced Guard Tower build time from 24 seconds to 48 seconds.
-* Reduced Obelisk vision from 8 to 7.
 * Increased Obelisk build time from 36 seconds to 52 seconds.
-* Decreased Tiberium damage rate by a factor of 3.
+* Decreased Tiberium damage rate by a factor of 2.
 * Decreased Visceroid health by 25% and removed their ability to gain experience.
 * Increased the chance of Tiberium or chemical deaths spawning a Visceroid from 2% to 10%.
 * Increased Obelisk of Light laser damage from 200 to 360.
@@ -145,9 +177,6 @@ Next Release
 * Replaced or improved several mouse cursors.
 * Added Minibibs for bibless buildings.
 * The Construction Yard fans now turn in the color picker preview.
-* The chance of artillery exploding on death has been reduced from 100% to 75%.
-* Fixed Chinook being unable to land on tiberium.
-* Commando will no longer shoot at vehicles or buildings.
 * Tech structures no longer count towards victory/loss. [#5146]
 * Comm. Center and Advanced Comm. Center radar dishes stop spinning during low power. [#5138]
 * Renamed "Easy AI" to "Cabal", "Normal AI" to "Watson", and "Hard AI" to "HAL 9001". [#4613]
