@@ -13,58 +13,59 @@ The properties available on an actor will depend on the traits that it defines i
 A full list of the available global tables and actor properties are listed below.
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Global Tables</th></tr>
 <tr><th colspan="2" width="100%">Actor</th></tr>
-<tr><td align="center" width="50%"><strong>Actor Create(string type, bool addToWorld, LuaTable initTable)</strong></td><td>Create a new actor. initTable specifies a list of key-value pairs that definite initial parameters for the actor's traits</td></tr>
+<tr><td align="right" width="50%"><strong>Actor Create(string type, bool addToWorld, LuaTable initTable)</strong></td><td>Create a new actor. initTable specifies a list of key-value pairs that definite initial parameters for the actor's traits</td></tr>
 <tr><th colspan="2" width="100%">CPos</th></tr>
-<tr><td align="center" width="50%"><strong>CPos New(int x, int y)</strong></td><td>Create a new CPos with the specified coordinates.</td></tr>
-<tr><td align="center" width="50%"><strong>CPos Zero { get; }</strong></td><td>The cell coordinate origin.</td></tr>
+<tr><td align="right" width="50%"><strong>CPos New(int x, int y)</strong></td><td>Create a new CPos with the specified coordinates.</td></tr>
+<tr><td align="right" width="50%"><strong>CPos Zero { get; }</strong></td><td>The cell coordinate origin.</td></tr>
 <tr><th colspan="2" width="100%">CVec</th></tr>
-<tr><td align="center" width="50%"><strong>CVec New(int x, int y)</strong></td><td>Create a new CPos with the specified coordinates.</td></tr>
-<tr><td align="center" width="50%"><strong>CVec Zero { get; }</strong></td><td>The cell zero-vector.</td></tr>
+<tr><td align="right" width="50%"><strong>CVec New(int x, int y)</strong></td><td>Create a new CPos with the specified coordinates.</td></tr>
+<tr><td align="right" width="50%"><strong>CVec Zero { get; }</strong></td><td>The cell zero-vector.</td></tr>
 <tr><th colspan="2" width="100%">Map</th></tr>
-<tr><td align="center" width="50%"><strong>LuaTable ActorsInCircle(WPos location, WRange radius, LuaFunction filter)</strong></td><td></td></tr>
-<tr><td align="center" width="50%"><strong>LuaTable ExpandFootprint(LuaTable cells, bool allowDiagonal)</strong></td><td></td></tr>
-<tr><td align="center" width="50%"><strong>CPos RandomCell()</strong></td><td></td></tr>
-<tr><td align="center" width="50%"><strong>CPos RandomEdgeCell()</strong></td><td></td></tr>
-<tr><td align="center" width="50%"><strong>bool IsSinglePlayer(string name)</strong></td><td></td></tr>
-<tr><td align="center" width="50%"><strong>Actor NamedActor(string actorName)</strong></td><td></td></tr>
-<tr><td align="center" width="50%"><strong>bool IsNamedActor(Actor actor)</strong></td><td></td></tr>
-<tr><td align="center" width="50%"><strong>void RunAfterDelay(int delay, LuaFunction function)</strong></td><td></td></tr>
-<tr><td align="center" width="50%"><strong>string GetDifficulty()</strong></td><td></td></tr>
-<tr><td align="center" width="50%"><strong>void SetWinState(Player player, string winState)</strong></td><td></td></tr>
-<tr><td align="center" width="50%"><strong>int RandomInteger(int low, int high)</strong></td><td></td></tr>
-<tr><td align="center" width="50%"><strong>LuaTable NamedActors { get; }</strong></td><td></td></tr>
-<tr><td align="center" width="50%"><strong>WPos ViewportPosition { get; set; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>LuaTable ActorsInCircle(WPos location, WRange radius, LuaFunction filter)</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>LuaTable ExpandFootprint(LuaTable cells, bool allowDiagonal)</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>CPos RandomCell()</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>CPos RandomEdgeCell()</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>bool IsSinglePlayer(string name)</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Actor NamedActor(string actorName)</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>bool IsNamedActor(Actor actor)</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>void RunAfterDelay(int delay, LuaFunction function)</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>string GetDifficulty()</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>void SetWinState(Player player, string winState)</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>int RandomInteger(int low, int high)</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>LuaTable NamedActors { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>WPos ViewportPosition { get; set; }</strong></td><td></td></tr>
 <tr><th colspan="2" width="100%">Player</th></tr>
-<tr><td align="center" width="50%"><strong>Player GetPlayer(string name)</strong></td><td></td></tr>
-<tr><td align="center" width="50%"><strong>LuaTable GetPlayers(LuaFunction filter)</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Player GetPlayer(string name)</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>LuaTable GetPlayers(LuaFunction filter)</strong></td><td></td></tr>
 <tr><th colspan="2" width="100%">SupportPower</th></tr>
-<tr><td align="center" width="50%"><strong>void Chronoshift(LuaTable unitLocationPairs, Actor chronosphere, int duration, bool killCargo)</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>void Chronoshift(LuaTable unitLocationPairs, Actor chronosphere, int duration, bool killCargo)</strong></td><td></td></tr>
 <tr><th colspan="2" width="100%">Utils</th></tr>
-<tr><td align="center" width="50%"><strong>void Do(LuaTable table, LuaFunction func)</strong></td><td></td></tr>
-<tr><td align="center" width="50%"><strong>bool Any(LuaTable table, LuaFunction func)</strong></td><td></td></tr>
-<tr><td align="center" width="50%"><strong>bool All(LuaTable table, LuaFunction func)</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>void Do(LuaTable table, LuaFunction func)</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>bool Any(LuaTable table, LuaFunction func)</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>bool All(LuaTable table, LuaFunction func)</strong></td><td></td></tr>
 <tr><th colspan="2" width="100%">WPos</th></tr>
-<tr><td align="center" width="50%"><strong>WPos New(int x, int y, int z)</strong></td><td>Create a new CPos with the specified coordinates.</td></tr>
-<tr><td align="center" width="50%"><strong>WPos Zero { get; }</strong></td><td>The world coordinate origin.</td></tr>
+<tr><td align="right" width="50%"><strong>WPos New(int x, int y, int z)</strong></td><td>Create a new CPos with the specified coordinates.</td></tr>
+<tr><td align="right" width="50%"><strong>WPos Zero { get; }</strong></td><td>The world coordinate origin.</td></tr>
 <tr><th colspan="2" width="100%">WVec</th></tr>
-<tr><td align="center" width="50%"><strong>WVec New(int x, int y, int z)</strong></td><td>Create a new CPos with the specified coordinates.</td></tr>
-<tr><td align="center" width="50%"><strong>WVec Zero { get; }</strong></td><td>The world zero-vector.</td></tr>
+<tr><td align="right" width="50%"><strong>WVec New(int x, int y, int z)</strong></td><td>Create a new CPos with the specified coordinates.</td></tr>
+<tr><td align="right" width="50%"><strong>WVec Zero { get; }</strong></td><td>The world zero-vector.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Actor Properties</th></tr>
-<tr><td colspan="2"><strong>Unsorted</strong></td></tr>
-<tr><td width="50%" align="right"><strong>bool BuildImmediately(string actorType)</strong></td><td>
-Build a unit immediately, ignoring the production queue. Returns false if the production was blocked
+<tr><td colspan="2" align="center"><strong>Cargo</strong></td></tr>
+<tr><td width="50%" align="right"><strong>void LoadPassenger(Actor self, Actor a)</strong></td><td>
+Teleport an existing actor inside this transport
 <br />
-<b>Requires Trait:</b> Production
+<b>Requires Trait:</b> Cargo
 </td></tr>
+<tr><td colspan="2" align="center"><strong>Combat</strong></td></tr>
+<tr><td width="50%" align="right"><strong>void Hunt()</strong></td><td>
+Seek out and attack nearby targets
+<br />
+<b>Requires Traits:</b> AttackBase, IMove
+</td></tr>
+<tr><td colspan="2" align="center"><strong>General</strong></td></tr>
 <tr><td width="50%" align="right"><strong>void CallFunc(LuaFunction func)</strong></td><td>
 Run an arbitrary lua function
-</td></tr>
-<tr><td width="50%" align="right"><strong>bool CanGiveOre(int amount)</strong></td><td>
-<b>Requires Trait:</b> PlayerResources
-</td></tr>
-<tr><td width="50%" align="right"><strong>int Cash { get; }</strong></td><td>
-<b>Requires Trait:</b> PlayerResources
 </td></tr>
 <tr><td width="50%" align="right"><strong>WPos CenterPosition { get; }</strong></td><td>
 The actor position in world coordinates.
@@ -72,21 +73,10 @@ The actor position in world coordinates.
 <tr><td width="50%" align="right"><strong>int Facing { get; }</strong></td><td>
 The direction that the actor is facing.
 </td></tr>
-<tr><td width="50%" align="right"><strong>void GiveCash(int num)</strong></td><td>
-<b>Requires Trait:</b> PlayerResources
-</td></tr>
-<tr><td width="50%" align="right"><strong>void GiveOre(int num)</strong></td><td>
-<b>Requires Trait:</b> PlayerResources
-</td></tr>
 <tr><td width="50%" align="right"><strong>int Health { get; set; }</strong></td><td>
 Current health
 <br />
 <b>Requires Trait:</b> Health
-</td></tr>
-<tr><td width="50%" align="right"><strong>void Hunt()</strong></td><td>
-Seek out and attack nearby targets
-<br />
-<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsDead { get; }</strong></td><td>
 Maximum health
@@ -99,11 +89,6 @@ Specifies whether the actor is idle (not performing any activities).
 <tr><td width="50%" align="right"><strong>bool IsInWorld { get; }</strong></td><td>
 Specifies whether the actor is in the world.
 </td></tr>
-<tr><td width="50%" align="right"><strong>void LoadPassenger(Actor self, Actor a)</strong></td><td>
-Teleport an existing actor inside this transport
-<br />
-<b>Requires Trait:</b> Cargo
-</td></tr>
 <tr><td width="50%" align="right"><strong>CPos Location { get; }</strong></td><td>
 The actor position in cell coordinates.
 </td></tr>
@@ -112,32 +97,52 @@ Maximum health
 <br />
 <b>Requires Trait:</b> Health
 </td></tr>
+<tr><td width="50%" align="right"><strong>Player Owner { get; }</strong></td><td>
+The player that owns the actor.
+</td></tr>
+<tr><td width="50%" align="right"><strong>void Stop()</strong></td><td>
+Attempt to cancel any active activities
+</td></tr>
+<tr><td width="50%" align="right"><strong>void Teleport(CPos cell)</strong></td><td>
+Instantly moves the actor to the specified cell
+</td></tr>
+<tr><td colspan="2" align="center"><strong>Movement</strong></td></tr>
 <tr><td width="50%" align="right"><strong>void Move(CPos cell)</strong></td><td>
 Moves within the cell grid
 <br />
 <b>Requires Trait:</b> Mobile
-</td></tr>
-<tr><td width="50%" align="right"><strong>int Ore { get; }</strong></td><td>
-<b>Requires Trait:</b> PlayerResources
-</td></tr>
-<tr><td width="50%" align="right"><strong>Player Owner { get; }</strong></td><td>
-The player that owns the actor.
 </td></tr>
 <tr><td width="50%" align="right"><strong>void ScriptedMove(CPos cell)</strong></td><td>
 Moves within the cell grid, ignoring lane biases
 <br />
 <b>Requires Trait:</b> Mobile
 </td></tr>
-<tr><td width="50%" align="right"><strong>void Stop()</strong></td><td>
-Attempt to cancel any active activities
+<tr><td colspan="2" align="center"><strong>Production</strong></td></tr>
+<tr><td width="50%" align="right"><strong>bool BuildImmediately(string actorType)</strong></td><td>
+Build a unit immediately, ignoring the production queue. Returns false if the production was blocked
+<br />
+<b>Requires Trait:</b> Production
+</td></tr>
+<tr><td colspan="2" align="center"><strong>Resources</strong></td></tr>
+<tr><td width="50%" align="right"><strong>bool CanGiveOre(int amount)</strong></td><td>
+<b>Requires Trait:</b> PlayerResources
+</td></tr>
+<tr><td width="50%" align="right"><strong>int Cash { get; }</strong></td><td>
+<b>Requires Trait:</b> PlayerResources
+</td></tr>
+<tr><td width="50%" align="right"><strong>void GiveCash(int num)</strong></td><td>
+<b>Requires Trait:</b> PlayerResources
+</td></tr>
+<tr><td width="50%" align="right"><strong>void GiveOre(int num)</strong></td><td>
+<b>Requires Trait:</b> PlayerResources
+</td></tr>
+<tr><td width="50%" align="right"><strong>int Ore { get; }</strong></td><td>
+<b>Requires Trait:</b> PlayerResources
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool TakeCash(int num)</strong></td><td>
 <b>Requires Trait:</b> PlayerResources
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool TakeOre(int num)</strong></td><td>
 <b>Requires Trait:</b> PlayerResources
-</td></tr>
-<tr><td width="50%" align="right"><strong>void Teleport(CPos cell)</strong></td><td>
-Instantly moves the actor to the specified cell
 </td></tr>
 </table>
