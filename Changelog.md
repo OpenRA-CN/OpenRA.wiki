@@ -124,7 +124,7 @@ Next Release
 * Obelisk of Light now fires continuously every 3.6 seconds instead of its unintentionally much longer delay. First shot only requires 2 second charge-up.
 * Tiberium now hurts veteran units properly
 
-Balance Changes: (see http://pastebin.com/S80X5Rfe for every detail)
+Balance Changes: (Main ones listed here. See http://pastebin.com/S80X5Rfe for every detail)
 * Guard tower nerfed vs. infantry and light vehicles. Does much lower damage, but with higher spread.
 * All advanced towers have had their range reduced to 7.
 * Reduced Gun Turret vision from 7 to 6.
