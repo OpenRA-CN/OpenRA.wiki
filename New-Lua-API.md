@@ -5,9 +5,9 @@ These scripts run in a sandbox which prevent unsafe functions (e.g. OS or file a
 
 Scripts can interact with the game engine in two ways:
 * Global tables provide functions for creating engine objects, and performing other tasks.
-They exist in the global namespace, and their functions can be called directly using ```<table name>.<function name>```.
-* Individual actors expose a collection of properties that query information of modify their state.
-The properties available on an actor will depend on the traits that it defines in the mod/map rules, and can be called on the actor using can be called directly using ```<actor reference>.<property name>```.
+They exist in the global namespace, and can be called directly using ```<table name>.<function name>```.
+* Individual actors expose a collection of properties and commands that query information of modify their state.
+Some commands, marked as <em>queued activity</em>, do not occur immediately.  Activities are queued on the actor, and run in sequence until they are complete, or the Stop command is called.  The properties and commands available on each actor will differ depending on the traits that they include in the mod and/or map rules.
 
 
 A full list of the available global tables and actor properties are listed below.
@@ -60,11 +60,15 @@ A full list of the available global tables and actor properties are listed below
 <tr><td width="50%" align="right"><strong>void Hunt()</strong></td><td>
 Seek out and attack nearby targets.
 <br />
+<em>Queued Activity</em>
+<br />
 <b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 <tr><td colspan="2" align="center"><strong>General</strong></td></tr>
 <tr><td width="50%" align="right"><strong>void CallFunc(LuaFunction func)</strong></td><td>
 Run an arbitrary lua function.
+<br />
+<em>Queued Activity</em>
 </td></tr>
 <tr><td width="50%" align="right"><strong>WPos CenterPosition { get; }</strong></td><td>
 The actor position in world coordinates.
@@ -107,15 +111,21 @@ Attempt to cancel any active activities.
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Teleport(CPos cell)</strong></td><td>
 Instantly moves the actor to the specified cell.
+<br />
+<em>Queued Activity</em>
 </td></tr>
 <tr><td colspan="2" align="center"><strong>Movement</strong></td></tr>
 <tr><td width="50%" align="right"><strong>void Move(CPos cell)</strong></td><td>
 Moves within the cell grid.
 <br />
+<em>Queued Activity</em>
+<br />
 <b>Requires Trait:</b> Mobile
 </td></tr>
 <tr><td width="50%" align="right"><strong>void ScriptedMove(CPos cell)</strong></td><td>
 Moves within the cell grid, ignoring lane biases.
+<br />
+<em>Queued Activity</em>
 <br />
 <b>Requires Trait:</b> Mobile
 </td></tr>
@@ -153,7 +163,9 @@ Teleport an existing actor inside this transport.
 <b>Requires Trait:</b> Cargo
 </td></tr>
 <tr><td width="50%" align="right"><strong>void UnloadPassengers()</strong></td><td>
-Command transport to unload passengers. If there is insufficient space, then the transport will wait until space becomes free.
+Command transport to unload passengers.
+<br />
+<em>Queued Activity</em>
 <br />
 <b>Requires Trait:</b> Cargo
 </td></tr>
