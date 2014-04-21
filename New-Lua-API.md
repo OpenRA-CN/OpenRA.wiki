@@ -13,12 +13,12 @@ The properties available on an actor will depend on the traits that it defines i
 A full list of the available global tables and actor properties are listed below.
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Global Tables</th></tr>
 <tr><th colspan="2" width="100%">Actor</th></tr>
-<tr><td align="right" width="50%"><strong>Actor Create(string type, bool addToWorld, LuaTable initTable)</strong></td><td>Create a new actor. initTable specifies a list of key-value pairs that definite initial parameters for the actor's traits</td></tr>
+<tr><td align="right" width="50%"><strong>Actor Create(string type, bool addToWorld, LuaTable initTable)</strong></td><td>Create a new actor. initTable specifies a list of key-value pairs that definite initial parameters for the actor's traits.</td></tr>
 <tr><th colspan="2" width="100%">CPos</th></tr>
 <tr><td align="right" width="50%"><strong>CPos New(int x, int y)</strong></td><td>Create a new CPos with the specified coordinates.</td></tr>
 <tr><td align="right" width="50%"><strong>CPos Zero { get; }</strong></td><td>The cell coordinate origin.</td></tr>
 <tr><th colspan="2" width="100%">CVec</th></tr>
-<tr><td align="right" width="50%"><strong>CVec New(int x, int y)</strong></td><td>Create a new CPos with the specified coordinates.</td></tr>
+<tr><td align="right" width="50%"><strong>CVec New(int x, int y)</strong></td><td>Create a new CVec with the specified coordinates.</td></tr>
 <tr><td align="right" width="50%"><strong>CVec Zero { get; }</strong></td><td>The cell zero-vector.</td></tr>
 <tr><th colspan="2" width="100%">Map</th></tr>
 <tr><td align="right" width="50%"><strong>LuaTable ActorsInCircle(WPos location, WRange radius, LuaFunction filter)</strong></td><td></td></tr>
@@ -39,33 +39,32 @@ A full list of the available global tables and actor properties are listed below
 <tr><td align="right" width="50%"><strong>LuaTable GetPlayers(LuaFunction filter)</strong></td><td></td></tr>
 <tr><th colspan="2" width="100%">SupportPower</th></tr>
 <tr><td align="right" width="50%"><strong>void Chronoshift(LuaTable unitLocationPairs, Actor chronosphere, int duration, bool killCargo)</strong></td><td></td></tr>
+<tr><th colspan="2" width="100%">Trigger</th></tr>
+<tr><td align="right" width="50%"><strong>void OnIdle(Actor a, LuaFunction func)</strong></td><td>Call a function each tick that the actor is idle. The callback function will be called as func(Actor self).</td></tr>
+<tr><td align="right" width="50%"><strong>void OnDamaged(Actor a, LuaFunction func)</strong></td><td>Call a function when the actor is damaged. The callback function will be called as func(Actor self, Actor attacker).</td></tr>
+<tr><td align="right" width="50%"><strong>void OnKilled(Actor a, LuaFunction func)</strong></td><td>Call a function when the actor is killed. The callback function will be called as func(Actor self, Actor killer).</td></tr>
+<tr><td align="right" width="50%"><strong>void OnProduction(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor produces another actor. The callback function will be called as func(Actor producer, Actor produced).</td></tr>
 <tr><th colspan="2" width="100%">Utils</th></tr>
 <tr><td align="right" width="50%"><strong>void Do(LuaTable table, LuaFunction func)</strong></td><td></td></tr>
 <tr><td align="right" width="50%"><strong>bool Any(LuaTable table, LuaFunction func)</strong></td><td></td></tr>
 <tr><td align="right" width="50%"><strong>bool All(LuaTable table, LuaFunction func)</strong></td><td></td></tr>
 <tr><th colspan="2" width="100%">WPos</th></tr>
-<tr><td align="right" width="50%"><strong>WPos New(int x, int y, int z)</strong></td><td>Create a new CPos with the specified coordinates.</td></tr>
+<tr><td align="right" width="50%"><strong>WPos New(int x, int y, int z)</strong></td><td>Create a new WPos with the specified coordinates.</td></tr>
 <tr><td align="right" width="50%"><strong>WPos Zero { get; }</strong></td><td>The world coordinate origin.</td></tr>
 <tr><th colspan="2" width="100%">WVec</th></tr>
-<tr><td align="right" width="50%"><strong>WVec New(int x, int y, int z)</strong></td><td>Create a new CPos with the specified coordinates.</td></tr>
+<tr><td align="right" width="50%"><strong>WVec New(int x, int y, int z)</strong></td><td>Create a new WVec with the specified coordinates.</td></tr>
 <tr><td align="right" width="50%"><strong>WVec Zero { get; }</strong></td><td>The world zero-vector.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Actor Properties</th></tr>
-<tr><td colspan="2" align="center"><strong>Cargo</strong></td></tr>
-<tr><td width="50%" align="right"><strong>void LoadPassenger(Actor self, Actor a)</strong></td><td>
-Teleport an existing actor inside this transport
-<br />
-<b>Requires Trait:</b> Cargo
-</td></tr>
 <tr><td colspan="2" align="center"><strong>Combat</strong></td></tr>
 <tr><td width="50%" align="right"><strong>void Hunt()</strong></td><td>
-Seek out and attack nearby targets
+Seek out and attack nearby targets.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 <tr><td colspan="2" align="center"><strong>General</strong></td></tr>
 <tr><td width="50%" align="right"><strong>void CallFunc(LuaFunction func)</strong></td><td>
-Run an arbitrary lua function
+Run an arbitrary lua function.
 </td></tr>
 <tr><td width="50%" align="right"><strong>WPos CenterPosition { get; }</strong></td><td>
 The actor position in world coordinates.
@@ -73,13 +72,16 @@ The actor position in world coordinates.
 <tr><td width="50%" align="right"><strong>int Facing { get; }</strong></td><td>
 The direction that the actor is facing.
 </td></tr>
+<tr><td width="50%" align="right"><strong>bool HasProperty(string name)</strong></td><td>
+Test whether an actor has a specific property.
+</td></tr>
 <tr><td width="50%" align="right"><strong>int Health { get; set; }</strong></td><td>
-Current health
+Current health of the actor.
 <br />
 <b>Requires Trait:</b> Health
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsDead { get; }</strong></td><td>
-Maximum health
+Specifies whether the actor is alive or dead.
 <br />
 <b>Requires Trait:</b> Health
 </td></tr>
@@ -93,7 +95,7 @@ Specifies whether the actor is in the world.
 The actor position in cell coordinates.
 </td></tr>
 <tr><td width="50%" align="right"><strong>int MaxHealth { get; }</strong></td><td>
-Maximum health
+Maximum health of the actor.
 <br />
 <b>Requires Trait:</b> Health
 </td></tr>
@@ -101,48 +103,58 @@ Maximum health
 The player that owns the actor.
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Stop()</strong></td><td>
-Attempt to cancel any active activities
+Attempt to cancel any active activities.
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Teleport(CPos cell)</strong></td><td>
-Instantly moves the actor to the specified cell
+Instantly moves the actor to the specified cell.
 </td></tr>
 <tr><td colspan="2" align="center"><strong>Movement</strong></td></tr>
 <tr><td width="50%" align="right"><strong>void Move(CPos cell)</strong></td><td>
-Moves within the cell grid
+Moves within the cell grid.
 <br />
 <b>Requires Trait:</b> Mobile
 </td></tr>
 <tr><td width="50%" align="right"><strong>void ScriptedMove(CPos cell)</strong></td><td>
-Moves within the cell grid, ignoring lane biases
+Moves within the cell grid, ignoring lane biases.
 <br />
 <b>Requires Trait:</b> Mobile
 </td></tr>
 <tr><td colspan="2" align="center"><strong>Production</strong></td></tr>
 <tr><td width="50%" align="right"><strong>bool BuildImmediately(string actorType)</strong></td><td>
-Build a unit immediately, ignoring the production queue. Returns false if the production was blocked
+Build a unit immediately, ignoring the production queue. Returns false if the production was blocked.
 <br />
 <b>Requires Trait:</b> Production
 </td></tr>
 <tr><td colspan="2" align="center"><strong>Resources</strong></td></tr>
-<tr><td width="50%" align="right"><strong>bool CanGiveOre(int amount)</strong></td><td>
+<tr><td width="50%" align="right"><strong>int Cash { get; set; }</strong></td><td>
+The amount of cash held by the player.
+<br />
 <b>Requires Trait:</b> PlayerResources
 </td></tr>
-<tr><td width="50%" align="right"><strong>int Cash { get; }</strong></td><td>
+<tr><td width="50%" align="right"><strong>int ResourceCapacity { get; }</strong></td><td>
+The maximum resource storage of the player.
+<br />
 <b>Requires Trait:</b> PlayerResources
 </td></tr>
-<tr><td width="50%" align="right"><strong>void GiveCash(int num)</strong></td><td>
+<tr><td width="50%" align="right"><strong>int Resources { get; set; }</strong></td><td>
+The amount of harvestable resources held by the player.
+<br />
 <b>Requires Trait:</b> PlayerResources
 </td></tr>
-<tr><td width="50%" align="right"><strong>void GiveOre(int num)</strong></td><td>
-<b>Requires Trait:</b> PlayerResources
+<tr><td colspan="2" align="center"><strong>Transports</strong></td></tr>
+<tr><td width="50%" align="right"><strong>bool HasPassengers { get; }</strong></td><td>
+Specifies whether transport has any passengers.
+<br />
+<b>Requires Trait:</b> Cargo
 </td></tr>
-<tr><td width="50%" align="right"><strong>int Ore { get; }</strong></td><td>
-<b>Requires Trait:</b> PlayerResources
+<tr><td width="50%" align="right"><strong>void LoadPassenger(Actor a)</strong></td><td>
+Teleport an existing actor inside this transport.
+<br />
+<b>Requires Trait:</b> Cargo
 </td></tr>
-<tr><td width="50%" align="right"><strong>bool TakeCash(int num)</strong></td><td>
-<b>Requires Trait:</b> PlayerResources
-</td></tr>
-<tr><td width="50%" align="right"><strong>bool TakeOre(int num)</strong></td><td>
-<b>Requires Trait:</b> PlayerResources
+<tr><td width="50%" align="right"><strong>void UnloadPassengers()</strong></td><td>
+Command transport to unload passengers. If there is insufficient space, then the transport will wait until space becomes free.
+<br />
+<b>Requires Trait:</b> Cargo
 </td></tr>
 </table>
