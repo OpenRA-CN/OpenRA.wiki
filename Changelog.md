@@ -116,6 +116,8 @@ Next Release
 * Increased the HP of husks from 140 to 280.
 * Fixed incorrect Red Alert dialog corners.
 * Gap generators stop spinning when disabled. [#5138]
+* Renamed "Easy AI" to "Rush AI", "Hard AI" to "Turtle AI", and "Island Map AI" to "Naval AI". [#4613]
+* Removed redundant AI types: "Test AI", "High-Tech AI", "Long-Range AI", "Tank AI". [#4613]
 
 **Tiberian Dawn:**
 * Engineers can now regain control over husks.
@@ -148,6 +150,7 @@ Next Release
 * Commando will no longer shoot at vehicles or buildings.
 * Tech structures no longer count towards victory/loss. [#5146]
 * Comm. Center and Advanced Comm. Center radar dishes stop spinning during low power. [#5138]
+* Renamed "Easy AI" to "Cabal", "Normal AI" to "Watson", and "Hard AI" to "HAL 9001". [#4613]
 
 **Engine:**
 * The contents of OpenRA.FileFormats.dll have been merged into OpenRA.Game.exe, and namespaces reorganized.
