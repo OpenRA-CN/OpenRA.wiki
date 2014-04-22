@@ -36,12 +36,14 @@ Next Release
 * Fixed walls not updating when neighboring sections were sold or destroyed.
 * Nuclear missile delay is now independent of map size, and reveals the target area immediately before detonation.
 * Fixed a bug where a bot could be automatically added to maps that don't support them. [#5143]
+* Made the READY overlay blink when a production queue finished [#3032]
 
 *Unified the main menu navigation between TD and other mods:*
 * Moved Create Game and Direct Connect facilities to the server browser.
 * Added skirmish mode to RA and D2k to complement TD's skirmish mode.
 * Added an Extras submenu for miscellaneous game extras.
 * Added a singleplayer mission menu.
+* Added the Abort Mission Confirmation dialog to avoid miss-clicks. [#4650]
 
 ***Dune 2000:***
 
