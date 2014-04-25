@@ -30,18 +30,16 @@ A full list of the available global tables and actor properties are listed below
 <tr><td align="right" width="50%"><strong>CVec Zero { get; }</strong></td><td>The cell zero-vector.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Map</th></tr>
-<tr><td align="right" width="50%"><strong>LuaTable ActorsInCircle(WPos location, WRange radius, LuaFunction filter)</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>LuaTable ExpandFootprint(LuaTable cells, bool allowDiagonal)</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>CPos RandomCell()</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>CPos RandomEdgeCell()</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>Actor NamedActor(string actorName)</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>bool IsNamedActor(Actor actor)</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>void RunAfterDelay(int delay, LuaFunction function)</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>void SetWinState(Player player, string winState)</strong></td><td>TODO: Move this onto a player command</td></tr>
-<tr><td align="right" width="50%"><strong>int RandomInteger(int low, int high)</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>bool IsSinglePlayer { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>string Difficulty { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>LuaTable NamedActors { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>LuaTable ActorsInCircle(WPos location, WRange radius, LuaFunction filter)</strong></td><td>Returns a table of all actors within the requested region, filtered using the specified function.</td></tr>
+<tr><td align="right" width="50%"><strong>LuaTable ExpandFootprint(LuaTable cells, bool allowDiagonal)</strong></td><td>Expands the given footprint one step along the coordinate axes, and (if requested) diagonals</td></tr>
+<tr><td align="right" width="50%"><strong>CPos RandomCell()</strong></td><td>Returns a random cell inside the visible region of the map.</td></tr>
+<tr><td align="right" width="50%"><strong>CPos RandomEdgeCell()</strong></td><td>Returns a random cell on the visible border of the map.</td></tr>
+<tr><td align="right" width="50%"><strong>Actor NamedActor(string actorName)</strong></td><td>Returns the actor that was specified with a given name in the map file (or nil, if the actor is dead or not found</td></tr>
+<tr><td align="right" width="50%"><strong>bool IsNamedActor(Actor actor)</strong></td><td>Returns true if actor was originally specified in the map file.</td></tr>
+<tr><td align="right" width="50%"><strong>void RunAfterDelay(int delay, LuaFunction function)</strong></td><td>Calls a function after a specified delay.</td></tr>
+<tr><td align="right" width="50%"><strong>bool IsSinglePlayer { get; }</strong></td><td>Returns true if there is only one human player.</td></tr>
+<tr><td align="right" width="50%"><strong>string Difficulty { get; }</strong></td><td>Returns the difficulty selected by the player before starting the mission.</td></tr>
+<tr><td align="right" width="50%"><strong>LuaTable NamedActors { get; }</strong></td><td>Returns a table of all the actors that were specified in the map file.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Player</th></tr>
 <tr><td align="right" width="50%"><strong>Player GetPlayer(string name)</strong></td><td></td></tr>
@@ -57,9 +55,10 @@ A full list of the available global tables and actor properties are listed below
 <tr><td align="right" width="50%"><strong>void OnProduction(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor produces another actor. The callback function will be called as func(Actor producer, Actor produced).</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Utils</th></tr>
-<tr><td align="right" width="50%"><strong>void Do(LuaTable table, LuaFunction func)</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>bool Any(LuaTable table, LuaFunction func)</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>bool All(LuaTable table, LuaFunction func)</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>void Do(LuaTable table, LuaFunction func)</strong></td><td>Calls a function on every value in table.</td></tr>
+<tr><td align="right" width="50%"><strong>bool Any(LuaTable table, LuaFunction func)</strong></td><td>Returns true if func returns true for any value in table.</td></tr>
+<tr><td align="right" width="50%"><strong>bool All(LuaTable table, LuaFunction func)</strong></td><td>Returns true if func returns true for all values in table.</td></tr>
+<tr><td align="right" width="50%"><strong>int RandomInteger(int low, int high)</strong></td><td>Returns a random integer x in the range low &lt;= x &lt; high</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">WPos</th></tr>
 <tr><td align="right" width="50%"><strong>WPos New(int x, int y, int z)</strong></td><td>Create a new WPos with the specified coordinates.</td></tr>
@@ -76,14 +75,14 @@ A full list of the available global tables and actor properties are listed below
 </td><td>
 Move to a cell, but stop and attack anything within range on the way.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Hunt()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Seek out and attack nearby targets.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">General</th></tr>
