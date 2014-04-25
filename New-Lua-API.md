@@ -16,6 +16,7 @@ The properties and commands available on each actor depends on the traits that t
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Actor</th></tr>
 <tr><td align="right" width="50%"><strong>int BuildTime(string type)</strong></td><td>Returns the build time (in ticks) of the requested unit type</td></tr>
 <tr><td align="right" width="50%"><strong>Actor Create(string type, bool addToWorld, LuaTable initTable)</strong></td><td>Create a new actor. initTable specifies a list of key-value pairs that definite initial parameters for the actor's traits.</td></tr>
+<tr><td align="right" width="50%"><strong>int CruiseAltitude(string type)</strong></td><td>Returns the cruise altitude altitude of the requested unit type (zero if it ground-based).</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Camera</th></tr>
 <tr><td align="right" width="50%"><strong>WPos Position { get; set; }</strong></td><td>The center of the visible viewport.</td></tr>
@@ -44,6 +45,7 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>LuaTable GetPlayers(LuaFunction filter)</strong></td><td>Returns a table of players filtered by the specified function.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Trigger</th></tr>
+<tr><td align="right" width="50%"><strong>void OnAllKilled(LuaTable actors, LuaFunction func)</strong></td><td>Call a function when all of the actors in a group are killed. The callback function will be called as func().</td></tr>
 <tr><td align="right" width="50%"><strong>void OnDamaged(Actor a, LuaFunction func)</strong></td><td>Call a function when the actor is damaged. The callback function will be called as func(Actor self, Actor attacker).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnIdle(Actor a, LuaFunction func)</strong></td><td>Call a function each tick that the actor is idle. The callback function will be called as func(Actor self).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnKilled(Actor a, LuaFunction func)</strong></td><td>Call a function when the actor is killed. The callback function will be called as func(Actor self, Actor killer).</td></tr>
@@ -52,8 +54,10 @@ The properties and commands available on each actor depends on the traits that t
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Utils</th></tr>
 <tr><td align="right" width="50%"><strong>bool All(LuaTable table, LuaFunction func)</strong></td><td>Returns true if func returns true for all values in table.</td></tr>
 <tr><td align="right" width="50%"><strong>bool Any(LuaTable table, LuaFunction func)</strong></td><td>Returns true if func returns true for any value in table.</td></tr>
+<tr><td align="right" width="50%"><strong>WPos CenterOfCell(CPos cell)</strong></td><td>Returns the center of a cell in world coordinates.</td></tr>
 <tr><td align="right" width="50%"><strong>void Do(LuaTable table, LuaFunction func)</strong></td><td>Calls a function on every value in table.</td></tr>
 <tr><td align="right" width="50%"><strong>LuaTable ExpandFootprint(LuaTable cells, bool allowDiagonal)</strong></td><td>Expands the given footprint one step along the coordinate axes, and (if requested) diagonals</td></tr>
+<tr><td align="right" width="50%"><strong>LuaValue Random(LuaTable table)</strong></td><td>Returns a random value from table.</td></tr>
 <tr><td align="right" width="50%"><strong>int RandomInteger(int low, int high)</strong></td><td>Returns a random integer x in the range low &lt;= x &lt; high.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">WPos</th></tr>
@@ -71,14 +75,14 @@ The properties and commands available on each actor depends on the traits that t
 </td><td>
 Move to a cell, but stop and attack anything within range on the way.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Hunt()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Seek out and attack nearby targets.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">General</th></tr>
@@ -110,6 +114,12 @@ Current health of the actor.
 <br />
 <b>Requires Trait:</b> Health
 </td></tr>
+<tr><td width="50%" align="right"><strong>bool Invulnerable { get; set; }</strong>
+</td><td>
+Set or query unit invulnerablility.
+<br />
+<b>Requires Trait:</b> ScriptInvulnerable
+</td></tr>
 <tr><td width="50%" align="right"><strong>bool IsDead { get; }</strong>
 </td><td>
 Specifies whether the actor is alive or dead.
@@ -137,6 +147,10 @@ Maximum health of the actor.
 <tr><td width="50%" align="right"><strong>Player Owner { get; }</strong>
 </td><td>
 The player that owns the actor.
+</td></tr>
+<tr><td width="50%" align="right"><strong>string Stance { get; set; }</strong>
+</td><td>
+Current actor stance. Returns nil if this actor doesn't support stances.
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Stop()</strong>
 </td><td>
@@ -198,6 +212,13 @@ Specifies whether transport has any passengers.
 Teleport an existing actor inside this transport.
 <br />
 <b>Requires Trait:</b> Cargo
+</td></tr>
+<tr><td width="50%" align="right"><strong>void Paradrop(CPos cell)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Command transport to paradrop passengers near the target cell.
+<br />
+<b>Requires Traits:</b> Cargo, ParaDrop
 </td></tr>
 <tr><td width="50%" align="right"><strong>void UnloadPassengers()</strong>
 <br /><em>Queued Activity</em>
