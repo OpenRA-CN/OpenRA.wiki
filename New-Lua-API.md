@@ -42,11 +42,8 @@ A full list of the available global tables and actor properties are listed below
 <tr><td align="right" width="50%"><strong>LuaTable NamedActors { get; }</strong></td><td>Returns a table of all the actors that were specified in the map file.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Player</th></tr>
-<tr><td align="right" width="50%"><strong>Player GetPlayer(string name)</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>LuaTable GetPlayers(LuaFunction filter)</strong></td><td></td></tr>
-</table>
-<table align="center" width="1024"><tr><th colspan="2" width="1024">SupportPower</th></tr>
-<tr><td align="right" width="50%"><strong>void Chronoshift(LuaTable unitLocationPairs, Actor chronosphere, int duration, bool killCargo)</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Player GetPlayer(string name)</strong></td><td>Returns the player with the specified internal name, or nil if a match is not found.</td></tr>
+<tr><td align="right" width="50%"><strong>LuaTable GetPlayers(LuaFunction filter)</strong></td><td>Returns a table of players filtered by the specified function.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Trigger</th></tr>
 <tr><td align="right" width="50%"><strong>void OnIdle(Actor a, LuaFunction func)</strong></td><td>Call a function each tick that the actor is idle. The callback function will be called as func(Actor self).</td></tr>
@@ -58,7 +55,7 @@ A full list of the available global tables and actor properties are listed below
 <tr><td align="right" width="50%"><strong>void Do(LuaTable table, LuaFunction func)</strong></td><td>Calls a function on every value in table.</td></tr>
 <tr><td align="right" width="50%"><strong>bool Any(LuaTable table, LuaFunction func)</strong></td><td>Returns true if func returns true for any value in table.</td></tr>
 <tr><td align="right" width="50%"><strong>bool All(LuaTable table, LuaFunction func)</strong></td><td>Returns true if func returns true for all values in table.</td></tr>
-<tr><td align="right" width="50%"><strong>int RandomInteger(int low, int high)</strong></td><td>Returns a random integer x in the range low &lt;= x &lt; high</td></tr>
+<tr><td align="right" width="50%"><strong>int RandomInteger(int low, int high)</strong></td><td>Returns a random integer x in the range low &lt;= x &lt; high.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">WPos</th></tr>
 <tr><td align="right" width="50%"><strong>WPos New(int x, int y, int z)</strong></td><td>Create a new WPos with the specified coordinates.</td></tr>
@@ -69,6 +66,14 @@ A full list of the available global tables and actor properties are listed below
 <tr><td align="right" width="50%"><strong>WVec Zero { get; }</strong></td><td>The world zero-vector.</td></tr>
 </table>
 <h3>Actor Properties / Commands</h3>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">Support Powers</th></tr>
+<tr><td width="50%" align="right"><strong>void Chronoshift(LuaTable unitLocationPairs, int duration, bool killCargo)</strong>
+</td><td>
+Chronoshift a group of actors. A duration of 0 will teleport the actors permanently.
+<br />
+<b>Requires Trait:</b> ChronoshiftPower
+</td></tr>
+</table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Combat</th></tr>
 <tr><td width="50%" align="right"><strong>void AttackMove(CPos cell)</strong>
 <br /><em>Queued Activity</em>
@@ -124,7 +129,7 @@ Specifies whether the actor is alive or dead.
 </td><td>
 Specifies whether the actor is idle (not performing any activities).
 </td></tr>
-<tr><td width="50%" align="right"><strong>bool IsInWorld { get; }</strong>
+<tr><td width="50%" align="right"><strong>bool IsInWorld { get; set; }</strong>
 </td><td>
 Specifies whether the actor is in the world.
 </td></tr>
