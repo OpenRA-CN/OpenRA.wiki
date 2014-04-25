@@ -1,19 +1,21 @@
 This is an automatically generated preview of the up-coming new Lua API. It should not be edited by hand.
 
 OpenRA allows custom maps and missions to be scripted using Lua 5.1.
-These scripts run in a sandbox which prevent unsafe functions (e.g. OS or file access), and they will be terminated if they exceed memory or CPU limits.
+These scripts run in a sandbox that prevents access to unsafe functions (e.g. OS or file access), and limits the memory and CPU usage of the scripts.
 
-Scripts can interact with the game engine in two ways:
-* Global tables provide functions for creating engine objects, and performing other tasks.
+Map scripts can interact with the game engine in two ways:
+* Global tables provide functions for interacting with the global world state, or performing general helper tasks.
 They exist in the global namespace, and can be called directly using ```<table name>.<function name>```.
 * Individual actors expose a collection of properties and commands that query information of modify their state.
-Some commands, marked as <em>queued activity</em>, do not occur immediately.  Activities are queued on the actor, and run in sequence until they are complete, or the Stop command is called.  The properties and commands available on each actor will differ depending on the traits that they include in the mod and/or map rules.
-
+Some commands, marked as <em>queued activity</em>, are asynchronous.  Activities are queued on the actor, and will run in sequence until the queue is empty or the Stop command is called.  Actors that are not performing an activity are Idle (actor.IsIdle will return true).  The properties and commands available on each actor depends on the traits that the actor specifies in its rule definitions.
 
 A full list of the available global tables and actor properties are listed below.
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Global Tables</th></tr>
 <tr><th colspan="2" width="100%">Actor</th></tr>
 <tr><td align="right" width="50%"><strong>Actor Create(string type, bool addToWorld, LuaTable initTable)</strong></td><td>Create a new actor. initTable specifies a list of key-value pairs that definite initial parameters for the actor's traits.</td></tr>
+<tr><td align="right" width="50%"><strong>int BuildTime(string type)</strong></td><td>Returns the build time (in ticks) of the requested unit type</td></tr>
+<tr><th colspan="2" width="100%">Camera</th></tr>
+<tr><td align="right" width="50%"><strong>WPos Position { get; set; }</strong></td><td>The center of the visible viewport.</td></tr>
 <tr><th colspan="2" width="100%">CPos</th></tr>
 <tr><td align="right" width="50%"><strong>CPos New(int x, int y)</strong></td><td>Create a new CPos with the specified coordinates.</td></tr>
 <tr><td align="right" width="50%"><strong>CPos Zero { get; }</strong></td><td>The cell coordinate origin.</td></tr>
@@ -57,6 +59,13 @@ A full list of the available global tables and actor properties are listed below
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Actor Properties</th></tr>
 <tr><td colspan="2" align="center"><strong>Combat</strong></td></tr>
+<tr><td width="50%" align="right"><strong>void AttackMove(CPos cell)</strong></td><td>
+Move to a cell, but stop and attack anything within range on the way.
+<br />
+<em>Queued Activity</em>
+<br />
+<b>Requires Traits:</b> IMove, AttackBase
+</td></tr>
 <tr><td width="50%" align="right"><strong>void Hunt()</strong></td><td>
 Seek out and attack nearby targets.
 <br />
@@ -72,6 +81,11 @@ Run an arbitrary lua function.
 </td></tr>
 <tr><td width="50%" align="right"><strong>WPos CenterPosition { get; }</strong></td><td>
 The actor position in world coordinates.
+</td></tr>
+<tr><td width="50%" align="right"><strong>void Destroy()</strong></td><td>
+Remove the actor from the game, without triggering any death notification.
+<br />
+<em>Queued Activity</em>
 </td></tr>
 <tr><td width="50%" align="right"><strong>int Facing { get; }</strong></td><td>
 The direction that the actor is facing.
@@ -114,6 +128,11 @@ Instantly moves the actor to the specified cell.
 <br />
 <em>Queued Activity</em>
 </td></tr>
+<tr><td width="50%" align="right"><strong>void Wait(int ticks)</strong></td><td>
+Wait for a specified number of game ticks (25 ticks = 1 second).
+<br />
+<em>Queued Activity</em>
+</td></tr>
 <tr><td colspan="2" align="center"><strong>Movement</strong></td></tr>
 <tr><td width="50%" align="right"><strong>void Move(CPos cell)</strong></td><td>
 Moves within the cell grid.
@@ -130,8 +149,10 @@ Moves within the cell grid, ignoring lane biases.
 <b>Requires Trait:</b> Mobile
 </td></tr>
 <tr><td colspan="2" align="center"><strong>Production</strong></td></tr>
-<tr><td width="50%" align="right"><strong>bool BuildImmediately(string actorType)</strong></td><td>
-Build a unit immediately, ignoring the production queue. Returns false if the production was blocked.
+<tr><td width="50%" align="right"><strong>void Produce(string actorType)</strong></td><td>
+Build a unit, ignoring the production queue. The activity will wait if the exit is blocked
+<br />
+<em>Queued Activity</em>
 <br />
 <b>Requires Trait:</b> Production
 </td></tr>
