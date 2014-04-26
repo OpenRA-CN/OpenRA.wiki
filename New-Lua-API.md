@@ -168,10 +168,10 @@ Wait for a specified number of game ticks (25 ticks = 1 second).
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Movement</th></tr>
-<tr><td width="50%" align="right"><strong>void Move(CPos cell)</strong>
+<tr><td width="50%" align="right"><strong>void Move(CPos cell, int closeEnough = 0)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
-Moves within the cell grid.
+Moves within the cell grid. closeEnough defines an optional range (in cells) that will be considered close enough to complete the activity.
 <br />
 <b>Requires Trait:</b> Mobile
 </td></tr>
@@ -193,7 +193,7 @@ Build a unit, ignoring the production queue. The activity will wait if the exit 
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Support Powers</th></tr>
-<tr><td width="50%" align="right"><strong>void Chronoshift(LuaTable unitLocationPairs, int duration, bool killCargo)</strong>
+<tr><td width="50%" align="right"><strong>void Chronoshift(LuaTable unitLocationPairs, int duration = 0, bool killCargo = False)</strong>
 </td><td>
 Chronoshift a group of actors. A duration of 0 will teleport the actors permanently.
 <br />
@@ -218,7 +218,7 @@ Teleport an existing actor inside this transport.
 </td><td>
 Command transport to paradrop passengers near the target cell.
 <br />
-<b>Requires Traits:</b> Cargo, ParaDrop
+<b>Requires Traits:</b> ParaDrop, Cargo
 </td></tr>
 <tr><td width="50%" align="right"><strong>void UnloadPassengers()</strong>
 <br /><em>Queued Activity</em>
