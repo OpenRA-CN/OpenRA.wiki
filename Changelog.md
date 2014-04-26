@@ -36,14 +36,14 @@ Next Release
 * Fixed walls not updating when neighboring sections were sold or destroyed.
 * Nuclear missile delay is now independent of map size, and reveals the target area immediately before detonation.
 * Fixed a bug where a bot could be automatically added to maps that don't support them. [#5143]
-* Made the READY overlay blink when a production queue finished [#3032]
+* Made the READY overlay blink when a production queue finished [#5178]
 
 *Unified the main menu navigation between TD and other mods:*
 * Moved Create Game and Direct Connect facilities to the server browser.
 * Added skirmish mode to RA and D2k to complement TD's skirmish mode.
 * Added an Extras submenu for miscellaneous game extras.
 * Added a singleplayer mission menu.
-* Added the Abort Mission Confirmation dialog to avoid miss-clicks. [#4650]
+* Added the Abort Mission Confirmation dialog to avoid miss-clicks. [#5180]
 
 ***Dune 2000:***
 
@@ -218,6 +218,7 @@ Balance Changes: (Main ones listed here. See http://pastebin.com/S80X5Rfe for ev
 * Added LineBuildNode trait to filter which structure(s) a LineBuild actor can be attached to.
 * Updated to SDL 2.0.3 under OSX, which improves platform integration.
 * Fixed an exploit where you could add control groups on enemy units.
+* Loading performance measurements are now written to perf.log. [#5184]
 
 **Server:**
 * Message of the day is now shared between all mods and a default motd.txt gets created in the user directory.
