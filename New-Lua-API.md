@@ -70,10 +70,10 @@ The properties and commands available on each actor depends on the traits that t
 </table>
 <h3>Actor Properties / Commands</h3>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Combat</th></tr>
-<tr><td width="50%" align="right"><strong>void AttackMove(CPos cell)</strong>
+<tr><td width="50%" align="right"><strong>void AttackMove(CPos cell, int closeEnough = 0)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
-Move to a cell, but stop and attack anything within range on the way.
+Move to a cell, but stop and attack anything within range on the way. closeEnough defines an optional range (in cells) that will be considered close enough to complete the activity.
 <br />
 <b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
@@ -218,7 +218,7 @@ Teleport an existing actor inside this transport.
 </td><td>
 Command transport to paradrop passengers near the target cell.
 <br />
-<b>Requires Traits:</b> ParaDrop, Cargo
+<b>Requires Traits:</b> Cargo, ParaDrop
 </td></tr>
 <tr><td width="50%" align="right"><strong>void UnloadPassengers()</strong>
 <br /><em>Queued Activity</em>
