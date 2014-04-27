@@ -1,4 +1,4 @@
-Frequently Asked Questions
+**Frequently Asked Questions**
 
 # My game just crashed!
 We're sorry to hear that. Please have a look at the crash logs to collect the basic information we need to help you. Depending on your operating system, this will be in a different location:
