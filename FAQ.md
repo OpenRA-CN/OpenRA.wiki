@@ -7,6 +7,8 @@ We're sorry to hear that. Please have a look at the crash logs to collect the ba
 * Mac OSX: `~/Library/Application Support/OpenRA/Logs/`
 * Linux: `~/.openra/Logs/`
 
+If you did a *portable installation* into a location *without write access* like `%ProgramFiles\OpenRA` on modern Windows systems, you will get empty logs and be unable to install the game content. In that case remove the `.\Support\` sub-folder and restart the game. *It is not suggested to run OpenRA with administrator rights.*
+
 Before you post this information on the forum or IRC, please **read the first line of the `exception.log`** and **check the common issues below**. If you have a problem that is not mentioned here, please let us know on http://bugs.open-ra.org.
 
 If the exception mentions a **out of sync**, please also post `syncreport.log`, which you will find in the same directory, and get everyone else who was playing the game to post it, too. The sync log is only useful if we have multiple players submit their log. You can use http://www.diffchecker.com/ to find and post the trait that caused the desync exception.
