@@ -37,6 +37,7 @@ Next Release
 * Nuclear missile delay is now independent of map size, and reveals the target area immediately before detonation.
 * Fixed a bug where a bot could be automatically added to maps that don't support them. [#5143]
 * Made the READY overlay blink when a production queue finished [#5178]
+* Fixed a bug where a player could queue production of multiple build-limited units. [#5188]
 
 *Unified the main menu navigation between TD and other mods:*
 * Moved Create Game and Direct Connect facilities to the server browser.
