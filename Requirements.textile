@@ -34,7 +34,8 @@ These CLI libraries are cross-platform and included in the *thirdparty* folder:
 <h4>Ubuntu 9.10</h4>
 * libsdl*
 * "Cg Toolkit":http://developer.nvidia.com/object/cg_download.html (optional)
-* libmono-* (Note: you dont need all of them, but it works with all of them)
+* mono-gmcs
+* cli-common-dev
 * libopenal1
 * libalut0
 
