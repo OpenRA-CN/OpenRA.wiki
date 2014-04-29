@@ -121,6 +121,9 @@ Next Release
 * Gap generators stop spinning when disabled. [#5138]
 * Renamed "Easy AI" to "Rush AI", "Hard AI" to "Turtle AI", and "Island Map AI" to "Naval AI". [#4613]
 * Removed redundant AI types: "Test AI", "High-Tech AI", "Long-Range AI", "Tank AI". [#4613]
+* Increased the price of Mammoth Tank to $2000 and increased its build time to 40 seconds.
+* Reduced Mammoth Tank's self-healing rate.
+* Changed Mammoth Tank Tusk missiles to only target aircraft and infantry, and slightly increased their damage.
 
 **Tiberian Dawn:**
 * Nuke fixed (was broken and weak). Now it can destroy a Construction yard again, and possibly surrounding smaller buildings.
