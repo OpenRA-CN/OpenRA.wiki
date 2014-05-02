@@ -143,6 +143,7 @@ Next Release
 * Tech structures no longer count towards victory/loss. [#5146]
 * Comm. Center and Advanced Comm. Center radar dishes stop spinning during low power. [#5138]
 * Renamed "Easy AI" to "Cabal", "Normal AI" to "Watson", and "Hard AI" to "HAL 9001". [#4613]
+* Added a new previously unused death sound when infantry is killed in flames. [#5236]
 
 **Engine:**
 * The contents of OpenRA.FileFormats.dll have been merged into OpenRA.Game.exe, and namespaces reorganized.
@@ -180,6 +181,7 @@ Next Release
 * Updated to SDL 2.0.3 under OSX, which improves platform integration.
 * Fixed an exploit where you could add control groups on enemy units.
 * Loading performance measurements are now written to perf.log. [#5184]
+* New trait DeathSounds which makes it possible to disable, customize and play at actor position. [#5236]
 
 **Server:**
 * Message of the day is now shared between all mods and a default motd.txt gets created in the user directory.
