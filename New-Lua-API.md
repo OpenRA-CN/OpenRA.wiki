@@ -1,7 +1,15 @@
-This is an automatically generated preview of the up-coming new Lua API. It should not be edited by hand.
+This is an automatically generated lising of the new Lua map scripting API, generated for {DEV_VERSION} of OpenRA.
 
 OpenRA allows custom maps and missions to be scripted using Lua 5.1.
 These scripts run in a sandbox that prevents access to unsafe functions (e.g. OS or file access), and limits the memory and CPU usage of the scripts.
+
+You can access this interface by adding the [LuaScript](../Traits#luascript) trait to the world actor in your map rules (note, you must replace the spaces in the snippet below with a single tab for each level of indentation):
+```
+Rules:
+	World:
+		LuaScript:
+			Scripts: myscript.lua
+```
 
 Map scripts can interact with the game engine in three ways:
 * Global tables provide functions for interacting with the global world state, or performing general helper tasks.
@@ -16,7 +24,7 @@ The properties and commands available on each actor depends on the traits that t
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Actor</th></tr>
 <tr><td align="right" width="50%"><strong>int BuildTime(string type)</strong></td><td>Returns the build time (in ticks) of the requested unit type</td></tr>
 <tr><td align="right" width="50%"><strong>Actor Create(string type, bool addToWorld, LuaTable initTable)</strong></td><td>Create a new actor. initTable specifies a list of key-value pairs that definite initial parameters for the actor's traits.</td></tr>
-<tr><td align="right" width="50%"><strong>int CruiseAltitude(string type)</strong></td><td>Returns the cruise altitude altitude of the requested unit type (zero if it ground-based).</td></tr>
+<tr><td align="right" width="50%"><strong>int CruiseAltitude(string type)</strong></td><td>Returns the cruise altitude of the requested unit type (zero if it ground-based).</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Camera</th></tr>
 <tr><td align="right" width="50%"><strong>WPos Position { get; set; }</strong></td><td>The center of the visible viewport.</td></tr>
