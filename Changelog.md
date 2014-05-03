@@ -39,9 +39,6 @@ Next Release
 * Made the READY overlay blink when a production queue finished [#5178]
 * Fixed a bug where a player could queue production of multiple build-limited units. [#5188]
 * Fixed the ingame chat scroll box from jumping to the bottom on new chat when reading history. [#5191]
-* Added a [new lua interface](New-Lua-Interface) for scripted maps.  The previous interface is now deprecated. [#5190]
-* SDL2 is now used for all platforms. SDL 1.2 and Cg support have been removed. [#5226]
-* Many effects can now specify custom palettes. [#5125, #5137, #5185, #5217, #5218]
 
 *Unified the main menu navigation between TD and other mods:*
 * Moved Create Game and Direct Connect facilities to the server browser.
@@ -185,6 +182,9 @@ Next Release
 * Fixed an exploit where you could add control groups on enemy units.
 * Loading performance measurements are now written to perf.log. [#5184]
 * New trait DeathSounds which makes it possible to disable, customize and play at actor position. [#5236]
+* Added a [new lua interface](New-Lua-Interface) for scripted maps.  The previous interface is now deprecated. [#5190]
+* SDL2 is now used for all platforms. SDL 1.2 and Cg support have been removed. [#5226]
+* Many effects can now specify custom palettes. [#5125, #5137, #5185, #5217, #5218]
 
 **Server:**
 * Message of the day is now shared between all mods and a default motd.txt gets created in the user directory.
