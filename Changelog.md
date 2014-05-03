@@ -38,7 +38,9 @@ Next Release
 * Fixed a bug where a bot could be automatically added to maps that don't support them. [#5143]
 * Made the READY overlay blink when a production queue finished [#5178]
 * Fixed a bug where a player could queue production of multiple build-limited units. [#5188]
-* Fixed the ingame chat scroll box from jumping to the bottom on new chat when reading history. [#5191].
+* Fixed the ingame chat scroll box from jumping to the bottom on new chat when reading history. [#5191]
+* Added a [new lua interface](New-Lua-Interface) for scripted maps.  The previous interface is now deprecated. [#5190]
+* SDL2 is now used for all platforms. SDL 1.2 and Cg support have been removed. [#5226]
 
 *Unified the main menu navigation between TD and other mods:*
 * Moved Create Game and Direct Connect facilities to the server browser.
@@ -127,11 +129,8 @@ Next Release
 * Changed Mammoth Tank Tusk missiles to only target aircraft and infantry, and slightly increased their damage. [#5219]
 
 **Tiberian Dawn:**
-* Grenadier's death explosion has lower spread. 
-* Jeep machinegun now does 5 bursts instead of 4.
-* MCV now crushes infantry
-* Certain units can no longer target walls/sandbags/fences: riflemen, flamers, jeeps, flame tanks
-* Significant rebalancing of all units and structures [#4526, #4724, #5132, #5186, #5194, #5212]
+* Balance tweaks to most units and structures, with the aim of reduce the effectiveness of static defences and more clearly defining unit rules. [#4526, #4724, #5132, #5186, #5194, #5212]
+* Fixed MCV not crushing infantry. [#5212]
 * Fixed Chinook being unable to land on tiberium.
 * Commando will no longer shoot at vehicles or buildings. [#5063]
 * Engineers can now capture and repair unit husks to 25% health.
