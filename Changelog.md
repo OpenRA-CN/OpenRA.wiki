@@ -127,6 +127,10 @@ Next Release
 * Changed Mammoth Tank Tusk missiles to only target aircraft and infantry, and slightly increased their damage. [#5219]
 
 **Tiberian Dawn:**
+* Grenadier's death explosion has lower spread. 
+* Jeep machinegun now does 5 bursts instead of 4.
+* MCV now crushes infantry
+* Certain units can no longer target walls/sandbags/fences: riflemen, flamers, jeeps, flame tanks
 * Significant rebalancing of all units and structures [#4526, #4724, #5132, #5186, #5194, #5212]
 * Fixed Chinook being unable to land on tiberium.
 * Commando will no longer shoot at vehicles or buildings. [#5063]
