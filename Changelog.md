@@ -41,6 +41,7 @@ Next Release
 * Fixed the ingame chat scroll box from jumping to the bottom on new chat when reading history. [#5191]
 * Added a [new lua interface](New-Lua-Interface) for scripted maps.  The previous interface is now deprecated. [#5190]
 * SDL2 is now used for all platforms. SDL 1.2 and Cg support have been removed. [#5226]
+* Many effects can now specify custom palettes. [#5125, #5137, #5185, #5217, #5218]
 
 *Unified the main menu navigation between TD and other mods:*
 * Moved Create Game and Direct Connect facilities to the server browser.
@@ -69,8 +70,8 @@ Next Release
 
 * Mechanics can now regain control over husks.
 * Engineers are now remapped to team colors.
-* Added some remap to the bottom edge of SAM sites.
-* Chinook rotors now counter-rotate.
+* Added more player color to the bottom edge of SAM sites. [#4909]
+* Chinook rotors now counter-rotate. [#4805
 * Transports will now open their doors when at shore.
 * Tanya can now plant C4 on bridges.
 * Submarine torpedoes can now hit bridges when force fired.
@@ -93,10 +94,8 @@ Next Release
 * Increased SAM Site power cost from -20 to -40.
 * Decreased SAM Site Nike damage from 100 to 50.
 * Increased Radar Dome cost from 1600 to 1800.
-* Added a snow variation of the Allied Barracks by Kilkakon.
-* Added a desert variation of the Allied Barracks by Kilkakon.
-* Added a desert variation of the Missile Silo by Kilkakon.
-* Removed the temperate shellmap and improved the design and performance of the desert shellmap.
+* Added additional terrain-specific artwork for the Allied Barracks and the Missile Silo.
+* Replaced the shellmaps with a new desert version powered by Lua.
 * Removed the hardcoded missions. These will be later reimplemented.
 * Removed maps: Battle Lake, Crossing the River, Doughnut Hole, Ice Woods, Island Hoppers (KOTH), Mad Scramble, Nishnekolymsk, Strip Mine, Free Coasts
 * Fixed spies staying on the minimap after infiltration.
@@ -127,6 +126,7 @@ Next Release
 * Increased the price of Mammoth Tank to $2000 and increased its build time to 40 seconds. [#5219]
 * Reduced Mammoth Tank's self-healing rate. [#5219]
 * Changed Mammoth Tank Tusk missiles to only target aircraft and infantry, and slightly increased their damage. [#5219]
+* Improved explosions for several vehicles. [#5091]
 
 **Tiberian Dawn:**
 * Balance tweaks to most units and structures, with the aim of reduce the effectiveness of static defences and more clearly defining unit rules. [#4526, #4724, #5132, #5186, #5194, #5212]
@@ -134,12 +134,12 @@ Next Release
 * Fixed Chinook being unable to land on tiberium.
 * Commando will no longer shoot at vehicles or buildings. [#5063]
 * Engineers can now capture and repair unit husks to 25% health.
-* Fixed chinook rotor artwork (they now correctly counter-rotate).
+* Fixed chinook rotor artwork (they now correctly counter-rotate). [#4805]
 * Commando can now plant C4 on bridges.
 * Removed health bars and selection boxes from walls.
 * Fixed dinosaurs not being able to collect crates.
 * A10 air strike and the ion cannon will now reveal (only) the target area when they strike.
-* Fixed Obelisk of Light charge animation and sound not playing.
+* Fixed Obelisk of Light charge animation and sound not playing. [#4699, #4803]
 * Replaced or improved several mouse cursors.
 * Added Minibibs for bibless buildings.
 * The Construction Yard fans now turn in the color picker preview.
