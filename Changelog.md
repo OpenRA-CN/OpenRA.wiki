@@ -185,6 +185,7 @@ Next Release
 * Added a [new lua interface](New-Lua-Interface) for scripted maps.  The previous interface is now deprecated. [#5190]
 * SDL2 is now used for all platforms. SDL 1.2 and Cg support have been removed. [#5226]
 * Many effects can now specify custom palettes. [#5125, #5137, #5185, #5217, #5218]
+* Helicopters now automatically take off and move to their rallypoint after being repaired or rearmed. [#5250]
 
 **Server:**
 * Message of the day is now shared between all mods and a default motd.txt gets created in the user directory.
