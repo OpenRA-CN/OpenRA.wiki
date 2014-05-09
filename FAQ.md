@@ -91,7 +91,7 @@ Since Electronic Arts have released both C&C and RA as Freeware we mirror stripp
 You are right. This is in fact intended. OpenRA is not a clone. We introduced many features found in today's RTS games. The changes include:
 
 * Careful rebalance of the factions and units
-* Power MiniYAML game logic parser instead of simple INI rules
+* Powerful MiniYAML game logic parser instead of simple INI rules
 * New units: such as sniper or flak truck
 * Right-click orders to avoid miss-clicks
 * Fog of War hides enemy units
