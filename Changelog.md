@@ -126,7 +126,7 @@ Next Release
 * Improved explosions for several vehicles. [#5091]
 
 **Tiberian Dawn:**
-* Balance tweaks to most units and structures, with the aim of reduce the effectiveness of static defences and more clearly defining unit roles. [#4526, #4724, #5132, #5186, #5194, #5212]
+* Balance tweaks to most units and structures, with the aim of reduce the effectiveness of static defences and more clearly defining unit roles. [#4526, #4724, #5132, #5186, #5194, #5212, #5246, #5254]
 * Added new map: Pressure.
 * Some trees fixed to allow easier passing-by
 * Fixed MCV not crushing infantry. [#5212]
@@ -180,13 +180,14 @@ Next Release
 * Modified Teleport activity to use the best/closest open cell to the target destination for teleports (for ChronoshiftPower this only applies on the return trip).
 * Renamed ChronoshiftDeploy trait to PortableChrono.
 * Added LineBuildNode trait to filter which structure(s) a LineBuild actor can be attached to.
-* Updated to SDL 2.0.3 under OSX, which improves platform integration.
 * Fixed an exploit where you could add control groups on enemy units.
 * Loading performance measurements are now written to perf.log. [#5184]
 * New trait DeathSounds which makes it possible to disable, customize and play at actor position. [#5236]
 * Added a [new lua interface](New-Lua-Interface) for scripted maps.  The previous interface is now deprecated. [#5190]
 * SDL2 is now used for all platforms. SDL 1.2 and Cg support have been removed. [#5226]
-* Many effects can now specify custom palettes. [#5125, #5137, #5185, #5217, #5218]
+* Replaced legacy Tao bindings with OpenTK derived bindings included in SDL2-CS. [#5248]
+* Removed XQuartz dependency under OSX, fixing the long first-startup delay. [#5244]
+* Many effects can now specify custom palettes. [#5125, #5137, #5185, #5217, #5218, #5238]
 * Helicopters now automatically take off and move to their rallypoint after being repaired or rearmed. [#5250]
 
 **Server:**
