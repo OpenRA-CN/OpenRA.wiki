@@ -56,5 +56,6 @@ IEnumerable<T> Cycle<T>(this IEnumerable<T> ts)
 			yield return t;
 }
 ```
+  * Do not use XML comments. If you feel something is not obvious and needs comments, use the regular // comments.
 
 TODO: Talk about a lot more things.
