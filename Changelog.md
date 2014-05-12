@@ -126,7 +126,7 @@ Next Release
 * Improved explosions for several vehicles. [#5091]
 
 **Tiberian Dawn:**
-* Balance tweaks to most units and structures, with the aim of reduce the effectiveness of static defences and more clearly defining unit roles. [#4526, #4724, #5132, #5186, #5194, #5212, #5246, #5254]
+* Balance tweaks to most units and structures, with the aim of reduce the effectiveness of static defences and more clearly defining unit roles. [#4526, #4724, #5132, #5186, #5194, #5212, #5246, #5254. #5286]
 * Added new map: Pressure.
 * Some trees fixed to allow easier passing-by
 * Fixed MCV not crushing infantry. [#5212]
