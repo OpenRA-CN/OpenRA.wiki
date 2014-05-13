@@ -191,6 +191,7 @@ Next Release
 * Removed XQuartz dependency under OSX, fixing the long first-startup delay. [#5244]
 * Many effects can now specify custom palettes. [#5125, #5137, #5185, #5217, #5218, #5238]
 * Helicopters now automatically take off and move to their rallypoint after being repaired or rearmed. [#5250]
+* The chat widget now accepts console commands. Type `/help` to show a list of them. [#5253]
 
 **Server:**
 * Message of the day is now shared between all mods and a default motd.txt gets created in the user directory.
