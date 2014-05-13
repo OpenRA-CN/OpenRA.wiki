@@ -146,6 +146,7 @@ Next Release
 * Comm. Center and Advanced Comm. Center radar dishes stop spinning during low power. [#5138]
 * Renamed "Easy AI" to "Cabal", "Normal AI" to "Watson", and "Hard AI" to "HAL 9001". [#4613]
 * Added a new previously unused death sound when infantry is killed in flames. [#5236]
+* New Maps: Letters from Lexington, Pirates and Empires, White Acres, Year 501 [#5275]
 
 **Engine:**
 * The contents of OpenRA.FileFormats.dll have been merged into OpenRA.Game.exe, and namespaces reorganized.
