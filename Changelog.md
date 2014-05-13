@@ -39,6 +39,7 @@ Next Release
 * Made the READY overlay blink when a production queue finished [#5178]
 * Fixed a bug where a player could queue production of multiple build-limited units. [#5188]
 * Fixed the ingame chat scroll box from jumping to the bottom on new chat when reading history. [#5191]
+* Fixed a number of bugs related to the tech tree. [#5233]
 
 *Unified the main menu navigation between TD and other mods:*
 * Moved Create Game and Direct Connect facilities to the server browser.
