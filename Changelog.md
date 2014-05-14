@@ -62,7 +62,7 @@ Next Release
 * Fixed unclickable area on the right edge of the production palette.
 * Buildings now throw damaging shrapnel when they explode.
 * Airstrike will now reveal (only) the target area when it strikes.
-* Improved animations for the construction yard, outpost, and light/heavy factories. [#5124, #5134, #5138]
+* Improved animations for several structures. [#5119, #5124, #5134, #5138]
 
 **Red Alert:**
 
