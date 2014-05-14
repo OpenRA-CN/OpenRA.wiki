@@ -38,7 +38,7 @@ Next Release
 * Fixed a bug where a bot could be automatically added to maps that don't support them. [#5143]
 * Made the READY overlay blink when a production queue finished [#5178]
 * Fixed a bug where a player could queue production of multiple build-limited units. [#5188]
-* Fixed the ingame chat scroll box from jumping to the bottom on new chat when reading history. [#5191]
+* Improved chat scrolling behavior in the lobby and ingame. [#5191, #5307]
 * Fixed a number of bugs related to the tech tree. [#5233]
 
 *Unified the main menu navigation between TD and other mods:*
