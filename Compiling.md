@@ -54,26 +54,25 @@ Now test that it still works, and then publish your changes:
 	git push myfeature
 ```
 
-## Test your changes / Start Debugging
+## Test your changes
 
-### Visual Studio 2012 (Express) / Windows Vista, Windows 7, Windows 8
+### Windows
 
-Copy all native DLLs from [packaging\windows](https://github.com/OpenRA/OpenRA/tree/bleed/packaging/windows) and common language interface DLLs from [thirdparty](https://github.com/OpenRA/OpenRA/tree/bleed/thirdparty) into the root folder.
+Copy all native DLLs from [thirdparty\windows](https://github.com/OpenRA/OpenRA/tree/bleed/thirdparty/windows) and common language interface DLLs from [thirdparty](https://github.com/OpenRA/OpenRA/tree/bleed/thirdparty) into the root folder or type `make dependencies` in the command line (`cmd.exe` via Start → Run).
 
-* Open **OpenRA.sln** with Visual Studio. Then Build → Build Solution. (F7)
+* Open **OpenRA.sln** with Visual Studio 2012 (Express). Then Build → Build Solution. (F7) Alternatively, run `make all` on the command line using the PowerShell script.
 * Right click on OpenRA project in Solution Explorer → Properties. Change Single startup project into "OpenRA.Game".
 * And finally you can Debug → Start Without Debugging /  Start Debugging. (F5)
 
-### Monodevelop / Linux / Mac OSX
-
-In order to build and package OpenRA you will need to install the following dependencies. Most linux distributions will include packages for these - OSX users should install these manually.
+### Unix
+In order to build and package OpenRA you will need to install the following dependencies. Most Linux distributions will include packages for these - OS X users should install these manually.
 * [Mono framework](http://www.go-mono.com/mono-downloads/download.html)
-* [SDL (2.0 preferred, 1.2 supported)](http://www.libsdl.org)
+* [SDL 2](http://www.libsdl.org/download-2.0.php)
 
-The preferred method of compiling the code is using make. MonoDevelop / Xamarin Studio are useful IDEs, but the xbuild configuration leaves much to be desired.
+The preferred method of compiling the code is using make. MonoDevelop / Xamarin Studio are useful IDEs, but the `xbuild` configuration leaves much to be desired.
 
 From a terminal in the OpenRA source directory:
-* Copy the thirdparty dlls to the working directory:
+* Copy the thirdparty DLLs to the working directory:
 `make dependencies`
 * Build the source:
 `make all`
