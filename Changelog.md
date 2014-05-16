@@ -128,6 +128,7 @@ Next Release
 * Changed Mammoth Tank Tusk missiles to only target aircraft and infantry, and slightly increased their damage. [#5219]
 * Improved explosions for several vehicles. [#5091]
 * Fixed an issue where husks were hidden under the refinery bib. [#5306]
+* Fixed ore mine artwork in the interior tileset. [#5316]
 
 **Tiberian Dawn:**
 * Balance tweaks to most units and structures, with the aim of reduce the effectiveness of static defences and more clearly defining unit roles. [#4526, #4724, #5132, #5186, #5194, #5212, #5246, #5254. #5286]
