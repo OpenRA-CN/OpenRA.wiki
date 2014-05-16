@@ -151,7 +151,7 @@ Next Release
 * Added a new previously unused death sound when infantry is killed in flames. [#5236]
 * New Maps: Letters from Lexington, Pirates and Empires, White Acres, Year 501 [#5275]
 * Fixed various glitches in the tilesets with passable cliffs and rocks. [#5289]
-* Fixed units traveling across the map to attack to attack the Advanced Comm. Center after being hit by the Ion Cannon. [#5329]
+* Fixed units traveling across the map to attack to attack the Advanced Comm. Center after being hit by the Ion Cannon or Nuke. [#5329]
 
 **Engine:**
 * The contents of OpenRA.FileFormats.dll have been merged into OpenRA.Game.exe, and namespaces reorganized.
