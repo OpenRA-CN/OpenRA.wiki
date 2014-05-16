@@ -40,6 +40,7 @@ Next Release
 * Fixed a bug where a player could queue production of multiple build-limited units. [#5188]
 * Improved chat scrolling behavior in the lobby and ingame. [#5191, #5307]
 * Fixed a number of bugs related to the tech tree. [#5233]
+* Fixed a crash when dead units are unloaded from a transport. [#5324]
 
 *Unified the main menu navigation between TD and other mods:*
 * Moved Create Game and Direct Connect facilities to the server browser.
