@@ -5,7 +5,7 @@ Next Release
 
 * Added the ability to place map beacons for highlighting areas to teammates (Hotkey: F9).
 * The default pause hotkey has changed to F8.
-* Added a hotkey toggle for pixel toggling (default .) [#5142]
+* Added a hotkey toggle for pixel toggling (default `.`) [#5142]
 * Structures under attack and friendly superweapon launch targets will now be highlighted on the radar.
 * Fixed unloading passengers moving unnecessarily far from their transport.
 * Fixed the unload cursor sometimes being displayed for transports even when they were unable to unload.
@@ -151,6 +151,7 @@ Next Release
 * Added a new previously unused death sound when infantry is killed in flames. [#5236]
 * New Maps: Letters from Lexington, Pirates and Empires, White Acres, Year 501 [#5275]
 * Fixed various glitches in the tilesets with passable cliffs and rocks. [#5289]
+* Fixed units traveling across the map to attack to attack the Advanced Comm. Center after being hit by the Ion Cannon. [#5329]
 
 **Engine:**
 * The contents of OpenRA.FileFormats.dll have been merged into OpenRA.Game.exe, and namespaces reorganized.
@@ -192,7 +193,7 @@ Next Release
 * SDL2 is now used for all platforms. SDL 1.2 and Cg support have been removed. [#5226]
 * Replaced legacy Tao bindings with OpenTK derived bindings included in SDL2-CS. [#5248]
 * Removed XQuartz dependency under OSX, fixing the long first-startup delay. [#5244]
-* Many effects can now specify custom palettes. [#5125, #5137, #5185, #5217, #5218, #5238]
+* Many effects can now specify custom palettes. [#5125, #5137, #5185, #5217, #5218, #5238, #5329]
 * Helicopters now automatically take off and move to their rallypoint after being repaired or rearmed. [#5250]
 * The chat widget now accepts console commands. Type `/help` to show a list of them. [#5253]
 
