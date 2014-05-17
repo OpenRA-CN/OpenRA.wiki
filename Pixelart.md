@@ -18,6 +18,7 @@ Usage: OpenRA.Utility.exe [OPTION] [ARGS]
   --remap SRCMOD:PAL DESTMOD:PAL SRCSHP DESTSHP    (Remap SHPs to another palette)
   --transpose SRCSHP DESTSHP START N M [START N M ...]    (Transpose the N*M block of frames starting at START.)
   --docs MOD    (Generate trait documentation in MarkDown format.)
+  --lua-docs MOD    (Generate Lua API documentation in MarkDown format.)
   --map-hash MAPFILE    (Generate hash of specified oramap file.)
   --map-preview MAPFILE    (Render PNG minimap of specified oramap file.)
   --map-upgrade-v5 MAPFILE MOD    (Upgrade a version 5 map to version 6.)
