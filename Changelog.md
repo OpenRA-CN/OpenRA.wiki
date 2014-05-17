@@ -132,6 +132,7 @@ Next Release
 * Improved explosions for several vehicles. [#5091]
 * Fixed an issue where husks were hidden under the refinery bib. [#5306]
 * Fixed ore mine artwork in the interior tileset. [#5316]
+* Improved infantry death sounds. [#5236, #5242]
 
 **Tiberian Dawn:**
 * Balance tweaks to most units and structures, with the aim of reduce the effectiveness of static defences and more clearly defining unit roles. [#4526, #4724, #5132, #5186, #5194, #5212, #5246, #5254. #5286]
@@ -153,7 +154,7 @@ Next Release
 * Tech structures no longer count towards victory/loss. [#5146]
 * Comm. Center and Advanced Comm. Center radar dishes stop spinning during low power. [#5138]
 * Renamed "Easy AI" to "Cabal", "Normal AI" to "Watson", and "Hard AI" to "HAL 9001". [#4613]
-* Added a new previously unused death sound when infantry is killed in flames. [#5236]
+* Improved infantry death sounds. [#5236, #5242]
 * New Maps: Letters from Lexington, Pirates and Empires, White Acres, Year 501 [#5275]
 * Fixed various glitches in the tilesets with passable cliffs and rocks. [#5289]
 * Fixed units traveling across the map to attack to attack the Advanced Comm. Center after being hit by the Ion Cannon or Nuke. [#5329]
