@@ -51,6 +51,7 @@ Next Release
 * Added a community news panel to the main menu. [#5279]
 * Added a UI scroll speed preference. [#5297]
 * Improved spawn point selection in the lobby. [#5192]
+* Fixed an issue where names would reset in the lobby. [#5115]
 
 ***Dune 2000:***
 
