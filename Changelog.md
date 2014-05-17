@@ -214,6 +214,7 @@ Next Release
 
 **Utility:**
 * Added an improved INI/MPR map import.
+* Added support for file globs to --shp under windows. [#5266]
 * Added an --upgrade-mod feature to upgrade the yaml of mods to the latest specifications.
 
 **Build system and packages:**
