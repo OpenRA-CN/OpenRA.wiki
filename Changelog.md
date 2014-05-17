@@ -50,6 +50,7 @@ Next Release
 * Added the Abort Mission Confirmation dialog to avoid miss-clicks. [#5180]
 * Added a community news panel to the main menu. [#5279]
 * Added a UI scroll speed preference. [#5297]
+* Improved spawn point selection in the lobby. [#5192]
 
 ***Dune 2000:***
 
