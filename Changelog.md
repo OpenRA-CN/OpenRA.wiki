@@ -49,6 +49,7 @@ Next Release
 * Added a singleplayer mission menu.
 * Added the Abort Mission Confirmation dialog to avoid miss-clicks. [#5180]
 * Added a community news panel to the main menu. [#5279]
+* Added a UI scroll speed preference. [#5297]
 
 ***Dune 2000:***
 
