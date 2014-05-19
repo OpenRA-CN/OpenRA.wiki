@@ -133,6 +133,7 @@ Next Release
 * Fixed an issue where husks were hidden under the refinery bib. [#5306]
 * Fixed ore mine artwork in the interior tileset. [#5316]
 * Improved infantry death sounds. [#5236, #5242]
+* Aircraft now splash when crashing into water. [#5346]
 
 **Tiberian Dawn:**
 * Balance tweaks to most units and structures, with the aim of reduce the effectiveness of static defences and more clearly defining unit roles. [#4526, #4724, #5132, #5186, #5194, #5212, #5246, #5254. #5286]
