@@ -3,7 +3,7 @@ Original developer [keks-n](https://github.com/kekekeks)<br />
 Ported into OpenRA by [ihptru](https://github.com/ihptru)
 
 ***
-Search for dedicated server related [bug reports](https://github.com/OpenRA/OpenRA/issues/search?q=dedicated)
+Search for dedicated server related [bug reports](https://github.com/OpenRA/OpenRA/issues?labels=dedicated)
 
 ***
 Linux - _**works**_<br />
