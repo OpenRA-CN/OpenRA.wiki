@@ -7,10 +7,10 @@ Prerequisites have existed for a while, they are added to actors and it makes yo
 to make/build them unless you have fulfilled the prerequisite.
 
 Prerequisites could be fulfilled in two ways:
-    1. Using the name of another actor (in lowercase letters) as a prerequisite, that makes you unable to
-       build your actor unless you already own the other actor.
-    2. Use the ProvidesCustomPrerequisite, this trait allows you to "provide" a prerequisite that other
-       actors can require to be built.
+     1. Using the name of another actor (in lowercase letters) as a prerequisite, that makes you unable to
+        build your actor unless you already own the other actor.
+     2. Use the ProvidesCustomPrerequisite, this trait allows you to "provide" a prerequisite that other
+        actors can require to be built.
 
 This allows for a basic tiered system, have to build this before you can build this and so on.
 
@@ -34,9 +34,9 @@ tech levels which allow you to select between different providers, this would al
 infantry tech level or anything you really want.
 
 The only thing you would need to add an infantry only tech level is add this to the player.yaml
-ProvidesTechPrerequisite:
-    Name: Infantry Only
-    Prerequisites: infonly
+`ProvidesTechPrerequisite:`
+    `Name: Infantry Only`
+    `Prerequisites: infonly`
 
 and add ~!infonly to everything you are not supposed to be able to build.
 
