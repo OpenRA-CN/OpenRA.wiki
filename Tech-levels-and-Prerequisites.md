@@ -39,7 +39,7 @@ The only thing you would need to add an infantry only tech level is add this to 
         Name: Infantry Only
         Prerequisites: infonly
 
-and add _**~!infonly**_ to everything you are not supposed to be able to build.
+and add _**~!infonly**_ to everything you are not supposed to be able to build, this will disable and hide the actor that has it as long as you have infonly, and that will be provided by the Tech provider.
 
 Example:
 
