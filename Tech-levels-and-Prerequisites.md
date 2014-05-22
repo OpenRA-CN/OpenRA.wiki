@@ -7,8 +7,10 @@ Prerequisites have existed for a while, they are added to actors and it makes yo
 to make/build them unless you have fulfilled the prerequisite.
 
 Prerequisites could be fulfilled in two ways:
+
      1. Using the name of another actor (in lowercase letters) as a prerequisite, that makes you unable to
         build your actor unless you already own the other actor.
+
      2. Use the ProvidesCustomPrerequisite, this trait allows you to "provide" a prerequisite that other
         actors can require to be built.
 
