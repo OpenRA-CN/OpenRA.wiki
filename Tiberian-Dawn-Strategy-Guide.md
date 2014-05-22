@@ -1,7 +1,7 @@
 This is intended to help the new user get a quick rundown of the game, Tiberian Dawn (TD). It presumes you have a basic familiarity with the units described.
 
 ## 1. Economy
-You want to have at least 2 refineries (or 2 harvesters) early in the game in order to be competitive. Generally, to win, you must out-wit your opponent with battlefield tactics, but if you have more money, you can win by brute force. Generally, at any point in the game, there is a trade-off between expanding your economy (more refineries/harvesters or a expanding a build , building units or tech-ing up.
+You want to have at least 2 refineries (or 2 harvesters) early in the game in order to be competitive. If you have more money, you can beat your opponent by overwhelming them with units. Generally, at any point in the game, there is a trade-off between expanding your economy, building more units or increasing your tech level. 
 
 ## 2. Faction Summaries
 ### Brotherhood of Nod
