@@ -34,11 +34,12 @@ tech levels which allow you to select between different providers, this would al
 infantry tech level or anything you really want.
 
 The only thing you would need to add an infantry only tech level is add this to the player.yaml
-`ProvidesTechPrerequisite:`
-    `Name: Infantry Only`
-    `Prerequisites: infonly`
 
-and add ~!infonly to everything you are not supposed to be able to build.
+    ProvidesTechPrerequisite:
+        Name: Infantry Only
+        Prerequisites: infonly
+
+and add _**~!infonly**_ to everything you are not supposed to be able to build.
 
 There is a much better way to do this but this is basicly how the provider works.
 
