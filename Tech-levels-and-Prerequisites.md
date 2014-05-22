@@ -18,18 +18,16 @@ This allows for a basic tiered system, have to build this before you can build t
 
 Now lets get to the juicy part, the new stuff (more coming soon).
 
-The first change is a new symbol (~) which has been added to the old one (!),
+The first change is a new symbol (_**~**_) which has been added to the old one (_**!**_),
 the old one made it possible to disable something if you fulfilled the prerequisite. You could for example
-if you had !barracks on the refinery disable the ability to build a refinery as soon as you own a barracks.
+if you had _**!barracks**_ on the refinery disable the ability to build a refinery as soon as you own a barracks.
 
 The new symbol adds the ability to hide an actor from the build queue if you dont fulfill the prerequisite,
-so you dont see it grayed out anymore it has just disappeared, ~barracks if we want to hide something until
-we own a barracks.
+so you dont see it grayed out anymore it has just disappeared, _**~barracks**_ if we want to hide something until we own a barracks.
 
-These symbols also work together so you can hide an actor if a prerequisite is fulfilled, ~!barracks in the
-example above (beware it has to be in this order ~! otherwise you will get wierd stuff happening).
+These symbols also work together so you can hide an actor if a prerequisite is fulfilled, _**~!barracks**_ in the example above (beware it has to be in this order _**~!**_ otherwise you will get wierd stuff happening).
 
-There has been added a new prerequisite provider named ProvidesTechPrerequisite.
+There has been added a new prerequisite provider named _ProvidesTechPrerequisite_.
 
 You add it to the player actor and when you come into the lobby of a game you will see a new option under
 tech levels which allow you to select between different providers, this would allow you to make a only
