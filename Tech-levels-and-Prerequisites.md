@@ -41,6 +41,20 @@ The only thing you would need to add an infantry only tech level is add this to 
 
 and add _**~!infonly**_ to everything you are not supposed to be able to build.
 
+Example:
+
+    ...
+    Inherits: ^Vehicle
+    Buildable:
+        Queue: Vehicle
+        BuildPaletteOrder: 40
+        Prerequisites: dome, ~!infonly
+        Owner: soviet
+        Hotkey: v
+    Valued:
+        Cost: 900
+    ...
+
 There is a much better way to do this but this is basicly how the provider works.
 
 More coming soon...
