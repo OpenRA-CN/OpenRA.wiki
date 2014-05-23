@@ -160,6 +160,7 @@ Next Release
 * Fixed various glitches in the tilesets with passable cliffs and rocks. [#5289]
 * Fixed units traveling across the map to attack to attack the Advanced Comm. Center after being hit by the Ion Cannon or Nuke. [#5329]
 * Fixed inconsistent reloading delays for Apache and Orca. [#5345]
+* Added new map Profit Over People [#5407]
 
 **Engine:**
 * The contents of OpenRA.FileFormats.dll have been merged into OpenRA.Game.exe, and namespaces reorganized.
