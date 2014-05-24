@@ -41,6 +41,7 @@ Next Release
 * Improved chat scrolling behavior in the lobby and ingame. [#5191, #5307]
 * Fixed a number of bugs related to the tech tree. [#5233]
 * Fixed a crash when dead units are unloaded from a transport. [#5324]
+* Fixed a crash when aircraft are ordered to a different airfield / helipad. [#5390]
 * Added filters and file management to the replay browser. [#5215]
 * Added a check in the lobby for maps that specify unsupported rule modifications. [#5353]
 
