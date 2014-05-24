@@ -42,6 +42,7 @@ Next Release
 * Fixed a number of bugs related to the tech tree. [#5233]
 * Fixed a crash when dead units are unloaded from a transport. [#5324]
 * Added filters and file management to the replay browser. [#5215]
+* Added a check in the lobby for maps that specify unsupported rule modifications. [#5353]
 
 *Unified the main menu navigation between TD and other mods:*
 * Moved Create Game and Direct Connect facilities to the server browser.
