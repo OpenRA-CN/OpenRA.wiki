@@ -1,91 +1,93 @@
 Next Release
 ------------
 
-**All Mods:**
 
-* Added placeable beacons that highlight an area to allies and spectators (Hotkey: `F9`). [#4682, #4930, #5093]
-* Added automatic beacons to support powers. [#4815, #4920, #4930, #4959]
-* Changed default pause hotkey (now `F8`).
-* Added a hotkey toggle for pixel toggling (default `.`) [#5142]
-* Structures under attack and friendly superweapon launch targets will now be highlighted on the radar.
+**General Improvements (all mods):**
+
+*Gameplay changes:*
 * Fixed unloading passengers moving unnecessarily far from their transport.
 * Fixed the unload cursor sometimes being displayed for transports even when they were unable to unload.
-* An error dialog is now displayed when server connections are lost.
-* Added AttackMove and Guard abilities to Aircraft and Helicopters.
-* Aircraft and Helicopters can now be guarded by other units.
-* Husks are now rendered with a black overlay.
-* Allow force fire to destroy husks.
-* A player's units, and allied units, now move out of the way when blocking production facilities.
-* Added cheat button to grow map resources.
 * Fixed units staying selected and contributing to control groups when becoming cloaked or hidden in fog.
-* Swapped the cursors used for sabotaging and capturing buildings/units.
-* Added Ctrl+T shortcut for selection of all units matching the types of the currently selected ones across the screen and map.
-* Added a toggle spectators to multiplayer.
-* Removed the ability of commandos to plant C4 on walls.
-* Order lines are now shown on unit selection.
-* Fixed chat synchronization in replays.
-* Added a combined shroud view of every player to the replay viewer and spectator mode.
-* Improved the observer/replay view selector with teams, factions, player colors, and hotkeys.
-* Added playback speed controls to replays.
 * Fixed the game sometimes crashing when deploying and activating the guard cursor at the same time.
-* Build time is now set when an item reaches the front of a queue, instead of immediately when queued.
-* The attack cursor now changes if the target is out of range.
-* The server browser will now show map details from other mods if the maps are available online.
+* Fixed unit build time calculation (accounts for the current power state, not the power state when it was queued).
 * Fixed a crash when connecting to a server with an unavailable map.
-* Added a warning dialog when force starting a match.
-* Added a new mod selection window, which now appears on the first game start.
 * Fixed walls not updating when neighboring sections were sold or destroyed.
-* Nuclear missile delay is now independent of map size, and reveals the target area immediately before detonation.
-* Fixed a bug where a bot could be automatically added to maps that don't support them. [#5143]
-* Made the READY overlay blink when a production queue finished [#5178]
 * Fixed a bug where a player could queue production of multiple build-limited units. [#5188]
-* Improved chat scrolling behavior in the lobby and ingame. [#5191, #5307]
 * Fixed a number of bugs related to the tech tree. [#5233]
 * Fixed a crash when dead units are unloaded from a transport. [#5324]
 * Fixed a crash when aircraft are ordered to a different airfield / helipad. [#5390]
 * Fixed a glitch that prevented units on bridges from being targetable. [#5381]
-* Added filters and file management to the replay browser. [#5215]
-* Added a check in the lobby for maps that specify unsupported rule modifications. [#5353]
+* Fixed units retaliating against the support-power structures after being damaged by a support power. [#5329]
+* Fixed Nuclear missile travel time to be independent of map size.
+* Fixed units being unable to guard planes or helicopters.
+* Fixed own/allied units blocking production exits.
+* Added placeable beacons that highlight an area to allies and spectators (Hotkey: `F9`). [#4682, #4930, #5093]
+* Added automatic beacons to support powers. [#4815, #4920, #4930, #4959]
+* Added radar notifications for units or buildings under attack, and for beacon events.
+* Added AttackMove and Guard abilities to Aircraft and Helicopters.
+* Added cheat button to grow map resources.
+* Adjusted default pause hotkey from `F9` (now used for beacons) to `F8`.
+* Adjusted husks to be damageable (use force-fire to destroy them), and appear darkened (burnt) to distinguish them.
+* Adjusted Support powers to reveal their target area (only) when they strike.
 
-*Unified the main menu navigation between TD and other mods:*
-* Moved Create Game and Direct Connect facilities to the server browser.
-* Added skirmish mode to RA and D2k to complement TD's skirmish mode.
-* Added an Extras submenu for miscellaneous game extras.
-* Added a singleplayer mission menu.
+*In-game UI changes:*
+* Fixed chat synchronization in replays.
+* Fixed unclickable area on the right edge of the production palette.
 * Added the Abort Mission Confirmation dialog to avoid miss-clicks. [#5180]
-* Added a community news panel to the main menu. [#5279]
-* Added a UI scroll speed preference. [#5297]
-* Improved spawn point selection in the lobby. [#5192]
+* Added `Ctrl+T` shortcut for selection of all units matching the types of the currently selected ones across the screen and map.
+* Added a hotkey toggle for pixel doubling (default `.`) [#5142]
+* Added an error dialog if the server connection is lost.
+* Added a combined shroud view of every player to the replay viewer and spectator mode.
+* Added playback speed controls to replays.
+* Added a new cursor type for attacking targets that are out of range.
+* Added a warning dialog when force starting a match.
+* Improved the observer/replay view selector with teams, factions, player colors, and hotkeys.
+* Improved chat scrolling behavior. [#5191]
+* Adjusted the READY overlay to blink when a building is ready to place. [#5178]
+* Adjusted unit order lines to display when a unit is selected.
+* Removed health bars and selection boxes from walls.
+
+*Main menu / Lobby changes:*
+* The UI logic has been unified between TD and RA/D2K, allowing all mods to provide the same options.
 * Fixed an issue where names would reset in the lobby. [#5115]
+* Fixed a bug where a bot could be automatically added to maps that don't support them. [#5143]
+* Added a new mod selection window, which now appears on the first game start.
+* Added a Singleplayer menu that provides direct access to the missions and skirmishes vs bots.
+* Added an Extras menu for miscellaneous extras to reduce clutter from the primary menu.
+* Added a community news panel. [#5279]
+* Added a preference for the (mousewheel / trackpad) scroll-panel scroll speed. [#5297]
+* Added filters and file management to the replay browser. [#5215]
+* Added animations to the color-picker preview image.
+* Added a check for unsupported maps to the lobby. [#5353]
+* Added the ability for admins to disable spectators from joining a multiplayer game.
+* Improved spawn point selection in the lobby. [#5192]
+* Improved chat scrolling behavior. [#5307]
+* Improved the MP server browser to fetch unknown map details from the OpenRA content site.
+* Moved the MP create game and direct connect buttons to the server browser window.
 
 ***Dune 2000:***
-
-* Engineers can now regain control over husks.
 * Added the Atreides grenadier from the 1.06 patch.
 * Added randomized tiles for Sand and Rock terrain.
-* Shroud is now displayed by default again (disable it in the lobby settings).
-* Removed the build radius restrictions.
+* Added shroud by default (can be disabled via the lobby settings).
+* Added shrapnel when buildings are destroyed.
+* Added active animations for all structures. [#5119, #5124, #5134, #5138, #5373, #5376, #5393]
 * Added the BLOXXMAS terrain tiles from the 1.06 patch.
-* Saboteur can now plant C4 on vehicles.
 * Added concrete plates and building weathering.
-* Turrets now integrate with walls (visually, and as line building targets).
-* Fixed unclickable area on the right edge of the production palette.
-* Buildings now throw damaging shrapnel when they explode.
-* Airstrike will now reveal (only) the target area when it strikes.
-* Improved animations for several structures. [#5119, #5124, #5134, #5138, #5373, #5376, #5393]
+* Adjusted Saboteur to allow demolition of vehicles, but not walls.
+* Adjusted Engineers to allow capturing of unit husks (which are repaired to 25% health).
+* Improved turret rendering to integrate visually with walls.
+* Removed the build radius restrictions.
 
 **Red Alert:**
-
+* Tanya can now plant C4 on bridges and vehicles, but not walls.
 * Mechanics can now regain control over husks.
-* Engineers are now remapped to team colors.
+* Added player colors to Engineers.
 * Added more player color to the bottom edge of SAM sites. [#4909]
-* Chinook rotors now counter-rotate. [#4805
+* Improved chinook rotor animation. [#4805]
 * Transports will now open their doors when at shore.
-* Tanya can now plant C4 on bridges.
 * Submarine torpedoes can now hit bridges when force fired.
 * Increased torpedo splash damage and raised multiplier vs. concrete.
 * Fixed transparency glitches in the sniper icon.
-* Removed health bars and selection boxes from walls.
 * Renamed Flak Truck to Mobile Flak.
 * Increased the shroud reveal range of Mobile Flak from 4 to 6.
 * Increased the turret rotation speed of Mobile Flak from 5 to 10.
@@ -121,9 +123,7 @@ Next Release
 * Chrono Tanks can now be teleported in groups by holding SHIFT or ALT and issuing a move order.
 * Increased the maximum teleport distance in cells for Chrono Tank from 10 to 12.
 * Decreased the teleport cooldown in seconds for Chrono Tank from 30 to 20.
-* Added Minibibs for bibless buildings.
-* Fixed Small portion of Production tab on Right side was unresponsive
-* Fixed unclickable area on the right edge of the production palette.
+* Added dirt patches ("mini-bibs") under bib-less buildings.
 * Fixed Gem Mines having an incorrect land footprint.
 * Removed Mobile Radar Jammer's jamming effect for allied missiles.
 * Increased the HP of husks from 140 to 280.
@@ -141,31 +141,25 @@ Next Release
 * Aircraft now splash when crashing into water. [#5346]
 
 **Tiberian Dawn:**
-* Balance tweaks to most units and structures, with the aim of reduce the effectiveness of static defences and more clearly defining unit roles. [#4526, #4724, #5132, #5186, #5194, #5212, #5246, #5254, #5286]
-* Added new map: Pressure.
-* Some trees fixed to allow easier passing-by
-* Fixed MCV not crushing infantry. [#5212]
-* Fixed Chinook being unable to land on tiberium.
-* Commando will no longer shoot at vehicles or buildings. [#5063]
-* Engineers can now capture and repair unit husks to 25% health.
-* Fixed chinook rotor artwork (they now correctly counter-rotate). [#4805]
-* Commando can now plant C4 on bridges.
-* Removed health bars and selection boxes from walls.
-* Fixed dinosaurs not being able to collect crates.
-* A10 air strike and the ion cannon will now reveal (only) the target area when they strike.
-* Fixed Obelisk of Light charge animation and sound not playing. [#4699, #4803]
-* Replaced or improved several mouse cursors.
-* Added Minibibs for bibless buildings.
-* The Construction Yard fans now turn in the color picker preview.
-* Tech structures no longer count towards victory/loss. [#5146]
-* Comm. Center and Advanced Comm. Center radar dishes stop spinning during low power. [#5138]
-* Renamed "Easy AI" to "Cabal", "Normal AI" to "Watson", and "Hard AI" to "HAL 9001". [#4613]
-* Improved infantry death sounds. [#5236, #5242]
-* New Maps: Letters from Lexington, Pirates and Empires, White Acres, Year 501 [#5275]
 * Fixed various glitches in the tilesets with passable cliffs and rocks. [#5289]
-* Fixed units traveling across the map to attack to attack the Advanced Comm. Center after being hit by the Ion Cannon or Nuke. [#5329]
-* Fixed inconsistent reloading delays for Apache and Orca. [#5345]
-* Added new map Profit Over People [#5407]
+* Fixed helicopter reload behavior. [#5345]
+* Fixed MCV not crushing infantry. [#5212]
+* Fixed Chinook being unable to land on Tiberium, and improved rotor animation. [#4805]
+* Fixed dinosaurs not being able to collect crates.
+* Fixed Obelisk of Light charge animation and sound effects. [#4699, #4803]
+* Fixed the cursors used for sabotaging and capturing buildings/units (they were swapped).
+* Fixed tech structures counting towards victory/loss. [#5146]
+* Fixed Comm. Center and Advanced Comm. Center radar dishes spinning during low power. [#5138]
+* Improved infantry death sounds. [#5236, #5242]
+* Improved tree footprints to allow unit movement through forests.
+* Improved or replaced several mouse cursors.
+* Adjusted Commando to allow demolition of bridges, but not walls.
+* Adjusted Commando to no longer shoot (ineffectively) at vehicles or buildings. [#5063]
+* Adjusted balance of most other units and structures to reduce the effectiveness of static defences, and more clearly define unit roles. [#4526, #4724, #5132, #5186, #5194, #5212, #5246, #5254, #5286]
+* Adjusted Engineers to allow capturing of unit husks (which are repaired to 25% health).
+* Renamed "Easy AI" to "Cabal", "Normal AI" to "Watson", and "Hard AI" to "HAL 9001". [#4613]
+* Added dirt patches ("mini-bibs") under bib-less buildings.
+* Added new maps:  Letters from Lexington, Pirates and Empires, White Acres, Year 501, Pressure, Profit Over People [#5275, #5407]
 
 **Engine:**
 * The contents of OpenRA.FileFormats.dll have been merged into OpenRA.Game.exe, and namespaces reorganized.
