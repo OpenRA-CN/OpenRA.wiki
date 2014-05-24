@@ -137,7 +137,7 @@ Next Release
 * Improved or replaced several mouse cursors.
 * Adjusted Commando to allow demolition of bridges, but not walls.
 * Adjusted Commando to no longer shoot (ineffectively) at vehicles or buildings. [#5063]
-* Adjusted balance of most other units and structures to reduce the effectiveness of static defences, and more clearly define unit roles. [#4526, #4724, #5132, #5186, #5194, #5212, #5246, #5254, #5286]
+* Adjusted balance of most other units and structures to reduce the effectiveness of static defences, and more clearly define unit roles. [#4526, #4724, #5132, #5186, #5194, #5212, #5246, #5254, #5286, #5413]
 * Adjusted Engineers to allow capturing of unit husks (which are repaired to 25% health).
 * Renamed "Easy AI" to "Cabal", "Normal AI" to "Watson", and "Hard AI" to "HAL 9001". [#4613]
 * Added dirt patches ("mini-bibs") under bib-less buildings.
