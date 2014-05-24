@@ -202,7 +202,7 @@ Next Release
 * SDL2 is now used for all platforms. SDL 1.2 and Cg support have been removed. [#5226]
 * Replaced legacy Tao bindings with OpenTK derived bindings included in SDL2-CS. [#5248]
 * Removed XQuartz dependency under OSX, fixing the long first-startup delay. [#5244]
-* Many effects can now specify custom palettes. [#5125, #5137, #5185, #5217, #5218, #5238, #5329]
+* Many effects can now specify custom palettes. [#5125, #5137, #5185, #5217, #5218, #5238, #5329, #5393]
 * Helicopters now automatically take off and move to their rallypoint after being repaired or rearmed. [#5250]
 * The chat widget now accepts console commands. Type `/help` to show a list of them. [#5253]
 * Improved caching of mod and map rules for significantly reduced load times. [#5234]
