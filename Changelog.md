@@ -3,8 +3,9 @@ Next Release
 
 **All Mods:**
 
-* Added the ability to place map beacons for highlighting areas to teammates (Hotkey: F9).
-* The default pause hotkey has changed to F8.
+* Added placeable beacons that highlight an area to allies and spectators (Hotkey: `F9`). [#4682, #4930, #5093]
+* Added automatic beacons to support powers. [#4815, #4920, #4930, #4959]
+* Changed default pause hotkey (now `F8`).
 * Added a hotkey toggle for pixel toggling (default `.`) [#5142]
 * Structures under attack and friendly superweapon launch targets will now be highlighted on the radar.
 * Fixed unloading passengers moving unnecessarily far from their transport.
