@@ -42,6 +42,7 @@ Next Release
 * Fixed a number of bugs related to the tech tree. [#5233]
 * Fixed a crash when dead units are unloaded from a transport. [#5324]
 * Fixed a crash when aircraft are ordered to a different airfield / helipad. [#5390]
+* Fixed a glitch that prevented units on bridges from being targetable. [#5381]
 * Added filters and file management to the replay browser. [#5215]
 * Added a check in the lobby for maps that specify unsupported rule modifications. [#5353]
 
