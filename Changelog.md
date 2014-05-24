@@ -1,8 +1,6 @@
 Next Release
 ------------
 
-
-
 **General Improvements (all mods):**
 
 *Gameplay changes:*
@@ -61,6 +59,7 @@ Next Release
 * Added animations to the color-picker preview image.
 * Added a check for unsupported maps to the lobby. [#5353]
 * Added the ability for admins to disable spectators from joining a multiplayer game.
+* Added support for custom map previews in the lobby.  Map authors can include a map.png inside their oramap package.
 * Improved spawn point selection in the lobby. [#5192]
 * Improved chat scrolling behavior. [#5307]
 * Improved the MP server browser to fetch unknown map details from the OpenRA content site.
@@ -139,11 +138,7 @@ Next Release
 
 **Engine:**
 * The contents of OpenRA.FileFormats.dll have been merged into OpenRA.Game.exe, and namespaces reorganized.
-* Converted Aircraft CruiseAltitude to world coordinates.
-* Converted Health Radius to world coordinates.
-* Converted production exits to world coordinates.
-* Converted weapon projectiles to world coordinates.
-* Converted actor speed to world coordinates.
+* Converted many traits properties to use world coordinates. OpenRA.Utility includes a command for automating the unit conversions (see [Upgrading mods to a new release](https://github.com/OpenRA/OpenRA/wiki/Upgrading-mods-to-a-new-release)).
 * Added support for rectangular cells with forced perspective.
 * Added initial support for Tmp(TS) sprites.
 * Added GainsUnitUpgrades trait for leveling specific unit upgrades - firepower, armor, speed.
@@ -173,7 +168,7 @@ Next Release
 * Fixed an exploit where you could add control groups on enemy units.
 * Loading performance measurements are now written to perf.log. [#5184]
 * New trait DeathSounds which makes it possible to disable, customize and play at actor position. [#5236]
-* Added a [new lua interface](New-Lua-Interface) for scripted maps.  The previous interface is now deprecated. [#5190]
+* Added a [new lua interface](https://github.com/OpenRA/OpenRA/wiki/New-Lua-Interface) for scripted maps.  The previous interface is now deprecated. [#5190]
 * SDL2 is now used for all platforms. SDL 1.2 and Cg support have been removed. [#5226]
 * Replaced legacy Tao bindings with OpenTK derived bindings included in SDL2-CS. [#5248]
 * Removed XQuartz dependency under OSX, fixing the long first-startup delay. [#5244]
@@ -186,21 +181,18 @@ Next Release
 **Server:**
 * Message of the day is now shared between all mods and a default motd.txt gets created in the user directory.
 
-**Map Editor:**
-* Removed legacy INI/MPR map import.
-* Fixed being unable to use the flood fill tool on similar grass/snow/desert tiles.
-
-**Utility:**
-* Added an improved INI/MPR map import.
-* Added support for file globs to --shp under windows. [#5266]
-* Added an --upgrade-mod feature to upgrade the yaml of mods to the latest specifications.
+**Map Editor and OpenRA.Utility:**
+* Fixed the editor flood fill tool on similar grass/snow/desert tiles.
+* Moved legacy INI/MPR map import to OpenRA.Utility
+* Added support for file globs to `OpenRA.Utility --shp` under windows. [#5266]
+* Added an `--upgrade-mod` feature to upgrade the yaml of mods to the latest specifications.
 
 **Build system and packages:**
 * Removed portable install option from Windows installer as the game left without write access breaks content download and error log generation.
 * Added HTML documentation to the Windows installer.
 * Fixed broken FreeType 2 dependency for Fedora RPM.
 * Added SDL 2 as a dependency for the RPM package.
-* Added a counterpart to the Makefile for Windows users.
+* Added a counterpart to the Makefile for Windows users.  Run make.cmd to see options for compiling the source code.
 * `make clean` will now remove the intermediate files created by MonoDevelop. [#5089, #5128]
 
 **Mod / Custom map compatibility:**
