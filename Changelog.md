@@ -20,6 +20,9 @@ Next Release
 * Fixed Nuclear missile travel time to be independent of map size.
 * Fixed units being unable to guard planes or helicopters.
 * Fixed own/allied units blocking production exits.
+* Fixed performance issues with units pathing to naval transports.
+* Fixed unit moving to transports that have moved.
+* Fixed an exploit where you could add control groups on enemy units.
 * Added placeable beacons that highlight an area to allies and spectators (Hotkey: `F9`). [#4682, #4930, #5093]
 * Added automatic beacons to support powers. [#4815, #4920, #4930, #4959]
 * Added radar notifications for units or buildings under attack, and for beacon events.
@@ -28,6 +31,7 @@ Next Release
 * Adjusted default pause hotkey from `F9` (now used for beacons) to `F8`.
 * Adjusted husks to be damageable (use force-fire to destroy them), and appear darkened (burnt) to distinguish them.
 * Adjusted Support powers to reveal their target area (only) when they strike.
+* Adjusted helicopters to automatically take off and move to their rallypoint after being repaired or rearmed. [#5250]
 
 *In-game UI changes:*
 * Fixed chat synchronization in replays.
@@ -40,6 +44,7 @@ Next Release
 * Added playback speed controls to replays.
 * Added a new cursor type for attacking targets that are out of range.
 * Added a warning dialog when force starting a match.
+* Added support for console commands. Type `/help` in the chat list to see a list. [#5253]
 * Improved the observer/replay view selector with teams, factions, player colors, and hotkeys.
 * Improved chat scrolling behavior. [#5191]
 * Adjusted the READY overlay to blink when a building is ready to place. [#5178]
@@ -60,6 +65,7 @@ Next Release
 * Added a check for unsupported maps to the lobby. [#5353]
 * Added the ability for admins to disable spectators from joining a multiplayer game.
 * Added support for custom map previews in the lobby.  Map authors can include a map.png inside their oramap package.
+* Improved support for installing custom maps via the lobby.
 * Improved spawn point selection in the lobby. [#5192]
 * Improved chat scrolling behavior. [#5307]
 * Improved the MP server browser to fetch unknown map details from the OpenRA content site.
@@ -89,6 +95,7 @@ Next Release
 * Fixed Gem Mines having an incorrect land footprint.
 * Fixed Gap generators spinning when disabled or low-power. [#5138]
 * Fixed Shock Trooper tooltip having the incorrect unit name. [#5020]
+* Fixed chronoshifted units not returning if the origin cell was blocked.
 * Added player colors to Engineers.
 * Added more player color to the bottom edge of SAM sites. [#4909]
 * Added dirt patches ("mini-bibs") under bib-less buildings.
@@ -137,80 +144,35 @@ Next Release
 * Added new maps:  Letters from Lexington, Pirates and Empires, White Acres, Year 501, Pressure, Profit Over People [#5275, #5407]
 
 **Engine:**
-* The contents of OpenRA.FileFormats.dll have been merged into OpenRA.Game.exe, and namespaces reorganized.
-* Converted many traits properties to use world coordinates. OpenRA.Utility includes a command for automating the unit conversions (see [Upgrading mods to a new release](https://github.com/OpenRA/OpenRA/wiki/Upgrading-mods-to-a-new-release)).
-* Added support for rectangular cells with forced perspective.
-* Added initial support for Tmp(TS) sprites.
-* Added GainsUnitUpgrades trait for leveling specific unit upgrades - firepower, armor, speed.
-* Added support for crates to level up specific unit upgrades.
-* Merged CrateDrop functionality into CrateSpawner.
-* Added support to CrateSpawner for spawning multiple types of crates.
-* Added a new Launch.Replay=$FILEPATH parameter for OpenRA.Game.exe to instantly start watching a *.rep file.
-* Added HackyAI settings: ExcessPowerFactor, MinimumExcessPower, IdleBaseUnitsMaximum, RushAttackScanRadius, ProtectUnitScanRadius, RallyPointScanRadius. See the traits documentation for more information.
-* Added HitAnimPalette trait for LaserZap projectiles. Laser hit animations can now specify individual palettes. Defaults to effect palette.
-* Added RenderNameTag trait to show the player's name above an actor.
-* Added ExplosionPalette and WaterExplosionPalette traits to Warheads to allow custom explosion palettes. Defaults to effect palette.
-* Bullet, Missile and GravityBomb projectiles can now define a custom palette (see RA Torpedo weapon for reference).
-* Fixed performance issues with units pathing to naval transports.
-* Fixed unit moving to transports that have moved.
-* Updated shroud-based traits to use world units.
-* Renamed AttackTesla into AttackCharge and un-hardcoded initial charge delay and delay for additional charges.
-* Updated RenderBuildingCharge so you can set a custom charge sequence name (default is active).
-* Added IEffectiveOwner interface for traits/logic that temporarily alter an actor's apparent owner.
-* Renamed Spy trait to Disguise, SpyToolTip trait to DisguiseToolTip, and RenderSpy trait to RenderDisguise.
-* Overhauled the internal map management and preview generation code.
-* Muzzleflash definitions have moved from WithMuzzleFlash to each Armament. Only one WithMuzzleFlash is now required per actor.
-* Added an AttackGarrisoned trait that allows passengers to fire through a set of defined ports.
-* Maps can define initial cargo for actors by adding "Cargo: actora, actorb, ..." to the actor reference.
-* Modified Teleport activity to use the best/closest open cell to the target destination for teleports (for ChronoshiftPower this only applies on the return trip).
-* Renamed ChronoshiftDeploy trait to PortableChrono.
-* Added LineBuildNode trait to filter which structure(s) a LineBuild actor can be attached to.
-* Fixed an exploit where you could add control groups on enemy units.
-* Loading performance measurements are now written to perf.log. [#5184]
-* New trait DeathSounds which makes it possible to disable, customize and play at actor position. [#5236]
+* Fixed the long first-startup delay on OSX. [#5244]
 * Added a [new lua interface](https://github.com/OpenRA/OpenRA/wiki/New-Lua-Interface) for scripted maps.  The previous interface is now deprecated. [#5190]
-* SDL2 is now used for all platforms. SDL 1.2 and Cg support have been removed. [#5226]
-* Replaced legacy Tao bindings with OpenTK derived bindings included in SDL2-CS. [#5248]
-* Removed XQuartz dependency under OSX, fixing the long first-startup delay. [#5244]
-* Many effects can now specify custom palettes. [#5125, #5137, #5185, #5217, #5218, #5238, #5329, #5392]
-* Helicopters now automatically take off and move to their rallypoint after being repaired or rearmed. [#5250]
-* The chat widget now accepts console commands. Type `/help` to show a list of them. [#5253]
-* Improved caching of mod and map rules for significantly reduced load times. [#5234]
+* Added, changed, or removed a number of traits (see the [full traits list](https://github.com/OpenRA/OpenRA/wiki/Traits) for the full list).
+* Added custom palette overrides to many traits. [#5125, #5137, #5185, #5217, #5218, #5238, #5329, #5392]
+* Added an IEffectiveOwner interface for traits/logic that temporarily alter an actor's apparent owner.
+* Added a command-line parameter `Launch.Replay=$FILEPATH` to launch the game directly into a replay.
 * Added support for tech levels as included in the original games. [#5280]
-
-**Server:**
-* Message of the day is now shared between all mods and a default motd.txt gets created in the user directory.
+* Added support for rectangular cells with forced perspective by specifying a custom TileSize in mod.yaml
+* Added initial support for the tmp(TS) tile format.
+* Added load-time performance measurements to perf.log. [#5184]
+* Changed platform integration to use SDL 2 everywhere (previously only supported under OSX), and remove SDL 1.2 / Cg. [#5226]
+* Changed the underlying project layout, merging OpenRA.FileFormats.dll into OpenRA.Game.exe and reorganizing namespaces.
+* Changed many traits properties to use world coordinates. OpenRA.Utility includes a command for automating the unit conversions (see [upgrading mods to a new release](https://github.com/OpenRA/OpenRA/wiki/Upgrading-mods-to-a-new-release)).
+* Improved caching of mod and map rules for significantly reduced load times. [#5234]
+* Improved the internal map management and preview generation code.
+* Changed OpenGL and OpenAL bindings from Tao to SDL-CS. [#5248]
+* Changed the server Message of the day to share a default motd.txt gets that is created in the user directory.
 
 **Map Editor and OpenRA.Utility:**
 * Fixed the editor flood fill tool on similar grass/snow/desert tiles.
-* Moved legacy INI/MPR map import to OpenRA.Utility
 * Added support for file globs to `OpenRA.Utility --shp` under windows. [#5266]
-* Added an `--upgrade-mod` feature to upgrade the yaml of mods to the latest specifications.
+* Added an `--upgrade-mod` feature to upgrade the yaml of mods to the latest specifications (see [upgrading mods to a new release](https://github.com/OpenRA/OpenRA/wiki/Upgrading-mods-to-a-new-release)).
+* Moved legacy INI/MPR map import to OpenRA.Utility
 
 **Build system and packages:**
-* Removed portable install option from Windows installer as the game left without write access breaks content download and error log generation.
-* Added HTML documentation to the Windows installer.
 * Fixed broken FreeType 2 dependency for Fedora RPM.
-* Added SDL 2 as a dependency for the RPM package.
+* Added HTML documentation to the Windows installer.
 * Added a counterpart to the Makefile for Windows users.  Run make.cmd to see options for compiling the source code.
-* `make clean` will now remove the intermediate files created by MonoDevelop. [#5089, #5128]
-
-**Mod / Custom map compatibility:**
-* Altitude is no longer parsed from actor templates in maps. Specify CenterPosition instead.
-* system.yaml has been split into four files for all mods: misc.yaml, ai.yaml, player.yaml and world.yaml.
-* Run `OpenRA.Utility.exe --upgrade-mod <mod> 20131223` to automatically upgrade mod rules.
-* Run `OpenRA.Utility.exe --upgrade-map <map path> 20131223` to automatically upgrade custom map rules.
-* Mods must add `WithBuildingPlacedAnimation` or `WithBuildingPlacedOverlay` to restore the construction yard crane animation. [#5124]
-* Mods must add the new `StartGameNotification` to restore the "battle control initialized" notification. [#4999]
-* Added a new trait Demolishable for buildings to handle the C4 demolition.
-* Mods that use custom TileSize must specify both width and height.
-* If you spot black tiles in your Dune 2000 ARRAKIS maps, replace them with the remaining sand and rock tiles. Go to Map → Fix Open Areas to randomize them.
-* The TestFile check in mod.yaml has been renamed to TestFiles (plural!) and now supports a comma-separated list of assets that are required to load the game.
-* DisabledOverlay has been split from RenderBuilding. Use it together with RequiresPower and CanPowerDown for buildings or directly with Husk.
-* Added support for custom map previews that replace the minimap in the game browser and lobby. Add map.png inside the map package.
-* The UI definition files have changed. Refer to the RA or TD mod.yaml and adjust the ChromeLayout of your mod.yaml to match.
-* A new cursor definition is required for "attackoutsiderange".
-* Mods can now include a 96x96 logo.png for the mod selector.
-* Mods can now include a 296x196 preview.png for the mod selector.
+* Changed `make clean` to remove intermediate files created by MonoDevelop. [#5089, #5128]
+* Removed portable install option from Windows installer as the game left without write access breaks content download and error log generation.
 
 Changes from earlier releases can be found on the [[Historical Changelogs]] page.
