@@ -2,6 +2,7 @@ Next Release
 ------------
 
 
+
 **General Improvements (all mods):**
 
 *Gameplay changes:*
@@ -63,6 +64,7 @@ Next Release
 * Improved spawn point selection in the lobby. [#5192]
 * Improved chat scrolling behavior. [#5307]
 * Improved the MP server browser to fetch unknown map details from the OpenRA content site.
+* Improved the asset browser file list to sort names in alphabetical order.
 * Moved the MP create game and direct connect buttons to the server browser window.
 
 ***Dune 2000:***
@@ -79,66 +81,40 @@ Next Release
 * Removed the build radius restrictions.
 
 **Red Alert:**
-* Tanya can now plant C4 on bridges and vehicles, but not walls.
-* Mechanics can now regain control over husks.
-* Added player colors to Engineers.
-* Added more player color to the bottom edge of SAM sites. [#4909]
-* Improved chinook rotor animation. [#4805]
-* Transports will now open their doors when at shore.
-* Submarine torpedoes can now hit bridges when force fired.
-* Increased torpedo splash damage and raised multiplier vs. concrete.
+* Fixed Chronoshift to properly kill infantry cargo (fixed unbuildable tanya glitch).
 * Fixed transparency glitches in the sniper icon.
-* Renamed Flak Truck to Mobile Flak.
-* Increased the shroud reveal range of Mobile Flak from 4 to 6.
-* Increased the turret rotation speed of Mobile Flak from 5 to 10.
-* Increased the hitpoints of Mobile Flak from 120 to 150.
-* Fixed Tanya being unavailable after using the Chronosphere on a vehicle she is in.
-* Tanya can now plant C4 on vehicles.
-* Decreased the cost of Mobile Radar Jammer from 1000 to 800.
-* Increased the hitpoints of Shock Trooper from 80 to 100.
-* Made Shock Trooper crushable by tanks/heavy vehicles.
-* Fixed Shock Trooper tooltip having the incorrect unit name.
-* Parachute bomb air strike will reveal the whole target area.
-* Adjusted AA Guns to fire their guns alternately at a high fire rate, and added contrails to their bullets.
-* Decreased AA Gun ZSU-23 damage from 25 to 12.
-* Increased SAM Site power cost from -20 to -40.
-* Decreased SAM Site Nike damage from 100 to 50.
-* Increased Radar Dome cost from 1600 to 1800.
-* Added additional terrain-specific artwork for the Allied Barracks and the Missile Silo.
-* Replaced the shellmaps with a new desert version powered by Lua.
-* Removed the hardcoded missions. These will be later reimplemented.
-* Removed maps: Battle Lake, Crossing the River, Doughnut Hole, Ice Woods, Island Hoppers (KOTH), Mad Scramble, Nishnekolymsk, Strip Mine, Free Coasts
-* Fixed spies staying on the minimap after infiltration.
-* Added maps: Blitzkrieg and Burlesca by s1w.
-* Added map: Seaside 2 by hamb.
-* Both Allied and Soviet factions now build general-purpose mines instead of AT and AP mines respectively.
-* Added new attack-move cursor artwork.
-* Added Phase Transport, an Allied high-tech infantry transport which can cloak.
-* Added Hijacker, a Soviet infantry unit with a vehicle hijacking ability.
-* Attack Dogs, Snipers, Mobile Radar Jammers, Camo Pillboxes, Phase Transports, Radar Domes, and Spy Planes can now detect cloaked units.
-* Removed the submarine detection ability from Cruiser and Transport.
-* Added the submarine detection ability to Submarines and Missile Subs.
-* Increased the submarine detection range of Gunboat from 3 to 4.
-* Fixed Spies having an enemy color health bar when disguised as a friendly unit (occurred using the Team Health Colors setting).
-* Chrono Tanks can now be teleported in groups by holding SHIFT or ALT and issuing a move order.
-* Increased the maximum teleport distance in cells for Chrono Tank from 10 to 12.
-* Decreased the teleport cooldown in seconds for Chrono Tank from 30 to 20.
-* Added dirt patches ("mini-bibs") under bib-less buildings.
-* Fixed Gem Mines having an incorrect land footprint.
-* Removed Mobile Radar Jammer's jamming effect for allied missiles.
-* Increased the HP of husks from 140 to 280.
-* Fixed incorrect Red Alert dialog corners.
-* Gap generators stop spinning when disabled. [#5138]
-* Renamed "Easy AI" to "Rush AI", "Hard AI" to "Turtle AI", and "Island Map AI" to "Naval AI". [#4613]
-* Removed redundant AI types: "Test AI", "High-Tech AI", "Long-Range AI", "Tank AI". [#4613]
-* Increased the price of Mammoth Tank to $2000 and increased its build time to 40 seconds. [#5219]
-* Reduced Mammoth Tank's self-healing rate. [#5219]
-* Changed Mammoth Tank Tusk missiles to only target aircraft and infantry, and slightly increased their damage. [#5219]
-* Improved explosions for several vehicles. [#5091]
+* Fixed Spies having an enemy team-color health bar when disguised as a friendly unit.
 * Fixed an issue where husks were hidden under the refinery bib. [#5306]
 * Fixed ore mine artwork in the interior tileset. [#5316]
+* Fixed spies not being removed from the minimap after they infiltrate a structure.
+* Fixed Gem Mines having an incorrect land footprint.
+* Fixed Gap generators spinning when disabled or low-power. [#5138]
+* Fixed Shock Trooper tooltip having the incorrect unit name. [#5020]
+* Added player colors to Engineers.
+* Added more player color to the bottom edge of SAM sites. [#4909]
+* Added dirt patches ("mini-bibs") under bib-less buildings.
+* Added door open/closing animations to the naval transport.
+* Added splash effect when aircraft crash into water. [#5346]
+* Added additional terrain-specific artwork for the Allied Barracks and the Missile Silo.
+* Added Phase Transport, an Allied high-tech infantry transport which can cloak. [#4855]
+* Added cloak detection to Attack Dogs, Snipers, Mobile Radar Jammers, Camo Pillboxes, Phase Transports, Radar Domes, and Spy Planes. [#4855]
+* Added Hijacker, a Soviet infantry unit with a vehicle hijacking ability.
+* Added maps: Blitzkrieg, Burlesca, Seaside 2.
+* Adjusted Tanya to allow demolition of bridges and vehicles, but not walls.
+* Adjusted Mechanics to allow capturing of unit husks (which are repaired to 25% health).
+* Adjusted Allied and Soviet factions to both build general-purpose mines, instead of AT and AP mines respectively. [#4827]
+* Adjusted balancing of Mobile Flak (renamed from Flak truck), Mobile Radar Jammer, Mammoth Tank, Chrono Tank, AA Gun, SAM Site. [#4407, #4766, #4810, #4855, #4960, #5020, #5070, #5086, #5219]
+* Adjusted AI names "Easy AI" to "Rush AI", "Hard AI" to "Turtle AI", and "Island Map AI" to "Naval AI". [#4613]
+* Improved chinook rotor animation. [#4805]
+* Improved explosions for several vehicles. [#5091]
 * Improved infantry death sounds. [#5236, #5242]
-* Aircraft now splash when crashing into water. [#5346]
+* Improved the corners of the dialog borders.
+* Improved attack-move mouse cursor.
+* Improved Chrono tank ordering: tanks can be teleported in groups by holding SHIFT or ALT while issuing a move order.
+* Removed maps: Battle Lake, Crossing the River, Doughnut Hole, Ice Woods, Island Hoppers (KOTH), Mad Scramble, Nishnekolymsk, Strip Mine, Free Coasts.
+* Removed redundant AI types: "Test AI", "High-Tech AI", "Long-Range AI", "Tank AI". [#4613]
+* Removed the hardcoded missions. These will be later reimplemented using lua.
+* Replaced the previous shellmaps with a new lua-scripted version.
 
 **Tiberian Dawn:**
 * Fixed various glitches in the tilesets with passable cliffs and rocks. [#5289]
@@ -210,9 +186,6 @@ Next Release
 **Server:**
 * Message of the day is now shared between all mods and a default motd.txt gets created in the user directory.
 
-**Asset Browser:**
-* Filenames are now listed in alphabetical order
-
 **Map Editor:**
 * Removed legacy INI/MPR map import.
 * Fixed being unable to use the flood fill tool on similar grass/snow/desert tiles.
@@ -247,6 +220,7 @@ Next Release
 * A new cursor definition is required for "attackoutsiderange".
 * Mods can now include a 96x96 logo.png for the mod selector.
 * Mods can now include a 296x196 preview.png for the mod selector.
+
 
 20131223
 --------
