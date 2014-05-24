@@ -41,6 +41,7 @@ Next Release
 * Improved chat scrolling behavior in the lobby and ingame. [#5191, #5307]
 * Fixed a number of bugs related to the tech tree. [#5233]
 * Fixed a crash when dead units are unloaded from a transport. [#5324]
+* Added filters and file management to the replay browser. [#5215]
 
 *Unified the main menu navigation between TD and other mods:*
 * Moved Create Game and Direct Connect facilities to the server browser.
