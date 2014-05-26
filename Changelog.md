@@ -121,6 +121,7 @@ playtest-20140525
 * Removed redundant AI types: "Test AI", "High-Tech AI", "Long-Range AI", "Tank AI". [#4613]
 * Removed the hardcoded missions. These will be later reimplemented using lua.
 * Replaced the previous shellmaps with a new lua-scripted version.
+* Added new maps: Singles and Synergy; balanced Doubles and Man to Man [#5420]
 
 **Tiberian Dawn:**
 * Fixed various glitches in the tilesets with passable cliffs and rocks. [#5289]
