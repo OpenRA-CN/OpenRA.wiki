@@ -161,6 +161,7 @@ playtest-20140525
 * Improved the internal map management and preview generation code.
 * Changed OpenGL and OpenAL bindings from Tao to SDL-CS. [#5248]
 * Changed the server Message of the day to share a default motd.txt gets that is created in the user directory.
+* Fixed aircraft not replying with a voice when ordered to stop. [#5453]
 
 **Map Editor and OpenRA.Utility:**
 * Fixed the editor flood fill tool on similar grass/snow/desert tiles.
