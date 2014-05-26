@@ -142,7 +142,8 @@ playtest-20140525
 * Adjusted Engineers to allow capturing of unit husks (which are repaired to 25% health).
 * Renamed "Easy AI" to "Cabal", "Normal AI" to "Watson", and "Hard AI" to "HAL 9001". [#4613]
 * Added dirt patches ("mini-bibs") under bib-less buildings.
-* Added new maps:  Letters from Lexington, Pirates and Empires, White Acres, Year 501, Pressure, Profit Over People [#5275, #5407]
+* Added new maps: Letters from Lexington, Pirates and Empires, White Acres, Year 501, Pressure, Profit Over People [#5275, #5407]
+* Added missions gdi04b and gdi04c [#5462]
 
 **Engine:**
 * Fixed the long first-startup delay on OSX. [#5244]
