@@ -173,6 +173,8 @@ playtest-20140525
 
 **Map Editor and OpenRA.Utility:**
 * Fixed the editor flood fill tool on similar grass/snow/desert tiles.
+* Fixed broken random tiles in Red Alert's snow tileset [#5447]
+* Fixed minor errors with specific templates in the snow, temperate and desert tilesets for Red Alert [#5447]
 * Added support for file globs to `OpenRA.Utility --shp` under windows. [#5266]
 * Added an `--upgrade-mod` feature to upgrade the yaml of mods to the latest specifications (see [upgrading mods to a new release](https://github.com/OpenRA/OpenRA/wiki/Upgrading-mods-to-a-new-release)).
 * Moved legacy INI/MPR map import to OpenRA.Utility
