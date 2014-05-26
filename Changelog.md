@@ -144,6 +144,7 @@ playtest-20140525
 * Added dirt patches ("mini-bibs") under bib-less buildings.
 * Added new maps: Letters from Lexington, Pirates and Empires, White Acres, Year 501, Pressure, Profit Over People [#5275, #5407]
 * Ported mission nod01 to Lua [#4397]
+* Added missions nod03a [#4408] and nod03b [#4428]
 * Ported mission gdi01 to Lua [#4386]
 * Added mission gdi02 [#4399] [#4499]
 * Added mission gdi03 [#4402]
