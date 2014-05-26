@@ -143,6 +143,7 @@ playtest-20140525
 * Renamed "Easy AI" to "Cabal", "Normal AI" to "Watson", and "Hard AI" to "HAL 9001". [#4613]
 * Added dirt patches ("mini-bibs") under bib-less buildings.
 * Added new maps: Letters from Lexington, Pirates and Empires, White Acres, Year 501, Pressure, Profit Over People [#5275, #5407]
+* Added mission gdi03 [#4402]
 * Added mission gdi04a [#4899]
 * Added missions gdi04b and gdi04c [#5462]
 
