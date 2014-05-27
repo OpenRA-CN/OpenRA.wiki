@@ -10,6 +10,9 @@ New
 
 * Added new missions: gdi04b, gdi04c [#5462]
 
+**Engine:**
+
+* Fixed SDL2 and lua library compatibility with Debian wheezy. [#5461]
 
 **Map Editor and OpenRA.Utility:**
 
