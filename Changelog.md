@@ -10,9 +10,10 @@ New
 
 * Added new missions: gdi04b, gdi04c [#5462]
 
-**Engine:**
+**Build system and packages:**
 
 * Fixed SDL2 and lua library compatibility with Debian wheezy. [#5461]
+* Fixed Start Menu shortcut on Windows. [#5449]
 
 **Map Editor and OpenRA.Utility:**
 
