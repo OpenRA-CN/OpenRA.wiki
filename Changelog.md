@@ -8,7 +8,7 @@ New
 
 **Map Editor and OpenRA.Utility:** 
 * Fixed broken random tiles in Red Alert's snow tileset [#5447]
-* Fixed minor errors with specific templates in the snow, temperate and desert tilesets for Red Alert [#5447]
+* Fixed a river template in Red Alert not expanding to 3x3 [#5447]
 
 playtest-20140525
 ------------
