@@ -212,4 +212,4 @@ playtest-20140525
 * Changed `make clean` to remove intermediate files created by MonoDevelop. [#5089, #5128]
 * Removed portable install option from Windows installer as the game left without write access breaks content download and error log generation.
 
-Changes from earlier releases can be found on the [Historical Changelogs](https://github.com/OpenRA/OpenRA/wiki/) page. 
+Changes from earlier releases can be found on the [Historical Changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical Changelogs) page. 
