@@ -1,3 +1,15 @@
+New
+------------
+**Red Alert**
+* Added new maps: Singles and Synergy; balanced Doubles and Man to Man [#5420]
+
+**Tiberian Dawn**
+* Added new missions: gdi04b, gdi04c [#5462]
+
+**Map Editor and OpenRA.Utility:** 
+* Fixed broken random tiles in Red Alert's snow tileset [#5447]
+* Fixed minor errors with specific templates in the snow, temperate and desert tilesets for Red Alert [#5447]
+
 playtest-20140525
 ------------
 
@@ -121,7 +133,7 @@ playtest-20140525
 * Removed redundant AI types: "Test AI", "High-Tech AI", "Long-Range AI", "Tank AI". [#4613]
 * Removed the hardcoded missions. These will be later reimplemented using lua.
 * Replaced the previous shellmaps with a new lua-scripted version.
-* Added new maps: Singles and Synergy; balanced Doubles and Man to Man [#5420]
+
 
 **Tiberian Dawn:**
 * Fixed various glitches in the tilesets with passable cliffs and rocks. [#5289]
@@ -143,13 +155,7 @@ playtest-20140525
 * Renamed "Easy AI" to "Cabal", "Normal AI" to "Watson", and "Hard AI" to "HAL 9001". [#4613]
 * Added dirt patches ("mini-bibs") under bib-less buildings.
 * Added new maps: Letters from Lexington, Pirates and Empires, White Acres, Year 501, Pressure, Profit Over People [#5275, #5407]
-* Ported mission nod01 to Lua [#4397]
-* Added missions nod03a [#4408] and nod03b [#4428]
-* Ported mission gdi01 to Lua [#4386]
-* Added mission gdi02 [#4399] [#4499]
-* Added mission gdi03 [#4402]
-* Added mission gdi04a [#4899]
-* Added missions gdi04b and gdi04c [#5462]
+* Added new missions: Nod01, Nod03a, Nod03b, GDI01, GDI02, GDI03, GDI04a [#4397, #4402, #4408, #4428, #4386, #4399, #4499, #4899]
 
 **Engine:**
 * Fixed the long first-startup delay on OSX. [#5244]
@@ -173,8 +179,6 @@ playtest-20140525
 
 **Map Editor and OpenRA.Utility:**
 * Fixed the editor flood fill tool on similar grass/snow/desert tiles.
-* Fixed broken random tiles in Red Alert's snow tileset [#5447]
-* Fixed minor errors with specific templates in the snow, temperate and desert tilesets for Red Alert [#5447]
 * Added support for file globs to `OpenRA.Utility --shp` under windows. [#5266]
 * Added an `--upgrade-mod` feature to upgrade the yaml of mods to the latest specifications (see [upgrading mods to a new release](https://github.com/OpenRA/OpenRA/wiki/Upgrading-mods-to-a-new-release)).
 * Moved legacy INI/MPR map import to OpenRA.Utility
