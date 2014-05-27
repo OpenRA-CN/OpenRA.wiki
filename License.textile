@@ -1,4 +1,4 @@
 OpenRA is licensed under the GNU GPL version 3.0
 
-* https://github.com/OpenRA/OpenRA/blob/master/COPYING
-* http://www.gnu.org/licenses/quick-guide-gplv3.html
+* "https://github.com/OpenRA/OpenRA/blob/master/COPYING":https://github.com/OpenRA/OpenRA/blob/master/COPYING
+* "http://www.gnu.org/licenses/quick-guide-gplv3.html":http://www.gnu.org/licenses/quick-guide-gplv3.html
