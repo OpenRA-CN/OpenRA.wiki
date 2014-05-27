@@ -1,12 +1,18 @@
 New
-------------
+---
+
 **Red Alert**
+
 * Added new maps: Singles and Synergy; balanced Doubles and Man to Man [#5420]
 
+
 **Tiberian Dawn**
+
 * Added new missions: gdi04b, gdi04c [#5462]
 
-**Map Editor and OpenRA.Utility:** 
+
+**Map Editor and OpenRA.Utility:**
+
 * Fixed broken random tiles in Red Alert's snow tileset [#5447]
 * Fixed a river template in Red Alert not expanding to 3x3 [#5447]
 
@@ -16,6 +22,7 @@ playtest-20140525
 **General Improvements (all mods):**
 
 *Gameplay changes:*
+
 * Fixed unloading passengers moving unnecessarily far from their transport.
 * Fixed the unload cursor sometimes being displayed for transports even when they were unable to unload.
 * Fixed units staying selected and contributing to control groups when becoming cloaked or hidden in fog.
@@ -45,7 +52,9 @@ playtest-20140525
 * Adjusted Support powers to reveal their target area (only) when they strike.
 * Adjusted helicopters to automatically take off and move to their rallypoint after being repaired or rearmed. [#5250]
 
+
 *In-game UI changes:*
+
 * Fixed chat synchronization in replays.
 * Fixed unclickable area on the right edge of the production palette.
 * Added the Abort Mission Confirmation dialog to avoid miss-clicks. [#5180]
@@ -63,7 +72,9 @@ playtest-20140525
 * Adjusted unit order lines to display when a unit is selected.
 * Removed health bars and selection boxes from walls.
 
+
 *Main menu / Lobby changes:*
+
 * The UI logic has been unified between TD and RA/D2K, allowing all mods to provide the same options.
 * Fixed an issue where names would reset in the lobby. [#5115]
 * Fixed a bug where a bot could be automatically added to maps that don't support them. [#5143]
@@ -84,7 +95,9 @@ playtest-20140525
 * Improved the asset browser file list to sort names in alphabetical order.
 * Moved the MP create game and direct connect buttons to the server browser window.
 
+
 ***Dune 2000:***
+
 * Added the Atreides grenadier from the 1.06 patch.
 * Added randomized tiles for Sand and Rock terrain.
 * Added shroud by default (can be disabled via the lobby settings).
@@ -97,7 +110,9 @@ playtest-20140525
 * Improved turret rendering to integrate visually with walls.
 * Removed the build radius restrictions.
 
+
 **Red Alert:**
+
 * Fixed Chronoshift to properly kill infantry cargo (fixed unbuildable tanya glitch).
 * Fixed transparency glitches in the sniper icon.
 * Fixed Spies having an enemy team-color health bar when disguised as a friendly unit.
@@ -136,6 +151,7 @@ playtest-20140525
 
 
 **Tiberian Dawn:**
+
 * Fixed various glitches in the tilesets with passable cliffs and rocks. [#5289]
 * Fixed helicopter reload behavior. [#5345]
 * Fixed MCV not crushing infantry. [#5212]
@@ -157,7 +173,9 @@ playtest-20140525
 * Added new maps: Letters from Lexington, Pirates and Empires, White Acres, Year 501, Pressure, Profit Over People [#5275, #5407]
 * Added new missions: Nod01, Nod03a, Nod03b, GDI01, GDI02, GDI03, GDI04a [#4397, #4402, #4408, #4428, #4386, #4399, #4499, #4899]
 
+
 **Engine:**
+
 * Fixed the long first-startup delay on OSX. [#5244]
 * Added a [new lua interface](https://github.com/OpenRA/OpenRA/wiki/New-Lua-Interface) for scripted maps.  The previous interface is now deprecated. [#5190]
 * Added, changed, or removed a number of traits (see the [full traits list](https://github.com/OpenRA/OpenRA/wiki/Traits) for the full list).
@@ -177,17 +195,21 @@ playtest-20140525
 * Changed the server Message of the day to share a default motd.txt gets that is created in the user directory.
 * Fixed aircraft not replying with a voice when ordered to stop. [#5453]
 
+
 **Map Editor and OpenRA.Utility:**
+
 * Fixed the editor flood fill tool on similar grass/snow/desert tiles.
 * Added support for file globs to `OpenRA.Utility --shp` under windows. [#5266]
 * Added an `--upgrade-mod` feature to upgrade the yaml of mods to the latest specifications (see [upgrading mods to a new release](https://github.com/OpenRA/OpenRA/wiki/Upgrading-mods-to-a-new-release)).
 * Moved legacy INI/MPR map import to OpenRA.Utility
 
+
 **Build system and packages:**
+
 * Fixed broken FreeType 2 dependency for Fedora RPM.
 * Added HTML documentation to the Windows installer.
 * Added a counterpart to the Makefile for Windows users.  Run make.cmd to see options for compiling the source code.
 * Changed `make clean` to remove intermediate files created by MonoDevelop. [#5089, #5128]
 * Removed portable install option from Windows installer as the game left without write access breaks content download and error log generation.
 
-Changes from earlier releases can be found on the [[Historical Changelogs]] page.
+Changes from earlier releases can be found on the [Historical Changelogs](https://github.com/OpenRA/OpenRA/wiki/) page. 
