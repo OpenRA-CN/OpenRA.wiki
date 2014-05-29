@@ -1,4 +1,4 @@
-Next version
+New
 ---
 
 **Red Alert**
