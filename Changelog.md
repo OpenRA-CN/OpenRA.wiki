@@ -4,21 +4,25 @@ Next version
 **Red Alert**
 
 * Added new maps: Singles and Synergy; balanced Doubles and Man to Man [#5420]
+* Added new scripted mission: Intervention [#5483]
 
 
 **Tiberian Dawn**
 
 * Added new missions: gdi04b, gdi04c [#5462]
 
+
 **Build system and packages:**
 
 * Fixed SDL2 and lua library compatibility with Debian wheezy. [#5461]
 * Fixed Start Menu shortcut on Windows. [#5449]
 
+
 **Map Editor and OpenRA.Utility:**
 
 * Fixed broken random tiles in Red Alert's snow tileset [#5447]
 * Fixed a river template in Red Alert not expanding to 3x3 [#5447]
+
 
 playtest-20140525
 ------------
