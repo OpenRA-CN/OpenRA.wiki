@@ -117,6 +117,7 @@ playtest-20140525
 * Adjusted Engineers to allow capturing of unit husks (which are repaired to 25% health).
 * Improved turret rendering to integrate visually with walls.
 * Removed the build radius restrictions.
+* Corrected Fremen's tooltip [#5488]
 
 
 **Red Alert:**
