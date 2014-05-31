@@ -15,6 +15,8 @@ Next version
 **Engine**
 
 * Removed significant performance overhead from runtime profiling. [#5408]
+* Synchronized the support beacon delay and added a clock to indicate it. [#5502]
+
 
 **Build system and packages:**
 
