@@ -12,6 +12,10 @@ Next version
 * Added new missions: gdi04b, gdi04c [#5462]
 
 
+**Engine**
+
+* Removed significant performance overhead from runtime profiling. [#5408]
+
 **Build system and packages:**
 
 * Fixed SDL2 and lua library compatibility with Debian wheezy. [#5461]
