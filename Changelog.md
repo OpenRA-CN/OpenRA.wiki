@@ -20,7 +20,7 @@ Next version
 
 **Build system and packages:**
 
-* Fixed SDL2 and lua library compatibility with Debian wheezy. [#5461]
+* Fixed SDL2 and Lua library compatibility with Debian Wheezy. [#5461]
 * Fixed Start Menu shortcut on Windows. [#5449]
 
 
