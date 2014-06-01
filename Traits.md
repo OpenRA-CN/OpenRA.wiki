@@ -358,8 +358,7 @@ This documentation is aimed at modders. It displays all traits with default valu
 <tr><td>LaunchSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>IncomingSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>DisplayTimer</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>BeaconDuration</td><td>250</td><td>Integer</td><td></td></tr>
+<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers</td></tr>
 <tr><td>BeaconPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 <tr><td>BeaconPoster</td><td></td><td>String</td><td></td></tr>
 <tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
@@ -845,8 +844,7 @@ Adds the hard-coded shroud palette to the game
 <tr><td>LaunchSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>IncomingSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>DisplayTimer</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>BeaconDuration</td><td>250</td><td>Integer</td><td></td></tr>
+<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers</td></tr>
 <tr><td>BeaconPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 <tr><td>BeaconPoster</td><td></td><td>String</td><td></td></tr>
 <tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
@@ -874,8 +872,7 @@ Adds the hard-coded shroud palette to the game
 <tr><td>LaunchSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>IncomingSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>DisplayTimer</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>BeaconDuration</td><td>250</td><td>Integer</td><td></td></tr>
+<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers</td></tr>
 <tr><td>BeaconPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 <tr><td>BeaconPoster</td><td></td><td>String</td><td></td></tr>
 <tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
@@ -909,8 +906,7 @@ Adds the hard-coded shroud palette to the game
 <tr><td>LaunchSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>IncomingSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>DisplayTimer</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>BeaconDuration</td><td>250</td><td>Integer</td><td></td></tr>
+<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers</td></tr>
 <tr><td>BeaconPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 <tr><td>BeaconPoster</td><td></td><td>String</td><td></td></tr>
 <tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
@@ -938,8 +934,7 @@ Adds the hard-coded shroud palette to the game
 <tr><td>LaunchSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>IncomingSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>DisplayTimer</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>BeaconDuration</td><td>250</td><td>Integer</td><td></td></tr>
+<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers</td></tr>
 <tr><td>BeaconPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 <tr><td>BeaconPoster</td><td></td><td>String</td><td></td></tr>
 <tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
@@ -968,8 +963,7 @@ Adds the hard-coded shroud palette to the game
 <tr><td>LaunchSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>IncomingSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>DisplayTimer</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>BeaconDuration</td><td>250</td><td>Integer</td><td></td></tr>
+<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers</td></tr>
 <tr><td>BeaconPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 <tr><td>BeaconPoster</td><td></td><td>String</td><td></td></tr>
 <tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
@@ -990,6 +984,7 @@ Adds the hard-coded shroud palette to the game
 <tr><td>FlareRemoveDelay</td><td>25</td><td>Integer</td><td>Amount of time to keep the flare alive after the aircraft have finished attacking</td></tr>
 <tr><td>CameraActor</td><td></td><td>String</td><td>Actor to spawn when the aircraft start attacking</td></tr>
 <tr><td>CameraRemoveDelay</td><td>25</td><td>Integer</td><td>Amount of time to keep the camera alive after the aircraft have finished attacking</td></tr>
+<tr><td>BeaconDistanceOffset</td><td>6144</td><td>1D World Range</td><td>Weapon range offset to apply during the beacon clock calculation</td></tr>
 <tr><td>ChargeTime</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
@@ -1003,8 +998,7 @@ Adds the hard-coded shroud palette to the game
 <tr><td>LaunchSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>IncomingSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>DisplayTimer</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>BeaconDuration</td><td>250</td><td>Integer</td><td></td></tr>
+<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers</td></tr>
 <tr><td>BeaconPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 <tr><td>BeaconPoster</td><td></td><td>String</td><td></td></tr>
 <tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
@@ -1032,8 +1026,7 @@ Adds the hard-coded shroud palette to the game
 <tr><td>LaunchSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>IncomingSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>DisplayTimer</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>BeaconDuration</td><td>250</td><td>Integer</td><td></td></tr>
+<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers</td></tr>
 <tr><td>BeaconPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 <tr><td>BeaconPoster</td><td></td><td>String</td><td></td></tr>
 <tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
@@ -1060,8 +1053,7 @@ Adds the hard-coded shroud palette to the game
 <tr><td>LaunchSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>IncomingSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>DisplayTimer</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>BeaconDuration</td><td>250</td><td>Integer</td><td></td></tr>
+<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers</td></tr>
 <tr><td>BeaconPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 <tr><td>BeaconPoster</td><td></td><td>String</td><td></td></tr>
 <tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
