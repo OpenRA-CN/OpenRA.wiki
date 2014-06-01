@@ -9,17 +9,16 @@ We're sorry to hear that. Please have a look at the crash logs to collect the ba
 
 If you did a *portable installation* into a location *without write access* like `%ProgramFiles\OpenRA` on modern Windows systems, you will get empty logs and be unable to install the game content. In that case remove the `.\Support\` sub-folder and restart the game. *It is not suggested to run OpenRA with administrator rights.*
 
-Before you post this information on the forum or IRC, please **read the first line of the `exception.log`** and **check the common issues below**. If you have a problem that is not mentioned here, please let us know on http://bugs.open-ra.org.
+Before you post this information on the forum or IRC, please **read the first line of the `exception.log`** and **check the common issues below**. If you have a problem that is not mentioned here, please let us know at [bugs.openra.net](http://bugs.openra.net).
 
-If the exception mentions a **out of sync**, please also post `syncreport.log`, which you will find in the same directory, and get everyone else who was playing the game to post it, too. The sync log is only useful if we have multiple players submit their log. You can use http://www.diffchecker.com/ to find and post the trait that caused the desync exception.
+If the exception mentions a **out of sync**, please also post `syncreport.log`, which you will find in the same directory, and get everyone else who was playing the game to post it, too. The sync log is only useful if we have multiple players submit their log. You can use for example [diffchecker.com](http://www.diffchecker.com/) to find and post the trait that caused the desync exception.
 
 ## "No Valid Techniques" or "Unsupported GPU"
 This error occurs if the game cannot start OpenGL.
 This could occur for a number of reasons, depending on your operating system and graphics card
 
 * Update your graphics card driver to a recent version. In particular, the Intel drivers that are bundled with Windows ("Vendor: Microsoft Corporation") do not include *any* OpenGL support. See your graphics card manufacturer website to download the latest drivers.
-* You have an old graphics card that doesn't support OpenRA. Although OpenRA may look like an old game, we make use of modern hardware capabilities. We require Shader Model 2.0, which means that nothing before about 2004, and some more recent cards will not work.
-* Install the  [Cg Toolkit](https://developer.nvidia.com/cg-toolkit) (DLL needs to be in the OpenRA folder). Start OpenRA.Game.exe with the command line parameter `Graphics.Renderer=Cg` or change your [[Settings]] to use which might lower the required OpenGL API version a bit.
+* You have an old graphics card that doesn't support OpenRA. Although OpenRA may look like an old game, we make use of modern hardware capabilities. We require OpenGL 2.0, which means that nothing before about 2004, and some more recent cards will not work.
 
 If you are sure that none of the above issues apply, create a forum thread or see us on IRC.
 
@@ -30,14 +29,14 @@ This error occurs can occur if you have outdated graphics drivers under Windows.
 Download the [external dependencies](Requirements) and extract them into the main OpenRA folder.
 
 # Nobody can join my online game!
-For others to join your game, you must forward a port in your router for them to connect to. By default, OpenRA uses TCP port 1234. You can test this on sites like http://canyouseeme.org/ yourself.
+For others to join your game, you must forward a port in your router for them to connect to. By default, OpenRA uses TCP port 1234. You can test this on sites like [canyouseeme.org](http://canyouseeme.org/) yourself.
 
 This can be be configured in the _Create Server_ dialog. If you have a router that supports Universal Plug and Play, go to _Settings_ - _Advanced_ and tick the **Enable Network Discovery (UPnP)**  checkbox. Restart the game and tick the **Automatic port forwarding** checkbox in the _Create Server_ dialog.
 
 Please keep in mind that you also need to allow connections in your software firewall.
 
 # I can't see any available servers!
-The OpenRA Master Server might be down. Check the [http://master.open-ra.org uptime monitoring](http://stats.pingdom.com/zaegmvlagqpe/788265).
+The OpenRA Master Server might be down. Check the [master.open-ra.org uptime monitoring](http://stats.pingdom.com/zaegmvlagqpe/788265). You can report problems at [its bug tracker](https://github.com/OpenRA/OpenRAMasterServer/issues).
 
 # Can the server and clients be running different versions?
 No. While there are currently no checks in place for this exception comparing version strings, it is advised that you only run identical versions of the game when playing multi-player games. While the network protocol may not change, differences in unit behavior between versions can cause desynchronization between clients.
@@ -62,7 +61,7 @@ Still not getting better? To help us fix this, we will need some information fro
 Please make a forum post or a bug report with the above information.
 
 # Where do bugs go?
-Please report yours to http://bugs.open-ra.org with the following crucial details:
+Please report yours to [issue tracker](https://github.com/OpenRA/OpenRA/issues) with the following crucial details:
 
 * What you were doing when something broke
 * What you expected to happen
