@@ -5,6 +5,8 @@ Next version
 
 * Update mod chooser preview. [#5511]
 * Fixed a crash when placing a building in certain non-english locales. [#5515]
+* Fixed the repair indicator positioning. [#5512]
+
 
 **Red Alert**
 
