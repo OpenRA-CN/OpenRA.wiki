@@ -24,6 +24,7 @@ Next version
 * Fixed pathing problems when moving adjacent to actors. [#5489]
 * Fixed a regression in the lobby map installation. [#5497]
 * Fixed a crash if http://resource.openra.net returns an invalid result. [#5498]
+* Changed ingame urls from open-ra.org to the new openra.net domain. [#5506]
 
 **Build system and packages:**
 
