@@ -23,6 +23,7 @@ Next version
 * Synchronized the support beacon delay and added a clock to indicate it. [#5502]
 * Fixed pathing problems when moving adjacent to actors. [#5489]
 * Fixed a regression in the lobby map installation. [#5497]
+* Fixed a crash if http://resource.openra.net returns an invalid result. [#5498]
 
 **Build system and packages:**
 
