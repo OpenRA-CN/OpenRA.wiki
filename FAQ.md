@@ -18,7 +18,7 @@ This error occurs if the game cannot start OpenGL.
 This could occur for a number of reasons, depending on your operating system and graphics card
 
 * Update your graphics card driver to a recent version. In particular, the Intel drivers that are bundled with Windows ("Vendor: Microsoft Corporation") do not include *any* OpenGL support. See your graphics card manufacturer website to download the latest drivers.
-* You have an old graphics card that doesn't support OpenRA. Although OpenRA may look like an old game, we make use of modern hardware capabilities. We require OpenGL 2.0, which means that nothing before about 2004, and some more recent cards will not work.
+* You have an old graphics card that doesn't support OpenGL 2.0 via its drivers and chipset. Although OpenRA may look like an old game, we make use of modern hardware capabilities. Have a look at the [minimum hardware requirements](https://github.com/OpenRA/OpenRA/wiki/Requirements#hardware) page.
 
 If you are sure that none of the above issues apply, create a forum thread or see us on IRC.
 
