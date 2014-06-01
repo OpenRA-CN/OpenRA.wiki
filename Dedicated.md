@@ -380,8 +380,5 @@ done
 ```
 
 ***
-***
-Another simple script to automatically host OpenRA server (one per Mod) in a separate screen session once new release or playtest version is published: [ihptru/openra-server-hoster](https://github.com/ihptru/openra-server-hoster)
-***
 ### Synchronizing maps
 To synchronize maps from [http://resource.openra.net](http://resource.openra.net) use [this guide](https://github.com/OpenRA/OpenRA-Resources/wiki/Sync-maps-over-RSYNC-%28for-dedicated-servers%29).
