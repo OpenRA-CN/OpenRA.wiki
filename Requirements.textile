@@ -13,41 +13,39 @@ Display capable of at least 1024x768
 
 <h3>Software Dependencies:</h3>
 These CLI libraries are cross-platform and included in the *thirdparty* folder:
-* "Tao Framework":https://github.com/mono/tao (Tao.OpenGL, Tao.OpenAL, Tao.SDL, Tao.Cg are used)
+* "SDL2 C#":https://github.com/flibitijibibo/SDL2-CS
+* "Eluant":https://github.com/cdhowie/Eluant
+* "KopiLua":https://github.com/OpenRA/KopiLua (will be dropped in the future)
 * "SharpFont":https://github.com/Robmaister/SharpFont
 * "Mono.Nat":https://github.com/mono/Mono.Nat
 * "FuzzyLogicLibary":http://sourceforge.net/projects/fuzzynet/
 
-<h4>Windows XP, Vista, 7, 8 (x86 and x64)</h4>
-* "NET Framework":http://www.microsoft.com/downloads/details.aspx?FamilyID=AB99342F-5D1A-413D-8319-81DA479AB0D7 >= 3.5-SP1
+<h4>Windows Vista, 7, 8 (x86 and x64)</h4>
+* "NET Framework (Client Profile)":http://www.microsoft.com/en-us/download/details.aspx?id=17113 >= 4.0
 * "OpenAL":http://connect.creativelabs.com/openal/Downloads/oalinst.zip >= 1.1
-* "Cg Toolkit":http://developer.download.nvidia.com/cg/Cg_2.2/Cg-2.2_October2009_Setup.exe >= 2.1 (optional)
-* "SDL 1.2":http://www.libsdl.org/download-1.2.php
+* "SDL":http://www.libsdl.org/download-2.0.php >= 2.0.2
 * "freetype6.dll":http://gnuwin32.sourceforge.net/downlinks/freetype-bin-zip.php
 * "zlib1.dll":http://gnuwin32.sourceforge.net/downlinks/zlib-bin-zip.php
 
 <h4>Mac OS X 10.6</h4>
 * "Mono Framework":http://www.go-mono.com/mono-downloads/download.html >= 2.10
-* "Cg Toolkit":http://developer.download.nvidia.com/cg/Cg_2.2/Cg-2.2_October2009.dmg (optional)
 * "XQuartz":http://xquartz.macosforge.org
 
-<h4>Ubuntu 9.10</h4>
-* libsdl*
-* "Cg Toolkit":http://developer.nvidia.com/object/cg_download.html (optional)
+<h4>Ubuntu 14.04</h4>
 * mono-gmcs
 * cli-common-dev
+* libgl1-mesa-glx
 * libopenal1
-* libalut0
+* libfreetype6
+* libsdl2
 
-<h4>openSUSE 11.4</h4>
+<h4>openSUSE 13.1</h4>
 * mono-devel
-* cg (optional)
 * openal-soft
 * freetype2
-* SDL
-* Mesa-libGL1 (for openSUSE > 12.2)
+* SDL2
 
-<h2> Development </h2>
+<h2>Development</h2>
 Technically anything with git and a text editor, but you probably want at least the requirements to run the game, plus:
 
 <h3>Software:</h3>
