@@ -51,7 +51,7 @@ Before publishing your changes, it's a good idea to rebase them up to the latest
 Now test that it still works, and then publish your changes:
 
 ```bash
-	git push myfeature
+	git push origin myfeature
 ```
 
 ## Test your changes
