@@ -1,15 +1,20 @@
 Next version
 ---
 
+**Dune 2000**
+
+* Update mod chooser preview. [#5511]
+
+
 **Red Alert**
 
-* Added new maps: Singles and Synergy; balanced Doubles and Man to Man [#5420]
-* Added new scripted mission: Intervention [#5483]
+* Added new maps: Singles and Synergy; balanced Doubles and Man to Man. [#5420]
+* Added new scripted mission: Intervention. [#5483]
 
 
 **Tiberian Dawn**
 
-* Added new missions: gdi04b, gdi04c [#5462]
+* Added new missions: gdi04b, gdi04c. [#5462]
 
 
 **Engine**
