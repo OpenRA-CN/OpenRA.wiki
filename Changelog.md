@@ -4,7 +4,7 @@ Next version
 **Dune 2000**
 
 * Update mod chooser preview. [#5511]
-
+* Fixed a crash when placing a building in certain non-english locales. [#5515]
 
 **Red Alert**
 
