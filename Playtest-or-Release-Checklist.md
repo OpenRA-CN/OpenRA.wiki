@@ -14,7 +14,7 @@
   - Everything should work, in all mods that will be included -- at least no worse than the previous tag.
   - Yes, this step sucks to verify.
 
-* Has the [Changelog](Changelog) been updated?
+* Has the [Changelog](Changelog) been updated? Don't forget to change "Next version" to the version name!
 
 * If there are master server changes [or any other infrastructure changes], have those been deployed first?
   - All infrastructure changes MUST be backwards-compatible; there are various old client versions still in use, which you must not break.
