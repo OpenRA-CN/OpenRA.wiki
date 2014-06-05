@@ -28,4 +28,4 @@
 * [[Playtest or Release Checklist]]
 * [[Glossary]]
 * [[Reverse engineering]]
-* [[License]] §
+* [[License]] :copyright: 
