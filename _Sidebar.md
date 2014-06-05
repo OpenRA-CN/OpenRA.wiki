@@ -8,7 +8,7 @@
 * [[Changelog]]
 
 **Modders** :pencil2: 
-* [[Audio guide]]
+* [[Audio guide]] :sound: 
 * **[[Traits]]**
 * [[Palettes and Remaps]]
 * [[Map scripting]]
