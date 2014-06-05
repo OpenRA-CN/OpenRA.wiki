@@ -8,7 +8,7 @@
 * Does it build?
   - Check on both Windows and Mac/Linux.
   - There should be no warnings.
-  - RALint should be clean, or at least no worse than at the previous tag.
+  - OpenRA.Lint should be clean, or at least no worse than at the previous tag.
 
 * Does it work?
   - Everything should work, in all mods that will be included -- at least no worse than the previous tag.
@@ -21,7 +21,7 @@
 
 ### Build
 * If that's all good:
-  - Assuming you aliased the upstream repository with openra `git fetch openra` then `git checkout bleed && git reset --hard openra/bleed` (warning this overwrites your own bleed branch). Check for compilation errors and do some test games.
+  - Assuming you aliased the upstream repository with openra `git fetch openra` then `git checkout bleed && git reset --hard openra/bleed` (warning: this overwrites your own bleed branch). Check for compilation errors and do some test games.
   - Tag the commit you intend to release. `git checkout openra/bleed && git tag playtest/release-yyyymmdd`
   - Push the tag to OpenRA/OpenRA, and advance either the `next` or `master` branch as appropriate for the release type. `git push openra playtest-yyyymmdd bleed:next` or `git push openra release-yyyymmdd next:master` **Warning:** The current `make version` does not use the latest, but the first tag so we need an extra commit to separate last playtest and new release. Don't forget to update the branches. [Travis](https://travis-ci.org/OpenRA/OpenRA/) will automatically start building and deploying the packages at [GitHub releases](https://github.com/OpenRA/OpenRA/releases).
   - Login to the build server with `ssh-add && ssh -A build@build.open-ra.org` to forward your authentication to the web-server later on, too. Then `cd openra-package/` and `./checkout-and-build.sh playtest/release-yyyymmdd` which will automatically deploy it.
