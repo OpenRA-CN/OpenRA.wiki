@@ -20,12 +20,6 @@ Player:
 		FullscreenSize: <CUSTOM WIDTH>,<CUSTOM HEIGHT>
 ```
 
-### Using the Cg Renderer
-```yaml
-	Graphics:
-		Renderer: Cg
-```
-
 ### Tweak the time for perf.log output
 ```yaml
 Debug:
