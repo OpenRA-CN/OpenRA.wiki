@@ -13,7 +13,7 @@ Setting up:
 	git config --global user.email you@example.com
 ```
 
-Fork the repo on GitHub, and then clone it locally, and set up your pushurl.
+Fork the repo on GitHub then clone it locally and set up your pushurl.
 ```bash
 	git clone git://github.com/$YOU/OpenRA.git
 	cd OpenRA
@@ -27,29 +27,25 @@ Now add upstream so you can track it:
 
 Do the same for any other repos you want to track.
 
-Now to sync up to upstream:
-
+Now sync with upstream:
 ```bash
 	git fetch --all
 	git checkout openra/bleed
 ```
 
 To work on something:
-
 ```bash
 	git checkout -b myfeature
 	... hack, add, commit ...
 ```
 
-Before publishing your changes, it's a good idea to rebase them up to the latest upstream version:
-
+Before publishing your changes it's a good idea to `rebase` them up to the latest upstream version:
 ```bash
 	git fetch --all
 	git rebase openra/bleed
 ```
 
-Now test that it still works, and then publish your changes:
-
+Now test that it still works. If so publish your changes:
 ```bash
 	git push origin myfeature
 ```
@@ -64,8 +60,8 @@ Copy all native DLLs from [thirdparty\windows](https://github.com/OpenRA/OpenRA/
 * Right click on OpenRA project in Solution Explorer → Properties. Change Single startup project into "OpenRA.Game".
 * And finally you can Debug → Start Without Debugging /  Start Debugging. (F5)
 
-### Unix
-In order to build and package OpenRA you will need to install the following dependencies. Most Linux distributions will include packages for these - OS X users should install these manually.
+### Linux/Mac
+In order to build and package OpenRA you will need to install the following dependencies. Most Linux distributions will include packages for these - Mac users should install these manually.
 * [Mono framework](http://www.go-mono.com/mono-downloads/download.html)
 * [SDL 2](http://www.libsdl.org/download-2.0.php)
 
