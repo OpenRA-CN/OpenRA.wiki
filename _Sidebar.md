@@ -1,4 +1,4 @@
-**Players**
+**Players** :game_die: 
 * **[[FAQ]]** :warning: 
 * [[Installation]] :cd:
 * [[Controls]]
@@ -7,7 +7,7 @@
 * [[Dedicated]] servers
 * [[Changelog]]
 
-**Modders**
+**Modders** :pencil2: 
 * [[Audio guide]]
 * **[[Traits]]**
 * [[Palettes and Remaps]]
@@ -20,11 +20,12 @@
  - [[Adding a voxel unit ingame]]
 * [[Pixelart]]
 
-**Developers**
+**Developers** :wrench:
 * [[Compiling]]
 * [[Hacking]]
 * [[Coding Standard]]
 * [[Branches and Releases]]
 * [[Playtest or Release Checklist]]
 * [[Glossary]]
+* [[Reverse engineering]]
 * [[License]] §
