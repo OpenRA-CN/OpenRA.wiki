@@ -4,7 +4,7 @@
 * [[Controls]]
 * [[Playing the game|Strategies]]
 * [[Settings]]
-* [[Dedicated]] servers :earth_africa: 
+* [[Dedicated]] servers
 * [[Changelog]]
 
 **Modders** :pencil2: 
