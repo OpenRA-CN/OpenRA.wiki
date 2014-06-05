@@ -1,7 +1,7 @@
 **Players** :game_die: 
 * **[[FAQ]]** :warning: 
 * [[Installation]] :cd:
-* [[Controls]]
+* [[Controls]] :video_game: 
 * [[Playing the game|Strategies]]
 * [[Settings]]
 * [[Dedicated]] servers
