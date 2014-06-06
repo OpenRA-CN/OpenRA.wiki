@@ -25,7 +25,7 @@
 * [[Hacking]]
 * [[Coding Standard]] :scroll:
 * [[Branches and Releases]]
-* [[Playtest or Release Checklist]] :clipboard: 
+* [[Release Checklist|Playtest or Release Checklist]] :clipboard: 
 * [[Glossary]]
 * [[Reverse engineering]]
 * [[License]] :copyright: 
