@@ -4,8 +4,8 @@
 * [[Controls]] :video_game: 
 * [[Playing the game|Strategies]]
 * [[Settings]]
-* [[Dedicated]] servers
-* [[Changelog]]
+* [[Dedicated]]
+* [[Changelog]] :notebook:
 
 **Modders** :pencil2: 
 * [[Audio guide]] :sound: 
@@ -21,11 +21,11 @@
 * [[Pixelart]]
 
 **Developers** :wrench:
-* [[Compiling]]
+* **[[Compiling]]**
 * [[Hacking]]
-* [[Coding Standard]]
+* [[Coding Standard]] :scroll:
 * [[Branches and Releases]]
-* [[Playtest or Release Checklist]]
+* [[Playtest or Release Checklist]] :clipboard: 
 * [[Glossary]]
 * [[Reverse engineering]]
 * [[License]] :copyright: 
