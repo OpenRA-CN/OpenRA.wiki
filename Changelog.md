@@ -31,6 +31,7 @@ Next version
 **Engine**
 
 * Removed significant performance overhead from runtime profiling. [#5408]
+* Fixed single resources being invisible and unharvestable. [#5571]
 
 
 **Build system and packages:**
