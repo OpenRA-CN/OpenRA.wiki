@@ -9,7 +9,7 @@ where @$MOD@ is the mod ID:
 * @cnc@ for Tiberian Dawn
 * @d2k@ for Dune 2000
 
-On the first run the game will ask whether you want to download a stripped down version automatically (this is recommended as there currently is few use for the FMV and you play the game without the music soundtrack) or copy them from the original game CD. Red Alert and Tiberian Dawn have been released by EA Games as freeware. You can download the CD-Images:
+On the first run the game will ask whether you want to download a stripped down version automatically as both the full motion video :clapper: and music soundtrack :musical_score: are optional. For a wholesome multimedia experience you should copy the complete *.MIX content from the original game CD. Red Alert and Tiberian Dawn have been released by EA Games as freeware. You can download the :cd: CD-Images:
 
 * "EA.com: Download Red Alert for free!":http://web.archive.org/web/20080913232303/http://www.ea.com/redalert/news-detail.jsp?id=62
 * "CNCNZ.com: Freeware Classic Command & Conquer Games":http://www.cncnz.com/features/freeware-classic-command-conquer-games/
