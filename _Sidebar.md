@@ -1,6 +1,7 @@
 **Players** :game_die: 
 * **[[FAQ]]** :warning: 
-* [[Installation]] :cd:
+* [[Installation]] :package: 
+ - [[Game Content]] :cd:
 * [[Controls]] :video_game: 
 * [[Playing the game|Strategies]]
 * [[Settings]]
