@@ -1,6 +1,6 @@
 This page is a work in progress. Feel free to help finish it!
 
-release-20131223 to playtest-xxxx
+release-20131223 to release-20140608
 -
 
 *Upgrading a mod:*
