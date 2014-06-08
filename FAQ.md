@@ -60,9 +60,9 @@ Please make a forum post or a bug report with the above information.
 # Where do bugs go?
 Please report yours to [issue tracker](https://github.com/OpenRA/OpenRA/issues) with the following crucial details:
 
-* What you were doing when something broke
-* What you expected to happen
-* What actually happened
+* What you were doing when something broke?
+* What you expected to happen?
+* What actually happened?
 * If it's a crash, the contents of `exception.log`.
 
 # When will you release the next version?
