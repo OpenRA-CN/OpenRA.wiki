@@ -11,17 +11,16 @@ Before you post this information on the forum or IRC, please **read the first li
 
 If the exception mentions a **out of sync**, please also post `syncreport.log`, which you will find in the same directory, and get everyone else who was playing the game to post it, too. The sync log is only useful if we have multiple players submit their log. You can use for example [diffchecker.com](http://www.diffchecker.com/) to find and post the trait that caused the desync exception.
 
-## "No Valid Techniques" or "Unsupported GPU"
-This error occurs if the game cannot start OpenGL.
+## "No Valid Techniques"
+## "Unsupported GPU"
+## Unable to find an entry point named 'glGenBuffers' in DLL 'opengl32.dll'.
+These errors occur if the game cannot start OpenGL.
 This could occur for a number of reasons, depending on your operating system and graphics card
 
 * Update your graphics card driver to a recent version. In particular, the Intel drivers that are bundled with Windows ("Vendor: Microsoft Corporation") do not include *any* OpenGL support. See your graphics card manufacturer website to download the latest drivers.
 * You have an old graphics card that doesn't support OpenGL 2.0 via its drivers and chipset. Although OpenRA may look like an old game, we make use of modern hardware capabilities. Have a look at the [minimum hardware requirements](https://github.com/OpenRA/OpenRA/wiki/Requirements#hardware) page.
 
 If you are sure that none of the above issues apply, create a forum thread or see us on IRC.
-
-## Unable to find an entry point named 'glGenBuffers' in DLL 'opengl32.dll'.
-This error occurs can occur if you have outdated graphics drivers under Windows. See the point above on updating them.
 
 ## Unable to load DLL - System.DllNotFoundException
 Download the [external dependencies](Requirements) and extract them into the main OpenRA folder.
