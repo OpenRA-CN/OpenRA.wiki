@@ -36,7 +36,7 @@ Please keep in mind that you also need to allow connections in your software fir
 The OpenRA Master Server might be down. Check the [master.open-ra.org uptime monitoring](http://stats.pingdom.com/zaegmvlagqpe/788265). You can report problems at [its bug tracker](https://github.com/OpenRA/OpenRAMasterServer/issues).
 
 # Can the server and clients be running different versions?
-No. While there are currently no checks in place for this exception comparing version strings, it is advised that you only run identical versions of the game when playing multi-player games. While the network protocol may not change, differences in unit behavior between versions can cause desynchronization between clients.
+No. While there are currently no checks in place for this except comparing version strings, it is advised that you only run identical versions of the game when playing multi-player games. While the network protocol may not change, differences in unit behavior between versions can cause desynchronization between clients.
 
 # Old replays crash the game!
 That is intentional. The replay is a raw order stream to debug the engine. Every change makes it incompatible so you can't watch replays from older versions.
