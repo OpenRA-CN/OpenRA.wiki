@@ -1,52 +1,4 @@
-Next version
----
-**All Mods**
-
-* Fixed a crash when starting to repair a building at the same time that it dies. [#5523]
-* Synchronized the support beacon delay and added a clock to indicate it. [#5502]
-* Fixed pathing problems when moving adjacent to actors. [#5489]
-* Fixed a regression in the lobby map installation. [#5497]
-* Fixed a crash if http://resource.openra.net returns an invalid result. [#5498]
-* Changed ingame urls from open-ra.org to the new openra.net domain. [#5506]
-
-
-**Dune 2000**
-
-* Update mod chooser preview. [#5511]
-* Fixed a crash when placing a building in certain non-english locales. [#5515]
-* Fixed the repair indicator positioning. [#5512]
-
-
-**Red Alert**
-
-* Added new maps: Singles and Synergy; balanced Doubles and Man to Man. [#5420]
-* Added new scripted mission: Intervention. [#5483]
-
-
-**Tiberian Dawn**
-
-* Added new missions: gdi04b, gdi04c. [#5462]
-
-
-**Engine**
-
-* Removed significant performance overhead from runtime profiling. [#5408]
-* Fixed single resources being invisible and unharvestable. [#5571]
-
-
-**Build system and packages:**
-
-* Fixed SDL2 and Lua library compatibility with Debian Wheezy. [#5461]
-* Fixed Start Menu shortcut on Windows. [#5449]
-
-
-**Map Editor and OpenRA.Utility:**
-
-* Fixed broken random tiles in Red Alert's snow tileset [#5447]
-* Fixed a river template in Red Alert not expanding to 3x3 [#5447]
-
-
-playtest-20140525
+release-20140608
 ------------
 
 **General Improvements (all mods):**
@@ -64,6 +16,7 @@ playtest-20140525
 * Fixed a number of bugs related to the tech tree. [#5233]
 * Fixed a crash when dead units are unloaded from a transport. [#5324]
 * Fixed a crash when aircraft are ordered to a different airfield / helipad. [#5390]
+* Fixed a crash when starting to repair a building at the same time that it dies. [#5523]
 * Fixed a glitch that prevented units on bridges from being targetable. [#5381]
 * Fixed units retaliating against the support-power structures after being damaged by a support power. [#5329]
 * Fixed Nuclear missile travel time to be independent of map size.
@@ -83,10 +36,12 @@ playtest-20140525
 * Adjusted helicopters to automatically take off and move to their rallypoint after being repaired or rearmed. [#5250]
 
 
+
 *In-game UI changes:*
 
 * Fixed chat synchronization in replays.
 * Fixed unclickable area on the right edge of the production palette.
+* Fixed single resources being invisible and unharvestable. [#5571]
 * Added the Abort Mission Confirmation dialog to avoid miss-clicks. [#5180]
 * Added `Ctrl+T` shortcut for selection of all units matching the types of the currently selected ones across the screen and map.
 * Added a hotkey toggle for pixel doubling (default `.`) [#5142]
@@ -128,6 +83,7 @@ playtest-20140525
 
 ***Dune 2000:***
 
+* Fixed the repair indicator positioning. [#5512]
 * Added the Atreides grenadier from the 1.06 patch.
 * Added randomized tiles for Sand and Rock terrain.
 * Added shroud by default (can be disabled via the lobby settings).
@@ -163,7 +119,8 @@ playtest-20140525
 * Added Phase Transport, an Allied high-tech infantry transport which can cloak. [#4855]
 * Added cloak detection to Attack Dogs, Snipers, Mobile Radar Jammers, Camo Pillboxes, Phase Transports, Radar Domes, and Spy Planes. [#4855]
 * Added Hijacker, a Soviet infantry unit with a vehicle hijacking ability.
-* Added maps: Blitzkrieg, Burlesca, Seaside 2.
+* Added maps: Blitzkrieg, Burlesca, Seaside 2, Singles and Synergy; balanced Doubles and Man to Man. [#5420]
+* Added new mission: Intervention. [#5483]
 * Adjusted Tanya to allow demolition of bridges and vehicles, but not walls.
 * Adjusted Mechanics to allow capturing of unit husks (which are repaired to 25% health).
 * Adjusted Allied and Soviet factions to both build general-purpose mines, instead of AT and AP mines respectively. [#4827]
@@ -202,8 +159,7 @@ playtest-20140525
 * Renamed "Easy AI" to "Cabal", "Normal AI" to "Watson", and "Hard AI" to "HAL 9001". [#4613]
 * Added dirt patches ("mini-bibs") under bib-less buildings.
 * Added new maps: Letters from Lexington, Pirates and Empires, White Acres, Year 501, Pressure, Profit Over People [#5275, #5407]
-* Added new missions: Nod01, Nod03a, Nod03b, GDI01, GDI02, GDI03, GDI04a [#4397, #4402, #4408, #4428, #4386, #4399, #4499, #4899]
-
+* Added new missions: Nod01, Nod03a, Nod03b, GDI01, GDI02, GDI03, GDI04a GDI04b, GDI04c[#4397, #4402, #4408, #4428, #4386, #4399, #4499, #4899, #5462]
 
 **Engine:**
 
@@ -230,6 +186,8 @@ playtest-20140525
 **Map Editor and OpenRA.Utility:**
 
 * Fixed the editor flood fill tool on similar grass/snow/desert tiles.
+* Fixed broken random tiles in Red Alert's snow tileset [#5447]
+* Fixed a river template in Red Alert not expanding to 3x3 [#5447]
 * Added support for file globs to `OpenRA.Utility --shp` under windows. [#5266]
 * Added an `--upgrade-mod` feature to upgrade the yaml of mods to the latest specifications (see [upgrading mods to a new release](https://github.com/OpenRA/OpenRA/wiki/Upgrading-mods-to-a-new-release)).
 * Moved legacy INI/MPR map import to OpenRA.Utility
