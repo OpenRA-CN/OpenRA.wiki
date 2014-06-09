@@ -5,6 +5,7 @@ Next Release
 
 * Fixed a crash when loading game assets. [#5509]
 * Added miscellaneous performance improvements. [#5567, #5541, #5504, #5405]
+* Repair wrench animation will now pause when out of money. [#5539]
 
 release-20140608
 ------------
