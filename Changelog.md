@@ -4,7 +4,7 @@ Next Release
 **Engine:**
 
 * Fixed a crash when loading game assets. [#5509]
-* Added miscellaneous performance improvements. [#5541, #5504, #5405]
+* Added miscellaneous performance improvements. [#5567, #5541, #5504, #5405]
 
 release-20140608
 ------------
