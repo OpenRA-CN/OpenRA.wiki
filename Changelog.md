@@ -1,3 +1,8 @@
+Next Release
+------------
+Fixed a crash when loading. [#5509]
+Added miscellaneous performance improvements. [#5541, #5504, #5405]
+
 release-20140608
 ------------
 
