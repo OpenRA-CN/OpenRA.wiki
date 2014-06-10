@@ -8,6 +8,7 @@ Next Release
 * Repair wrench animation will now pause when out of money. [#5539]
 * Added a setting to lock the mouse cursor inside the game window. [#5590]
 * Improved map chooser preview generation speed. [#5503, #5505]
+* Improved strictness of resource cleanup. [#5410]
 
 release-20140608
 ------------
