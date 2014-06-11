@@ -10,6 +10,10 @@ Next Release
 * Improved map chooser preview generation speed. [#5503, #5505]
 * Improved strictness of resource cleanup. [#5410]
 
+**Map Editor and OpenRA.Utility:**
+
+* Added a utility command for extracting translatable UI strings. [#5152]
+
 release-20140608
 ------------
 
