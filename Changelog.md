@@ -9,6 +9,7 @@ Next Release
 * Added a setting to lock the mouse cursor inside the game window. [#5590]
 * Improved map chooser preview generation speed. [#5503, #5505]
 * Improved strictness of resource cleanup. [#5410]
+* Improved pathfinder performance. [#5463]
 
 **Map Editor and OpenRA.Utility:**
 
