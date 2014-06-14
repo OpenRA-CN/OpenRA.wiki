@@ -6,6 +6,10 @@ Next Release
 * Added a setting to lock the mouse cursor inside the game window. [#5590, #5597]
 * Repair wrench animation will now pause when out of money. [#5539]
 
+**Red Alert:**
+
+* Added back the Fort Lonestar minigame that was removed in the last release. [#5469]
+
 **Engine:**
 
 * Fixed a crash when loading game assets. [#5509]
