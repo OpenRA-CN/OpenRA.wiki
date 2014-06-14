@@ -18,6 +18,8 @@ Next Release
 * Improved strictness of resource cleanup. [#5410]
 * Improved pathfinder performance. [#5463]
 * Added a developer hotkey for reloading the UI artwork. [#5550]
+* Command line developer cheats are now available to single-player missions. [#5631]
+* New `/all` command to enable every single developer cheat at once. [#5631]
 
 **Map Editor and OpenRA.Utility:**
 
