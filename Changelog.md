@@ -22,6 +22,7 @@ Next Release
 * Command line developer cheats are now available to single-player missions. [#5631]
 * New `/all` command to enable every single developer cheat at once. [#5631]
 * Fixed target line color for RallyPoint which is an AttackMove. [#5470]
+* Fixed cloaked actors under shroud showing a tooltip to the enemy. [#5627]
 
 **Map Editor and OpenRA.Utility:**
 
