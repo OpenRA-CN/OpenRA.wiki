@@ -9,6 +9,7 @@ Next Release
 **Red Alert:**
 
 * Added back the Fort Lonestar minigame that was removed in the last release. [#5469]
+* Added rally points to airfields to take off and unblock after plane construction. [#5470]
 
 **Engine:**
 
@@ -20,6 +21,7 @@ Next Release
 * Added a developer hotkey for reloading the UI artwork. [#5550]
 * Command line developer cheats are now available to single-player missions. [#5631]
 * New `/all` command to enable every single developer cheat at once. [#5631]
+* Fixed target line color for RallyPoint which is an AttackMove. [#5470]
 
 **Map Editor and OpenRA.Utility:**
 
