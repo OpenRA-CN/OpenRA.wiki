@@ -1,12 +1,15 @@
 Next Release
 ------------
 
+**General Improvements (all mods):**
+
+* Added a setting to lock the mouse cursor inside the game window. [#5590, #5597]
+* Repair wrench animation will now pause when out of money. [#5539]
+
 **Engine:**
 
 * Fixed a crash when loading game assets. [#5509]
 * Added miscellaneous performance improvements. [#5401, #5405, #5484, #5567, #5541, #5504, #5540, #5601, #5602]
-* Repair wrench animation will now pause when out of money. [#5539]
-* Added a setting to lock the mouse cursor inside the game window. [#5590]
 * Improved map chooser preview generation speed. [#5503, #5505]
 * Improved strictness of resource cleanup. [#5410]
 * Improved pathfinder performance. [#5463]
