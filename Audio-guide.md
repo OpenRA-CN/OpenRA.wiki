@@ -12,4 +12,4 @@ Listen to AUD files to test them:
 * http://www.videolan.org/vlc/
 * http://xhp.xwis.net/utilities/XCC_Mixer.html
 
-Place them in the `mods/*/bits` folder. Definitions can be found in _music.yaml_, _notifications.yaml_ and _voices.yaml_ as well as scattered around in other files like _weapons.yaml_ (`REPORT:` without .aud extension) and various traits in the `rules` folder.
+Place them in the `mods/*/bits` folder. Definitions can be found in _music.yaml_, _notifications.yaml_ and _voices.yaml_ as well as scattered around in other files like _weapons.yaml_ (`REPORT:` with .aud extension) and various traits in the `rules` folder.
