@@ -24,6 +24,7 @@ Next Release
 * Fixed target line color for RallyPoint which is an AttackMove. [#5470]
 * Fixed cloaked actors under shroud showing a tooltip to the enemy. [#5627]
 * Added a new option ReadyTextStyle (Solid, AlternatingColor or Blinking) to BuildPalette. [#5517]
+* Fixed a crash when parsing certain OpenGL version strings. [#5596]
 
 **Map Editor and OpenRA.Utility:**
 
