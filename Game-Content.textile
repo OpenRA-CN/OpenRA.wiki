@@ -11,10 +11,10 @@ where @$MOD@ is the mod ID:
 
 On the first run the game will ask whether you want to download a stripped down version automatically as both the full motion video :clapper: and music soundtrack :musical_score: are optional. For a wholesome multimedia experience you should copy the complete *.MIX content from the original game CD. Red Alert and Tiberian Dawn have been released by EA Games as freeware. You can download the :cd: CD-Images:
 
-* "EA.com: Download Red Alert for free!":http://web.archive.org/web/20080913232303/http://www.ea.com/redalert/news-detail.jsp?id=62
 * "CNCNZ.com: Freeware Classic Command & Conquer Games":http://www.cncnz.com/features/freeware-classic-command-conquer-games/
-* "ppmsite.com RA95 mirror":http://www.ppmsite.com/forum/viewtopic.php?t=36408
 
+* "EA.com: Download Red Alert for free!":http://web.archive.org/web/20080913232303/http://www.ea.com/redalert/news-detail.jsp?id=62
+* "ppmsite.com RA95 mirror":http://www.ppmsite.com/forum/viewtopic.php?t=36408
 
 * "ModDB.com: C&C: Gold Full Game":http://www.moddb.com/games/cc-gold/downloads/cc-gold-full-game
 * "Baxxster's C&C Gold Mirror (NOD and GDI)":http://ra.norimg.no/C&CGold/
