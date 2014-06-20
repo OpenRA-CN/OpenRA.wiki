@@ -30,6 +30,7 @@ Next Release
 * Fixed a crash when parsing certain OpenGL version strings. [#5596]
 * Added a dialog asking for a restart when setting changes require it. [#5600]
 * Added support for weapon warheads that spawn resources on the ground. [#5305]
+* Added a timeout to automatically clean up UPnP forwarded ports. [#5649]
 
 **Map Editor and OpenRA.Utility:**
 
