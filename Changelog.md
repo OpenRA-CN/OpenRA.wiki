@@ -27,6 +27,7 @@ Next Release
 * Fixed cloaked actors under shroud showing a tooltip to the enemy. [#5627]
 * Added a new option ReadyTextStyle (Solid, AlternatingColor or Blinking) to BuildPalette. [#5517]
 * Fixed a crash when parsing certain OpenGL version strings. [#5596]
+* Added a dialog asking for a restart when setting changes require it. [#5600]
 
 **Map Editor and OpenRA.Utility:**
 
