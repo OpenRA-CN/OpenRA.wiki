@@ -7,6 +7,7 @@ Next Release
 * Repair wrench animation will now pause when out of money. [#5539]
 * Fixed the incorrect C4 cursor showing for walls under fog. [#5579]
 * Fixed mission description scroll bar being out-of-bounds. [#5667]
+* Fixed the replay filter dropdown height. [#5646]
 
 **Red Alert:**
 
