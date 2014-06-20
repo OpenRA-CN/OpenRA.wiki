@@ -8,6 +8,7 @@ Next Release
 * Fixed the incorrect C4 cursor showing for walls under fog. [#5579]
 * Fixed mission description scroll bar being out-of-bounds. [#5667]
 * Fixed the replay filter dropdown height. [#5646]
+* Added harvesters dumping resources on the ground upon destruction and loaded. [#5305]
 
 **Red Alert:**
 
