@@ -6,6 +6,7 @@ Next Release
 * Added a setting to lock the mouse cursor inside the game window. [#5590, #5597]
 * Repair wrench animation will now pause when out of money. [#5539]
 * Fixed the incorrect C4 cursor showing for walls under fog. [#5579]
+* Fixed mission description scroll bar being out-of-bounds. [#5667]
 
 **Red Alert:**
 
