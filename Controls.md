@@ -3,7 +3,7 @@ We try to support the usual RTS controls:
 * **Left-click** (or drag for band-box): Select units
 * **Right-click** to issue the default order, depending on context.
 * **Shift + right-click**: queue orders to be executed in sequence (most things support this)
-* **Ctrl + right-click**: Force attack
+* **Ctrl + right-click**: Force attack or drag a mine field
 * **Alt + right-click**: Force move
 * **Middle-drag** to scroll accurately.
 
