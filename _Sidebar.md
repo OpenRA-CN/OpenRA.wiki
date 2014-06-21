@@ -27,7 +27,8 @@
 * [[Hacking]]
 * [[Coding Standard]] :scroll:
 * [[Branches and Releases]]
-* [[Release Checklist|Playtest or Release Checklist]] :clipboard: 
+* [[Release Checklist|Playtest or Release Checklist]] :clipboard:
+* [[Sprite Sequences|Sequences - Introduction and Initialization]]
 * [[Glossary]]
 * [[Reverse engineering]]
 * [[License]] :copyright: 
