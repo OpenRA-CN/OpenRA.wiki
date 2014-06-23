@@ -16,6 +16,7 @@ Next Release
 
 * Added back the Fort Lonestar minigame that was removed in the last release. [#5469]
 * Added rally points to airfields to take off and unblock after plane construction. [#5470]
+* Added a right-click order to lay a single mine to the minelayer, as in the original game. [#5697]
 
 **Tiberian Dawn:**
 
