@@ -10,6 +10,7 @@ Next Release
 * Fixed the replay filter dropdown height. [#5646]
 * Added harvesters dumping resources on the ground upon destruction when loaded. [#5305]
 * Fixed a regression where lobby tooltips were not shown. [#5680]
+* Added smooth scrolling to scroll panels. [#5628]
 
 **Red Alert:**
 
