@@ -16,6 +16,10 @@ Next Release
 * Added back the Fort Lonestar minigame that was removed in the last release. [#5469]
 * Added rally points to airfields to take off and unblock after plane construction. [#5470]
 
+**Tiberian Dawn:**
+
+* Added a community-contributed jungle tileset. [#5330]
+
 **Engine:**
 
 * Fixed a crash when loading game assets. [#5509]
