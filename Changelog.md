@@ -37,7 +37,6 @@ Next Release
 **Map Editor and OpenRA.Utility:**
 
 * Added a utility command for extracting translatable UI strings. [#5152]
-* Added a utility command for extracting a spreadsheet of balancing data. [#5451]
 
 release-20140608
 ------------
