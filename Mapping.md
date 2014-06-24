@@ -10,7 +10,7 @@ It has a drag and drop interface which should be intuitive and self-explaining e
 You can middle mouse drag to move and use the mouse wheel to zoom in and out.
 
 ## File Format
-Maps are created in a `.oramap` extension, these files basically work as a [ZIP archive](http://en.wikipedia.org/wiki/ZIP_(file_format)) with a custom file ending. You can open these files with an archive program. At minimum each map contains a `map.bin` containing the terrain and resource information in binary format as well as `map.yaml` which describes actor placement, weapon definitions, even override default game rules using all [Traits](Traits). For missions you can use [[Map scripting]] powered by Lua.
+Maps are created with the `.oramap` extension by default. These files basically work as a [ZIP archive](http://en.wikipedia.org/wiki/ZIP_(file_format)) with a custom file ending. You can open these files with an archive program. At minimum each map contains a `map.bin` containing the terrain and resource information in binary format as well as `map.yaml` which describes actor placement, weapon definitions, even override default game rules using all [Traits](Traits). For missions you can use [[Map scripting]] powered by Lua.
 
 As creating extremely customized maps is error prone there are some additional checks in place. The `OpenRA.Lint.exe` is a command line tool that runs automated tests on it. If these fail, the game will not run them to prevent crashes. While the engine progresses your map may become incompatible with the next release. Check the [Map Upgrading Guide](Upgrading-mods-to-a-new-release) as `OpenRA.Utility.exe` provides a helper command to automate the porting as much as possible.
 
