@@ -26,4 +26,4 @@ Custom maps are stored in the user directories with sub-directories per mod.
 * Mac OSX: `~/Library/Application Support/OpenRA/maps`
 * Linux: `~/.openra/maps`
 
-An unzipped folder containing the necessary files will also work which is useful when the terrain editing is done and the text files are tweaked manually. When contributing maps with custom rules to be distributed with the main game, only zip regular maps without custom rules. Otherwise the changes won't be visible in the revision control system.
+An unzipped folder containing the necessary files will also work which is useful when the terrain editing is done and the text files are tweaked manually. When contributing maps with custom rules to be distributed with the main game, only zip regular maps without custom rules. Otherwise the changes won't be visible in the revision control system. It is also suggested to avoid whitespaces in the map filename.
