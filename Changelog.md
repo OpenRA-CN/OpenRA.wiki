@@ -23,6 +23,10 @@ Next Release
 
 * Added a community-contributed jungle tileset. [#5330]
 
+**Dune 2000:**
+
+* Added starting units. [#5732, #5733]
+
 **Engine:**
 
 * Fixed a crash when loading game assets. [#5509]
