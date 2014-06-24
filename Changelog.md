@@ -49,6 +49,10 @@ Next Release
 
 * Added a utility command for extracting translatable UI strings. [#5152]
 
+**Build system and packages:**
+
+* Added a lint pass to check for maps with invalid ally/enemy player definitions. [#5706]
+
 release-20140608
 ------------
 
