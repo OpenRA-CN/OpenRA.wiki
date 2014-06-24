@@ -14,7 +14,7 @@ Maps are created with the `.oramap` extension by default. These files basically 
 
 As creating extremely customized maps is error prone there are some additional checks in place. `OpenRA.Lint.exe` is a command line tool that runs automated tests on it. If these fail, the game will not allow to play the map to prevent crashes. While the engine progresses your map may become incompatible with the next release. Check the [Map Upgrading Guide](Upgrading-mods-to-a-new-release) as `OpenRA.Utility.exe` provides a helper command to automate the porting as much as possible.
 
-The map boundaries have to stay divisible by 8 and require and outer boundary that is inaccessible by the players (cordons). The size has no limits though extremely large maps degrade game performance and may make no sense gameplay wise.
+The map boundaries have to stay divisible by 8 and require an outer boundary that is inaccessible by the players (cordons). The size has no limits though extremely large maps degrade game performance and may make no sense gameplay wise.
 
 ## Sharing
 http://resource.openra.net/ is the central repository to upload and showcase custom maps. It is tied to the client and allows everyone who joins the game to download maps that have been shared there. Everytime you make changes to a map, the numerical [hash](http://en.wikipedia.org/wiki/Hash_function) to uniquely identify it, will also be different to prevent desyncs.
