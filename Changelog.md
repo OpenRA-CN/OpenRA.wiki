@@ -44,6 +44,7 @@ Next Release
 * Added a dialog asking for a restart when setting changes require it. [#5600]
 * Added support for weapon warheads that spawn resources on the ground. [#5305]
 * Added a timeout to automatically clean up UPnP forwarded ports. [#5649]
+* Fixed replays not being properly saved when the game crashes. [#5735]
 
 **Map Editor and OpenRA.Utility:**
 
