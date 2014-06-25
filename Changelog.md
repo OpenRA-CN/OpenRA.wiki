@@ -52,6 +52,8 @@ Next Release
 **Build system and packages:**
 
 * Added a lint pass to check for maps with invalid player definitions. [#5706]
+* Fixed a crash when using the Visual Studio debugger. [#5731]
+
 
 release-20140608
 ------------
