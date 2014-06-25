@@ -52,6 +52,8 @@ Now test that it still works. If so publish your changes:
 
 ## Test your changes
 
+*Tip:* It is suggested to run in windowed mode, because the debugging experience is much nicer.
+
 ### Windows
 
 Copy all native DLLs from [thirdparty\windows](https://github.com/OpenRA/OpenRA/tree/bleed/thirdparty/windows) and common language interface DLLs from [thirdparty](https://github.com/OpenRA/OpenRA/tree/bleed/thirdparty) into the root folder or type `make dependencies` in the command line (`cmd.exe` via Start → Run).
@@ -76,5 +78,3 @@ From a terminal in the OpenRA source directory:
 `mono --debug OpenRA.Game.exe`
 
 *Note:* You can also change [settings](Settings) via command-line parameters like `Game.Mod=ra`.
-
-*Tip:* It is suggested to run in windowed mode, because the debugging experience is much nicer.
