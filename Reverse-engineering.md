@@ -29,6 +29,9 @@ Thanks to the community there is now an exhaustive documentation on the game fil
 ### Dune 2000
 The [D2k+ Wiki](http://d2kplus.com/wiki/) has an extensive and growing list of file format specifications.
 
+### Tiberian Sun
+* [TMP TS Format](http://xhp.xwis.net/documents/TMP_TS_Format.html)
+
 ### Red Alert 2
 * [Red Alert 2 File Format Guide](http://www.ppmsite.com/forum/download.php?id=39587)
 
