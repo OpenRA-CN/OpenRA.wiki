@@ -18,6 +18,7 @@ Next Release
 * Added back the Fort Lonestar minigame that was removed in the last release. [#5469]
 * Added rally points to airfields to take off and unblock after plane construction. [#5470]
 * Added a right-click order to lay a single mine to the minelayer, as in the original game. [#5697]
+* Added `SHIFT` + unit hotkey to queue 5 units. [#5763]
 
 **Tiberian Dawn:**
 
@@ -27,6 +28,7 @@ Next Release
 **Dune 2000:**
 
 * Added starting units. [#5732, #5733]
+* Added `SHIFT` + unit hotkey to queue 5 units. [#5763]
 
 **Engine:**
 
