@@ -22,6 +22,7 @@ Next Release
 **Tiberian Dawn:**
 
 * Added a community-contributed jungle tileset. [#5330]
+* Fixed capturing enemy buildings not giving any new build options. [#5685]
 
 **Dune 2000:**
 
