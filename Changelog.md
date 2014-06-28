@@ -33,7 +33,7 @@ Next Release
 **Engine:**
 
 * Fixed a crash when loading game assets. [#5509]
-* Added miscellaneous performance improvements. [#5401, #5405, #5484, #5567, #5541, #5504, #5540, #5601, #5602, #5616, #5635, #5679, #5751]
+* Added miscellaneous performance improvements. [#5401, #5405, #5406, #5484, #5567, #5541, #5504, #5540, #5601, #5602, #5616, #5635, #5679, #5751]
 * Improved map chooser preview generation speed. [#5503, #5505]
 * Improved strictness of resource cleanup. [#5410]
 * Improved pathfinder performance. [#5463]
