@@ -55,7 +55,7 @@ Next Release
 
 **Build system and packages:**
 
-* Added a lint pass to check for maps with invalid player definitions. [#5706]
+* Added lint passes to check for maps with invalid player and actor definitions. [#5706, #5769]
 * Fixed a crash when using the Visual Studio debugger. [#5731]
 
 
