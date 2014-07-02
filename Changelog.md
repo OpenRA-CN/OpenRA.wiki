@@ -20,6 +20,7 @@ Next Release
 * Added a right-click order to lay a single mine to the minelayer, as in the original game. [#5697]
 * Added `SHIFT` + unit hotkey to queue 5 units. [#5763]
 * Fixed capturing enemy buildings not giving any new build options. [#5759]
+* Removed the ability for Snipers to garrison churches. [#5742]
 
 **Tiberian Dawn:**
 
