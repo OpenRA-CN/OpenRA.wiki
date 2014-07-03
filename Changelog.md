@@ -55,6 +55,7 @@ Next Release
 **Map Editor and OpenRA.Utility:**
 
 * Added a utility command for extracting translatable UI strings. [#5152]
+* Improved output compression of the png -> shp converter. [#5781]
 
 **Build system and packages:**
 
