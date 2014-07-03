@@ -31,6 +31,7 @@ Next Release
 
 * Added starting units. [#5732, #5733]
 * Added `SHIFT` + unit hotkey to queue 5 units. [#5763]
+* Added a new map Mount Idaho [#5805]
 
 **Engine:**
 
