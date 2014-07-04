@@ -12,6 +12,7 @@ Next Release
 * Fixed a regression where lobby tooltips were not shown. [#5680]
 * Added smooth scrolling to scroll panels. [#5628]
 * Fixed a crash caused by missiles leaving the map boundaries. [#5687]
+* Added filter as you type for file names in the asset browser [#5813]
 
 **Red Alert:**
 
