@@ -26,6 +26,7 @@ Next Release
 
 * Added a community-contributed jungle tileset. [#5330]
 * Fixed capturing enemy buildings not giving any new build options. [#5685]
+* Fixed visual offsets for the Blossom Tree. [#5792]
 
 **Dune 2000:**
 
