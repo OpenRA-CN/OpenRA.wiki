@@ -14,6 +14,7 @@ Next Release
 * Fixed a crash caused by missiles leaving the map boundaries. [#5687]
 * Added filter as you type for file names in the asset browser. [#5813]
 * Added repair bonus for multiple players. [#5768]
+* Fixed resources (tiberium, ore) growing beneath building bibs. [#5807]
 
 **Red Alert:**
 
