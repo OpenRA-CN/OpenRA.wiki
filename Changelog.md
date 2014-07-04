@@ -37,7 +37,7 @@ Next Release
 * Added a veterancy levelup rank crate. [#5779]
 * Added a new map Mount Idaho [#5805]
 * Added small spice harvesting outposts to the shellmap. [#5804]
-* Fixed the prone-firing animation for the Sardaukar unit [#5818]
+* Fixed the prone-firing animation for the Sardaukar unit. [#5818]
 
 **Engine:**
 
