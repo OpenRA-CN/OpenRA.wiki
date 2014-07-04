@@ -1,4 +1,4 @@
-The map scripting feature of OpenRA allows you to create custom shellmaps, minigames, single player/co-op missions and more.
+The map scripting feature of OpenRA allows you to create custom shellmaps, minigames, single player/co-op missions and more. See [[New-Lua-API]].
 
 The [Lua scripting language](http://lua.org/) is used in OpenRA for scripting maps. There is no need to download Lua from the website; a custom build of Lua is included with recent versions of the game.
 
