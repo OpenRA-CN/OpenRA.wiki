@@ -26,6 +26,7 @@ Next Release
 * Fixed capturing enemy buildings not giving any new build options. [#5759]
 * Removed the ability for Snipers to garrison churches. [#5742]
 * Fixed pillboxes not ejecting their garrisoned infantry when sold. [#5696]
+* Fixed paratroopers that land on water not dying. [#5695]
 
 **Tiberian Dawn:**
 
