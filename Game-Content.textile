@@ -31,4 +31,5 @@ There are various other distributions of Red Alert already where you can also gr
 
 Same goes for Command & Conquer Tiberian Dawn:
 * "Command & Conquer Gold: Project 1.06":http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/
+* "Command & Conquer Gold: Media Packs":http://nyerguds.arsaneus-design.com/fullcnc/media/
 * "Command & Conquer Gold - Patched Installer for Windows 7, 8":http://digiex.net/downloads/download-center-2-0/games-downloads/2929-command-conquer-gold-full-hard-disk-install.html
