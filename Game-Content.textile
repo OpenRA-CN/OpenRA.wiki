@@ -17,7 +17,7 @@ On the first run the game will ask whether you want to download a stripped down 
 * "ppmsite.com RA95 mirror":http://www.ppmsite.com/forum/viewtopic.php?t=36408
 
 * "ModDB.com: C&C: Gold Full Game":http://www.moddb.com/games/cc-gold/downloads/cc-gold-full-game
-* "Baxxster's C&C Gold Mirror (NOD and GDI)":http://ra.norimg.no/C&CGold/
+* "Baxxster's C&C Gold Mirror (NOD and GDI)":http://openra.baxxster.no/C&CGold/
 * "ppmsite.com C&C Gold mirror":http://www.ppmsite.com/forum/viewtopic.php?t=36407
 
 Please keep in mind that the CD extracting algorithm is hard-coded to those CD-Images. Localized installation CDs and expansion packs will not work.
