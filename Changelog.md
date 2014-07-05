@@ -33,6 +33,7 @@ Next Release
 * Fixed capturing enemy buildings not giving any new build options. [#5685]
 * Fixed visual offsets for the Blossom Tree. [#5792]
 * Fixed a crash if a production structure was destroyed while the owner was inspecting build options. [#5798]
+* Improved the blue tiberium artwork. [#5808]
 
 **Dune 2000:**
 
