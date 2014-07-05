@@ -25,6 +25,7 @@ Next Release
 * Added `SHIFT` + unit hotkey to queue 5 units. [#5763]
 * Fixed capturing enemy buildings not giving any new build options. [#5759]
 * Removed the ability for Snipers to garrison churches. [#5742]
+* Fixed pillboxes not ejecting their garrisoned infantry when sold. [#5696]
 
 **Tiberian Dawn:**
 
