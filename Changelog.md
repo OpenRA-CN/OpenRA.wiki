@@ -67,6 +67,7 @@ Next Release
 * Added support for weapon warheads that spawn resources on the ground. [#5305]
 * Added a timeout to automatically clean up UPnP forwarded ports. [#5649]
 * Fixed replays not being properly saved when the game crashes. [#5735]
+* Added a shadow setting to missile projectiles. [#5828]
 
 **Map Editor and OpenRA.Utility:**
 
