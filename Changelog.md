@@ -16,6 +16,7 @@ Next Release
 * Added repair bonus for multiple players. [#5768]
 * Fixed resources (tiberium, ore) growing beneath building bibs. [#5807]
 * Fixed a crash when salvaging husks or capturing buildings that have just been destroyed. [#5801]
+* Put shellmaps in their own category [#5848]
 
 **Red Alert:**
 
