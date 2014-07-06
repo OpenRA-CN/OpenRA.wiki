@@ -1,3 +1,5 @@
+**Note:** There is localisation support in OpenRA, but it is currently disabled. Please stay tuned.
+
 # Red Alert
 
 ## Voices
