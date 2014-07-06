@@ -27,6 +27,7 @@ Next Release
 * Removed the ability for Snipers to garrison churches. [#5742]
 * Fixed pillboxes not ejecting their garrisoned infantry when sold. [#5696]
 * Fixed paratroopers that land on water not dying. [#5695]
+* Added a faster chinook helicopter landing speed and removed the forced turn. [#5834]
 
 **Tiberian Dawn:**
 
@@ -35,6 +36,7 @@ Next Release
 * Fixed visual offsets for the Blossom Tree. [#5792]
 * Fixed a crash if a production structure was destroyed while the owner was inspecting build options. [#5798]
 * Improved the blue tiberium artwork. [#5808]
+* Added a faster chinook helicopter landing speed and removed the forced turn. [#5834]
 
 **Dune 2000:**
 
