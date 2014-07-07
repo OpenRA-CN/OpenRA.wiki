@@ -74,6 +74,8 @@ Next Release
 * Fixed replays not being properly saved when the game crashes. [#5735]
 * Added a shadow setting to missile projectiles. [#5828]
 * Merged SpyPlanePower into AirstrikePower. [#5854]
+* Fixed in-game news not updating in all mods. [#5860]
+* Fixed news parsing crashing the game. [#5860]
 
 **Map Editor and OpenRA.Utility:**
 
