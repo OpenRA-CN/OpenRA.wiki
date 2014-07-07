@@ -21,7 +21,7 @@ Thanks to the community there is now an exhaustive documentation on the game fil
 
 ### Tiberian Dawn
 * [C&C Gold extracted INI rules](http://nyerguds.arsaneus-design.com/cnc95upd/inirules/)
-* [self-made RULES.INI](C&C RULES.INI)
+* [self-made RULES.INI](https://gist.github.com/Mailaender/41415be1769a1625f16b)
 * [Command & Conquer Maps](http://vladan.bato.net/cnc/cncmap1f.txt)
 * [single-player maps](C&C Singleplayer Maps)
 * [missions](http://nyerguds.arsaneus-design.com/cncstuff/cctxt/ccmanual.txt)
