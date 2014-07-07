@@ -30,6 +30,8 @@ Next Release
 * Fixed paratroopers that land on water not dying. [#5695]
 * Added a faster chinook helicopter landing speed and removed the forced turn. [#5834]
 * Added support for downloading the game music files. [#5304]
+* Replaced the parabomb flare with a beacon invisible to the enemy. [#5854]
+* Added a beacon poster for the spy plane. [#5854]
 
 **Tiberian Dawn:**
 
@@ -69,6 +71,7 @@ Next Release
 * Added a timeout to automatically clean up UPnP forwarded ports. [#5649]
 * Fixed replays not being properly saved when the game crashes. [#5735]
 * Added a shadow setting to missile projectiles. [#5828]
+* Merged SpyPlanePower into AirstrikePower. [#5854]
 
 **Map Editor and OpenRA.Utility:**
 
