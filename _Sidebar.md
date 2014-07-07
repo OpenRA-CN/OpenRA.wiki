@@ -3,7 +3,7 @@
 * [[Installation]] :package: 
  - [[Game Content]] :cd:
 * [[Controls]] :video_game: 
-* [[Playing the game|Strategies]]
+* [[Strategies|Playing the game]]
 * [[Settings]]
 * [[Dedicated]]
 * [[Changelog]] :notebook:
