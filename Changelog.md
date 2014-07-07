@@ -32,6 +32,7 @@ Next Release
 * Added support for downloading the game music files. [#5304]
 * Replaced the parabomb flare with a beacon invisible to the enemy. [#5854]
 * Added a beacon poster for the spy plane. [#5854]
+* Fixed invisible damaged wall glitch. [#5835]
 
 **Tiberian Dawn:**
 
@@ -42,6 +43,7 @@ Next Release
 * Improved the blue tiberium artwork. [#5808]
 * Added a faster chinook helicopter landing speed and removed the forced turn. [#5834]
 * Added support for downloading the game music files. [#5304]
+* Fixed invisible damaged wall glitch. [#5835]
 
 **Dune 2000:**
 
