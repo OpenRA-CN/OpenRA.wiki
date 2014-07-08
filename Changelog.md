@@ -30,12 +30,9 @@ Next Release
 * Fixed paratroopers that land on water not dying. [#5695]
 * Added a faster chinook helicopter landing speed and removed the forced turn. [#5834]
 * Added support for downloading the game music files. [#5304]
-* Replaced the parabomb flare with a beacon invisible to the enemy. [#5854]
-* Added a beacon poster for the spy plane. [#5854]
+* Added beacon posters for the spy plane, paratroopers, and parabombs. [#5854]
+* Removed the flare from paratroopers and parabombs. [#5854]
 * Fixed invisible damaged wall glitch. [#5835]
-* Replaced flare with a beacon and camera in ParatroopersPower.
-* Added support for multiple paradrop planes.
-* Fixed the plane from circling if it can’t unload paratroopers.
 
 **Tiberian Dawn:**
 
