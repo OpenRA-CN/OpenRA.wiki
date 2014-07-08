@@ -3,57 +3,57 @@ Next Release
 
 **General Improvements (all mods):**
 
-* Added a setting to lock the mouse cursor inside the game window. [#5590, #5597]
-* Repair wrench animation will now pause when out of money. [#5539]
-* Fixed the incorrect C4 cursor showing for walls under fog. [#5579]
+* Fixed a crash caused by missiles leaving the map boundaries. [#5687]
+* Fixed a crash when salvaging husks or capturing buildings that have just been destroyed. [#5801]
+* Fixed a regression where lobby tooltips were not shown. [#5680]
+* Fixed C4 cursor showing for walls under fog. [#5579]
+* Fixed resources (tiberium, ore) growing beneath building bibs. [#5807]
 * Fixed mission description scroll bar being out-of-bounds. [#5667]
 * Fixed the replay filter dropdown height. [#5646]
-* Added harvesters dumping resources on the ground upon destruction when loaded. [#5305]
-* Fixed a regression where lobby tooltips were not shown. [#5680]
-* Added smooth scrolling to scroll panels. [#5628]
-* Fixed a crash caused by missiles leaving the map boundaries. [#5687]
+* Fixed repair wrench overlay not pausing when the repair pauses. [#5539]
+* Added a setting to lock the mouse cursor inside the game window. [#5590, #5597]
 * Added filter as you type for file names in the asset browser. [#5813]
 * Added repair bonus for multiple players. [#5768]
-* Fixed resources (tiberium, ore) growing beneath building bibs. [#5807]
-* Fixed a crash when salvaging husks or capturing buildings that have just been destroyed. [#5801]
-* Put shellmaps in their own category [#5848]
+* Improved harvesters to leak resources onto the ground when they are destroyed. [#5305]
+* Improved scroll-panel scrolling. [#5628]
 
 **Red Alert:**
 
+* Fixed capturing enemy buildings not unlocking new build options. [#5759]
+* Fixed pillboxes not ejecting their garrisoned infantry when sold. [#5696]
+* Fixed paratroopers that land on water or cliffs not dying. [#5695]
+* Fixed a glitch where damaged walls could become invisible. [#5835]
+* Fixed the sonar pulse ability (unlocked by infiltrating a submarine pen with a spy). [#5698]
 * Added back the Fort Lonestar minigame that was removed in the last release. [#5469]
 * Added rally points to airfields to take off and unblock after plane construction. [#5470]
-* Added a right-click order to lay a single mine to the minelayer, as in the original game. [#5697]
 * Added `SHIFT` + unit hotkey to queue 5 units. [#5763]
-* Fixed capturing enemy buildings not giving any new build options. [#5759]
-* Removed the ability for Snipers to garrison churches. [#5742]
-* Fixed pillboxes not ejecting their garrisoned infantry when sold. [#5696]
-* Fixed paratroopers that land on water not dying. [#5695]
 * Added a faster chinook helicopter landing speed and removed the forced turn. [#5834]
 * Added support for downloading the game music files. [#5304]
 * Added beacon posters for the spy plane, paratroopers, and parabombs. [#5854]
 * Removed the flare from paratroopers and parabombs. [#5854]
-* Fixed invisible damaged wall glitch. [#5835]
-* Fixed the sonar pulse ability (unlocked by infiltrating a submarine pen with a spy). [#5698]
+* Removed the ability for Snipers to garrison churches. [#5742]
+* Improved minelayers now also support the original right-click order to lay a single mine. [#5697]
 
 **Tiberian Dawn:**
 
-* Added a community-contributed jungle tileset. [#5330]
-* Fixed capturing enemy buildings not giving any new build options. [#5685]
+* Fixed a crash if a production structure was destroyed while mousing-over the production palette. [#5798]
+* Fixed capturing enemy buildings not unlocking new build options. [#5759]
 * Fixed visual offsets for the Blossom Tree. [#5792]
-* Fixed a crash if a production structure was destroyed while the owner was inspecting build options. [#5798]
-* Improved the blue tiberium artwork. [#5808]
-* Added a faster chinook helicopter landing speed and removed the forced turn. [#5834]
+* Fixed a glitch where damaged walls could become invisible. [#5835]
 * Added support for downloading the game music files. [#5304]
-* Fixed invisible damaged wall glitch. [#5835]
+* Added a community-contributed jungle tileset. [#5330]
+* Improved the blue tiberium artwork. [#5808]
+* Improved the chinook landing behaviour. [#5834]
 
 **Dune 2000:**
 
-* Added starting units. [#5732, #5733]
+* Fixed the incorrect prone-firing animation for the Sardaukar unit. [#5818]
+* Added starting unit options. [#5732, #5733]
 * Added `SHIFT` + unit hotkey to queue 5 units. [#5763]
 * Added a veterancy levelup rank crate. [#5779]
 * Added a new map Mount Idaho [#5805]
-* Added small spice harvesting outposts to the shellmap. [#5804]
-* Fixed the prone-firing animation for the Sardaukar unit. [#5818]
+* Improved the shellmap. [#5804]
+
 
 **Engine:**
 
