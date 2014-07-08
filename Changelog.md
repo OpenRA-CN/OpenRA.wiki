@@ -11,11 +11,18 @@ Next Release
 * Fixed mission description scroll bar being out-of-bounds. [#5667]
 * Fixed the replay filter dropdown height. [#5646]
 * Fixed repair wrench overlay not pausing when the repair pauses. [#5539]
+* Fixed target line color for RallyPoint which is an AttackMove. [#5470]
+* Fixed cloaked actors under fog showing a tooltip to the enemy. [#5627]
+* Fixed in-game news not updating in all mods. [#5860]
+* Fixed news parsing crashing the game. [#5860]
 * Added a setting to lock the mouse cursor inside the game window. [#5590, #5597]
 * Added filter as you type for file names in the asset browser. [#5813]
 * Added repair bonus for multiple players. [#5768]
+* Added a developer hotkey for reloading the UI artwork. [#5550]
+* Added `/all` commandline cheat to enable every single developer cheat at once. [#5631]
 * Improved harvesters to leak resources onto the ground when they are destroyed. [#5305]
 * Improved scroll-panel scrolling. [#5628]
+* Improved commandline cheats to be always available in skirmishes and missions. [#5631]
 
 **Red Alert:**
 
@@ -29,6 +36,7 @@ Next Release
 * Added `SHIFT` + unit hotkey to queue 5 units. [#5763]
 * Added a faster chinook helicopter landing speed and removed the forced turn. [#5834]
 * Added support for downloading the game music files. [#5304]
+* Added a dialog asking for a restart when setting changes require it. [#5600]
 * Added beacon posters for the spy plane, paratroopers, and parabombs. [#5854]
 * Removed the flare from paratroopers and parabombs. [#5854]
 * Removed the ability for Snipers to garrison churches. [#5742]
@@ -54,29 +62,20 @@ Next Release
 * Added a new map Mount Idaho [#5805]
 * Improved the shellmap. [#5804]
 
-
 **Engine:**
 
 * Fixed a crash when loading game assets. [#5509]
-* Added miscellaneous performance and memory improvements. [#5401, #5405, #5406, #5484, #5567, #5541, #5504, #5540, #5601, #5602, #5616, #5635, #5679, #5712, #5751]
-* Improved map chooser preview generation speed. [#5503, #5505]
-* Improved strictness of resource cleanup. [#5410]
-* Improved pathfinder performance. [#5463]
-* Added a developer hotkey for reloading the UI artwork. [#5550]
-* Command line developer cheats are now available to single-player missions. [#5631]
-* New `/all` command to enable every single developer cheat at once. [#5631]
-* Fixed target line color for RallyPoint which is an AttackMove. [#5470]
-* Fixed cloaked actors under shroud showing a tooltip to the enemy. [#5627]
-* Added a new option ReadyTextStyle (Solid, AlternatingColor or Blinking) to BuildPalette. [#5517]
 * Fixed a crash when parsing certain OpenGL version strings. [#5596]
-* Added a dialog asking for a restart when setting changes require it. [#5600]
+* Fixed replay corruption when the game closes unexpectedly. [#5735]
+* Added a new option ReadyTextStyle (Solid, AlternatingColor or Blinking) to BuildPalette. [#5517]
 * Added support for weapon warheads that spawn resources on the ground. [#5305]
+* Added support for weapon warheads to define custom prone-damage modifiers. [#5824]
 * Added a timeout to automatically clean up UPnP forwarded ports. [#5649]
-* Fixed replays not being properly saved when the game crashes. [#5735]
 * Added a shadow setting to missile projectiles. [#5828]
-* Merged SpyPlanePower into AirstrikePower. [#5854]
-* Fixed in-game news not updating in all mods. [#5860]
-* Fixed news parsing crashing the game. [#5860]
+* Improved map chooser preview generation speed. [#5503, #5505]
+* Improved performance and memory usage. [#5401, #5405, #5406, #5463, #5484, #5567, #5541, #5504, #5540, #5601, #5602, #5616, #5635, #5679, #5712, #5751]
+* Improved strictness of resource cleanup. [#5410]
+* Removed the SpyPlanePower trait (spy planes can be implemented using AirstrikePower). [#5854]
 
 **Map Editor and OpenRA.Utility:**
 
@@ -85,8 +84,8 @@ Next Release
 
 **Build system and packages:**
 
-* Added additional lint passes to check for common map errors. [#5706, #5769, #5794]
 * Fixed a crash when using the Visual Studio debugger. [#5731]
+* Added additional lint passes to check for common map errors. [#5706, #5769, #5794]
 
 
 release-20140608
