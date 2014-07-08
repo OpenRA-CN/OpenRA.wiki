@@ -33,6 +33,7 @@ Next Release
 * Added beacon posters for the spy plane, paratroopers, and parabombs. [#5854]
 * Removed the flare from paratroopers and parabombs. [#5854]
 * Fixed invisible damaged wall glitch. [#5835]
+* Fixed the sonar pulse ability (unlocked by infiltrating a submarine pen with a spy). [#5698]
 
 **Tiberian Dawn:**
 
