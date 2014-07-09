@@ -5,7 +5,7 @@ Next Release
 
 * Fixed a crash caused by missiles leaving the map boundaries. [#5687]
 * Fixed a crash when salvaging husks or capturing buildings that have just been destroyed. [#5801]
-* Fixed a rare crash when connecting to a server with a custom map. [#5588]
+* Fixed a rare crash when connecting to a server with a custom map. [#5890]
 * Fixed a regression where lobby tooltips were not shown. [#5680]
 * Fixed C4 cursor showing for walls under fog. [#5579]
 * Fixed resources (tiberium, ore) growing beneath building bibs. [#5807]
