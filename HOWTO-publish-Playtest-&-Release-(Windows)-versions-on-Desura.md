@@ -20,6 +20,10 @@ If you own a SSD drive, it might be a good idea to install Desura elsewhere, oth
 It could be interesting to modify the location of your Desura cache folder if you own a SSD drive (same reason as described above) especially if you plan to upload new versions of your game(s) on Desura.
 For some strange reason, when you create MCF file, Desura stores it in _C:\ProgramData\Desura\DesuraApp\cache\mcf\games_ (even if you installed Desura elsewhere). It seems it's still not currently possible to customize this path during the Desura installation.
 
+Check this doc: [http://www.desura.com/groups/desura/apphelp](http://www.desura.com/groups/desura/apphelp)
+
+or
+
 Check this forum: [http://www.desura.com/forum/thread/you-can-move-your-desura-cache-folder](http://www.desura.com/forum/thread/you-can-move-your-desura-cache-folder) for a workaround.
 
 ***
