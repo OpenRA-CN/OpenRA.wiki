@@ -55,7 +55,7 @@ Note that Desura will show the default path of the cache folder:
 
 ![screenshot010](https://cloud.githubusercontent.com/assets/1732773/3526893/ded2b66c-077f-11e4-80a9-d4213cc6a58c.png)
 
-*. **I.** And finally, paste the changelog:
+* **I.** Dont' forget to type the version and paste the changelog:
 
 ![screenshot011](https://cloud.githubusercontent.com/assets/1732773/3526894/ded4db18-077f-11e4-8608-c654c70a4100.png)
 
