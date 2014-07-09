@@ -1,4 +1,4 @@
-This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version git-92e5ea4 of OpenRA.
+This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20140709 of OpenRA.
 
 * [DeadBuildingState](#deadbuildingstate)
 * [TiberiumRefinery](#tiberiumrefinery)
@@ -9,10 +9,11 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [SpawnViceroid](#spawnviceroid)
 * [ProductionAirdrop](#productionairdrop)
 * [WithRoof](#withroof)
-* [DamagedWithoutFoundation](#damagedwithoutfoundation)
 * [ProductionQueueFromSelection](#productionqueuefromselection)
 * [PaletteFromScaledPalette](#palettefromscaledpalette)
+* [D2kResourceLayer](#d2kresourcelayer)
 * [ThrowsShrapnel](#throwsshrapnel)
+* [DamagedWithoutFoundation](#damagedwithoutfoundation)
 * [DeathSounds](#deathsounds)
 * [Harvester](#harvester)
 * [FreeActor](#freeactor)
@@ -53,6 +54,7 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [ResourceClaimLayer](#resourceclaimlayer)
 * [SmudgeLayer](#smudgelayer)
 * [RadarPings](#radarpings)
+* [ResourceLayer](#resourcelayer)
 * [PathfinderDebugOverlay](#pathfinderdebugoverlay)
 * [PlayMusicOnMapLoad](#playmusiconmapload)
 * [ChooseBuildTabOnSelect](#choosebuildtabonselect)
@@ -60,7 +62,6 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [ProductionBar](#productionbar)
 * [PaletteFromCurrentTileset](#palettefromcurrenttileset)
 * [Fake](#fake)
-* [StoresOre](#storesore)
 * [Guard](#guard)
 * [Guardable](#guardable)
 * [NukePaletteEffect](#nukepaletteeffect)
@@ -77,18 +78,16 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [ExternalCapturableBar](#externalcapturablebar)
 * [HarvesterHuskModifier](#harvesterhuskmodifier)
 * [ThrowsParticle](#throwsparticle)
-* [ParachuteAttachment](#parachuteattachment)
 * [Production](#production)
 * [Exit](#exit)
 * [SupportPowerChargeBar](#supportpowerchargebar)
 * [ChronoshiftPower](#chronoshiftpower)
 * [ParatroopersPower](#paratrooperspower)
 * [IronCurtainPower](#ironcurtainpower)
-* [SpyPlanePower](#spyplanepower)
 * [GpsWatcher](#gpswatcher)
 * [GpsPower](#gpspower)
-* [SonarPulsePower](#sonarpulsepower)
 * [SupportPowerManager](#supportpowermanager)
+* [SpawnActorPower](#spawnactorpower)
 * [NukePower](#nukepower)
 * [AirstrikePower](#airstrikepower)
 * [GiveCashCrateAction](#givecashcrateaction)
@@ -146,7 +145,6 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [DetectCloaked](#detectcloaked)
 * [TargetableUnit](#targetableunit)
 * [Demolishable](#demolishable)
-* [EmitCargoOnSell](#emitcargoonsell)
 * [InfiltrateForCash](#infiltrateforcash)
 * [SmokeTrailWhenDamaged](#smoketrailwhendamaged)
 * [JamsMissiles](#jamsmissiles)
@@ -175,9 +173,11 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [GivesBounty](#givesbounty)
 * [Minelayer](#minelayer)
 * [Chronoshiftable](#chronoshiftable)
+* [StoresResources](#storesresources)
 * [PlayerPaletteFromCurrentTileset](#playerpalettefromcurrenttileset)
 * [GivesExperience](#givesexperience)
 * [Immobile](#immobile)
+* [Parachutable](#parachutable)
 * [LeavesHusk](#leaveshusk)
 * [InfiltrateForExploration](#infiltrateforexploration)
 * [RallyPoint](#rallypoint)
@@ -207,9 +207,9 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [UpdatesPlayerStatistics](#updatesplayerstatistics)
 * [ClassicProductionQueue](#classicproductionqueue)
 * [ProductionQueue](#productionqueue)
+* [ProvidesCustomPrerequisite](#providescustomprerequisite)
 * [BaseAttackNotifier](#baseattacknotifier)
 * [TechTree](#techtree)
-* [ProvidesCustomPrerequisite](#providescustomprerequisite)
 * [PlaceBuilding](#placebuilding)
 * [HarvesterAttackNotifier](#harvesterattacknotifier)
 * [EjectOnDeath](#ejectondeath)
@@ -266,6 +266,7 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [RenderUnit](#renderunit)
 * [RenderBuildingSilo](#renderbuildingsilo)
 * [RenderBuildingWall](#renderbuildingwall)
+* [WithMakeAnimation](#withmakeanimation)
 * [WithRepairOverlay](#withrepairoverlay)
 * [RenderInfantryPanic](#renderinfantrypanic)
 * [RenderHarvester](#renderharvester)
@@ -276,10 +277,10 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [RenderLandingCraft](#renderlandingcraft)
 * [RenderDisguise](#renderdisguise)
 * [WithVoxelTurret](#withvoxelturret)
+* [WithActiveAnimation](#withactiveanimation)
 * [WithBuildingExplosion](#withbuildingexplosion)
 * [RenderFlare](#renderflare)
 * [RenderEditorOnly](#rendereditoronly)
-* [WithVoxelWalkerBody](#withvoxelwalkerbody)
 * [RenderBuilding](#renderbuilding)
 * [WithVoxelBody](#withvoxelbody)
 * [WithVoxelBarrel](#withvoxelbarrel)
@@ -301,7 +302,6 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [ScriptTriggers](#scripttriggers)
 * [EditorAppearance](#editorappearance)
 * [Selectable](#selectable)
-* [ResourceLayer](#resourcelayer)
 * [ResourceType](#resourcetype)
 * [ScreenShaker](#screenshaker)
 * [ActorMap](#actormap)
@@ -327,7 +327,6 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [FixedColorPalette](#fixedcolorpalette)
 * [DeveloperMode](#developermode)
 * [ValidateOrder](#validateorder)
-* [D2kResourceLayer](#d2kresourcelayer)
 
 ### DeadBuildingState
 <table>
@@ -338,7 +337,7 @@ This documentation is aimed at modders. It displays all traits with default valu
 ### TiberiumRefinery
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>DockOffset</td><td>1,2</td><td>2D Integer</td><td></td></tr>
+<tr><td>DockOffset</td><td>1,2</td><td>2D Cell Vector</td><td></td></tr>
 <tr><td>ShowTicks</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>TickLifetime</td><td>30</td><td>Integer</td><td></td></tr>
 <tr><td>TickVelocity</td><td>2</td><td>Integer</td><td></td></tr>
@@ -347,6 +346,12 @@ This documentation is aimed at modders. It displays all traits with default valu
 </table>
 
 ### WithFire
+Renders a flame sprite on top of the actor.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>StartSequence</td><td>fire-start</td><td>String</td><td></td></tr>
+<tr><td>LoopSequence</td><td>fire-loop</td><td>String</td><td></td></tr>
+</table>
 
 ### PoisonedByTiberium
 <table>
@@ -358,17 +363,18 @@ This documentation is aimed at modders. It displays all traits with default valu
 ### IonCannonPower
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>CameraActor</td><td></td><td>String</td><td>Actor to spawn when the attack starts</td></tr>
-<tr><td>CameraRemoveDelay</td><td>25</td><td>Integer</td><td>Amount of time to keep the camera alive</td></tr>
-<tr><td>Effect</td><td>ionsfx</td><td>String</td><td>Effect sequence to display</td></tr>
+<tr><td>CameraActor</td><td></td><td>String</td><td>Actor to spawn when the attack starts </td></tr>
+<tr><td>CameraRemoveDelay</td><td>25</td><td>Integer</td><td>Amount of time to keep the camera alive </td></tr>
+<tr><td>Effect</td><td>ionsfx</td><td>String</td><td>Effect sequence to display </td></tr>
 <tr><td>EffectPalette</td><td>effect</td><td>String</td><td></td></tr>
-<tr><td>Weapon</td><td>IonCannon</td><td>String</td><td>Which weapon to fire</td></tr>
+<tr><td>Weapon</td><td>IonCannon</td><td>String</td><td>Which weapon to fire </td></tr>
 <tr><td>ChargeTime</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
 <tr><td>AllowMultiple</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>OneShot</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>Prerequisites</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>BeginChargeSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>EndChargeSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>SelectTargetSound</td><td></td><td>String</td><td></td></tr>
@@ -376,7 +382,7 @@ This documentation is aimed at modders. It displays all traits with default valu
 <tr><td>LaunchSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>IncomingSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>DisplayTimer</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers</td></tr>
+<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers </td></tr>
 <tr><td>BeaconPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 <tr><td>BeaconPoster</td><td></td><td>String</td><td></td></tr>
 <tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
@@ -386,10 +392,11 @@ This documentation is aimed at modders. It displays all traits with default valu
 </table>
 
 ### WithCargo
+Renders the cargo loaded into the unit.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>LocalOffset</td><td></td><td>Multiple 1D World Range</td><td>Cargo position relative to turret or body. (forward, right, up) triples</td></tr>
-<tr><td>DisplayTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>LocalOffset</td><td></td><td>Multiple 1D World Range</td><td>Cargo position relative to turret or body. (forward, right, up) triples </td></tr>
+<tr><td>DisplayTypes</td><td></td><td>Multiple String</td><td>Passenger CargoType to display. </td></tr>
 </table>
 
 ### SpawnViceroid
@@ -406,18 +413,15 @@ Deliver the unit in production via skylift.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ReadyAudio</td><td>Reinforce</td><td>String</td><td></td></tr>
-<tr><td>ActorType</td><td>c17</td><td>String</td><td>Cargo aircraft used.</td></tr>
-<tr><td>Produces</td><td></td><td>Multiple String</td><td>e.g. Infantry, Vehicles, Aircraft, Buildings</td></tr>
+<tr><td>ActorType</td><td>c17</td><td>String</td><td>Cargo aircraft used. </td></tr>
+<tr><td>Produces</td><td></td><td>Multiple String</td><td>e.g. Infantry, Vehicles, Aircraft, Buildings </td></tr>
 </table>
 
 ### WithRoof
-
-### DamagedWithoutFoundation
+Provides an overlay for the Tiberian Dawn hover craft.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Weapon</td><td>weathering</td><td>String</td><td></td></tr>
-<tr><td>SafeTerrain</td><td>Concrete</td><td>Multiple String</td><td></td></tr>
-<tr><td>DamageThreshold</td><td>50</td><td>Integer</td><td></td></tr>
+<tr><td>Sequence</td><td>roof</td><td>String</td><td></td></tr>
 </table>
 
 ### ProductionQueueFromSelection
@@ -430,14 +434,17 @@ Deliver the unit in production via skylift.
 Create a palette by applying a scale and offset to the colors in another palette.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Name</td><td></td><td>String</td><td>Internal palette name</td></tr>
-<tr><td>BasePalette</td><td></td><td>String</td><td>The name of the palette to base off.</td></tr>
-<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td>Allow palette modifiers to change the palette.</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Amount to scale the base palette colors by.</td></tr>
-<tr><td>Offset</td><td>0</td><td>Integer</td><td>Amount to offset the base palette colors by.</td></tr>
+<tr><td>Name</td><td></td><td>String</td><td>Internal palette name </td></tr>
+<tr><td>BasePalette</td><td></td><td>String</td><td>The name of the palette to base off. </td></tr>
+<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td>Allow palette modifiers to change the palette. </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Amount to scale the base palette colors by. </td></tr>
+<tr><td>Offset</td><td>0</td><td>Integer</td><td>Amount to offset the base palette colors by. </td></tr>
 </table>
 
+### D2kResourceLayer
+
 ### ThrowsShrapnel
+Throws particles when the actor is destroyed that do damage on impact.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Weapons</td><td></td><td>Multiple String</td><td></td></tr>
@@ -445,27 +452,36 @@ Create a palette by applying a scale and offset to the colors in another palette
 <tr><td>Range</td><td>2048,5120</td><td>Multiple 1D World Range</td><td></td></tr>
 </table>
 
+### DamagedWithoutFoundation
+Reduces health points over time when the actor is placed on unsafe terrain.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Weapon</td><td>weathering</td><td>String</td><td></td></tr>
+<tr><td>SafeTerrain</td><td>Concrete</td><td>Multiple String</td><td></td></tr>
+<tr><td>DamageThreshold</td><td>50</td><td>Integer</td><td></td></tr>
+</table>
+
 ### DeathSounds
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>DeathSound</td><td>Die</td><td>String</td><td>Death notification voice.</td></tr>
-<tr><td>VolumeMultiplier</td><td>1</td><td>Real Number</td><td>Multiply volume with this factor.</td></tr>
-<tr><td>InfDeaths</td><td></td><td>Multiple String</td><td>InfDeaths that this should be used for. If empty, this will be used as the default sound.</td></tr>
+<tr><td>DeathSound</td><td>Die</td><td>String</td><td>Death notification voice. </td></tr>
+<tr><td>VolumeMultiplier</td><td>1</td><td>Real Number</td><td>Multiply volume with this factor. </td></tr>
+<tr><td>InfDeaths</td><td></td><td>Multiple String</td><td>InfDeaths that this should be used for. If empty, this will be used as the default sound. </td></tr>
 </table>
 
 ### Harvester
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>DeliveryBuildings</td><td></td><td>Multiple String</td><td></td></tr>
-<tr><td>Capacity</td><td>28</td><td>Integer</td><td>How much resources it can carry.</td></tr>
+<tr><td>Capacity</td><td>28</td><td>Integer</td><td>How much resources it can carry. </td></tr>
 <tr><td>LoadTicksPerBale</td><td>4</td><td>Integer</td><td></td></tr>
-<tr><td>UnloadTicksPerBale</td><td>4</td><td>Integer</td><td>How fast it can dump it's carryage.</td></tr>
-<tr><td>PipCount</td><td>7</td><td>Integer</td><td>How many squares to show the fill level.</td></tr>
+<tr><td>UnloadTicksPerBale</td><td>4</td><td>Integer</td><td>How fast it can dump it's carryage. </td></tr>
+<tr><td>PipCount</td><td>7</td><td>Integer</td><td>How many squares to show the fill level. </td></tr>
 <tr><td>HarvestFacings</td><td>0</td><td>Integer</td><td></td></tr>
-<tr><td>Resources</td><td></td><td>Multiple String</td><td>Which resources it can harvest.</td></tr>
-<tr><td>FullyLoadedSpeed</td><td>0,85</td><td>Real Number</td><td>How much it is slowed down when returning to the refinery.</td></tr>
-<tr><td>SearchFromProcRadius</td><td>24</td><td>Integer</td><td>Initial search radius (in cells) from the refinery that created us.</td></tr>
-<tr><td>SearchFromOrderRadius</td><td>12</td><td>Integer</td><td>Search radius (in cells) from the last harvest order location to find more resources.</td></tr>
+<tr><td>Resources</td><td></td><td>Multiple String</td><td>Which resources it can harvest. </td></tr>
+<tr><td>FullyLoadedSpeed</td><td>0,85</td><td>Real Number</td><td>How much it is slowed down when returning to the refinery. </td></tr>
+<tr><td>SearchFromProcRadius</td><td>24</td><td>Integer</td><td>Initial search radius (in cells) from the refinery that created us. </td></tr>
+<tr><td>SearchFromOrderRadius</td><td>12</td><td>Integer</td><td>Search radius (in cells) from the last harvest order location to find more resources. </td></tr>
 </table>
 
 ### FreeActor
@@ -473,10 +489,10 @@ Player recives a unit for free once the building is placed. This also works for 
 If you want more than one unit to appear copy this section and assign IDs like FreeActor@2, ...
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Actor</td><td></td><td>String</td><td>Name of actor (use HARV if this trait is for refineries)</td></tr>
-<tr><td>InitialActivity</td><td></td><td>String</td><td>What the unit should start doing. Warning: If this is not a harvesterit will break if you use FindResources.</td></tr>
-<tr><td>SpawnOffset</td><td>0,0</td><td>2D Integer</td><td>Offset relative to structure-center in 2D (e.g. 1, 2)</td></tr>
-<tr><td>Facing</td><td>0</td><td>Integer</td><td>Which direction the unit should face.</td></tr>
+<tr><td>Actor</td><td></td><td>String</td><td>Name of actor (use HARV if this trait is for refineries) </td></tr>
+<tr><td>InitialActivity</td><td></td><td>String</td><td>What the unit should start doing. Warning: If this is not a harvester it will break if you use FindResources. </td></tr>
+<tr><td>SpawnOffset</td><td>0,0</td><td>2D Cell Vector</td><td>Offset relative to structure-center in 2D (e.g. 1, 2) </td></tr>
+<tr><td>Facing</td><td>0</td><td>Integer</td><td>Which direction the unit should face. </td></tr>
 </table>
 
 ### CrushableInfantry
@@ -492,7 +508,7 @@ If you want more than one unit to appear copy this section and assign IDs like F
 Donate money to building if it has the AcceptSupplies: trait.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Payload</td><td>500</td><td>Integer</td><td>The amount of cash the owner of the building recieves.</td></tr>
+<tr><td>Payload</td><td>500</td><td>Integer</td><td>The amount of cash the owner of the building recieves. </td></tr>
 </table>
 
 ### TargetableSubmarine
@@ -506,7 +522,7 @@ Donate money to building if it has the AcceptSupplies: trait.
 ### Contrail
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body</td></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
 <tr><td>TrailLength</td><td>25</td><td>Integer</td><td></td></tr>
 <tr><td>Color</td><td>255,255,255,255</td><td>Color</td><td></td></tr>
 <tr><td>UsePlayerColor</td><td>True</td><td>Boolean</td><td></td></tr>
@@ -535,11 +551,11 @@ Use together with CanPowerDown/RequiresPower on buildings or Husk for vehicles.
 This actor can be captured by a unit with ExternalCaptures: trait.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Type</td><td>building</td><td>String</td><td>Type of actor (the ExternalCaptures: trait defines what Types it can capture).</td></tr>
+<tr><td>Type</td><td>building</td><td>String</td><td>Type of actor (the ExternalCaptures: trait defines what Types it can capture). </td></tr>
 <tr><td>AllowAllies</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>AllowNeutral</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>AllowEnemies</td><td>True</td><td>Boolean</td><td></td></tr>
-<tr><td>CaptureCompleteTime</td><td>15</td><td>Integer</td><td>Seconds it takes to change the owner.You might want to add a ExternalCapturableBar: trait, too.</td></tr>
+<tr><td>CaptureCompleteTime</td><td>15</td><td>Integer</td><td>Seconds it takes to change the owner. You might want to add a ExternalCapturableBar: trait, too. </td></tr>
 </table>
 
 ### Burns
@@ -563,33 +579,33 @@ This actor can be captured by a unit with ExternalCaptures: trait.
 Fades the world from/to black at the start/end of the game, and can (optionally) desaturate the world
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>FadeLength</td><td>10</td><td>Integer</td><td>Time (in ticks) to fade between states</td></tr>
-<tr><td>Effect</td><td>None</td><td>EffectType</td><td>Effect style to fade to. Accepts values of None or Desaturated</td></tr>
+<tr><td>FadeLength</td><td>10</td><td>Integer</td><td>Time (in ticks) to fade between states </td></tr>
+<tr><td>Effect</td><td>None</td><td>EffectType</td><td>Effect style to fade to. Accepts values of None or Desaturated </td></tr>
 </table>
 
 ### CashTrickler
 Lets the actor generate cash in a set periodic time.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Period</td><td>50</td><td>Integer</td><td>Number of ticks to wait between giving money.</td></tr>
-<tr><td>Amount</td><td>15</td><td>Integer</td><td>Amount of money to give each time.</td></tr>
-<tr><td>ShowTicks</td><td>True</td><td>Boolean</td><td>Whether to show the cash tick indicators (+$15 rising from actor).</td></tr>
-<tr><td>CaptureAmount</td><td>0</td><td>Integer</td><td>Amount of money awarded for capturing the actor.</td></tr>
+<tr><td>Period</td><td>50</td><td>Integer</td><td>Number of ticks to wait between giving money. </td></tr>
+<tr><td>Amount</td><td>15</td><td>Integer</td><td>Amount of money to give each time. </td></tr>
+<tr><td>ShowTicks</td><td>True</td><td>Boolean</td><td>Whether to show the cash tick indicators (+$15 rising from actor). </td></tr>
+<tr><td>CaptureAmount</td><td>0</td><td>Integer</td><td>Amount of money awarded for capturing the actor. </td></tr>
 </table>
 
 ### PortableChrono
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>ChargeTime</td><td>20</td><td>Integer</td><td>Cooldown in seconds until the unit can teleport.</td></tr>
-<tr><td>HasDistanceLimit</td><td>True</td><td>Boolean</td><td>Can the unit teleport only a certain distance?</td></tr>
-<tr><td>MaxDistance</td><td>12</td><td>Integer</td><td>The maximum distance in cells this unit can teleport (only used if HasDistanceLimit = true).</td></tr>
-<tr><td>ChronoshiftSound</td><td>chrotnk1.aud</td><td>String</td><td>Sound to play when teleporting.</td></tr>
+<tr><td>ChargeTime</td><td>20</td><td>Integer</td><td>Cooldown in seconds until the unit can teleport. </td></tr>
+<tr><td>HasDistanceLimit</td><td>True</td><td>Boolean</td><td>Can the unit teleport only a certain distance? </td></tr>
+<tr><td>MaxDistance</td><td>12</td><td>Integer</td><td>The maximum distance in cells this unit can teleport (only used if HasDistanceLimit = true). </td></tr>
+<tr><td>ChronoshiftSound</td><td>chrotnk1.aud</td><td>String</td><td>Sound to play when teleporting. </td></tr>
 </table>
 
 ### GainsExperience
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>CostThreshold</td><td>2,4,8,16</td><td>Multiple Real Number</td><td>XP requirements for each level, as multiples of our own cost.</td></tr>
+<tr><td>CostThreshold</td><td>2,4,8,16</td><td>Multiple Real Number</td><td>XP requirements for each level, as multiples of our own cost. </td></tr>
 <tr><td>FirepowerModifier</td><td>1,1,1,15,1,2,1,5</td><td>Multiple Real Number</td><td></td></tr>
 <tr><td>ArmorModifier</td><td>1,1,1,2,1,3,1,5</td><td>Multiple Real Number</td><td></td></tr>
 <tr><td>SpeedModifier</td><td>1,1,1,15,1,2,1,5</td><td>Multiple Real Number</td><td></td></tr>
@@ -600,7 +616,7 @@ Lets the actor generate cash in a set periodic time.
 ### OreRefinery
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>DockOffset</td><td>1,2</td><td>2D Integer</td><td></td></tr>
+<tr><td>DockOffset</td><td>1,2</td><td>2D Cell Vector</td><td></td></tr>
 <tr><td>ShowTicks</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>TickLifetime</td><td>30</td><td>Integer</td><td></td></tr>
 <tr><td>TickVelocity</td><td>2</td><td>Integer</td><td></td></tr>
@@ -636,14 +652,13 @@ Building can be sold
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ProneTime</td><td>100</td><td>Integer</td><td></td></tr>
-<tr><td>ProneDamage</td><td>0.5</td><td>Real Number</td><td></td></tr>
 <tr><td>ProneSpeed</td><td>0,5</td><td>Real Number</td><td></td></tr>
 <tr><td>ProneOffset</td><td>85,0,-171</td><td>3D World Vector</td><td></td></tr>
 <tr><td>Turret</td><td>primary</td><td>String</td><td></td></tr>
-<tr><td>ROT</td><td>255</td><td>Integer</td><td>Rate of Turning</td></tr>
+<tr><td>ROT</td><td>255</td><td>Integer</td><td>Rate of Turning </td></tr>
 <tr><td>InitialFacing</td><td>128</td><td>Integer</td><td></td></tr>
 <tr><td>AlignWhenIdle</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Muzzle position relative to turret or body. (forward, right, up) triples</td></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Muzzle position relative to turret or body. (forward, right, up) triples </td></tr>
 </table>
 
 ### RenderInfantryProne
@@ -654,10 +669,10 @@ Building can be sold
 <tr><td>SpawnsCorpse</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>IdleAnimations</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>StandAnimations</td><td>stand</td><td>Multiple String</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size.</td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### ProvidesRadar
@@ -687,7 +702,7 @@ Building can be sold
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Long</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>RepairPropagationDelay</td><td>20</td><td>Integer</td><td>Delay (in ticks) between repairing adjacent spans in long bridges</td></tr>
+<tr><td>RepairPropagationDelay</td><td>20</td><td>Integer</td><td>Delay (in ticks) between repairing adjacent spans in long bridges </td></tr>
 <tr><td>Template</td><td>0</td><td>UInt16</td><td></td></tr>
 <tr><td>DamagedTemplate</td><td>0</td><td>UInt16</td><td></td></tr>
 <tr><td>DestroyedTemplate</td><td>0</td><td>UInt16</td><td></td></tr>
@@ -700,6 +715,7 @@ Building can be sold
 </table>
 
 ### ScaredyCat
+Makes the unit automatically run around when taking damage.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>PanicLength</td><td>250</td><td>Integer</td><td></td></tr>
@@ -722,6 +738,8 @@ Building can be sold
 ### BuildableTerrainLayer
 
 ### DomainIndex
+Identify untraversable regions of the map for faster pathfinding, especially with AI.
+This trait is required. Every mod needs it attached to the world actor.
 
 ### ResourceClaimLayer
 
@@ -743,6 +761,9 @@ Building can be sold
 <tr><td>RotationSpeed</td><td>0.12</td><td>Real Number</td><td></td></tr>
 </table>
 
+### ResourceLayer
+Attach this to the world actor.
+
 ### PathfinderDebugOverlay
 
 ### PlayMusicOnMapLoad
@@ -760,27 +781,19 @@ Building can be sold
 Visualizes the remaining build time of actor produced here.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>ProductionType</td><td></td><td>String</td><td>Production queue type, for actors with multiple queues.</td></tr>
+<tr><td>ProductionType</td><td></td><td>String</td><td>Production queue type, for actors with multiple queues. </td></tr>
 </table>
 
 ### PaletteFromCurrentTileset
 Loads the palette specified in the tileset definition
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Name</td><td></td><td>String</td><td>internal palette name</td></tr>
-<tr><td>ShadowIndex</td><td></td><td>Multiple Integer</td><td>Map listed indices to shadow. Ignores previous color.</td></tr>
+<tr><td>Name</td><td></td><td>String</td><td>internal palette name </td></tr>
+<tr><td>ShadowIndex</td><td></td><td>Multiple Integer</td><td>Map listed indices to shadow. Ignores previous color. </td></tr>
 <tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td></td></tr>
 </table>
 
 ### Fake
-
-### StoresOre
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>PipCount</td><td>0</td><td>Integer</td><td>Number of little squares used to display how filled unit is.</td></tr>
-<tr><td>PipColor</td><td>Yellow</td><td>PipType</td><td></td></tr>
-<tr><td>Capacity</td><td>0</td><td>Integer</td><td></td></tr>
-</table>
 
 ### Guard
 
@@ -826,10 +839,10 @@ Loads the palette specified in the tileset definition
 ### AttackBomber
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Bombs</td><td>primary</td><td>String</td><td>Armament name</td></tr>
-<tr><td>Guns</td><td>secondary</td><td>String</td><td>Armament name</td></tr>
+<tr><td>Bombs</td><td>primary</td><td>String</td><td>Armament name </td></tr>
+<tr><td>Guns</td><td>secondary</td><td>String</td><td>Armament name </td></tr>
 <tr><td>FacingTolerance</td><td>2</td><td>Integer</td><td></td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names</td></tr>
+<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
@@ -866,37 +879,30 @@ Visualize the remaining CaptureCompleteTime from ExternalCapturable: trait.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Anim</td><td></td><td>String</td><td></td></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Initial position relative to body</td></tr>
-<tr><td>MinThrowRange</td><td>256</td><td>1D World Range</td><td>Minimum distance to throw the particle</td></tr>
-<tr><td>MaxThrowRange</td><td>768</td><td>1D World Range</td><td>Maximum distance to throw the particle</td></tr>
-<tr><td>MinThrowAngle</td><td>85</td><td>1D World Angle</td><td>Minimum angle to throw the particle</td></tr>
-<tr><td>MaxThrowAngle</td><td>170</td><td>1D World Angle</td><td>Maximum angle to throw the particle</td></tr>
-<tr><td>Velocity</td><td>75</td><td>Integer</td><td>Speed to throw the particle (horizontal WPos/tick)</td></tr>
-<tr><td>ROT</td><td>15</td><td>Real Number</td><td>Maximum rotation rate</td></tr>
-</table>
-
-### ParachuteAttachment
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>ParachuteSprite</td><td>parach</td><td>String</td><td></td></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td></td></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Initial position relative to body </td></tr>
+<tr><td>MinThrowRange</td><td>256</td><td>1D World Range</td><td>Minimum distance to throw the particle </td></tr>
+<tr><td>MaxThrowRange</td><td>768</td><td>1D World Range</td><td>Maximum distance to throw the particle </td></tr>
+<tr><td>MinThrowAngle</td><td>85</td><td>1D World Angle</td><td>Minimum angle to throw the particle </td></tr>
+<tr><td>MaxThrowAngle</td><td>170</td><td>1D World Angle</td><td>Maximum angle to throw the particle </td></tr>
+<tr><td>Velocity</td><td>75</td><td>Integer</td><td>Speed to throw the particle (horizontal WPos/tick) </td></tr>
+<tr><td>ROT</td><td>15</td><td>Real Number</td><td>Maximum rotation rate </td></tr>
 </table>
 
 ### Production
 This unit has access to build queues.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Produces</td><td></td><td>Multiple String</td><td>e.g. Infantry, Vehicles, Aircraft, Buildings</td></tr>
+<tr><td>Produces</td><td></td><td>Multiple String</td><td>e.g. Infantry, Vehicles, Aircraft, Buildings </td></tr>
 </table>
 
 ### Exit
 Where the unit should leave the building. Multiples are allowed if IDs are added: Exit@2, ...
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>SpawnOffset</td><td>0,0,0</td><td>3D World Vector</td><td>Offset at which that the exiting actor is spawned</td></tr>
-<tr><td>ExitCell</td><td>0,0</td><td>2D Cell Vector</td><td>Cell offset where the exiting actor enters the ActorMap</td></tr>
+<tr><td>SpawnOffset</td><td>0,0,0</td><td>3D World Vector</td><td>Offset at which that the exiting actor is spawned </td></tr>
+<tr><td>ExitCell</td><td>0,0</td><td>2D Cell Vector</td><td>Cell offset where the exiting actor enters the ActorMap </td></tr>
 <tr><td>Facing</td><td>-1</td><td>Integer</td><td></td></tr>
-<tr><td>MoveIntoWorld</td><td>True</td><td>Boolean</td><td></td></tr>
+<tr><td>MoveIntoWorld</td><td>True</td><td>Boolean</td><td>AttackMove to a RallyPoint or stay where you are spawned. </td></tr>
 </table>
 
 ### SupportPowerChargeBar
@@ -904,8 +910,8 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 ### ChronoshiftPower
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Range</td><td>1</td><td>Integer</td><td>Cells</td></tr>
-<tr><td>Duration</td><td>30</td><td>Integer</td><td>Seconds</td></tr>
+<tr><td>Range</td><td>1</td><td>Integer</td><td>Cells </td></tr>
+<tr><td>Duration</td><td>30</td><td>Integer</td><td>Seconds </td></tr>
 <tr><td>KillCargo</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>ChargeTime</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
@@ -913,6 +919,7 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 <tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
 <tr><td>AllowMultiple</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>OneShot</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>Prerequisites</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>BeginChargeSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>EndChargeSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>SelectTargetSound</td><td></td><td>String</td><td></td></tr>
@@ -920,7 +927,7 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 <tr><td>LaunchSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>IncomingSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>DisplayTimer</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers</td></tr>
+<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers </td></tr>
 <tr><td>BeaconPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 <tr><td>BeaconPoster</td><td></td><td>String</td><td></td></tr>
 <tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
@@ -932,16 +939,23 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 ### ParatroopersPower
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>DropItems</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>UnitType</td><td>badr</td><td>String</td><td></td></tr>
-<tr><td>FlareType</td><td>flare</td><td>String</td><td></td></tr>
-<tr><td>FlareTime</td><td>3000</td><td>Integer</td><td></td></tr>
+<tr><td>SquadSize</td><td>1</td><td>Integer</td><td></td></tr>
+<tr><td>SquadOffset</td><td>-1536,1536,0</td><td>3D World Vector</td><td></td></tr>
+<tr><td>QuantizedFacings</td><td>32</td><td>Integer</td><td>Number of facings that the delivery aircraft may approach from. </td></tr>
+<tr><td>Cordon</td><td>5120</td><td>1D World Range</td><td>Spawn and remove the plane this far outside the map. </td></tr>
+<tr><td>DropItems</td><td></td><td>Multiple String</td><td>Troops to be delivered.  They will be distributed between the planes if SquadSize > 1. </td></tr>
+<tr><td>AllowImpassableCells</td><td>False</td><td>Boolean</td><td>Risks stuck units when they don't have the Paratrooper trait. </td></tr>
+<tr><td>CameraActor</td><td></td><td>String</td><td>Actor to spawn when the paradrop starts. </td></tr>
+<tr><td>CameraRemoveDelay</td><td>85</td><td>Integer</td><td>Amount of time (in ticks) to keep the camera alive while the passengers drop. </td></tr>
+<tr><td>BeaconDistanceOffset</td><td>4096</td><td>1D World Range</td><td>Weapon range offset to apply during the beacon clock calculation. </td></tr>
 <tr><td>ChargeTime</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
 <tr><td>AllowMultiple</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>OneShot</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>Prerequisites</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>BeginChargeSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>EndChargeSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>SelectTargetSound</td><td></td><td>String</td><td></td></tr>
@@ -949,7 +963,7 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 <tr><td>LaunchSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>IncomingSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>DisplayTimer</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers</td></tr>
+<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers </td></tr>
 <tr><td>BeaconPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 <tr><td>BeaconPoster</td><td></td><td>String</td><td></td></tr>
 <tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
@@ -961,8 +975,8 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 ### IronCurtainPower
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Duration</td><td>10</td><td>Integer</td><td>Seconds</td></tr>
-<tr><td>Range</td><td>1</td><td>Integer</td><td>Cells</td></tr>
+<tr><td>Duration</td><td>10</td><td>Integer</td><td>Seconds </td></tr>
+<tr><td>Range</td><td>1</td><td>Integer</td><td>Cells </td></tr>
 <tr><td>IronCurtainSound</td><td>ironcur9.aud</td><td>String</td><td></td></tr>
 <tr><td>ChargeTime</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
@@ -970,6 +984,7 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 <tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
 <tr><td>AllowMultiple</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>OneShot</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>Prerequisites</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>BeginChargeSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>EndChargeSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>SelectTargetSound</td><td></td><td>String</td><td></td></tr>
@@ -977,39 +992,13 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 <tr><td>LaunchSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>IncomingSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>DisplayTimer</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers</td></tr>
+<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers </td></tr>
 <tr><td>BeaconPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 <tr><td>BeaconPoster</td><td></td><td>String</td><td></td></tr>
 <tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
 <tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td></td></tr>
 <tr><td>OrderName</td><td>IronCurtainPowerInfoOrder</td><td>String</td><td></td></tr>
-</table>
-
-### SpyPlanePower
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>RevealTime</td><td>6</td><td>Integer</td><td></td></tr>
-<tr><td>ChargeTime</td><td>0</td><td>Integer</td><td></td></tr>
-<tr><td>Icon</td><td></td><td>String</td><td></td></tr>
-<tr><td>Description</td><td></td><td>String</td><td></td></tr>
-<tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
-<tr><td>AllowMultiple</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>OneShot</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>BeginChargeSound</td><td></td><td>String</td><td></td></tr>
-<tr><td>EndChargeSound</td><td></td><td>String</td><td></td></tr>
-<tr><td>SelectTargetSound</td><td></td><td>String</td><td></td></tr>
-<tr><td>InsufficientPowerSound</td><td></td><td>String</td><td></td></tr>
-<tr><td>LaunchSound</td><td></td><td>String</td><td></td></tr>
-<tr><td>IncomingSound</td><td></td><td>String</td><td></td></tr>
-<tr><td>DisplayTimer</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers</td></tr>
-<tr><td>BeaconPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
-<tr><td>BeaconPoster</td><td></td><td>String</td><td></td></tr>
-<tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
-<tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td></td></tr>
-<tr><td>OrderName</td><td>SpyPlanePowerInfoOrder</td><td>String</td><td></td></tr>
 </table>
 
 ### GpsWatcher
@@ -1024,6 +1013,7 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 <tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
 <tr><td>AllowMultiple</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>OneShot</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>Prerequisites</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>BeginChargeSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>EndChargeSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>SelectTargetSound</td><td></td><td>String</td><td></td></tr>
@@ -1031,7 +1021,7 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 <tr><td>LaunchSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>IncomingSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>DisplayTimer</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers</td></tr>
+<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers </td></tr>
 <tr><td>BeaconPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 <tr><td>BeaconPoster</td><td></td><td>String</td><td></td></tr>
 <tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
@@ -1040,15 +1030,24 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 <tr><td>OrderName</td><td>GpsPowerInfoOrder</td><td>String</td><td></td></tr>
 </table>
 
-### SonarPulsePower
+### SupportPowerManager
+
+### SpawnActorPower
+Spawns an actor that stays for a limited amount of time.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Actor</td><td></td><td>String</td><td>Actor to spawn. </td></tr>
+<tr><td>LifeTime</td><td>250</td><td>Integer</td><td>Amount of time to keep the actor alive in ticks. </td></tr>
+<tr><td>DeploySound</td><td></td><td>String</td><td></td></tr>
+<tr><td>EffectSequence</td><td></td><td>String</td><td></td></tr>
+<tr><td>EffectPalette</td><td></td><td>String</td><td></td></tr>
 <tr><td>ChargeTime</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
 <tr><td>AllowMultiple</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>OneShot</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>Prerequisites</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>BeginChargeSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>EndChargeSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>SelectTargetSound</td><td></td><td>String</td><td></td></tr>
@@ -1056,35 +1055,34 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 <tr><td>LaunchSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>IncomingSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>DisplayTimer</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers</td></tr>
+<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers </td></tr>
 <tr><td>BeaconPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 <tr><td>BeaconPoster</td><td></td><td>String</td><td></td></tr>
 <tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
 <tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td></td></tr>
-<tr><td>OrderName</td><td>SonarPulsePowerInfoOrder</td><td>String</td><td></td></tr>
+<tr><td>OrderName</td><td>SpawnActorPowerInfoOrder</td><td>String</td><td></td></tr>
 </table>
-
-### SupportPowerManager
 
 ### NukePower
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>MissileWeapon</td><td></td><td>String</td><td></td></tr>
 <tr><td>SpawnOffset</td><td>0,0,0</td><td>3D World Vector</td><td></td></tr>
-<tr><td>FlightDelay</td><td>400</td><td>Integer</td><td>Travel time - split equally between ascent and descent</td></tr>
-<tr><td>FlightVelocity</td><td>512</td><td>1D World Range</td><td>Visual ascent velocity in WRange / tick</td></tr>
-<tr><td>SkipAscent</td><td>False</td><td>Boolean</td><td>Descend immediately on the target, with half the FlightDelay</td></tr>
-<tr><td>BeaconRemoveAdvance</td><td>25</td><td>Integer</td><td>Amount of time before detonation to remove the beacon</td></tr>
-<tr><td>CameraActor</td><td></td><td>String</td><td>Actor to spawn before detonation</td></tr>
-<tr><td>CameraSpawnAdvance</td><td>25</td><td>Integer</td><td>Amount of time before detonation to spawn the camera</td></tr>
-<tr><td>CameraRemoveDelay</td><td>25</td><td>Integer</td><td>Amount of time after detonation to remove the camera</td></tr>
+<tr><td>FlightDelay</td><td>400</td><td>Integer</td><td>Travel time - split equally between ascent and descent </td></tr>
+<tr><td>FlightVelocity</td><td>512</td><td>1D World Range</td><td>Visual ascent velocity in WRange / tick </td></tr>
+<tr><td>SkipAscent</td><td>False</td><td>Boolean</td><td>Descend immediately on the target, with half the FlightDelay </td></tr>
+<tr><td>BeaconRemoveAdvance</td><td>25</td><td>Integer</td><td>Amount of time before detonation to remove the beacon </td></tr>
+<tr><td>CameraActor</td><td></td><td>String</td><td>Actor to spawn before detonation </td></tr>
+<tr><td>CameraSpawnAdvance</td><td>25</td><td>Integer</td><td>Amount of time before detonation to spawn the camera </td></tr>
+<tr><td>CameraRemoveDelay</td><td>25</td><td>Integer</td><td>Amount of time after detonation to remove the camera </td></tr>
 <tr><td>ChargeTime</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
 <tr><td>AllowMultiple</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>OneShot</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>Prerequisites</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>BeginChargeSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>EndChargeSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>SelectTargetSound</td><td></td><td>String</td><td></td></tr>
@@ -1092,7 +1090,7 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 <tr><td>LaunchSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>IncomingSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>DisplayTimer</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers</td></tr>
+<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers </td></tr>
 <tr><td>BeaconPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 <tr><td>BeaconPoster</td><td></td><td>String</td><td></td></tr>
 <tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
@@ -1109,17 +1107,16 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 <tr><td>SquadOffset</td><td>-1536,1536,0</td><td>3D World Vector</td><td></td></tr>
 <tr><td>QuantizedFacings</td><td>32</td><td>Integer</td><td></td></tr>
 <tr><td>Cordon</td><td>5120</td><td>1D World Range</td><td></td></tr>
-<tr><td>FlareActor</td><td></td><td>String</td><td>Actor to spawn when the aircraft first enter the map</td></tr>
-<tr><td>FlareRemoveDelay</td><td>25</td><td>Integer</td><td>Amount of time to keep the flare alive after the aircraft have finished attacking</td></tr>
-<tr><td>CameraActor</td><td></td><td>String</td><td>Actor to spawn when the aircraft start attacking</td></tr>
-<tr><td>CameraRemoveDelay</td><td>25</td><td>Integer</td><td>Amount of time to keep the camera alive after the aircraft have finished attacking</td></tr>
-<tr><td>BeaconDistanceOffset</td><td>6144</td><td>1D World Range</td><td>Weapon range offset to apply during the beacon clock calculation</td></tr>
+<tr><td>CameraActor</td><td></td><td>String</td><td>Actor to spawn when the aircraft start attacking </td></tr>
+<tr><td>CameraRemoveDelay</td><td>25</td><td>Integer</td><td>Amount of time to keep the camera alive after the aircraft have finished attacking </td></tr>
+<tr><td>BeaconDistanceOffset</td><td>6144</td><td>1D World Range</td><td>Weapon range offset to apply during the beacon clock calculation </td></tr>
 <tr><td>ChargeTime</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
 <tr><td>AllowMultiple</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>OneShot</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>Prerequisites</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>BeginChargeSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>EndChargeSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>SelectTargetSound</td><td></td><td>String</td><td></td></tr>
@@ -1127,7 +1124,7 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 <tr><td>LaunchSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>IncomingSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>DisplayTimer</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers</td></tr>
+<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers </td></tr>
 <tr><td>BeaconPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 <tr><td>BeaconPoster</td><td></td><td>String</td><td></td></tr>
 <tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
@@ -1141,20 +1138,20 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Amount</td><td>2000</td><td>Integer</td><td></td></tr>
 <tr><td>UseCashTick</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible.</td></tr>
-<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw.</td></tr>
-<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in.</td></tr>
-<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected.</td></tr>
+<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
+<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
+<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
+<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
 <tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
 </table>
 
 ### HideMapCrateAction
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible.</td></tr>
-<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw.</td></tr>
-<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in.</td></tr>
-<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected.</td></tr>
+<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
+<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
+<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
+<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
 <tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
 </table>
 
@@ -1162,10 +1159,10 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>IncludeAllies</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible.</td></tr>
-<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw.</td></tr>
-<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in.</td></tr>
-<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected.</td></tr>
+<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
+<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
+<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
+<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
 <tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
 </table>
 
@@ -1173,10 +1170,10 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Levels</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible.</td></tr>
-<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw.</td></tr>
-<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in.</td></tr>
-<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected.</td></tr>
+<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
+<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
+<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
+<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
 <tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
 </table>
 
@@ -1184,10 +1181,10 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Weapon</td><td></td><td>String</td><td></td></tr>
-<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible.</td></tr>
-<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw.</td></tr>
-<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in.</td></tr>
-<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected.</td></tr>
+<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
+<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
+<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
+<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
 <tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
 </table>
 
@@ -1197,7 +1194,7 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>RangeCircleType</td><td></td><td>String</td><td></td></tr>
-<tr><td>FallbackRange</td><td>0</td><td>1D World Range</td><td>Range to draw if no armaments are available</td></tr>
+<tr><td>FallbackRange</td><td>0</td><td>1D World Range</td><td>Range to draw if no armaments are available </td></tr>
 </table>
 
 ### SpawnMapActors
@@ -1205,7 +1202,7 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 ### ConquestVictoryConditions
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>NotificationDelay</td><td>1500</td><td>Integer</td><td>Milliseconds</td></tr>
+<tr><td>NotificationDelay</td><td>1500</td><td>Integer</td><td>Milliseconds </td></tr>
 </table>
 
 ### MustBeDestroyed
@@ -1230,16 +1227,18 @@ Goes on WorldActor - observers don't have a player it can live on.
 </table>
 
 ### SelfHealing
+Attach this to actors which should be able to regenerate their health points.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Step</td><td>5</td><td>Integer</td><td></td></tr>
 <tr><td>Ticks</td><td>5</td><td>Integer</td><td></td></tr>
 <tr><td>HealIfBelow</td><td>0.5</td><td>Real Number</td><td></td></tr>
 <tr><td>DamageCooldown</td><td>0</td><td>Integer</td><td></td></tr>
-<tr><td>RequiresTech</td><td></td><td>String</td><td></td></tr>
+<tr><td>RequiresTech</td><td></td><td>String</td><td>The Type defined by SelfHealingTech required to enable this. </td></tr>
 </table>
 
 ### SelfHealingTech
+Attach this to an actor required as prerequisite for all owned units to regenerate health.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Type</td><td></td><td>String</td><td></td></tr>
@@ -1252,12 +1251,12 @@ Tag trait for SupplyTruck: actors.
 Creates a single color palette without any base palette file.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Name</td><td></td><td>String</td><td>internal palette name</td></tr>
-<tr><td>Tileset</td><td></td><td>String</td><td>If defined, load the palette only for this tileset.</td></tr>
-<tr><td>R</td><td>0</td><td>Integer</td><td>red color component</td></tr>
-<tr><td>G</td><td>0</td><td>Integer</td><td>green color component</td></tr>
-<tr><td>B</td><td>0</td><td>Integer</td><td>blue color component</td></tr>
-<tr><td>A</td><td>255</td><td>Integer</td><td>alpha channel (transparency)</td></tr>
+<tr><td>Name</td><td></td><td>String</td><td>internal palette name </td></tr>
+<tr><td>Tileset</td><td></td><td>String</td><td>If defined, load the palette only for this tileset. </td></tr>
+<tr><td>R</td><td>0</td><td>Integer</td><td>red color component </td></tr>
+<tr><td>G</td><td>0</td><td>Integer</td><td>green color component </td></tr>
+<tr><td>B</td><td>0</td><td>Integer</td><td>blue color component </td></tr>
+<tr><td>A</td><td>255</td><td>Integer</td><td>alpha channel (transparency) </td></tr>
 <tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td></td></tr>
 </table>
 
@@ -1276,34 +1275,34 @@ Used together with AttackMedic: to make the healer do it's job automatically to 
 ### ParaDrop
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>LZRange</td><td>4</td><td>Integer</td><td></td></tr>
-<tr><td>ChuteSound</td><td>chute1.aud</td><td>String</td><td></td></tr>
+<tr><td>DropRange</td><td>4096</td><td>1D World Range</td><td>Distance around the drop-point to unload troops </td></tr>
+<tr><td>ChuteSound</td><td>chute1.aud</td><td>String</td><td>Sound to play when dropping </td></tr>
 </table>
 
 ### SeedsResource
+Lets the actor spread resources around it in a circle.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Interval</td><td>75</td><td>Integer</td><td></td></tr>
 <tr><td>ResourceType</td><td>Ore</td><td>String</td><td></td></tr>
 <tr><td>MaxRange</td><td>100</td><td>Integer</td><td></td></tr>
-<tr><td>AnimationInterval</td><td>750</td><td>Integer</td><td></td></tr>
 </table>
 
 ### Reloads
 Unit will reload its limited ammo itself.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Count</td><td>0</td><td>Integer</td><td>How much ammo is reloaded after a certain period.</td></tr>
-<tr><td>Period</td><td>50</td><td>Integer</td><td>How long it takes to do so.</td></tr>
-<tr><td>ResetOnFire</td><td>False</td><td>Boolean</td><td>Whether or not reload counter should be reset when ammo has been fired.</td></tr>
+<tr><td>Count</td><td>0</td><td>Integer</td><td>How much ammo is reloaded after a certain period. </td></tr>
+<tr><td>Period</td><td>50</td><td>Integer</td><td>How long it takes to do so. </td></tr>
+<tr><td>ResetOnFire</td><td>False</td><td>Boolean</td><td>Whether or not reload counter should be reset when ammo has been fired. </td></tr>
 </table>
 
 ### ShroudPalette
 Adds the hard-coded shroud palette to the game
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Name</td><td>shroud</td><td>String</td><td>Internal palette name</td></tr>
-<tr><td>Fog</td><td>False</td><td>Boolean</td><td>Palette type</td></tr>
+<tr><td>Name</td><td>shroud</td><td>String</td><td>Internal palette name </td></tr>
+<tr><td>Fog</td><td>False</td><td>Boolean</td><td>Palette type </td></tr>
 </table>
 
 ### TargetableBuilding
@@ -1321,7 +1320,7 @@ Shown in the build palette widget.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>Name</td><td></td><td>String</td><td></td></tr>
-<tr><td>Icon</td><td>icon</td><td>String</td><td>Sequence of the actor that contains the cameo.</td></tr>
+<tr><td>Icon</td><td>icon</td><td>String</td><td>Sequence of the actor that contains the cameo. </td></tr>
 </table>
 
 ### AttackFrontal
@@ -1329,7 +1328,7 @@ Unit got to face the target
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names</td></tr>
+<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
@@ -1337,11 +1336,11 @@ Unit got to face the target
 ### AttackGarrisoned
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>PortOffsets</td><td></td><td>Multiple 1D World Range</td><td>Fire port offsets in local coordinates</td></tr>
-<tr><td>PortYaws</td><td></td><td>Multiple 1D World Angle</td><td>Fire port yaw angles</td></tr>
-<tr><td>PortCones</td><td></td><td>Multiple 1D World Angle</td><td>Fire port yaw cone angle</td></tr>
+<tr><td>PortOffsets</td><td></td><td>Multiple 1D World Range</td><td>Fire port offsets in local coordinates </td></tr>
+<tr><td>PortYaws</td><td></td><td>Multiple 1D World Angle</td><td>Fire port yaw angles </td></tr>
+<tr><td>PortCones</td><td></td><td>Multiple 1D World Angle</td><td>Fire port yaw cone angle </td></tr>
 <tr><td>MuzzlePalette</td><td>effect</td><td>String</td><td></td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names</td></tr>
+<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
@@ -1349,10 +1348,10 @@ Unit got to face the target
 ### AttackLeap
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Speed</td><td>426</td><td>1D World Range</td><td>Leap speed (in units/tick).</td></tr>
+<tr><td>Speed</td><td>426</td><td>1D World Range</td><td>Leap speed (in units/tick). </td></tr>
 <tr><td>Angle</td><td>56</td><td>1D World Angle</td><td></td></tr>
 <tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names</td></tr>
+<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
@@ -1364,7 +1363,7 @@ heal process then. It also won't work with buildings (use RepairsUnits: for them
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names</td></tr>
+<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
@@ -1372,7 +1371,7 @@ heal process then. It also won't work with buildings (use RepairsUnits: for them
 ### AttackFollow
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names</td></tr>
+<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
@@ -1383,7 +1382,7 @@ heal process then. It also won't work with buildings (use RepairsUnits: for them
 <tr><td>CloseDelay</td><td>125</td><td>Integer</td><td></td></tr>
 <tr><td>DefaultFacing</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>ClosedDamageMultiplier</td><td>0.5</td><td>Real Number</td><td></td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names</td></tr>
+<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
@@ -1391,7 +1390,7 @@ heal process then. It also won't work with buildings (use RepairsUnits: for them
 ### AttackTurreted
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names</td></tr>
+<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
@@ -1400,10 +1399,10 @@ heal process then. It also won't work with buildings (use RepairsUnits: for them
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>MaxCharges</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>ReloadTime</td><td>120</td><td>Integer</td><td>Reload time (for all charges).</td></tr>
-<tr><td>InitialChargeDelay</td><td>22</td><td>Integer</td><td>Delay for first charge. Needs to match FireDelay for Obelisk.</td></tr>
-<tr><td>ChargeDelay</td><td>3</td><td>Integer</td><td>Delay for additional charges if MaxCharge is larger than 1.</td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names</td></tr>
+<tr><td>ReloadTime</td><td>120</td><td>Integer</td><td>Reload time (for all charges). </td></tr>
+<tr><td>InitialChargeDelay</td><td>22</td><td>Integer</td><td>Delay for first charge. Needs to match FireDelay for Obelisk. </td></tr>
+<tr><td>ChargeDelay</td><td>3</td><td>Integer</td><td>Delay for additional charges if MaxCharge is larger than 1. </td></tr>
+<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
@@ -1412,7 +1411,7 @@ heal process then. It also won't work with buildings (use RepairsUnits: for them
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names</td></tr>
+<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
@@ -1420,12 +1419,14 @@ heal process then. It also won't work with buildings (use RepairsUnits: for them
 ### AttackOmni
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names</td></tr>
+<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
 
 ### AttackWander
+Will AttackMove to a random location within MoveRadius when idle.
+This conflicts with player orders and should only be added to animal creeps.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>MoveRadius</td><td>4</td><td>Integer</td><td></td></tr>
@@ -1437,10 +1438,10 @@ heal process then. It also won't work with buildings (use RepairsUnits: for them
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Ammo</td><td>0</td><td>Integer</td><td></td></tr>
-<tr><td>PipCount</td><td>0</td><td>Integer</td><td>Defaults to value in Ammo.</td></tr>
+<tr><td>PipCount</td><td>0</td><td>Integer</td><td>Defaults to value in Ammo. </td></tr>
 <tr><td>PipType</td><td>Green</td><td>PipType</td><td></td></tr>
 <tr><td>PipTypeEmpty</td><td>Transparent</td><td>PipType</td><td></td></tr>
-<tr><td>ReloadTicks</td><td>50</td><td>Integer</td><td>Time to reload measured in ticks.</td></tr>
+<tr><td>ReloadTicks</td><td>50</td><td>Integer</td><td>Time to reload measured in ticks. </td></tr>
 </table>
 
 ### CreateMPPlayers
@@ -1459,14 +1460,14 @@ heal process then. It also won't work with buildings (use RepairsUnits: for them
 The actor will automatically engage the enemy when it is in range.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>AllowMovement</td><td>True</td><td>Boolean</td><td>It will try to hunt down the enemy if it is not set to defend.</td></tr>
-<tr><td>ScanRadius</td><td>-1</td><td>Integer</td><td>Set to a value >1 to override weapons maximum range for this.</td></tr>
-<tr><td>InitialStance</td><td>AttackAnything</td><td>UnitStance</td><td></td></tr>
-<tr><td>MinimumScanTimeInterval</td><td>3</td><td>Integer</td><td>Ticks to wait until next AutoTarget: attempt.</td></tr>
-<tr><td>MaximumScanTimeInterval</td><td>8</td><td>Integer</td><td>Ticks to wait until next AutoTarget: attempt.</td></tr>
+<tr><td>AllowMovement</td><td>True</td><td>Boolean</td><td>It will try to hunt down the enemy if it is not set to defend. </td></tr>
+<tr><td>ScanRadius</td><td>-1</td><td>Integer</td><td>Set to a value >1 to override weapons maximum range for this. </td></tr>
+<tr><td>InitialStance</td><td>AttackAnything</td><td>UnitStance</td><td>Possible values are HoldFire, ReturnFire, Defend and AttackAnything. </td></tr>
+<tr><td>EnableStances</td><td>True</td><td>Boolean</td><td>Allow the player to change the unit stance. </td></tr>
+<tr><td>MinimumScanTimeInterval</td><td>3</td><td>Integer</td><td>Ticks to wait until next AutoTarget: attempt. </td></tr>
+<tr><td>MaximumScanTimeInterval</td><td>8</td><td>Integer</td><td>Ticks to wait until next AutoTarget: attempt. </td></tr>
 <tr><td>TargetWhenIdle</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>TargetWhenDamaged</td><td>True</td><td>Boolean</td><td></td></tr>
-<tr><td>EnableStances</td><td>True</td><td>Boolean</td><td></td></tr>
 </table>
 
 ### AutoTargetIgnore
@@ -1476,8 +1477,8 @@ Will not get automatically targeted by enemy (like walls)
 This actor can capture other actors which have the ExternalCapturable: trait.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>CaptureTypes</td><td>building</td><td>Multiple String</td><td>Types of actors that it can capture, as long as the type also exists in the ExternalCapturable Type: trait.</td></tr>
-<tr><td>ConsumeActor</td><td>False</td><td>Boolean</td><td>Destroy the unit after capturing.</td></tr>
+<tr><td>CaptureTypes</td><td>building</td><td>Multiple String</td><td>Types of actors that it can capture, as long as the type also exists in the ExternalCapturable Type: trait. </td></tr>
+<tr><td>ConsumeActor</td><td>False</td><td>Boolean</td><td>Destroy the unit after capturing. </td></tr>
 </table>
 
 ### ProximityCapturable
@@ -1495,10 +1496,10 @@ Used together with ClassicProductionQueue.
 ### CrateAction
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible.</td></tr>
-<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw.</td></tr>
-<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in.</td></tr>
-<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected.</td></tr>
+<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
+<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
+<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
+<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
 <tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
 </table>
 
@@ -1540,8 +1541,6 @@ Palette effect used for blinking "animations" on actors.
 ### Demolishable
 Handle demolitions from C4 explosives.
 
-### EmitCargoOnSell
-
 ### InfiltrateForCash
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
@@ -1553,7 +1552,7 @@ Handle demolitions from C4 explosives.
 ### SmokeTrailWhenDamaged
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body</td></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
 <tr><td>Interval</td><td>3</td><td>Integer</td><td></td></tr>
 <tr><td>Sprite</td><td>smokey</td><td>String</td><td></td></tr>
 <tr><td>MinDamage</td><td>Heavy</td><td>DamageState</td><td></td></tr>
@@ -1576,8 +1575,8 @@ Handle demolitions from C4 explosives.
 <tr><td>Races</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>BaseActor</td><td></td><td>String</td><td></td></tr>
 <tr><td>SupportActors</td><td></td><td>Multiple String</td><td></td></tr>
-<tr><td>InnerSupportRadius</td><td>2</td><td>Integer</td><td>Inner radius for spawning support actors</td></tr>
-<tr><td>OuterSupportRadius</td><td>4</td><td>Integer</td><td>Outer radius for spawning support actors</td></tr>
+<tr><td>InnerSupportRadius</td><td>2</td><td>Integer</td><td>Inner radius for spawning support actors </td></tr>
+<tr><td>OuterSupportRadius</td><td>4</td><td>Integer</td><td>Outer radius for spawning support actors </td></tr>
 </table>
 
 ### RepairsUnits
@@ -1595,6 +1594,7 @@ Handle demolitions from C4 explosives.
 <tr><td>PipCount</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>Types</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>InitialUnits</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>EjectOnSell</td><td>True</td><td>Boolean</td><td></td></tr>
 </table>
 
 ### BridgeLayer
@@ -1606,10 +1606,10 @@ Handle demolitions from C4 explosives.
 ### PaletteFromFile
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Name</td><td></td><td>String</td><td>internal palette name</td></tr>
-<tr><td>Tileset</td><td></td><td>String</td><td>If defined, load the palette only for this tileset.</td></tr>
-<tr><td>Filename</td><td></td><td>String</td><td>filename to load</td></tr>
-<tr><td>ShadowIndex</td><td></td><td>Multiple Integer</td><td>Map listed indices to shadow. Ignores previous color.</td></tr>
+<tr><td>Name</td><td></td><td>String</td><td>internal palette name </td></tr>
+<tr><td>Tileset</td><td></td><td>String</td><td>If defined, load the palette only for this tileset. </td></tr>
+<tr><td>Filename</td><td></td><td>String</td><td>filename to load </td></tr>
+<tr><td>ShadowIndex</td><td></td><td>Multiple Integer</td><td>Map listed indices to shadow. Ignores previous color. </td></tr>
 <tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td></td></tr>
 </table>
 
@@ -1619,7 +1619,7 @@ Handle demolitions from C4 explosives.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>IntoActor</td><td></td><td>String</td><td></td></tr>
-<tr><td>Offset</td><td>0,0</td><td>2D Integer</td><td></td></tr>
+<tr><td>Offset</td><td>0,0</td><td>2D Cell Vector</td><td></td></tr>
 <tr><td>Facing</td><td>96</td><td>Integer</td><td></td></tr>
 <tr><td>TransformSounds</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>NoTransformSounds</td><td></td><td>Multiple String</td><td></td></tr>
@@ -1640,10 +1640,10 @@ Handle demolitions from C4 explosives.
 ### Buildable
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Prerequisites</td><td></td><td>Multiple String</td><td></td></tr>
-<tr><td>Owner</td><td></td><td>Multiple String</td><td></td></tr>
-<tr><td>Queue</td><td></td><td>String</td><td></td></tr>
-<tr><td>BuildLimit</td><td>0</td><td>Integer</td><td></td></tr>
+<tr><td>Prerequisites</td><td></td><td>Multiple String</td><td>The prerequisite names that must be available before this can be built. This can be prefixed with ! to invert the prerequisite (disabling production if the prerequisite is available) and/or ~ to hide the actor from the production palette if the prerequisite is not available. Prerequisites are granted by actors with the Building trait (with a prerequisite string given by the lower case actor name) and by the ProvidesCustomPrerequisite trait. </td></tr>
+<tr><td>Owner</td><td></td><td>Multiple String</td><td>Restrict production to a specific race(s). **Deprecated**: Use race-specific prerequisites instead. </td></tr>
+<tr><td>Queue</td><td></td><td>Multiple String</td><td>Production queue(s) that can produce this. </td></tr>
+<tr><td>BuildLimit</td><td>0</td><td>Integer</td><td>Disable production when there are more than this many of this actor on the battlefield. Set to 0 to disable. </td></tr>
 <tr><td>BuildPaletteOrder</td><td>9999</td><td>Integer</td><td></td></tr>
 <tr><td>Hotkey</td><td>UNKNOWN None</td><td>Hotkey</td><td></td></tr>
 </table>
@@ -1652,10 +1652,10 @@ Handle demolitions from C4 explosives.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Turret</td><td>primary</td><td>String</td><td></td></tr>
-<tr><td>ROT</td><td>255</td><td>Integer</td><td>Rate of Turning</td></tr>
+<tr><td>ROT</td><td>255</td><td>Integer</td><td>Rate of Turning </td></tr>
 <tr><td>InitialFacing</td><td>128</td><td>Integer</td><td></td></tr>
 <tr><td>AlignWhenIdle</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Muzzle position relative to turret or body. (forward, right, up) triples</td></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Muzzle position relative to turret or body. (forward, right, up) triples </td></tr>
 </table>
 
 ### Armament
@@ -1663,26 +1663,32 @@ Allows you to attach weapons to the unit (use @IdentifierSuffix for > 1)
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Name</td><td>primary</td><td>String</td><td></td></tr>
-<tr><td>Weapon</td><td></td><td>String</td><td>Has to be defined here and in weapons.yaml.</td></tr>
+<tr><td>Weapon</td><td></td><td>String</td><td>Has to be defined here and in weapons.yaml. </td></tr>
 <tr><td>Turret</td><td>primary</td><td>String</td><td></td></tr>
-<tr><td>FireDelay</td><td>0</td><td>Integer</td><td>Time (in frames) until the weapon can fire again.</td></tr>
-<tr><td>LocalOffset</td><td></td><td>Multiple 1D World Range</td><td>Muzzle position relative to turret or body. (forward, right, up) triples</td></tr>
-<tr><td>LocalYaw</td><td></td><td>Multiple 1D World Angle</td><td>Muzzle yaw relative to turret or body.</td></tr>
-<tr><td>Recoil</td><td>0</td><td>1D World Range</td><td>Move the turret backwards when firing.</td></tr>
-<tr><td>RecoilRecovery</td><td>9</td><td>1D World Range</td><td>Recoil recovery per-frame</td></tr>
-<tr><td>MuzzleSequence</td><td></td><td>String</td><td>Muzzle flash sequence to render</td></tr>
-<tr><td>MuzzlePalette</td><td>effect</td><td>String</td><td>Palette to render Muzzle flash sequence in</td></tr>
-<tr><td>MuzzleSplitFacings</td><td>0</td><td>Integer</td><td>Use multiple muzzle images if non-zero</td></tr>
+<tr><td>FireDelay</td><td>0</td><td>Integer</td><td>Time (in frames) until the weapon can fire again. </td></tr>
+<tr><td>LocalOffset</td><td></td><td>Multiple 1D World Range</td><td>Muzzle position relative to turret or body. (forward, right, up) triples </td></tr>
+<tr><td>LocalYaw</td><td></td><td>Multiple 1D World Angle</td><td>Muzzle yaw relative to turret or body. </td></tr>
+<tr><td>Recoil</td><td>0</td><td>1D World Range</td><td>Move the turret backwards when firing. </td></tr>
+<tr><td>RecoilRecovery</td><td>9</td><td>1D World Range</td><td>Recoil recovery per-frame </td></tr>
+<tr><td>MuzzleSequence</td><td></td><td>String</td><td>Muzzle flash sequence to render </td></tr>
+<tr><td>MuzzlePalette</td><td>effect</td><td>String</td><td>Palette to render Muzzle flash sequence in </td></tr>
+<tr><td>MuzzleSplitFacings</td><td>0</td><td>Integer</td><td>Use multiple muzzle images if non-zero </td></tr>
 </table>
 
 ### ShroudRenderer
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>shroud</td><td>String</td><td></td></tr>
-<tr><td>Variants</td><td>shroud</td><td>Multiple String</td><td></td></tr>
-<tr><td>Index</td><td>12,9,8,3,1,6,4,2,13,11,7,14</td><td>Multiple Integer</td><td>Bitfield of shroud directions for each frame. Lower four bits arecorners clockwise from TL; upper four are edges clockwise from top</td></tr>
-<tr><td>UseExtendedIndex</td><td>False</td><td>Boolean</td><td>Use the upper four bits when calculating frame</td></tr>
-<tr><td>ShroudColor</td><td>12</td><td>Integer</td><td>Palette index for synthesized unexplored tile</td></tr>
+<tr><td>ShroudVariants</td><td>shroud</td><td>Multiple String</td><td></td></tr>
+<tr><td>FogVariants</td><td>fog</td><td>Multiple String</td><td></td></tr>
+<tr><td>ShroudPalette</td><td>shroud</td><td>String</td><td></td></tr>
+<tr><td>FogPalette</td><td>fog</td><td>String</td><td></td></tr>
+<tr><td>Index</td><td>12,9,8,3,1,6,4,2,13,11,7,14</td><td>Multiple Integer</td><td>Bitfield of shroud directions for each frame. Lower four bits are corners clockwise from TL; upper four are edges clockwise from top </td></tr>
+<tr><td>UseExtendedIndex</td><td>False</td><td>Boolean</td><td>Use the upper four bits when calculating frame </td></tr>
+<tr><td>OverrideFullShroud</td><td></td><td>String</td><td>Override for source art that doesn't define a fully shrouded tile </td></tr>
+<tr><td>OverrideShroudIndex</td><td>15</td><td>Integer</td><td></td></tr>
+<tr><td>OverrideFullFog</td><td></td><td>String</td><td>Override for source art that doesn't define a fully fogged tile </td></tr>
+<tr><td>OverrideFogIndex</td><td>15</td><td>Integer</td><td></td></tr>
 <tr><td>ShroudBlend</td><td>Alpha</td><td>BlendMode</td><td></td></tr>
 </table>
 
@@ -1717,15 +1723,17 @@ Palette effect used for sprinkle "animations" on terrain tiles.
 ### CrateSpawner
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Minimum</td><td>1</td><td>Integer</td><td>Minimum number of crates</td></tr>
-<tr><td>Maximum</td><td>255</td><td>Integer</td><td>Maximum number of crates</td></tr>
-<tr><td>SpawnInterval</td><td>180</td><td>Integer</td><td>Average time (seconds) between crate spawn</td></tr>
-<tr><td>ValidGround</td><td>Clear,Rough,Road,Ore,Beach</td><td>Multiple String</td><td>Which terrain types can we drop on?</td></tr>
-<tr><td>ValidWater</td><td>Water</td><td>Multiple String</td><td>Which terrain types count as water?</td></tr>
-<tr><td>WaterChance</td><td>0.2</td><td>Real Number</td><td>Chance of generating a water crate instead of a land crate</td></tr>
-<tr><td>DeliveryAircraft</td><td></td><td>String</td><td>If a DeliveryAircraft: is specified, then this actor will deliver crates</td></tr>
-<tr><td>CrateActors</td><td>crate</td><td>Multiple String</td><td>Crate actors to drop</td></tr>
-<tr><td>CrateActorShares</td><td>10</td><td>Multiple Integer</td><td>Chance of each crate actor spawning</td></tr>
+<tr><td>Minimum</td><td>1</td><td>Integer</td><td>Minimum number of crates </td></tr>
+<tr><td>Maximum</td><td>255</td><td>Integer</td><td>Maximum number of crates </td></tr>
+<tr><td>SpawnInterval</td><td>180</td><td>Integer</td><td>Average time (seconds) between crate spawn </td></tr>
+<tr><td>ValidGround</td><td>Clear,Rough,Road,Ore,Beach</td><td>Multiple String</td><td>Which terrain types can we drop on? </td></tr>
+<tr><td>ValidWater</td><td>Water</td><td>Multiple String</td><td>Which terrain types count as water? </td></tr>
+<tr><td>WaterChance</td><td>0.2</td><td>Real Number</td><td>Chance of generating a water crate instead of a land crate </td></tr>
+<tr><td>CrateActors</td><td>crate</td><td>Multiple String</td><td>Crate actors to drop </td></tr>
+<tr><td>CrateActorShares</td><td>10</td><td>Multiple Integer</td><td>Chance of each crate actor spawning </td></tr>
+<tr><td>DeliveryAircraft</td><td></td><td>String</td><td>If a DeliveryAircraft: is specified, then this actor will deliver crates </td></tr>
+<tr><td>QuantizedFacings</td><td>32</td><td>Integer</td><td>Number of facings that the delivery aircraft may approach from. </td></tr>
+<tr><td>Cordon</td><td>5120</td><td>1D World Range</td><td>Spawn and remove the plane this far outside the map. </td></tr>
 </table>
 
 ### MPStartLocations
@@ -1740,18 +1748,18 @@ Palette effect used for sprinkle "animations" on terrain tiles.
 This actor can capture other actors which have the Capturable: trait.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>CaptureTypes</td><td>building</td><td>Multiple String</td><td>Types of actors that it can capture, as long as the type also exists in the Capturable Type: trait.</td></tr>
-<tr><td>Sabotage</td><td>True</td><td>Boolean</td><td>Unit will do damage to the actor instead of capturing it. Unit is destroyed when sabotaging.</td></tr>
-<tr><td>SabotageHPRemoval</td><td>0.5</td><td>Real Number</td><td>Only used if Sabotage=true. Sabotage damage expressed as a percentage of enemy health removed.</td></tr>
+<tr><td>CaptureTypes</td><td>building</td><td>Multiple String</td><td>Types of actors that it can capture, as long as the type also exists in the Capturable Type: trait. </td></tr>
+<tr><td>Sabotage</td><td>True</td><td>Boolean</td><td>Unit will do damage to the actor instead of capturing it. Unit is destroyed when sabotaging. </td></tr>
+<tr><td>SabotageHPRemoval</td><td>0.5</td><td>Real Number</td><td>Only used if Sabotage=true. Sabotage damage expressed as a percentage of enemy health removed. </td></tr>
 </table>
 
 ### GivesBounty
 You get money for playing this actor.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Percentage</td><td>10</td><td>Integer</td><td>Calculated by Cost or CustomSellValue so they have to be set to avoid crashes.</td></tr>
-<tr><td>LevelMod</td><td>125</td><td>Integer</td><td>Higher ranked units give higher bounties.</td></tr>
-<tr><td>Stances</td><td>Neutral,Enemy</td><td>Multiple Stance</td><td>Destroying creeps and enemies is rewarded.</td></tr>
+<tr><td>Percentage</td><td>10</td><td>Integer</td><td>Calculated by Cost or CustomSellValue so they have to be set to avoid crashes. </td></tr>
+<tr><td>LevelMod</td><td>125</td><td>Integer</td><td>Higher ranked units give higher bounties. </td></tr>
+<tr><td>Stances</td><td>Neutral,Enemy</td><td>Multiple Stance</td><td>Destroying creeps and enemies is rewarded. </td></tr>
 </table>
 
 ### Minelayer
@@ -1769,24 +1777,51 @@ You get money for playing this actor.
 <tr><td>ChronoshiftSound</td><td>chrono2.aud</td><td>String</td><td></td></tr>
 </table>
 
+### StoresResources
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>PipCount</td><td>0</td><td>Integer</td><td>Number of little squares used to display how filled unit is. </td></tr>
+<tr><td>PipColor</td><td>Yellow</td><td>PipType</td><td></td></tr>
+<tr><td>Capacity</td><td>0</td><td>Integer</td><td></td></tr>
+</table>
+
 ### PlayerPaletteFromCurrentTileset
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Name</td><td></td><td>String</td><td>internal palette name</td></tr>
-<tr><td>ShadowIndex</td><td></td><td>Multiple Integer</td><td>Map listed indices to shadow.</td></tr>
-<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td>Apply palette rotatotors or not.</td></tr>
+<tr><td>Name</td><td></td><td>String</td><td>internal palette name </td></tr>
+<tr><td>ShadowIndex</td><td></td><td>Multiple Integer</td><td>Map listed indices to shadow. </td></tr>
+<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td>Apply palette rotatotors or not. </td></tr>
 </table>
 
 ### GivesExperience
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Experience</td><td>-1</td><td>Integer</td><td>If -1, use the value of the unit cost.</td></tr>
+<tr><td>Experience</td><td>-1</td><td>Integer</td><td>If -1, use the value of the unit cost. </td></tr>
 </table>
 
 ### Immobile
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>OccupiesSpace</td><td>True</td><td>Boolean</td><td></td></tr>
+</table>
+
+### Parachutable
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>KilledOnImpassableTerrain</td><td>True</td><td>Boolean</td><td></td></tr>
+<tr><td>GroundImpactSound</td><td>squishy2.aud</td><td>String</td><td></td></tr>
+<tr><td>GroundCorpseSequence</td><td>corpse</td><td>String</td><td></td></tr>
+<tr><td>GroundCorpsePalette</td><td>effect</td><td>String</td><td></td></tr>
+<tr><td>WaterImpactSound</td><td>splash9.aud</td><td>String</td><td></td></tr>
+<tr><td>WaterCorpseSequence</td><td>small_splash</td><td>String</td><td></td></tr>
+<tr><td>WaterCorpsePalette</td><td>effect</td><td>String</td><td></td></tr>
+<tr><td>ParachuteSequence</td><td></td><td>String</td><td>Requires the sub-sequences "open" and "idle". </td></tr>
+<tr><td>ParachutePalette</td><td></td><td>String</td><td>Optional, otherwise defaults to the palette the actor is using. </td></tr>
+<tr><td>ParachuteShadowPalette</td><td>shadow</td><td>String</td><td>Used to clone the actor with this palette and render it with a visual offset below. </td></tr>
+<tr><td>ParachuteOffset</td><td>0,0,0</td><td>3D World Vector</td><td></td></tr>
+<tr><td>FallRate</td><td>13</td><td>Integer</td><td></td></tr>
+<tr><td>ShadowSequence</td><td></td><td>String</td><td>Alternative to ParachuteShadowPalette which disables it and allows to set a custom sprite sequence instead. </td></tr>
+<tr><td>ShadowPalette</td><td></td><td>String</td><td>Optional, otherwise defaults to the palette the actor is using. </td></tr>
 </table>
 
 ### LeavesHusk
@@ -1801,7 +1836,7 @@ You get money for playing this actor.
 Used to waypoint units after production or repair is finished.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>RallyPoint</td><td>1,3</td><td>Multiple Integer</td><td></td></tr>
+<tr><td>RallyPoint</td><td>1,3</td><td>2D Cell Vector</td><td></td></tr>
 <tr><td>IndicatorPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 </table>
 
@@ -1812,7 +1847,7 @@ Used to waypoint units after production or repair is finished.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>Name</td><td></td><td>String</td><td></td></tr>
-<tr><td>Icon</td><td>icon</td><td>String</td><td>Sequence of the actor that contains the cameo.</td></tr>
+<tr><td>Icon</td><td>icon</td><td>String</td><td>Sequence of the actor that contains the cameo. </td></tr>
 </table>
 
 ### Disguise
@@ -1823,7 +1858,7 @@ Used to waypoint units after production or repair is finished.
 How much the unit is worth.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Cost</td><td>0</td><td>Integer</td><td>Used in production, but also for bounties so remember to set it > 0 even for NPCs.</td></tr>
+<tr><td>Cost</td><td>0</td><td>Integer</td><td>Used in production, but also for bounties so remember to set it > 0 even for NPCs. </td></tr>
 </table>
 
 ### RenderDetectionCircle
@@ -1837,11 +1872,11 @@ Allows map scripts to make this actor invulnerable via actor.Invulnerable = true
 This actor can be captured by a unit with Captures: trait.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Type</td><td>building</td><td>String</td><td>Type of actor (the Captures: trait defines what Types it can capture).</td></tr>
+<tr><td>Type</td><td>building</td><td>String</td><td>Type of actor (the Captures: trait defines what Types it can capture). </td></tr>
 <tr><td>AllowAllies</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>AllowNeutral</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>AllowEnemies</td><td>True</td><td>Boolean</td><td></td></tr>
-<tr><td>CaptureThreshold</td><td>0.5</td><td>Real Number</td><td>Health percentage the target must be at (or below) before it can be captured.</td></tr>
+<tr><td>CaptureThreshold</td><td>0.5</td><td>Real Number</td><td>Health percentage the target must be at (or below) before it can be captured. </td></tr>
 <tr><td>CancelActivity</td><td>False</td><td>Boolean</td><td></td></tr>
 </table>
 
@@ -1921,17 +1956,20 @@ Will only work together with the Production: trait on the actor that actually do
 You will also want to add PrimaryBuildings: to let the user choose where new units should exit.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>SpeedUp</td><td>False</td><td>Boolean</td><td>If you build more actors of the same type,the same queue will get its build time lowered for every actor produced there.</td></tr>
-<tr><td>BuildTimeSpeedReduction</td><td>100,85,75,65,60,55,50</td><td>Multiple Integer</td><td>Every time another production building of the same queue iscontructed, the build times of all actors in the queuedecreased by a percentage of the original time.</td></tr>
-<tr><td>Type</td><td></td><td>String</td><td>What kind of production will be added (e.g. Building, Infantry, Vehicle, ...)</td></tr>
-<tr><td>Group</td><td></td><td>String</td><td>Group queues from separate buildings together into the same tab.</td></tr>
-<tr><td>BuildSpeed</td><td>0.4</td><td>Real Number</td><td>This value is used to translate the unit cost into build time.</td></tr>
-<tr><td>LowPowerSlowdown</td><td>3</td><td>Integer</td><td>The build time is multiplied with this value on low power.</td></tr>
-<tr><td>ReadyAudio</td><td>UnitReady</td><td>String</td><td>Notification played when production is complete.The filename of the audio is defined per faction in notifications.yaml.</td></tr>
-<tr><td>BlockedAudio</td><td>NoBuild</td><td>String</td><td>Notification played when you can't train another unitwhen the build limit exceeded or the exit is jammed.The filename of the audio is defined per faction in notifications.yaml.</td></tr>
-<tr><td>QueuedAudio</td><td>Training</td><td>String</td><td>Notification played when user clicks on the build palette icon.The filename of the audio is defined per faction in notifications.yaml.</td></tr>
-<tr><td>OnHoldAudio</td><td>OnHold</td><td>String</td><td>Notification played when player right-clicks on the build palette icon.The filename of the audio is defined per faction in notifications.yaml.</td></tr>
-<tr><td>CancelledAudio</td><td>Cancelled</td><td>String</td><td>Notification played when player right-clicks on a build palette icon that is already on hold.The filename of the audio is defined per faction in notifications.yaml.</td></tr>
+<tr><td>SpeedUp</td><td>False</td><td>Boolean</td><td>If you build more actors of the same type, the same queue will get its build time lowered for every actor produced there. </td></tr>
+<tr><td>BuildTimeSpeedReduction</td><td>100,85,75,65,60,55,50</td><td>Multiple Integer</td><td>Every time another production building of the same queue is contructed, the build times of all actors in the queue decreased by a percentage of the original time. </td></tr>
+<tr><td>Type</td><td></td><td>String</td><td>What kind of production will be added (e.g. Building, Infantry, Vehicle, ...) </td></tr>
+<tr><td>Group</td><td></td><td>String</td><td>Group queues from separate buildings together into the same tab. </td></tr>
+<tr><td>RequireOwner</td><td>True</td><td>Boolean</td><td>Filter buildable items based on their Owner. </td></tr>
+<tr><td>Race</td><td></td><td>Multiple String</td><td>Only enable this queue for certain factions </td></tr>
+<tr><td>Sticky</td><td>True</td><td>Boolean</td><td>Should the prerequisite remain enabled if the owner changes? </td></tr>
+<tr><td>BuildSpeed</td><td>0.4</td><td>Real Number</td><td>This value is used to translate the unit cost into build time. </td></tr>
+<tr><td>LowPowerSlowdown</td><td>3</td><td>Integer</td><td>The build time is multiplied with this value on low power. </td></tr>
+<tr><td>ReadyAudio</td><td>UnitReady</td><td>String</td><td>Notification played when production is complete. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
+<tr><td>BlockedAudio</td><td>NoBuild</td><td>String</td><td>Notification played when you can't train another unit when the build limit exceeded or the exit is jammed. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
+<tr><td>QueuedAudio</td><td>Training</td><td>String</td><td>Notification played when user clicks on the build palette icon. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
+<tr><td>OnHoldAudio</td><td>OnHold</td><td>String</td><td>Notification played when player right-clicks on the build palette icon. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
+<tr><td>CancelledAudio</td><td>Cancelled</td><td>String</td><td>Notification played when player right-clicks on a build palette icon that is already on hold. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
 </table>
 
 ### ProductionQueue
@@ -1940,15 +1978,26 @@ If one builds another actor of this type, he will get a separate queue to create
 at the same time. Will only work together with the Production: trait.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Type</td><td></td><td>String</td><td>What kind of production will be added (e.g. Building, Infantry, Vehicle, ...)</td></tr>
-<tr><td>Group</td><td></td><td>String</td><td>Group queues from separate buildings together into the same tab.</td></tr>
-<tr><td>BuildSpeed</td><td>0.4</td><td>Real Number</td><td>This value is used to translate the unit cost into build time.</td></tr>
-<tr><td>LowPowerSlowdown</td><td>3</td><td>Integer</td><td>The build time is multiplied with this value on low power.</td></tr>
-<tr><td>ReadyAudio</td><td>UnitReady</td><td>String</td><td>Notification played when production is complete.The filename of the audio is defined per faction in notifications.yaml.</td></tr>
-<tr><td>BlockedAudio</td><td>NoBuild</td><td>String</td><td>Notification played when you can't train another unitwhen the build limit exceeded or the exit is jammed.The filename of the audio is defined per faction in notifications.yaml.</td></tr>
-<tr><td>QueuedAudio</td><td>Training</td><td>String</td><td>Notification played when user clicks on the build palette icon.The filename of the audio is defined per faction in notifications.yaml.</td></tr>
-<tr><td>OnHoldAudio</td><td>OnHold</td><td>String</td><td>Notification played when player right-clicks on the build palette icon.The filename of the audio is defined per faction in notifications.yaml.</td></tr>
-<tr><td>CancelledAudio</td><td>Cancelled</td><td>String</td><td>Notification played when player right-clicks on a build palette icon that is already on hold.The filename of the audio is defined per faction in notifications.yaml.</td></tr>
+<tr><td>Type</td><td></td><td>String</td><td>What kind of production will be added (e.g. Building, Infantry, Vehicle, ...) </td></tr>
+<tr><td>Group</td><td></td><td>String</td><td>Group queues from separate buildings together into the same tab. </td></tr>
+<tr><td>RequireOwner</td><td>True</td><td>Boolean</td><td>Filter buildable items based on their Owner. </td></tr>
+<tr><td>Race</td><td></td><td>Multiple String</td><td>Only enable this queue for certain factions </td></tr>
+<tr><td>Sticky</td><td>True</td><td>Boolean</td><td>Should the prerequisite remain enabled if the owner changes? </td></tr>
+<tr><td>BuildSpeed</td><td>0.4</td><td>Real Number</td><td>This value is used to translate the unit cost into build time. </td></tr>
+<tr><td>LowPowerSlowdown</td><td>3</td><td>Integer</td><td>The build time is multiplied with this value on low power. </td></tr>
+<tr><td>ReadyAudio</td><td>UnitReady</td><td>String</td><td>Notification played when production is complete. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
+<tr><td>BlockedAudio</td><td>NoBuild</td><td>String</td><td>Notification played when you can't train another unit when the build limit exceeded or the exit is jammed. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
+<tr><td>QueuedAudio</td><td>Training</td><td>String</td><td>Notification played when user clicks on the build palette icon. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
+<tr><td>OnHoldAudio</td><td>OnHold</td><td>String</td><td>Notification played when player right-clicks on the build palette icon. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
+<tr><td>CancelledAudio</td><td>Cancelled</td><td>String</td><td>Notification played when player right-clicks on a build palette icon that is already on hold. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
+</table>
+
+### ProvidesCustomPrerequisite
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Prerequisite</td><td></td><td>String</td><td>The prerequisite type that this provides </td></tr>
+<tr><td>Race</td><td></td><td>Multiple String</td><td>Only grant this prerequisite for certain factions </td></tr>
+<tr><td>Sticky</td><td>True</td><td>Boolean</td><td>Should the prerequisite remain enabled if the owner changes? </td></tr>
 </table>
 
 ### BaseAttackNotifier
@@ -1960,12 +2009,6 @@ at the same time. Will only work together with the Production: trait.
 </table>
 
 ### TechTree
-
-### ProvidesCustomPrerequisite
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Prerequisite</td><td></td><td>String</td><td></td></tr>
-</table>
 
 ### PlaceBuilding
 
@@ -1986,12 +2029,13 @@ Eject a ground soldier or a paratrooper while in the air.
 <tr><td>ChuteSound</td><td>chute1.aud</td><td>String</td><td></td></tr>
 <tr><td>EjectInAir</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>EjectOnGround</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>AllowUnsuitableCell</td><td>False</td><td>Boolean</td><td>Risks stuck units when they don't have the Paratrooper trait. </td></tr>
 </table>
 
 ### Crate
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Lifetime</td><td>5</td><td>Integer</td><td></td></tr>
+<tr><td>Lifetime</td><td>5</td><td>Integer</td><td>Seconds </td></tr>
 <tr><td>TerrainTypes</td><td></td><td>Multiple String</td><td></td></tr>
 </table>
 
@@ -2000,9 +2044,9 @@ Eject a ground soldier or a paratrooper while in the air.
 ### PaletteFromR8
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Name</td><td></td><td>String</td><td>Internal palette name</td></tr>
-<tr><td>Filename</td><td></td><td>String</td><td>Filename to load</td></tr>
-<tr><td>Offset</td><td>0</td><td>Int64</td><td>Palette byte offset</td></tr>
+<tr><td>Name</td><td></td><td>String</td><td>Internal palette name </td></tr>
+<tr><td>Filename</td><td></td><td>String</td><td>Filename to load </td></tr>
+<tr><td>Offset</td><td>0</td><td>Int64</td><td>Palette byte offset </td></tr>
 <tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>InvertColor</td><td>False</td><td>Boolean</td><td></td></tr>
 </table>
@@ -2010,9 +2054,9 @@ Eject a ground soldier or a paratrooper while in the air.
 ### FogPaletteFromR8
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Name</td><td></td><td>String</td><td>Internal palette name</td></tr>
-<tr><td>Filename</td><td></td><td>String</td><td>Filename to load</td></tr>
-<tr><td>Offset</td><td>0</td><td>Int64</td><td>Palette byte offset</td></tr>
+<tr><td>Name</td><td></td><td>String</td><td>Internal palette name </td></tr>
+<tr><td>Filename</td><td></td><td>String</td><td>Filename to load </td></tr>
+<tr><td>Offset</td><td>0</td><td>Int64</td><td>Palette byte offset </td></tr>
 <tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>InvertColor</td><td>False</td><td>Boolean</td><td></td></tr>
 </table>
@@ -2024,16 +2068,21 @@ Eject a ground soldier or a paratrooper while in the air.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Name</td><td>Unnamed Bot</td><td>String</td><td></td></tr>
 <tr><td>SquadSize</td><td>8</td><td>Integer</td><td></td></tr>
+<tr><td>BuildingQueues</td><td>Building</td><td>Multiple String</td><td></td></tr>
+<tr><td>DefenseQueues</td><td>Defense</td><td>Multiple String</td><td></td></tr>
 <tr><td>AssignRolesInterval</td><td>20</td><td>Integer</td><td></td></tr>
 <tr><td>RushInterval</td><td>600</td><td>Integer</td><td></td></tr>
 <tr><td>AttackForceInterval</td><td>30</td><td>Integer</td><td></td></tr>
-<tr><td>ExcessPowerFactor</td><td>1.2</td><td>Real Number</td><td>By what factor should power output exceed power consumption.</td></tr>
-<tr><td>MinimumExcessPower</td><td>50</td><td>Integer</td><td>By what minimum amount should power output exceed power consumption.</td></tr>
-<tr><td>IdleBaseUnitsMaximum</td><td>12</td><td>Integer</td><td>Only produce units as long as there are less than this amount of units idling inside the base.</td></tr>
-<tr><td>RushAttackScanRadius</td><td>15</td><td>Integer</td><td>Radius in cells around enemy BaseBuilder (Construction Yard) where AI scans for targets to rush.</td></tr>
-<tr><td>ProtectUnitScanRadius</td><td>15</td><td>Integer</td><td>Radius in cells around the base that should be scanned for units to be protected.</td></tr>
-<tr><td>RallyPointScanRadius</td><td>8</td><td>Integer</td><td>Radius in cells around a factory scanned for rally points by the AI.</td></tr>
-<tr><td>RallypointTestBuilding</td><td>fact</td><td>String</td><td></td></tr>
+<tr><td>StructureProductionInactiveDelay</td><td>125</td><td>Integer</td><td>How long to wait (in ticks) between structure production checks when there is no active production. </td></tr>
+<tr><td>StructureProductionActiveDelay</td><td>10</td><td>Integer</td><td>How long to wait (in ticks) between structure production checks ticks when actively building things. </td></tr>
+<tr><td>MinimumDefenseRadius</td><td>5</td><td>Integer</td><td>Minimum range at which to build defensive structures near a combat hotspot. </td></tr>
+<tr><td>MaximumDefenseRadius</td><td>20</td><td>Integer</td><td>Maximum range at which to build defensive structures near a combat hotspot. </td></tr>
+<tr><td>NewProductionCashThreshold</td><td>5000</td><td>Integer</td><td>Try to build another production building if there is too much cash. </td></tr>
+<tr><td>IdleBaseUnitsMaximum</td><td>12</td><td>Integer</td><td>Only produce units as long as there are less than this amount of units idling inside the base. </td></tr>
+<tr><td>RushAttackScanRadius</td><td>15</td><td>Integer</td><td>Radius in cells around enemy BaseBuilder (Construction Yard) where AI scans for targets to rush. </td></tr>
+<tr><td>ProtectUnitScanRadius</td><td>15</td><td>Integer</td><td>Radius in cells around the base that should be scanned for units to be protected. </td></tr>
+<tr><td>RallyPointScanRadius</td><td>8</td><td>Integer</td><td>Radius in cells around a factory scanned for rally points by the AI. </td></tr>
+<tr><td>MaxBaseRadius</td><td>20</td><td>Integer</td><td>Radius in cells around the center of the base to expand. </td></tr>
 <tr><td>UnitQueues</td><td>Vehicle,Infantry,Plane,Ship,Aircraft</td><td>Multiple String</td><td></td></tr>
 <tr><td>ShouldRepairBuildings</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>UnitsToBuild</td><td></td><td>Dictionary<String,Real Number></td><td></td></tr>
@@ -2047,7 +2096,7 @@ Eject a ground soldier or a paratrooper while in the air.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names</td></tr>
+<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
@@ -2056,9 +2105,10 @@ Eject a ground soldier or a paratrooper while in the air.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>IdealSeparation</td><td>1706</td><td>1D World Range</td><td></td></tr>
-<tr><td>LandWhenIdle</td><td>True</td><td>Boolean</td><td></td></tr>
+<tr><td>LandWhenIdle</td><td>True</td><td>Boolean</td><td>Allow the helicopter land after it has no more commands. </td></tr>
+<tr><td>TurnToLand</td><td>False</td><td>Boolean</td><td>Allow the helicopter turn before landing. </td></tr>
 <tr><td>LandAltitude</td><td>0</td><td>1D World Range</td><td></td></tr>
-<tr><td>AltitudeVelocity</td><td>43</td><td>1D World Range</td><td></td></tr>
+<tr><td>AltitudeVelocity</td><td>43</td><td>1D World Range</td><td>How fast the helicopter ascends or descends. </td></tr>
 <tr><td>CruiseAltitude</td><td>1280</td><td>1D World Range</td><td></td></tr>
 <tr><td>RepairBuildings</td><td>fix</td><td>Multiple String</td><td></td></tr>
 <tr><td>RearmBuildings</td><td>hpad,afld</td><td>Multiple String</td><td></td></tr>
@@ -2076,7 +2126,7 @@ Eject a ground soldier or a paratrooper while in the air.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names</td></tr>
+<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
@@ -2162,19 +2212,20 @@ Overrides the build time calculated by actor value.
 ### LaysTerrain
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Template</td><td>0</td><td>UInt16</td><td>The terrain template to place. If the template is PickAny, thenthe actor footprint will be filled with this tile.</td></tr>
-<tr><td>TerrainTypes</td><td></td><td>Multiple String</td><td>The terrain types that this template will be placed on</td></tr>
-<tr><td>Offset</td><td>0,0</td><td>2D Cell Vector</td><td>Offset relative to the actor TopLeft. Not used if the template is PickAny</td></tr>
+<tr><td>Template</td><td>0</td><td>UInt16</td><td>The terrain template to place. If the template is PickAny, thenthe actor footprint will be filled with this tile. </td></tr>
+<tr><td>TerrainTypes</td><td></td><td>Multiple String</td><td>The terrain types that this template will be placed on </td></tr>
+<tr><td>Offset</td><td>0,0</td><td>2D Cell Vector</td><td>Offset relative to the actor TopLeft. Not used if the template is PickAny </td></tr>
 </table>
 
 ### LineBuildNode
 LineBuild actors attach to LineBuildNodes.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Types</td><td>wall</td><td>Multiple String</td><td>This actor is of LineBuild 'NodeType'...</td></tr>
+<tr><td>Types</td><td>wall</td><td>Multiple String</td><td>This actor is of LineBuild 'NodeType'... </td></tr>
 </table>
 
 ### CanPowerDown
+The player can disable the power individually on this actor.
 
 ### PowerManager
 <table>
@@ -2183,6 +2234,7 @@ LineBuild actors attach to LineBuildNodes.
 </table>
 
 ### BuildingInfluence
+A dictionary of buildings placed on the map. Attach this to the world actor.
 
 ### GivesBuildableArea
 Remove this trait to limit base-walking by cheap or defensive buildings.
@@ -2190,23 +2242,24 @@ Remove this trait to limit base-walking by cheap or defensive buildings.
 ### Building
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Power</td><td>0</td><td>Integer</td><td>If negative, it will drain power, if positive, it will provide power.</td></tr>
-<tr><td>TerrainTypes</td><td></td><td>Multiple String</td><td>Where you are allowed to place the building (Water, Clear, ...)</td></tr>
-<tr><td>Adjacent</td><td>2</td><td>Integer</td><td>The range to the next building it can be constructed. Set it higher for walls.</td></tr>
-<tr><td>Footprint</td><td>x</td><td>String</td><td>x means space it blocks, _ is a part that is passable by actors.</td></tr>
-<tr><td>Dimensions</td><td>1,1</td><td>2D Integer</td><td></td></tr>
+<tr><td>Power</td><td>0</td><td>Integer</td><td>If negative, it will drain power, if positive, it will provide power. </td></tr>
+<tr><td>TerrainTypes</td><td></td><td>Multiple String</td><td>Where you are allowed to place the building (Water, Clear, ...) </td></tr>
+<tr><td>Adjacent</td><td>2</td><td>Integer</td><td>The range to the next building it can be constructed. Set it higher for walls. </td></tr>
+<tr><td>Footprint</td><td>x</td><td>String</td><td>x means space it blocks, _ is a part that is passable by actors. </td></tr>
+<tr><td>Dimensions</td><td>1,1</td><td>2D Cell Vector</td><td></td></tr>
 <tr><td>RequiresBaseProvider</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>AllowInvalidPlacement</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>BuildSounds</td><td>placbldg.aud,build5.aud</td><td>Multiple String</td><td></td></tr>
 <tr><td>SellSounds</td><td>cashturn.aud</td><td>Multiple String</td><td></td></tr>
+<tr><td>UndeploySounds</td><td>cashturn.aud</td><td>Multiple String</td><td></td></tr>
 </table>
 
 ### LineBuild
 Place the second actor in line to build more of the same at once (used for walls).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Range</td><td>5</td><td>Integer</td><td>The maximum allowed length of the line.</td></tr>
-<tr><td>NodeTypes</td><td>wall</td><td>Multiple String</td><td>LineBuildNode 'Types' to attach to.</td></tr>
+<tr><td>Range</td><td>5</td><td>Integer</td><td>The maximum allowed length of the line. </td></tr>
+<tr><td>NodeTypes</td><td>wall</td><td>Multiple String</td><td>LineBuildNode 'Types' to attach to. </td></tr>
 </table>
 
 ### RequiresPower
@@ -2232,6 +2285,7 @@ Building can be repaired by the repair button.
 <tr><td>RepairPercent</td><td>20</td><td>Integer</td><td></td></tr>
 <tr><td>RepairInterval</td><td>24</td><td>Integer</td><td></td></tr>
 <tr><td>RepairStep</td><td>7</td><td>Integer</td><td></td></tr>
+<tr><td>RepairBonuses</td><td>100,150,175,200,220,240,260,280,300</td><td>Multiple Integer</td><td></td></tr>
 <tr><td>IndicatorPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 </table>
 
@@ -2239,10 +2293,10 @@ Building can be repaired by the repair button.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Proxy</td><td></td><td>String</td><td></td></tr>
-<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible.</td></tr>
-<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw.</td></tr>
-<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in.</td></tr>
-<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected.</td></tr>
+<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
+<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
+<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
+<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
 <tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
 </table>
 
@@ -2251,10 +2305,10 @@ Building can be repaired by the repair button.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Unit</td><td></td><td>String</td><td></td></tr>
 <tr><td>Owner</td><td></td><td>String</td><td></td></tr>
-<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible.</td></tr>
-<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw.</td></tr>
-<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in.</td></tr>
-<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected.</td></tr>
+<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
+<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
+<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
+<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
 <tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
 </table>
 
@@ -2263,10 +2317,10 @@ Building can be repaired by the repair button.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Upgrade</td><td></td><td>Nullable`1</td><td></td></tr>
 <tr><td>Levels</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible.</td></tr>
-<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw.</td></tr>
-<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in.</td></tr>
-<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected.</td></tr>
+<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
+<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
+<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
+<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
 <tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
 </table>
 
@@ -2276,30 +2330,30 @@ Building can be repaired by the repair button.
 <tr><td>NoBaseSelectionShares</td><td>1000</td><td>Integer</td><td></td></tr>
 <tr><td>Unit</td><td></td><td>String</td><td></td></tr>
 <tr><td>Owner</td><td></td><td>String</td><td></td></tr>
-<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible.</td></tr>
-<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw.</td></tr>
-<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in.</td></tr>
-<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected.</td></tr>
+<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
+<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
+<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
+<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
 <tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
 </table>
 
 ### HealUnitsCrateAction
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible.</td></tr>
-<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw.</td></tr>
-<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in.</td></tr>
-<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected.</td></tr>
+<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
+<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
+<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
+<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
 <tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
 </table>
 
 ### CloakCrateAction
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible.</td></tr>
-<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw.</td></tr>
-<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in.</td></tr>
-<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected.</td></tr>
+<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
+<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
+<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
+<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
 <tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
 </table>
 
@@ -2316,109 +2370,119 @@ Building can be repaired by the repair button.
 Unit is able to move.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>TerrainSpeeds</td><td></td><td>Dictionary<String,TerrainInfo></td><td>Set Water: 0 for ground units and lower the value on rough terrain.</td></tr>
-<tr><td>Crushes</td><td></td><td>Multiple String</td><td>e.g. crate, wall, infantry</td></tr>
+<tr><td>TerrainSpeeds</td><td></td><td>Dictionary<String,TerrainInfo></td><td>Set Water: 0 for ground units and lower the value on rough terrain. </td></tr>
+<tr><td>Crushes</td><td></td><td>Multiple String</td><td>e.g. crate, wall, infantry </td></tr>
 <tr><td>WaitAverage</td><td>5</td><td>Integer</td><td></td></tr>
 <tr><td>WaitSpread</td><td>2</td><td>Integer</td><td></td></tr>
 <tr><td>InitialFacing</td><td>128</td><td>Integer</td><td></td></tr>
-<tr><td>ROT</td><td>255</td><td>Integer</td><td>Rate of Turning</td></tr>
+<tr><td>ROT</td><td>255</td><td>Integer</td><td>Rate of Turning </td></tr>
 <tr><td>Speed</td><td>1</td><td>Integer</td><td></td></tr>
 <tr><td>OnRails</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>SharesCell</td><td>False</td><td>Boolean</td><td>Allow multiple (infantry) units in one cell.</td></tr>
+<tr><td>SharesCell</td><td>False</td><td>Boolean</td><td>Allow multiple (infantry) units in one cell. </td></tr>
+<tr><td>TilesetTerrainInfo</td><td>OpenRA.Primitives.Cache`2[OpenRA.TileSet,OpenRA.Mods.RA.Move.MobileInfo+TerrainInfo[]]</td><td>Cache`2</td><td></td></tr>
+<tr><td>TilesetMovementClass</td><td>OpenRA.Primitives.Cache`2[OpenRA.TileSet,System.Int32]</td><td>Cache`2</td><td></td></tr>
 </table>
 
 ### WithResources
+Displays the fill status of PlayerResources with an extra sprite overlay on the actor.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>resources</td><td>String</td><td>Sequence name to use</td></tr>
+<tr><td>Sequence</td><td>resources</td><td>String</td><td>Sequence name to use </td></tr>
 </table>
 
 ### WithTurret
+Renders barrels for units with the Turreted trait.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>turret</td><td>String</td><td>Sequence name to use</td></tr>
-<tr><td>AimSequence</td><td></td><td>String</td><td>Sequence name to use when prepared to fire</td></tr>
-<tr><td>Turret</td><td>primary</td><td>String</td><td>Turreted 'Turret' key to display</td></tr>
-<tr><td>Recoils</td><td>True</td><td>Boolean</td><td>Render recoil</td></tr>
+<tr><td>Sequence</td><td>turret</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>AimSequence</td><td></td><td>String</td><td>Sequence name to use when prepared to fire </td></tr>
+<tr><td>Turret</td><td>primary</td><td>String</td><td>Turreted 'Turret' key to display </td></tr>
+<tr><td>Recoils</td><td>True</td><td>Boolean</td><td>Render recoil </td></tr>
 </table>
 
 ### WithRepairAnimation
+Replaces the building animation when it repairs a unit.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use</td></tr>
+<tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
 <tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
 </table>
 
 ### WithShadow
-
-### WithBuildingPlacedAnimation
+Clones the aircraft sprite with another palette below it.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>build</td><td>String</td><td>Sequence name to use</td></tr>
+<tr><td>Palette</td><td>shadow</td><td>String</td><td></td></tr>
+</table>
+
+### WithBuildingPlacedAnimation
+Changes the animation when the actor constructed a building.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>build</td><td>String</td><td>Sequence name to use </td></tr>
 </table>
 
 ### RenderUnitReload
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Armament</td><td>primary</td><td>String</td><td>Armament name</td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size.</td></tr>
+<tr><td>Armament</td><td>primary</td><td>String</td><td>Armament name </td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### RenderBuildingCharge
+Used for tesla coil and obelisk.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>ChargeAudio</td><td></td><td>String</td><td>Sound to play when building charges.</td></tr>
-<tr><td>ChargeSequence</td><td>active</td><td>String</td><td>Sequence to use for building charge animation.</td></tr>
-<tr><td>HasMakeAnimation</td><td>True</td><td>Boolean</td><td></td></tr>
+<tr><td>ChargeAudio</td><td></td><td>String</td><td>Sound to play when building charges. </td></tr>
+<tr><td>ChargeSequence</td><td>active</td><td>String</td><td>Sequence to use for building charge animation. </td></tr>
 <tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size.</td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### RenderBuildingWarFactory
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>HasMakeAnimation</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size.</td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### WithIdleOverlay
+Renders a decorative animation on units and buildings.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>idle-overlay</td><td>String</td><td>Sequence name to use</td></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName</td></tr>
+<tr><td>Sequence</td><td>idle-overlay</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 <tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
 </table>
 
 ### RenderUnit
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size.</td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### RenderBuildingSilo
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>HasMakeAnimation</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size.</td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### RenderBuildingWall
@@ -2426,21 +2490,27 @@ Unit is able to move.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Type</td><td>wall</td><td>String</td><td></td></tr>
 <tr><td>Sequence</td><td>idle</td><td>String</td><td></td></tr>
-<tr><td>HasMakeAnimation</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size.</td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
+</table>
+
+### WithMakeAnimation
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>make</td><td>String</td><td>Sequence name to use </td></tr>
 </table>
 
 ### WithRepairOverlay
+Displays an overlay when the building is being repaired by the player.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use</td></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName</td></tr>
+<tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 <tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
 </table>
 
@@ -2452,26 +2522,27 @@ Unit is able to move.
 <tr><td>SpawnsCorpse</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>IdleAnimations</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>StandAnimations</td><td>stand</td><td>Multiple String</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size.</td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### RenderHarvester
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ImagesByFullness</td><td>harv</td><td>Multiple String</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size.</td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### WithMuzzleFlash
+Renders the MuzzleSequence from the Armament trait.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>IgnoreOffset</td><td>False</td><td>Boolean</td><td>Ignore the weapon position, and always draw relative to the center of the actor</td></tr>
+<tr><td>IgnoreOffset</td><td>False</td><td>Boolean</td><td>Ignore the weapon position, and always draw relative to the center of the actor </td></tr>
 </table>
 
 ### RenderNameTag
@@ -2481,17 +2552,19 @@ Unit is able to move.
 </table>
 
 ### WithCrateBody
+Renders crates with both water and land variants.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Images</td><td>crate</td><td>Multiple String</td><td></td></tr>
-<tr><td>XmasImages</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>XmasImages</td><td></td><td>Multiple String</td><td>Easteregg sequences to use in december. </td></tr>
 </table>
 
 ### WithHarvestAnimation
+Displays an overlay whenever resources are harvested by the actor.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>harvest</td><td>String</td><td>Sequence name to use</td></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body</td></tr>
+<tr><td>Sequence</td><td>harvest</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
 </table>
 
 ### RenderLandingCraft
@@ -2500,10 +2573,10 @@ Unit is able to move.
 <tr><td>OpenTerrainTypes</td><td>Clear</td><td>Multiple String</td><td></td></tr>
 <tr><td>OpenAnim</td><td>open</td><td>String</td><td></td></tr>
 <tr><td>UnloadAnim</td><td>unload</td><td>String</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size.</td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### RenderDisguise
@@ -2514,54 +2587,62 @@ Unit is able to move.
 <tr><td>SpawnsCorpse</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>IdleAnimations</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>StandAnimations</td><td>stand</td><td>Multiple String</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size.</td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### WithVoxelTurret
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>turret</td><td>String</td><td>Voxel sequence name to use</td></tr>
-<tr><td>Turret</td><td>primary</td><td>String</td><td>Turreted 'Turret' key to display</td></tr>
+<tr><td>Sequence</td><td>turret</td><td>String</td><td>Voxel sequence name to use </td></tr>
+<tr><td>Turret</td><td>primary</td><td>String</td><td>Turreted 'Turret' key to display </td></tr>
+</table>
+
+### WithActiveAnimation
+Replaces the idle animation of a building.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Interval</td><td>750</td><td>Integer</td><td></td></tr>
+<tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
 </table>
 
 ### WithBuildingExplosion
+Display explosions over the building footprint when it is destroyed.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>building</td><td>String</td><td>Explosion sequence name to use </td></tr>
+<tr><td>Palette</td><td>effect</td><td>String</td><td>Custom palette name </td></tr>
+</table>
 
 ### RenderFlare
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size.</td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### RenderEditorOnly
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size.</td></tr>
-</table>
-
-### WithVoxelWalkerBody
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>TickRate</td><td>5</td><td>Integer</td><td></td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### RenderBuilding
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>HasMakeAnimation</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size.</td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### WithVoxelBody
@@ -2569,18 +2650,19 @@ Unit is able to move.
 ### WithVoxelBarrel
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>barrel</td><td>String</td><td>Voxel sequence name to use</td></tr>
-<tr><td>Armament</td><td>primary</td><td>String</td><td>Armament to use for recoil</td></tr>
-<tr><td>LocalOffset</td><td>0,0,0</td><td>3D World Vector</td><td>Visual offset</td></tr>
+<tr><td>Sequence</td><td>barrel</td><td>String</td><td>Voxel sequence name to use </td></tr>
+<tr><td>Armament</td><td>primary</td><td>String</td><td>Armament to use for recoil </td></tr>
+<tr><td>LocalOffset</td><td>0,0,0</td><td>3D World Vector</td><td>Visual offset </td></tr>
 </table>
 
 ### WithRotor
+Displays a helicopter rotor overlay.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>rotor</td><td>String</td><td>Sequence name to use when flying</td></tr>
-<tr><td>GroundSequence</td><td>slow-rotor</td><td>String</td><td>Sequence name to use when landed</td></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body</td></tr>
-<tr><td>Id</td><td>rotor</td><td>String</td><td></td></tr>
+<tr><td>Sequence</td><td>rotor</td><td>String</td><td>Sequence name to use when flying </td></tr>
+<tr><td>GroundSequence</td><td>slow-rotor</td><td>String</td><td>Sequence name to use when landed </td></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
+<tr><td>Id</td><td>rotor</td><td>String</td><td>Change this when using this trait multiple times on the same actor. </td></tr>
 </table>
 
 ### RenderInfantry
@@ -2591,33 +2673,37 @@ Unit is able to move.
 <tr><td>SpawnsCorpse</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>IdleAnimations</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>StandAnimations</td><td>stand</td><td>Multiple String</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size.</td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### RenderBuildingTurreted
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>HasMakeAnimation</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size.</td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### WithSmoke
+Renders an overlay when the actor is taking heavy damage.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>smoke_m</td><td>String</td><td>Needs to define "idle", "loop" and "end" sub-sequences. </td></tr>
+</table>
 
 ### RenderVoxels
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
 <tr><td>NormalsPalette</td><td>normals</td><td>String</td><td></td></tr>
-<tr><td>Scale</td><td>10</td><td>Real Number</td><td>Change the image size.</td></tr>
+<tr><td>Scale</td><td>10</td><td>Real Number</td><td>Change the image size. </td></tr>
 <tr><td>LightPitch</td><td>142</td><td>1D World Angle</td><td></td></tr>
 <tr><td>LightYaw</td><td>682</td><td>1D World Angle</td><td></td></tr>
 <tr><td>LightAmbientColor</td><td>0,6,0,6,0,6</td><td>Multiple Real Number</td><td></td></tr>
@@ -2625,6 +2711,7 @@ Unit is able to move.
 </table>
 
 ### WithDeliveryAnimation
+Building animation to play when ProductionAirdrop is used to deliver units.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ActiveSequence</td><td>active</td><td>String</td><td></td></tr>
@@ -2634,55 +2721,65 @@ Unit is able to move.
 ### RenderGunboat
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Turret</td><td>primary</td><td>String</td><td>Turreted 'Turret' key to display</td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size.</td></tr>
+<tr><td>Turret</td><td>primary</td><td>String</td><td>Turreted 'Turret' key to display </td></tr>
+<tr><td>LeftSequence</td><td>left</td><td>String</td><td></td></tr>
+<tr><td>RightSequence</td><td>right</td><td>String</td><td></td></tr>
+<tr><td>WakeLeftSequence</td><td>wake-left</td><td>String</td><td></td></tr>
+<tr><td>WakeRightSequence</td><td>wake-right</td><td>String</td><td></td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### WithDeliveryOverlay
+Rendered when ProductionAirdrop is in progress.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use</td></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName</td></tr>
+<tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 </table>
 
 ### WithProductionOverlay
+Renders an animation when the Production trait of the actor is activated.
+Works both with per player ClassicProductionQueue and per building ProductionQueue, but needs any of these.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>production-overlay</td><td>String</td><td>Sequence name to use</td></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName</td></tr>
+<tr><td>Sequence</td><td>production-overlay</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 </table>
 
 ### WithCrumbleOverlay
+Rendered together with the "make" animation.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>crumble-overlay</td><td>String</td><td>Sequence name to use</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName</td></tr>
+<tr><td>Sequence</td><td>crumble-overlay</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 </table>
 
 ### WithDockingOverlay
+Rendered when a harvester is docked.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>docking-overlay</td><td>String</td><td>Sequence name to use</td></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName</td></tr>
+<tr><td>Sequence</td><td>docking-overlay</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 </table>
 
 ### WithBuildingPlacedOverlay
+Rendered when the actor constructed a building.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>crane-overlay</td><td>String</td><td>Sequence name to use</td></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName</td></tr>
+<tr><td>Sequence</td><td>crane-overlay</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 </table>
 
 ### LuaScriptInterface
@@ -2718,8 +2815,6 @@ Allows map scripts to attach triggers to this actor via the Triggers global.
 <tr><td>Voice</td><td></td><td>String</td><td></td></tr>
 </table>
 
-### ResourceLayer
-
 ### ResourceType
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
@@ -2733,6 +2828,7 @@ Allows map scripts to attach triggers to this actor via the Triggers global.
 <tr><td>TerrainType</td><td>Ore</td><td>String</td><td></td></tr>
 <tr><td>AllowedTerrainTypes</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>AllowUnderActors</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>AllowUnderBuildings</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>PipColor</td><td>Yellow</td><td>PipType</td><td></td></tr>
 </table>
 
@@ -2746,21 +2842,21 @@ Allows map scripts to attach triggers to this actor via the Triggers global.
 ### ActorMap
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>BinSize</td><td>10</td><td>Integer</td><td>Size of partition bins (cells)</td></tr>
+<tr><td>BinSize</td><td>10</td><td>Integer</td><td>Size of partition bins (cells) </td></tr>
 </table>
 
 ### Country
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Name</td><td></td><td>String</td><td></td></tr>
-<tr><td>Race</td><td></td><td>String</td><td></td></tr>
+<tr><td>Name</td><td></td><td>String</td><td>This is the name exposed to the players. </td></tr>
+<tr><td>Race</td><td></td><td>String</td><td>This is the internal name for owner checks. </td></tr>
 <tr><td>Selectable</td><td>True</td><td>Boolean</td><td></td></tr>
 </table>
 
 ### ScreenMap
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>BinSize</td><td>250</td><td>Integer</td><td>Size of partition bins (world pixels)</td></tr>
+<tr><td>BinSize</td><td>250</td><td>Integer</td><td>Size of partition bins (world pixels) </td></tr>
 </table>
 
 ### Shroud
@@ -2780,27 +2876,28 @@ Allows map scripts to attach triggers to this actor via the Triggers global.
 </table>
 
 ### RejectsOrders
+Can be used to make a unit partly uncontrollable by the player.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Except</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>Except</td><td></td><td>Multiple String</td><td>Possible values include Attack, AttackMove, Guard, Move. </td></tr>
 </table>
 
 ### RenderSprites
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size.</td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### RenderSimple
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name.</td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name</td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName</td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size.</td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### EditorTilesetFilter
@@ -2820,7 +2917,7 @@ Allows map scripts to attach triggers to this actor via the Triggers global.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>HP</td><td>0</td><td>Integer</td><td></td></tr>
-<tr><td>Radius</td><td>426</td><td>1D World Range</td><td>Physical size of the unit used for damage calculations.  Impacts within this radius apply full damage</td></tr>
+<tr><td>Radius</td><td>426</td><td>1D World Range</td><td>Physical size of the unit used for damage calculations.  Impacts within this radius apply full damage </td></tr>
 </table>
 
 ### Armor
@@ -2838,8 +2935,8 @@ Allows map scripts to attach triggers to this actor via the Triggers global.
 ### BodyOrientation
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>QuantizedFacings</td><td>-1</td><td>Integer</td><td>Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence</td></tr>
-<tr><td>CameraPitch</td><td>113</td><td>1D World Angle</td><td>Camera pitch for rotation calculations</td></tr>
+<tr><td>QuantizedFacings</td><td>-1</td><td>Integer</td><td>Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence </td></tr>
+<tr><td>CameraPitch</td><td>113</td><td>1D World Angle</td><td>Camera pitch for rotation calculations </td></tr>
 </table>
 
 ### PlayerResources
@@ -2854,18 +2951,18 @@ Allows map scripts to attach triggers to this actor via the Triggers global.
 Add this to the Player actor definition.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>BasePalette</td><td></td><td>String</td><td>The name of the palette to base off.</td></tr>
-<tr><td>BaseName</td><td>player</td><td>String</td><td>The prefix for the resulting player palettes</td></tr>
-<tr><td>RemapIndex</td><td></td><td>Multiple Integer</td><td>Remap these indices to player colors.</td></tr>
-<tr><td>Ramp</td><td>0.05</td><td>Real Number</td><td>Luminosity range to span.</td></tr>
-<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td>Allow palette modifiers to change the palette.</td></tr>
+<tr><td>BasePalette</td><td></td><td>String</td><td>The name of the palette to base off. </td></tr>
+<tr><td>BaseName</td><td>player</td><td>String</td><td>The prefix for the resulting player palettes </td></tr>
+<tr><td>RemapIndex</td><td></td><td>Multiple Integer</td><td>Remap these indices to player colors. </td></tr>
+<tr><td>Ramp</td><td>0.05</td><td>Real Number</td><td>Luminosity range to span. </td></tr>
+<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td>Allow palette modifiers to change the palette. </td></tr>
 </table>
 
 ### PlayerHighlightPalette
 Add this to the Player actor definition.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>BaseName</td><td>highlight</td><td>String</td><td>The prefix for the resulting player palettes</td></tr>
+<tr><td>BaseName</td><td>highlight</td><td>String</td><td>The prefix for the resulting player palettes </td></tr>
 </table>
 
 ### FrozenActorLayer
@@ -2874,12 +2971,12 @@ Add this to the Player actor definition.
 Add this to the World actor definition.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Base</td><td>terrain</td><td>String</td><td>The name of the palette to base off.</td></tr>
-<tr><td>Name</td><td>resources</td><td>String</td><td>The name of the resulting palette</td></tr>
-<tr><td>RemapIndex</td><td></td><td>Multiple Integer</td><td>Remap these indices to pre-defined colors.</td></tr>
-<tr><td>Color</td><td>0,0,0</td><td>HSLColor</td><td>The fixed color to remap.</td></tr>
-<tr><td>Ramp</td><td>0.05</td><td>Real Number</td><td>Luminosity range to span.</td></tr>
-<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td>Allow palette modifiers to change the palette.</td></tr>
+<tr><td>Base</td><td>terrain</td><td>String</td><td>The name of the palette to base off. </td></tr>
+<tr><td>Name</td><td>resources</td><td>String</td><td>The name of the resulting palette </td></tr>
+<tr><td>RemapIndex</td><td></td><td>Multiple Integer</td><td>Remap these indices to pre-defined colors. </td></tr>
+<tr><td>Color</td><td>0,0,0</td><td>HSLColor</td><td>The fixed color to remap. </td></tr>
+<tr><td>Ramp</td><td>0.05</td><td>Real Number</td><td>Luminosity range to span. </td></tr>
+<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td>Allow palette modifiers to change the palette. </td></tr>
 </table>
 
 ### DeveloperMode
@@ -2898,5 +2995,3 @@ Add this to the World actor definition.
 </table>
 
 ### ValidateOrder
-
-### D2kResourceLayer

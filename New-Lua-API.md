@@ -1,4 +1,4 @@
-This is an automatically generated lising of the new Lua map scripting API, generated for {DEV_VERSION} of OpenRA.
+This is an automatically generated lising of the new Lua map scripting API, generated for playtest-20140709 of OpenRA.
 
 OpenRA allows custom maps and missions to be scripted using Lua 5.1.
 These scripts run in a sandbox that prevents access to unsafe functions (e.g. OS or file access), and limits the memory and CPU usage of the scripts.
@@ -83,14 +83,14 @@ The properties and commands available on each actor depends on the traits that t
 </td><td>
 Move to a cell, but stop and attack anything within range on the way. closeEnough defines an optional range (in cells) that will be considered close enough to complete the activity.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Hunt()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Seek out and attack nearby targets.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">General</th></tr>
@@ -192,7 +192,7 @@ Moves within the cell grid, ignoring lane biases.
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Production</th></tr>
-<tr><td width="50%" align="right"><strong>void Produce(string actorType)</strong>
+<tr><td width="50%" align="right"><strong>void Produce(string actorType, string raceVariant = )</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Build a unit, ignoring the production queue. The activity will wait if the exit is blocked
