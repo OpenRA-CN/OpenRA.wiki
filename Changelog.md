@@ -6,6 +6,7 @@ Next release
 
 **Dune 2000**
 * Fixed invalid concrete placement overlay together with units. [#5911]
+* Added tech level selectors to the lobby. [#5898]
 
 
 playtest-20140709
