@@ -2,7 +2,7 @@ Next release
 -----------------
 
 **Red Alert:**
-* Added tech level selectors to the lobby.
+* Added tech level selectors to the lobby. [#5901]
 
 
 playtest-20140709
