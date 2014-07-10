@@ -4,6 +4,9 @@ Next release
 **Red Alert:**
 * Added tech level selectors to the lobby. [#5901]
 
+**Dune 2000**
+* Fixed invalid concrete placement overlay together with units. [#5911]
+
 
 playtest-20140709
 -----------------
