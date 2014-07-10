@@ -60,6 +60,7 @@ playtest-20140709
 * Added a community-contributed jungle tileset. [#5330]
 * Improved the blue tiberium artwork. [#5808]
 * Improved the chinook landing behaviour. [#5834]
+* Added tech level selectors to the lobby. [#5833]
 
 **Dune 2000:**
 
