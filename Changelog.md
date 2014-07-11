@@ -3,6 +3,7 @@ Next release
 
 **Red Alert:**
 * Added tech level selectors to the lobby. [#5901]
+* Reordered building palette by prerequisites [#5927]
 
 **Dune 2000**
 * Fixed invalid concrete placement overlay together with units. [#5911]
