@@ -4,6 +4,7 @@ Next release
 **Red Alert:**
 * Added tech level selectors to the lobby. [#5901]
 * Reordered building palette by prerequisites [#5927]
+* Fixed inconsistently colored aircraft production tabs. [#5926]
 
 **Dune 2000**
 * Fixed invalid concrete placement overlay together with units. [#5911]
