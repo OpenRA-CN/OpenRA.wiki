@@ -1,4 +1,4 @@
-Next release
+playtest-20140711
 -----------------
 
 **Red Alert:**
