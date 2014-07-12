@@ -4,6 +4,7 @@ next release
 **Red Alert:**
 * Fixed patrols spawning in the middle of the Fort Lonestar map. [#5938]
 * Fixed attackers ignoring the top left barracks in Fort Lonestar. [#5938]
+* Added explosion radius to large oil derricks. [#5930]
 
 
 playtest-20140711
