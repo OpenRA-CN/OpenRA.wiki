@@ -6,6 +6,9 @@ next release
 * Fixed attackers ignoring the top left barracks in Fort Lonestar. [#5938]
 * Added explosion radius to large oil derricks. [#5930]
 
+**Dune 2000:**
+* Changed ramps to be infantry only like in the original. [#5932]
+
 
 playtest-20140711
 -----------------
