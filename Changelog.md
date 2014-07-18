@@ -1,10 +1,16 @@
 next release
 -----------------
 
+**General Improvements (all mods):**
+* Fixed a playtest regression that prevented crates from spawning units. [#5974]
+* Fixed a playtest regression that allowed buildings to be built for free. [#5955]
+
 **Red Alert:**
 * Fixed patrols spawning in the middle of the Fort Lonestar map. [#5938]
 * Fixed attackers ignoring the top left barracks in Fort Lonestar. [#5938]
 * Added explosion radius to large oil derricks. [#5930]
+* Fixed a playtest regression that gave the Hijacker to the wrong faction. [#5954]
+* Fixed a playtest regression that prevented a war factory built using a captured MCV from granting enemy units. [#5965]
 
 **Dune 2000:**
 * Changed ramps to be infantry only like in the original. [#5932]
