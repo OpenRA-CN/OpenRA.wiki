@@ -1,4 +1,4 @@
-next release
+playtest-20140718
 -----------------
 
 **General Improvements (all mods):**
