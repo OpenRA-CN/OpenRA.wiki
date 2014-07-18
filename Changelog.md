@@ -4,6 +4,7 @@ next release
 **General Improvements (all mods):**
 * Fixed a playtest regression that prevented crates from spawning units. [#5974]
 * Fixed a playtest regression that allowed buildings to be built for free. [#5955]
+* Fixed aircraft flying outside the map becoming unselectable. [#5967]
 
 **Red Alert:**
 * Fixed patrols spawning in the middle of the Fort Lonestar map. [#5938]
