@@ -3,6 +3,7 @@ Next Release
 
 **General Improvements (all mods):**
 * Fixed actors hidden under shroud being revealed by attack cursor. [#5989]
+* Fixed a playtest regression that caused paradrop planes to misbehave. [#5988]
 
 **Red Alert:**
 * Fixed gem mine palette on desert maps. [#5987]
