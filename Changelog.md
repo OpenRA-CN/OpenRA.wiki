@@ -1,6 +1,9 @@
 Next Release
 -----------------
 
+**General Improvements (all mods):**
+* Fixed actors hidden under shroud being revealed by attack cursor. [#5989]
+
 **Red Alert:**
 * Fixed gem mine palette on desert maps. [#5987]
 
