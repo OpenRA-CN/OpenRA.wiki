@@ -1,3 +1,9 @@
+Next Release
+-----------------
+
+**Red Alert:**
+* Fixed gem mine palette on desert maps. [#5987]
+
 playtest-20140718
 -----------------
 
