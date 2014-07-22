@@ -9,7 +9,7 @@ Next Release
 **Engine:**
 
 * Made infantry sequence names configurable [#5973]
-* Performance improvements [#5985]
+* Performance improvements [#5851, #5985]
 * Added much more flexibility to crate rewards [#5921]
 * Recompressed all loose SHPs [#5997]
 
