@@ -1,46 +1,4 @@
-playtest-20140719
------------------
-
-**General Improvements (all mods):**
-* Fixed actors hidden under shroud being revealed by attack cursor. [#5989]
-* Fixed a playtest regression that caused paradrop planes to misbehave. [#5988]
-
-**Red Alert:**
-* Fixed gem mine palette on desert maps. [#5987]
-
-playtest-20140718
------------------
-
-**General Improvements (all mods):**
-* Fixed a playtest regression that prevented crates from spawning units. [#5974]
-* Fixed a playtest regression that allowed buildings to be built for free. [#5955]
-* Fixed aircraft flying outside the map becoming unselectable. [#5967]
-
-**Red Alert:**
-* Fixed patrols spawning in the middle of the Fort Lonestar map. [#5938]
-* Fixed attackers ignoring the top left barracks in Fort Lonestar. [#5938]
-* Added explosion radius to large oil derricks. [#5930]
-* Fixed a playtest regression that gave the Hijacker to the wrong faction. [#5954]
-* Fixed a playtest regression that prevented a war factory built using a captured MCV from granting enemy units. [#5965]
-
-**Dune 2000:**
-* Changed ramps to be infantry only like in the original. [#5932]
-
-
-playtest-20140711
------------------
-
-**Red Alert:**
-* Added tech level selectors to the lobby. [#5901]
-* Reordered building palette by prerequisites [#5927]
-* Fixed inconsistently colored aircraft production tabs. [#5926]
-
-**Dune 2000**
-* Fixed invalid concrete placement overlay together with units. [#5911]
-* Added tech level selectors to the lobby. [#5898]
-
-
-playtest-20140709
+release-20140722
 -----------------
 
 **General Improvements (all mods):**
@@ -50,6 +8,7 @@ playtest-20140709
 * Fixed a rare crash when connecting to a server with a custom map. [#5890]
 * Fixed a regression where lobby tooltips were not shown. [#5680]
 * Fixed C4 cursor showing for walls under fog. [#5579]
+* Fixed attack cursors showing for buildings hidden under shroud. [#5989]
 * Fixed resources (tiberium, ore) growing beneath building bibs. [#5807]
 * Fixed mission description scroll bar being out-of-bounds. [#5667]
 * Fixed the replay filter dropdown height. [#5646]
@@ -58,11 +17,13 @@ playtest-20140709
 * Fixed cloaked actors under fog showing a tooltip to the enemy. [#5627]
 * Fixed in-game news not updating in all mods. [#5860]
 * Fixed news parsing crashing the game. [#5860]
+* Added tech levels (configurable in the lobby options). [#5833, #5898, #5901]
 * Added a setting to lock the mouse cursor inside the game window. [#5590, #5597]
 * Added filter as you type for file names in the asset browser. [#5813]
 * Added repair bonus for multiple players. [#5768]
 * Added a developer hotkey for reloading the UI artwork. [#5550]
-* Added `/all` commandline cheat to enable every single developer cheat at once. [#5631]
+* Added an `/all` commandline cheat to enable every single developer cheat at once. [#5631]
+* Added a dialog asking for a restart when setting changes require it. [#5600]
 * Improved harvesters to leak resources onto the ground when they are destroyed. [#5305]
 * Improved scroll-panel scrolling. [#5628]
 * Improved commandline cheats to be always available in skirmishes and missions. [#5631]
@@ -74,16 +35,20 @@ playtest-20140709
 * Fixed paratroopers that land on water or cliffs not dying. [#5695]
 * Fixed a glitch where damaged walls could become invisible. [#5835]
 * Fixed the sonar pulse ability (unlocked by infiltrating a submarine pen with a spy). [#5698]
+* Fixed inconsistently colored aircraft production tabs. [#5926]
+* Fixed gem mine palette on desert maps. [#5987]
+* Fixed aircraft flying outside the map becoming unselectable. [#5967]
 * Added back the Fort Lonestar minigame that was removed in the last release. [#5469]
 * Added rally points to airfields to take off and unblock after plane construction. [#5470]
 * Added `SHIFT` + unit hotkey to queue 5 units. [#5763]
 * Added a faster chinook helicopter landing speed and removed the forced turn. [#5834]
 * Added support for downloading the game music files. [#5304]
-* Added a dialog asking for a restart when setting changes require it. [#5600]
 * Added beacon posters for the spy plane, paratroopers, and parabombs. [#5854]
+* Added explosion radius to large oil derricks. [#5930]
 * Removed the flare from paratroopers and parabombs. [#5854]
 * Removed the ability for Snipers to garrison churches. [#5742]
 * Improved minelayers now also support the original right-click order to lay a single mine. [#5697]
+* Improved the build palette icon ordering [#5944]
 
 **Tiberian Dawn:**
 
@@ -95,15 +60,17 @@ playtest-20140709
 * Added a community-contributed jungle tileset. [#5330]
 * Improved the blue tiberium artwork. [#5808]
 * Improved the chinook landing behaviour. [#5834]
-* Added tech level selectors to the lobby. [#5833]
+
 
 **Dune 2000:**
 
 * Fixed the incorrect prone-firing animation for the Sardaukar unit. [#5818]
+* Fixed the concrete placement indicator for cells containing units. [#5911]
 * Added starting unit options. [#5732, #5733]
 * Added `SHIFT` + unit hotkey to queue 5 units. [#5763]
 * Added a veterancy levelup rank crate. [#5779]
 * Added a new map Mount Idaho [#5805]
+* Changed ramps to be infantry only like in the original. [#5932]
 * Improved the shellmap. [#5804]
 
 **Engine:**
