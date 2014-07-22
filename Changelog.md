@@ -1,3 +1,10 @@
+Next Release
+-----------------
+
+**General Improvements (all mods):**
+
+* Added a flashing effect to actors before they are demolished by C4. [#5904]
+
 release-20140722
 -----------------
 
