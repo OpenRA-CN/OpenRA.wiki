@@ -4,6 +4,25 @@ Next Release
 **General Improvements (all mods):**
 
 * Added a flashing effect to actors before they are demolished by C4. [#5904]
+* Added more trait documentation [#5999]
+
+**Engine:**
+
+* Made infantry sequence names configurable [#5973]
+* Performance improvements [#5985]
+* Added much more flexibility to crate rewards [#5921]
+* Recompressed all loose SHPs [#5997]
+
+**Tiberian Dawn:**
+
+* Adjusted Flame Tank balance [#6009]
+* Adjusted Stealth Tank balance [#6010]
+
+**Dune 2000:**
+
+* Fixed some broken tiles, added another original map [#6026]
+* Improved AI unit composition [#6007]
+
 
 release-20140722
 -----------------
