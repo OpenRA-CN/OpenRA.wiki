@@ -1,4 +1,4 @@
-This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20140709 of OpenRA.
+This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version {DEV_VERSION} of OpenRA.
 
 * [DeadBuildingState](#deadbuildingstate)
 * [TiberiumRefinery](#tiberiumrefinery)
@@ -248,6 +248,7 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [SupportPowerCrateAction](#supportpowercrateaction)
 * [GiveUnitCrateAction](#giveunitcrateaction)
 * [UnitUpgradeCrateAction](#unitupgradecrateaction)
+* [DuplicateUnitCrateAction](#duplicateunitcrateaction)
 * [GiveMcvCrateAction](#givemcvcrateaction)
 * [HealUnitsCrateAction](#healunitscrateaction)
 * [CloakCrateAction](#cloakcrateaction)
@@ -357,7 +358,7 @@ Renders a flame sprite on top of the actor.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Weapon</td><td>Tiberium</td><td>String</td><td></td></tr>
-<tr><td>Resources</td><td>Tiberium,BlueTiberium</td><td>Multiple String</td><td></td></tr>
+<tr><td>Resources</td><td>Tiberium, BlueTiberium</td><td>Multiple String</td><td></td></tr>
 </table>
 
 ### IonCannonPower
@@ -442,14 +443,15 @@ Create a palette by applying a scale and offset to the colors in another palette
 </table>
 
 ### D2kResourceLayer
+Used to render spice with round borders.
 
 ### ThrowsShrapnel
 Throws particles when the actor is destroyed that do damage on impact.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Weapons</td><td></td><td>Multiple String</td><td></td></tr>
-<tr><td>Pieces</td><td>3,10</td><td>Multiple Integer</td><td></td></tr>
-<tr><td>Range</td><td>2048,5120</td><td>Multiple 1D World Range</td><td></td></tr>
+<tr><td>Pieces</td><td>3, 10</td><td>Multiple Integer</td><td></td></tr>
+<tr><td>Range</td><td>2048, 5120</td><td>Multiple 1D World Range</td><td></td></tr>
 </table>
 
 ### DamagedWithoutFoundation
@@ -462,6 +464,7 @@ Reduces health points over time when the actor is placed on unsafe terrain.
 </table>
 
 ### DeathSounds
+Sounds to play when killed.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>DeathSound</td><td>Die</td><td>String</td><td>Death notification voice. </td></tr>
@@ -515,31 +518,35 @@ Donate money to building if it has the AcceptSupplies: trait.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>CloakedTargetTypes</td><td></td><td>Multiple String</td><td></td></tr>
-<tr><td>TargetTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>TargetTypes</td><td></td><td>Multiple String</td><td>Target type. Used for filtering (in)valid targets. </td></tr>
 <tr><td>RequiresForceFire</td><td>False</td><td>Boolean</td><td></td></tr>
 </table>
 
 ### Contrail
+Draw a colored contrail behind this actor when they move.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
-<tr><td>TrailLength</td><td>25</td><td>Integer</td><td></td></tr>
-<tr><td>Color</td><td>255,255,255,255</td><td>Color</td><td></td></tr>
-<tr><td>UsePlayerColor</td><td>True</td><td>Boolean</td><td></td></tr>
+<tr><td>TrailLength</td><td>25</td><td>Integer</td><td>Measured in pixels. </td></tr>
+<tr><td>Color</td><td>255,255,255,255</td><td>Color</td><td>RGB color of the contrail. </td></tr>
+<tr><td>UsePlayerColor</td><td>True</td><td>Boolean</td><td>Use player remap color instead of a custom color? </td></tr>
 </table>
 
 ### DisabledOverlay
 Use together with CanPowerDown/RequiresPower on buildings or Husk for vehicles.
 
 ### FrozenUnderFog
+This actor will remain visible (but not updated visually) under fog, once discovered.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>StartsRevealed</td><td>False</td><td>Boolean</td><td></td></tr>
 </table>
 
 ### HiddenUnderFog
+The actor stays invisible under fog of war.
 
 ### Passenger
+This actor can enter Cargo actors.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>CargoType</td><td></td><td>String</td><td></td></tr>
@@ -559,6 +566,7 @@ This actor can be captured by a unit with ExternalCaptures: trait.
 </table>
 
 ### Burns
+This actor will play a fire animation over its body and take damage over time.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Anim</td><td>1</td><td>String</td><td></td></tr>
@@ -603,12 +611,13 @@ Lets the actor generate cash in a set periodic time.
 </table>
 
 ### GainsExperience
+This actor's experience increases when it has killed a GivesExperience actor.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>CostThreshold</td><td>2,4,8,16</td><td>Multiple Real Number</td><td>XP requirements for each level, as multiples of our own cost. </td></tr>
-<tr><td>FirepowerModifier</td><td>1,1,1,15,1,2,1,5</td><td>Multiple Real Number</td><td></td></tr>
-<tr><td>ArmorModifier</td><td>1,1,1,2,1,3,1,5</td><td>Multiple Real Number</td><td></td></tr>
-<tr><td>SpeedModifier</td><td>1,1,1,15,1,2,1,5</td><td>Multiple Real Number</td><td></td></tr>
+<tr><td>CostThreshold</td><td>2, 4, 8, 16</td><td>Multiple Real Number</td><td>XP requirements for each level, as multiples of our own cost. </td></tr>
+<tr><td>FirepowerModifier</td><td>1,1, 1,15, 1,2, 1,5</td><td>Multiple Real Number</td><td></td></tr>
+<tr><td>ArmorModifier</td><td>1,1, 1,2, 1,3, 1,5</td><td>Multiple Real Number</td><td></td></tr>
+<tr><td>SpeedModifier</td><td>1,1, 1,15, 1,2, 1,5</td><td>Multiple Real Number</td><td></td></tr>
 <tr><td>ChevronPalette</td><td>effect</td><td>String</td><td></td></tr>
 <tr><td>LevelUpPalette</td><td>effect</td><td>String</td><td></td></tr>
 </table>
@@ -625,6 +634,7 @@ Lets the actor generate cash in a set periodic time.
 </table>
 
 ### GainsUnitUpgrades
+This actor has properties that upgrade when a specific criteria is met.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>FirepowerMaxLevel</td><td>15</td><td>Integer</td><td></td></tr>
@@ -638,7 +648,11 @@ Lets the actor generate cash in a set periodic time.
 ### C4Demolition
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>C4Delay</td><td>45</td><td>Integer</td><td></td></tr>
+<tr><td>C4Delay</td><td>45</td><td>Integer</td><td>Delay to demolish the target once the C4 is planted.Measured in game ticks. Default is 1.8 seconds. </td></tr>
+<tr><td>Flashes</td><td>3</td><td>Integer</td><td>Number of times to flash the target </td></tr>
+<tr><td>FlashesDelay</td><td>4</td><td>Integer</td><td>Delay before the flashing starts </td></tr>
+<tr><td>FlashInterval</td><td>4</td><td>Integer</td><td>Interval between each flash </td></tr>
+<tr><td>FlashDuration</td><td>3</td><td>Integer</td><td>Duration of each flash </td></tr>
 </table>
 
 ### Sellable
@@ -649,10 +663,11 @@ Building can be sold
 </table>
 
 ### TakeCover
+This actor goes prone in an attempt to reduce damage.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>ProneTime</td><td>100</td><td>Integer</td><td></td></tr>
-<tr><td>ProneSpeed</td><td>0,5</td><td>Real Number</td><td></td></tr>
+<tr><td>ProneTime</td><td>100</td><td>Integer</td><td>How long should we remain in the prone position?Measured in game ticks. Default is 4 seconds. </td></tr>
+<tr><td>ProneSpeed</td><td>0,5</td><td>Real Number</td><td>How quickly we should go from standing to prone. </td></tr>
 <tr><td>ProneOffset</td><td>85,0,-171</td><td>3D World Vector</td><td></td></tr>
 <tr><td>Turret</td><td>primary</td><td>String</td><td></td></tr>
 <tr><td>ROT</td><td>255</td><td>Integer</td><td>Rate of Turning </td></tr>
@@ -667,6 +682,9 @@ Building can be sold
 <tr><td>MinIdleWaitTicks</td><td>30</td><td>Integer</td><td></td></tr>
 <tr><td>MaxIdleWaitTicks</td><td>110</td><td>Integer</td><td></td></tr>
 <tr><td>SpawnsCorpse</td><td>True</td><td>Boolean</td><td></td></tr>
+<tr><td>MoveAnimation</td><td>run</td><td>String</td><td></td></tr>
+<tr><td>AttackAnimation</td><td>shoot</td><td>String</td><td></td></tr>
+<tr><td>DeathAnimationPrefix</td><td>die</td><td>String</td><td></td></tr>
 <tr><td>IdleAnimations</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>StandAnimations</td><td>stand</td><td>Multiple String</td><td></td></tr>
 <tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
@@ -676,18 +694,21 @@ Building can be sold
 </table>
 
 ### ProvidesRadar
+This actor enables the radar minimap.
 
 ### JamsRadar
+When an actor with this trait is in range of an actor with ProvidesRadar, it will temporarily disable the radar minimap for the enemy player.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Range</td><td>0</td><td>Integer</td><td></td></tr>
+<tr><td>Range</td><td>0</td><td>Integer</td><td>Range for jamming. </td></tr>
 </table>
 
 ### Cloak
+This unit can cloak and uncloak in specific situations.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>InitialDelay</td><td>10</td><td>Integer</td><td></td></tr>
-<tr><td>CloakDelay</td><td>30</td><td>Integer</td><td></td></tr>
+<tr><td>InitialDelay</td><td>10</td><td>Integer</td><td>Measured in game ticks. </td></tr>
+<tr><td>CloakDelay</td><td>30</td><td>Integer</td><td>Measured in game ticks. </td></tr>
 <tr><td>UncloakOnAttack</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>UncloakOnMove</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>UncloakOnUnload</td><td>False</td><td>Boolean</td><td></td></tr>
@@ -709,7 +730,7 @@ Building can be sold
 <tr><td>DestroyedPlusNorthTemplate</td><td>0</td><td>UInt16</td><td></td></tr>
 <tr><td>DestroyedPlusSouthTemplate</td><td>0</td><td>UInt16</td><td></td></tr>
 <tr><td>DestroyedPlusBothTemplate</td><td>0</td><td>UInt16</td><td></td></tr>
-<tr><td>ShorePieces</td><td>br1,br2</td><td>Multiple String</td><td></td></tr>
+<tr><td>ShorePieces</td><td>br1, br2</td><td>Multiple String</td><td></td></tr>
 <tr><td>NorthOffset</td><td></td><td>Multiple Integer</td><td></td></tr>
 <tr><td>SouthOffset</td><td></td><td>Multiple Integer</td><td></td></tr>
 </table>
@@ -724,24 +745,32 @@ Makes the unit automatically run around when taking damage.
 </table>
 
 ### DevCommands
+Enables developer cheats via the chatbox. Attach this to the world actor.
 
 ### HelpCommand
+Shows a list of available commands in the chatbox. Attach this to the world actor.
 
 ### ChatCommands
+Enables commands triggered by typing them into the chatbox. Attach this to the world actor.
 
 ### PlayerCommands
+Allows the player to pause or surrender the game via the chatbox. Attach this to the world actor.
 
 ### ChronoshiftPaletteEffect
+Apply palette full screen rotations during chronoshifts. Add this to the world actor.
 
 ### ContainsCrate
+Leave a "crate" actor after destruction.
 
 ### BuildableTerrainLayer
+Attach this to the world actor. Required for LaysTerrain to work.
 
 ### DomainIndex
 Identify untraversable regions of the map for faster pathfinding, especially with AI.
 This trait is required. Every mod needs it attached to the world actor.
 
 ### ResourceClaimLayer
+Allows harvesters to coordinate their operations. Attach this to the world actor.
 
 ### SmudgeLayer
 <table>
@@ -765,6 +794,7 @@ This trait is required. Every mod needs it attached to the world actor.
 Attach this to the world actor.
 
 ### PathfinderDebugOverlay
+Required for the A* PathDebug from DeveloperMode. Attach this to the world actor.
 
 ### PlayMusicOnMapLoad
 <table>
@@ -774,8 +804,13 @@ Attach this to the world actor.
 </table>
 
 ### ChooseBuildTabOnSelect
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>BuildPaletteWidgetName</td><td>INGAME_BUILD_PALETTE</td><td>String</td><td></td></tr>
+</table>
 
 ### Invulnerable
+This unit cannot be damaged.
 
 ### ProductionBar
 Visualizes the remaining build time of actor produced here.
@@ -794,16 +829,20 @@ Loads the palette specified in the tileset definition
 </table>
 
 ### Fake
+Display a sprite tag "fake" when selected.
 
 ### Guard
+The player can give this unit the order to follow and protect friendly units with the Guardable trait.
 
 ### Guardable
+This unit can be guarded (followed and protected) by a Guard unit.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Range</td><td>2</td><td>Integer</td><td></td></tr>
 </table>
 
 ### NukePaletteEffect
+Apply palette full screen rotations during atom bomb explosions. Add this to the world actor.
 
 ### RadarColorFromTerrain
 <table>
@@ -820,6 +859,7 @@ Loads the palette specified in the tileset definition
 </table>
 
 ### MineImmune
+Tag trait for stuff that should not trigger mines.
 
 ### CaptureNotification
 <table>
@@ -842,7 +882,7 @@ Loads the palette specified in the tileset definition
 <tr><td>Bombs</td><td>primary</td><td>String</td><td>Armament name </td></tr>
 <tr><td>Guns</td><td>secondary</td><td>String</td><td>Armament name </td></tr>
 <tr><td>FacingTolerance</td><td>2</td><td>Integer</td><td></td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
+<tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
@@ -854,6 +894,7 @@ Loads the palette specified in the tileset definition
 </table>
 
 ### RemoveImmediately
+Destroy the actor right after being added to the game world.
 
 ### ActorLostNotification
 <table>
@@ -906,6 +947,11 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 </table>
 
 ### SupportPowerChargeBar
+Display the time remaining until the super weapon attached to the actor is ready to the player and his allies.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Color</td><td>255,255,0,255</td><td>Color</td><td></td></tr>
+</table>
 
 ### ChronoshiftPower
 <table>
@@ -1002,6 +1048,7 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 </table>
 
 ### GpsWatcher
+Required for GpsPower. Attach this to the player actor.
 
 ### GpsPower
 <table>
@@ -1031,6 +1078,7 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 </table>
 
 ### SupportPowerManager
+Attach this to the player actor.
 
 ### SpawnActorPower
 Spawns an actor that stays for a limited amount of time.
@@ -1134,63 +1182,76 @@ Spawns an actor that stays for a limited amount of time.
 </table>
 
 ### GiveCashCrateAction
+Gives cash to the collector.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Amount</td><td>2000</td><td>Integer</td><td></td></tr>
-<tr><td>UseCashTick</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>Amount</td><td>2000</td><td>Integer</td><td>Amount of cash to give. </td></tr>
+<tr><td>UseCashTick</td><td>False</td><td>Boolean</td><td>Should the collected amount be displayed as a cash tick? </td></tr>
 <tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
 <tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
 <tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
 <tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
-<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>TimeDelay</td><td>0</td><td>Integer</td><td>The earliest time (in ticks) that this crate action can occur on. </td></tr>
+<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td>Actor types that this crate action will not occur for. </td></tr>
 </table>
 
 ### HideMapCrateAction
+Hides the entire map in shroud.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
 <tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
 <tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
 <tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
-<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>TimeDelay</td><td>0</td><td>Integer</td><td>The earliest time (in ticks) that this crate action can occur on. </td></tr>
+<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td>Actor types that this crate action will not occur for. </td></tr>
 </table>
 
 ### RevealMapCrateAction
+Reveals the entire map.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>IncludeAllies</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>IncludeAllies</td><td>False</td><td>Boolean</td><td>Should the map also be revealed for the allies of the collector's owner. </td></tr>
 <tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
 <tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
 <tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
 <tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
-<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>TimeDelay</td><td>0</td><td>Integer</td><td>The earliest time (in ticks) that this crate action can occur on. </td></tr>
+<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td>Actor types that this crate action will not occur for. </td></tr>
 </table>
 
 ### LevelUpCrateAction
+Gives experience levels to the collector.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Levels</td><td>1</td><td>Integer</td><td></td></tr>
+<tr><td>Levels</td><td>1</td><td>Integer</td><td>Number of experience levels to give. </td></tr>
+<tr><td>Range</td><td>3</td><td>1D World Range</td><td>The range to search for extra collectors in. Extra collectors will also be granted the crate action. </td></tr>
+<tr><td>MaxExtraCollectors</td><td>4</td><td>Integer</td><td>The maximum number of extra collectors to grant the crate action to. </td></tr>
 <tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
 <tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
 <tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
 <tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
-<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>TimeDelay</td><td>0</td><td>Integer</td><td>The earliest time (in ticks) that this crate action can occur on. </td></tr>
+<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td>Actor types that this crate action will not occur for. </td></tr>
 </table>
 
 ### ExplodeCrateAction
+Fires a weapon at the location when collected.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Weapon</td><td></td><td>String</td><td></td></tr>
+<tr><td>Weapon</td><td></td><td>String</td><td>The weapon to fire upon collection. </td></tr>
 <tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
 <tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
 <tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
 <tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
-<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>TimeDelay</td><td>0</td><td>Integer</td><td>The earliest time (in ticks) that this crate action can occur on. </td></tr>
+<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td>Actor types that this crate action will not occur for. </td></tr>
 </table>
 
 ### RepairsBridges
 
 ### RenderRangeCircle
+Draw a circle indicating my weapon's range.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>RangeCircleType</td><td></td><td>String</td><td></td></tr>
@@ -1273,10 +1334,11 @@ Used together with AttackMedic: to make the healer do it's job automatically to 
 ### AnnounceOnBuild
 
 ### ParaDrop
+This unit can spawn and eject other actors while flying.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>DropRange</td><td>4096</td><td>1D World Range</td><td>Distance around the drop-point to unload troops </td></tr>
-<tr><td>ChuteSound</td><td>chute1.aud</td><td>String</td><td>Sound to play when dropping </td></tr>
+<tr><td>DropRange</td><td>4096</td><td>1D World Range</td><td>Distance around the drop-point to unload troops. </td></tr>
+<tr><td>ChuteSound</td><td>chute1.aud</td><td>String</td><td>Sound to play when dropping. </td></tr>
 </table>
 
 ### SeedsResource
@@ -1328,30 +1390,32 @@ Unit got to face the target
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
+<tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
 
 ### AttackGarrisoned
+Cargo can fire their weapons out of fire ports.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>PortOffsets</td><td></td><td>Multiple 1D World Range</td><td>Fire port offsets in local coordinates </td></tr>
-<tr><td>PortYaws</td><td></td><td>Multiple 1D World Angle</td><td>Fire port yaw angles </td></tr>
-<tr><td>PortCones</td><td></td><td>Multiple 1D World Angle</td><td>Fire port yaw cone angle </td></tr>
+<tr><td>PortOffsets</td><td></td><td>Multiple 1D World Range</td><td>Fire port offsets in local coordinates. </td></tr>
+<tr><td>PortYaws</td><td></td><td>Multiple 1D World Angle</td><td>Fire port yaw angles. </td></tr>
+<tr><td>PortCones</td><td></td><td>Multiple 1D World Angle</td><td>Fire port yaw cone angle. </td></tr>
 <tr><td>MuzzlePalette</td><td>effect</td><td>String</td><td></td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
+<tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
 
 ### AttackLeap
+Dogs use this attack model.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Speed</td><td>426</td><td>1D World Range</td><td>Leap speed (in units/tick). </td></tr>
 <tr><td>Angle</td><td>56</td><td>1D World Angle</td><td></td></tr>
 <tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
+<tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
@@ -1363,46 +1427,50 @@ heal process then. It also won't work with buildings (use RepairsUnits: for them
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
+<tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
 
 ### AttackFollow
+Actor will follow units until in range to attack them.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
+<tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
 
 ### AttackPopupTurreted
+Actor's turret rises from the ground before attacking.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>CloseDelay</td><td>125</td><td>Integer</td><td></td></tr>
+<tr><td>CloseDelay</td><td>125</td><td>Integer</td><td>How many game ticks should pass before closing the actor's turret. </td></tr>
 <tr><td>DefaultFacing</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>ClosedDamageMultiplier</td><td>0.5</td><td>Real Number</td><td></td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
+<tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
 
 ### AttackTurreted
+Actor has a visual turret used to attack.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
+<tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
 
 ### AttackCharge
+Charges up before being able to attack.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>MaxCharges</td><td>1</td><td>Integer</td><td></td></tr>
 <tr><td>ReloadTime</td><td>120</td><td>Integer</td><td>Reload time (for all charges). </td></tr>
 <tr><td>InitialChargeDelay</td><td>22</td><td>Integer</td><td>Delay for first charge. Needs to match FireDelay for Obelisk. </td></tr>
 <tr><td>ChargeDelay</td><td>3</td><td>Integer</td><td>Delay for additional charges if MaxCharge is larger than 1. </td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
+<tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
@@ -1411,7 +1479,7 @@ heal process then. It also won't work with buildings (use RepairsUnits: for them
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
+<tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
@@ -1419,7 +1487,7 @@ heal process then. It also won't work with buildings (use RepairsUnits: for them
 ### AttackOmni
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
+<tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
@@ -1435,6 +1503,7 @@ This conflicts with player orders and should only be added to animal creeps.
 ### CombatDebugOverlay
 
 ### LimitedAmmo
+Actor has a limited amount of ammo, after using it all the actor must reload in some way.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Ammo</td><td>0</td><td>Integer</td><td></td></tr>
@@ -1445,6 +1514,7 @@ This conflicts with player orders and should only be added to animal creeps.
 </table>
 
 ### CreateMPPlayers
+Attach this to the world actor.
 
 ### StrategicPoint
 
@@ -1482,12 +1552,13 @@ This actor can capture other actors which have the ExternalCapturable: trait.
 </table>
 
 ### ProximityCapturable
+Actor can be captured by units in a specified proximity.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Permanent</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>Range</td><td>5</td><td>Integer</td><td></td></tr>
 <tr><td>MustBeClear</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>CaptorTypes</td><td>Vehicle,Tank,Infantry</td><td>Multiple String</td><td></td></tr>
+<tr><td>CaptorTypes</td><td>Vehicle, Tank, Infantry</td><td>Multiple String</td><td></td></tr>
 </table>
 
 ### PrimaryBuilding
@@ -1500,7 +1571,8 @@ Used together with ClassicProductionQueue.
 <tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
 <tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
 <tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
-<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>TimeDelay</td><td>0</td><td>Integer</td><td>The earliest time (in ticks) that this crate action can occur on. </td></tr>
+<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td>Actor types that this crate action will not occur for. </td></tr>
 </table>
 
 ### InfiltrateForSupportPower
@@ -1517,6 +1589,7 @@ Palette effect used for blinking "animations" on actors.
 </table>
 
 ### ProximityCaptor
+Actor can capture ProximityCapturable actors.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Types</td><td></td><td>Multiple String</td><td></td></tr>
@@ -1525,16 +1598,18 @@ Palette effect used for blinking "animations" on actors.
 ### BelowUnits
 
 ### DetectCloaked
+Actor can reveal Cloak actors in a specified range.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>CloakTypes</td><td>Cloak</td><td>Multiple String</td><td></td></tr>
-<tr><td>Range</td><td>5</td><td>Integer</td><td></td></tr>
+<tr><td>CloakTypes</td><td>Cloak</td><td>Multiple String</td><td>Specific cloak classifications I can reveal. </td></tr>
+<tr><td>Range</td><td>5</td><td>Integer</td><td>Measured in cells. </td></tr>
 </table>
 
 ### TargetableUnit
+Actor can be targeted.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>TargetTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>TargetTypes</td><td></td><td>Multiple String</td><td>Target type. Used for filtering (in)valid targets. </td></tr>
 <tr><td>RequiresForceFire</td><td>False</td><td>Boolean</td><td></td></tr>
 </table>
 
@@ -1542,6 +1617,7 @@ Palette effect used for blinking "animations" on actors.
 Handle demolitions from C4 explosives.
 
 ### InfiltrateForCash
+This structure can be infiltrated causing funds to be stolen.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Percentage</td><td>50</td><td>Integer</td><td></td></tr>
@@ -1569,6 +1645,7 @@ Handle demolitions from C4 explosives.
 ### RenderJammerCircle
 
 ### MPStartUnits
+Used by SpawnMPUnits. Attach these to the world actor. You can have multiple variants by adding @suffixes.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Class</td><td>none</td><td>String</td><td></td></tr>
@@ -1588,6 +1665,7 @@ Handle demolitions from C4 explosives.
 </table>
 
 ### Cargo
+This actor can transport Passenger actors.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>MaxWeight</td><td>0</td><td>Integer</td><td></td></tr>
@@ -1600,7 +1678,7 @@ Handle demolitions from C4 explosives.
 ### BridgeLayer
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Bridges</td><td>bridge1,bridge2</td><td>Multiple String</td><td></td></tr>
+<tr><td>Bridges</td><td>bridge1, bridge2</td><td>Multiple String</td><td></td></tr>
 </table>
 
 ### PaletteFromFile
@@ -1614,8 +1692,10 @@ Handle demolitions from C4 explosives.
 </table>
 
 ### SpawnMPUnits
+Spawn base actor at the spawnpoint and support units in an annulus around the base actor. Both are defined at MPStartUnits. Attach this to the world actor.
 
 ### Transforms
+Actor becomes a specified actor type when this trait is triggered.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>IntoActor</td><td></td><td>String</td><td></td></tr>
@@ -1683,7 +1763,7 @@ Allows you to attach weapons to the unit (use @IdentifierSuffix for > 1)
 <tr><td>FogVariants</td><td>fog</td><td>Multiple String</td><td></td></tr>
 <tr><td>ShroudPalette</td><td>shroud</td><td>String</td><td></td></tr>
 <tr><td>FogPalette</td><td>fog</td><td>String</td><td></td></tr>
-<tr><td>Index</td><td>12,9,8,3,1,6,4,2,13,11,7,14</td><td>Multiple Integer</td><td>Bitfield of shroud directions for each frame. Lower four bits are corners clockwise from TL; upper four are edges clockwise from top </td></tr>
+<tr><td>Index</td><td>12, 9, 8, 3, 1, 6, 4, 2, 13, 11, 7, 14</td><td>Multiple Integer</td><td>Bitfield of shroud directions for each frame. Lower four bits are corners clockwise from TL; upper four are edges clockwise from top </td></tr>
 <tr><td>UseExtendedIndex</td><td>False</td><td>Boolean</td><td>Use the upper four bits when calculating frame </td></tr>
 <tr><td>OverrideFullShroud</td><td></td><td>String</td><td>Override for source art that doesn't define a fully shrouded tile </td></tr>
 <tr><td>OverrideShroudIndex</td><td>15</td><td>Integer</td><td></td></tr>
@@ -1700,24 +1780,26 @@ Palette effect used for sprinkle "animations" on terrain tiles.
 </table>
 
 ### Repairable
+This actor can be sent to a structure for repairs.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>RepairBuildings</td><td>fix</td><td>Multiple String</td><td></td></tr>
 </table>
 
 ### EmitInfantryOnSell
+Spawn new actors when sold.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ValuePercent</td><td>40</td><td>Real Number</td><td></td></tr>
 <tr><td>MinHpPercent</td><td>30</td><td>Real Number</td><td></td></tr>
-<tr><td>ActorTypes</td><td>e1</td><td>Multiple String</td><td></td></tr>
+<tr><td>ActorTypes</td><td>e1</td><td>Multiple String</td><td>Be sure to use lowercase. Default value is "e1". </td></tr>
 </table>
 
 ### VoxelNormalsPalette
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Name</td><td>normals</td><td>String</td><td></td></tr>
-<tr><td>Type</td><td>TiberianSun</td><td>NormalType</td><td></td></tr>
+<tr><td>Type</td><td>TiberianSun</td><td>NormalType</td><td>Can be TiberianSun or RedAlert2 </td></tr>
 </table>
 
 ### CrateSpawner
@@ -1726,7 +1808,7 @@ Palette effect used for sprinkle "animations" on terrain tiles.
 <tr><td>Minimum</td><td>1</td><td>Integer</td><td>Minimum number of crates </td></tr>
 <tr><td>Maximum</td><td>255</td><td>Integer</td><td>Maximum number of crates </td></tr>
 <tr><td>SpawnInterval</td><td>180</td><td>Integer</td><td>Average time (seconds) between crate spawn </td></tr>
-<tr><td>ValidGround</td><td>Clear,Rough,Road,Ore,Beach</td><td>Multiple String</td><td>Which terrain types can we drop on? </td></tr>
+<tr><td>ValidGround</td><td>Clear, Rough, Road, Ore, Beach</td><td>Multiple String</td><td>Which terrain types can we drop on? </td></tr>
 <tr><td>ValidWater</td><td>Water</td><td>Multiple String</td><td>Which terrain types count as water? </td></tr>
 <tr><td>WaterChance</td><td>0.2</td><td>Real Number</td><td>Chance of generating a water crate instead of a land crate </td></tr>
 <tr><td>CrateActors</td><td>crate</td><td>Multiple String</td><td>Crate actors to drop </td></tr>
@@ -1759,7 +1841,7 @@ You get money for playing this actor.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Percentage</td><td>10</td><td>Integer</td><td>Calculated by Cost or CustomSellValue so they have to be set to avoid crashes. </td></tr>
 <tr><td>LevelMod</td><td>125</td><td>Integer</td><td>Higher ranked units give higher bounties. </td></tr>
-<tr><td>Stances</td><td>Neutral,Enemy</td><td>Multiple Stance</td><td>Destroying creeps and enemies is rewarded. </td></tr>
+<tr><td>Stances</td><td>Neutral, Enemy</td><td>Multiple Stance</td><td>Destroying creeps and enemies is rewarded. </td></tr>
 </table>
 
 ### Minelayer
@@ -1778,6 +1860,7 @@ You get money for playing this actor.
 </table>
 
 ### StoresResources
+Used for silos.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>PipCount</td><td>0</td><td>Integer</td><td>Number of little squares used to display how filled unit is. </td></tr>
@@ -1794,6 +1877,7 @@ You get money for playing this actor.
 </table>
 
 ### GivesExperience
+This actor gives experience to a GainsExperience actor when they are killed.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Experience</td><td>-1</td><td>Integer</td><td>If -1, use the value of the unit cost. </td></tr>
@@ -1806,9 +1890,10 @@ You get money for playing this actor.
 </table>
 
 ### Parachutable
+Can be paradropped by a ParaDrop actor.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>KilledOnImpassableTerrain</td><td>True</td><td>Boolean</td><td></td></tr>
+<tr><td>KilledOnImpassableTerrain</td><td>True</td><td>Boolean</td><td>If we land on invalid terrain for my actor type should we be killed? </td></tr>
 <tr><td>GroundImpactSound</td><td>squishy2.aud</td><td>String</td><td></td></tr>
 <tr><td>GroundCorpseSequence</td><td>corpse</td><td>String</td><td></td></tr>
 <tr><td>GroundCorpsePalette</td><td>effect</td><td>String</td><td></td></tr>
@@ -1843,6 +1928,7 @@ Used to waypoint units after production or repair is finished.
 ### RenderShroudCircle
 
 ### DisguiseToolTip
+Overrides the default ToolTip when this actor is disguised (aids in deceiving enemy players).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
@@ -1916,17 +2002,18 @@ This actor can be captured by a unit with Captures: trait.
 ### Infiltrates
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Types</td><td>Cash,SupportPower,Exploration</td><td>Multiple String</td><td></td></tr>
+<tr><td>Types</td><td>Cash, SupportPower, Exploration</td><td>Multiple String</td><td></td></tr>
 </table>
 
 ### RepairableNear
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Buildings</td><td>spen,syrd</td><td>Multiple String</td><td></td></tr>
+<tr><td>Buildings</td><td>spen, syrd</td><td>Multiple String</td><td></td></tr>
 <tr><td>CloseEnough</td><td>4</td><td>Integer</td><td></td></tr>
 </table>
 
 ### ActorGroupProxy
+Part of the unfinished group-movement system. Attach this to the player actor.
 
 ### PlaceBeacon
 <table>
@@ -1938,6 +2025,7 @@ This actor can be captured by a unit with Captures: trait.
 </table>
 
 ### AllyRepair
+Attach this to the player actor to allow building repair by team mates.
 
 ### ProvidesTechPrerequisite
 <table>
@@ -1947,8 +2035,10 @@ This actor can be captured by a unit with Captures: trait.
 </table>
 
 ### PlayerStatistics
+Attach this to the player actor to collect observer stats.
 
 ### UpdatesPlayerStatistics
+Attach this to a unit to update observer stats.
 
 ### ClassicProductionQueue
 Attach this to the world actor (not a building!) to define a new shared build queue.
@@ -1957,7 +2047,7 @@ You will also want to add PrimaryBuildings: to let the user choose where new uni
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>SpeedUp</td><td>False</td><td>Boolean</td><td>If you build more actors of the same type, the same queue will get its build time lowered for every actor produced there. </td></tr>
-<tr><td>BuildTimeSpeedReduction</td><td>100,85,75,65,60,55,50</td><td>Multiple Integer</td><td>Every time another production building of the same queue is contructed, the build times of all actors in the queue decreased by a percentage of the original time. </td></tr>
+<tr><td>BuildTimeSpeedReduction</td><td>100, 85, 75, 65, 60, 55, 50</td><td>Multiple Integer</td><td>Every time another production building of the same queue is contructed, the build times of all actors in the queue decreased by a percentage of the original time. </td></tr>
 <tr><td>Type</td><td></td><td>String</td><td>What kind of production will be added (e.g. Building, Infantry, Vehicle, ...) </td></tr>
 <tr><td>Group</td><td></td><td>String</td><td>Group queues from separate buildings together into the same tab. </td></tr>
 <tr><td>RequireOwner</td><td>True</td><td>Boolean</td><td>Filter buildable items based on their Owner. </td></tr>
@@ -1996,8 +2086,9 @@ at the same time. Will only work together with the Production: trait.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Prerequisite</td><td></td><td>String</td><td>The prerequisite type that this provides </td></tr>
+<tr><td>RequiresPrerequisites</td><td></td><td>Multiple String</td><td>Only grant this prerequisite when you have these prerequisites </td></tr>
 <tr><td>Race</td><td></td><td>Multiple String</td><td>Only grant this prerequisite for certain factions </td></tr>
-<tr><td>Sticky</td><td>True</td><td>Boolean</td><td>Should the prerequisite remain enabled if the owner changes? </td></tr>
+<tr><td>ResetOnOwnerChange</td><td>False</td><td>Boolean</td><td>Should it recheck everything when it is captured? </td></tr>
 </table>
 
 ### BaseAttackNotifier
@@ -2083,7 +2174,7 @@ Eject a ground soldier or a paratrooper while in the air.
 <tr><td>ProtectUnitScanRadius</td><td>15</td><td>Integer</td><td>Radius in cells around the base that should be scanned for units to be protected. </td></tr>
 <tr><td>RallyPointScanRadius</td><td>8</td><td>Integer</td><td>Radius in cells around a factory scanned for rally points by the AI. </td></tr>
 <tr><td>MaxBaseRadius</td><td>20</td><td>Integer</td><td>Radius in cells around the center of the base to expand. </td></tr>
-<tr><td>UnitQueues</td><td>Vehicle,Infantry,Plane,Ship,Aircraft</td><td>Multiple String</td><td></td></tr>
+<tr><td>UnitQueues</td><td>Vehicle, Infantry, Plane, Ship, Aircraft</td><td>Multiple String</td><td></td></tr>
 <tr><td>ShouldRepairBuildings</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>UnitsToBuild</td><td></td><td>Dictionary<String,Real Number></td><td></td></tr>
 <tr><td>BuildingFractions</td><td></td><td>Dictionary<String,Real Number></td><td></td></tr>
@@ -2096,7 +2187,7 @@ Eject a ground soldier or a paratrooper while in the air.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
+<tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
@@ -2111,7 +2202,7 @@ Eject a ground soldier or a paratrooper while in the air.
 <tr><td>AltitudeVelocity</td><td>43</td><td>1D World Range</td><td>How fast the helicopter ascends or descends. </td></tr>
 <tr><td>CruiseAltitude</td><td>1280</td><td>1D World Range</td><td></td></tr>
 <tr><td>RepairBuildings</td><td>fix</td><td>Multiple String</td><td></td></tr>
-<tr><td>RearmBuildings</td><td>hpad,afld</td><td>Multiple String</td><td></td></tr>
+<tr><td>RearmBuildings</td><td>hpad, afld</td><td>Multiple String</td><td></td></tr>
 <tr><td>InitialFacing</td><td>128</td><td>Integer</td><td></td></tr>
 <tr><td>ROT</td><td>255</td><td>Integer</td><td></td></tr>
 <tr><td>Speed</td><td>1</td><td>Integer</td><td></td></tr>
@@ -2126,7 +2217,7 @@ Eject a ground soldier or a paratrooper while in the air.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>Armaments</td><td>primary,secondary</td><td>Multiple String</td><td>Armament names </td></tr>
+<tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
@@ -2137,7 +2228,7 @@ Eject a ground soldier or a paratrooper while in the air.
 <tr><td>MaximumPitch</td><td>28</td><td>1D World Angle</td><td></td></tr>
 <tr><td>CruiseAltitude</td><td>1280</td><td>1D World Range</td><td></td></tr>
 <tr><td>RepairBuildings</td><td>fix</td><td>Multiple String</td><td></td></tr>
-<tr><td>RearmBuildings</td><td>hpad,afld</td><td>Multiple String</td><td></td></tr>
+<tr><td>RearmBuildings</td><td>hpad, afld</td><td>Multiple String</td><td></td></tr>
 <tr><td>InitialFacing</td><td>128</td><td>Integer</td><td></td></tr>
 <tr><td>ROT</td><td>255</td><td>Integer</td><td></td></tr>
 <tr><td>Speed</td><td>1</td><td>Integer</td><td></td></tr>
@@ -2149,7 +2240,7 @@ Eject a ground soldier or a paratrooper while in the air.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>CruiseAltitude</td><td>1280</td><td>1D World Range</td><td></td></tr>
 <tr><td>RepairBuildings</td><td>fix</td><td>Multiple String</td><td></td></tr>
-<tr><td>RearmBuildings</td><td>hpad,afld</td><td>Multiple String</td><td></td></tr>
+<tr><td>RearmBuildings</td><td>hpad, afld</td><td>Multiple String</td><td></td></tr>
 <tr><td>InitialFacing</td><td>128</td><td>Integer</td><td></td></tr>
 <tr><td>ROT</td><td>255</td><td>Integer</td><td></td></tr>
 <tr><td>Speed</td><td>1</td><td>Integer</td><td></td></tr>
@@ -2160,7 +2251,7 @@ Eject a ground soldier or a paratrooper while in the air.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>GroundedTargetTypes</td><td></td><td>Multiple String</td><td></td></tr>
-<tr><td>TargetTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>TargetTypes</td><td></td><td>Multiple String</td><td>Target type. Used for filtering (in)valid targets. </td></tr>
 <tr><td>RequiresForceFire</td><td>False</td><td>Boolean</td><td></td></tr>
 </table>
 
@@ -2249,7 +2340,7 @@ Remove this trait to limit base-walking by cheap or defensive buildings.
 <tr><td>Dimensions</td><td>1,1</td><td>2D Cell Vector</td><td></td></tr>
 <tr><td>RequiresBaseProvider</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>AllowInvalidPlacement</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>BuildSounds</td><td>placbldg.aud,build5.aud</td><td>Multiple String</td><td></td></tr>
+<tr><td>BuildSounds</td><td>placbldg.aud, build5.aud</td><td>Multiple String</td><td></td></tr>
 <tr><td>SellSounds</td><td>cashturn.aud</td><td>Multiple String</td><td></td></tr>
 <tr><td>UndeploySounds</td><td>cashturn.aud</td><td>Multiple String</td><td></td></tr>
 </table>
@@ -2285,76 +2376,113 @@ Building can be repaired by the repair button.
 <tr><td>RepairPercent</td><td>20</td><td>Integer</td><td></td></tr>
 <tr><td>RepairInterval</td><td>24</td><td>Integer</td><td></td></tr>
 <tr><td>RepairStep</td><td>7</td><td>Integer</td><td></td></tr>
-<tr><td>RepairBonuses</td><td>100,150,175,200,220,240,260,280,300</td><td>Multiple Integer</td><td></td></tr>
+<tr><td>RepairBonuses</td><td>100, 150, 175, 200, 220, 240, 260, 280, 300</td><td>Multiple Integer</td><td></td></tr>
 <tr><td>IndicatorPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 </table>
 
 ### SupportPowerCrateAction
+Gives a supportpower to the collector.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Proxy</td><td></td><td>String</td><td></td></tr>
+<tr><td>Proxy</td><td></td><td>String</td><td>Which proxy actor, which grants the support power, to spawn. </td></tr>
 <tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
 <tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
 <tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
 <tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
-<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>TimeDelay</td><td>0</td><td>Integer</td><td>The earliest time (in ticks) that this crate action can occur on. </td></tr>
+<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td>Actor types that this crate action will not occur for. </td></tr>
 </table>
 
 ### GiveUnitCrateAction
+Spawns units when collected.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Unit</td><td></td><td>String</td><td></td></tr>
-<tr><td>Owner</td><td></td><td>String</td><td></td></tr>
+<tr><td>Units</td><td></td><td>Multiple String</td><td>The list of units to spawn. </td></tr>
+<tr><td>ValidRaces</td><td></td><td>Multiple String</td><td>Races that are allowed to trigger this action </td></tr>
+<tr><td>Owner</td><td></td><td>String</td><td>Override the owner of the newly spawned unit: e.g. Creeps or Neutral </td></tr>
 <tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
 <tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
 <tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
 <tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
-<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>TimeDelay</td><td>0</td><td>Integer</td><td>The earliest time (in ticks) that this crate action can occur on. </td></tr>
+<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td>Actor types that this crate action will not occur for. </td></tr>
 </table>
 
 ### UnitUpgradeCrateAction
+Grants an upgrade to the collector.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Upgrade</td><td></td><td>Nullable`1</td><td></td></tr>
-<tr><td>Levels</td><td>1</td><td>Integer</td><td></td></tr>
+<tr><td>Upgrade</td><td></td><td>Nullable`1</td><td>The upgrade to grant. </td></tr>
+<tr><td>Levels</td><td>1</td><td>Integer</td><td>The number of levels of the upgrade to grant. </td></tr>
+<tr><td>Range</td><td>3</td><td>1D World Range</td><td>The range to search for extra collectors in. Extra collectors will also be granted the crate action. </td></tr>
+<tr><td>MaxExtraCollectors</td><td>4</td><td>Integer</td><td>The maximum number of extra collectors to grant the crate action to. -1 = no limit </td></tr>
 <tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
 <tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
 <tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
 <tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
-<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>TimeDelay</td><td>0</td><td>Integer</td><td>The earliest time (in ticks) that this crate action can occur on. </td></tr>
+<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td>Actor types that this crate action will not occur for. </td></tr>
+</table>
+
+### DuplicateUnitCrateAction
+Creates duplicates of the actor that collects the crate.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>MaxAmount</td><td>2</td><td>Integer</td><td>The maximum number of duplicates to make. </td></tr>
+<tr><td>MinAmount</td><td>1</td><td>Integer</td><td>The minimum number of duplicates to make. Overrules MaxDuplicatesWorth. </td></tr>
+<tr><td>MaxDuplicatesWorth</td><td>-1</td><td>Integer</td><td>The maximum total cost allowed for the duplicates. Duplication stops if the total worth will exceed this number. -1 = no limit </td></tr>
+<tr><td>ValidDuplicateTypes</td><td>Ground, Water</td><td>Multiple String</td><td>The list of unit types we are allowed to duplicate. </td></tr>
+<tr><td>ValidRaces</td><td></td><td>Multiple String</td><td>Which races this crate action can occur for. </td></tr>
+<tr><td>Owner</td><td></td><td>String</td><td>Is the new duplicates given to a specific owner, regardless of whom collected it? </td></tr>
+<tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
+<tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
+<tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
+<tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
+<tr><td>TimeDelay</td><td>0</td><td>Integer</td><td>The earliest time (in ticks) that this crate action can occur on. </td></tr>
+<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td>Actor types that this crate action will not occur for. </td></tr>
 </table>
 
 ### GiveMcvCrateAction
+Spawns units when collected.
+Adjust selection shares when player has no base.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>NoBaseSelectionShares</td><td>1000</td><td>Integer</td><td></td></tr>
-<tr><td>Unit</td><td></td><td>String</td><td></td></tr>
-<tr><td>Owner</td><td></td><td>String</td><td></td></tr>
+<tr><td>NoBaseSelectionShares</td><td>1000</td><td>Integer</td><td>The selection shares to use if the collector has no base. </td></tr>
+<tr><td>Units</td><td></td><td>Multiple String</td><td>The list of units to spawn. </td></tr>
+<tr><td>ValidRaces</td><td></td><td>Multiple String</td><td>Races that are allowed to trigger this action </td></tr>
+<tr><td>Owner</td><td></td><td>String</td><td>Override the owner of the newly spawned unit: e.g. Creeps or Neutral </td></tr>
 <tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
 <tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
 <tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
 <tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
-<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>TimeDelay</td><td>0</td><td>Integer</td><td>The earliest time (in ticks) that this crate action can occur on. </td></tr>
+<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td>Actor types that this crate action will not occur for. </td></tr>
 </table>
 
 ### HealUnitsCrateAction
+Heals all actors that belong to the owner of the collector.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
 <tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
 <tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
 <tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
-<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>TimeDelay</td><td>0</td><td>Integer</td><td>The earliest time (in ticks) that this crate action can occur on. </td></tr>
+<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td>Actor types that this crate action will not occur for. </td></tr>
 </table>
 
 ### CloakCrateAction
+Grants the collector the ability to cloak.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Range</td><td>3</td><td>1D World Range</td><td>The range to search for extra collectors in. Extra collectors will also be granted the crate action. </td></tr>
+<tr><td>MaxExtraCollectors</td><td>4</td><td>Integer</td><td>The maximum number of extra collectors to grant the crate action to. </td></tr>
 <tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
 <tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
 <tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
 <tr><td>Notification</td><td></td><td>String</td><td>Audio clip to play when the crate is collected. </td></tr>
-<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>TimeDelay</td><td>0</td><td>Integer</td><td>The earliest time (in ticks) that this crate action can occur on. </td></tr>
+<tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td>Actor types that this crate action will not occur for. </td></tr>
 </table>
 
 ### GpsDot
@@ -2379,8 +2507,8 @@ Unit is able to move.
 <tr><td>Speed</td><td>1</td><td>Integer</td><td></td></tr>
 <tr><td>OnRails</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>SharesCell</td><td>False</td><td>Boolean</td><td>Allow multiple (infantry) units in one cell. </td></tr>
-<tr><td>TilesetTerrainInfo</td><td>OpenRA.Primitives.Cache`2[OpenRA.TileSet,OpenRA.Mods.RA.Move.MobileInfo+TerrainInfo[]]</td><td>Cache`2</td><td></td></tr>
-<tr><td>TilesetMovementClass</td><td>OpenRA.Primitives.Cache`2[OpenRA.TileSet,System.Int32]</td><td>Cache`2</td><td></td></tr>
+<tr><td>TilesetTerrainInfo</td><td></td><td>Cached<TileSet,Multiple TerrainInfo></td><td></td></tr>
+<tr><td>TilesetMovementClass</td><td></td><td>Cached<TileSet,Integer></td><td></td></tr>
 </table>
 
 ### WithResources
@@ -2520,6 +2648,9 @@ Displays an overlay when the building is being repaired by the player.
 <tr><td>MinIdleWaitTicks</td><td>30</td><td>Integer</td><td></td></tr>
 <tr><td>MaxIdleWaitTicks</td><td>110</td><td>Integer</td><td></td></tr>
 <tr><td>SpawnsCorpse</td><td>True</td><td>Boolean</td><td></td></tr>
+<tr><td>MoveAnimation</td><td>run</td><td>String</td><td></td></tr>
+<tr><td>AttackAnimation</td><td>shoot</td><td>String</td><td></td></tr>
+<tr><td>DeathAnimationPrefix</td><td>die</td><td>String</td><td></td></tr>
 <tr><td>IdleAnimations</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>StandAnimations</td><td>stand</td><td>Multiple String</td><td></td></tr>
 <tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
@@ -2546,9 +2677,11 @@ Renders the MuzzleSequence from the Armament trait.
 </table>
 
 ### RenderNameTag
+Displays the player name above the unit
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>MaxLength</td><td>10</td><td>Integer</td><td></td></tr>
+<tr><td>Font</td><td>TinyBold</td><td>String</td><td></td></tr>
 </table>
 
 ### WithCrateBody
@@ -2585,6 +2718,9 @@ Displays an overlay whenever resources are harvested by the actor.
 <tr><td>MinIdleWaitTicks</td><td>30</td><td>Integer</td><td></td></tr>
 <tr><td>MaxIdleWaitTicks</td><td>110</td><td>Integer</td><td></td></tr>
 <tr><td>SpawnsCorpse</td><td>True</td><td>Boolean</td><td></td></tr>
+<tr><td>MoveAnimation</td><td>run</td><td>String</td><td></td></tr>
+<tr><td>AttackAnimation</td><td>shoot</td><td>String</td><td></td></tr>
+<tr><td>DeathAnimationPrefix</td><td>die</td><td>String</td><td></td></tr>
 <tr><td>IdleAnimations</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>StandAnimations</td><td>stand</td><td>Multiple String</td><td></td></tr>
 <tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
@@ -2646,6 +2782,11 @@ Display explosions over the building footprint when it is destroyed.
 </table>
 
 ### WithVoxelBody
+Also returns a default selection size that is calculated automatically from the voxel dimensions.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>idle</td><td>String</td><td></td></tr>
+</table>
 
 ### WithVoxelBarrel
 <table>
@@ -2671,6 +2812,9 @@ Displays a helicopter rotor overlay.
 <tr><td>MinIdleWaitTicks</td><td>30</td><td>Integer</td><td></td></tr>
 <tr><td>MaxIdleWaitTicks</td><td>110</td><td>Integer</td><td></td></tr>
 <tr><td>SpawnsCorpse</td><td>True</td><td>Boolean</td><td></td></tr>
+<tr><td>MoveAnimation</td><td>run</td><td>String</td><td></td></tr>
+<tr><td>AttackAnimation</td><td>shoot</td><td>String</td><td></td></tr>
+<tr><td>DeathAnimationPrefix</td><td>die</td><td>String</td><td></td></tr>
 <tr><td>IdleAnimations</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>StandAnimations</td><td>stand</td><td>Multiple String</td><td></td></tr>
 <tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
@@ -2706,8 +2850,8 @@ Renders an overlay when the actor is taking heavy damage.
 <tr><td>Scale</td><td>10</td><td>Real Number</td><td>Change the image size. </td></tr>
 <tr><td>LightPitch</td><td>142</td><td>1D World Angle</td><td></td></tr>
 <tr><td>LightYaw</td><td>682</td><td>1D World Angle</td><td></td></tr>
-<tr><td>LightAmbientColor</td><td>0,6,0,6,0,6</td><td>Multiple Real Number</td><td></td></tr>
-<tr><td>LightDiffuseColor</td><td>0,4,0,4,0,4</td><td>Multiple Real Number</td><td></td></tr>
+<tr><td>LightAmbientColor</td><td>0,6, 0,6, 0,6</td><td>Multiple Real Number</td><td></td></tr>
+<tr><td>LightDiffuseColor</td><td>0,4, 0,4, 0,4</td><td>Multiple Real Number</td><td></td></tr>
 </table>
 
 ### WithDeliveryAnimation
@@ -2783,14 +2927,17 @@ Rendered when the actor constructed a building.
 </table>
 
 ### LuaScriptInterface
+Part of the legacy Lua API.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>LuaScripts</td><td></td><td>Multiple String</td><td></td></tr>
 </table>
 
 ### LuaScriptEvents
+Part of the legacy Lua API.
 
 ### LuaScript
+Part of the new Lua API.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Scripts</td><td></td><td>Multiple String</td><td></td></tr>
@@ -2860,6 +3007,7 @@ Allows map scripts to attach triggers to this actor via the Triggers global.
 </table>
 
 ### Shroud
+Required for shroud and fog visibility checks. Add this to the player actor.
 
 ### CreatesShroud
 <table>
@@ -2868,6 +3016,7 @@ Allows map scripts to attach triggers to this actor via the Triggers global.
 </table>
 
 ### DebugPauseState
+Checks for pause related desyncs. Attach this to the world actor.
 
 ### DrawLineToTarget
 <table>
@@ -2942,7 +3091,7 @@ Can be used to make a unit partly uncontrollable by the player.
 ### PlayerResources
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>SelectableCash</td><td>2500,5000,10000,20000</td><td>Multiple Integer</td><td></td></tr>
+<tr><td>SelectableCash</td><td>2500, 5000, 10000, 20000</td><td>Multiple Integer</td><td></td></tr>
 <tr><td>DefaultCash</td><td>5000</td><td>Integer</td><td></td></tr>
 <tr><td>AdviceInterval</td><td>250</td><td>Integer</td><td></td></tr>
 </table>
@@ -2966,6 +3115,7 @@ Add this to the Player actor definition.
 </table>
 
 ### FrozenActorLayer
+Required for FrozenUnderFog to work. Attach this to the player actor.
 
 ### FixedColorPalette
 Add this to the World actor definition.
@@ -2980,6 +3130,7 @@ Add this to the World actor definition.
 </table>
 
 ### DeveloperMode
+Attach this to the player actor.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Cash</td><td>20000</td><td>Integer</td><td></td></tr>
@@ -2995,3 +3146,4 @@ Add this to the World actor definition.
 </table>
 
 ### ValidateOrder
+Used to detect exploits. Attach this to the world actor.
