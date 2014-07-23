@@ -222,10 +222,10 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [AttackPlane](#attackplane)
 * [Helicopter](#helicopter)
 * [ReturnOnIdle](#returnonidle)
-* [FlyAwayOnIdle](#flyawayonidle)
 * [AttackHeli](#attackheli)
 * [Plane](#plane)
 * [Aircraft](#aircraft)
+* [FlyAwayOnIdle](#flyawayonidle)
 * [TargetableAircraft](#targetableaircraft)
 * [FallsToEarth](#fallstoearth)
 * [BaseProvider](#baseprovider)
@@ -256,6 +256,7 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [PathFinder](#pathfinder)
 * [Mobile](#mobile)
 * [WithResources](#withresources)
+* [RenderSprites](#rendersprites)
 * [WithTurret](#withturret)
 * [WithRepairAnimation](#withrepairanimation)
 * [WithShadow](#withshadow)
@@ -276,6 +277,7 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [WithCrateBody](#withcratebody)
 * [WithHarvestAnimation](#withharvestanimation)
 * [RenderLandingCraft](#renderlandingcraft)
+* [RenderSimple](#rendersimple)
 * [RenderDisguise](#renderdisguise)
 * [WithVoxelTurret](#withvoxelturret)
 * [WithActiveAnimation](#withactiveanimation)
@@ -313,8 +315,6 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [DebugPauseState](#debugpausestate)
 * [DrawLineToTarget](#drawlinetotarget)
 * [RejectsOrders](#rejectsorders)
-* [RenderSprites](#rendersprites)
-* [RenderSimple](#rendersimple)
 * [EditorTilesetFilter](#editortilesetfilter)
 * [RevealsShroud](#revealsshroud)
 * [Health](#health)
@@ -2210,8 +2210,7 @@ Eject a ground soldier or a paratrooper while in the air.
 </table>
 
 ### ReturnOnIdle
-
-### FlyAwayOnIdle
+Return to a player owned RearmBuildings. If none available, head back to base and circle over it.
 
 ### AttackHeli
 <table>
@@ -2246,6 +2245,9 @@ Eject a ground soldier or a paratrooper while in the air.
 <tr><td>Speed</td><td>1</td><td>Integer</td><td></td></tr>
 <tr><td>LandableTerrainTypes</td><td></td><td>Multiple String</td><td></td></tr>
 </table>
+
+### FlyAwayOnIdle
+Leave the map when idle.
 
 ### TargetableAircraft
 <table>
@@ -2518,6 +2520,15 @@ Displays the fill status of PlayerResources with an extra sprite overlay on the 
 <tr><td>Sequence</td><td>resources</td><td>String</td><td>Sequence name to use </td></tr>
 </table>
 
+### RenderSprites
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
+</table>
+
 ### WithTurret
 Renders barrels for units with the Turreted trait.
 <table>
@@ -2706,6 +2717,15 @@ Displays an overlay whenever resources are harvested by the actor.
 <tr><td>OpenTerrainTypes</td><td>Clear</td><td>Multiple String</td><td></td></tr>
 <tr><td>OpenAnim</td><td>open</td><td>String</td><td></td></tr>
 <tr><td>UnloadAnim</td><td>unload</td><td>String</td><td></td></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
+<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
+</table>
+
+### RenderSimple
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
 <tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
 <tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
@@ -3029,24 +3049,6 @@ Can be used to make a unit partly uncontrollable by the player.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Except</td><td></td><td>Multiple String</td><td>Possible values include Attack, AttackMove, Guard, Move. </td></tr>
-</table>
-
-### RenderSprites
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
-</table>
-
-### RenderSimple
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### EditorTilesetFilter
