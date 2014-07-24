@@ -13,9 +13,12 @@ Next Release
 * Performance improvements [#5851, #5853, #5985]
 * Added much more flexibility to crate rewards [#5921]
 * Recompressed all loose SHPs [#5997]
+* New override parameter BuildAtProductionType [#6035]
 
 **Red Alert**
 * Gave MCVs a sligthly higher selection priority than buildings. [#6052]
+* Merged aircraft production queues. [#6035]
+* Fixed boats being built at the submarine pen instead of the shipyard and vice versa [#6035]
 
 **Tiberian Dawn:**
 
