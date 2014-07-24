@@ -24,6 +24,7 @@ Next Release
 
 * Fixed some broken tiles, added another original map [#6026]
 * Improved AI unit composition [#6007]
+* Fixed Atreides barracks build animation [#6042]
 
 
 release-20140722
