@@ -482,7 +482,7 @@ Sounds to play when killed.
 <tr><td>PipCount</td><td>7</td><td>Integer</td><td>How many squares to show the fill level. </td></tr>
 <tr><td>HarvestFacings</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>Resources</td><td></td><td>Multiple String</td><td>Which resources it can harvest. </td></tr>
-<tr><td>FullyLoadedSpeed</td><td>0,85</td><td>Real Number</td><td>How much it is slowed down when returning to the refinery. </td></tr>
+<tr><td>FullyLoadedSpeed</td><td>0.85</td><td>Real Number</td><td>How much it is slowed down when returning to the refinery. </td></tr>
 <tr><td>SearchFromProcRadius</td><td>24</td><td>Integer</td><td>Initial search radius (in cells) from the refinery that created us. </td></tr>
 <tr><td>SearchFromOrderRadius</td><td>12</td><td>Integer</td><td>Search radius (in cells) from the last harvest order location to find more resources. </td></tr>
 </table>
@@ -642,7 +642,7 @@ This actor has properties that upgrade when a specific criteria is met.
 <tr><td>ArmorMaxLevel</td><td>15</td><td>Integer</td><td></td></tr>
 <tr><td>ArmorModifier</td><td>0.2</td><td>Real Number</td><td></td></tr>
 <tr><td>SpeedMaxLevel</td><td>15</td><td>Integer</td><td></td></tr>
-<tr><td>SpeedModifier</td><td>0,2</td><td>Real Number</td><td></td></tr>
+<tr><td>SpeedModifier</td><td>0.2</td><td>Real Number</td><td></td></tr>
 </table>
 
 ### C4Demolition
@@ -667,7 +667,7 @@ This actor goes prone in an attempt to reduce damage.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ProneTime</td><td>100</td><td>Integer</td><td>How long should we remain in the prone position?Measured in game ticks. Default is 4 seconds. </td></tr>
-<tr><td>ProneSpeed</td><td>0,5</td><td>Real Number</td><td>How quickly we should go from standing to prone. </td></tr>
+<tr><td>ProneSpeed</td><td>0.5</td><td>Real Number</td><td>How quickly we should go from standing to prone. </td></tr>
 <tr><td>ProneOffset</td><td>85,0,-171</td><td>3D World Vector</td><td></td></tr>
 <tr><td>Turret</td><td>primary</td><td>String</td><td></td></tr>
 <tr><td>ROT</td><td>255</td><td>Integer</td><td>Rate of Turning </td></tr>
