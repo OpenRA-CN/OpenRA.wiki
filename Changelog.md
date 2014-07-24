@@ -18,6 +18,7 @@ Next Release
 
 * Adjusted Flame Tank balance [#6009]
 * Adjusted Stealth Tank balance [#6010]
+* Fixed MCV crates [#6044]
 
 **Dune 2000:**
 
