@@ -14,6 +14,7 @@ Next Release
 * Added much more flexibility to crate rewards [#5921]
 * Recompressed all loose SHPs [#5997]
 * New override parameter BuildAtProductionType [#6035]
+* Added MaxSpread parameter to warheads for more control over maximum area of damage [#5941]
 
 **Red Alert**
 * Gave MCVs a sligthly higher selection priority than buildings. [#6052]
@@ -26,6 +27,7 @@ Next Release
 * Adjusted Stealth Tank balance [#6010]
 * Fixed MCV crates [#6044]
 * Gave MCVs a sligthly higher selection priority than buildings. [#6052]
+* Increase damage within the hit area for Ion Cannon. [#5941]
 
 **Dune 2000:**
 
