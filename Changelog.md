@@ -4,7 +4,8 @@ Next Release
 **General Improvements (all mods):**
 
 * Added a flashing effect to actors before they are demolished by C4. [#5904]
-* Added more trait documentation [#5999]
+* Added more trait documentation. [#5999]
+* Increased the maximum replay speed. [#5850]
 
 **Engine:**
 
