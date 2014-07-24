@@ -14,11 +14,15 @@ Next Release
 * Added much more flexibility to crate rewards [#5921]
 * Recompressed all loose SHPs [#5997]
 
+**Red Alert**
+* Gave MCVs a sligthly higher selection priority than buildings. [#6052]
+
 **Tiberian Dawn:**
 
 * Adjusted Flame Tank balance [#6009]
 * Adjusted Stealth Tank balance [#6010]
 * Fixed MCV crates [#6044]
+* Gave MCVs a sligthly higher selection priority than buildings. [#6052]
 
 **Dune 2000:**
 
