@@ -6,6 +6,7 @@ Next Release
 * Added a flashing effect to actors before they are demolished by C4. [#5904]
 * Added more trait documentation. [#5999]
 * Increased the maximum replay speed. [#5850]
+* Lobby chat text field is focused by default. [#6053]
 
 **Engine:**
 
