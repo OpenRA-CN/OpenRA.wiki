@@ -36,6 +36,9 @@ Next Release
 * Improved AI unit composition [#6007]
 * Fixed Atreides barracks build animation [#6042]
 
+**General Modding**
+
+* Added `ClonesProducedUnits` trait that implements the RA2 cloning vat logic. [#5910]
 
 release-20140722
 -----------------
