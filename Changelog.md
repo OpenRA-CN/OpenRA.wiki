@@ -8,6 +8,7 @@ Next Release
 * Added more trait documentation. [#5999]
 * Increased the maximum replay speed. [#5850]
 * Lobby chat text field is focused by default. [#6053]
+
 **Engine:**
 
 * Made infantry sequence names configurable. [#5973]
