@@ -19,6 +19,8 @@ Next Release
 * New override parameter BuildAtProductionType. [#6035]
 * Added MaxSpread parameter to warheads for more control over maximum area of damage. [#5941]
 * Fixed actors not being removed from control groups when captured. [#5991]
+* Fixed aircraft shooting missiles from outside the map that get immediately destroyed. [#5993]
+* Fixed unselectable aircraft outside the map borders. [#5993]
 
 **Red Alert**
 * Gave MCVs a sligthly higher selection priority than buildings. [#6052]
