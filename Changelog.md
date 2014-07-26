@@ -13,6 +13,7 @@ Next Release
 * Made infantry sequence names configurable. [#5973]
 * Performance improvements. [#5851, #5853, #5985]
 * Added much more flexibility to crate rewards. [#5921]
+* Added support for selling non-building actors. [#6065]
 * Recompressed all loose SHPs. [#5997]
 * New override parameter BuildAtProductionType. [#6035]
 * Added MaxSpread parameter to warheads for more control over maximum area of damage. [#5941]
