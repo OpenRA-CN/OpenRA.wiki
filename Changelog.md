@@ -10,31 +10,31 @@ Next Release
 
 **Engine:**
 
-* Made infantry sequence names configurable [#5973]
-* Performance improvements [#5851, #5853, #5985]
-* Added much more flexibility to crate rewards [#5921]
-* Recompressed all loose SHPs [#5997]
-* New override parameter BuildAtProductionType [#6035]
-* Added MaxSpread parameter to warheads for more control over maximum area of damage [#5941]
+* Made infantry sequence names configurable. [#5973]
+* Performance improvements. [#5851, #5853, #5985]
+* Added much more flexibility to crate rewards. [#5921]
+* Recompressed all loose SHPs. [#5997]
+* New override parameter BuildAtProductionType. [#6035]
+* Added MaxSpread parameter to warheads for more control over maximum area of damage. [#5941]
 
 **Red Alert**
 * Gave MCVs a sligthly higher selection priority than buildings. [#6052]
 * Merged aircraft production queues. [#6035]
-* Fixed boats being built at the submarine pen instead of the shipyard and vice versa [#6035]
+* Fixed boats being built at the submarine pen instead of the shipyard and vice versa. [#6035]
 
 **Tiberian Dawn:**
 
-* Adjusted Flame Tank balance [#6009]
-* Adjusted Stealth Tank balance [#6010]
-* Fixed MCV crates [#6044]
+* Adjusted Flame Tank balance. [#6009]
+* Adjusted Stealth Tank balance. [#6010]
+* Fixed MCV crates. [#6044]
 * Gave MCVs a sligthly higher selection priority than buildings. [#6052]
 * Increase damage within the hit area for Ion Cannon. [#5941]
 
 **Dune 2000:**
 
-* Fixed some broken tiles, added another original map [#6026]
-* Improved AI unit composition [#6007]
-* Fixed Atreides barracks build animation [#6042]
+* Fixed some broken tiles, added another original map. [#6026]
+* Improved AI unit composition. [#6007]
+* Fixed Atreides barracks build animation. [#6042]
 
 **General Modding**
 
