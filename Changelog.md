@@ -26,6 +26,7 @@ Next Release
 * Gave MCVs a sligthly higher selection priority than buildings. [#6052]
 * Merged aircraft production queues. [#6035]
 * Fixed boats being built at the submarine pen instead of the shipyard and vice versa. [#6035]
+* Fixed cloaked units getting detected by chronosphere or iron curtain cursors [#6074]
 
 **Tiberian Dawn:**
 
