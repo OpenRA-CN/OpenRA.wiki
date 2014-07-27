@@ -66,10 +66,12 @@ Copy all native DLLs from [thirdparty\windows](https://github.com/OpenRA/OpenRA/
 In order to build and package OpenRA you will need to install the following dependencies. Most Linux distributions will include packages for these - Mac users should install these manually.
 * [Mono framework](http://www.go-mono.com/mono-downloads/download.html)
 * [SDL 2](http://www.libsdl.org/download-2.0.php)
+* [Lua 5.1](http://www.lua.org/)
 
 The preferred method of compiling the code is using make. MonoDevelop / Xamarin Studio are useful IDEs, but the `xbuild` configuration leaves much to be desired.
 
 From a terminal in the OpenRA source directory:
+* `./configure` to configure the paths to the system lua library.
 * Copy the thirdparty DLLs to the working directory:
 `make dependencies`
 * Build the source:
