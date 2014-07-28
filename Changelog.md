@@ -28,6 +28,7 @@ Next Release
 * Fixed boats being built at the submarine pen instead of the shipyard and vice versa. [#6035]
 * Fixed cloaked units getting detected by chronosphere or iron curtain cursors [#6074]
 * Fixed MAD tanks misbehaving with multiple deploy orders [#6094]
+* Gave repulsion to all aircraft instead of helicopters only [#6087]
 
 **Tiberian Dawn:**
 
