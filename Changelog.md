@@ -41,6 +41,7 @@ Next Release
 * Fixed some broken tiles, added another original map. [#6026]
 * Improved AI unit composition. [#6007]
 * Fixed Atreides barracks build animation. [#6042]
+* Added a new Arrakis logo for load screen and mod chooser. [#6091]
 
 **General Modding**
 
