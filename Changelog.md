@@ -9,47 +9,42 @@ Next Release
 * Increased the maximum replay speed. [#5850]
 * Lobby chat text field is focused by default. [#6053]
 * Fixed AI not repairing buildings if struck by support powers. [#6085]
-
-**Engine:**
-
-* Made infantry sequence names configurable. [#5973]
-* Performance improvements. [#5851, #5853, #5985]
-* Added much more flexibility to crate rewards. [#5921]
-* Added support for selling non-building actors. [#6065]
 * Recompressed all loose SHPs. [#5997]
-* New override parameter BuildAtProductionType. [#6035]
-* Added MaxSpread parameter to warheads for more control over maximum area of damage. [#5941]
 * Fixed actors not being removed from control groups when captured. [#5991]
 * Fixed aircraft shooting missiles from outside the map that get immediately destroyed. [#5993]
 * Fixed unselectable aircraft outside the map borders. [#5993]
+* Fixed buildings being selected when drag-selecting an MCV. [#6052]
 
 **Red Alert**
-* Gave MCVs a sligthly higher selection priority than buildings. [#6052]
-* Merged aircraft production queues. [#6035]
+
 * Fixed boats being built at the submarine pen instead of the shipyard and vice versa. [#6035]
 * Fixed cloaked units getting detected by chronosphere or iron curtain cursors [#6074]
 * Fixed MAD tanks misbehaving with multiple deploy orders [#6094]
-* Gave repulsion to all aircraft instead of helicopters only [#6087]
+* Fixed aircraft flight separation. [#6087]* Changed Planes/Helicopters to build from the same production queue. [#6035]
 
 **Tiberian Dawn:**
 
 * Adjusted Flame Tank balance. [#6009]
 * Adjusted Stealth Tank balance. [#6010]
-* Fixed MCV crates. [#6044]
 * Fixed a map glitch in Sea & Cake. [#6088]
-* Gave MCVs a sligthly higher selection priority than buildings. [#6052]
 * Increase damage within the hit area for Ion Cannon. [#5941]
 
 **Dune 2000:**
 
 * Fixed some broken tiles, added another original map. [#6026]
-* Improved AI unit composition. [#6007]
 * Fixed Atreides barracks build animation. [#6042]
+* Improved AI unit composition. [#6007]
 * Added a new Arrakis logo for load screen and mod chooser. [#6091]
 
-**General Modding**
+**Engine / Modding:**
 
+* Added much more flexibility to crate rewards. [#5921]
+* Added support for selling non-building actors. [#6065]
+* Added BuildAtProductionType parameter to restrict production to a specific factory. [#6035]
+* Added MaxSpread parameter to warheads for more control over maximum area of damage. [#5941]
 * Added `ClonesProducedUnits` trait that implements the RA2 cloning vat logic. [#5910]
+* Improved configurability of infantry sequences. [#5973]
+* Improved performance. [#5851, #5853, #5985]
 
 release-20140722
 -----------------
