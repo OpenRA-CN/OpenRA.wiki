@@ -21,6 +21,7 @@ Next Release
 * Fixed cloaked units getting detected by chronosphere or iron curtain cursors [#6074]
 * Fixed MAD tanks misbehaving with multiple deploy orders [#6094]
 * Fixed aircraft flight separation. [#6087]
+* Added Soviet kennel for training dogs. [#6070]
 * Changed Planes/Helicopters to build from the same production queue. [#6035]
 
 **Tiberian Dawn:**
