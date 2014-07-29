@@ -20,7 +20,8 @@ Next Release
 * Fixed boats being built at the submarine pen instead of the shipyard and vice versa. [#6035]
 * Fixed cloaked units getting detected by chronosphere or iron curtain cursors [#6074]
 * Fixed MAD tanks misbehaving with multiple deploy orders [#6094]
-* Fixed aircraft flight separation. [#6087]* Changed Planes/Helicopters to build from the same production queue. [#6035]
+* Fixed aircraft flight separation. [#6087]
+* Changed Planes/Helicopters to build from the same production queue. [#6035]
 
 **Tiberian Dawn:**
 
