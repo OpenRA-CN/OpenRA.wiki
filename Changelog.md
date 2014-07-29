@@ -36,6 +36,7 @@ Next Release
 * Adjusted Flame Tank balance. [#6009]
 * Adjusted Stealth Tank balance. [#6010]
 * Fixed MCV crates. [#6044]
+* Fixed a map glitch in Sea & Cake. [#6088]
 * Gave MCVs a sligthly higher selection priority than buildings. [#6052]
 * Increase damage within the hit area for Ion Cannon. [#5941]
 
