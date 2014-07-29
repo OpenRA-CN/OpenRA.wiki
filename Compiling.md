@@ -22,7 +22,7 @@ Fork the repo on GitHub then clone it locally and set up your pushurl.
 
 Now add upstream so you can track it:
 ```bash
-	git remote add openra -f git://github.com/OpenRA/OpenRA.git
+	git remote add upstream -f git://github.com/OpenRA/OpenRA.git
 ```
 
 Do the same for any other repos you want to track.
@@ -30,7 +30,7 @@ Do the same for any other repos you want to track.
 Now sync with upstream:
 ```bash
 	git fetch --all
-	git checkout openra/bleed
+	git checkout upstream/bleed
 ```
 
 To work on something:
@@ -42,7 +42,7 @@ To work on something:
 Before publishing your changes it's a good idea to `rebase` them up to the latest upstream version:
 ```bash
 	git fetch --all
-	git rebase openra/bleed
+	git rebase upstream/bleed
 ```
 
 Now test that it still works. If so publish your changes:
