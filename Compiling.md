@@ -30,7 +30,7 @@ Do the same for any other repos you want to track.
 Now sync with upstream:
 ```bash
 	git fetch --all
-	git checkout bleed
+	git checkout upstream/bleed
 ```
 
 To work on something:
