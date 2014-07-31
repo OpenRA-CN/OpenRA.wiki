@@ -47,6 +47,8 @@ Next Release
 * Added `ClonesProducedUnits` trait that implements the RA2 cloning vat logic. [#5910]
 * Improved configurability of infantry sequences. [#5973]
 * Improved performance. [#5851, #5853, #5985]
+* Fixed disabling shroud breaking the select actor hotkeys. [#6098]
+
 
 release-20140722
 -----------------
