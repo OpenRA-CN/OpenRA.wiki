@@ -1,1 +1,1 @@
-WIP
+A guide for those not familiar with Git or other open source projects, and how to contribute to OpenRA.
