@@ -14,6 +14,7 @@ Next Release
 * Fixed aircraft shooting missiles from outside the map that get immediately destroyed. [#5993]
 * Fixed unselectable aircraft outside the map borders. [#5993]
 * Fixed buildings being selected when drag-selecting an MCV. [#6052]
+* Added change notifications for lobby options to avoid surprises. [#6108]
 
 **Red Alert**
 
