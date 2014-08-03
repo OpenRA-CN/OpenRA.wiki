@@ -2,7 +2,7 @@ A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub,
 
 **TODO**
 - Add Mac/Linux requirements.
-- "make test" might not be descriptive enough (provide a link to Compiling section?)
+- "make test" might not be descriptive enough (provide a link to Compiling section, which may need improving?)
 - A better explanation of tags?
 
 ## **What you need**
@@ -85,9 +85,10 @@ If you're up to date, you'll see: `Your branch is up-to-date with 'upstream/blee
 
 If you're behind, you'll see: `Your branch is behind 'upstream/bleed' by # commits, and can be fast-forwarded`. 
 
-When behind there are two options, *pull* and *rebase*. A Git *pull* attempts to pull down changes that have occurred since you last pulled (or cloned, if never pulled). A Git *rebase* attempts to pull down changes, but then re-apply any changes you already made. Although *pull* and *rebase* are seperate commands, there's a 2-in-1 solution with this command:
+We recommend that you perform a Git rebase by executing these two commands:
 ```
-git pull --rebase upstream bleed
+git fetch origin
+git rebase origin/bleed
 ```
 > TIP: You may run into a merge conflict, which means that your committed code has a conflicting change with other code that has changed in `upstream`. Unfortunately at this time we do not have documentation on how to solve merge conflicts, but the internet does - feel free to ask IRC for questions.
 
