@@ -210,7 +210,7 @@ You may be asked to update your pull request if:
 
 **1. Code does not compile** - OpenRA's repository is set up to automatically compile pull requests, using a utility named [Travis CI](https://travis-ci.org/OpenRA/OpenRA). This ensures that your code actually builds, and it passes automated tests that are put in place. 
 
-You can tell this happens if you see this on your pull request:
+You can tell the build has failed if you see this on your pull request:
 > ![](http://i.imgur.com/qoSqIDf.png)
 
 If this occurs, a reviewer may leave a message on your pull request about what the problem was. If you are interested in finding out for yourself, you can attempt to read the Travis CI build log, ask someone, or try building the code for yourself again.
