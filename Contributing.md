@@ -4,6 +4,7 @@ A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub,
 - Add Mac/Linux requirements
 - Complete section for pull requests
 - "make test" might not be descriptive enough (provide a link to Compiling section?)
+- Add a picture for a broken travis CI build
 
 ## **What you need**
 - A GitHub account (this website!)
@@ -177,17 +178,6 @@ Once satisfied, click the *Create Pull Request* button. You will be transported 
 
 You are still fine to create the pull request. This happens when your branch is not rebased with the latest copy of OpenRA's `bleed` branch. See [this section of the guide](https://github.com/OpenRA/OpenRA/wiki/Contributing#keeping-up-to-date-rebasing) for an overview of rebase if required, and continue on with the guide.
 
-You will however be asked to rebase your changes. If you type these commands (while on your branch):
-```
-git pull --rebase origin bleed
-git push origin myfeature --force
-```
-> TIP: `--force` in a push will overwrite history, be careful!
-
-> TIP: `myfeature` refers to your branch name.
-
-You should see Git pull down the latest changes, but then also add `Applying:` messages if successful when merging.
-
 ## **Updating a Pull Request**
 You may be asked to update your pull request if:
 
@@ -197,28 +187,38 @@ You may be asked to update your pull request if:
 4. Code has a design problem
 5. Your branch is no longer up to date with OpenRA's `bleed` branch
 
-**1. Code does not compile**
-OpenRA's repository is set up to automatically compile pull requests, using a utility named [Travis CI](https://travis-ci.org/OpenRA/OpenRA). This ensures that your code actually builds, and it passes automated tests that are put in place. If this occurs, a reviewer may leave a message on your pull request about what the problem was. If you are interested in finding out for yourself, you can attempt to read the Travis CI build log, ask someone, or try building the code for yourself again.
+**1. Code does not compile** - OpenRA's repository is set up to automatically compile pull requests, using a utility named [Travis CI](https://travis-ci.org/OpenRA/OpenRA). This ensures that your code actually builds, and it passes automated tests that are put in place. 
 
-**2. Code style violations**
-Review the [coding standard](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard). It may not follow your personal standard, but this is common among any established code base.
+You can tell this happens if you see this on your pull request:
+> ![](http://i.imgur.com/4ttKQNl.png)
 
-**3. Bugs found**
-Feel free to ask questions for help if you're unsure how to fix a bug that is found by a reviewer.
+If this occurs, a reviewer may leave a message on your pull request about what the problem was. If you are interested in finding out for yourself, you can attempt to read the Travis CI build log, ask someone, or try building the code for yourself again.
 
-**4. Code design problem**
-Your patch may work but it might not be in the best interest of the engine in the long run. You may be asked to change your code to work a bit differently. Work with the reviewer on the pull request (or even better in IRC) if you have questions.
+**2. Code style violations** - Review the [coding standard](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard). It may not follow your personal standard, but this is common among any established code base.
 
-**5. Rebase required**
-You can tell if a rebase is required on your pull request page, you will see this:
->
+**3. Bugs found** - Feel free to ask questions for help if you're unsure how to fix a bug that is found by a reviewer.
 
-If you rebase successfully, you will see this:
->
+**4. Code design problem** - Your patch may work but it might not be in the best interest of the engine in the long run. You may be asked to change your code to work a bit differently. Work with the reviewer on the pull request (or even better in IRC) if you have questions.
 
-TODO: overview of the review process - two reviewers, squashing commits and rebasing if required
-TODO: common changes requested
-TODO: expect PRs to be fully tested beforehand
+**5. Rebase required** - You can be asked to rebase your changes. If a rebase is required, on your pull request page you will see: 
+> ![](http://i.imgur.com/sFt9JKv)
+
+If you type these git commands (while on your branch):
+```
+git pull --rebase origin bleed
+git push origin myfeature --force
+```
+> TIP: `--force` in a push will overwrite history, be careful!
+
+> TIP: `myfeature` refers to your branch name.
+
+You should see Git pull down the latest changes, but then also add `Applying:` messages to your commits. This is applying your commit messages after pulling down the latest copy of `bleed`.
+
+Visit your pull request page again -- if you have rebased successfully, you will see: 
+> ![](http://i.imgur.com/y9rj6X7.png)
 
 ## **Pull Request Process**
 TODO: Incomplete
+TODO: overview of the review process - two reviewers, squashing commits and rebasing if required
+TODO: common changes requested
+TODO: expect PRs to be fully tested beforehand
