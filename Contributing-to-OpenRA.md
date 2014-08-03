@@ -12,7 +12,7 @@ A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub,
  - Linux: ?
 
 ## **GitHub account setup**
-**TIP: If you are interested in purely compiling the code, and not contributing, feel free to skip to the Cloning step, replacing `$YOU` with `OpenRA`, then skip to the Compiling section**.
+**TIP: If you are interested purely in compiling the code, and not contributing, feel free to skip to the Cloning step, replacing `$YOU` with `OpenRA`, then skip to the Compiling section**.
 
 ### **Forking**
 The first step for new contributors is to *fork* the OpenRA repository. Forking creates a copy of the repository that belongs to your GitHub account. As an example, [this](https://github.com/pchote/OpenRA) is one of the developer's forks; they are free to make any changes to their repository, having no effect on the OpenRA repository. At a later point they may ask to create a pull request to merge their changes to the OpenRA repository. This does not put any code on your machine, so the next step is to start using git.
@@ -91,20 +91,23 @@ Please see the [Compiling -> Test your changes](https://github.com/OpenRA/OpenRA
 ## **Creating a commit**
 **Branching**
 
-Work can be done entirely on your `bleed` branch, but it's advised to switch to different branches when working on different features or bugfix. Developers will have many branches (and won't follow the master/next/bleed exactly). These branches can be explored by visiting a developer's GitHub OpenRA repository and clicking the "Branches" drop down list. 
+Work can be done entirely on your `bleed` branch, but it's advised to switch to different branches when working on different features or bugfixes. Developers will have many branches (and don't follow the master/next/bleed structure in the OpenRA repository). These branches can be explored by visiting a developer's GitHub OpenRA repository and clicking the "Branches" drop down list. 
 
-Here's a way to make sure you create a branch based off of bleed, and change to it:
+Here's a way to make sure you create a branch based off of the latest OpenRA repository bleed, and change to it:
 ```
+git fetch upstream
 git checkout -b upstream/myfeature
 ```
+This creates the branch `myfeature` and moves you into it.
+> TIP: This branch won't be visible on GitHub until you push it (mentioned later on).
 
 **Committing**
 
 Assuming that:
-- your branch is up to date,
-- and you've made the code changes you want,
-- and (if you intend to submit a pull request) your code follows the [OpenRA Coding Standard](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard),
-you can prepare a commit. Type `git status` to see the staged changes you have. It will mention there are files not staged for a commit. There's two ways to do the commit:
+- Your branch is up to date,
+- And you've made the code changes you want,
+- And (if you intend to submit a pull request) your code follows the [OpenRA Coding Standard](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard),
+You can prepare a commit. Type `git status` to see the staged changes you have. It will mention there are files not staged for a commit. There's two ways to do the commit:
 
 1) If all of the files modified need to be committed, you can type
 ```
@@ -136,3 +139,4 @@ TODO: Incomplete
 Sometimes your pull request may no longer be mergable, if other pull requests come in before it. You will be asked at this point to *rebase* your changes (see rebasing above)
 
 TODO: overview of the review process - two reviewers, squashing commits and rebasing if required
+TODO: common changes requested
