@@ -3,6 +3,7 @@ A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub,
 **TODO**
 - "make test" might not be descriptive enough (provide a link to Compiling section, which may need improving?)
 - A better explanation of pull request tags?
+- Move images onto OpenRA's wiki (off imgur)
 
 ## **What you need**
 - A GitHub account (this website!)
