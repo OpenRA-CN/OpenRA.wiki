@@ -140,3 +140,4 @@ Sometimes your pull request may no longer be mergable, if other pull requests co
 
 TODO: overview of the review process - two reviewers, squashing commits and rebasing if required
 TODO: common changes requested
+TODO: expect PRs to be fully tested beforehand
