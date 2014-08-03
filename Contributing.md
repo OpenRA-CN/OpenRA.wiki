@@ -1,6 +1,8 @@
 A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub, source control, or open source projects.
 
-**TODO: Move any images to the OpenRA wiki**
+**TODO**
+- Add Mac/Linux utilities
+- Complete section for pull requests
 
 ## **What you need**
 - A GitHub account (this website!)
