@@ -32,12 +32,10 @@ git config --global user.email you@example.com
 
 ### **Cloning**
 To get the source code on your machine and change to that directory, type these two commands: 
-
 ```bash
 git clone http://github.com/$YOU/OpenRA.git
 cd OpenRA
 ```
-
 > TIP: On Windows, this code lives in `C:\Users\$YOU\OpenRA\`
 
 ### **Remotes** 
@@ -46,15 +44,14 @@ Add a remote for the main OpenRA repository, named `upstream`. Type this command
 git remote add upstream http://github.com/OpenRA/OpenRA.git
 ```
 Another remote named `origin` was added when you performed the clone, which points to your own repository.
-
-> TIP: Git can interact with other GitHub repositories by providing either a path to the repository, or the remote name. The `upstream` remote that was just set up points to the `http://github.com/OpenRA/OpenRA.git` path. Both could be used interchangeably. You can also add remotes for other developers' repositories as well if desired. To see a list of configured remotes type `git remote -v`.
+> TIP: Git can interact with other GitHub repositories by providing either a path to the repository, or the remote name. The `upstream` remote that was just set up points to the `http://github.com/OpenRA/OpenRA.git` path. Both could be used interchangeably. You can also add remotes for other developers' repositories as well if desired. 
+TIP: To see a list of configured remotes type `git remote -v`.
 
 ### **Fetching** 
 Ensure your copy of Git is up to date with all the various commits / branches / tags that exist in the OpenRA repository on GitHub by entering this command:
 ```
 git fetch --all
 ```
-
 > TIP: At this point in time your code is probably up to date regardless. For future fetches, you should only need to use `git fetch upstream`.
 
 ### **Status check**
@@ -63,24 +60,79 @@ To make sure everything is good, type this command:
 git status
 ```
 You should see `On branch master` and `Your branch is up-to-date with origin/master`. 
-> TIP: Your `master` branch will be identical to the OpenRA repository's `bleed` branch.
+> TIP: Your `master` branch will be identical to the OpenRA repository's `bleed` branch at this time.
 
-## **OpenRA Code Repository**
-The OpenRA repository has three branches:
+### **Changing branches**
+It's recommended (but not necessary) to work against the `bleed` branch, so type this command to switch to this branch:
+```
+git checkout bleed
+```
+You should see the message `Switched bleed set up to track remote branch bleed from upstream.` and `Switched to a new branch 'bleed'`.
+> The OpenRA repository has three branches:
 - Master (contains code and tags for releases).
 - Next (contains code and tags for playtests).
 - Bleed (contains code at the latest state).
 
-When contributing to OpenRA, you should work against `bleed` as it's the most recent copy of code.
+## **Keeping up to date**
+Your copy of the code will eventually fall behind and no longer be the most recent. If you are curious if your `bleed` branch has fallen behind, type `git status`.
+
+If you're up to date, you'll see: `Your branch is up-to-date with 'upstream/bleed'`.
+
+If you're behind, you'll see: `Your branch is behind 'upstream/bleed' by # commits, and can be fast-forwarded`. 
+
+When behind there are two options, *pull* and *rebase*. A Git *pull* attempts to pull down changes that have occurred since you last pulled (or cloned, if never pulled). A Git *rebase* attempts to pull down changes, but then re-apply any pending changes you already have. Although *pull* and *rebase* are seperate commands, there's a 2-in-1 solution. If you need to update, type this single command:
+```
+git pull --rebase upstream bleed
+```
+> TIP: You may run into a merge conflict, which means that your committed code has a conflicting change with other code that has changed in `upstream`. Unfortunately at this time we do not have documentation on how to solve merge conflicts - feel free to contact us on IRC.
 
 ## **Compiling**
 Please see the [Compiling -> Test your changes](https://github.com/OpenRA/OpenRA/wiki/Compiling#test-your-changes) wiki page for how to build.
 
-## **Creating a patch**
-Assuming the copy of `bleed` to work on is up to date...
+## **Creating a commit**
+**Branching**
+
+Work can be done entirely on your `bleed` branch, but it's advised to switch to different branches when working on different features or bugfix. Developers will have many branches (and won't follow the master/next/bleed exactly). Here are two options to create a new branch:
+
+1) Before starting, change to a different branch and work there by typing these commands:
+```
+git branch myfeature
+git checkout myfeature
+```
+This creates a new branch named `myfeature`, and moves you into it from `bleed`.
+
+2) After you've already made a commit, you can accomplish the above by typing this one command:
+```
+git checkout -b myfeature
+```
+This creates a new branch named `myfeature`, and moves you into it from `bleed`, but with keeping any changes you may have made before.
+
+**Committing**
+
+Assuming that:
+- your branch is up to date,
+- and you've made the code changes you want,
+- and (if you intend to submit a pull request) your code follows the [OpenRA Coding Standard](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard),
+you can prepare a commit. Type `git status` to see the staged changes you have. It will mention there are files not staged for a commit. There's two ways to do the commit:
+
+1) If all of the files modified need to be committed, you can type
+```
+git commit -a -m "Added brand new feature"
+```
+2) If you want to only commit certain files, you can type commands similar to this:
+```
+git add file1
+git add file2
+git commit -m "Added brand new feature"
+```
+> TIP: `git rm file1` removes a file from staging.
 
 ## **Pushing to GitHub**
-TODO
+Once your patch has been committed to your local OpenRA repository, it still isn't visible on your GitHub repository. To do this type the command:
+```
+git push origin myfeature
+```
+You can see this is successful by navigating to your GitHub page and clicking the Branches drop down list.
 
 ## **Creating a Pull Request**
 TODO
