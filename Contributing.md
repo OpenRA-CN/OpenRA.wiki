@@ -11,7 +11,7 @@ A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub,
  - Mac: ?
  - Linux: ?
 - C# IDE (if you intend on modifying code)
- - Windows: Visual Studio 2012/2013 (Express and up)
+ - Windows: Visual Studio 2012/2013 ([Express](http://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx) and up)
  - Mac: ?
  - Linux: ?
 
