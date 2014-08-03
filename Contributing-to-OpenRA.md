@@ -41,11 +41,11 @@ cd OpenRA
 > TIP: On Windows, this code lives in `C:\Users\$YOU\OpenRA\`
 
 ### **Remotes** 
-Add a remote for your own repository and the main OpenRA repository. Type these two commands:
+Add a remote for the main OpenRA repository, named `upstream`. Type this command:
 ```bash
-git remote add origin http://github.com/$YOU/OpenRA.git
 git remote add upstream http://github.com/OpenRA/OpenRA.git
 ```
+Another remote named `origin` was added when you performed the clone, which points to your own repository.
 
 > TIP: Git can interact with other GitHub repositories by providing either a path to the repository, or the remote name. The `upstream` remote that was just set up points to the `http://github.com/OpenRA/OpenRA.git` path. Both could be used interchangeably. You can also add remotes for other developers' repositories as well if desired. To see a list of configured remotes type `git remote -v`.
 
@@ -56,6 +56,14 @@ git fetch --all
 ```
 
 > TIP: At this point in time your code is probably up to date regardless. For future fetches, you should only need to use `git fetch upstream`.
+
+### **Safety check**
+To make sure everything is good, type this command:
+```
+git status
+```
+You should see `Your branch is up-to-date with origin/master`
+
 
 ## **Compiling**
 Please see the [Compiling -> Test your changes](https://github.com/OpenRA/OpenRA/wiki/Compiling#test-your-changes) wiki page.
