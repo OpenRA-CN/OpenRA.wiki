@@ -6,7 +6,9 @@ For your convenience this repository supports [EditorConfig](http://editorconfig
 
 * Use tabs for indentation, not spaces.
 * Use `var` when declaring temporary variables inside methods.
-* Type names are PascalCase.
+* Type, property, and method names are always PascalCase
+* Private variable names are camelCase
+* Public variable names are PascalCase.
 * Keep functions short, and return early instead of nesting conditionals.
 * Braces around code blocks should reside on their own line, and should be omitted if the block contains a single statement.  The exception to this rule is when there is a short statement (such as a property definition) where the entire statement can reside on a single line.
 * Avoid excessive parenthesis around calculations.  StyleCop will flag this error.
