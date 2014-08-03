@@ -26,6 +26,7 @@ Next Release
 * Added Soviet kennel for training dogs. [#6070]
 * Changed Planes/Helicopters to build from the same production queue. [#6035]
 * Added user-configurable hotkeys to the build palette tabs. [#6129]
+* Fixed tesla coil not firing when locked onto a previous target out of range. [#6127]
 
 **Tiberian Dawn:**
 
@@ -34,6 +35,7 @@ Next Release
 * Fixed a map glitch in Sea & Cake. [#6088]
 * Increase damage within the hit area for Ion Cannon. [#5941]
 * Added build palette hotkeys. [#6129]
+* Fixed obelisk not firing when locked onto a previous target out of range. [#6127]
 
 **Dune 2000:**
 
