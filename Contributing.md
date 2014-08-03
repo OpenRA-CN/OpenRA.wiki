@@ -44,7 +44,8 @@ git remote add upstream http://github.com/OpenRA/OpenRA.git
 ```
 Another remote named `origin` was added when you performed the clone, which points to your own repository.
 > TIP: Git can interact with other GitHub repositories by providing either a path to the repository, or the remote name. The `upstream` remote that was just set up points to the `http://github.com/OpenRA/OpenRA.git` path. Both could be used interchangeably. You can also add remotes for other developers' repositories as well if desired. 
-TIP: To see a list of configured remotes type `git remote -v`.
+
+> TIP: To see a list of configured remotes type `git remote -v`.
 
 ### **Fetching** 
 Ensure your copy of Git is up to date with all the various commits / branches / tags that exist in the OpenRA repository on GitHub by entering this command:
