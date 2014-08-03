@@ -3,6 +3,7 @@ A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub,
 **TODO**
 - Add Mac/Linux requirements
 - Complete section for pull requests
+- "make test" might not be descriptive enough (provide a link to Compiling section?)
 
 ## **What you need**
 - A GitHub account (this website!)
@@ -77,7 +78,7 @@ You should see the message `Switched bleed set up to track remote branch bleed f
 - Next (contains code and tags for playtests).
 - Bleed (contains code at the latest state).
 
-### **Keeping up to date**
+### **Keeping up to date (rebasing)**
 Your copy of the code will eventually fall behind and no longer be the most recent. If you are curious if your `bleed` branch has fallen behind, type `git status`.
 
 If you're up to date, you'll see: `Your branch is up-to-date with 'upstream/bleed'`.
@@ -133,7 +134,7 @@ git push origin myfeature
 ```
 You should see a message like `[new branch] myfeature -> myfeature`. You can see this is successful by navigating to your GitHub page and clicking the Branches drop down list.
 
-### **Pull Requests**
+## **Pull Requests**
 You can save some work (both for us, and for yourself) by making sure that your pull request passes the following checklist _before_ creating your pull request:
 
 - Have you considered how your changes integrate with the rest of the game? You may be asked to rethink your approach if it interacts badly with other systems.
@@ -141,11 +142,9 @@ You can save some work (both for us, and for yourself) by making sure that your 
 - Do your changes conform to the [OpenRA coding standard](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard)?
 - Does it pass our lint test suite (run via `make test`)?
 
-If you're satisfied with your patch, then feel free to create a pull request.
+If so, and you're satisfied with your patch, then feel free to create a pull request.
 
 ### **Creating a Pull Request**
-TODO: Incomplete
-
 There are two ways to create a pull request.
 
 1) If you open the [OpenRA repository page](https://github.com/OpenRA/OpenRA) you should see a button called `Compare & pull request` that wasn't there before. 
@@ -168,9 +167,15 @@ Ensure the base refers to OpenRA's bleed branch, while the head refers to your o
 > Example pull request by user `cjshmyr` for their `returntobase` branch
 > ![](http://i.imgur.com/d9yWwZa.png)
 
+Also worth paying attention to is that the commit history below matches your branch (there aren't any extra commits that shouldn't be there). Sometimes when a pull request is incorrectly set up, you will see several other peoples' commits too.
+
+Once satisfied, click the *Create Pull Request* button
 
 ### **Common Questions**
-TODO: Incomplete
+**What is this "We can't automatically merge these branches" message when I'm creating a pull request?**
+> ![](http://i.imgur.com/lmkcVgJ.png)
+
+This happens when your branch is not rebased with the latest copy of OpenRA/bleed. See 
 
 ## **Updating a Pull Request**
 TODO: Incomplete
