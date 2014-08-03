@@ -77,7 +77,7 @@ You should see the message `Switched bleed set up to track remote branch bleed f
 - Next (contains code and tags for playtests).
 - Bleed (contains code at the latest state).
 
-## **Keeping up to date**
+### **Keeping up to date**
 Your copy of the code will eventually fall behind and no longer be the most recent. If you are curious if your `bleed` branch has fallen behind, type `git status`.
 
 If you're up to date, you'll see: `Your branch is up-to-date with 'upstream/bleed'`.
@@ -94,7 +94,7 @@ git pull --rebase upstream bleed
 Please see the [Compiling -> Test your changes](https://github.com/OpenRA/OpenRA/wiki/Compiling#test-your-changes) wiki page for how to build.
 
 ## **Creating a commit**
-**Branching**
+### **Branching**
 
 Work can be done entirely on your `bleed` branch, but it's advised to switch to different branches when working on different features or bugfixes. Developers will have many branches (and don't follow the master/next/bleed structure in the OpenRA repository). These branches can be explored by visiting a developer's GitHub OpenRA repository and clicking the "Branches" drop down list. 
 
@@ -106,7 +106,7 @@ git checkout -b upstream/myfeature
 This creates the branch `myfeature` and moves you into it.
 > TIP: This branch won't be visible on GitHub until you push it (mentioned later on).
 
-**Committing**
+### **Committing**
 
 Assuming that:
 - Your branch is up to date,
@@ -143,7 +143,7 @@ You can save some work (both for us, and for yourself) by making sure that your 
 
 If you're satisfied with your patch, then feel free to create a pull request.
 
-## **Creating a Pull Request**
+### **Creating a Pull Request**
 TODO: Incomplete
 
 There are two ways to create a pull request.
@@ -169,7 +169,7 @@ Ensure the base refers to OpenRA's bleed branch, while the head refers to your o
 > ![](http://i.imgur.com/d9yWwZa.png)
 
 
-## **Common Questions**
+### **Common Questions**
 TODO: Incomplete
 
 ## **Updating a Pull Request**
