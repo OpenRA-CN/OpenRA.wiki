@@ -95,7 +95,7 @@ Work can be done entirely on your `bleed` branch, but it's advised to switch to 
 
 Here's a way to make sure you create a branch based off of bleed, and change to it:
 ```
-git checkout -b origin/myfeature
+git checkout -b upstream/myfeature
 ```
 
 **Committing**
