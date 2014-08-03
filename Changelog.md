@@ -55,6 +55,7 @@ Next Release
 * Improved configurability of infantry sequences. [#5973]
 * Improved performance. [#5851, #5853, #5985]
 * Fixed disabling shroud breaking the select actor hotkeys. [#6098]
+* Added support for custom warhead types. [#6030]
 
 
 release-20140722
