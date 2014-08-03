@@ -58,7 +58,7 @@ git fetch --all
 > TIP: At this point in time your code is probably up to date regardless. For future fetches, you should only need to use `git fetch upstream`.
 
 ## **Compiling**
-Please see the [Compiling](https://github.com/OpenRA/OpenRA/wiki/Compiling) wiki page, specifically the *Test your changes* section.
+Please see the [Compiling -> Test your changes](https://github.com/OpenRA/OpenRA/wiki/Compiling#test-your-changes) wiki page.
 
 ## **Creating a patch**
 TODO
