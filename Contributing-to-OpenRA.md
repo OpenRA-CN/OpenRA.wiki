@@ -1,1 +1,1 @@
-Temporary page - moved this to `https://github.com/OpenRA/OpenRA/wiki/Contributing`
+Temporary page - moved this to [Contributing](https://github.com/OpenRA/OpenRA/wiki/Contributing)
