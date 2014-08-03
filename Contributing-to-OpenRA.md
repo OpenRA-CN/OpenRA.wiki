@@ -18,7 +18,6 @@ A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub,
 The first step for new contributors is to *fork* the OpenRA repository. Forking creates a copy of the repository that belongs to your GitHub account. As an example, [this](https://github.com/pchote/OpenRA) is one of the developer's forks; they are free to make any changes to their repository, having no effect on the OpenRA repository. At a later point they may ask to create a pull request to merge their changes to the OpenRA repository. This does not put any code on your machine, so the next step is to start using git.
 
 To fork, open the [OpenRA repo page](https://github.com/OpenRA/OpenRA) and press the *fork* button on the top right of the screen. 
-TODO: Fork button picture
 
 ## **Git setup**
 Git is a source control tool used by many projects (including OpenRA), while GitHub is a web interface for a Git repository. Git will allow you to manage your copy of the OpenRA source code. This guide uses the Git command-line, for beginners it can be difficult, but these commands are consistent among all Git clients. In the guide whenever you see `$YOU`, this means your GitHub username.
@@ -92,7 +91,7 @@ Please see the [Compiling -> Test your changes](https://github.com/OpenRA/OpenRA
 ## **Creating a commit**
 **Branching**
 
-Work can be done entirely on your `bleed` branch, but it's advised to switch to different branches when working on different features or bugfix. Developers will have many branches (and won't follow the master/next/bleed exactly). Here are two options to create a new branch:
+Work can be done entirely on your `bleed` branch, but it's advised to switch to different branches when working on different features or bugfix. Developers will have many branches (and won't follow the master/next/bleed exactly). These branches can be explored by visiting a developer's GitHub OpenRA repository and clicking the "Branches" drop down list. Here are two options to create a new branch:
 
 1) Before starting, change to a different branch and work there by typing these commands:
 ```
@@ -132,7 +131,10 @@ Once your patch has been committed to your local OpenRA repository, it still isn
 ```
 git push origin myfeature
 ```
-You can see this is successful by navigating to your GitHub page and clicking the Branches drop down list.
+You should see a message like `[new branch] myfeature -> myfeature`. You can see this is successful by navigating to your GitHub page and clicking the Branches drop down list.
 
 ## **Creating a Pull Request**
-TODO
+If you open the [OpenRA repository GitHub page](https://github.com/OpenRA/OpenRA) you should see a button called `Compare & pull request` that wasn't there before. That can be used to initiate the pull request. Otherwise, to manually initiate it go to the [pull requests page](https://github.com/OpenRA/OpenRA/pulls) and click `New Pull Request`. Then click `Compare across forks`. The `base fork` should refer to OpenRA bleed, while the `head fork` should refer to your repository and branch. Once OK, click `Create pull request`
+
+## **Updating a Pull Request**
+Sometimes your pull request may no longer be mergable, if other pull requests come in before it. You will be asked at this point to *rebase* your changes (see rebasing above)
