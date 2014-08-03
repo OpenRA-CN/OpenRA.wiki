@@ -169,13 +169,13 @@ Ensure the base refers to OpenRA's bleed branch, while the head refers to your o
 
 Also worth paying attention to is that the commit history below matches your branch (there aren't any extra commits that shouldn't be there). Sometimes when a pull request is incorrectly set up, you will see several other peoples' commits too.
 
-Once satisfied, click the *Create Pull Request* button
+Once satisfied, click the *Create Pull Request* button. You will be transported to a page containing your pull request.
 
 ### **Common Questions**
 **What is this "We can't automatically merge these branches" message when creating a pull request?**
 > ![](http://i.imgur.com/FVKhBFT.png)
 
-You are still fine to create the pull request. This happens when your branch is not rebased with the latest copy of OpenRA's `bleed` branch. See [this section of the guide](https://github.com/OpenRA/OpenRA/wiki/Contributing#keeping-up-to-date-rebasing) for an overview of rebase.
+You are still fine to create the pull request. This happens when your branch is not rebased with the latest copy of OpenRA's `bleed` branch. See [this section of the guide](https://github.com/OpenRA/OpenRA/wiki/Contributing#keeping-up-to-date-rebasing) for an overview of rebase if required, and continue on with the guide.
 
 You will however be asked to rebase your changes. If you type these commands (while on your branch):
 ```
@@ -189,9 +189,32 @@ git push origin myfeature --force
 You should see Git pull down the latest changes, but then also add `Applying:` messages if successful when merging.
 
 ## **Updating a Pull Request**
-TODO: Incomplete
+You may be asked to update your pull request if:
 
-Sometimes your pull request may no longer be mergable, if other pull requests come in before it. You will be asked at this point to *rebase* your changes (see rebasing above)
+1. Your code doesn't compile
+2. [Code style violations](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard) were found during review
+3. Bugs were found during testing
+4. Code has a design problem
+5. Your branch is no longer up to date with OpenRA's `bleed` branch
+
+**1. Code does not compile**
+OpenRA's repository is set up to automatically compile pull requests, using a utility named [Travis CI](https://travis-ci.org/OpenRA/OpenRA). This ensures that your code actually builds, and it passes automated tests that are put in place. If this occurs, a reviewer may leave a message on your pull request about what the problem was. If you are interested in finding out for yourself, you can attempt to read the Travis CI build log, ask someone, or try building the code for yourself again.
+
+**2. Code style violations**
+Review the [coding standard](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard). It may not follow your personal standard, but this is common among any established code base.
+
+**3. Bugs found**
+Feel free to ask questions for help if you're unsure how to fix a bug that is found by a reviewer.
+
+**4. Code design problem**
+Your patch may work but it might not be in the best interest of the engine in the long run. You may be asked to change your code to work a bit differently. Work with the reviewer on the pull request (or even better in IRC) if you have questions.
+
+**5. Rebase required**
+You can tell if a rebase is required on your pull request page, you will see this:
+>
+
+If you rebase successfully, you will see this:
+>
 
 TODO: overview of the review process - two reviewers, squashing commits and rebasing if required
 TODO: common changes requested
