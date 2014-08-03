@@ -195,8 +195,8 @@ Your pull request will have tags associated with it. These tags can only be adde
 **Reviewing**
 
 Your pull request also requires that it will be reviewed by at least 2 separate reviewers, who will:
-- Test your code to ensure it works
-- Review your code to ensure it follows standard
+- Test your code to ensure it works.
+- Review your code to ensure it follows OpenRA's standards.
 
 ## **Updating a Pull Request**
 You may be asked to update your pull request if:
