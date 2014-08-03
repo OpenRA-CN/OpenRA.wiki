@@ -1,10 +1,9 @@
 A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub, source control, or open source projects.
 
 **TODO**
-- Add Mac/Linux requirements
-- Complete section for pull requests
+- Add Mac/Linux requirements.
 - "make test" might not be descriptive enough (provide a link to Compiling section?)
-- Add a picture for a broken travis CI build
+- A better explanation of tags?
 
 ## **What you need**
 - A GitHub account (this website!)
@@ -172,11 +171,27 @@ Also worth paying attention to is that the commit history below matches your bra
 
 Once satisfied, click the *Create Pull Request* button. You will be transported to a page containing your pull request.
 
-### **Common Questions**
+### **Common questions**
 **What is this "We can't automatically merge these branches" message when creating a pull request?**
 > ![](http://i.imgur.com/FVKhBFT.png)
 
 You are still fine to create the pull request. This happens when your branch is not rebased with the latest copy of OpenRA's `bleed` branch. See [this section of the guide](https://github.com/OpenRA/OpenRA/wiki/Contributing#keeping-up-to-date-rebasing) for an overview of rebase if required, and continue on with the guide.
+
+## **Pull request process**
+Here's a snapshot of the pull request queue, to give an example of what might be in there:
+> ![](http://i.imgur.com/w5YtzQc.png)
+
+**Tags**
+
+Your pull request will have tags associated with it. These tags can only be added by members of the OpenRA repository. Tags are color coded.
+- Orange/Red require a change by the user who opened the pull requests.
+- Green tags require action by a reviewer.
+
+**Reviewing**
+
+Your pull request also requires that it will be reviewed by at least 2 separate reviewers, who will:
+- Test your code to ensure it works
+- Review your code to ensure it follows standard
 
 ## **Updating a Pull Request**
 You may be asked to update your pull request if:
@@ -217,8 +232,6 @@ You should see Git pull down the latest changes, but then also add `Applying:` m
 Visit your pull request page again -- if you have rebased successfully, you will see: 
 > ![](http://i.imgur.com/y9rj6X7.png)
 
-## **Pull Request Process**
-TODO: Incomplete
-TODO: overview of the review process - two reviewers, squashing commits and rebasing if required
-TODO: common changes requested
-TODO: expect PRs to be fully tested beforehand
+***
+
+End of guide.
