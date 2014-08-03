@@ -24,6 +24,7 @@
 
 **Developers** :wrench:
 * **[[Compiling]]**
+* **[[Contributing]]**
 * [[Hacking]]
 * [[Coding Standard]] :scroll:
 * [[Branches and Releases]]
