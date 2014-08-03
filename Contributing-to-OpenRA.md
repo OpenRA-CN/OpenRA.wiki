@@ -134,3 +134,5 @@ If you open the [OpenRA repository GitHub page](https://github.com/OpenRA/OpenRA
 TODO: Incomplete
 
 Sometimes your pull request may no longer be mergable, if other pull requests come in before it. You will be asked at this point to *rebase* your changes (see rebasing above)
+
+TODO: overview of the review process - two reviewers, squashing commits and rebasing if required
