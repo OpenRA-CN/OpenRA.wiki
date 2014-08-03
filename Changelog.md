@@ -47,6 +47,7 @@ Next Release
 * Added MaxSpread parameter to warheads for more control over maximum area of damage. [#5941]
 * Added `ClonesProducedUnits` trait that implements the RA2 cloning vat logic. [#5910]
 * Added a `MovesToShroud` property to Mobile, Helicopter, and Plane to prevent move orders into the shroud. [#6022]
+* Added a dedicated `Power` trait for specifying power usage / generation. [#6133]
 * Improved configurability of infantry sequences. [#5973]
 * Improved performance. [#5851, #5853, #5985]
 * Fixed disabling shroud breaking the select actor hotkeys. [#6098]
