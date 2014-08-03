@@ -8,7 +8,7 @@ A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub,
 - A GitHub account (this website!)
 - Git
  - Windows: [GitHub for Windows](https://windows.github.com/) or [Git Extensions](https://code.google.com/p/gitextensions/) or [msysgit](http://msysgit.github.io/) or [SourceTree](http://www.sourcetreeapp.com/), etc.
- - Linux/Mac: Git (via the command line) should come bundled with your OS. You may want to update it or use a GUI application.
+ - Linux/Mac: Git (via the command line) should come bundled with your OS (you may want to update it or use a GUI application).
 - C# IDE (if you intend on modifying code)
  - Windows: Visual Studio 2012 or 2013 ([Express (Free)](http://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx) and up)
  - Linux/Mac: [MonoDevelop](http://monodevelop.com/) is very similar to Visual Studio and is the most common Mono/.NET IDE.
@@ -152,12 +152,12 @@ If so, and you're satisfied with your patch, then feel free to create a pull req
 ### **Creating a Pull Request**
 There are two ways to create a pull request.
 
-1) If you open the [OpenRA repository page](https://github.com/OpenRA/OpenRA) you should see a button called `Compare & pull request` that wasn't there before - click it.
+1) If you open the [OpenRA repository page](https://github.com/OpenRA/OpenRA) you should see a button called *Compare & pull request* that wasn't there before, click this button.
 
 > Example pull request by user `cjshmyr` for their `returntobase` branch
 > ![](http://i.imgur.com/NbM8GWo.png)
 
-2) If you open the [OpenRA repository page](https://github.com/OpenRA/OpenRA) and navigate to the [pull requests page](https://github.com/OpenRA/OpenRA/pulls) and click `New Pull Request`. If you continue with this method, make sure you click the `compare across forks` hyperlink:
+2) If you open the [OpenRA repository page](https://github.com/OpenRA/OpenRA) and navigate to the [pull requests page](https://github.com/OpenRA/OpenRA/pulls) and click *New Pull Request*. If you continue with this method, make sure you click the *compare across forks* hyperlink:
 
 > Example pull request by user `cjshmyr` for their `returntobase` branch
 > ![](http://i.imgur.com/XAkQwx4.png)
@@ -167,7 +167,7 @@ Ensure the base refers to OpenRA's bleed branch, while the head refers to your o
 > Example pull request by user `cjshmyr` for their `returntobase` branch
 > ![](http://i.imgur.com/vbst99q.png)
 
-** Once you've done either step 1 or 2 above **, you can fill in details about your pull request. The *title* should briefly describe what your fix is, and the *description* should give a detailed information about what your patches do.
+**Once you've done either step 1 or 2 above**, you can fill in details about your pull request. The *title* should briefly describe what your fix is, and the *description* should give a detailed information about what your patches do.
 
 > Example pull request by user `cjshmyr` for their `returntobase` branch
 > ![](http://i.imgur.com/d9yWwZa.png)
