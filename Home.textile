@@ -37,6 +37,7 @@ h2. Guides
 h2. Development Topics
 
 * *[[Compiling]]* -- How to setup your development environment
+* *[[Contributing]]* -- Detailed guide on how to contribute to the project
 * [[Hacking]] -- Understand the organisation of the source code
 * [[Branches and Releases]] -- Source code organisation and schedules
 * [[License]] -- Legal blurb about Free/Libre Open Source Software
