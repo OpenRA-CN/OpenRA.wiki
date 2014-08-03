@@ -15,6 +15,7 @@ Next Release
 * Fixed unselectable aircraft outside the map borders. [#5993]
 * Fixed buildings being selected when drag-selecting an MCV. [#6052]
 * Added change notifications for lobby options to avoid surprises. [#6108]
+* Added configuration settings for the build palette hotkeys. [#6129]
 
 **Red Alert**
 
@@ -24,6 +25,7 @@ Next Release
 * Fixed aircraft flight separation. [#6087]
 * Added Soviet kennel for training dogs. [#6070]
 * Changed Planes/Helicopters to build from the same production queue. [#6035]
+* Added user-configurable hotkeys to the build palette tabs. [#6129]
 
 **Tiberian Dawn:**
 
@@ -31,6 +33,7 @@ Next Release
 * Adjusted Stealth Tank balance. [#6010]
 * Fixed a map glitch in Sea & Cake. [#6088]
 * Increase damage within the hit area for Ion Cannon. [#5941]
+* Added build palette hotkeys. [#6129]
 
 **Dune 2000:**
 
@@ -38,6 +41,7 @@ Next Release
 * Fixed Atreides barracks build animation. [#6042]
 * Improved AI unit composition. [#6007]
 * Added a new Arrakis logo for load screen and mod chooser. [#6091]
+* Added user-configurable hotkeys to the build palette tabs. [#6129]
 
 **Engine / Modding:**
 
