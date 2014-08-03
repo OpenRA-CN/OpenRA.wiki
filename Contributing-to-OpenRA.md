@@ -57,19 +57,27 @@ git fetch --all
 
 > TIP: At this point in time your code is probably up to date regardless. For future fetches, you should only need to use `git fetch upstream`.
 
-### **Safety check**
+### **Status check**
 To make sure everything is good, type this command:
 ```
 git status
 ```
-You should see `Your branch is up-to-date with origin/master`
+You should see `On branch master` and `Your branch is up-to-date with origin/master`. 
+> TIP: Your `master` branch will be identical to the OpenRA repository's `bleed` branch.
 
+## **OpenRA Code Repository**
+The OpenRA repository has three branches:
+- Master (contains code and tags for releases).
+- Next (contains code and tags for playtests).
+- Bleed (contains code at the latest state).
+
+When contributing to OpenRA, you should work against `bleed` as it's the most recent copy of code.
 
 ## **Compiling**
-Please see the [Compiling -> Test your changes](https://github.com/OpenRA/OpenRA/wiki/Compiling#test-your-changes) wiki page.
+Please see the [Compiling -> Test your changes](https://github.com/OpenRA/OpenRA/wiki/Compiling#test-your-changes) wiki page for how to build.
 
 ## **Creating a patch**
-TODO
+Assuming the copy of `bleed` to work on is up to date...
 
 ## **Pushing to GitHub**
 TODO
