@@ -133,11 +133,7 @@ git push origin myfeature
 ```
 You should see a message like `[new branch] myfeature -> myfeature`. You can see this is successful by navigating to your GitHub page and clicking the Branches drop down list.
 
-## **Creating a Pull Request**
-TODO: Incomplete
-
-If you open the [OpenRA repository GitHub page](https://github.com/OpenRA/OpenRA) you should see a button called `Compare & pull request` that wasn't there before. That can be used to initiate the pull request. Otherwise, to manually initiate it go to the [pull requests page](https://github.com/OpenRA/OpenRA/pulls) and click `New Pull Request`.
-
+### **Pull Requests**
 You can save some work (both for us, and for yourself) by making sure that your pull request passes the following checklist _before_ creating your pull request:
 
 - Have you considered how your changes integrate with the rest of the game? You may be asked to rethink your approach if it interacts badly with other systems.
@@ -145,7 +141,36 @@ You can save some work (both for us, and for yourself) by making sure that your 
 - Do your changes conform to the [OpenRA coding standard](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard)?
 - Does it pass our lint test suite (run via `make test`)?
 
-If you're satisfied with your patch, then when creating the pull request ensure that the 
+If you're satisfied with your patch, then feel free to create a pull request.
+
+## **Creating a Pull Request**
+TODO: Incomplete
+
+There are two ways to create a pull request.
+
+1) If you open the [OpenRA repository page](https://github.com/OpenRA/OpenRA) you should see a button called `Compare & pull request` that wasn't there before. 
+
+> Example pull request by user `cjshmyr` for their `returntobase` branch
+> ![](http://i.imgur.com/NbM8GWo.png)
+
+2) If you open the [OpenRA repository page](https://github.com/OpenRA/OpenRA) and navigate to the [pull requests page](https://github.com/OpenRA/OpenRA/pulls) and click `New Pull Request`. If you continue with this method, make sure you click the `compare across forks` hyperlink:
+
+> Example pull request by user `cjshmyr` for their `returntobase` branch
+> ![](http://i.imgur.com/XAkQwx4.png)
+
+Ensure the base refers to OpenRA's bleed branch, while the head refers to your own branch.
+
+> Example pull request by user `cjshmyr` for their `returntobase` branch
+> ![](http://i.imgur.com/vbst99q.png)
+
+** Once you've done either step 1 or 2 above **, you can fill in details about your pull request. The *title* should briefly describe what your fix is, and the *description* should give a detailed information about what your patches do.
+
+> Example pull request by user `cjshmyr` for their `returntobase` branch
+> ![](http://i.imgur.com/d9yWwZa.png)
+
+
+## **Common Questions**
+TODO: Incomplete
 
 ## **Updating a Pull Request**
 TODO: Incomplete
@@ -155,3 +180,6 @@ Sometimes your pull request may no longer be mergable, if other pull requests co
 TODO: overview of the review process - two reviewers, squashing commits and rebasing if required
 TODO: common changes requested
 TODO: expect PRs to be fully tested beforehand
+
+## **Pull Request Process**
+TODO: Incomplete
