@@ -1,12 +1,14 @@
 A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub, source control, or open source projects.
 
+**TODO: Move any images to the OpenRA wiki**
+
 ## **What you need**
 - A GitHub account (this website!)
 - Git
- - Windows: [GitHub for Windows](https://windows.github.com/) or [Git Extensions](https://code.google.com/p/gitextensions/) or [msysgit](http://msysgit.github.io/), SourceTree, etc.
+ - Windows: [GitHub for Windows](https://windows.github.com/) or [Git Extensions](https://code.google.com/p/gitextensions/) or [msysgit](http://msysgit.github.io/) or [SourceTree](http://www.sourcetreeapp.com/), etc.
  - Mac: ?
  - Linux: ?
-- C# IDE
+- C# IDE (if you intend on modifying code)
  - Windows: Visual Studio 2012/2013
  - Mac: ?
  - Linux: ?
@@ -17,7 +19,7 @@ A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub,
 ### **Forking**
 The first step for new contributors is to *fork* the OpenRA repository. Forking creates a copy of the repository that belongs to your GitHub account. As an example, [this](https://github.com/pchote/OpenRA) is one of the developer's forks; they are free to make any changes to their repository, having no effect on the OpenRA repository. At a later point they may ask to create a pull request to merge their changes to the OpenRA repository. This does not put any code on your machine, so the next step is to start using git.
 
-To fork, open the [OpenRA repo page](https://github.com/OpenRA/OpenRA) and press the *fork* button on the top right of the screen. 
+To fork, open the [OpenRA repo page](https://github.com/OpenRA/OpenRA) and press the *fork* button (![](http://i.imgur.com/yhXmnyF.png)) on the top right of the screen. 
 
 ## **Git setup**
 Git is a source control tool used by many projects (including OpenRA), while GitHub is a web interface for a Git repository. Git will allow you to manage your copy of the OpenRA source code. This guide uses the Git command-line, for beginners it can be difficult, but these commands are consistent among all Git clients. In the guide whenever you see `$YOU`, this means your GitHub username.
@@ -132,7 +134,7 @@ You should see a message like `[new branch] myfeature -> myfeature`. You can see
 ## **Creating a Pull Request**
 TODO: Incomplete
 
-If you open the [OpenRA repository GitHub page](https://github.com/OpenRA/OpenRA) you should see a button called `Compare & pull request` that wasn't there before. That can be used to initiate the pull request. Otherwise, to manually initiate it go to the [pull requests page](https://github.com/OpenRA/OpenRA/pulls) and click `New Pull Request`, following the instructions.
+If you open the [OpenRA repository GitHub page](https://github.com/OpenRA/OpenRA) you should see a button called `Compare & pull request` that wasn't there before. That can be used to initiate the pull request. Otherwise, to manually initiate it go to the [pull requests page](https://github.com/OpenRA/OpenRA/pulls) and click `New Pull Request`.
 
 You can save some work (both for us, and for yourself) by making sure that your pull request passes the following checklist _before_ creating your pull request:
 
@@ -140,6 +142,8 @@ You can save some work (both for us, and for yourself) by making sure that your 
 - Have you tested all of your changes?
 - Do your changes conform to the [OpenRA coding standard](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard)?
 - Does it pass our lint test suite (run via `make test`)?
+
+If you're satisfied with your patch, then when creating the pull request ensure that the 
 
 ## **Updating a Pull Request**
 TODO: Incomplete
