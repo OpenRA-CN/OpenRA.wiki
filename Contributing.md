@@ -11,7 +11,7 @@ A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub,
  - Linux/Mac: Git (via the command line) should come bundled with your OS. You may want to update it or use a GUI application.
 - C# IDE (if you intend on modifying code)
  - Windows: Visual Studio 2012 or 2013 ([Express (Free)](http://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx) and up)
- - Linux/Mac: MonoDevelop is very similar to Visual Studio and is the most common Mono/.NET IDE.
+ - Linux/Mac: [MonoDevelop](http://monodevelop.com/) is very similar to Visual Studio and is the most common Mono/.NET IDE.
 
 ## **GitHub account setup**
 **TIP: If you are interested purely in compiling the code, and not contributing, feel free to skip to the Cloning step, replacing `$YOU` with `OpenRA`, then skip to the Compiling section**.
