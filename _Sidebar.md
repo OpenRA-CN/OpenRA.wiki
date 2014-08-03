@@ -23,8 +23,8 @@
 * [[Pixelart]]
 
 **Developers** :wrench:
-* **[[Compiling]]**
 * **[[Contributing]]**
+* **[[Compiling]]**
 * [[Hacking]]
 * [[Coding Standard]] :scroll:
 * [[Branches and Releases]]
