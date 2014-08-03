@@ -16,6 +16,7 @@ Next Release
 * Fixed buildings being selected when drag-selecting an MCV. [#6052]
 * Added change notifications for lobby options to avoid surprises. [#6108]
 * Added configuration settings for the build palette hotkeys. [#6129]
+* Tidied up support for leaving crates on death [#6152]
 
 **Red Alert**
 
