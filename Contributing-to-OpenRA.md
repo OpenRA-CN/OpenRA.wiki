@@ -50,11 +50,12 @@ git remote add upstream http://github.com/OpenRA/OpenRA.git
 > TIP: Git can interact with other GitHub repositories by providing either a path to the repository, or the remote name. The `upstream` remote that was just set up points to the `http://github.com/OpenRA/OpenRA.git` path. Both could be used interchangeably. You can also add remotes for other developers' repositories as well if desired. To see a list of configured remotes type `git remote -v`.
 
 ### **Fetching** 
-Ensure your copy of Git is up to date with all the various commits / branches / tags that exist in the OpenRA repository on GitHub by typing:
+Ensure your copy of Git is up to date with all the various commits / branches / tags that exist in the OpenRA repository on GitHub by entering this command:
 ```
-git fetch upstream
+git fetch --all
 ```
-> TIP: At this point in time, you are probably up to date already. This command will be used regularly to keep your code up to date.
+
+> TIP: At this point in time your code is probably up to date regardless. For future fetches, you should only need to use `git fetch upstream`.
 
 ## **Compiling**
 Please see the [Compiling](https://github.com/OpenRA/OpenRA/wiki/Compiling) wiki page, specifically the *Test your changes* section.
