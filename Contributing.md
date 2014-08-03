@@ -1,7 +1,6 @@
 A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub, source control, or open source projects.
 
 **TODO**
-- Add Mac/Linux requirements.
 - "make test" might not be descriptive enough (provide a link to Compiling section, which may need improving?)
 - A better explanation of tags?
 
@@ -9,12 +8,10 @@ A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub,
 - A GitHub account (this website!)
 - Git
  - Windows: [GitHub for Windows](https://windows.github.com/) or [Git Extensions](https://code.google.com/p/gitextensions/) or [msysgit](http://msysgit.github.io/) or [SourceTree](http://www.sourcetreeapp.com/), etc.
- - Mac: ?
- - Linux: ?
+ - Linux/Mac: Git (via the command line) should come bundled with your OS. You may want to update or use a GUI application, in which case the internet is your friend.
 - C# IDE (if you intend on modifying code)
  - Windows: Visual Studio 2012 or 2013 ([Express (Free)](http://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx) and up)
- - Mac: ?
- - Linux: ?
+ - Linux/Mac: MonoDevelop is very similar to Visual Studio and is the most common Mono/.NET IDE.
 
 ## **GitHub account setup**
 **TIP: If you are interested purely in compiling the code, and not contributing, feel free to skip to the Cloning step, replacing `$YOU` with `OpenRA`, then skip to the Compiling section**.
@@ -25,7 +22,13 @@ The first step for new contributors is to *fork* the OpenRA repository. Forking 
 To fork, open the [OpenRA repo page](https://github.com/OpenRA/OpenRA) and press the *fork* button (![](http://i.imgur.com/yhXmnyF.png)) on the top right of the screen. 
 
 ## **Git setup**
-Git is a source control tool used by many projects (including OpenRA), while GitHub is a web interface for a Git repository. Git will allow you to manage your copy of the OpenRA source code. This guide uses the Git command-line, for beginners it can be difficult, but these commands are consistent among all Git clients. In the guide whenever you see `$YOU`, this means your GitHub username.
+Git is a source control tool used by many projects (including OpenRA), while GitHub is a web interface for a Git repository.
+
+Git will allow you to manage your copy of the OpenRA source code.
+
+This guide uses the Git command-line, for beginners it can be difficult, but these commands are consistent among all Git clients.
+
+In the guide whenever you see `$YOU`, this means your GitHub username.
 
 ### **Configuration**
 For GitHub to know who you are when using Git, type these two commands:
@@ -33,6 +36,7 @@ For GitHub to know who you are when using Git, type these two commands:
 git config --global user.name $YOU
 git config --global user.email you@example.com
 ```
+Note: You may wish to use your real name instead of your GitHub username for the `user.name` field.
 
 ### **Cloning**
 To get the source code on your machine and change to that directory, type these two commands: 
@@ -40,7 +44,8 @@ To get the source code on your machine and change to that directory, type these 
 git clone http://github.com/$YOU/OpenRA.git
 cd OpenRA
 ```
-> TIP: On Windows, this code lives in `C:\Users\$YOU\OpenRA\`
+> TIP: On Windows, the code lives in `C:\Users\$YOU\OpenRA\`
+>      On Linux/Mac, the code will be in the current directory + "/OpenRA/"
 
 ### **Remotes** 
 Add a remote for the main OpenRA repository, named `upstream`. Type this command:
@@ -50,7 +55,9 @@ git remote add upstream http://github.com/OpenRA/OpenRA.git
 Another remote named `origin` was added when you performed the clone, which points to your own repository.
 > TIP: Git can interact with other GitHub repositories by providing either a path to the repository, or the remote name. The `upstream` remote that was just set up points to the `http://github.com/OpenRA/OpenRA.git` path. Both could be used interchangeably. You can also add remotes for other developers' repositories as well if desired. 
 
-> TIP: To see a list of configured remotes type `git remote -v`.
+> TIP: To see a list of configured remotes run `git remote -v`.
+
+> TIP: The names `origin` and `upstream` are not requires but they are the most common.
 
 ### **Fetching** 
 Ensure your copy of Git is up to date with all the various commits / branches / tags that exist in the OpenRA repository on GitHub by entering this command:
@@ -90,7 +97,7 @@ We recommend that you perform a Git rebase by executing these two commands:
 git fetch upstream
 git rebase upstream/bleed
 ```
-> TIP: You may run into a merge conflict, which means that your committed code has a conflicting change with other code that has changed in `upstream`. Unfortunately at this time we do not have documentation on how to solve merge conflicts, but the internet does - feel free to ask IRC for questions.
+> TIP: You may run into a merge conflict, which means that your committed code has a conflicting change with other code that has changed in `upstream`. Unfortunately at this time we do not have documentation on how to solve merge conflicts, but the internet does - feel free to ask via IRC for help.
 
 ## **Compiling**
 Please see the [Compiling -> Test your changes](https://github.com/OpenRA/OpenRA/wiki/Compiling#test-your-changes) wiki page for how to build.
@@ -221,10 +228,12 @@ If this occurs, a reviewer may leave a message on your pull request about what t
 
 If you type these git commands (while on your branch):
 ```
-git pull --rebase origin bleed
+git fetch upstream
+git rebase upstream/bleed
 git push origin myfeature --force
 ```
 > TIP: `--force` in a push will overwrite history, be careful!
+> A force push is only required if you are overriding an existing branch (usually done when squashing commits).
 
 > TIP: `myfeature` refers to your branch name.
 
