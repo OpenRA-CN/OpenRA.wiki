@@ -79,11 +79,11 @@ If you're up to date, you'll see: `Your branch is up-to-date with 'upstream/blee
 
 If you're behind, you'll see: `Your branch is behind 'upstream/bleed' by # commits, and can be fast-forwarded`. 
 
-When behind there are two options, *pull* and *rebase*. A Git *pull* attempts to pull down changes that have occurred since you last pulled (or cloned, if never pulled). A Git *rebase* attempts to pull down changes, but then re-apply any pending changes you already have. Although *pull* and *rebase* are seperate commands, there's a 2-in-1 solution. If you need to update, type this single command:
+When behind there are two options, *pull* and *rebase*. A Git *pull* attempts to pull down changes that have occurred since you last pulled (or cloned, if never pulled). A Git *rebase* attempts to pull down changes, but then re-apply any changes you already made. Although *pull* and *rebase* are seperate commands, there's a 2-in-1 solution with this command:
 ```
 git pull --rebase upstream bleed
 ```
-> TIP: You may run into a merge conflict, which means that your committed code has a conflicting change with other code that has changed in `upstream`. Unfortunately at this time we do not have documentation on how to solve merge conflicts - feel free to contact us on IRC.
+> TIP: You may run into a merge conflict, which means that your committed code has a conflicting change with other code that has changed in `upstream`. Unfortunately at this time we do not have documentation on how to solve merge conflicts, but the internet does - feel free to ask IRC for questions.
 
 ## **Compiling**
 Please see the [Compiling -> Test your changes](https://github.com/OpenRA/OpenRA/wiki/Compiling#test-your-changes) wiki page for how to build.
@@ -91,20 +91,12 @@ Please see the [Compiling -> Test your changes](https://github.com/OpenRA/OpenRA
 ## **Creating a commit**
 **Branching**
 
-Work can be done entirely on your `bleed` branch, but it's advised to switch to different branches when working on different features or bugfix. Developers will have many branches (and won't follow the master/next/bleed exactly). These branches can be explored by visiting a developer's GitHub OpenRA repository and clicking the "Branches" drop down list. Here are two options to create a new branch:
+Work can be done entirely on your `bleed` branch, but it's advised to switch to different branches when working on different features or bugfix. Developers will have many branches (and won't follow the master/next/bleed exactly). These branches can be explored by visiting a developer's GitHub OpenRA repository and clicking the "Branches" drop down list. 
 
-1) Before starting, change to a different branch and work there by typing these commands:
+Here's a way to make sure you create a branch based off of bleed, and change to it:
 ```
-git branch myfeature
-git checkout myfeature
+git checkout -b origin/myfeature
 ```
-This creates a new branch named `myfeature`, and moves you into it from `bleed`.
-
-2) After you've already made a commit, you can accomplish the above by typing this one command:
-```
-git checkout -b myfeature
-```
-This creates a new branch named `myfeature`, and moves you into it from `bleed`, but with keeping any changes you may have made before.
 
 **Committing**
 
@@ -134,7 +126,11 @@ git push origin myfeature
 You should see a message like `[new branch] myfeature -> myfeature`. You can see this is successful by navigating to your GitHub page and clicking the Branches drop down list.
 
 ## **Creating a Pull Request**
-If you open the [OpenRA repository GitHub page](https://github.com/OpenRA/OpenRA) you should see a button called `Compare & pull request` that wasn't there before. That can be used to initiate the pull request. Otherwise, to manually initiate it go to the [pull requests page](https://github.com/OpenRA/OpenRA/pulls) and click `New Pull Request`. Then click `Compare across forks`. The `base fork` should refer to OpenRA bleed, while the `head fork` should refer to your repository and branch. Once OK, click `Create pull request`
+TODO: Incomplete
+
+If you open the [OpenRA repository GitHub page](https://github.com/OpenRA/OpenRA) you should see a button called `Compare & pull request` that wasn't there before. That can be used to initiate the pull request. Otherwise, to manually initiate it go to the [pull requests page](https://github.com/OpenRA/OpenRA/pulls) and click `New Pull Request`, following the instructions.
 
 ## **Updating a Pull Request**
+TODO: Incomplete
+
 Sometimes your pull request may no longer be mergable, if other pull requests come in before it. You will be asked at this point to *rebase* your changes (see rebasing above)
