@@ -7,7 +7,7 @@ For your convenience this repository supports [EditorConfig](http://editorconfig
 * Use tabs for indentation, not spaces.
 * Use `var` when declaring temporary variables inside methods.
 * Keep functions short, and return early instead of nesting conditionals.
-* Braces around code blocks should reside on their own line, and should be omitted if the block contains a single statement.
+* Braces around code blocks should reside on their own line, and should be omitted if the block contains a single statement.  The exception to this rule is when there is a short statement (such as a property definition) where the entire statement can reside on a single line.
 * Do not explicitly declare `private` methods. Methods are private by default in C#.
 * Don't use excessive xml documentation. A short `/// <summary />` is usually sufficient.  If you find that you need to explain what each of your parameters does, then you should consider renaming the parameters or splitting the function into smaller chunks.
 * Avoid unnecessary trait lookups by using `TraitOrDefault<MyTrait>` and a null check instead of `HasTrait<MyTrait>` followed by `Trait<MyTrait>` query.
