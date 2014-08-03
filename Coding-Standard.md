@@ -2,15 +2,18 @@ As of release-20110511, this is the official coding standard, which should be us
 
 For your convenience this repository supports [EditorConfig](http://editorconfig.org/) to set up source code editors according to this projects format convention.
 
-### The short version:
+## The short version:
 
 * Use tabs for indentation, not spaces.
 * Use `var` when declaring temporary variables inside methods.
+* Type names are PascalCase.
 * Keep functions short, and return early instead of nesting conditionals.
 * Braces around code blocks should reside on their own line, and should be omitted if the block contains a single statement.  The exception to this rule is when there is a short statement (such as a property definition) where the entire statement can reside on a single line.
 * Do not explicitly declare `private` methods. Methods are private by default in C#.
 * Don't use excessive xml documentation. A short `/// <summary />` is usually sufficient.  If you find that you need to explain what each of your parameters does, then you should consider renaming the parameters or splitting the function into smaller chunks.
 * Avoid unnecessary trait lookups by using `TraitOrDefault<MyTrait>` and a null check instead of `HasTrait<MyTrait>` followed by `Trait<MyTrait>` query.
+
+## Additional details
 
 ### Structure:
   * One class per file, except in very special cases. The only common exception is traits, which require a `Foo/FooInfo` pair. TraitsInterfaces is another prominent exception. The rationale here is that having a bunch of largely one-line interfaces all in one file is easier for mod authors. This might change at some point.
