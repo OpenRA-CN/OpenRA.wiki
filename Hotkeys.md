@@ -56,7 +56,7 @@ _with units selected_
 | Objectives menu | **O** |
 | Diplomacy menu | **P** |
 | Debug menu | **Shift** + **Esc** |
-| Pause game | **Backspace** |
+| Pause game | **Pause** |
 | Sell mode | **Z** |
 | Power mode | **X** |
 | Repair mode | **C** |
