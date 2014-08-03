@@ -2,13 +2,13 @@ A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub,
 
 **TODO**
 - "make test" might not be descriptive enough (provide a link to Compiling section, which may need improving?)
-- A better explanation of tags?
+- A better explanation of pull request tags?
 
 ## **What you need**
 - A GitHub account (this website!)
 - Git
  - Windows: [GitHub for Windows](https://windows.github.com/) or [Git Extensions](https://code.google.com/p/gitextensions/) or [msysgit](http://msysgit.github.io/) or [SourceTree](http://www.sourcetreeapp.com/), etc.
- - Linux/Mac: Git (via the command line) should come bundled with your OS. You may want to update or use a GUI application, in which case the internet is your friend.
+ - Linux/Mac: Git (via the command line) should come bundled with your OS. You may want to update it or use a GUI application.
 - C# IDE (if you intend on modifying code)
  - Windows: Visual Studio 2012 or 2013 ([Express (Free)](http://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx) and up)
  - Linux/Mac: MonoDevelop is very similar to Visual Studio and is the most common Mono/.NET IDE.
@@ -22,13 +22,9 @@ The first step for new contributors is to *fork* the OpenRA repository. Forking 
 To fork, open the [OpenRA repo page](https://github.com/OpenRA/OpenRA) and press the *fork* button (![](http://i.imgur.com/yhXmnyF.png)) on the top right of the screen. 
 
 ## **Git setup**
-Git is a source control tool used by many projects (including OpenRA), while GitHub is a web interface for a Git repository.
+Git is a source control tool used by many projects (including OpenRA), while GitHub is a web interface for a Git repository. Git will allow you to manage your copy of the OpenRA source code. This guide uses the Git command-line, for beginners it can be difficult, but these commands are consistent among all Git clients. 
 
-Git will allow you to manage your copy of the OpenRA source code.
-
-This guide uses the Git command-line, for beginners it can be difficult, but these commands are consistent among all Git clients.
-
-In the guide whenever you see `$YOU`, this means your GitHub username.
+In the guide whenever you see `$YOU`, replace it with your GitHub username.
 
 ### **Configuration**
 For GitHub to know who you are when using Git, type these two commands:
@@ -36,7 +32,7 @@ For GitHub to know who you are when using Git, type these two commands:
 git config --global user.name $YOU
 git config --global user.email you@example.com
 ```
-Note: You may wish to use your real name instead of your GitHub username for the `user.name` field.
+> TIP: You may wish to use your real name instead of your GitHub username for the `user.name` field.
 
 ### **Cloning**
 To get the source code on your machine and change to that directory, type these two commands: 
@@ -45,11 +41,12 @@ git clone http://github.com/$YOU/OpenRA.git
 cd OpenRA
 ```
 > TIP: On Windows, the code lives in `C:\Users\$YOU\OpenRA\`
->      On Linux/Mac, the code will be in the current directory + "/OpenRA/"
+
+> On Linux/Mac, the code will be in the current directory + `"/OpenRA/"`
 
 ### **Remotes** 
 Add a remote for the main OpenRA repository, named `upstream`. Type this command:
-```bash
+```
 git remote add upstream http://github.com/OpenRA/OpenRA.git
 ```
 Another remote named `origin` was added when you performed the clone, which points to your own repository.
@@ -57,7 +54,7 @@ Another remote named `origin` was added when you performed the clone, which poin
 
 > TIP: To see a list of configured remotes run `git remote -v`.
 
-> TIP: The names `origin` and `upstream` are not requires but they are the most common.
+> TIP: `origin` and `upstream` are common conventions for remote names, referring to the origin of code, and your own code. You may add more remotes later with different names.
 
 ### **Fetching** 
 Ensure your copy of Git is up to date with all the various commits / branches / tags that exist in the OpenRA repository on GitHub by entering this command:
@@ -155,7 +152,7 @@ If so, and you're satisfied with your patch, then feel free to create a pull req
 ### **Creating a Pull Request**
 There are two ways to create a pull request.
 
-1) If you open the [OpenRA repository page](https://github.com/OpenRA/OpenRA) you should see a button called `Compare & pull request` that wasn't there before. 
+1) If you open the [OpenRA repository page](https://github.com/OpenRA/OpenRA) you should see a button called `Compare & pull request` that wasn't there before - click it.
 
 > Example pull request by user `cjshmyr` for their `returntobase` branch
 > ![](http://i.imgur.com/NbM8GWo.png)
@@ -213,7 +210,7 @@ You may be asked to update your pull request if:
 **1. Code does not compile** - OpenRA's repository is set up to automatically compile pull requests, using a utility named [Travis CI](https://travis-ci.org/OpenRA/OpenRA). This ensures that your code actually builds, and it passes automated tests that are put in place. 
 
 You can tell this happens if you see this on your pull request:
-> ![](http://i.imgur.com/4ttKQNl.png)
+> ![](http://i.imgur.com/qoSqIDf.png)
 
 If this occurs, a reviewer may leave a message on your pull request about what the problem was. If you are interested in finding out for yourself, you can attempt to read the Travis CI build log, ask someone, or try building the code for yourself again.
 
@@ -224,7 +221,8 @@ If this occurs, a reviewer may leave a message on your pull request about what t
 **4. Code design problem** - Your patch may work but it might not be in the best interest of the engine in the long run. You may be asked to change your code to work a bit differently. Work with the reviewer on the pull request (or even better in IRC) if you have questions.
 
 **5. Rebase required** - You can be asked to rebase your changes. If a rebase is required, on your pull request page you will see: 
-> ![](http://i.imgur.com/sFt9JKv)
+
+> ![](http://i.imgur.com/OHsaGTg.png)
 
 If you type these git commands (while on your branch):
 ```
@@ -233,14 +231,15 @@ git rebase upstream/bleed
 git push origin myfeature --force
 ```
 > TIP: `--force` in a push will overwrite history, be careful!
-> A force push is only required if you are overriding an existing branch (usually done when squashing commits).
+
+> TIP: A force push is only required if you are overriding an existing branch (usually done when squashing commits).
 
 > TIP: `myfeature` refers to your branch name.
 
 You should see Git pull down the latest changes, but then also add `Applying:` messages to your commits. This is applying your commit messages after pulling down the latest copy of `bleed`.
 
 Visit your pull request page again -- if you have rebased successfully, you will see: 
-> ![](http://i.imgur.com/y9rj6X7.png)
+> ![](http://i.imgur.com/iCU1LoM.png)
 
 ***
 
