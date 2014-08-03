@@ -87,8 +87,8 @@ If you're behind, you'll see: `Your branch is behind 'upstream/bleed' by # commi
 
 We recommend that you perform a Git rebase by executing these two commands:
 ```
-git fetch origin
-git rebase origin/bleed
+git fetch upstream
+git rebase upstream/bleed
 ```
 > TIP: You may run into a merge conflict, which means that your committed code has a conflicting change with other code that has changed in `upstream`. Unfortunately at this time we do not have documentation on how to solve merge conflicts, but the internet does - feel free to ask IRC for questions.
 
