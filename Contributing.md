@@ -1,7 +1,7 @@
 A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub, source control, or open source projects.
 
 **TODO**
-- Add Mac/Linux utilities
+- Add Mac/Linux requirements
 - Complete section for pull requests
 
 ## **What you need**
