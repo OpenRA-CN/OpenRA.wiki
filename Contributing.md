@@ -172,10 +172,21 @@ Also worth paying attention to is that the commit history below matches your bra
 Once satisfied, click the *Create Pull Request* button
 
 ### **Common Questions**
-**What is this "We can't automatically merge these branches" message when I'm creating a pull request?**
-> ![](http://i.imgur.com/lmkcVgJ.png)
+**What is this "We can't automatically merge these branches" message when creating a pull request?**
+> ![](http://i.imgur.com/FVKhBFT.png)
 
-This happens when your branch is not rebased with the latest copy of OpenRA/bleed. See 
+You are still fine to create the pull request. This happens when your branch is not rebased with the latest copy of OpenRA's `bleed` branch. See [this section of the guide](https://github.com/OpenRA/OpenRA/wiki/Contributing#keeping-up-to-date-rebasing) for an overview of rebase.
+
+You will however be asked to rebase your changes. If you type these commands (while on your branch):
+```
+git pull --rebase origin bleed
+git push origin myfeature --force
+```
+> TIP: `--force` in a push will overwrite history, be careful!
+
+> TIP: `myfeature` refers to your branch name.
+
+You should see Git pull down the latest changes, but then also add `Applying:` messages if successful when merging.
 
 ## **Updating a Pull Request**
 TODO: Incomplete
