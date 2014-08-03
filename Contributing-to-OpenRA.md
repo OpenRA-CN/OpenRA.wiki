@@ -133,6 +133,13 @@ TODO: Incomplete
 
 If you open the [OpenRA repository GitHub page](https://github.com/OpenRA/OpenRA) you should see a button called `Compare & pull request` that wasn't there before. That can be used to initiate the pull request. Otherwise, to manually initiate it go to the [pull requests page](https://github.com/OpenRA/OpenRA/pulls) and click `New Pull Request`, following the instructions.
 
+You can save some work (both for us, and for yourself) by making sure that your pull request passes the following checklist _before_ creating your pull request:
+
+- Have you considered how your changes integrate with the rest of the game? You may be asked to rethink your approach if it interacts badly with other systems.
+- Have you tested all of your changes?
+- Do your changes conform to the [OpenRA coding standard](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard)?
+- Does it pass our lint test suite (run via `make test`)?
+
 ## **Updating a Pull Request**
 TODO: Incomplete
 
