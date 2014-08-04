@@ -1,1 +1,0 @@
-Temporary page - moved this to [Contributing](https://github.com/OpenRA/OpenRA/wiki/Contributing)
