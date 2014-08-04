@@ -9,11 +9,11 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [SpawnViceroid](#spawnviceroid)
 * [ProductionAirdrop](#productionairdrop)
 * [WithRoof](#withroof)
-* [ProductionQueueFromSelection](#productionqueuefromselection)
 * [PaletteFromScaledPalette](#palettefromscaledpalette)
 * [D2kResourceLayer](#d2kresourcelayer)
 * [ThrowsShrapnel](#throwsshrapnel)
 * [DamagedWithoutFoundation](#damagedwithoutfoundation)
+* [ChooseBuildTabOnSelect](#choosebuildtabonselect)
 * [DeathSounds](#deathsounds)
 * [Harvester](#harvester)
 * [FreeActor](#freeactor)
@@ -48,7 +48,6 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [ChatCommands](#chatcommands)
 * [PlayerCommands](#playercommands)
 * [ChronoshiftPaletteEffect](#chronoshiftpaletteeffect)
-* [ContainsCrate](#containscrate)
 * [BuildableTerrainLayer](#buildableterrainlayer)
 * [DomainIndex](#domainindex)
 * [ResourceClaimLayer](#resourceclaimlayer)
@@ -57,9 +56,9 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [ResourceLayer](#resourcelayer)
 * [PathfinderDebugOverlay](#pathfinderdebugoverlay)
 * [PlayMusicOnMapLoad](#playmusiconmapload)
-* [ChooseBuildTabOnSelect](#choosebuildtabonselect)
 * [Invulnerable](#invulnerable)
 * [ProductionBar](#productionbar)
+* [ProductionQueueFromSelection](#productionqueuefromselection)
 * [PaletteFromCurrentTileset](#palettefromcurrenttileset)
 * [Fake](#fake)
 * [Guard](#guard)
@@ -145,11 +144,13 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [DetectCloaked](#detectcloaked)
 * [TargetableUnit](#targetableunit)
 * [Demolishable](#demolishable)
+* [ClonesProducedUnits](#clonesproducedunits)
 * [InfiltrateForCash](#infiltrateforcash)
 * [SmokeTrailWhenDamaged](#smoketrailwhendamaged)
 * [JamsMissiles](#jamsmissiles)
 * [RenderJammerCircle](#renderjammercircle)
 * [MPStartUnits](#mpstartunits)
+* [Cloneable](#cloneable)
 * [RepairsUnits](#repairsunits)
 * [Cargo](#cargo)
 * [BridgeLayer](#bridgelayer)
@@ -176,6 +177,7 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [StoresResources](#storesresources)
 * [PlayerPaletteFromCurrentTileset](#playerpalettefromcurrenttileset)
 * [GivesExperience](#givesexperience)
+* [Power](#power)
 * [Immobile](#immobile)
 * [Parachutable](#parachutable)
 * [LeavesHusk](#leaveshusk)
@@ -196,7 +198,6 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [EngineerRepair](#engineerrepair)
 * [EngineerRepairable](#engineerrepairable)
 * [MadTank](#madtank)
-* [Infiltratable](#infiltratable)
 * [Infiltrates](#infiltrates)
 * [RepairableNear](#repairablenear)
 * [ActorGroupProxy](#actorgroupproxy)
@@ -228,6 +229,7 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [FlyAwayOnIdle](#flyawayonidle)
 * [TargetableAircraft](#targetableaircraft)
 * [FallsToEarth](#fallstoearth)
+* [CanPowerDown](#canpowerdown)
 * [BaseProvider](#baseprovider)
 * [ShakeOnDeath](#shakeondeath)
 * [CustomBuildTimeValue](#custombuildtimevalue)
@@ -235,7 +237,6 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [Bib](#bib)
 * [LaysTerrain](#laysterrain)
 * [LineBuildNode](#linebuildnode)
-* [CanPowerDown](#canpowerdown)
 * [PowerManager](#powermanager)
 * [BuildingInfluence](#buildinginfluence)
 * [GivesBuildableArea](#givesbuildablearea)
@@ -330,6 +331,7 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [ValidateOrder](#validateorder)
 
 ### DeadBuildingState
+Requires traits: `Health`, `RenderSimple`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>LingerTime</td><td>20</td><td>Integer</td><td></td></tr>
@@ -348,6 +350,9 @@ This documentation is aimed at modders. It displays all traits with default valu
 
 ### WithFire
 Renders a flame sprite on top of the actor.
+
+
+Requires trait: `RenderSprites`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>StartSequence</td><td>fire-start</td><td>String</td><td></td></tr>
@@ -394,9 +399,12 @@ Renders a flame sprite on top of the actor.
 
 ### WithCargo
 Renders the cargo loaded into the unit.
+
+
+Requires trait: `Cargo`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>LocalOffset</td><td></td><td>Multiple 1D World Range</td><td>Cargo position relative to turret or body. (forward, right, up) triples </td></tr>
+<tr><td>LocalOffset</td><td></td><td>Multiple 3D World Vector</td><td>Cargo position relative to turret or body. (forward, right, up) triples </td></tr>
 <tr><td>DisplayTypes</td><td></td><td>Multiple String</td><td>Passenger CargoType to display. </td></tr>
 </table>
 
@@ -420,15 +428,12 @@ Deliver the unit in production via skylift.
 
 ### WithRoof
 Provides an overlay for the Tiberian Dawn hover craft.
+
+
+Requires trait: `RenderSprites`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>roof</td><td>String</td><td></td></tr>
-</table>
-
-### ProductionQueueFromSelection
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>ProductionTabsWidget</td><td></td><td>String</td><td></td></tr>
 </table>
 
 ### PaletteFromScaledPalette
@@ -456,11 +461,20 @@ Throws particles when the actor is destroyed that do damage on impact.
 
 ### DamagedWithoutFoundation
 Reduces health points over time when the actor is placed on unsafe terrain.
+
+
+Requires trait: `Health`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Weapon</td><td>weathering</td><td>String</td><td></td></tr>
 <tr><td>SafeTerrain</td><td>Concrete</td><td>Multiple String</td><td></td></tr>
 <tr><td>DamageThreshold</td><td>50</td><td>Integer</td><td></td></tr>
+</table>
+
+### ChooseBuildTabOnSelect
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>BuildPaletteWidgetName</td><td>INGAME_BUILD_PALETTE</td><td>String</td><td></td></tr>
 </table>
 
 ### DeathSounds
@@ -499,6 +513,7 @@ If you want more than one unit to appear copy this section and assign IDs like F
 </table>
 
 ### CrushableInfantry
+Requires traits: `Mobile`, `RenderInfantry`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>CrushSound</td><td>squish2.aud</td><td>String</td><td></td></tr>
@@ -515,6 +530,9 @@ Donate money to building if it has the AcceptSupplies: trait.
 </table>
 
 ### TargetableSubmarine
+
+
+Requires trait: `Cloak`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>CloakedTargetTypes</td><td></td><td>Multiple String</td><td></td></tr>
@@ -537,6 +555,9 @@ Use together with CanPowerDown/RequiresPower on buildings or Husk for vehicles.
 
 ### FrozenUnderFog
 This actor will remain visible (but not updated visually) under fog, once discovered.
+
+
+Requires trait: `Building`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>StartsRevealed</td><td>False</td><td>Boolean</td><td></td></tr>
@@ -567,6 +588,9 @@ This actor can be captured by a unit with ExternalCaptures: trait.
 
 ### Burns
 This actor will play a fire animation over its body and take damage over time.
+
+
+Requires trait: `RenderSprites`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Anim</td><td>1</td><td>String</td><td></td></tr>
@@ -612,6 +636,9 @@ Lets the actor generate cash in a set periodic time.
 
 ### GainsExperience
 This actor's experience increases when it has killed a GivesExperience actor.
+
+
+Requires trait: `Valued`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>CostThreshold</td><td>2, 4, 8, 16</td><td>Multiple Real Number</td><td>XP requirements for each level, as multiples of our own cost. </td></tr>
@@ -677,6 +704,7 @@ This actor goes prone in an attempt to reduce damage.
 </table>
 
 ### RenderInfantryProne
+Requires trait: `TakeCover`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>MinIdleWaitTicks</td><td>30</td><td>Integer</td><td></td></tr>
@@ -720,6 +748,7 @@ This unit can cloak and uncloak in specific situations.
 </table>
 
 ### Bridge
+Requires trait: `Health`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Long</td><td>False</td><td>Boolean</td><td></td></tr>
@@ -759,9 +788,6 @@ Allows the player to pause or surrender the game via the chatbox. Attach this to
 ### ChronoshiftPaletteEffect
 Apply palette full screen rotations during chronoshifts. Add this to the world actor.
 
-### ContainsCrate
-Leave a "crate" actor after destruction.
-
 ### BuildableTerrainLayer
 Attach this to the world actor. Required for LaysTerrain to work.
 
@@ -793,6 +819,9 @@ Allows harvesters to coordinate their operations. Attach this to the world actor
 ### ResourceLayer
 Attach this to the world actor.
 
+
+Requires trait: `ResourceType`.
+
 ### PathfinderDebugOverlay
 Required for the A* PathDebug from DeveloperMode. Attach this to the world actor.
 
@@ -803,12 +832,6 @@ Required for the A* PathDebug from DeveloperMode. Attach this to the world actor
 <tr><td>Loop</td><td>False</td><td>Boolean</td><td></td></tr>
 </table>
 
-### ChooseBuildTabOnSelect
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>BuildPaletteWidgetName</td><td>INGAME_BUILD_PALETTE</td><td>String</td><td></td></tr>
-</table>
-
 ### Invulnerable
 This unit cannot be damaged.
 
@@ -817,6 +840,13 @@ Visualizes the remaining build time of actor produced here.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ProductionType</td><td></td><td>String</td><td>Production queue type, for actors with multiple queues. </td></tr>
+</table>
+
+### ProductionQueueFromSelection
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>ProductionTabsWidget</td><td></td><td>String</td><td></td></tr>
+<tr><td>ProductionPaletteWidget</td><td></td><td>String</td><td></td></tr>
 </table>
 
 ### PaletteFromCurrentTileset
@@ -909,7 +939,11 @@ Tag trait for construction yard and MCVs. Used by the cycle bases hotkey to iden
 ### ExternalCapturableBar
 Visualize the remaining CaptureCompleteTime from ExternalCapturable: trait.
 
+
+Requires trait: `ExternalCapturable`.
+
 ### HarvesterHuskModifier
+Requires trait: `Harvester`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>FullHuskActor</td><td></td><td>String</td><td></td></tr>
@@ -917,6 +951,7 @@ Visualize the remaining CaptureCompleteTime from ExternalCapturable: trait.
 </table>
 
 ### ThrowsParticle
+Requires trait: `RenderSimple`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Anim</td><td></td><td>String</td><td></td></tr>
@@ -1079,6 +1114,9 @@ Required for GpsPower. Attach this to the player actor.
 
 ### SupportPowerManager
 Attach this to the player actor.
+
+
+Requires traits: `DeveloperMode`, `TechTree`.
 
 ### SpawnActorPower
 Spawns an actor that stays for a limited amount of time.
@@ -1252,6 +1290,9 @@ Fires a weapon at the location when collected.
 
 ### RenderRangeCircle
 Draw a circle indicating my weapon's range.
+
+
+Requires trait: `AttackBase`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>RangeCircleType</td><td></td><td>String</td><td></td></tr>
@@ -1289,6 +1330,9 @@ Goes on WorldActor - observers don't have a player it can live on.
 
 ### SelfHealing
 Attach this to actors which should be able to regenerate their health points.
+
+
+Requires trait: `Health`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Step</td><td>5</td><td>Integer</td><td></td></tr>
@@ -1331,10 +1375,16 @@ Creates a single color palette without any base palette file.
 ### AutoHeal
 Used together with AttackMedic: to make the healer do it's job automatically to nearby units.
 
+
+Requires trait: `AttackBase`.
+
 ### AnnounceOnBuild
 
 ### ParaDrop
 This unit can spawn and eject other actors while flying.
+
+
+Requires trait: `Cargo`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>DropRange</td><td>4096</td><td>1D World Range</td><td>Distance around the drop-point to unload troops. </td></tr>
@@ -1352,6 +1402,9 @@ Lets the actor spread resources around it in a circle.
 
 ### Reloads
 Unit will reload its limited ammo itself.
+
+
+Requires trait: `LimitedAmmo`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Count</td><td>0</td><td>Integer</td><td>How much ammo is reloaded after a certain period. </td></tr>
@@ -1368,6 +1421,7 @@ Adds the hard-coded shroud palette to the game
 </table>
 
 ### TargetableBuilding
+Requires trait: `Building`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>TargetTypes</td><td></td><td>Multiple String</td><td></td></tr>
@@ -1375,6 +1429,7 @@ Adds the hard-coded shroud palette to the game
 </table>
 
 ### DemoTruck
+Requires trait: `Explodes`.
 
 ### Tooltip
 Shown in the build palette widget.
@@ -1397,9 +1452,12 @@ Unit got to face the target
 
 ### AttackGarrisoned
 Cargo can fire their weapons out of fire ports.
+
+
+Requires trait: `Cargo`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>PortOffsets</td><td></td><td>Multiple 1D World Range</td><td>Fire port offsets in local coordinates. </td></tr>
+<tr><td>PortOffsets</td><td></td><td>Multiple 3D World Vector</td><td>Fire port offsets in local coordinates. </td></tr>
 <tr><td>PortYaws</td><td></td><td>Multiple 1D World Angle</td><td>Fire port yaw angles. </td></tr>
 <tr><td>PortCones</td><td></td><td>Multiple 1D World Angle</td><td>Fire port yaw cone angle. </td></tr>
 <tr><td>MuzzlePalette</td><td>effect</td><td>String</td><td></td></tr>
@@ -1443,11 +1501,14 @@ Actor will follow units until in range to attack them.
 
 ### AttackPopupTurreted
 Actor's turret rises from the ground before attacking.
+
+
+Requires traits: `Building`, `RenderBuilding`, `Turreted`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>CloseDelay</td><td>125</td><td>Integer</td><td>How many game ticks should pass before closing the actor's turret. </td></tr>
 <tr><td>DefaultFacing</td><td>0</td><td>Integer</td><td></td></tr>
-<tr><td>ClosedDamageMultiplier</td><td>0.5</td><td>Real Number</td><td></td></tr>
+<tr><td>ClosedDamageMultiplier</td><td>0.5</td><td>Real Number</td><td>The factor damage received is multiplied by while this actor is closed. </td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
@@ -1455,6 +1516,9 @@ Actor's turret rises from the ground before attacking.
 
 ### AttackTurreted
 Actor has a visual turret used to attack.
+
+
+Requires trait: `Turreted`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
@@ -1466,10 +1530,10 @@ Actor has a visual turret used to attack.
 Charges up before being able to attack.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>MaxCharges</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>ReloadTime</td><td>120</td><td>Integer</td><td>Reload time (for all charges). </td></tr>
-<tr><td>InitialChargeDelay</td><td>22</td><td>Integer</td><td>Delay for first charge. Needs to match FireDelay for Obelisk. </td></tr>
-<tr><td>ChargeDelay</td><td>3</td><td>Integer</td><td>Delay for additional charges if MaxCharge is larger than 1. </td></tr>
+<tr><td>MaxCharges</td><td>1</td><td>Integer</td><td>How many charges this actor has to attack with, once charged. </td></tr>
+<tr><td>ReloadTime</td><td>120</td><td>Integer</td><td>Reload time for all charges (in ticks). </td></tr>
+<tr><td>InitialChargeDelay</td><td>22</td><td>Integer</td><td>Delay for initial charge attack (in ticks). </td></tr>
+<tr><td>ChargeDelay</td><td>3</td><td>Integer</td><td>Delay between charge attacks (in ticks). </td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
@@ -1519,6 +1583,7 @@ Attach this to the world actor.
 ### StrategicPoint
 
 ### StrategicVictoryConditions
+Requires trait: `ConquestVictoryConditions`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>TicksToHold</td><td>7500</td><td>Integer</td><td></td></tr>
@@ -1528,6 +1593,9 @@ Attach this to the world actor.
 
 ### AutoTarget
 The actor will automatically engage the enemy when it is in range.
+
+
+Requires trait: `AttackBase`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>AllowMovement</td><td>True</td><td>Boolean</td><td>It will try to hunt down the enemy if it is not set to defend. </td></tr>
@@ -1616,6 +1684,16 @@ Actor can be targeted.
 ### Demolishable
 Handle demolitions from C4 explosives.
 
+### ClonesProducedUnits
+Creates a free duplicate of produced units.
+
+
+Requires traits: `Exit`, `Production`.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>CloneableTypes</td><td></td><td>Multiple String</td><td>Uses the "Cloneable" trait to determine whether or not we should clone a produced unit. </td></tr>
+</table>
+
 ### InfiltrateForCash
 This structure can be infiltrated causing funds to be stolen.
 <table>
@@ -1656,6 +1734,13 @@ Used by SpawnMPUnits. Attach these to the world actor. You can have multiple var
 <tr><td>OuterSupportRadius</td><td>4</td><td>Integer</td><td>Outer radius for spawning support actors </td></tr>
 </table>
 
+### Cloneable
+Actors with the "ClonesProducedUnits" trait will produce a free duplicate of me.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Types</td><td></td><td>Multiple String</td><td>This unit's cloneable type is: </td></tr>
+</table>
+
 ### RepairsUnits
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
@@ -1694,6 +1779,9 @@ This actor can transport Passenger actors.
 ### SpawnMPUnits
 Spawn base actor at the spawnpoint and support units in an annulus around the base actor. Both are defined at MPStartUnits. Attach this to the world actor.
 
+
+Requires traits: `MPStartLocations`, `MPStartUnits`.
+
 ### Transforms
 Actor becomes a specified actor type when this trait is triggered.
 <table>
@@ -1723,9 +1811,9 @@ Actor becomes a specified actor type when this trait is triggered.
 <tr><td>Prerequisites</td><td></td><td>Multiple String</td><td>The prerequisite names that must be available before this can be built. This can be prefixed with ! to invert the prerequisite (disabling production if the prerequisite is available) and/or ~ to hide the actor from the production palette if the prerequisite is not available. Prerequisites are granted by actors with the Building trait (with a prerequisite string given by the lower case actor name) and by the ProvidesCustomPrerequisite trait. </td></tr>
 <tr><td>Owner</td><td></td><td>Multiple String</td><td>Restrict production to a specific race(s). **Deprecated**: Use race-specific prerequisites instead. </td></tr>
 <tr><td>Queue</td><td></td><td>Multiple String</td><td>Production queue(s) that can produce this. </td></tr>
+<tr><td>BuildAtProductionType</td><td></td><td>String</td><td>Override the production structure type (from the Production Produces list) that this unit should be built at. </td></tr>
 <tr><td>BuildLimit</td><td>0</td><td>Integer</td><td>Disable production when there are more than this many of this actor on the battlefield. Set to 0 to disable. </td></tr>
 <tr><td>BuildPaletteOrder</td><td>9999</td><td>Integer</td><td></td></tr>
-<tr><td>Hotkey</td><td>UNKNOWN None</td><td>Hotkey</td><td></td></tr>
 </table>
 
 ### Turreted
@@ -1740,13 +1828,16 @@ Actor becomes a specified actor type when this trait is triggered.
 
 ### Armament
 Allows you to attach weapons to the unit (use @IdentifierSuffix for > 1)
+
+
+Requires trait: `AttackBase`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Name</td><td>primary</td><td>String</td><td></td></tr>
 <tr><td>Weapon</td><td></td><td>String</td><td>Has to be defined here and in weapons.yaml. </td></tr>
 <tr><td>Turret</td><td>primary</td><td>String</td><td></td></tr>
 <tr><td>FireDelay</td><td>0</td><td>Integer</td><td>Time (in frames) until the weapon can fire again. </td></tr>
-<tr><td>LocalOffset</td><td></td><td>Multiple 1D World Range</td><td>Muzzle position relative to turret or body. (forward, right, up) triples </td></tr>
+<tr><td>LocalOffset</td><td></td><td>Multiple 3D World Vector</td><td>Muzzle position relative to turret or body. (forward, right, up) triples </td></tr>
 <tr><td>LocalYaw</td><td></td><td>Multiple 1D World Angle</td><td>Muzzle yaw relative to turret or body. </td></tr>
 <tr><td>Recoil</td><td>0</td><td>1D World Range</td><td>Move the turret backwards when firing. </td></tr>
 <tr><td>RecoilRecovery</td><td>9</td><td>1D World Range</td><td>Recoil recovery per-frame </td></tr>
@@ -1781,6 +1872,9 @@ Palette effect used for sprinkle "animations" on terrain tiles.
 
 ### Repairable
 This actor can be sent to a structure for repairs.
+
+
+Requires trait: `Health`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>RepairBuildings</td><td>fix</td><td>Multiple String</td><td></td></tr>
@@ -1883,6 +1977,13 @@ This actor gives experience to a GainsExperience actor when they are killed.
 <tr><td>Experience</td><td>-1</td><td>Integer</td><td>If -1, use the value of the unit cost. </td></tr>
 </table>
 
+### Power
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Amount</td><td>0</td><td>Integer</td><td>If negative, it will drain power. If positive, it will provide power. </td></tr>
+<tr><td>ScaleWithHealth</td><td>False</td><td>Boolean</td><td>Scale power amount with the current health. </td></tr>
+</table>
+
 ### Immobile
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
@@ -1929,6 +2030,9 @@ Used to waypoint units after production or repair is finished.
 
 ### DisguiseToolTip
 Overrides the default ToolTip when this actor is disguised (aids in deceiving enemy players).
+
+
+Requires trait: `Disguise`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
@@ -1977,6 +2081,7 @@ This actor can be captured by a unit with Captures: trait.
 ### EngineerRepairable
 
 ### MadTank
+Requires traits: `Explodes`, `RenderUnit`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ThumpSequence</td><td>piston</td><td>String</td><td></td></tr>
@@ -1993,19 +2098,14 @@ This actor can be captured by a unit with Captures: trait.
 <tr><td>DriverActor</td><td>e1</td><td>String</td><td></td></tr>
 </table>
 
-### Infiltratable
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Type</td><td></td><td>String</td><td></td></tr>
-</table>
-
 ### Infiltrates
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Types</td><td>Cash, SupportPower, Exploration</td><td>Multiple String</td><td></td></tr>
+<tr><td>Types</td><td></td><td>Multiple String</td><td></td></tr>
 </table>
 
 ### RepairableNear
+Requires trait: `Health`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Buildings</td><td>spen, syrd</td><td>Multiple String</td><td></td></tr>
@@ -2044,6 +2144,9 @@ Attach this to a unit to update observer stats.
 Attach this to the world actor (not a building!) to define a new shared build queue.
 Will only work together with the Production: trait on the actor that actually does the production.
 You will also want to add PrimaryBuildings: to let the user choose where new units should exit.
+
+
+Requires traits: `PlayerResources`, `PowerManager`, `TechTree`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>SpeedUp</td><td>False</td><td>Boolean</td><td>If you build more actors of the same type, the same queue will get its build time lowered for every actor produced there. </td></tr>
@@ -2124,10 +2227,12 @@ Eject a ground soldier or a paratrooper while in the air.
 </table>
 
 ### Crate
+Requires trait: `RenderSprites`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Lifetime</td><td>5</td><td>Integer</td><td>Seconds </td></tr>
-<tr><td>TerrainTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>TerrainTypes</td><td></td><td>Multiple String</td><td>Allowed to land on. </td></tr>
+<tr><td>CrushClass</td><td>crate</td><td>String</td><td>Define actors that can collect crates by setting this into the Crushes field from the Mobile trait. </td></tr>
 </table>
 
 ### Reservable
@@ -2195,18 +2300,21 @@ Eject a ground soldier or a paratrooper while in the air.
 ### Helicopter
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>IdealSeparation</td><td>1706</td><td>1D World Range</td><td></td></tr>
 <tr><td>LandWhenIdle</td><td>True</td><td>Boolean</td><td>Allow the helicopter land after it has no more commands. </td></tr>
 <tr><td>TurnToLand</td><td>False</td><td>Boolean</td><td>Allow the helicopter turn before landing. </td></tr>
 <tr><td>LandAltitude</td><td>0</td><td>1D World Range</td><td></td></tr>
 <tr><td>AltitudeVelocity</td><td>43</td><td>1D World Range</td><td>How fast the helicopter ascends or descends. </td></tr>
 <tr><td>CruiseAltitude</td><td>1280</td><td>1D World Range</td><td></td></tr>
+<tr><td>IdealSeparation</td><td>1706</td><td>1D World Range</td><td></td></tr>
+<tr><td>Repulsable</td><td>True</td><td>Boolean</td><td>Whether the aircraft can be repulsed. </td></tr>
+<tr><td>RepulsionSpeed</td><td>-1</td><td>Integer</td><td>The speed at which the aircraft is repulsed from other aircraft. Specify -1 for normal movement speed. </td></tr>
 <tr><td>RepairBuildings</td><td>fix</td><td>Multiple String</td><td></td></tr>
 <tr><td>RearmBuildings</td><td>hpad, afld</td><td>Multiple String</td><td></td></tr>
 <tr><td>InitialFacing</td><td>128</td><td>Integer</td><td></td></tr>
 <tr><td>ROT</td><td>255</td><td>Integer</td><td></td></tr>
 <tr><td>Speed</td><td>1</td><td>Integer</td><td></td></tr>
 <tr><td>LandableTerrainTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>MoveIntoShroud</td><td>True</td><td>Boolean</td><td>Can the actor be ordered to move in to shroud? </td></tr>
 </table>
 
 ### ReturnOnIdle
@@ -2226,24 +2334,32 @@ Return to a player owned RearmBuildings. If none available, head back to base an
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>MaximumPitch</td><td>28</td><td>1D World Angle</td><td></td></tr>
 <tr><td>CruiseAltitude</td><td>1280</td><td>1D World Range</td><td></td></tr>
+<tr><td>IdealSeparation</td><td>1706</td><td>1D World Range</td><td></td></tr>
+<tr><td>Repulsable</td><td>True</td><td>Boolean</td><td>Whether the aircraft can be repulsed. </td></tr>
+<tr><td>RepulsionSpeed</td><td>-1</td><td>Integer</td><td>The speed at which the aircraft is repulsed from other aircraft. Specify -1 for normal movement speed. </td></tr>
 <tr><td>RepairBuildings</td><td>fix</td><td>Multiple String</td><td></td></tr>
 <tr><td>RearmBuildings</td><td>hpad, afld</td><td>Multiple String</td><td></td></tr>
 <tr><td>InitialFacing</td><td>128</td><td>Integer</td><td></td></tr>
 <tr><td>ROT</td><td>255</td><td>Integer</td><td></td></tr>
 <tr><td>Speed</td><td>1</td><td>Integer</td><td></td></tr>
 <tr><td>LandableTerrainTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>MoveIntoShroud</td><td>True</td><td>Boolean</td><td>Can the actor be ordered to move in to shroud? </td></tr>
 </table>
 
 ### Aircraft
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>CruiseAltitude</td><td>1280</td><td>1D World Range</td><td></td></tr>
+<tr><td>IdealSeparation</td><td>1706</td><td>1D World Range</td><td></td></tr>
+<tr><td>Repulsable</td><td>True</td><td>Boolean</td><td>Whether the aircraft can be repulsed. </td></tr>
+<tr><td>RepulsionSpeed</td><td>-1</td><td>Integer</td><td>The speed at which the aircraft is repulsed from other aircraft. Specify -1 for normal movement speed. </td></tr>
 <tr><td>RepairBuildings</td><td>fix</td><td>Multiple String</td><td></td></tr>
 <tr><td>RearmBuildings</td><td>hpad, afld</td><td>Multiple String</td><td></td></tr>
 <tr><td>InitialFacing</td><td>128</td><td>Integer</td><td></td></tr>
 <tr><td>ROT</td><td>255</td><td>Integer</td><td></td></tr>
 <tr><td>Speed</td><td>1</td><td>Integer</td><td></td></tr>
 <tr><td>LandableTerrainTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>MoveIntoShroud</td><td>True</td><td>Boolean</td><td>Can the actor be ordered to move in to shroud? </td></tr>
 </table>
 
 ### FlyAwayOnIdle
@@ -2265,6 +2381,12 @@ Leave the map when idle.
 <tr><td>Moves</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>Velocity</td><td>43</td><td>1D World Range</td><td></td></tr>
 </table>
+
+### CanPowerDown
+The player can disable the power individually on this actor.
+
+
+Requires trait: `Power`.
 
 ### BaseProvider
 <table>
@@ -2295,6 +2417,7 @@ Overrides the build time calculated by actor value.
 </table>
 
 ### Bib
+Requires traits: `Building`, `RenderSprites`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>bib</td><td>String</td><td></td></tr>
@@ -2303,6 +2426,7 @@ Overrides the build time calculated by actor value.
 </table>
 
 ### LaysTerrain
+Requires trait: `Building`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Template</td><td>0</td><td>UInt16</td><td>The terrain template to place. If the template is PickAny, thenthe actor footprint will be filled with this tile. </td></tr>
@@ -2317,10 +2441,8 @@ LineBuild actors attach to LineBuildNodes.
 <tr><td>Types</td><td>wall</td><td>Multiple String</td><td>This actor is of LineBuild 'NodeType'... </td></tr>
 </table>
 
-### CanPowerDown
-The player can disable the power individually on this actor.
-
 ### PowerManager
+Requires trait: `DeveloperMode`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>AdviceInterval</td><td>250</td><td>Integer</td><td></td></tr>
@@ -2335,7 +2457,6 @@ Remove this trait to limit base-walking by cheap or defensive buildings.
 ### Building
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Power</td><td>0</td><td>Integer</td><td>If negative, it will drain power, if positive, it will provide power. </td></tr>
 <tr><td>TerrainTypes</td><td></td><td>Multiple String</td><td>Where you are allowed to place the building (Water, Clear, ...) </td></tr>
 <tr><td>Adjacent</td><td>2</td><td>Integer</td><td>The range to the next building it can be constructed. Set it higher for walls. </td></tr>
 <tr><td>Footprint</td><td>x</td><td>String</td><td>x means space it blocks, _ is a part that is passable by actors. </td></tr>
@@ -2365,6 +2486,7 @@ Allow a non-standard sell/repair value to avoid buy-sell exploits.
 </table>
 
 ### Wall
+Requires trait: `Building`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>CrushClasses</td><td></td><td>Multiple String</td><td></td></tr>
@@ -2373,6 +2495,9 @@ Allow a non-standard sell/repair value to avoid buy-sell exploits.
 
 ### RepairableBuilding
 Building can be repaired by the repair button.
+
+
+Requires trait: `Health`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>RepairPercent</td><td>20</td><td>Integer</td><td></td></tr>
@@ -2509,12 +2634,16 @@ Unit is able to move.
 <tr><td>Speed</td><td>1</td><td>Integer</td><td></td></tr>
 <tr><td>OnRails</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>SharesCell</td><td>False</td><td>Boolean</td><td>Allow multiple (infantry) units in one cell. </td></tr>
+<tr><td>MoveIntoShroud</td><td>True</td><td>Boolean</td><td>Can the actor be ordered to move in to shroud? </td></tr>
 <tr><td>TilesetTerrainInfo</td><td></td><td>Cached<TileSet,Multiple TerrainInfo></td><td></td></tr>
 <tr><td>TilesetMovementClass</td><td></td><td>Cached<TileSet,Integer></td><td></td></tr>
 </table>
 
 ### WithResources
 Displays the fill status of PlayerResources with an extra sprite overlay on the actor.
+
+
+Requires trait: `RenderSimple`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>resources</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2531,6 +2660,9 @@ Displays the fill status of PlayerResources with an extra sprite overlay on the 
 
 ### WithTurret
 Renders barrels for units with the Turreted trait.
+
+
+Requires traits: `RenderSprites`, `Turreted`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>turret</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2541,6 +2673,9 @@ Renders barrels for units with the Turreted trait.
 
 ### WithRepairAnimation
 Replaces the building animation when it repairs a unit.
+
+
+Requires trait: `RenderBuilding`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2556,12 +2691,16 @@ Clones the aircraft sprite with another palette below it.
 
 ### WithBuildingPlacedAnimation
 Changes the animation when the actor constructed a building.
+
+
+Requires trait: `RenderSimple`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>build</td><td>String</td><td>Sequence name to use </td></tr>
 </table>
 
 ### RenderUnitReload
+Requires traits: `Armament`, `AttackBase`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Armament</td><td>primary</td><td>String</td><td>Armament name </td></tr>
@@ -2573,6 +2712,9 @@ Changes the animation when the actor constructed a building.
 
 ### RenderBuildingCharge
 Used for tesla coil and obelisk.
+
+
+Requires trait: `Building`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ChargeAudio</td><td></td><td>String</td><td>Sound to play when building charges. </td></tr>
@@ -2585,6 +2727,7 @@ Used for tesla coil and obelisk.
 </table>
 
 ### RenderBuildingWarFactory
+Requires trait: `Building`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
@@ -2596,6 +2739,9 @@ Used for tesla coil and obelisk.
 
 ### WithIdleOverlay
 Renders a decorative animation on units and buildings.
+
+
+Requires trait: `RenderSprites`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>idle-overlay</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2615,6 +2761,7 @@ Renders a decorative animation on units and buildings.
 </table>
 
 ### RenderBuildingSilo
+Requires trait: `Building`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
@@ -2625,6 +2772,7 @@ Renders a decorative animation on units and buildings.
 </table>
 
 ### RenderBuildingWall
+Requires trait: `Building`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Type</td><td>wall</td><td>String</td><td></td></tr>
@@ -2637,6 +2785,7 @@ Renders a decorative animation on units and buildings.
 </table>
 
 ### WithMakeAnimation
+Requires traits: `Building`, `RenderBuilding`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>make</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2644,6 +2793,9 @@ Renders a decorative animation on units and buildings.
 
 ### WithRepairOverlay
 Displays an overlay when the building is being repaired by the player.
+
+
+Requires trait: `RenderSprites`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2654,6 +2806,7 @@ Displays an overlay when the building is being repaired by the player.
 </table>
 
 ### RenderInfantryPanic
+Requires trait: `ScaredyCat`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>MinIdleWaitTicks</td><td>30</td><td>Integer</td><td></td></tr>
@@ -2671,6 +2824,7 @@ Displays an overlay when the building is being repaired by the player.
 </table>
 
 ### RenderHarvester
+Requires trait: `Harvester`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ImagesByFullness</td><td>harv</td><td>Multiple String</td><td></td></tr>
@@ -2682,6 +2836,9 @@ Displays an overlay when the building is being repaired by the player.
 
 ### WithMuzzleFlash
 Renders the MuzzleSequence from the Armament trait.
+
+
+Requires traits: `Armament`, `AttackBase`, `RenderSprites`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>IgnoreOffset</td><td>False</td><td>Boolean</td><td>Ignore the weapon position, and always draw relative to the center of the actor </td></tr>
@@ -2697,6 +2854,9 @@ Displays the player name above the unit
 
 ### WithCrateBody
 Renders crates with both water and land variants.
+
+
+Requires trait: `RenderSprites`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Images</td><td>crate</td><td>Multiple String</td><td></td></tr>
@@ -2705,6 +2865,9 @@ Renders crates with both water and land variants.
 
 ### WithHarvestAnimation
 Displays an overlay whenever resources are harvested by the actor.
+
+
+Requires trait: `RenderSprites`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>harvest</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2733,6 +2896,7 @@ Displays an overlay whenever resources are harvested by the actor.
 </table>
 
 ### RenderDisguise
+Requires traits: `Disguise`, `TakeCover`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>MinIdleWaitTicks</td><td>30</td><td>Integer</td><td></td></tr>
@@ -2750,6 +2914,7 @@ Displays an overlay whenever resources are harvested by the actor.
 </table>
 
 ### WithVoxelTurret
+Requires traits: `RenderVoxels`, `Turreted`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>turret</td><td>String</td><td>Voxel sequence name to use </td></tr>
@@ -2758,6 +2923,9 @@ Displays an overlay whenever resources are harvested by the actor.
 
 ### WithActiveAnimation
 Replaces the idle animation of a building.
+
+
+Requires trait: `RenderBuilding`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2767,6 +2935,9 @@ Replaces the idle animation of a building.
 
 ### WithBuildingExplosion
 Display explosions over the building footprint when it is destroyed.
+
+
+Requires trait: `Building`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>building</td><td>String</td><td>Explosion sequence name to use </td></tr>
@@ -2792,6 +2963,7 @@ Display explosions over the building footprint when it is destroyed.
 </table>
 
 ### RenderBuilding
+Requires trait: `Building`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
@@ -2803,12 +2975,16 @@ Display explosions over the building footprint when it is destroyed.
 
 ### WithVoxelBody
 Also returns a default selection size that is calculated automatically from the voxel dimensions.
+
+
+Requires trait: `RenderVoxels`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>idle</td><td>String</td><td></td></tr>
 </table>
 
 ### WithVoxelBarrel
+Requires trait: `RenderVoxels`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>barrel</td><td>String</td><td>Voxel sequence name to use </td></tr>
@@ -2818,6 +2994,9 @@ Also returns a default selection size that is calculated automatically from the 
 
 ### WithRotor
 Displays a helicopter rotor overlay.
+
+
+Requires trait: `RenderSprites`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>rotor</td><td>String</td><td>Sequence name to use when flying </td></tr>
@@ -2844,6 +3023,7 @@ Displays a helicopter rotor overlay.
 </table>
 
 ### RenderBuildingTurreted
+Requires traits: `Building`, `Turreted`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
@@ -2855,6 +3035,9 @@ Displays a helicopter rotor overlay.
 
 ### WithSmoke
 Renders an overlay when the actor is taking heavy damage.
+
+
+Requires trait: `RenderSprites`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>smoke_m</td><td>String</td><td>Needs to define "idle", "loop" and "end" sub-sequences. </td></tr>
@@ -2876,6 +3059,9 @@ Renders an overlay when the actor is taking heavy damage.
 
 ### WithDeliveryAnimation
 Building animation to play when ProductionAirdrop is used to deliver units.
+
+
+Requires trait: `RenderBuilding`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ActiveSequence</td><td>active</td><td>String</td><td></td></tr>
@@ -2898,6 +3084,9 @@ Building animation to play when ProductionAirdrop is used to deliver units.
 
 ### WithDeliveryOverlay
 Rendered when ProductionAirdrop is in progress.
+
+
+Requires trait: `RenderSprites`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2909,6 +3098,9 @@ Rendered when ProductionAirdrop is in progress.
 ### WithProductionOverlay
 Renders an animation when the Production trait of the actor is activated.
 Works both with per player ClassicProductionQueue and per building ProductionQueue, but needs any of these.
+
+
+Requires trait: `RenderSprites`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>production-overlay</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2919,6 +3111,9 @@ Works both with per player ClassicProductionQueue and per building ProductionQue
 
 ### WithCrumbleOverlay
 Rendered together with the "make" animation.
+
+
+Requires trait: `RenderSprites`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>crumble-overlay</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2928,6 +3123,9 @@ Rendered together with the "make" animation.
 
 ### WithDockingOverlay
 Rendered when a harvester is docked.
+
+
+Requires trait: `RenderSprites`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>docking-overlay</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2938,6 +3136,9 @@ Rendered when a harvester is docked.
 
 ### WithBuildingPlacedOverlay
 Rendered when the actor constructed a building.
+
+
+Requires trait: `RenderSprites`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>crane-overlay</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2948,6 +3149,9 @@ Rendered when the actor constructed a building.
 
 ### LuaScriptInterface
 Part of the legacy Lua API.
+
+
+Requires trait: `SpawnMapActors`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>LuaScripts</td><td></td><td>Multiple String</td><td></td></tr>
@@ -2958,6 +3162,9 @@ Part of the legacy Lua API.
 
 ### LuaScript
 Part of the new Lua API.
+
+
+Requires trait: `SpawnMapActors`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Scripts</td><td></td><td>Multiple String</td><td></td></tr>
@@ -3086,7 +3293,7 @@ Can be used to make a unit partly uncontrollable by the player.
 ### BodyOrientation
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>QuantizedFacings</td><td>-1</td><td>Integer</td><td>Number of facings for gameplay calculations. -1 indiciates auto-detection from sequence </td></tr>
+<tr><td>QuantizedFacings</td><td>-1</td><td>Integer</td><td>Number of facings for gameplay calculations. -1 indicates auto-detection from another trait </td></tr>
 <tr><td>CameraPitch</td><td>113</td><td>1D World Angle</td><td>Camera pitch for rotation calculations </td></tr>
 </table>
 
