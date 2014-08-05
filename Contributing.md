@@ -105,7 +105,7 @@ Please see the [Compiling -> Test your changes](https://github.com/OpenRA/OpenRA
 
 Work can be done entirely on your `bleed` branch, but it's advised to switch to different branches when working on different features or bugfixes. Developers will have many branches (and don't follow the master/next/bleed structure in the OpenRA repository). These branches can be explored by visiting a developer's GitHub OpenRA repository and clicking the "Branches" drop down list. 
 
-Here's a way to make sure you create a branch based off of the latest OpenRA repository bleed, and change to it:
+Here's a way to make sure you create a branch based off of the latest OpenRA repository `bleed`, and change to it:
 ```
 git fetch upstream
 git checkout -b upstream/myfeature
