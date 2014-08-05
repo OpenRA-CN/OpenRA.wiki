@@ -60,6 +60,7 @@ Next Release
 * Improved performance. [#5851, #5853, #5985]
 * Fixed disabling shroud breaking the select actor hotkeys. [#6098]
 * Added support for custom warhead types. [#6030]
+* Added support for configurable infantry sub-cells in `mod.yaml`. [#6100]
 
 
 release-20140722
