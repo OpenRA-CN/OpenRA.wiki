@@ -118,7 +118,8 @@ This creates the branch `myfeature` and moves you into it.
 Assuming that:
 - Your branch is up to date,
 - And you've made the code changes you want,
-- And (if you intend to submit a pull request) your code follows the [OpenRA Coding Standard](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard),
+- And (if you intend to submit a pull request) your code follows the [OpenRA Coding Standards](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard),
+
 You can prepare a commit. Type `git status` to see the staged changes you have. It will mention there are files not staged for a commit. There's two ways to do the commit:
 
 1) If all of the files modified need to be committed, you can type
