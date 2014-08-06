@@ -17,7 +17,8 @@ Next Release
 * Added change notifications for lobby options to avoid surprises. [#6108]
 * Added configuration settings for the build palette hotkeys. [#6129]
 * Tidied up support for leaving crates on death [#6152]
-* Made the Install Music dialog inaccessible from inside a running game, as it would erroneously cause games to abort. [#6150]
+* Disabled the Install Music dialog during games, as it would erroneously cause them to abort. [#6150]
+* Fixed idle overlays being displayed during actor transformations. [#6151]
 
 **Red Alert**
 
