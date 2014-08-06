@@ -61,6 +61,7 @@ Next Release
 * Fixed disabling shroud breaking the select actor hotkeys. [#6098]
 * Added support for custom warhead types. [#6030]
 * Added support for configurable infantry sub-cells in `mod.yaml`. [#6100]
+* Added error logging to the Lua script parser. [#6188]
 
 
 release-20140722
