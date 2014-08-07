@@ -20,7 +20,7 @@ Special notes:<br />
 * Using Null Renderer, Null SoundEngine<br />
 * Ignores development versions to join<br />
 * A first client is admin; if admin leaves, admin rights are assigned to a client who joined the server earlier then any other client.<br />
-* A new instance is spawned once previous game is finished (counting that you are using Server.DedicatedLoop=True). If game is started with 1 client, a new instance is spawned immediately (we can destroy OpenRA process - it will not affect client's game)<br />
+* A new instance is spawned once previous game is finished (counting that you are using Server.DedicatedLoop=True).<br />
 
 ***
 Special abilities:<br />
