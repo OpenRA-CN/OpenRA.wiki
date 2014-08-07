@@ -33,8 +33,7 @@ Special abilities:<br />
 
 ***
 You can add a MOTD on your server.<br>
-**release-20131223**: create the file `motd_ra.txt`, `motd_cnc.txt` or `motd_d2k.txt` (depending on mod) in the OpenRA Support Directory, which is `/home/<user>/.openra/` in Linux.<br>
-**anything newer then release-20131223**: create the file `motd.txt` in the OpenRA Support Directory.
+Create the file `motd.txt` in the OpenRA Support Directory, which is `/home/<user>/.openra/` in Linux.<br>
 
 ***
 Example Scripts:<br />
