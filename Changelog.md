@@ -30,7 +30,7 @@ Next Release
 * Changed Planes/Helicopters to build from the same production queue. [#6035]
 * Added user-configurable hotkeys to the build palette tabs. [#6129]
 * Fixed tesla coil not firing when locked onto a previous target out of range. [#6127]
-* Fixed planes taking off on their one when ordered to return to base using hotkeys. [#6160]
+* Fixed planes taking off on their own when ordered to return to base using hotkeys. [#6160]
 
 **Tiberian Dawn:**
 
