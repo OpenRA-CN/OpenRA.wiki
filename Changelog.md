@@ -19,7 +19,6 @@ Next Release
 * Tidied up support for leaving crates on death [#6152]
 * Disabled the Install Music dialog during games, as it would erroneously cause them to abort. [#6150]
 * Fixed idle overlays being displayed during actor transformations. [#6151]
-* Added support for an actor upgrade system to allow purchasing unit and building upgrades. [#6110]
 
 **Red Alert**
 
@@ -55,6 +54,7 @@ Next Release
 **Engine / Modding:**
 
 * Added much more flexibility to crate rewards. [#5921]
+* Added support for an actor upgrade system to allow purchasing unit and building upgrades. [#6110]
 * Added support for selling non-building actors. [#6065]
 * Added BuildAtProductionType parameter to restrict production to a specific factory. [#6035]
 * Added MaxSpread parameter to warheads for more control over maximum area of damage. [#5941]
