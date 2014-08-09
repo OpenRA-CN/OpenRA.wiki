@@ -65,7 +65,7 @@ Next Release
 * Added support for custom warhead types. [#6030]
 * Added support for configurable infantry sub-cells in `mod.yaml`. [#6100]
 * Added error logging to the Lua script parser. [#6188]
-
+* Added support for mission objectives in the new Lua API. [#6059]
 
 release-20140722
 -----------------
