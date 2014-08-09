@@ -32,6 +32,7 @@ Next Release
 * Fixed tesla coil not firing when locked onto a previous target out of range. [#6127]
 * Fixed planes taking off on their own when ordered to return to base using hotkeys. [#6160]
 * Added infantry crushing to the Light Tank, APC, and both Minelayers. [#6123]
+* Added tech level prerequisites to certain crates. [#6189]
 
 **Tiberian Dawn:**
 
@@ -50,6 +51,7 @@ Next Release
 * Improved AI unit composition. [#6007]
 * Added a new Arrakis logo for load screen and mod chooser. [#6091]
 * Added user-configurable hotkeys to the build palette tabs. [#6129]
+* Added tech level prerequisites to certain crates. [#6189]
 
 **Engine / Modding:**
 
