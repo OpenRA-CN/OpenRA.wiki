@@ -1,4 +1,4 @@
-This is an automatically generated lising of the new Lua map scripting API, generated for playtest-20140709 of OpenRA.
+This is an automatically generated lising of the new Lua map scripting API, generated for {DEV_VERSION} of OpenRA.
 
 OpenRA allows custom maps and missions to be scripted using Lua 5.1.
 These scripts run in a sandbox that prevents access to unsafe functions (e.g. OS or file access), and limits the memory and CPU usage of the scripts.
@@ -47,16 +47,29 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>CPos RandomCell()</strong></td><td>Returns a random cell inside the visible region of the map.</td></tr>
 <tr><td align="right" width="50%"><strong>CPos RandomEdgeCell()</strong></td><td>Returns a random cell on the visible border of the map.</td></tr>
 </table>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">Media</th></tr>
+<tr><td align="right" width="50%"><strong>void DisplayMessage(string text, string prefix = Mission)</strong></td><td>Display a text message to the player.</td></tr>
+<tr><td align="right" width="50%"><strong>void PlayMovieFullscreen(string movie, LuaFunction func = )</strong></td><td>Play a VQA video including the file extension.</td></tr>
+<tr><td align="right" width="50%"><strong>void PlaySoundNotification(Player player, string notification)</strong></td><td>Play a sound listed in notifications.yaml</td></tr>
+<tr><td align="right" width="50%"><strong>void PlaySpeechNotification(Player player, string notification)</strong></td><td>Play an announcer voice listed in notifications.yaml</td></tr>
+</table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Player</th></tr>
 <tr><td align="right" width="50%"><strong>Player GetPlayer(string name)</strong></td><td>Returns the player with the specified internal name, or nil if a match is not found.</td></tr>
 <tr><td align="right" width="50%"><strong>LuaTable GetPlayers(LuaFunction filter)</strong></td><td>Returns a table of players filtered by the specified function.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Trigger</th></tr>
 <tr><td align="right" width="50%"><strong>void AfterDelay(int delay, LuaFunction func)</strong></td><td>Call a function after a specified delay. The callback function will be called as func().</td></tr>
+<tr><td align="right" width="50%"><strong>void Clear(Actor a, string triggerName)</strong></td><td>Removes the specified trigger from this actor</td></tr>
+<tr><td align="right" width="50%"><strong>void ClearAll(Actor a)</strong></td><td>Removes all triggers from this actor</td></tr>
 <tr><td align="right" width="50%"><strong>void OnAllKilled(LuaTable actors, LuaFunction func)</strong></td><td>Call a function when all of the actors in a group are killed. The callback function will be called as func().</td></tr>
 <tr><td align="right" width="50%"><strong>void OnDamaged(Actor a, LuaFunction func)</strong></td><td>Call a function when the actor is damaged. The callback function will be called as func(Actor self, Actor attacker).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnIdle(Actor a, LuaFunction func)</strong></td><td>Call a function each tick that the actor is idle. The callback function will be called as func(Actor self).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnKilled(Actor a, LuaFunction func)</strong></td><td>Call a function when the actor is killed. The callback function will be called as func(Actor self, Actor killer).</td></tr>
+<tr><td align="right" width="50%"><strong>void OnObjectiveAdded(Player player, LuaFunction func)</strong></td><td>Call a function when this player is assigned a new objective. The callback function will be called as func(Player player, int objectiveID).</td></tr>
+<tr><td align="right" width="50%"><strong>void OnObjectiveCompleted(Player player, LuaFunction func)</strong></td><td>Call a function when this player completes an objective The callback function will be called as func(Player player, int objectiveID).</td></tr>
+<tr><td align="right" width="50%"><strong>void OnObjectiveFailed(Player player, LuaFunction func)</strong></td><td>Call a function when this player fails an objective The callback function will be called as func(Player player, int objectiveID).</td></tr>
+<tr><td align="right" width="50%"><strong>void OnPlayerLost(Player player, LuaFunction func)</strong></td><td>Call a function when this player fails any primary objective. The callback function will be called as func(Player player).</td></tr>
+<tr><td align="right" width="50%"><strong>void OnPlayerWon(Player player, LuaFunction func)</strong></td><td>Call a function when this player completes all primary objectives. The callback function will be called as func(Player player).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnProduction(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor produces another actor. The callback function will be called as func(Actor producer, Actor produced).</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Utils</th></tr>
@@ -226,7 +239,7 @@ Teleport an existing actor inside this transport.
 </td><td>
 Command transport to paradrop passengers near the target cell.
 <br />
-<b>Requires Traits:</b> Cargo, ParaDrop
+<b>Requires Traits:</b> ParaDrop, Cargo
 </td></tr>
 <tr><td width="50%" align="right"><strong>void UnloadPassengers()</strong>
 <br /><em>Queued Activity</em>
@@ -237,6 +250,33 @@ Command transport to unload passengers.
 </td></tr>
 </table>
 <h3>Player Properties / Commands</h3>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">MissionObjectives</th></tr>
+<tr><td width="50%" align="right"><strong>int AddPrimaryObjective(string description)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Add a primary mission objective for this player. The function returns the ID of the newly created objective, so that it can be referred to later.
+</td></tr>
+<tr><td width="50%" align="right"><strong>int AddSecondaryObjective(string description)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Add a secondary mission objective for this player. The function returns the ID of the newly created objective, so that it can be referred to later.
+</td></tr>
+<tr><td width="50%" align="right"><strong>bool HasNoRequiredUnits()</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Returns true if 'player' has lost all units/actors that have the 'MustBeDestroyed' trait.
+</td></tr>
+<tr><td width="50%" align="right"><strong>void MarkCompletedObjective(int id)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Mark an objective as completed.  This needs the objective ID returned by AddObjective as argument.  When the player has completed all primary objectives, (s)he has won the game.
+</td></tr>
+<tr><td width="50%" align="right"><strong>void MarkFailedObjective(int id)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Mark an objective as failed.  This needs the objective ID returned by AddObjective as argument.  Secondary objectives do not have any influence whatsoever on the outcome of the game.
+</td></tr>
+</table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Resources</th></tr>
 <tr><td width="50%" align="right"><strong>int Cash { get; set; }</strong>
 </td><td>
