@@ -15,7 +15,7 @@ h3. Community Resources
 * "Live Server Map":http://res0l.net/src/LiveORA/map.html -- Where are currently online servers hosted?
 * "OpenRA - Resources":http://resource.openra.net -- Exchange units, maps and replays
 * "OpenRA Charts":http://aaronfranks.com/openra_chart/ -- Unit costs and tech tree
-* IRC: "#openra":irc://chat.freenode.net/openra on freenode ("webchat":http://webchat.freenode.net/?channels=openra, "logs":http://logs.ihptru.net/)
+* IRC: "#openra":irc://chat.freenode.net/openra on freenode ("webchat":http://kiwiirc.com/client/irc.freenode.org/openra/?nick=Newbie|?, "logs":http://logs.openra.net/)
 * "Forums":http://www.sleipnirstuff.com/forum/viewforum.php?f=80 -- Bulletin Board
 
 h3. Status
