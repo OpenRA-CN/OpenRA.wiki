@@ -71,6 +71,11 @@ Next Release
 * Added error logging to the Lua script parser. [#6188]
 * Added support for mission objectives in the new Lua API. [#6059]
 
+**Utility**
+
+* Fixed a crash when importing legacy maps. [#6143]
+
+
 release-20140722
 -----------------
 
