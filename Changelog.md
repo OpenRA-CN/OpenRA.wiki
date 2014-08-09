@@ -19,6 +19,7 @@ Next Release
 * Tidied up support for leaving crates on death [#6152]
 * Disabled the Install Music dialog during games, as it would erroneously cause them to abort. [#6150]
 * Fixed idle overlays being displayed during actor transformations. [#6151]
+* Added support for an actor upgrade system to allow purchasing unit and building upgrades. [#6110]
 
 **Red Alert**
 
