@@ -44,6 +44,7 @@ Next Release
 * Added build palette hotkeys. [#6129]
 * Fixed obelisk not firing when locked onto a previous target out of range. [#6127]
 * Fixed Apache's guns being blocked by walls. [#6194]
+* Adjusted the advanced power plant's footprint to match the original game. [#6230]
 
 **Dune 2000:**
 
