@@ -4,21 +4,22 @@ Next Release
 **General Improvements (all mods):**
 
 * Fixed map-placed structures being unsellable. [#6014]
-* Added a flashing effect to actors before they are demolished by C4. [#5904]
-* Added more trait documentation. [#5999]
-* Increased the maximum replay speed. [#5850]
-* Lobby chat text field is focused by default. [#6053]
-* Fixed AI not repairing buildings if struck by support powers. [#6085]
-* Recompressed all loose SHPs. [#5997]
 * Fixed actors not being removed from control groups when captured. [#5991]
 * Fixed aircraft shooting missiles from outside the map that get immediately destroyed. [#5993]
 * Fixed unselectable aircraft outside the map borders. [#5993]
 * Fixed buildings being selected when drag-selecting an MCV. [#6052]
+* Fixed idle overlays being displayed during actor transformations. [#6151]
+* Fixed AI not repairing buildings damaged by support powers. [#6085]
+* Added a flashing effect to actors before they are demolished by C4. [#5904]
+* Added more trait documentation. [#5999]
+* Lobby chat text field is focused by default. [#6053]
+* Recompressed all loose SHPs. [#5997]
 * Added change notifications for lobby options to avoid surprises. [#6108]
 * Added configuration settings for the build palette hotkeys. [#6129]
+* Increased the maximum replay speed. [#5850]
 * Tidied up support for leaving crates on death [#6152]
 * Disabled the Install Music dialog during games, as it would erroneously cause them to abort. [#6150]
-* Fixed idle overlays being displayed during actor transformations. [#6151]
+
 
 **Red Alert**
 
@@ -26,26 +27,26 @@ Next Release
 * Fixed cloaked units getting detected by chronosphere or iron curtain cursors [#6074]
 * Fixed MAD tanks misbehaving with multiple deploy orders [#6094]
 * Fixed aircraft flight separation. [#6087]
-* Added Soviet kennel for training dogs. [#6070]
-* Changed Planes/Helicopters to build from the same production queue. [#6035]
-* Added user-configurable hotkeys to the build palette tabs. [#6129]
 * Fixed tesla coil not firing when locked onto a previous target out of range. [#6127]
 * Fixed planes taking off on their own when ordered to return to base using hotkeys. [#6160]
 * Fixed background color behind FMVs. [#6220]
+* Added Soviet kennel for training dogs. [#6070]
+* Changed Planes/Helicopters to build from the same production queue. [#6035]
+* Added user-configurable hotkeys to the build palette tabs. [#6129]
 * Added infantry crushing to the Light Tank, APC, and both Minelayers. [#6123]
 * Added tech level prerequisites to certain crates. [#6189]
 * Removed the ability to add bots to the "Poland Raid" and "Burlesca" maps, where they can have serious performance issues. [#6215]
 
 **Tiberian Dawn:**
 
-* Adjusted Flame Tank balance. [#6009]
-* Adjusted Stealth Tank balance. [#6010]
 * Fixed a map glitch in Sea & Cake. [#6088]
 * Fixed background color behind FMVs. [#6220]
-* Increase damage within the hit area for Ion Cannon. [#5941]
-* Added build palette hotkeys. [#6129]
 * Fixed obelisk not firing when locked onto a previous target out of range. [#6127]
 * Fixed Apache's guns being blocked by walls. [#6194]
+* Adjusted Flame Tank balance. [#6009]
+* Adjusted Stealth Tank balance. [#6010]
+* Increase damage within the hit area for Ion Cannon. [#5941]
+* Added build palette hotkeys. [#6129]
 * Adjusted the advanced power plant's footprint to match the original game. [#6230]
 
 **Dune 2000:**
@@ -59,6 +60,7 @@ Next Release
 
 **Engine / Modding:**
 
+* Fixed disabling shroud breaking the select actor hotkeys. [#6098]
 * Added much more flexibility to crate rewards. [#5921]
 * Added support for an actor upgrade system to allow purchasing unit and building upgrades. [#6110]
 * Added support for selling non-building actors. [#6065]
@@ -69,7 +71,6 @@ Next Release
 * Added a dedicated `Power` trait for specifying power usage / generation. [#6133]
 * Improved configurability of infantry sequences. [#5973]
 * Improved performance. [#5851, #5853, #5985]
-* Fixed disabling shroud breaking the select actor hotkeys. [#6098]
 * Added support for custom warhead types. [#6030]
 * Added support for configurable infantry sub-cells in `mod.yaml`. [#6100]
 * Added error logging to the Lua script parser. [#6188]
