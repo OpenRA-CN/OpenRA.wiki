@@ -70,6 +70,7 @@ Next Release
 * Added a `MovesToShroud` property to Mobile, Helicopter, and Plane to prevent move orders into the shroud. [#6022]
 * Added a dedicated `Power` trait for specifying power usage / generation. [#6133]
 * Improved configurability of infantry sequences. [#5973]
+* Improved configurability of explosion effects. [#5937]
 * Improved performance. [#5851, #5853, #5985]
 * Added support for custom warhead types. [#6030]
 * Added support for configurable infantry sub-cells in `mod.yaml`. [#6100]
