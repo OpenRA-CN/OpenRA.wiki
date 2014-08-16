@@ -1,3 +1,5 @@
+**TODO:** replace screenshots with glitchy player colors.
+
 Welcome to the wonderful world of OpenRA online multiplayer!
 
 # Intro 
