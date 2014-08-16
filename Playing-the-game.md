@@ -1,6 +1,6 @@
 The best way to learn how to play this game is by watching other players' [recorded games](http://content.open-ra.org/?p=replays). There are basic strategy guides:
 
-* [Red Alert mod](https://github.com/OpenRA/OpenRA/wiki/The-New-Player's-Guide-to-OpenRA).
+* [Red Alert mod](https://github.com/OpenRA/OpenRA/wiki/The-New-Player's-Guide-to-OpenRA)
 * [Tiberian Dawn mod] (https://github.com/OpenRA/OpenRA/wiki/Tiberian-Dawn-Strategy-Guide)
 * [Dune 2000 mod](https://github.com/OpenRA/OpenRA/wiki/Strategy-Guide-for-Dune-2000-Mod)
 
