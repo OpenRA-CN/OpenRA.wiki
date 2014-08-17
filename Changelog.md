@@ -73,10 +73,9 @@ Next Release
 * Improved configurability of infantry sequences. [#5973]
 * Improved configurability of explosion effects. [#5937]
 * Improved performance. [#5851, #5853, #5985]
+* Improved the new Lua API. [#6059, #6188, #6201]
 * Added support for custom warhead types. [#6030]
 * Added support for configurable infantry sub-cells in `mod.yaml`. [#6100]
-* Added error logging to the Lua script parser. [#6188]
-* Added support for mission objectives in the new Lua API. [#6059]
 
 **Utility**
 
