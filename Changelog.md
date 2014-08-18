@@ -19,6 +19,7 @@ Next Release
 * Increased the maximum replay speed. [#5850]
 * Tidied up support for leaving crates on death [#6152]
 * Disabled the Install Music dialog during games, as it would erroneously cause them to abort. [#6150]
+* Fixed players getting kicked on entering games when the current map was selected again in the map chooser. [#6271]
 
 
 **Red Alert**
