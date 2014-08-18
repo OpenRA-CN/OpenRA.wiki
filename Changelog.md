@@ -65,6 +65,7 @@ Next Release
 * Added support for an actor upgrade system to allow purchasing unit and building upgrades. [#6110]
 * Added support for selling non-building actors. [#6065]
 * Added support for IMA ADPCM audio. [#6173]
+* Added support for the C&C Generals .big package format. [#6255]
 * Added BuildAtProductionType parameter to restrict production to a specific factory. [#6035]
 * Added MaxSpread parameter to warheads for more control over maximum area of damage. [#5941]
 * Added `ClonesProducedUnits` trait that implements the RA2 cloning vat logic. [#5910]
