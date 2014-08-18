@@ -14,7 +14,7 @@ Next Release
 * Added more trait documentation. [#5999]
 * Lobby chat text field is focused by default. [#6053]
 * Recompressed all loose SHPs. [#5997]
-* Added change notifications for lobby options to avoid surprises. [#6108]
+* Added notifications when the lobby options are changed. [#6108, #6217]
 * Added configuration settings for the build palette hotkeys. [#6129]
 * Increased the maximum replay speed. [#5850]
 * Tidied up support for leaving crates on death [#6152]
