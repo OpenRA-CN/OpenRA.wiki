@@ -62,6 +62,7 @@ Next Release
 **Engine / Modding:**
 
 * Fixed disabling shroud breaking the select actor hotkeys. [#6098]
+* Fixed reporting of wav audio track length. [#6089]
 * Added much more flexibility to crate rewards. [#5921]
 * Added support for an actor upgrade system to allow purchasing unit and building upgrades. [#6110]
 * Added support for selling non-building actors. [#6065]
