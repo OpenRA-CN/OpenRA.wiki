@@ -79,6 +79,7 @@ Next Release
 * Improved the new Lua API. [#6059, #6188, #6201]
 * Added support for custom warhead types. [#6030]
 * Added support for configurable infantry sub-cells in `mod.yaml`. [#6100]
+* Replaced `RemoveImmediately` trait with `RemoveOnConditions`, which can optionally also remove actors after a delay and/or when prerequisites are met. [#6109]
 
 **Utility**
 
