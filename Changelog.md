@@ -64,6 +64,7 @@ Next Release
 
 * Fixed disabling shroud breaking the select actor hotkeys. [#6098]
 * Fixed reporting of wav audio track length. [#6089]
+* Fixed compilation errors when using Mono 3.6. [#6313]
 * Added much more flexibility to crate rewards. [#5921]
 * Added support for an actor upgrade system to allow purchasing unit and building upgrades. [#6110]
 * Added support for selling non-building actors. [#6065]
