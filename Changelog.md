@@ -23,6 +23,7 @@ Next Release
 * Added weapon reload times being decreased with rising experience/veterancy. [#6079]
 * The OS X package will now announce the OpenRA version. [#6307]
 * Fixed an issue where the shroud was not correctly displayed when cheats were used in a very specific way. [#6310]
+* Fixed units killed during the surrender counting towards end game statistics. [#6274]
 
 **Red Alert**
 
