@@ -61,6 +61,7 @@ Next Release
 * Added a new Arrakis logo for load screen and mod chooser. [#6091]
 * Added user-configurable hotkeys to the build palette tabs. [#6129]
 * Added tech level prerequisites to certain crates. [#6189]
+* Increased ornithopter per airstrike from 1 to 3. [#6315]
 
 **Engine / Modding:**
 
