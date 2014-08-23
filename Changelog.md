@@ -65,6 +65,7 @@ Next Release
 * Added user-configurable hotkeys to the build palette tabs. [#6129]
 * Added tech level prerequisites to certain crates. [#6189]
 * Increased ornithopter per airstrike from 1 to 3. [#6315]
+* Improved building footprints for the Palace and Starport. [#6244]
 
 **Engine / Modding:**
 
