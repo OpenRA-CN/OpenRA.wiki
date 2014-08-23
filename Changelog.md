@@ -50,6 +50,7 @@ Next Release
 * Increase damage within the hit area for Ion Cannon. [#5941]
 * Added build palette hotkeys. [#6129]
 * Adjusted the advanced power plant's footprint to match the original game. [#6230]
+* Fixed a crash in single-player missions when a soldier when a visceroid was spawned. [#6306]
 
 **Dune 2000:**
 
