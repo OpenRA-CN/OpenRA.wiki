@@ -53,6 +53,7 @@ Next Release
 * Added build palette hotkeys. [#6129]
 * Adjusted the advanced power plant's footprint to match the original game. [#6230]
 * Fixed a crash in single-player missions when a soldier when a visceroid was spawned. [#6306]
+* Added a secondary objective to GDI mission 1 ("Storm the Beachead). [#6284]
 
 **Dune 2000:**
 
