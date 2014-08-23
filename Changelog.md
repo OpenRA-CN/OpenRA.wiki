@@ -92,7 +92,7 @@ Next Release
 * Added smarter and more configurable decisions on where the AI should place support powers. [#5867]
 * Fixed long loading times on Mac OS X due to excessive font caching. [#6300]
 * Added a setting to also zoom the mouse cursor when enabling pixel doubling. [#6266]
-
+* Removed special case RenderInfantryProne and RenderInfantryPanic.  RenderInfantry now provides the required functionality. [#6224]
 **Utility**
 
 * Fixed a crash when importing legacy maps. [#6143]
