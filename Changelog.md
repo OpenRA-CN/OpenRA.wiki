@@ -82,6 +82,7 @@ Next Release
 * Added support for custom warhead types. [#6030]
 * Added support for configurable infantry sub-cells in `mod.yaml`. [#6100]
 * Replaced `RemoveImmediately` trait with `RemoveOnConditions`, which can optionally also remove actors after a delay and/or when prerequisites are met. [#6109]
+* Warhead damage versus armor is now using integer values instead of floating points (50 instead of 50%). [#6265]
 
 **Utility**
 
