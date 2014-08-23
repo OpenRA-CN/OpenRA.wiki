@@ -39,6 +39,7 @@ Next Release
 * Added infantry crushing to the Light Tank, APC, and both Minelayers. [#6123]
 * Added tech level prerequisites to certain crates. [#6189]
 * Removed the ability to add bots to the "Poland Raid" and "Burlesca" maps, where they can have serious performance issues. [#6215]
+* Fixed an exploit where minelayer preview overlays would reveal enemy units under fog. [#6309]
 
 **Tiberian Dawn:**
 
