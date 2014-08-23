@@ -22,6 +22,7 @@ Next Release
 * Fixed players getting kicked on entering games when the current map was selected again in the map chooser. [#6271]
 * Added weapon reload times being decreased with rising experience/veterancy. [#6079]
 * The OS X package will now announce the OpenRA version. [#6307]
+* Fixed an issue where the shroud was not correctly displayed when cheats were used in a very specific way. [#6310]
 
 **Red Alert**
 
