@@ -89,6 +89,7 @@ Next Release
 * Warhead damage versus armor is now using integer values instead of floating points (50 instead of 50%). [#6265]
 * Added smarter and more configurable decisions on where the AI should place support powers. [#5867]
 * Fixed long loading times on Mac OS X due to excessive font caching. [#6300]
+* Added a setting to also zoom the mouse cursor when enabling pixel doubling. [#6266]
 
 **Utility**
 
