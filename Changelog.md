@@ -88,6 +88,7 @@ Next Release
 * Replaced `RemoveImmediately` trait with `RemoveOnConditions`, which can optionally also remove actors after a delay and/or when prerequisites are met. [#6109]
 * Warhead damage versus armor is now using integer values instead of floating points (50 instead of 50%). [#6265]
 * Added smarter and more configurable decisions on where the AI should place support powers. [#5867]
+* Fixed long loading times on Mac OS X due to excessive font caching. [#6300]
 
 **Utility**
 
