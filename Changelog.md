@@ -16,6 +16,7 @@ Next Release
 * Recompressed all loose SHPs. [#5997]
 * Added notifications when the lobby options are changed. [#6108, #6217]
 * Added configuration settings for the build palette hotkeys. [#6129]
+* Added tab completion for player names and console commands. [#6281]
 * Increased the maximum replay speed. [#5850]
 * Tidied up support for leaving crates on death [#6152]
 * Disabled the Install Music dialog during games, as it would erroneously cause them to abort. [#6150]
