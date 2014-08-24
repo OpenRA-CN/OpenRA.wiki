@@ -39,6 +39,7 @@ Next Release
 * Added tech level prerequisites to certain crates. [#6189]
 * Changed Planes/Helicopters to build from the same production queue. [#6035]
 * Removed the ability to add bots to the "Poland Raid" and "Burlesca" maps, where they can have serious performance issues. [#6215]
+* Fixed craters and scorch marks being rendered above ore and gems. [#6323]
 
 
 **Tiberian Dawn:**
@@ -54,6 +55,7 @@ Next Release
 * Adjusted Stealth Tank balance. [#6010]
 * Adjusted damage within the hit area for Ion Cannon. [#5941]
 * Adjusted the advanced power plant's footprint to match the original game. [#6230]
+* Fixed craters and scorch marks being rendered above Tiberium. [#6323]
 
 **Dune 2000:**
 
