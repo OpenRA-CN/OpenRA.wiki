@@ -10,21 +10,18 @@ Next Release
 * Fixed buildings being selected when drag-selecting an MCV. [#6052]
 * Fixed idle overlays being displayed during actor transformations. [#6151]
 * Fixed AI not repairing buildings damaged by support powers. [#6085]
+* Fixed a server glitch that could kick all players when starting a game. [#6271]
+* Fixed Lobby chat text field not being focused by default. [#6053]
+* Fixed the Install Music button kicking players from active games. [#6150]
+* Fixed an shroud glitch when the clear and reset shroud cheats were used repeatedly. [#6310]
+* Fixed units killed during the surrender counting towards end game statistics. [#6274]
 * Added a flashing effect to actors before they are demolished by C4. [#5904]
-* Added more trait documentation. [#5999]
-* Lobby chat text field is focused by default. [#6053]
-* Recompressed all loose SHPs. [#5997]
 * Added notifications when the lobby options are changed. [#6108, #6217]
 * Added configuration settings for the build palette hotkeys. [#6129]
 * Added tab completion for player names and console commands. [#6281]
-* Increased the maximum replay speed. [#5850]
-* Tidied up support for leaving crates on death [#6152]
-* Disabled the Install Music dialog during games, as it would erroneously cause them to abort. [#6150]
-* Fixed players getting kicked on entering games when the current map was selected again in the map chooser. [#6271]
 * Added weapon reload times being decreased with rising experience/veterancy. [#6079]
-* The OS X package will now announce the OpenRA version. [#6307]
-* Fixed an issue where the shroud was not correctly displayed when cheats were used in a very specific way. [#6310]
-* Fixed units killed during the surrender counting towards end game statistics. [#6274]
+* Added proper version strings to the OSX application package. [#6307]
+* Improved replay maximum playback speed. [#5850]
 
 **Red Alert**
 
@@ -35,13 +32,14 @@ Next Release
 * Fixed tesla coil not firing when locked onto a previous target out of range. [#6127]
 * Fixed planes taking off on their own when ordered to return to base using hotkeys. [#6160]
 * Fixed background color behind FMVs. [#6220]
+* Fixed an exploit where minelayer preview overlays would reveal enemy units under fog. [#6309]
 * Added Soviet kennel for training dogs. [#6070]
-* Changed Planes/Helicopters to build from the same production queue. [#6035]
 * Added user-configurable hotkeys to the build palette tabs. [#6129]
 * Added infantry crushing to the Light Tank, APC, and both Minelayers. [#6123]
 * Added tech level prerequisites to certain crates. [#6189]
+* Changed Planes/Helicopters to build from the same production queue. [#6035]
 * Removed the ability to add bots to the "Poland Raid" and "Burlesca" maps, where they can have serious performance issues. [#6215]
-* Fixed an exploit where minelayer preview overlays would reveal enemy units under fog. [#6309]
+
 
 **Tiberian Dawn:**
 
@@ -49,13 +47,13 @@ Next Release
 * Fixed background color behind FMVs. [#6220]
 * Fixed obelisk not firing when locked onto a previous target out of range. [#6127]
 * Fixed Apache's guns being blocked by walls. [#6194]
+* Fixed a crash in single-player missions when a soldier when a visceroid was spawned. [#6306]
+* Added build palette hotkeys. [#6129]
+* Added a secondary objective to GDI mission 1 ("Storm the Beachhead"). [#6284]
 * Adjusted Flame Tank balance. [#6009]
 * Adjusted Stealth Tank balance. [#6010]
-* Increase damage within the hit area for Ion Cannon. [#5941]
-* Added build palette hotkeys. [#6129]
+* Adjusted damage within the hit area for Ion Cannon. [#5941]
 * Adjusted the advanced power plant's footprint to match the original game. [#6230]
-* Fixed a crash in single-player missions when a soldier when a visceroid was spawned. [#6306]
-* Added a secondary objective to GDI mission 1 ("Storm the Beachhead"). [#6284]
 
 **Dune 2000:**
 
@@ -65,14 +63,22 @@ Next Release
 * Added a new Arrakis logo for load screen and mod chooser. [#6091]
 * Added user-configurable hotkeys to the build palette tabs. [#6129]
 * Added tech level prerequisites to certain crates. [#6189]
-* Increased ornithopter per airstrike from 1 to 3. [#6315]
-* Improved building footprints for the Palace and Starport. [#6244]
+* Adjusted ornithopter airstrike. [#6315]
+* Adjusted building footprints for the Palace and Starport. [#6244]
 
 **Engine / Modding:**
 
 * Fixed disabling shroud breaking the select actor hotkeys. [#6098]
 * Fixed reporting of wav audio track length. [#6089]
 * Fixed compilation errors when using Mono 3.6. [#6313]
+* Fixed long loading times on Mac OS X due to excessive font caching. [#6300]
+* Improved compression of all loose SHPs. [#5997]
+* Improved configurability of infantry sequences. [#5973]
+* Improved configurability of explosion effects. [#5937]
+* Improved support for units dropping crates on death [#6152]
+* Improved performance. [#5851, #5853, #5985]
+* Improved the new Lua API. [#6059, #6188, #6201]
+* Improved trait documentation. [#5999]
 * Added much more flexibility to crate rewards. [#5921]
 * Added support for an actor upgrade system to allow purchasing unit and building upgrades. [#6110]
 * Added support for selling non-building actors. [#6065]
@@ -83,19 +89,13 @@ Next Release
 * Added `ClonesProducedUnits` trait that implements the RA2 cloning vat logic. [#5910]
 * Added a `MovesToShroud` property to Mobile, Helicopter, and Plane to prevent move orders into the shroud. [#6022]
 * Added a dedicated `Power` trait for specifying power usage / generation. [#6133]
-* Improved configurability of infantry sequences. [#5973]
-* Improved configurability of explosion effects. [#5937]
-* Improved performance. [#5851, #5853, #5985]
-* Improved the new Lua API. [#6059, #6188, #6201]
 * Added support for custom warhead types. [#6030]
 * Added support for configurable infantry sub-cells in `mod.yaml`. [#6100]
-* Replaced `RemoveImmediately` trait with `RemoveOnConditions`, which can optionally also remove actors after a delay and/or when prerequisites are met. [#6109]
-* Warhead damage versus armor is now using integer values instead of floating points (50 instead of 50%). [#6265]
 * Added smarter and more configurable decisions on where the AI should place support powers. [#5867]
-* Fixed long loading times on Mac OS X due to excessive font caching. [#6300]
 * Added a setting to also zoom the mouse cursor when enabling pixel doubling. [#6266]
 * Removed special case RenderInfantryProne and RenderInfantryPanic.  RenderInfantry now provides the required functionality. [#6224]
-
+* Replaced `RemoveImmediately` trait with `RemoveOnConditions`, which can optionally also remove actors after a delay and/or when prerequisites are met. [#6109]
+* Adjusted weapon versus definitions to use integer percentages (50 instead of 50%). [#6265]
 
 **Utility**
 
