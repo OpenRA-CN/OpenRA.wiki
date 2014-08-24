@@ -55,7 +55,7 @@ Still not getting better? To help us fix this, we will need some information fro
 * Your `perf.log` from the logs directory above.
 * Your computer specs (CPU and Graphics card are most important).
 
-Please make a forum post or a bug report with the above information.
+Please create a new [bug report](https://github.com/OpenRA/OpenRA/issues/new) with the above information.
 
 # Where do bugs go?
 Please report yours to [issue tracker](https://github.com/OpenRA/OpenRA/issues) with the following crucial details:
