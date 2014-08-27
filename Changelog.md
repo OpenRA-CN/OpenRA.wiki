@@ -49,6 +49,7 @@ Next Release
 * Fixed obelisk not firing when locked onto a previous target out of range. [#6127]
 * Fixed Apache's guns being blocked by walls. [#6194]
 * Fixed a crash in single-player missions when a soldier when a visceroid was spawned. [#6306]
+* Fixed duplicated click sounds when selecting production tabs. [#6321]
 * Added build palette hotkeys. [#6129]
 * Added a secondary objective to GDI mission 1 ("Storm the Beachhead"). [#6284]
 * Adjusted Flame Tank balance. [#6009]
