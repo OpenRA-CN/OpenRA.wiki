@@ -12,11 +12,14 @@ We try to support the usual RTS controls:
 * **Ctrl + 0-9**: Assign control group from selection
 * **Alt + 0-9** or double-tap 0-9: Center viewport on control group.
 
-* **Backspace**: Center viewport on  (and cycle through) Construction Yards and MCVs.
+* **Backspace**: Center viewport on (and cycle through) Construction Yards and MCVs.
 * **Spacebar**: Center viewport on last event (base under attack).
 
 * **Enter**: Chat
 * **Shift + Enter**: Toggle teamchat
+* **ESC**:Open options menu.
+* **P**:Open diplomacy menu.
+* **Shift + ESC**:Open debug menu(if avaible).
 
 * **A**: Attack-move (will engage any targets found along the way, then resume moving to the destination)
 * **S**: Stop (cancel all orders for selected units)
@@ -31,6 +34,9 @@ We try to support the usual RTS controls:
 * **V**: Select "sell" toggle button
 * **B**: Select "power down" toggle button
 * **N**: Select "repair" toggle button
+
+* **F1-F12**:Build one of first 12 unit/building at current tab.
+* **Ctrl + F1-F12**:Build one of second 12 unit/building at current tab.
 
 The internal plumbing for all this will change radically when [opal](https://github.com/chrisforbes/OpenRA/tree/opal) is merged -- and this will also give us discoverability of the shortcuts.
 
