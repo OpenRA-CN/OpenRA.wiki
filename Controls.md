@@ -9,7 +9,7 @@ We try to support the usual RTS controls:
 
 * **0-9**: Select control group
 * **Shift + 0-9**: Add control group to selection
-* **Ctrl + 0-9**: Assign control group from selection
+* **Ctrl/Cmd + 0-9**: Assign control group from selection
 * **Alt + 0-9** or double-tap 0-9: Center viewport on control group.
 
 * **Backspace**: Center viewport on (and cycle through) Construction Yards and MCVs.
@@ -19,7 +19,7 @@ We try to support the usual RTS controls:
 * **Shift + Enter**: Toggle teamchat
 * **ESC**:Open options menu.
 * **P**:Open diplomacy menu.
-* **Shift + ESC**:Open debug menu(if avaible).
+* **Shift + ESC**:Open debug menu (if available).
 
 * **A**: Attack-move (will engage any targets found along the way, then resume moving to the destination)
 * **S**: Stop (cancel all orders for selected units)
@@ -54,4 +54,3 @@ There are a couple of simple things being controlled:
 
 * Ground units in most cases by default are to set AttackAnything
 * Submarines are set to HoldFire
-* Air units do not support stances
