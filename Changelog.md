@@ -22,6 +22,7 @@ Next Release
 * Added weapon reload times being decreased with rising experience/veterancy. [#6079]
 * Added proper version strings to the OSX application package. [#6307]
 * Improved replay maximum playback speed. [#5850]
+* Fixed cloaked APCs not uncloaking during unload. [#6358]
 
 **Red Alert**
 
