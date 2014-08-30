@@ -45,7 +45,7 @@ Next Release
 * Changed Planes/Helicopters to build from the same production queue. [#6035]
 * Removed the ability to add bots to the "Poland Raid" and "Burlesca" maps, where they can have serious performance issues. [#6215]
 * Fixed craters and scorch marks being rendered above ore and gems. [#6323]
-
+* Fixed the unread news button blinking in a too subtle color. [#6279]
 
 **Tiberian Dawn:**
 
