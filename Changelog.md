@@ -73,6 +73,7 @@ Next Release
 * Added a new Arrakis logo for load screen and mod chooser. [#6091]
 * Added user-configurable hotkeys to the build palette tabs. [#6129]
 * Added tech level prerequisites to certain crates. [#6189]
+* Added support for capturable technology. [#5891]
 * Adjusted ornithopter airstrike. [#6315]
 * Adjusted building footprints for the Palace and Starport. [#6244]
 
