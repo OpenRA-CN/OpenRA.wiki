@@ -107,6 +107,7 @@ Next Release
 * Replaced `RemoveImmediately` trait with `RemoveOnConditions`, which can optionally also remove actors after a delay and/or when prerequisites are met. [#6109]
 * Adjusted weapon versus definitions to use integer percentages (50 instead of 50%). [#6265]
 * Added diplomatic stance checks to weapons and warheads to control friendly fire. [#6162]
+* Fixed infantry not unloading into proper subcells. [#6208]
 
 **Utility**
 
