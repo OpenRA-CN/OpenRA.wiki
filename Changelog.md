@@ -26,6 +26,7 @@ Next Release
 * Fixed automatically selected AI bot player colors being too similiar. [#6239]
 * Fixed an exploit where players chose terrain colors to be invisible on the minimap. [#6239]
 * Fixed players choosing colors that are hard to distinguish from one another in the lobby. [#6239]
+* Fixed laser zaps being visible under the fog. [#6304]
 
 **Red Alert**
 
