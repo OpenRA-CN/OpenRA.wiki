@@ -109,6 +109,7 @@ Next Release
 * Adjusted weapon versus definitions to use integer percentages (50 instead of 50%). [#6265]
 * Added diplomatic stance checks to weapons and warheads to control friendly fire. [#6162]
 * Fixed infantry not unloading into proper subcells. [#6208]
+* Renamed InfDeath attributes to DeathTypes. [#6372]
 
 **Utility**
 
