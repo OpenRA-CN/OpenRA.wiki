@@ -23,6 +23,9 @@ Next Release
 * Added proper version strings to the OSX application package. [#6307]
 * Improved replay maximum playback speed. [#5850]
 * Fixed cloaked APCs not uncloaking during unload. [#6358]
+* Fixed automatically selected AI bot player colors being to similiar. [#6239]
+* Fixed an exploit where players chose terrain colors to be invisible on the minimap. [#6239]
+* Fixed players choosing colors that are hard to distinguish from one another in the lobby. [#6239]
 
 **Red Alert**
 
