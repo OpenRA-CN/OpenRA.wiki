@@ -47,6 +47,7 @@ Next Release
 * Removed the ability to add bots to the "Poland Raid" and "Burlesca" maps, where they can have serious performance issues. [#6215]
 * Fixed craters and scorch marks being rendered above ore and gems. [#6323]
 * Fixed the unread news button blinking in a too subtle color. [#6279]
+* Fixed a shore line tile having a bogus river terrain definition thus breaking landing crafts. [#6351]
 
 **Tiberian Dawn:**
 
