@@ -58,7 +58,7 @@ Next Release
 * Fixed a crash in single-player missions when a soldier when a visceroid was spawned. [#6306]
 * Fixed duplicated click sounds when selecting production tabs. [#6321]
 * Added build palette hotkeys. [#6129]
-* Added a secondary objective to GDI mission 1 ("Storm the Beachhead"). [#6284]
+* Added mission objectives to singleplayer missions. [#6284, #6326]
 * Adjusted Flame Tank balance. [#6009]
 * Adjusted Stealth Tank balance. [#6010]
 * Adjusted damage within the hit area for Ion Cannon. [#5941]
