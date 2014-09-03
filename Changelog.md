@@ -15,6 +15,11 @@ Next Release
 * Fixed the Install Music button kicking players from active games. [#6150]
 * Fixed an shroud glitch when the clear and reset shroud cheats were used repeatedly. [#6310]
 * Fixed units killed during the surrender counting towards end game statistics. [#6274]
+* Fixed cloaked APCs not uncloaking during unload. [#6358]
+* Fixed automatically selected AI bot player colors being too similiar. [#6239]
+* Fixed an exploit where players chose terrain colors to be invisible on the minimap. [#6239]
+* Fixed players choosing colors that are hard to distinguish from one another in the lobby. [#6239]
+* Fixed laser zaps being visible under the fog. [#6304]
 * Added a flashing effect to actors before they are demolished by C4. [#5904]
 * Added notifications when the lobby options are changed. [#6108, #6217]
 * Added configuration settings for the build palette hotkeys. [#6129]
@@ -22,11 +27,6 @@ Next Release
 * Added weapon reload times being decreased with rising experience/veterancy. [#6079]
 * Added proper version strings to the OSX application package. [#6307]
 * Improved replay maximum playback speed. [#5850]
-* Fixed cloaked APCs not uncloaking during unload. [#6358]
-* Fixed automatically selected AI bot player colors being too similiar. [#6239]
-* Fixed an exploit where players chose terrain colors to be invisible on the minimap. [#6239]
-* Fixed players choosing colors that are hard to distinguish from one another in the lobby. [#6239]
-* Fixed laser zaps being visible under the fog. [#6304]
 
 **Red Alert**
 
@@ -38,6 +38,9 @@ Next Release
 * Fixed planes taking off on their own when ordered to return to base using hotkeys. [#6160]
 * Fixed background color behind FMVs. [#6220]
 * Fixed an exploit where minelayer preview overlays would reveal enemy units under fog. [#6309]
+* Fixed craters and scorch marks being rendered above ore and gems. [#6323]
+* Fixed the unread news button blinking in a too subtle color. [#6279]
+* Fixed a shore line tile having a bogus river terrain definition thus breaking landing crafts. [#6351]
 * Added Soviet kennel for training dogs. [#6070]
 * Added user-configurable hotkeys to the build palette tabs. [#6129]
 * Added infantry crushing to the Light Tank, APC, and both Minelayers. [#6123]
@@ -45,9 +48,6 @@ Next Release
 * Added spy ability: infiltrate power plant to disable power for 30 seconds. [#6202]
 * Changed Planes/Helicopters to build from the same production queue. [#6035]
 * Removed the ability to add bots to the "Poland Raid" and "Burlesca" maps, where they can have serious performance issues. [#6215]
-* Fixed craters and scorch marks being rendered above ore and gems. [#6323]
-* Fixed the unread news button blinking in a too subtle color. [#6279]
-* Fixed a shore line tile having a bogus river terrain definition thus breaking landing crafts. [#6351]
 
 **Tiberian Dawn:**
 
@@ -57,13 +57,13 @@ Next Release
 * Fixed Apache's guns being blocked by walls. [#6194]
 * Fixed a crash in single-player missions when a soldier when a visceroid was spawned. [#6306]
 * Fixed duplicated click sounds when selecting production tabs. [#6321]
+* Fixed craters and scorch marks being rendered above Tiberium. [#6323]
 * Added build palette hotkeys. [#6129]
 * Added mission objectives to singleplayer missions. [#6284, #6324, #6326]
 * Adjusted Flame Tank balance. [#6009]
 * Adjusted Stealth Tank balance. [#6010]
 * Adjusted damage within the hit area for Ion Cannon. [#5941]
 * Adjusted the advanced power plant's footprint to match the original game. [#6230]
-* Fixed craters and scorch marks being rendered above Tiberium. [#6323]
 
 **Dune 2000:**
 
@@ -84,6 +84,7 @@ Next Release
 * Fixed reporting of wav audio track length. [#6089]
 * Fixed compilation errors when using Mono 3.6. [#6313]
 * Fixed long loading times on Mac OS X due to excessive font caching. [#6300]
+* Fixed infantry not unloading into proper subcells. [#6208]
 * Improved compression of all loose SHPs. [#5997]
 * Improved configurability of infantry sequences. [#5973]
 * Improved configurability of explosion effects. [#5937]
@@ -105,11 +106,9 @@ Next Release
 * Added support for configurable infantry sub-cells in `mod.yaml`. [#6100]
 * Added smarter and more configurable decisions on where the AI should place support powers. [#5867]
 * Added a setting to also zoom the mouse cursor when enabling pixel doubling. [#6266]
-* Removed special case RenderInfantryProne and RenderInfantryPanic.  RenderInfantry now provides the required functionality. [#6224]
+* Added diplomatic stance checks to weapons and warheads to control friendly fire. [#6162]* Removed special case RenderInfantryProne and RenderInfantryPanic.  RenderInfantry now provides the required functionality. [#6224]
 * Replaced `RemoveImmediately` trait with `RemoveOnConditions`, which can optionally also remove actors after a delay and/or when prerequisites are met. [#6109]
 * Adjusted weapon versus definitions to use integer percentages (50 instead of 50%). [#6265]
-* Added diplomatic stance checks to weapons and warheads to control friendly fire. [#6162]
-* Fixed infantry not unloading into proper subcells. [#6208]
 * Renamed InfDeath attributes to DeathTypes. [#6372]
 
 **Utility**
