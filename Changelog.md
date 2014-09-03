@@ -27,6 +27,7 @@ Next Release
 * Added weapon reload times being decreased with rising experience/veterancy. [#6079]
 * Added proper version strings to the OSX application package. [#6307]
 * Improved replay maximum playback speed. [#5850]
+* Improved in-game menus. [#6059, #6335, #6360]
 
 **Red Alert**
 
