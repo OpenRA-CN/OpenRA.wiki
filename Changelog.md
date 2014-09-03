@@ -23,7 +23,7 @@ Next Release
 * Added a flashing effect to actors before they are demolished by C4. [#5904]
 * Added notifications when the lobby options are changed. [#6108, #6217]
 * Added configuration settings for the build palette hotkeys. [#6129]
-* Added tab completion for player names and console commands. [#6281]
+* Added tab completion for player names and console commands. [#6281, #6347]
 * Added weapon reload times being decreased with rising experience/veterancy. [#6079]
 * Added proper version strings to the OSX application package. [#6307]
 * Improved replay maximum playback speed. [#5850]
