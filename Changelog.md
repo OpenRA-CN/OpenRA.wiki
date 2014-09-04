@@ -24,7 +24,7 @@ Next Release
 * Added notifications when the lobby options are changed. [#6108, #6217]
 * Added configuration settings for the build palette hotkeys. [#6129]
 * Added tab completion for player names and console commands. [#6281, #6347]
-* Added weapon reload times being decreased with rising experience/veterancy. [#6079]
+* Added weapon reload times decreasing and weapon accuracy increasing with rising experience/veterancy. [#6079, 6344]
 * Added proper version strings to the OSX application package. [#6307]
 * Improved replay maximum playback speed. [#5850]
 * Improved in-game menus. [#6059, #6335, #6360]
