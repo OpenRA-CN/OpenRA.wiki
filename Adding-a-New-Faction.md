@@ -1,6 +1,6 @@
-This is a step-by-step guide on how to add a new faction to your mod. Having more than just two teams can make for very interesting mods!
+This is a step-by-step guide on how to add a new faction to the RA mod. Having more than just two teams can make for very interesting mods!
 
-Break out your favorite sophisticated text file editor (Notepad++, ConText, Editra, etc.), because this is all work in the .yaml files, and the indentation these files use is very important.
+Break out your favorite sophisticated text file editor (Notepad++, ConText, Editra, etc.), because this is all work with ".yaml" files. Proper indentation is very important for work with these ".yaml" files.
 
 This procedure should work universally for all the mods, but for this example's sake, we will use the Red Alert mod (or rather, a copy of it). I always recommend making a "sandbox" copy of a mod so if anything goes wrong, you still have the originals right there and handy. It also makes a great testing environment.
 
