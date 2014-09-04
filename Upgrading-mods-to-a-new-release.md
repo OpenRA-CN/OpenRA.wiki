@@ -22,7 +22,7 @@ release-20131223 to release-20140608
 * Add the `Demolishable` trait to any actors that should be C4-able.
 * Mods that use custom TileSize in mod.yaml must specify both width and height.
 * A `DisabledOverlay` trait has been split from `RenderBuilding`. Use it together with `RequiresPower` and `CanPowerDown` for actors that should be dimmed when disabled.
-* Add MenuPaletteEffect: to the World: actor
+* Add 'MenuPaletteEffect' to the 'World' actor
 * A new cursor definition is required for "attackoutsiderange".
 * Mods can now include a 96x96 logo.png for the mod selector.
 * Mods can now include a 296x196 preview.png for the mod selector.
