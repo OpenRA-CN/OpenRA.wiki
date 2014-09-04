@@ -71,3 +71,5 @@ _with units selected_
 | Sidebar slot 13 - 24 |  **Ctrl** + **F1 - F12** |
 | Next production tab (D2K only) | **Page down** |
 | Previous production tab (D2K only) | **Page up** |
+| Queue 5 productions | **Shift** left-click |
+| Unqueue 5 productions | **Shift** right-click |
