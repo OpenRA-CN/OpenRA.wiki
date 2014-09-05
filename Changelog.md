@@ -111,6 +111,7 @@ Next Release
 * Replaced `RemoveImmediately` trait with `RemoveOnConditions`, which can optionally also remove actors after a delay and/or when prerequisites are met. [#6109]
 * Adjusted weapon versus definitions to use integer percentages (50 instead of 50%). [#6265]
 * Renamed InfDeath attributes to DeathTypes. [#6372]
+* Moved SellSounds from Building to Sellable. [#6362]
 
 **Utility**
 
