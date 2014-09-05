@@ -60,7 +60,7 @@ Next Release
 * Fixed duplicated click sounds when selecting production tabs. [#6321]
 * Fixed craters and scorch marks being rendered above Tiberium. [#6323]
 * Added build palette hotkeys. [#6129]
-* Added mission objectives to singleplayer missions. [#6284, #6324, #6326]
+* Added mission objectives to singleplayer missions. [#6284, #6324, #6326, #6327]
 * Adjusted Flame Tank balance. [#6009]
 * Adjusted Stealth Tank balance. [#6010]
 * Adjusted damage within the hit area for Ion Cannon. [#5941]
