@@ -112,6 +112,7 @@ Next Release
 * Adjusted weapon versus definitions to use integer percentages (50 instead of 50%). [#6265]
 * Renamed InfDeath attributes to DeathTypes. [#6372]
 * Moved SellSounds from Building to Sellable. [#6362]
+* Fixed missing debug symbols when compiling with an IDE under Unix. [#6392]
 
 **Utility**
 
