@@ -65,6 +65,7 @@ Next Release
 * Adjusted Stealth Tank balance. [#6010]
 * Adjusted damage within the hit area for Ion Cannon. [#5941]
 * Adjusted the advanced power plant's footprint to match the original game. [#6230]
+* Added the extensive player statistics window when the match has ended. [#6397]
 
 **Dune 2000:**
 
