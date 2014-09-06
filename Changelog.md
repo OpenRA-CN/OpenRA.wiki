@@ -57,6 +57,7 @@ Next Release
 * Reduced Longbow hit points from 150 to 120. [#6414]
 * Reduced Hind hit points from 150 to 100. [#6414]
 * Doubled projectile speed of AA gun so it misses less often. [#6414]
+* Made a number of small changes to the desert shellmap. Watch out for something special on Halloween! [#6378]
 
 **Tiberian Dawn:**
 
