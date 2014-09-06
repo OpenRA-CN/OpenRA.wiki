@@ -50,6 +50,13 @@ Next Release
 * Added spy ability: infiltrate power plant to disable power for 30 seconds. [#6202]
 * Changed Planes/Helicopters to build from the same production queue. [#6035]
 * Removed the ability to add bots to the "Poland Raid" and "Burlesca" maps, where they can have serious performance issues. [#6215]
+* Players will now lose when they only have support buildings left on the map. [#6414]
+* Removed Tanya's ability to plant C4 on vehicles. [#6414]
+* Added cloak detection to all defensive buildings. [#6414]
+* Increased price (and build time) of Yak and Hind from $1000 to $1350. [#6414]
+* Reduced Longbow hit points from 150 to 120. [#6414]
+* Reduced Hind hit points from 150 to 100. [#6414]
+* Doubled projectile speed of AA gun so it misses less often. [#6414]
 
 **Tiberian Dawn:**
 
@@ -67,6 +74,7 @@ Next Release
 * Adjusted damage within the hit area for Ion Cannon. [#5941]
 * Adjusted the advanced power plant's footprint to match the original game. [#6230]
 * Added the extensive player statistics window when the match has ended. [#6397]
+* Players will now lose when they only have support buildings left on the map. [#6414]
 
 **Dune 2000:**
 
