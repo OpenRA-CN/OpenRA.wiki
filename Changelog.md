@@ -29,6 +29,7 @@ Next Release
 * Improved replay maximum playback speed. [#5850]
 * Improved in-game menus. [#6059, #6335, #6360]
 * Improved the download speed formatting. [#6399]
+* Added floating damage text messages as developer debug menu. [#6388]
 
 **Red Alert**
 
