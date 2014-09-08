@@ -59,6 +59,7 @@ Next Release
 * Reduced Hind hit points from 150 to 100. [#6414]
 * Doubled projectile speed of AA gun so it misses less often. [#6414]
 * Brought back the chinooks to the desert shellmap. Watch out for something special on Halloween! [#6378]
+* Fixed only turrets of tanks being drawn on top of the landing craft during unload. [#6428]
 
 **Tiberian Dawn:**
 
