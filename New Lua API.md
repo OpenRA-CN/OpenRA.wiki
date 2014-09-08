@@ -37,9 +37,12 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>CVec New(int x, int y)</strong></td><td>Create a new CVec with the specified coordinates.</td></tr>
 <tr><td align="right" width="50%"><strong>CVec Zero { get; }</strong></td><td>The cell zero-vector.</td></tr>
 </table>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">Date</th></tr>
+<tr><td align="right" width="50%"><strong>bool IsHalloween { get; }</strong></td><td>True on the 31st of October.</td></tr>
+</table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Map</th></tr>
-<tr><td align="right" width="50%"><strong>LuaTable ActorsInBox(WPos topLeft, WPos bottomRight, LuaFunction filter = )</strong></td><td>Returns a table of all actors within the requested rectangle, filtered using the specified function.</td></tr>
-<tr><td align="right" width="50%"><strong>LuaTable ActorsInCircle(WPos location, WRange radius, LuaFunction filter = )</strong></td><td>Returns a table of all actors within the requested region, filtered using the specified function.</td></tr>
+<tr><td align="right" width="50%"><strong>LuaTable ActorsInBox(WPos topLeft, WPos bottomRight, LuaFunction filter = nil)</strong></td><td>Returns a table of all actors within the requested rectangle, filtered using the specified function.</td></tr>
+<tr><td align="right" width="50%"><strong>LuaTable ActorsInCircle(WPos location, WRange radius, LuaFunction filter = nil)</strong></td><td>Returns a table of all actors within the requested region, filtered using the specified function.</td></tr>
 <tr><td align="right" width="50%"><strong>WPos BottomRight { get; }</strong></td><td>Returns the location of the bottom-right corner of the map.</td></tr>
 <tr><td align="right" width="50%"><strong>string Difficulty { get; }</strong></td><td>Returns the difficulty selected by the player before starting the mission.</td></tr>
 <tr><td align="right" width="50%"><strong>bool IsNamedActor(Actor actor)</strong></td><td>Returns true if actor was originally specified in the map file.</td></tr>
@@ -52,7 +55,7 @@ The properties and commands available on each actor depends on the traits that t
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Media</th></tr>
 <tr><td align="right" width="50%"><strong>void DisplayMessage(string text, string prefix = Mission)</strong></td><td>Display a text message to the player.</td></tr>
-<tr><td align="right" width="50%"><strong>void PlayMovieFullscreen(string movie, LuaFunction func = )</strong></td><td>Play a VQA video including the file extension.</td></tr>
+<tr><td align="right" width="50%"><strong>void PlayMovieFullscreen(string movie, LuaFunction func = nil)</strong></td><td>Play a VQA video including the file extension.</td></tr>
 <tr><td align="right" width="50%"><strong>void PlaySoundNotification(Player player, string notification)</strong></td><td>Play a sound listed in notifications.yaml</td></tr>
 <tr><td align="right" width="50%"><strong>void PlaySpeechNotification(Player player, string notification)</strong></td><td>Play an announcer voice listed in notifications.yaml</td></tr>
 </table>
@@ -61,8 +64,8 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>LuaTable GetPlayers(LuaFunction filter)</strong></td><td>Returns a table of players filtered by the specified function.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Reinforcements</th></tr>
-<tr><td align="right" width="50%"><strong>LuaTable Reinforce(Player owner, LuaTable actorTypes, LuaTable entryPath, int interval = 25, LuaFunction actionFunc = )</strong></td><td>Send reinforcements consisting of multiple units. Supports ground-based, naval and air units. The first member of the entryPath array will be the units' spawnpoint, while the last one will be their destination.  If actionFunc is given, it will be executed once a unit has reached its destination. actionFunc will be called as actionFunc(Actor actor)</td></tr>
-<tr><td align="right" width="50%"><strong>LuaTable ReinforceWithTransport(Player owner, string actorType, LuaTable cargoTypes, LuaTable entryPath, LuaTable exitPath = , LuaFunction actionFunc = , LuaFunction exitFunc = )</strong></td><td>Send reinforcements in a transport. A transport can be a ground unit (APC etc.), ships and aircraft. The first member of the entryPath array will be the spawnpoint for the transport, while the last one will be its destination. The last member of the exitPath array is be the place where the transport will be removed from the game. When the transport has reached the destination, it will unload its cargo unless a custom actionFunc has been supplied. Afterwards, the transport will follow the exitPath and leave the map, unless a custom exitFunc has been supplied. actionFunc will be called as actionFunc(Actor transport, Actor[] cargo). exitFunc will be called as exitFunc(Actor transport).</td></tr>
+<tr><td align="right" width="50%"><strong>LuaTable Reinforce(Player owner, LuaTable actorTypes, LuaTable entryPath, int interval = 25, LuaFunction actionFunc = nil)</strong></td><td>Send reinforcements consisting of multiple units. Supports ground-based, naval and air units. The first member of the entryPath array will be the units' spawnpoint, while the last one will be their destination.  If actionFunc is given, it will be executed once a unit has reached its destination. actionFunc will be called as actionFunc(Actor actor)</td></tr>
+<tr><td align="right" width="50%"><strong>LuaTable ReinforceWithTransport(Player owner, string actorType, LuaTable cargoTypes, LuaTable entryPath, LuaTable exitPath = nil, LuaFunction actionFunc = nil, LuaFunction exitFunc = nil)</strong></td><td>Send reinforcements in a transport. A transport can be a ground unit (APC etc.), ships and aircraft. The first member of the entryPath array will be the spawnpoint for the transport, while the last one will be its destination. The last member of the exitPath array is be the place where the transport will be removed from the game. When the transport has reached the destination, it will unload its cargo unless a custom actionFunc has been supplied. Afterwards, the transport will follow the exitPath and leave the map, unless a custom exitFunc has been supplied. actionFunc will be called as actionFunc(Actor transport, Actor[] cargo). exitFunc will be called as exitFunc(Actor transport).</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Trigger</th></tr>
 <tr><td align="right" width="50%"><strong>void AfterDelay(int delay, LuaFunction func)</strong></td><td>Call a function after a specified delay. The callback function will be called as func().</td></tr>
@@ -215,7 +218,7 @@ Wait for a specified number of game ticks (25 ticks = 1 second).
 </td><td>
 Guard the target actor.
 <br />
-<b>Requires Traits:</b> IMove, Guard
+<b>Requires Traits:</b> Guard, IMove
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Movement</th></tr>
@@ -235,7 +238,7 @@ Moves within the cell grid, ignoring lane biases.
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Production</th></tr>
-<tr><td width="50%" align="right"><strong>void Produce(string actorType, string raceVariant = )</strong>
+<tr><td width="50%" align="right"><strong>void Produce(string actorType, string raceVariant = nil)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Build a unit, ignoring the production queue. The activity will wait if the exit is blocked.
@@ -269,7 +272,7 @@ Teleport an existing actor inside this transport.
 </td><td>
 Command transport to paradrop passengers near the target cell.
 <br />
-<b>Requires Traits:</b> ParaDrop, Cargo
+<b>Requires Traits:</b> Cargo, ParaDrop
 </td></tr>
 <tr><td width="50%" align="right"><strong>void UnloadPassengers()</strong>
 <br /><em>Queued Activity</em>
