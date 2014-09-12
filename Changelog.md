@@ -84,7 +84,7 @@ Next Release
 
 * Fixed some broken tiles, added another original map. [#6026]
 * Fixed Atreides barracks build animation. [#6042]
-* Improved infantry animations. [#6331, #6371]
+* Improved infantry animations. [#6331, #6371, #6418]
 * Improved AI unit composition. [#6007]
 * Added a new Arrakis logo for load screen and mod chooser. [#6091]
 * Added user-configurable hotkeys to the build palette tabs. [#6129]
