@@ -21,6 +21,7 @@ Next Release
 * Fixed players choosing colors that are hard to distinguish from one another in the lobby. [#6239]
 * Fixed laser zaps being visible under the fog. [#6304]
 * Fixed obelisks and tesla coils not firing when locked onto a previous target that went out of range. [#6127]
+* Fixed several glitches with unit selection for observers. [#6426]
 * Added a flashing effect to actors before they are demolished by C4. [#5904]
 * Added notifications when the lobby options are changed. [#6108, #6217]
 * Added configuration settings for the build palette hotkeys. [#6129]
