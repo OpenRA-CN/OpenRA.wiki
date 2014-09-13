@@ -46,3 +46,7 @@ The faction will now start out with the MCV only.
 ## Adding units
 * [Adding sprite based (SHP) units](Creating-a-new-unit)
 * [Adding 3D voxel (VXL) units](https://github.com/OpenRA/OpenRA/wiki/Adding-a-voxel-unit-ingame)
+
+# Adding a new weapon to your mod
+
+[Click here for a brief guide](Adding-a-new-weapon)
