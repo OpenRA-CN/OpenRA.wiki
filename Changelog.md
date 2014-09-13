@@ -103,7 +103,7 @@ Next Release
 * Fixed long loading times on Mac OS X due to excessive font caching. [#6300]
 * Fixed infantry not unloading into proper subcells. [#6208]
 * Improved compression of all loose SHPs. [#5997]
-* Improved configurability of infantry sequences. [#5973]
+* Improved configurability of infantry sequences. [#5973, #6396]
 * Improved configurability of explosion effects. [#5937]
 * Improved support for units dropping crates on death [#6152]
 * Improved performance. [#5851, #5853, #5985]
