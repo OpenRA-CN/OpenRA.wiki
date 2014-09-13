@@ -32,6 +32,8 @@ Next Release
 * Improved in-game menus. [#6059, #6335, #6360]
 * Improved the download speed formatting. [#6399]
 * Added floating damage text messages as developer debug menu. [#6388]
+* Fixed a crash when crates land on buildings. [#6437]
+* Fixed crates landing on other crates creating neutral units etc. [#6437]
 
 **Red Alert**
 
