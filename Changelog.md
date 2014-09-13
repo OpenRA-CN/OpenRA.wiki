@@ -129,6 +129,7 @@ Next Release
 * Renamed InfDeath attributes to DeathTypes. [#6372]
 * Moved SellSounds from Building to Sellable. [#6362]
 * Fixed missing debug symbols when compiling with an IDE under Unix. [#6392]
+* Added support for pasting text into input fields. [#6441]
 
 **Utility**
 
