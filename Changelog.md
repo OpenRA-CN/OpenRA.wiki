@@ -3,37 +3,32 @@ Next Release
 
 **General Improvements (all mods):**
 
+* Fixed actors remaining in control groups after they are captured. [#5991]
+* Fixed issues that occur when aircraft are outside the map borders. [#5993]
 * Fixed map-placed structures being unsellable. [#6014]
-* Fixed actors not being removed from control groups when captured. [#5991]
-* Fixed aircraft shooting missiles from outside the map that get immediately destroyed. [#5993]
-* Fixed unselectable aircraft outside the map borders. [#5993]
 * Fixed buildings being selected when drag-selecting an MCV. [#6052]
-* Fixed idle overlays being displayed during actor transformations. [#6151]
-* Fixed AI not repairing buildings damaged by support powers. [#6085]
+* Fixed a glitch that prevented the AI from repairing buildings damaged by support powers. [#6085]
+* Fixed Obelisks and Tesla Coils not firing when locked onto a previous target that went out of range. [#6127]
+* Fixed a glitch that caused idle overlays to display during actor transformations. [#6151]
 * Fixed a server glitch that could kick all players when starting a game. [#6271]
-* Fixed Lobby chat text field not being focused by default. [#6053]
-* Fixed the Install Music button kicking players from active games. [#6150]
-* Fixed an shroud glitch when the clear and reset shroud cheats were used repeatedly. [#6310]
 * Fixed units killed during the surrender counting towards end game statistics. [#6274]
-* Fixed cloaked APCs not uncloaking during unload. [#6358]
-* Fixed automatically selected AI bot player colors being too similar. [#6239]
-* Fixed an exploit where players chose terrain colors to be invisible on the minimap. [#6239]
-* Fixed players choosing colors that are hard to distinguish from one another in the lobby. [#6239]
 * Fixed laser zaps being visible under the fog. [#6304]
-* Fixed obelisks and tesla coils not firing when locked onto a previous target that went out of range. [#6127]
+* Fixed a shroud glitch when the clear and reset shroud cheats were used repeatedly. [#6310]
+* Fixed cloaked APCs remaining hidden when they unload passengers. [#6358]
 * Fixed several glitches with unit selection for observers. [#6426]
+* Fixed issues with paradropped crates landing on units that cannot collect them. [#6437]
 * Added a flashing effect to actors before they are demolished by C4. [#5904]
 * Added notifications when the lobby options are changed. [#6108, #6217, #6446]
 * Added configuration settings for the build palette hotkeys. [#6129]
 * Added tab completion for player names and console commands. [#6281, #6347]
 * Added weapon reload times decreasing and weapon accuracy increasing with rising experience/veterancy. [#6079, 6344]
-* Added proper version strings to the OSX application package. [#6307]
+* Added checks to prevent players from selecting colors that are too similar to other players or the terrain. [#6239]
+* Added floating damage text messages as developer debug menu. [#6388]
 * Improved replay maximum playback speed. [#5850]
 * Improved in-game menus. [#6059, #6335, #6360]
 * Improved the download speed formatting. [#6399]
-* Added floating damage text messages as developer debug menu. [#6388]
-* Fixed a crash when crates land on buildings. [#6437]
-* Fixed crates landing on other crates creating neutral units etc. [#6437]
+* Changed the default lobby text focus to the chat text field. [#6053]
+* Changed the music player to only allow music installation from the main menu (fixes players being kicked from active games). [#6150]
 
 **Red Alert**
 
@@ -48,6 +43,7 @@ Next Release
 * Fixed craters and scorch marks being rendered above ore and gems. [#6323]
 * Fixed the unread news button blinking in a too subtle color. [#6279]
 * Fixed a shore line tile having a bogus river terrain definition thus breaking landing crafts. [#6351]
+* Fixed only turrets of tanks being drawn on top of the landing craft during unload. [#6428]
 * Added Soviet kennel for training dogs. [#6070]
 * Added user-configurable hotkeys to the build palette tabs. [#6129]
 * Added infantry crushing to the Light Tank, APC, and both Minelayers. [#6123]
@@ -63,7 +59,7 @@ Next Release
 * Reduced Hind hit points from 150 to 100. [#6414]
 * Doubled projectile speed of AA gun so it misses less often. [#6414]
 * Brought back the chinooks to the desert shellmap. Watch out for something special on Halloween! [#6378]
-* Fixed only turrets of tanks being drawn on top of the landing craft during unload. [#6428]
+
 
 **Tiberian Dawn:**
 
@@ -131,10 +127,10 @@ Next Release
 * Fixed missing debug symbols when compiling with an IDE under Unix. [#6392]
 * Added support for pasting text into input fields. [#6441]
 
-**Utility**
+**Utility and Packaging**
 
 * Fixed a crash when importing legacy maps. [#6143]
-
+* Improved the OSX application package [#6300, #6307, #6438]
 
 release-20140722
 -----------------
