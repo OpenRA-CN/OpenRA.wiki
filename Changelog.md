@@ -23,7 +23,7 @@ Next Release
 * Fixed obelisks and tesla coils not firing when locked onto a previous target that went out of range. [#6127]
 * Fixed several glitches with unit selection for observers. [#6426]
 * Added a flashing effect to actors before they are demolished by C4. [#5904]
-* Added notifications when the lobby options are changed. [#6108, #6217]
+* Added notifications when the lobby options are changed. [#6108, #6217, #6446]
 * Added configuration settings for the build palette hotkeys. [#6129]
 * Added tab completion for player names and console commands. [#6281, #6347]
 * Added weapon reload times decreasing and weapon accuracy increasing with rising experience/veterancy. [#6079, 6344]
