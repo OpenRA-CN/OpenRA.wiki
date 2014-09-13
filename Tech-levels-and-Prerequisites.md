@@ -57,4 +57,6 @@ Example:
 
 There is a much better way to do this but this is basicly how the provider works.
 
-More coming soon...
+More coming soon... however you can look into this brief tutorial about defining the correct prerequisites:
+
+[Click here for in depth guide](Defining-Correct-Prerequisites)
