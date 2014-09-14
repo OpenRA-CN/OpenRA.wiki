@@ -224,6 +224,7 @@ release-20140722
 * Improved performance and memory usage. [#5401, #5405, #5406, #5463, #5484, #5567, #5541, #5504, #5540, #5601, #5602, #5616, #5635, #5679, #5712, #5751]
 * Improved strictness of resource cleanup. [#5410]
 * Removed the SpyPlanePower trait (spy planes can be implemented using AirstrikePower). [#5854]
+* Added a WithBarrel trait for non-Voxel barrels in SHP format. [#6283]
 
 **Map Editor and OpenRA.Utility:**
 
