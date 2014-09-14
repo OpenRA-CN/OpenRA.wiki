@@ -2,7 +2,7 @@ OpenRA is designed to be highly moddable. Both RA and C&C are implemented as mod
 
 Read the [Trait Documentation](Traits) to see what game rules are available and how they work.
 
-# Running the game with a mod
+## Running the game with a mod
 
 By default, the game runs the mods listed in [settings.yaml](Settings), under `Game: Mod:`. If this doesn't exist, the default is Red Alert. You can override the settings and run with specific mods by listing them on the command line, or by changing the arguments in the launcher shortcuts.
 
@@ -17,7 +17,7 @@ C:\Program Files\OpenRA\OpenRA.Game.exe Game.Mod=
 
 After the `Game.Mod=` you should declare which mod you want to load. To run the Tiberian Dawn mod, you would use `Game.Mod=cnc`.
 
-# Mod Directory Layout
+## Mod Directory Layout
 
 Each mod has a directory inside the `mods` directory in the game root. It is the name of this directory which is used when naming mods to load. Everything related to a particular mod is contained within this directory (with the possible exception of user maps, which can be loaded from other locations too.)
 
@@ -33,7 +33,7 @@ The only file which is _absolutely required_ for a mod is `mod.yaml`. This conta
 
 Nothing forces you to lay out a mod this way, but it's easier if everything is consistent.
 
-# Adding a faction to your mod
+## Adding a faction to your mod
 You need to modify following files: 
 * system.yaml
 * voice.yaml
@@ -47,10 +47,6 @@ The faction will now start out with the MCV only.
 * [Adding sprite based (SHP) units](Creating-a-new-unit)
 * [Adding 3D voxel (VXL) units](https://github.com/OpenRA/OpenRA/wiki/Adding-a-voxel-unit-ingame)
 
-# Adding a new weapon
+## Adding a new weapon
 
 [Click here for a brief guide](Adding-a-new-weapon)
-
-# Adding Sounds
-
-[This guide helps you add generic sounds](Adding-sounds)
