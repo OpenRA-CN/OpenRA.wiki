@@ -21,7 +21,7 @@
  - [[Creating a new unit]]
  - [[Adding a voxel unit ingame]]
  - [[Tech levels and Prerequisites]]
- - [[Adding a new weapon to your mod]] 
+ - [[Adding a new weapon]] 
 * [[Pixelart]]
 
 **Developers** :wrench:
