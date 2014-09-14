@@ -127,6 +127,7 @@ Next Release
 * Moved SellSounds from Building to Sellable. [#6362]
 * Fixed missing debug symbols when compiling with an IDE under Unix. [#6392]
 * Added support for pasting text into input fields. [#6441]
+* Minimum required Mono version on Mac OS X is now 3.2.0 for improved performance. [#6452]
 
 **Utility and Packaging**
 
