@@ -29,6 +29,7 @@ Next Release
 * Improved the download speed formatting. [#6399]
 * Changed the default lobby text focus to the chat text field. [#6053]
 * Changed the music player to only allow music installation from the main menu (fixes players being kicked from active games). [#6150]
+* Games started from the Singleplayer - Missions menu are not recorded as replays to avoid spoilers and crashes due to desyncs. [#6210]
 
 **Red Alert**
 
