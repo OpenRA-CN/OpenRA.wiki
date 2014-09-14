@@ -10,6 +10,7 @@
 
 **Modders** :pencil2: 
 * [[Audio guide]] :sound: 
+ - [[Adding Sounds]]
 * **[[Traits]]**
 * [[Palettes and Remaps]]
 * [[Map scripting]]
@@ -20,6 +21,7 @@
  - [[Creating a new unit]]
  - [[Adding a voxel unit ingame]]
  - [[Tech levels and Prerequisites]]
+ - [[Adding New Weapon]] 
 * [[Pixelart]]
 
 **Developers** :wrench:
