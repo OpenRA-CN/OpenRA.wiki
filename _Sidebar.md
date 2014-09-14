@@ -24,6 +24,7 @@
  - [[Tech levels and Prerequisites]]
  - [[Adding a new weapon]] 
 * [[Pixelart]]
+* [[Assets]]
 
 **Developers** :wrench:
 * **[[Contributing]]**
