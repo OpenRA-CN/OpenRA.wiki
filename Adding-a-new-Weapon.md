@@ -8,7 +8,7 @@ Then search for the SCUD entry and copy it. Now paste it at the bottom of the fi
 
 We can give it any name so we call it LRSCUD (Long Range Scud). 
 
-We will change the ROF that is, rate of fire to 100 (lower means slower) and change the range to 20c0 from 12c0.
+We will change the ROF that is, rate of fire to 300 (higher means slower) and change the range to 20c0 from 12c0.
 
 You can now save the file.
 
