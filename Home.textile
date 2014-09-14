@@ -52,7 +52,3 @@ h2. Development Topics
 * [[Reverse Engineering]] -- Documentation on Westwood game files
 * [[Translation]] -- Localisation
 * [[Glossary]] -- Abbreviations and developer slang explained
-
-h2. User Created Modifications
-
-* "Crossfire mod by Umair Azfar Khan":https://dl.dropboxusercontent.com/u/772856/crossfire.zip
