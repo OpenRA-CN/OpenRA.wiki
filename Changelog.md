@@ -77,6 +77,7 @@ Next Release
 * Adjusted the advanced power plant's footprint to match the original game. [#6230]
 * Added the extensive player statistics window when the match has ended. [#6397]
 * Players will now lose when they only have support buildings left on the map. [#6414]
+* Added a "Civilian building captured" EVA notification. [#6451]
 
 **Dune 2000:**
 
