@@ -50,3 +50,7 @@ The faction will now start out with the MCV only.
 # Adding a new weapon to your mod
 
 [Click here for a brief guide](Adding-a-new-weapon)
+
+# Adding Sounds
+
+[This guide helps you add generic sounds](Adding-sounds)
