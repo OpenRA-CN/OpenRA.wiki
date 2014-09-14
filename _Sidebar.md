@@ -2,6 +2,7 @@
 * **[[FAQ]]** :warning: 
 * [[Installation]] :package: 
  - [[Game Content]] :cd:
+ - [[User Created Content]] :cd:
 * [[Controls]] :video_game: 
 * [[Strategies|Playing the game]]
 * [[Settings]]
