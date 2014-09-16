@@ -1,4 +1,4 @@
-# Adding custom UI cameo icon
+# Adding custom UI cameo
 
 I was having trouble making icons (known as cameos in red alert) for my mod and I could not find much help. I went to the forums and got a little bit of knowledge here and there and finally figured it out myself. This tutorial will help you getting your own icons in game. You can use any photoediting software but since I use photoshop, I will use it here.
 
