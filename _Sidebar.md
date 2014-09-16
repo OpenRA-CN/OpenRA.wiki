@@ -23,6 +23,7 @@
  - [[Adding a voxel unit ingame]]
  - [[Tech levels and Prerequisites]]
  - [[Adding a new weapon]] 
+ - [[Adding custom UI cameo/icon]]
 * [[Pixelart]]
 * [[Assets]]
 
