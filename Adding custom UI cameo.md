@@ -24,7 +24,7 @@ And our work in Photoshop is done.
 
 ## Working in Shape builder
 
-OpenRA comes with a Shape Builder utility that is present in the OpenRA directory. It is called SHP_Builder.exe
+For creating the cameos, you need an Open Source Software called Shape Builder. You can get it from the Project Perfect Mod site from this [location](http://www.ppmsite.com/?go=shpbuilderinfo).
 
 Run it and it will install the software by downloading it from the net. Once the installation is done, start the Shape Builder utility.
 
