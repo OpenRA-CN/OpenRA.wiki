@@ -22,6 +22,7 @@ Next Release
 * Added configuration settings for the build palette hotkeys. [#6129]
 * Added tab completion for player names and console commands. [#6281, #6347]
 * Added weapon reload times decreasing and weapon accuracy increasing with rising experience/veterancy. [#6079, 6344]
+* Added more flexibility to Missile logic. [#6471]
 * Added checks to prevent players from selecting colors that are too similar to other players or the terrain. [#6239]
 * Added floating damage text messages as developer debug menu. [#6388]
 * Improved replay maximum playback speed. [#5850]
