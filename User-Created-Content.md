@@ -16,3 +16,5 @@ You can use assets in these mods for your own mod if needed, but give due credit
 ## Assets
 
 [OpenRA modding Tutorials](http://openra-modding.tumblr.com/) is a very good site for getting modding resources and different tools to help you mod. There are plenty of links given on this site that might come in handy.
+
+More assets can be found at the [Red Alert Archive](http://ra.afraid.org/)
