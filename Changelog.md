@@ -108,7 +108,7 @@ Next Release
 * Improved the new Lua API. [#6059, #6188, #6201]
 * Improved trait documentation. [#5999]
 * Added much more flexibility to crate rewards. [#5921]
-* Added support for an actor upgrade system to allow purchasing unit and building upgrades. [#6110]
+* Added support for an actor upgrade system to allow purchasing unit and building upgrades. [#6110, #6474]
 * Added support for selling non-building actors. [#6065]
 * Added support for IMA ADPCM audio. [#6173]
 * Added support for the C&C Generals .big package format. [#6255]
