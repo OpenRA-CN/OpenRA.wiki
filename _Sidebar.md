@@ -20,6 +20,7 @@
 * [[Modding Guide]]
  - [[Adding a new faction]]
  - [[Creating a new unit]]
+ - [[Defining custom AI]]
  - [[Adding a voxel unit ingame]]
  - [[Tech levels and Prerequisites]]
  - [[Adding a new weapon]] 
