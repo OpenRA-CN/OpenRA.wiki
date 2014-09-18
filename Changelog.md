@@ -108,6 +108,7 @@ Next Release
 * Improved performance. [#5851, #5853, #5985]
 * Improved the new Lua API. [#6059, #6188, #6201]
 * Improved trait documentation. [#5999]
+* Improved error messages when asset-download connections fail. [#6489]
 * Added much more flexibility to crate rewards. [#5921]
 * Added support for an actor upgrade system to allow purchasing unit and building upgrades. [#6110, #6474]
 * Added support for selling non-building actors. [#6065]
