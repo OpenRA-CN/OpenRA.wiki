@@ -17,6 +17,7 @@ Next Release
 * Fixed cloaked APCs remaining hidden when they unload passengers. [#6358]
 * Fixed several glitches with unit selection for observers. [#6426]
 * Fixed issues with paradropped crates landing on units that cannot collect them. [#6437]
+* Fixed the beacon placement mode not cancelling when right clicking. [#6506]
 * Added a flashing effect to actors before they are demolished by C4. [#5904]
 * Added notifications when the lobby options are changed. [#6108, #6217, #6446]
 * Added configuration settings for the build palette hotkeys. [#6129]
