@@ -23,7 +23,7 @@ Next Release
 * Added notifications when the lobby options are changed. [#6108, #6217, #6446]
 * Added configuration settings for the build palette hotkeys. [#6129]
 * Added tab completion for player names and console commands. [#6281, #6347]
-* Added weapon reload times decreasing and weapon accuracy increasing with rising experience/veterancy. [#6079, 6344]
+* Added weapon reload times decreasing and weapon accuracy increasing with rising experience/veterancy. [#6079, #6344, #6510]
 * Added more flexibility to Missile logic. [#6471]
 * Added checks to prevent players from selecting colors that are too similar to other players or the terrain. [#6239]
 * Added floating damage text messages as developer debug menu. [#6388]
