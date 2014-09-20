@@ -20,6 +20,7 @@ The following list is a work in progress, and may be out of date.
 ### Modding / engine features
 
 - Moving the generic RTS gameplay code from the Mods.RA assembly into Mods.Common.
+- Add support for loading 'oramod' packages from the support directory for thirdparty mods.
 - Renaming game-specific trait names (such as IronCurtain or Chronoshift) to generic names (such as Shield or Teleport).
 - Moving file parsers for assets and asset containers into mod code to allow other projects to implement their own file types.
 - Remove the hardcoded assumptions about the C&C/RA1 tileset-specific asset naming scheme [[#5272](https://github.com/OpenRA/OpenRA/issues/5272)].
