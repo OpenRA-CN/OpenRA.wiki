@@ -135,6 +135,7 @@ Next Release
 * Added support for pasting text into input fields. [#6441]
 * Minimum required Mono version on Mac OS X is now 3.2.0 for improved performance. [#6452]
 * Fixed an OpenAL related crash on Windows 8.1 64-bit edition. [#6513]
+* Fixed a crash when using curly braces in player names [#6526]
 
 **Utility and Packaging**
 
