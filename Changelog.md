@@ -63,7 +63,8 @@ Next Release
 * Reduced Hind hit points from 150 to 100. [#6414]
 * Doubled projectile speed of AA gun so it misses less often. [#6414]
 * Brought back the chinooks to the desert shellmap. Watch out for something special on Halloween! [#6378]
-
+* Updated the maps Blitzkrieg and Poland raid. [#6477]
+* Added desert and snow variants for the gem mine. [#6477]
 
 **Tiberian Dawn:**
 
