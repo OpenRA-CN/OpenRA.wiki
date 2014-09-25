@@ -33,6 +33,7 @@ Next Release
 * Changed the default lobby text focus to the chat text field. [#6053]
 * Changed the music player to only allow music installation from the main menu (fixes players being kicked from active games). [#6150, #6522]
 * Games started from the Singleplayer - Missions menu are not recorded as replays to avoid spoilers and crashes due to desyncs. [#6210]
+* Added measures to prevent players from using colors similar to that of map terrain or other players. [#6512]
 
 **Red Alert**
 
