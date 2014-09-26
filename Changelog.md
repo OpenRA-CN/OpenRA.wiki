@@ -98,12 +98,10 @@ Next Release
 * Fixed breaking the select actor hotkeys when the shroud was disabled. [#6098]
 * Fixed reporting of wav audio track length. [#6089]
 * Fixed compilation errors when using Mono 3.6. [#6313]
-* Fixed long loading times on Mac OS X due to excessive font caching. [#6300]
 * Fixed infantry not unloading into proper subcells. [#6208]
 * Fixed missing debug symbols when compiling with an IDE under Unix. [#6392]
 * Fixed an OpenAL related crash on Windows 8.1 64-bit edition. [#6513]
 * Fixed a crash when using curly braces in player names [#6526]
-* Minimum required Mono version on Mac OS X is now 3.2.0 for improved performance. [#6452]
 * Improved compression of all loose SHPs. [#5997]
 * Improved configurability of infantry sequences. [#5973, #6396]
 * Improved configurability of explosion effects. [#5937]
@@ -136,7 +134,7 @@ Next Release
 **Utility and Packaging**
 
 * Fixed a crash when importing legacy maps. [#6143]
-* Improved the OSX application package [#6300, #6307, #6438]
+* Improved the OSX application package. [#6300, #6307, #6438, #6452]
 
 release-20140722
 -----------------
