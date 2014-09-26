@@ -24,7 +24,6 @@ Next Release
 * Improved in-game menus. [#6059, #6335, #6360]
 * Added a flashing effect to actors before they are demolished by C4. [#5904]
 * Added notifications when the lobby options are changed. [#6108, #6217, #6446]
-* Added user-configurable hotkeys to the build palette tabs. [#6129]
 * Added configuration settings for the build palette hotkeys. [#6129]
 * Added tab completion for player names and console commands. [#6281, #6347]
 * Added weapon reload times decreasing and weapon accuracy increasing with rising experience/veterancy. [#6079, #6344, #6510]
