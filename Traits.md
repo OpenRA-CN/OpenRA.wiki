@@ -17,7 +17,6 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [DeathSounds](#deathsounds)
 * [Harvester](#harvester)
 * [FreeActor](#freeactor)
-* [CrushableInfantry](#crushableinfantry)
 * [SupplyTruck](#supplytruck)
 * [TargetableSubmarine](#targetablesubmarine)
 * [Contrail](#contrail)
@@ -33,12 +32,13 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [PortableChrono](#portablechrono)
 * [GainsExperience](#gainsexperience)
 * [OreRefinery](#orerefinery)
+* [Crushable](#crushable)
 * [C4Demolition](#c4demolition)
 * [Sellable](#sellable)
 * [TakeCover](#takecover)
-* [RenderInfantryProne](#renderinfantryprone)
 * [ProvidesRadar](#providesradar)
 * [JamsRadar](#jamsradar)
+* [BlocksBullets](#blocksbullets)
 * [Cloak](#cloak)
 * [Bridge](#bridge)
 * [ScaredyCat](#scaredycat)
@@ -99,7 +99,6 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [MustBeDestroyed](#mustbedestroyed)
 * [TransformOnPassenger](#transformonpassenger)
 * [SelfHealing](#selfhealing)
-* [SelfHealingTech](#selfhealingtech)
 * [AcceptsSupplies](#acceptssupplies)
 * [RemoveOnConditions](#removeonconditions)
 * [PaletteFromRGBA](#palettefromrgba)
@@ -135,7 +134,6 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [ProximityCapturable](#proximitycapturable)
 * [PrimaryBuilding](#primarybuilding)
 * [CrateAction](#crateaction)
-* [InfiltrateForSupportPower](#infiltrateforsupportpower)
 * [LightPaletteRotator](#lightpaletterotator)
 * [ProximityCaptor](#proximitycaptor)
 * [BelowUnits](#belowunits)
@@ -144,7 +142,6 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [TargetableUnit](#targetableunit)
 * [Demolishable](#demolishable)
 * [ClonesProducedUnits](#clonesproducedunits)
-* [InfiltrateForCash](#infiltrateforcash)
 * [SmokeTrailWhenDamaged](#smoketrailwhendamaged)
 * [JamsMissiles](#jamsmissiles)
 * [RenderJammerCircle](#renderjammercircle)
@@ -176,11 +173,9 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [StoresResources](#storesresources)
 * [PlayerPaletteFromCurrentTileset](#playerpalettefromcurrenttileset)
 * [GivesExperience](#givesexperience)
-* [Power](#power)
 * [Immobile](#immobile)
 * [Parachutable](#parachutable)
 * [LeavesHusk](#leaveshusk)
-* [InfiltrateForExploration](#infiltrateforexploration)
 * [RallyPoint](#rallypoint)
 * [GlobalUpgradable](#globalupgradable)
 * [RenderShroudCircle](#rendershroudcircle)
@@ -198,7 +193,6 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [EngineerRepair](#engineerrepair)
 * [EngineerRepairable](#engineerrepairable)
 * [MadTank](#madtank)
-* [Infiltrates](#infiltrates)
 * [RepairableNear](#repairablenear)
 * [ActorGroupProxy](#actorgroupproxy)
 * [PlaceBeacon](#placebeacon)
@@ -232,7 +226,6 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [FlyAwayOnIdle](#flyawayonidle)
 * [TargetableAircraft](#targetableaircraft)
 * [FallsToEarth](#fallstoearth)
-* [CanPowerDown](#canpowerdown)
 * [BaseProvider](#baseprovider)
 * [ShakeOnDeath](#shakeondeath)
 * [CustomBuildTimeValue](#custombuildtimevalue)
@@ -240,14 +233,11 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [Bib](#bib)
 * [LaysTerrain](#laysterrain)
 * [LineBuildNode](#linebuildnode)
-* [PowerManager](#powermanager)
 * [BuildingInfluence](#buildinginfluence)
 * [GivesBuildableArea](#givesbuildablearea)
 * [Building](#building)
 * [LineBuild](#linebuild)
-* [RequiresPower](#requirespower)
 * [CustomSellValue](#customsellvalue)
-* [Wall](#wall)
 * [RepairableBuilding](#repairablebuilding)
 * [SupportPowerCrateAction](#supportpowercrateaction)
 * [GiveUnitCrateAction](#giveunitcrateaction)
@@ -256,8 +246,20 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [GiveMcvCrateAction](#givemcvcrateaction)
 * [HealUnitsCrateAction](#healunitscrateaction)
 * [GpsDot](#gpsdot)
+* [InfiltrateForPowerOutage](#infiltrateforpoweroutage)
+* [InfiltrateForSupportPower](#infiltrateforsupportpower)
+* [InfiltrateForCash](#infiltrateforcash)
+* [InfiltrateForExploration](#infiltrateforexploration)
+* [Infiltrates](#infiltrates)
 * [PathFinder](#pathfinder)
 * [Mobile](#mobile)
+* [AffectedByPowerOutage](#affectedbypoweroutage)
+* [CanPowerDown](#canpowerdown)
+* [ScalePowerWithHealth](#scalepowerwithhealth)
+* [Power](#power)
+* [RequiresPower](#requirespower)
+* [PowerManager](#powermanager)
+* [WithBarrel](#withbarrel)
 * [WithResources](#withresources)
 * [RenderSprites](#rendersprites)
 * [WithTurret](#withturret)
@@ -273,7 +275,6 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [RenderBuildingWall](#renderbuildingwall)
 * [WithMakeAnimation](#withmakeanimation)
 * [WithRepairOverlay](#withrepairoverlay)
-* [RenderInfantryPanic](#renderinfantrypanic)
 * [RenderHarvester](#renderharvester)
 * [WithMuzzleFlash](#withmuzzleflash)
 * [RenderNameTag](#rendernametag)
@@ -287,6 +288,7 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [WithBuildingExplosion](#withbuildingexplosion)
 * [RenderFlare](#renderflare)
 * [RenderEditorOnly](#rendereditoronly)
+* [WithDeathAnimation](#withdeathanimation)
 * [RenderBuilding](#renderbuilding)
 * [WithVoxelBody](#withvoxelbody)
 * [WithVoxelBarrel](#withvoxelbarrel)
@@ -417,7 +419,7 @@ Requires trait: `Cargo`.
 <tr><td>ViceroidActor</td><td>vice</td><td>String</td><td></td></tr>
 <tr><td>Probability</td><td>10</td><td>Integer</td><td></td></tr>
 <tr><td>Owner</td><td>Creeps</td><td>String</td><td></td></tr>
-<tr><td>InfDeath</td><td>6</td><td>String</td><td></td></tr>
+<tr><td>DeathType</td><td>6</td><td>String</td><td></td></tr>
 </table>
 
 ### ProductionAirdrop
@@ -486,7 +488,7 @@ Sounds to play when killed.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>DeathSound</td><td>Die</td><td>String</td><td>Death notification voice. </td></tr>
 <tr><td>VolumeMultiplier</td><td>1</td><td>Real Number</td><td>Multiply volume with this factor. </td></tr>
-<tr><td>InfDeaths</td><td></td><td>Multiple String</td><td>InfDeaths that this should be used for. If empty, this will be used as the default sound. </td></tr>
+<tr><td>DeathTypes</td><td></td><td>Multiple String</td><td>DeathTypes that this should be used for. If empty, this will be used as the default sound. </td></tr>
 </table>
 
 ### Harvester
@@ -513,16 +515,6 @@ If you want more than one unit to appear copy this section and assign IDs like F
 <tr><td>InitialActivity</td><td></td><td>String</td><td>What the unit should start doing. Warning: If this is not a harvester it will break if you use FindResources. </td></tr>
 <tr><td>SpawnOffset</td><td>0,0</td><td>2D Cell Vector</td><td>Offset relative to structure-center in 2D (e.g. 1, 2) </td></tr>
 <tr><td>Facing</td><td>0</td><td>Integer</td><td>Which direction the unit should face. </td></tr>
-</table>
-
-### CrushableInfantry
-Requires traits: `Mobile`, `RenderInfantry`.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>CrushSound</td><td>squish2.aud</td><td>String</td><td></td></tr>
-<tr><td>CorpseSequence</td><td>die-crushed</td><td>String</td><td></td></tr>
-<tr><td>CrushClasses</td><td>infantry</td><td>Multiple String</td><td></td></tr>
-<tr><td>WarnProbability</td><td>75</td><td>Integer</td><td></td></tr>
 </table>
 
 ### SupplyTruck
@@ -607,7 +599,7 @@ Requires trait: `RenderSprites`.
 <tr><td>Weapon</td><td>UnitExplode</td><td>String</td><td></td></tr>
 <tr><td>EmptyWeapon</td><td>UnitExplode</td><td>String</td><td></td></tr>
 <tr><td>Chance</td><td>100</td><td>Integer</td><td></td></tr>
-<tr><td>InfDeath</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>DeathType</td><td></td><td>Multiple String</td><td></td></tr>
 </table>
 
 ### MenuPaletteEffect
@@ -661,6 +653,16 @@ Requires trait: `Valued`.
 <tr><td>DockAngle</td><td>64</td><td>Integer</td><td></td></tr>
 </table>
 
+### Crushable
+This actor is crushable.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>CrushSound</td><td></td><td>String</td><td>Sound to play when being crushed. </td></tr>
+<tr><td>CrushClasses</td><td>infantry</td><td>Multiple String</td><td>Which crush classes does this actor belong to. </td></tr>
+<tr><td>WarnProbability</td><td>75</td><td>Integer</td><td>Probability of mobile actors noticing and evading a crush attempt. </td></tr>
+<tr><td>CrushedByFriendlies</td><td>False</td><td>Boolean</td><td>Will friendly units just crush me instead of pathing around. </td></tr>
+</table>
+
 ### C4Demolition
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
@@ -672,42 +674,26 @@ Requires trait: `Valued`.
 </table>
 
 ### Sellable
-Building can be sold
+Actor can be sold
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>RefundPercent</td><td>50</td><td>Integer</td><td></td></tr>
+<tr><td>SellSounds</td><td></td><td>Multiple String</td><td></td></tr>
 </table>
 
 ### TakeCover
-This actor goes prone in an attempt to reduce damage.
+Make the unit go prone when under attack, in an attempt to reduce damage.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>ProneTime</td><td>100</td><td>Integer</td><td>How long should we remain in the prone position?Measured in game ticks. Default is 4 seconds. </td></tr>
+<tr><td>ProneTime</td><td>100</td><td>Integer</td><td>How long (in ticks) the actor remains prone. </td></tr>
 <tr><td>SpeedModifier</td><td>50</td><td>Integer</td><td>Prone movement speed as a percentage of the normal speed. </td></tr>
 <tr><td>ProneOffset</td><td>85,0,-171</td><td>3D World Vector</td><td></td></tr>
+<tr><td>ProneSequencePrefix</td><td>prone-</td><td>String</td><td></td></tr>
 <tr><td>Turret</td><td>primary</td><td>String</td><td></td></tr>
 <tr><td>ROT</td><td>255</td><td>Integer</td><td>Rate of Turning </td></tr>
 <tr><td>InitialFacing</td><td>128</td><td>Integer</td><td></td></tr>
 <tr><td>AlignWhenIdle</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Muzzle position relative to turret or body. (forward, right, up) triples </td></tr>
-</table>
-
-### RenderInfantryProne
-Requires trait: `TakeCover`.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>MinIdleWaitTicks</td><td>30</td><td>Integer</td><td></td></tr>
-<tr><td>MaxIdleWaitTicks</td><td>110</td><td>Integer</td><td></td></tr>
-<tr><td>SpawnsCorpse</td><td>True</td><td>Boolean</td><td></td></tr>
-<tr><td>MoveAnimation</td><td>run</td><td>String</td><td></td></tr>
-<tr><td>AttackAnimation</td><td>shoot</td><td>String</td><td></td></tr>
-<tr><td>DeathAnimationPrefix</td><td>die</td><td>String</td><td></td></tr>
-<tr><td>IdleAnimations</td><td></td><td>Multiple String</td><td></td></tr>
-<tr><td>StandAnimations</td><td>stand</td><td>Multiple String</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### ProvidesRadar
@@ -720,6 +706,9 @@ When an actor with this trait is in range of an actor with ProvidesRadar, it wil
 <tr><td>Range</td><td>0</td><td>Integer</td><td>Range for jamming. </td></tr>
 </table>
 
+### BlocksBullets
+This actor blocks bullets and missiles without 'High' property.
+
 ### Cloak
 This unit can cloak and uncloak in specific situations.
 <table>
@@ -728,7 +717,7 @@ This unit can cloak and uncloak in specific situations.
 <tr><td>CloakDelay</td><td>30</td><td>Integer</td><td>Measured in game ticks. </td></tr>
 <tr><td>UncloakOnAttack</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>UncloakOnMove</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>UncloakOnUnload</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>UncloakOnUnload</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>RequiresUpgrade</td><td></td><td>String</td><td>Enable only if this upgrade is enabled. </td></tr>
 <tr><td>CloakSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>UncloakSound</td><td></td><td>String</td><td></td></tr>
@@ -758,9 +747,9 @@ Requires trait: `Health`.
 Makes the unit automatically run around when taking damage.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>PanicLength</td><td>250</td><td>Integer</td><td></td></tr>
-<tr><td>PanicSpeedModifier</td><td>200</td><td>Integer</td><td></td></tr>
-<tr><td>AttackPanicChance</td><td>20</td><td>Integer</td><td></td></tr>
+<tr><td>PanicLength</td><td>250</td><td>Integer</td><td>How long (in ticks) the actor should panic for. </td></tr>
+<tr><td>PanicSpeedModifier</td><td>200</td><td>Integer</td><td>Panic movement speed as a precentage of the normal speed. </td></tr>
+<tr><td>AttackPanicChance</td><td>20</td><td>Integer</td><td>Chance (out of 100) the unit has to enter panic mode when attacked. </td></tr>
 </table>
 
 ### DevCommands
@@ -789,12 +778,15 @@ This trait is required. Every mod needs it attached to the world actor.
 Allows harvesters to coordinate their operations. Attach this to the world actor.
 
 ### SmudgeLayer
+Attach this to the world actor.
+Order of the layers defines the Z sorting.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Type</td><td>Scorch</td><td>String</td><td></td></tr>
-<tr><td>Sequence</td><td>scorch</td><td>String</td><td></td></tr>
+<tr><td>Sequence</td><td>scorch</td><td>String</td><td>Sprite sequence name </td></tr>
 <tr><td>SmokePercentage</td><td>25</td><td>Integer</td><td></td></tr>
-<tr><td>SmokeType</td><td>smoke_m</td><td>String</td><td></td></tr>
+<tr><td>SmokeType</td><td>smoke_m</td><td>String</td><td>Sprite sequence name </td></tr>
+<tr><td>Palette</td><td>terrain</td><td>String</td><td></td></tr>
 </table>
 
 ### RadarPings
@@ -808,6 +800,7 @@ Allows harvesters to coordinate their operations. Attach this to the world actor
 
 ### ResourceLayer
 Attach this to the world actor.
+Order of the layers defines the Z sorting.
 
 
 Requires trait: `ResourceType`.
@@ -830,6 +823,7 @@ Visualizes the remaining build time of actor produced here.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ProductionType</td><td></td><td>String</td><td>Production queue type, for actors with multiple queues. </td></tr>
+<tr><td>Color</td><td>255,135,206,235</td><td>Color</td><td></td></tr>
 </table>
 
 ### ProductionQueueFromSelection
@@ -1324,14 +1318,7 @@ Requires trait: `Health`.
 <tr><td>Ticks</td><td>5</td><td>Integer</td><td></td></tr>
 <tr><td>HealIfBelow</td><td>0.5</td><td>Real Number</td><td></td></tr>
 <tr><td>DamageCooldown</td><td>0</td><td>Integer</td><td></td></tr>
-<tr><td>RequiresTech</td><td></td><td>String</td><td>The Type defined by SelfHealingTech required to enable this. </td></tr>
-</table>
-
-### SelfHealingTech
-Attach this to an actor required as prerequisite for all owned units to regenerate health.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Type</td><td></td><td>String</td><td></td></tr>
+<tr><td>RequiresUpgrade</td><td></td><td>String</td><td>Enable only if this upgrade is enabled. </td></tr>
 </table>
 
 ### AcceptsSupplies
@@ -1639,12 +1626,6 @@ Used together with ClassicProductionQueue.
 <tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td>Actor types that this crate action will not occur for. </td></tr>
 </table>
 
-### InfiltrateForSupportPower
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Proxy</td><td></td><td>String</td><td></td></tr>
-</table>
-
 ### LightPaletteRotator
 Palette effect used for blinking "animations" on actors.
 <table>
@@ -1673,6 +1654,8 @@ This actor has properties that upgrade when a specific criteria is met.
 <tr><td>SpeedModifier</td><td>110, 115, 120, 150</td><td>Multiple Integer</td><td></td></tr>
 <tr><td>ReloadUpgrade</td><td>reload</td><td>String</td><td></td></tr>
 <tr><td>ReloadModifier</td><td>95, 90, 85, 75</td><td>Multiple Integer</td><td></td></tr>
+<tr><td>InaccuracyUpgrade</td><td>inaccuracy</td><td>String</td><td></td></tr>
+<tr><td>InaccuracyModifier</td><td>90, 80, 70, 50</td><td>Multiple Integer</td><td></td></tr>
 </table>
 
 ### DetectCloaked
@@ -1702,15 +1685,6 @@ Requires traits: `Exit`, `Production`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>CloneableTypes</td><td></td><td>Multiple String</td><td>Uses the "Cloneable" trait to determine whether or not we should clone a produced unit. </td></tr>
-</table>
-
-### InfiltrateForCash
-This structure can be infiltrated causing funds to be stolen.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Percentage</td><td>50</td><td>Integer</td><td></td></tr>
-<tr><td>Minimum</td><td>500</td><td>Integer</td><td></td></tr>
-<tr><td>SoundToVictim</td><td>credit1.aud</td><td>String</td><td></td></tr>
 </table>
 
 ### SmokeTrailWhenDamaged
@@ -1989,13 +1963,6 @@ This actor gives experience to a GainsExperience actor when they are killed.
 <tr><td>FriendlyFire</td><td>False</td><td>Boolean</td><td>Grant experience for team-kills. </td></tr>
 </table>
 
-### Power
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Amount</td><td>0</td><td>Integer</td><td>If negative, it will drain power. If positive, it will provide power. </td></tr>
-<tr><td>ScaleWithHealth</td><td>False</td><td>Boolean</td><td>Scale power amount with the current health. </td></tr>
-</table>
-
 ### Immobile
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
@@ -2007,10 +1974,10 @@ Can be paradropped by a ParaDrop actor.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>KilledOnImpassableTerrain</td><td>True</td><td>Boolean</td><td>If we land on invalid terrain for my actor type should we be killed? </td></tr>
-<tr><td>GroundImpactSound</td><td>squishy2.aud</td><td>String</td><td></td></tr>
+<tr><td>GroundImpactSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>GroundCorpseSequence</td><td>corpse</td><td>String</td><td></td></tr>
 <tr><td>GroundCorpsePalette</td><td>effect</td><td>String</td><td></td></tr>
-<tr><td>WaterImpactSound</td><td>splash9.aud</td><td>String</td><td></td></tr>
+<tr><td>WaterImpactSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>WaterCorpseSequence</td><td>small_splash</td><td>String</td><td></td></tr>
 <tr><td>WaterCorpsePalette</td><td>effect</td><td>String</td><td></td></tr>
 <tr><td>ParachuteSequence</td><td></td><td>String</td><td>Requires the sub-sequences "open" and "idle". </td></tr>
@@ -2027,8 +1994,6 @@ Can be paradropped by a ParaDrop actor.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>HuskActor</td><td></td><td>String</td><td></td></tr>
 </table>
-
-### InfiltrateForExploration
 
 ### RallyPoint
 Used to waypoint units after production or repair is finished.
@@ -2115,12 +2080,6 @@ Requires traits: `Explodes`, `RenderUnit`.
 <tr><td>DetonationSound</td><td>madexplo.aud</td><td>String</td><td></td></tr>
 <tr><td>DetonationWeapon</td><td>MADTankDetonate</td><td>String</td><td></td></tr>
 <tr><td>DriverActor</td><td>e1</td><td>String</td><td></td></tr>
-</table>
-
-### Infiltrates
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Types</td><td></td><td>Multiple String</td><td></td></tr>
 </table>
 
 ### RepairableNear
@@ -2425,12 +2384,6 @@ Leave the map when idle.
 <tr><td>Velocity</td><td>43</td><td>1D World Range</td><td></td></tr>
 </table>
 
-### CanPowerDown
-The player can disable the power individually on this actor.
-
-
-Requires trait: `Power`.
-
 ### BaseProvider
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
@@ -2484,13 +2437,6 @@ LineBuild actors attach to LineBuildNodes.
 <tr><td>Types</td><td>wall</td><td>Multiple String</td><td>This actor is of LineBuild 'NodeType'... </td></tr>
 </table>
 
-### PowerManager
-Requires trait: `DeveloperMode`.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>AdviceInterval</td><td>250</td><td>Integer</td><td></td></tr>
-</table>
-
 ### BuildingInfluence
 A dictionary of buildings placed on the map. Attach this to the world actor.
 
@@ -2507,7 +2453,6 @@ Remove this trait to limit base-walking by cheap or defensive buildings.
 <tr><td>RequiresBaseProvider</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>AllowInvalidPlacement</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>BuildSounds</td><td>placbldg.aud, build5.aud</td><td>Multiple String</td><td></td></tr>
-<tr><td>SellSounds</td><td>cashturn.aud</td><td>Multiple String</td><td></td></tr>
 <tr><td>UndeploySounds</td><td>cashturn.aud</td><td>Multiple String</td><td></td></tr>
 </table>
 
@@ -2519,21 +2464,11 @@ Place the second actor in line to build more of the same at once (used for walls
 <tr><td>NodeTypes</td><td>wall</td><td>Multiple String</td><td>LineBuildNode 'Types' to attach to. </td></tr>
 </table>
 
-### RequiresPower
-
 ### CustomSellValue
 Allow a non-standard sell/repair value to avoid buy-sell exploits.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Value</td><td>0</td><td>Integer</td><td></td></tr>
-</table>
-
-### Wall
-Requires trait: `Building`.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>CrushClasses</td><td></td><td>Multiple String</td><td></td></tr>
-<tr><td>CrushSound</td><td></td><td>String</td><td></td></tr>
 </table>
 
 ### RepairableBuilding
@@ -2602,8 +2537,9 @@ Creates duplicates of the actor that collects the crate.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>MaxAmount</td><td>2</td><td>Integer</td><td>The maximum number of duplicates to make. </td></tr>
 <tr><td>MinAmount</td><td>1</td><td>Integer</td><td>The minimum number of duplicates to make. Overrules MaxDuplicatesWorth. </td></tr>
-<tr><td>MaxDuplicatesWorth</td><td>-1</td><td>Integer</td><td>The maximum total cost allowed for the duplicates. Duplication stops if the total worth will exceed this number. -1 = no limit </td></tr>
-<tr><td>ValidDuplicateTypes</td><td>Ground, Water</td><td>Multiple String</td><td>The list of unit types we are allowed to duplicate. </td></tr>
+<tr><td>MaxDuplicateValue</td><td>-1</td><td>Integer</td><td>The maximum total value allowed for the duplicates. Duplication stops if the total worth will exceed this number. -1 = no limit </td></tr>
+<tr><td>MaxRadius</td><td>4</td><td>Integer</td><td>The maximum radius (in cells) that duplicates can be spawned. </td></tr>
+<tr><td>ValidTargets</td><td>Ground, Water</td><td>Multiple String</td><td>The list of unit target types we are allowed to duplicate. </td></tr>
 <tr><td>ValidRaces</td><td></td><td>Multiple String</td><td>Which races this crate action can occur for. </td></tr>
 <tr><td>Owner</td><td></td><td>String</td><td>Is the new duplicates given to a specific owner, regardless of whom collected it? </td></tr>
 <tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
@@ -2653,6 +2589,35 @@ Heals all actors that belong to the owner of the collector.
 <tr><td>IndicatorPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
 </table>
 
+### InfiltrateForPowerOutage
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Duration</td><td>750</td><td>Integer</td><td></td></tr>
+</table>
+
+### InfiltrateForSupportPower
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Proxy</td><td></td><td>String</td><td></td></tr>
+</table>
+
+### InfiltrateForCash
+This structure can be infiltrated causing funds to be stolen.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Percentage</td><td>50</td><td>Integer</td><td></td></tr>
+<tr><td>Minimum</td><td>500</td><td>Integer</td><td></td></tr>
+<tr><td>SoundToVictim</td><td>credit1.aud</td><td>String</td><td></td></tr>
+</table>
+
+### InfiltrateForExploration
+
+### Infiltrates
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Types</td><td></td><td>Multiple String</td><td></td></tr>
+</table>
+
 ### PathFinder
 
 ### Mobile
@@ -2671,6 +2636,48 @@ Unit is able to move.
 <tr><td>MoveIntoShroud</td><td>True</td><td>Boolean</td><td>Can the actor be ordered to move in to shroud? </td></tr>
 <tr><td>TilesetTerrainInfo</td><td></td><td>Cached<TileSet,Multiple TerrainInfo></td><td></td></tr>
 <tr><td>TilesetMovementClass</td><td></td><td>Cached<TileSet,Integer></td><td></td></tr>
+</table>
+
+### AffectedByPowerOutage
+
+### CanPowerDown
+The player can disable the power individually on this actor.
+
+
+Requires trait: `Power`.
+
+### ScalePowerWithHealth
+Scale power amount with the current health.
+
+
+Requires traits: `Health`, `Power`.
+
+### Power
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Amount</td><td>0</td><td>Integer</td><td>If negative, it will drain power. If positive, it will provide power. </td></tr>
+</table>
+
+### RequiresPower
+
+### PowerManager
+Requires trait: `DeveloperMode`.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>AdviceInterval</td><td>250</td><td>Integer</td><td></td></tr>
+</table>
+
+### WithBarrel
+Renders barrels for units with the Turreted trait.
+
+
+Requires trait: `RenderSprites`.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>barrel</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Armament</td><td>primary</td><td>String</td><td>Armament to use for recoil </td></tr>
+<tr><td>Barrel</td><td>first</td><td>String</td><td>Turreted 'Barrel' key to display </td></tr>
+<tr><td>LocalOffset</td><td>0,0,0</td><td>3D World Vector</td><td>Visual offset </td></tr>
 </table>
 
 ### WithResources
@@ -2693,7 +2700,7 @@ Requires trait: `RenderSimple`.
 </table>
 
 ### WithTurret
-Renders barrels for units with the Turreted trait.
+Renders turrets for units with the Turreted trait.
 
 
 Requires traits: `RenderSprites`, `Turreted`.
@@ -2839,24 +2846,6 @@ Requires trait: `RenderSprites`.
 <tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
 </table>
 
-### RenderInfantryPanic
-Requires trait: `ScaredyCat`.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>MinIdleWaitTicks</td><td>30</td><td>Integer</td><td></td></tr>
-<tr><td>MaxIdleWaitTicks</td><td>110</td><td>Integer</td><td></td></tr>
-<tr><td>SpawnsCorpse</td><td>True</td><td>Boolean</td><td></td></tr>
-<tr><td>MoveAnimation</td><td>run</td><td>String</td><td></td></tr>
-<tr><td>AttackAnimation</td><td>shoot</td><td>String</td><td></td></tr>
-<tr><td>DeathAnimationPrefix</td><td>die</td><td>String</td><td></td></tr>
-<tr><td>IdleAnimations</td><td></td><td>Multiple String</td><td></td></tr>
-<tr><td>StandAnimations</td><td>stand</td><td>Multiple String</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
-</table>
-
 ### RenderHarvester
 Requires trait: `Harvester`.
 <table>
@@ -2930,15 +2919,13 @@ Requires trait: `RenderSprites`.
 </table>
 
 ### RenderDisguise
-Requires traits: `Disguise`, `TakeCover`.
+Requires trait: `Disguise`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>MinIdleWaitTicks</td><td>30</td><td>Integer</td><td></td></tr>
 <tr><td>MaxIdleWaitTicks</td><td>110</td><td>Integer</td><td></td></tr>
-<tr><td>SpawnsCorpse</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>MoveAnimation</td><td>run</td><td>String</td><td></td></tr>
 <tr><td>AttackAnimation</td><td>shoot</td><td>String</td><td></td></tr>
-<tr><td>DeathAnimationPrefix</td><td>die</td><td>String</td><td></td></tr>
 <tr><td>IdleAnimations</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>StandAnimations</td><td>stand</td><td>Multiple String</td><td></td></tr>
 <tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
@@ -2996,6 +2983,22 @@ Requires trait: `Building`.
 <tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
+### WithDeathAnimation
+This actor has a death animation.
+
+
+Requires trait: `RenderSimple`.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>DeathSequence</td><td>die</td><td>String</td><td>Sequence to play when this actor is killed by a warhead. </td></tr>
+<tr><td>DeathSequencePalette</td><td>player</td><td>String</td><td></td></tr>
+<tr><td>DeathPaletteIsPlayerPalette</td><td>True</td><td>Boolean</td><td>Custom death animation palette is a player palette BaseName </td></tr>
+<tr><td>UseDeathTypeSuffix</td><td>True</td><td>Boolean</td><td>Should DeathType-specific sequences be used (sequence name = DeathSequence + DeathType). </td></tr>
+<tr><td>CrushedSequence</td><td>die-crushed</td><td>String</td><td>Sequence to play when this actor is crushed. </td></tr>
+<tr><td>CrushedSequencePalette</td><td>effect</td><td>String</td><td></td></tr>
+<tr><td>CrushedPaletteIsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom crushed animation palette is a player palette BaseName </td></tr>
+</table>
+
 ### RenderBuilding
 Requires trait: `Building`.
 <table>
@@ -3044,10 +3047,8 @@ Requires trait: `RenderSprites`.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>MinIdleWaitTicks</td><td>30</td><td>Integer</td><td></td></tr>
 <tr><td>MaxIdleWaitTicks</td><td>110</td><td>Integer</td><td></td></tr>
-<tr><td>SpawnsCorpse</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>MoveAnimation</td><td>run</td><td>String</td><td></td></tr>
 <tr><td>AttackAnimation</td><td>shoot</td><td>String</td><td></td></tr>
-<tr><td>DeathAnimationPrefix</td><td>die</td><td>String</td><td></td></tr>
 <tr><td>IdleAnimations</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>StandAnimations</td><td>stand</td><td>Multiple String</td><td></td></tr>
 <tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
@@ -3229,6 +3230,7 @@ Allows map scripts to attach triggers to this actor via the Triggers global.
 <tr><td>EditorSprite</td><td></td><td>String</td><td></td></tr>
 <tr><td>Variants</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>Palette</td><td>terrain</td><td>String</td><td></td></tr>
+<tr><td>Sequence</td><td>resources</td><td>String</td><td></td></tr>
 <tr><td>ResourceType</td><td>1</td><td>Integer</td><td></td></tr>
 <tr><td>ValuePerUnit</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>MaxDensity</td><td>10</td><td>Integer</td><td></td></tr>
