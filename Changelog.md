@@ -21,6 +21,7 @@ Next Release
 * Fixed beacons not being removed when support aircraft have been shot down. [#6505]
 * Fixed craters and scorch marks being rendered above resources. [#6323]
 * Fixed background color of FMV player. [#6220]
+* Fixed the AI using support powers on cloaked units that it can't see. [#6488]
 * Fixed crashes that occurred on maps with a very small cordon. [#6334, #6548, #6550]
 * Improved in-game menus. [#6059, #6335, #6360]
 * Added a flashing effect to actors before they are demolished by C4. [#5904]
