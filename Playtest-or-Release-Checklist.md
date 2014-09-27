@@ -9,8 +9,8 @@
 * Download the package and head over to [Publish on Desura](http://www.desura.com/games/publish/openra/execute). Create a new MCF file from a clean OpenRA installation, upload it and submit it for approval. See [Publishing releases on Desura](https://github.com/OpenRA/OpenRA/wiki/Publishing-releases-on-Desura) for detailed instructions on the process.
 
 ### Announce
-* Update the website with the news: https://github.com/OpenRA/OpenRAWeb/pulls including the current playtest/release tags and the in-game notifier.
-* Link it on https://www.facebook.com/openra which gets automatically aggregated at http://twitter.com/openra
-* Copy the announcement on http://www.moddb.com/games/openra/ which also updates IndieDB, but not Desura.
-* Post it on http://www.reddit.com/r/openra/
-* Post it on https://plus.google.com/b/100332364931123881367/+OpenRAnet/posts
+* [Update the website with the news](https://github.com/OpenRA/OpenRAWeb/pulls) including the current playtest/release tags and the in-game notifier.
+* Link it on [Facebook](https://www.facebook.com/openra) which gets automatically aggregated at [Twitter](http://twitter.com/openra)
+* Copy the announcement on [moddb](http://www.moddb.com/games/openra/) which also updates IndieDB, but not Desura.
+* Post it on [reddit](http://www.reddit.com/r/openra/)
+* Post it on [Google+](https://plus.google.com/b/100332364931123881367/+OpenRAnet/posts)
