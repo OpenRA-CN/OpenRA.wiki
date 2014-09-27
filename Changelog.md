@@ -1,6 +1,9 @@
 Next Release
 -----------------
 
+playtest-20140927
+-----------------
+
 **General Improvements (all mods):**
 
 * Fixed actors remaining in control groups after they have been captured. [#5991]
