@@ -1,4 +1,4 @@
-This is an automatically generated listing of the new Lua map scripting API, generated for {DEV_VERSION} of OpenRA.
+This is an automatically generated lising of the new Lua map scripting API, generated for {DEV_VERSION} of OpenRA.
 
 OpenRA allows custom maps and missions to be scripted using Lua 5.1.
 These scripts run in a sandbox that prevents access to unsafe functions (e.g. OS or file access), and limits the memory and CPU usage of the scripts.
@@ -14,9 +14,9 @@ Rules:
 Map scripts can interact with the game engine in three ways:
 * Global tables provide functions for interacting with the global world state, or performing general helper tasks.
 They exist in the global namespace, and can be called directly using ```<table name>.<function name>```.
-* Individual actors expose a collection of properties and commands that query information or modify their state.
+* Individual actors expose a collection of properties and commands that query information of modify their state.
   * Some commands, marked as <em>queued activity</em>, are asynchronous.  Activities are queued on the actor, and will run in sequence until the queue is empty or the Stop command is called.  Actors that are not performing an activity are Idle (actor.IsIdle will return true).  The properties and commands available on each actor depends on the traits that the actor specifies in its rule definitions.
-* Individual players expose a collection of properties and commands that query information or modify their state.
+* Individual players explose a collection of properties and commands that query information of modify their state.
 The properties and commands available on each actor depends on the traits that the actor specifies in its rule definitions.
 
 
@@ -218,7 +218,7 @@ Wait for a specified number of game ticks (25 ticks = 1 second).
 </td><td>
 Guard the target actor.
 <br />
-<b>Requires Traits:</b> Guard, IMove
+<b>Requires Traits:</b> IMove, Guard
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Movement</th></tr>
@@ -272,7 +272,7 @@ Teleport an existing actor inside this transport.
 </td><td>
 Command transport to paradrop passengers near the target cell.
 <br />
-<b>Requires Traits:</b> Cargo, ParaDrop
+<b>Requires Traits:</b> ParaDrop, Cargo
 </td></tr>
 <tr><td width="50%" align="right"><strong>void UnloadPassengers()</strong>
 <br /><em>Queued Activity</em>
@@ -294,10 +294,25 @@ Add a primary mission objective for this player. The function returns the ID of 
 </td><td>
 Add a secondary mission objective for this player. The function returns the ID of the newly created objective, so that it can be referred to later.
 </td></tr>
+<tr><td width="50%" align="right"><strong>string GetObjectiveDescription(int id)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Returns the description of an objective.
+</td></tr>
 <tr><td width="50%" align="right"><strong>bool HasNoRequiredUnits()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Returns true if this player has lost all units/actors that have the MustBeDestroyed trait.
+</td></tr>
+<tr><td width="50%" align="right"><strong>bool IsObjectiveCompleted(int id)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Returns true if the objective has been successfully completed, false otherwise.
+</td></tr>
+<tr><td width="50%" align="right"><strong>bool IsObjectiveFailed(int id)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Returns true if the objective has been failed, false otherwise.
 </td></tr>
 <tr><td width="50%" align="right"><strong>void MarkCompletedObjective(int id)</strong>
 <br /><em>Queued Activity</em>
