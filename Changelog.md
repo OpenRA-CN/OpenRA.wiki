@@ -66,6 +66,7 @@ Next Release
 * Changed projectile speed of AA gun so it misses less often. [#6414]
 * Removed Tanya's ability to plant C4 on vehicles. [#6414]
 * Removed the ability to add bots to the "Poland Raid" and "Burlesca" maps, where they can have serious performance issues. [#6215]
+* Changed defense queue production bar from sky blue to grey. [#6557]
 
 **Tiberian Dawn:**
 
@@ -227,6 +228,7 @@ release-20140722
 * Improved strictness of resource cleanup. [#5410]
 * Removed the SpyPlanePower trait (spy planes can be implemented using AirstrikePower). [#5854]
 * Added a WithBarrel trait for non-Voxel barrels in SHP format. [#6283]
+* ProductionBar colors are now configurable via MiniYAML rules. [#6557]
 
 **Map Editor and OpenRA.Utility:**
 
