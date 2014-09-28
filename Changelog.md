@@ -5,6 +5,10 @@ Next Release
 
 * Improved the new Lua API. [#6598]
 
+**Red Alert**
+
+* Added mission objectives to single-player missions. [#6377]
+
 playtest-20140927
 -----------------
 
