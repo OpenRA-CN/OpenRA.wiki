@@ -1,4 +1,4 @@
-This is an automatically generated lising of the new Lua map scripting API, generated for {DEV_VERSION} of OpenRA.
+This is an automatically generated listing of the new Lua map scripting API, generated for {DEV_VERSION} of OpenRA.
 
 OpenRA allows custom maps and missions to be scripted using Lua 5.1.
 These scripts run in a sandbox that prevents access to unsafe functions (e.g. OS or file access), and limits the memory and CPU usage of the scripts.
@@ -14,9 +14,9 @@ Rules:
 Map scripts can interact with the game engine in three ways:
 * Global tables provide functions for interacting with the global world state, or performing general helper tasks.
 They exist in the global namespace, and can be called directly using ```<table name>.<function name>```.
-* Individual actors expose a collection of properties and commands that query information of modify their state.
+* Individual actors expose a collection of properties and commands that query information or modify their state.
   * Some commands, marked as <em>queued activity</em>, are asynchronous.  Activities are queued on the actor, and will run in sequence until the queue is empty or the Stop command is called.  Actors that are not performing an activity are Idle (actor.IsIdle will return true).  The properties and commands available on each actor depends on the traits that the actor specifies in its rule definitions.
-* Individual players explose a collection of properties and commands that query information of modify their state.
+* Individual players expose a collection of properties and commands that query information or modify their state.
 The properties and commands available on each actor depends on the traits that the actor specifies in its rule definitions.
 
 
@@ -73,6 +73,7 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>void ClearAll(Actor a)</strong></td><td>Removes all triggers from this actor.</td></tr>
 <tr><td align="right" width="50%"><strong>void OnAddedToWorld(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is added to the world. The callback function will be called as func(Actor self).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnAllKilled(LuaTable actors, LuaFunction func)</strong></td><td>Call a function when all of the actors in a group are killed. The callback function will be called as func().</td></tr>
+<tr><td align="right" width="50%"><strong>void OnAnyKilled(LuaTable actors, LuaFunction func)</strong></td><td>Call a function when one of the actors in a group is killed. The callback function will be called as func(Actor killed).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnCapture(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is captured. The callback function will be called as func(Actor self, Actor captor, Player oldOwner, Player newOwner).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnDamaged(Actor a, LuaFunction func)</strong></td><td>Call a function when the actor is damaged. The callback function will be called as func(Actor self, Actor attacker).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnIdle(Actor a, LuaFunction func)</strong></td><td>Call a function each tick that the actor is idle. The callback function will be called as func(Actor self).</td></tr>
@@ -116,14 +117,14 @@ The properties and commands available on each actor depends on the traits that t
 </td><td>
 Move to a cell, but stop and attack anything within range on the way. closeEnough defines an optional range (in cells) that will be considered close enough to complete the activity.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Hunt()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Seek out and attack nearby targets.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">General</th></tr>
@@ -164,8 +165,6 @@ Set or query unit invulnerablility.
 <tr><td width="50%" align="right"><strong>bool IsDead { get; }</strong>
 </td><td>
 Specifies whether the actor is alive or dead.
-<br />
-<b>Requires Trait:</b> Health
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsIdle { get; }</strong>
 </td><td>
@@ -218,7 +217,16 @@ Wait for a specified number of game ticks (25 ticks = 1 second).
 </td><td>
 Guard the target actor.
 <br />
-<b>Requires Traits:</b> IMove, Guard
+<b>Requires Traits:</b> Guard, IMove
+</td></tr>
+</table>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">Harvester</th></tr>
+<tr><td width="50%" align="right"><strong>void FindResources()</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Search for nearby resources and begin harvesting.
+<br />
+<b>Requires Trait:</b> Harvester
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Movement</th></tr>
@@ -226,6 +234,27 @@ Guard the target actor.
 <br /><em>Queued Activity</em>
 </td><td>
 Moves within the cell grid. closeEnough defines an optional range (in cells) that will be considered close enough to complete the activity.
+<br />
+<b>Requires Trait:</b> Mobile
+</td></tr>
+<tr><td width="50%" align="right"><strong>void Move(CPos cell)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Fly within the cell grid.
+<br />
+<b>Requires Trait:</b> Helicopter
+</td></tr>
+<tr><td width="50%" align="right"><strong>void Move(CPos cell)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Fly within the cell grid.
+<br />
+<b>Requires Trait:</b> Plane
+</td></tr>
+<tr><td width="50%" align="right"><strong>void Scatter()</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Leave the current position in a random direction.
 <br />
 <b>Requires Trait:</b> Mobile
 </td></tr>
@@ -272,7 +301,7 @@ Teleport an existing actor inside this transport.
 </td><td>
 Command transport to paradrop passengers near the target cell.
 <br />
-<b>Requires Traits:</b> ParaDrop, Cargo
+<b>Requires Traits:</b> Cargo, ParaDrop
 </td></tr>
 <tr><td width="50%" align="right"><strong>void UnloadPassengers()</strong>
 <br /><em>Queued Activity</em>
