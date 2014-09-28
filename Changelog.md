@@ -1,6 +1,10 @@
 Next Release
 -----------------
 
+**Engine / Modding:**
+
+* Improved the new Lua API. [#6598]
+
 playtest-20140927
 -----------------
 
