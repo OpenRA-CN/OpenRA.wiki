@@ -4,14 +4,14 @@ Next Release
 
 * Fixed mine and explosion crate damage. [#6606]
 
-**Engine / Modding:**
-
-* Improved the new Lua API. [#6598]
-
 **Red Alert**
 
 * Added mission objectives to single-player missions. [#6377]
 * Removed Tanya's ability to plant C4 on vehicles (for real this time). [#6607]
+
+**Engine / Modding:**
+
+* Improved the new Lua API. [#6598]
 
 playtest-20140927
 -----------------
