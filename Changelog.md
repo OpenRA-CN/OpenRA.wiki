@@ -1,5 +1,8 @@
 Next Release
 -----------------
+**General Improvements (all mods):**
+
+* Fixed mine and explosion crate damage. [#6606]
 
 **Engine / Modding:**
 
