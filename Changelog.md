@@ -13,6 +13,10 @@ Next Release
 
 * Improved the new Lua API. [#6598]
 
+**Utility and Packaging**
+
+* Changed the mono version with which packages will be built to the latest available one. [#6605]
+
 playtest-20140927
 -----------------
 
