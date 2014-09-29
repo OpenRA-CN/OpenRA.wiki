@@ -3,7 +3,7 @@
 * [[Installation]] :package: 
  - [[Game Content]] :cd:
  - [[User Created Content]] :cd:
-* [[Controls]] :video_game: 
+* [[Controls]] and [[Hotkeys]] :video_game: 
 * [[Strategies|Playing the game]]
 * [[Settings]]
 * [[Dedicated]]
