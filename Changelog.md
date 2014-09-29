@@ -11,6 +11,7 @@ Next Release
 **Red Alert**
 
 * Added mission objectives to single-player missions. [#6377]
+* Removed Tanya's ability to plant C4 on vehicles (for real this time). [#6607]
 
 playtest-20140927
 -----------------
