@@ -86,7 +86,7 @@ playtest-20140927
 * Changed Hind hit points from 150 to 100. [#6414]
 * Changed projectile speed of AA gun so it misses less often. [#6414]
 * Removed Tanya's ability to plant C4 on vehicles. [#6414]
-* Removed the ability to add bots to the "Poland Raid" and "Burlesca" maps, where they can have serious performance issues. [#6215]
+* Removed the ability to add bots to the Poland Raid and Burlesca maps, where they can have serious performance issues. [#6215]
 * Changed defense queue production bar from sky blue to grey. [#6557]
 
 **Tiberian Dawn:**
