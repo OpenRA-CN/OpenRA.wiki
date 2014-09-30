@@ -3,6 +3,7 @@ Next Release
 **General Improvements (all mods):**
 
 * Fixed mine and explosion crate damage. [#6606]
+* Added a dynamic search field to the map chooser. [#6504]
 
 **Red Alert**
 
@@ -230,34 +231,4 @@ release-20140722
 * Added `SHIFT` + unit hotkey to queue 5 units. [#5763]
 * Added a veterancy levelup rank crate. [#5779]
 * Added a new map Mount Idaho [#5805]
-* Changed ramps to be infantry only like in the original. [#5932]
-* Improved the shellmap. [#5804]
-
-**Engine:**
-
-* Fixed a crash when loading game assets. [#5509]
-* Fixed a crash when parsing certain OpenGL version strings. [#5596]
-* Fixed replay corruption when the game closes unexpectedly. [#5735]
-* Added a new option ReadyTextStyle (Solid, AlternatingColor or Blinking) to BuildPalette. [#5517]
-* Added support for weapon warheads that spawn resources on the ground. [#5305]
-* Added support for weapon warheads to define custom prone-damage modifiers. [#5824]
-* Added a timeout to automatically clean up UPnP forwarded ports. [#5649]
-* Added a shadow setting to missile projectiles. [#5828]
-* Improved map chooser preview generation speed. [#5503, #5505]
-* Improved performance and memory usage. [#5401, #5405, #5406, #5463, #5484, #5567, #5541, #5504, #5540, #5601, #5602, #5616, #5635, #5679, #5712, #5751]
-* Improved strictness of resource cleanup. [#5410]
-* Removed the SpyPlanePower trait (spy planes can be implemented using AirstrikePower). [#5854]
-* Added a WithBarrel trait for non-Voxel barrels in SHP format. [#6283]
-* ProductionBar colors are now configurable via MiniYAML rules. [#6557]
-
-**Map Editor and OpenRA.Utility:**
-
-* Added a utility command for extracting translatable UI strings. [#5152]
-* Improved output compression of the png -> shp converter. [#5781]
-
-**Build system and packages:**
-
-* Fixed a crash when using the Visual Studio debugger. [#5731]
-* Added additional lint passes to check for common map errors. [#5706, #5769, #5794]
-
-Changes from earlier releases can be found on the [Historical Changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page. 
+* Changed ramps to be infantry only like
