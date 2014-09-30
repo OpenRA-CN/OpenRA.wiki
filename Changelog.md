@@ -76,7 +76,7 @@ playtest-20140927
 * Added tech level prerequisites to certain crates. [#6189]
 * Added spy ability: infiltrate power plant to disable power for 30 seconds. [#6202]
 * Added chinooks to the desert shellmap. Watch out for something special on Halloween! [#6378]
-* Added updated versions of the maps Blitzkrieg and Poland raid. [#6477]
+* Added updated versions of the maps Blitzkrieg and Poland Raid. [#6477]
 * Added desert and snow variants for the gem mine. [#6477]
 * Added cloak detection to all defensive buildings. [#6414]
 * Changed planes/helicopters to build from the same production queue. [#6035]
