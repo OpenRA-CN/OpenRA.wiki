@@ -11,6 +11,10 @@ Next Release
 * Added mission objectives to single-player missions. [#6377]
 * Removed Tanya's ability to plant C4 on vehicles (for real this time). [#6607]
 
+**Tiberian Dawn**
+
+* Reduced volume of cash tick sounds. [#6627]
+
 **Engine / Modding:**
 
 * Improved the new Lua API. [#6598]
