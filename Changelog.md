@@ -4,6 +4,7 @@ Next Release
 
 * Fixed mine and explosion crate damage. [#6606]
 * Added a dynamic search field to the map chooser. [#6504]
+* Added a button click sound when dismissing a drop-down panel. [#6621]
 
 **Red Alert**
 
