@@ -3,6 +3,7 @@ Next Release
 **General Improvements (all mods):**
 
 * Fixed mine and explosion crate damage. [#6606]
+* Fixed harvesters not automatically starting to harvest when being produced in a factory. [#6634]
 * Added a dynamic search field to the map chooser. [#6504]
 * Added a button click sound when dismissing a drop-down panel. [#6621]
 
