@@ -6,7 +6,6 @@ Next Release
 * Fixed harvesters not automatically starting to harvest when being produced in a factory. [#6634]
 * Added a dynamic search field to the map chooser. [#6504]
 * Added a button click sound when dismissing a drop-down panel. [#6621]
-* Added more UI improvements. [#6623]
 
 **Red Alert**
 
