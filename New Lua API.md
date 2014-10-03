@@ -76,6 +76,8 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>void OnAnyKilled(LuaTable actors, LuaFunction func)</strong></td><td>Call a function when one of the actors in a group is killed. The callback function will be called as func(Actor killed).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnCapture(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is captured. The callback function will be called as func(Actor self, Actor captor, Player oldOwner, Player newOwner).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnDamaged(Actor a, LuaFunction func)</strong></td><td>Call a function when the actor is damaged. The callback function will be called as func(Actor self, Actor attacker).</td></tr>
+<tr><td align="right" width="50%"><strong>int OnEnteredFootprint(LuaTable cells, LuaFunction func)</strong></td><td>Call a function when a ground-based actor enters this cell footprint.Returns the trigger id for later removal using RemoveFootprintTrigger(int id).The callback function will be called as func(Actor a, int id).</td></tr>
+<tr><td align="right" width="50%"><strong>int OnExitedFootprint(LuaTable cells, LuaFunction func)</strong></td><td>Call a function when a ground-based actor leaves this cell footprint.Returns the trigger id for later removal using RemoveFootprintTrigger(int id).The callback function will be called as func(Actor a, int id).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnIdle(Actor a, LuaFunction func)</strong></td><td>Call a function each tick that the actor is idle. The callback function will be called as func(Actor self).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnKilled(Actor a, LuaFunction func)</strong></td><td>Call a function when the actor is killed. The callback function will be called as func(Actor self, Actor killer).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnObjectiveAdded(Player player, LuaFunction func)</strong></td><td>Call a function when this player is assigned a new objective. The callback function will be called as func(Player player, int objectiveID).</td></tr>
@@ -85,6 +87,7 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>void OnPlayerWon(Player player, LuaFunction func)</strong></td><td>Call a function when this player completes all primary objectives. The callback function will be called as func(Player player).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnProduction(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor produces another actor. The callback function will be called as func(Actor producer, Actor produced).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnRemovedFromWorld(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is removed from the world. The callback function will be called as func(Actor self).</td></tr>
+<tr><td align="right" width="50%"><strong>void RemoveFootprintTrigger(int id)</strong></td><td>Removes a previously created footprint trigger.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Utils</th></tr>
 <tr><td align="right" width="50%"><strong>bool All(LuaTable table, LuaFunction func)</strong></td><td>Returns true if func returns true for all values in table.</td></tr>
@@ -117,17 +120,23 @@ The properties and commands available on each actor depends on the traits that t
 </td><td>
 Move to a cell, but stop and attack anything within range on the way. closeEnough defines an optional range (in cells) that will be considered close enough to complete the activity.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Hunt()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Seek out and attack nearby targets.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">General</th></tr>
+<tr><td width="50%" align="right"><strong>bool AcceptsUpgrade(string upgrade)</strong>
+</td><td>
+Check whether this actor accepts a specific upgrade.
+<br />
+<b>Requires Trait:</b> UpgradeManager
+</td></tr>
 <tr><td width="50%" align="right"><strong>void CallFunc(LuaFunction func)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
@@ -146,6 +155,18 @@ Remove the actor from the game, without triggering any death notification.
 </td><td>
 The direction that the actor is facing.
 </td></tr>
+<tr><td width="50%" align="right"><strong>void GrantTimedUpgrade(string upgrade, int duration)</strong>
+</td><td>
+Grant a limited-time upgrade to this actor.
+<br />
+<b>Requires Trait:</b> UpgradeManager
+</td></tr>
+<tr><td width="50%" align="right"><strong>void GrantUpgrade(string upgrade)</strong>
+</td><td>
+Grant an upgrade to this actor.
+<br />
+<b>Requires Trait:</b> UpgradeManager
+</td></tr>
 <tr><td width="50%" align="right"><strong>bool HasProperty(string name)</strong>
 </td><td>
 Test whether an actor has a specific property.
@@ -155,12 +176,6 @@ Test whether an actor has a specific property.
 Current health of the actor.
 <br />
 <b>Requires Trait:</b> Health
-</td></tr>
-<tr><td width="50%" align="right"><strong>bool Invulnerable { get; set; }</strong>
-</td><td>
-Set or query unit invulnerablility.
-<br />
-<b>Requires Trait:</b> ScriptInvulnerable
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsDead { get; }</strong>
 </td><td>
@@ -187,6 +202,12 @@ Maximum health of the actor.
 <tr><td width="50%" align="right"><strong>Player Owner { get; }</strong>
 </td><td>
 The player that owns the actor.
+</td></tr>
+<tr><td width="50%" align="right"><strong>void RevokeUpgrade(string upgrade)</strong>
+</td><td>
+Revoke an upgrade that was previously granted using GrantUpgrade.
+<br />
+<b>Requires Trait:</b> UpgradeManager
 </td></tr>
 <tr><td width="50%" align="right"><strong>string Stance { get; set; }</strong>
 </td><td>
@@ -217,7 +238,7 @@ Wait for a specified number of game ticks (25 ticks = 1 second).
 </td><td>
 Guard the target actor.
 <br />
-<b>Requires Traits:</b> Guard, IMove
+<b>Requires Traits:</b> IMove, Guard
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Harvester</th></tr>
