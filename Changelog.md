@@ -22,12 +22,14 @@ Next Release
 
 **Engine / Modding:**
 
-* Improved the new Lua API. [#6598, #6556]
+* Fixed Lua crashes when checking `IsDead` on destroyed actors. [#6598]
+* Fixed the Lua API rebuilding the actor bindings every query. [#6598]
+* Added scriptable upgrades to the new Lua API. [#6556]
 * Added cell triggers to the new Lua API. [#6574]
 
 **Utility and Packaging**
 
-* Changed the mono version with which packages will be built to the latest available one. [#6605]
+* Changed the Mono compiler that builds release packages to the latest available version. [#6605]
 
 playtest-20140927
 -----------------
