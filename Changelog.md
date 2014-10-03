@@ -23,6 +23,7 @@ Next Release
 **Engine / Modding:**
 
 * Improved the new Lua API. [#6598, #6556]
+* Added cell triggers to the new Lua API. [#6574]
 
 **Utility and Packaging**
 
