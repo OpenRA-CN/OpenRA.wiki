@@ -3,19 +3,18 @@ Next Release
 **General Improvements (all mods):**
 
 * Fixed mine and explosion crate damage. [#6606]
-* Fixed harvesters not automatically starting to harvest when being produced in a factory. [#6634]
+* Fixed units teleporting into transports. [#6528]
 * Added a dynamic search field to the map chooser. [#6504]
 * Added a button click sound when dismissing a drop-down panel. [#6621]
 * Added more UI improvements. [#6623]
-* Fixed time limited cloak crates being permanent. [#6556]
-* Fixed units being instantly teleported into transports instead of being visually dragged. [#6528]
+* Improved harvesters to start harvesting when they are built from a factory. [#6634]
 
 **Red Alert**
 
 * Added mission objectives to single-player missions. [#6377]
-* Removed Tanya's ability to plant C4 on vehicles (for real this time). [#6607]
 * Added self-destruction to demolition trucks when using Iron Curtain on them. [#6556]
-* Added an invulnerability crate that triggers a temporary Iron Curtain effect. [#6556]
+* Added an invulnerability crate. [#6556]
+* Removed Tanya's ability to plant C4 on vehicles (for real this time). [#6607]
 
 **Tiberian Dawn**
 
@@ -23,10 +22,8 @@ Next Release
 
 **Engine / Modding:**
 
-* Fixed Lua crashes when checking `IsDead` on destroyed actors. [#6598]
-* Fixed the Lua API rebuilding the actor bindings every query. [#6598]
-* Added scriptable upgrades to the new Lua API. [#6556]
-* Added cell triggers to the new Lua API. [#6574]
+* Fixed issues with the new Lua API. [#6598]
+* Added Lua API methods for cell triggers and unit upgrades. [#6556, #6574]
 
 **Utility and Packaging**
 
