@@ -7,11 +7,14 @@ Next Release
 * Added a dynamic search field to the map chooser. [#6504]
 * Added a button click sound when dismissing a drop-down panel. [#6621]
 * Added more UI improvements. [#6623]
+* Fixed time limited cloak crates being permanent. [#6556]
 
 **Red Alert**
 
 * Added mission objectives to single-player missions. [#6377]
 * Removed Tanya's ability to plant C4 on vehicles (for real this time). [#6607]
+* Added self-destruction to demolition trucks when using Iron Curtain on them. [#6556]
+* Added an invulnerability crate that triggers a temporary Iron Curtain effect. [#6556]
 
 **Tiberian Dawn**
 
@@ -19,7 +22,7 @@ Next Release
 
 **Engine / Modding:**
 
-* Improved the new Lua API. [#6598]
+* Improved the new Lua API. [#6598, #6556]
 
 **Utility and Packaging**
 
