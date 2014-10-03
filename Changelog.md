@@ -8,6 +8,7 @@ Next Release
 * Added a button click sound when dismissing a drop-down panel. [#6621]
 * Added more UI improvements. [#6623]
 * Fixed time limited cloak crates being permanent. [#6556]
+* Fixed units being instantly teleported into transports instead of being visually dragged. [#6528]
 
 **Red Alert**
 
