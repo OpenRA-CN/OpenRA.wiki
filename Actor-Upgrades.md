@@ -156,6 +156,9 @@ The combination of `MoveIntoWorld: false` and the empty `Exit` trait allows the 
 
 Finally, we can modify the `ltnk` definition (in mods/cnc/rules/vehicles.yaml) to enable the upgrade.  Replace the existing armament definition with:
 ```
+GlobalUpgradable:
+	Upgrades: ltnklaser
+	Prerequisites: ltnklaser
 Armament@gun:
 	Weapon: 70mm
 	RestrictedByUpgrade: ltnklaser
@@ -169,7 +172,10 @@ Armament@laser:
 	Recoil: 85
 	RecoilRecovery: 17
 	LocalOffset: 720,0,90
-GlobalUpgradable:
-	Upgrades: ltnklaser
-	Prerequisites: ltnklaser
 ```
+
+The `GlobalUpgradable` trait acts to bridge the (global) prerequisite provided by the `ProvidesCustomPrerequisite` trait to a (local) upgrade on the actor.
+
+Because we are now specifying multiple `Armament`s we must distinguish them by adding different suffixes after the `@`.  These have the sole purpose of making the definitions unique (like the ModuleTag strings in the C&C Generals rules), but the game attributes no other meaning to them.
+
+The `RequiresUpgrade: ltnklaser` on the original `Armament` will cause the gun to be disabled when the `ltnklaser` upgrade is activated.  This is paired with our new laser `Armament` that becomes enabled with the upgrade.  This has the effect of switching the weapons.
