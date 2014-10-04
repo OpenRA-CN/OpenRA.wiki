@@ -151,9 +151,189 @@ Outpost specifies that this is the base that we have set up. See that its Owner 
 
 If you remember, we had placed the waypoints at the same location horizontally, but vertically they were at different y values. The higher the y value, the lower we will be on the map. So here the Indian forces will enter from top, while Pakistani forces will enter from bottom. This ends what we need to do in map.yaml. Similarly, you can add more actors and waypoints, something you will learn as you make the map.
 
+Now finally we define the rules as to how this map will play out:
+
+```
+Rules:
+	Player:
+		-ConquestVictoryConditions:
+	World:
+		-CrateSpawner:
+		-SpawnMPUnits:
+		-MPStartLocations:
+		LuaScriptInterface:
+			LuaScripts: tutorial.lua
+```
+
+The only thing of any significance here is that we define the lua script that we will use. So now, we move on to the lua file itself.
+
 ## tutorial.lua
 
 You can open this file in any text editor of your choosing and start coding.
 
+### Setting up the world
+
+We first define what the world will contain and the mission ending situations
+
+```
+WorldLoaded = function()
+	player = OpenRA.GetPlayer("PAKISTAN")
+	india = OpenRA.GetPlayer("INDIA")
+	
+	Actor.OnKilled(Outpost, MissionFailed)
+end
+```
+
+This code is pretty simple. You acquire the two teams which will be taking part in this map. Player is Pakistan while india is... INDIA or the opponent.
+`Actor.OnKilled(Outpost, MissionFailed)`
+means that if the Outpost is killed, the MissionFailed function will be called, thus terminating the mission. But we have not defined the MissionFailed function so lets do that on top of the WorldLoaded Function like this:
+
+```
+MissionFailed = function()
+        Mission.MissionOver(nil, { player }, false)
+end
+
+WorldLoaded = function()
+	player = OpenRA.GetPlayer("PAKISTAN")
+	india = OpenRA.GetPlayer("INDIA")
+	
+	Actor.OnKilled(Outpost, MissionFailed)
+end
+```
+
+But what can be the condition for making the mission successful? There can be any condition. Lets make it so that if the user survives for 1 minute, the mission is a success! So define `MissionSuccessDelay = 25 * 60` on the top of the file:
+
+```
+MissionSuccessDelay = 25 * 60
+
+MissionFailed = function()
+        Mission.MissionOver(nil, { player }, false)
+end
+
+WorldLoaded = function()
+	player = OpenRA.GetPlayer("PAKISTAN")
+	india = OpenRA.GetPlayer("INDIA")
+	
+	Actor.OnKilled(Outpost, MissionFailed)
+end
+```
+
+The game runs at 25 frames per second, so 25 * 60 means 60 seconds. now finally do define MissionAccomplished function:
+
+```
+MissionSuccessDelay = 25 * 60
+
+MissionAccomplished = function()
+	Mission.MissionOver({ player }, nil, false)
+end
+
+MissionFailed = function()
+        Mission.MissionOver(nil, { player }, false)
+end
+
+WorldLoaded = function()
+	player = OpenRA.GetPlayer("PAKISTAN")
+	india = OpenRA.GetPlayer("INDIA")
+	
+	Actor.OnKilled(Outpost, MissionFailed)
+        OpenRA.RunAfterDelay(MissionSuccessDelay, MissionAccomplished)
+end
+```
+We have added another line within WorldLoaded function 
+```
+OpenRA.RunAfterDelay(MissionSuccessDelay, MissionAccomplished)
+```
+This lines tell the game that it should run the `MissionAccomplished` function after the delay defined in `MissionSuccessDelay` variable.
+
+So now, if the outpost is destroyed, the mission will fail and if we manage to survive for 1 minute, the mission will be a success. now we will define the forces that will take part in this mission.
+
 ### Defining forces
 
+First of all, we define the variables for Pakistani reinforcements:
+
+```
+JeepReinforcements = {"jeep", "jeep", "jeep"}
+JeepDelay = 25 * 12
+JeepInterval = 25 * 2
+```
+
+So we will get 3 jeeps after a delay of 12 seconds and the jeeps will arrive 2 second apart. We now define the function that will be used to send jeeps.
+
+```
+SendJeeps = function()
+	Media.PlaySpeechNotification("ReinforcementsArrived")
+	Reinforcements.Reinforce(player, JeepReinforcements, PakEntry.Location, PakRally.Location, JeepInterval)
+end
+```
+
+The first line will play the notification that the reinforcements have arrived. The second like tells that the reinforcements will arrive for player, they will compose of what has been defined in `JeepReinforcements`. If you remember, PakEntry and PakRally were the waypoints we defined on the map. So the reinforcements will arrive from the Entry point and move to the Rally point one by one with the interval defined in `JeepInterval`.
+
+Now we define the Indian forces. Add the following code on top:
+
+```
+ForceDelay = 25 * 15
+Force = { "e1", "e1", "e1", "e1", "e2"}
+ForceInterval = 25 * 2
+```
+
+now define the Indian reinforcement function:
+
+```
+SendIndianInfantry = function()
+	Reinforcements.Reinforce(india, Force, IndiaEntry.Location, IndiaRally.Location, ForceInterval)
+	OpenRA.RunAfterDelay(ForceDelay, SendIndianInfantry)
+end
+```
+The first line is same as before. The second line tells the game to call this function again. The delay we defined was for 15 seconds, so new reinforcements will arrive every 15 seconds. Finally call this function within the WorldLoaded function to complete this code. Hence the complete code for this map will come out to be:
+
+```
+MissionSuccessDelay = 25 * 60
+JeepReinforcements = {"jeep", "jeep", "jeep"}
+JeepDelay = 25 * 12
+JeepInterval = 25 * 2
+
+ForceDelay = 25 * 15
+Force = { "e1", "e1", "e1", "e1", "e2"}
+ForceInterval = 25 * 2
+
+SendJeeps = function()
+	Media.PlaySpeechNotification("ReinforcementsArrived")
+	Reinforcements.Reinforce(player, JeepReinforcements, PakEntry.Location, PakRally.Location, JeepInterval)
+end
+
+SendIndianInfantry = function()
+	Reinforcements.Reinforce(india, Force, IndiaEntry.Location, IndiaRally.Location, ForceInterval)
+	OpenRA.RunAfterDelay(ForceDelay, SendIndianInfantry)
+end
+
+MissionAccomplished = function()
+	Mission.MissionOver({ player }, nil, false)
+end
+
+MissionFailed = function()
+        Mission.MissionOver(nil, { player }, false)
+end
+
+WorldLoaded = function()
+	player = OpenRA.GetPlayer("PAKISTAN")
+	india = OpenRA.GetPlayer("INDIA")
+	
+	Actor.OnKilled(Outpost, MissionFailed)
+	OpenRA.RunAfterDelay(JeepDelay, SendJeeps) --Sending Allied reinforcements	
+	OpenRA.RunAfterDelay(ForceDelay, SendIndianInfantry) --Sending Indian ground troops every 15 seconds		
+	OpenRA.RunAfterDelay(MissionSuccessDelay, MissionAccomplished)	
+end
+```
+
+Phew! That was a bit long don't you think? Well, you do not need to make the map in one sitting so work on it for a few minutes then come back to it later to add more stuff. This is the bare minimum code to get you started and you can learn more by opening the many single player maps that come with OpenRA and reading their code. BUT! the final step is still remaining, so we go to the crossover mod folder and open the missions.yaml file.
+
+## missions.yaml
+
+This file contains the name of the maps that can be played as singleplayer missions. We add the name of our map here:
+
+```
+Missions:
+	mods/crossfire/maps/crossfire01
+	mods/crossfire/maps/crossfire02
+	mods/crossfire/maps/tutorialmap
+```
