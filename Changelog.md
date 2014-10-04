@@ -25,7 +25,7 @@ Next Release
 
 **Engine / Modding:**
 
-* Fixed issues with the new Lua API. [#6598]
+* Fixed issues with the new Lua API. [#6598, #6650]
 * Added Lua API methods for cell triggers and unit upgrades. [#6556, #6574]
 
 **Utility and Packaging**
