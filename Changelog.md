@@ -19,6 +19,7 @@ Next Release
 **Tiberian Dawn**
 
 * Reduced volume of cash tick sounds. [#6627]
+* Reduced Commando hit points from 200 to 150. [#6649]
 
 **Engine / Modding:**
 
