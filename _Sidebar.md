@@ -15,6 +15,7 @@
 * **[[Traits]]**
 * [[Palettes and Remaps]]
 * [[Map scripting]]
+ - [[Creating a single player map]] :construction:
 * **[[Actor-Upgrades]]** :new:
 * **[[New-Lua-API]]**
 * [[Mapping]] :construction: 
