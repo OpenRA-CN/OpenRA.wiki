@@ -15,7 +15,8 @@
 * **[[Traits]]**
 * [[Palettes and Remaps]]
 * [[Map scripting]]
-* **[[New-Lua-API]]** :new: 
+* **[[Actor-Upgrades]]** :new:
+* **[[New-Lua-API]]**
 * [[Mapping]] :construction: 
 * [[Modding Guide]]
  - [[Adding a new faction]]
