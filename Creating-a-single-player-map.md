@@ -34,4 +34,126 @@ The map.bin contains the map resources while the map.yaml contains the definitio
 
 ## map.yaml
 
+Now open map.yaml in any text editor (I personally prefer notepad++) and make the following changes:
+
+```
+Selectable: False
+
+MapFormat: 6
+
+RequiresMod: crossfire
+
+Title: Tutorialmap
+
+Description: This map was created as a tutorial for map making. See the OpenRA Wiki for tutorial.
+
+Author: Umair Azfar Khan
+
+Tileset: TEMPERAT
+
+MapSize: 48,48
+
+Bounds: 16,16,16,16
+
+UseAsShellmap: False
+
+Type: Campaign
+```
+
+The important points to note are, Selectable: False, which means that it cannot be selected in multiplayer games and UseAsShellmap: False, which means that it will not be loaded when the mod starts. Setting Type: Campaign, means that it will only be shown among the list of singleplayer maps. The rest of the changes are self explanatory. You can change them as you see fit. Now to add some Options:
+
+```
+Options:
+	Crates: False
+	Fog: True
+	Shroud: True
+	AllyBuildRadius: False
+	FragileAlliances: False
+	StartingCash: 5000
+	ConfigurableStartingUnits: False
+```
+
+These details are also self explanatory so we move on. Just change the players as this:
+
+```
+Players:
+	PlayerReference@INDIA:
+		Name: INDIA
+		Race: soviet
+		ColorRamp: 135,255,100
+		Enemies: PAKISTAN
+	PlayerReference@Neutral:
+		Name: Neutral
+		OwnsWorld: True
+		NonCombatant: True
+		Race: allies
+	PlayerReference@PAKISTAN:
+		Name: PAKISTAN
+		Playable: True
+		AllowBots: False
+		Required: True
+		LockRace: True
+		Race: allies
+		LockColor: True
+		ColorRamp: 100,255,100
+		LockSpawn: True
+		LockTeam: True
+		Enemies: INDIA
+```
+
+We just defined the neutral player and Pakistan and India as the two factions. If you open any RA mod single player map, you will see that I have replaced soviet with INDIA and allies with Pakistan. You can change them back to soviet and allies if you wish for the RA mod.
+
+### Actors
+
+My actors are defined like this:
+
+```
+Actors:
+	Actor0: fact
+		Location: 22,23
+		Owner: Neutral
+	Actor1: waypoint
+		Location: 23,16
+		Owner: Neutral
+	Actor2: waypoint
+		Location: 23,20
+		Owner: Neutral
+	Actor3: waypoint
+		Location: 23,28
+		Owner: Neutral
+	Actor4: waypoint
+		Location: 23,31
+		Owner: Neutral
+```
+
+I now rename them for my convenience so that I have their names like this:
+
+```
+Actors:
+	Outpost: fact
+		Location: 22,23
+		Owner: PAKISTAN
+	IndiaEntry: waypoint
+		Location: 23,16
+		Owner: Neutral
+	IndiaRally: waypoint
+		Location: 23,20
+		Owner: Neutral
+	PakRally: waypoint
+		Location: 23,28
+		Owner: Neutral
+	PakEntry: waypoint
+		Location: 23,31
+		Owner: Neutral
+```
+
+Outpost specifies that this is the base that we have set up. See that its Owner has been changed to Pakistan. Since the user will be playing as Pakistan in this map, so he will have direct control of this Actor. India Entry tells from where the Indian forces will enter the map or spawn on the map and IndiaRally is the point to which they will run and stand. Same goes for PakEntry and PakRally. The Location attribute signifies the x and y location. 
+
+If you remember, we had placed the waypoints at the same location horizontally, but vertically they were at different y values. The higher the y value, the lower we will be on the map. So here the Indian forces will enter from top, while Pakistani forces will enter from bottom. This ends what we need to do in map.yaml. Similarly, you can add more actors and waypoints, something you will learn as you make the map.
+
+## tutorial.lua
+
+You can open this file in any text editor of your choosing and start coding.
+
+### Defining forces
 
