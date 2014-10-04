@@ -50,7 +50,7 @@ The `TimedUpgradeBar` trait displays the bar that shows the remaining effect tim
 
 #### Stealth Generator
 
-The Stealth Generator (`NASTLH` in mods/ts/rules/structures.yaml) defines a proximity upgrade source that activates the `cloakgenerator` upgrade on actors within a range of 12 cells:
+The Stealth Generator in the Tiberian Sun mod (`NASTLH` in mods/ts/rules/structures.yaml) defines a proximity upgrade source that activates the `cloakgenerator` upgrade on actors within a range of 12 cells:
 ```
 UpgradeActorsNear:
 	Upgrades: cloakgenerator
@@ -73,3 +73,49 @@ Cloak@CLOAKGENERATOR:
 	InitialDelay: 0
 	CloakDelay: 90
 ```
+
+#### EMP Weapons
+
+The EMP weapons in the Tiberian Sun mod are implemented using a warhead upgrade source.  The `EMPulseCannon` weapon in mods/ts/weapons.yaml defines:
+```
+EMPulseCannon:
+	ReloadDelay: 100
+	Range: 10c0
+	Report: PLSECAN2.AUD
+	Projectile: Bullet
+		Speed: 425
+		High: yes
+		Shadow: true
+		Angle: 62
+		Image: pulsball
+	Warhead@2Eff: CreateEffect
+		Explosion: pulse_explosion
+# Dummy warhead to allow targeting
+	Warhead@target: SpreadDamage
+		Spread: 0
+		Damage: 0
+		ValidTargets: Vehicle
+	Warhead@emp: GrantUpgrade
+		Range: 3c0
+		Duration: 250
+		Upgrades: empdisable
+		ValidTargets: Vehicle
+```
+
+The `GrantUpgrade` warhead enables the `empdisable` upgrade for 250 ticks (10 seconds) on any actor that defines the `Vehicle` target type within its impact range.  The `SpreadDamage` warhead is currently required for targeting purposes, but does no damage of its own.
+
+The `^Vehicle` and `^Tank` defaults in mods/ts/rules/defaults.yaml then define traits that implement the disabling effect:
+```
+UpgradeOverlay@EMPDISABLE:
+	RequiresUpgrade: empdisable
+	Palette: disabled
+DisableUpgrade@EMPDISABLE:
+	RequiresUpgrade: empdisable
+TimedUpgradeBar@EMPDISABLE:
+	Upgrade: empdisable
+	Color: 255,255,255
+```
+
+The `UpgradeOverlay` trait produces the disabled overlay effect by changing the default palette.
+The `DisableUpgrade` trait prevents the actor from being able to move or attack.
+The `TimedUpgradeBar` trait displays the remaining duration as a white bar.
