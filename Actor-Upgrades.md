@@ -119,3 +119,57 @@ TimedUpgradeBar@EMPDISABLE:
 The `UpgradeOverlay` trait produces the disabled overlay effect by changing the default palette.
 The `DisableUpgrade` trait prevents the actor from being able to move or attack.
 The `TimedUpgradeBar` trait displays the remaining duration as a white bar.
+
+#### Switching Weapons / Purchasable upgrades
+
+The ability to purchase upgrades and switch weapons is illustrated by adding an upgrade to the Tiberian Dawn mod that replaces the Light Tank's gun with the Obelisk laser.  This is not likely to be implemented in the default mod.
+
+First check that the `Player` actor (mods/cnc/rules/player.yaml) defines the `GlobalUpgradeManager` trait.  The Tiberian Dawn mod already includes this, so we can move to the next step.
+
+Next, we define a system actor that allows the upgrade to be purchased.  In mods/cnc/rules/misc.yaml we add:
+```
+upgrade.lasertanks:
+	Tooltip:
+		Name: Light Tank Lasers
+		Description: Upgrade Light Tanks with a laser turret
+	Buildable:
+		BuildPaletteOrder: 50
+		Prerequisites: tmpl, ~techlevel.high
+		Queue: Defence.Nod
+		BuildLimit: 1
+	Valued:
+		Cost: 1000
+	RenderSprites:
+		Image: ltnk
+	ProvidesCustomPrerequisite:
+		Prerequisite: ltnklaser
+```
+
+We must now tweak the construction yard rules so that it can produce the upgrade actor.  Change the `FACT` definition in mods/cnc/rules/structures.yaml to specify:
+```
+	Production:
+		Produces: Building.GDI, Buildings.Nod, Defence.GDI, Defence.Nod
+		MoveIntoWorld: false
+	Exit:
+```
+The combination of `MoveIntoWorld: false` and the empty `Exit` trait allows the construction to complete, spawning the system actor outside the world.
+
+Finally, we can modify the `ltnk` definition (in mods/cnc/rules/vehicles.yaml) to enable the upgrade.  Replace the existing armament definition with:
+```
+Armament@gun:
+	Weapon: 70mm
+	RestrictedByUpgrade: ltnklaser
+	Recoil: 85
+	RecoilRecovery: 17
+	LocalOffset: 720,0,90
+	MuzzleSequence: muzzle
+Armament@laser:
+	Weapon: Laser
+	RequiresUpgrade: ltnklaser
+	Recoil: 85
+	RecoilRecovery: 17
+	LocalOffset: 720,0,90
+GlobalUpgradable:
+	Upgrades: ltnklaser
+	Prerequisites: ltnklaser
+```
