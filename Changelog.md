@@ -8,6 +8,7 @@ Next Release
 * Added a button click sound when dismissing a drop-down panel. [#6621]
 * Added more UI improvements. [#6623]
 * Changed turret realignment to be enabled by default. [#6503]
+* Changed the tooltips in single-player missions to be more simple and match the original games. [#6613]
 * Improved harvesters to start harvesting when they are built from a factory. [#6634]
 
 **Red Alert**
