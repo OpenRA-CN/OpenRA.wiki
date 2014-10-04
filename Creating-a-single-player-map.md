@@ -10,7 +10,7 @@ Since I am the author of the "crossfire" mod, I will select the crossfire mod fr
 
 Now select any map with dimensions divisible by 8. Since this is a practice map, I will keep the dimensions very small. I recommend going for 128 x 128 at least so that you have more to do. The bigger it is, the more fun the game is.
 
-![](http://i60.tinypic.com/11uw935.png)
+![](http://i57.tinypic.com/2435gm0.png)
 
 now pan the view to come to the center of the map using the pan tool. There are other icons there on the toolbar which are self explanatory.
 
@@ -18,11 +18,11 @@ now pan the view to come to the center of the map using the pan tool. There are 
 
 Now select the construction yard (fact) from the Actors tab towards left and place it roughly in the center of the map. If you are unable to place it, be sure to deselect the pan tool first. Once placed, you can right click to deselect the construction yard.
 
-![](http://i62.tinypic.com/f3b408.png)
+![](http://i61.tinypic.com/ff946s.png)
 
 Now we will insert 4 waypoints. The order is not that important, just place the points and save the map. You can give it any name and right now I am giving it the name of tutorialmap. Make sure that you note down the place it is being saved.
 
-![](http://i62.tinypic.com/2emdbhz.png)
+![](http://i60.tinypic.com/jfkikw.png)
 
 Now open the crossfire mod folder (or any other mod for which you are making the map) in another window then open the maps folder and create a new folder. Name it tutorialmap and open it. Your map file is basically an archive containing two files: map.bin and map.yaml. You can open the files with any archiving software like winrar and extract the contents to the tutorialmap folder. 
 
@@ -51,9 +51,9 @@ Author: Umair Azfar Khan
 
 Tileset: TEMPERAT
 
-MapSize: 48,48
+MapSize: 64,64
 
-Bounds: 16,16,16,16
+Bounds: 16,16,32,32
 
 UseAsShellmap: False
 
@@ -110,19 +110,19 @@ My actors are defined like this:
 ```
 Actors:
 	Actor0: fact
-		Location: 22,23
+		Location: 30,30
 		Owner: Neutral
 	Actor1: waypoint
-		Location: 23,16
+		Location: 31,16
 		Owner: Neutral
 	Actor2: waypoint
-		Location: 23,20
+		Location: 23,27
 		Owner: Neutral
 	Actor3: waypoint
-		Location: 23,28
+		Location: 23,47
 		Owner: Neutral
 	Actor4: waypoint
-		Location: 23,31
+		Location: 23,35
 		Owner: Neutral
 ```
 
@@ -131,19 +131,19 @@ I now rename them for my convenience so that I have their names like this:
 ```
 Actors:
 	Outpost: fact
-		Location: 22,23
+		Location: 30,30
 		Owner: PAKISTAN
 	IndiaEntry: waypoint
-		Location: 23,16
+		Location: 31,16
 		Owner: Neutral
 	IndiaRally: waypoint
-		Location: 23,20
-		Owner: Neutral
-	PakRally: waypoint
-		Location: 23,28
+		Location: 31,27
 		Owner: Neutral
 	PakEntry: waypoint
-		Location: 23,31
+		Location: 31,47
+		Owner: Neutral
+	PakRally: waypoint
+		Location: 31,35
 		Owner: Neutral
 ```
 
@@ -162,14 +162,14 @@ Rules:
 		-SpawnMPUnits:
 		-MPStartLocations:
 		LuaScriptInterface:
-			LuaScripts: tutorial.lua
+			LuaScripts: tutorialmap.lua
 ```
 
 The only thing of any significance here is that we define the lua script that we will use. So now, we move on to the lua file itself.
 
-## tutorial.lua
+## tutorialmap.lua
 
-You can open this file in any text editor of your choosing and start coding.
+Keep the name of the file exactly like the name of the map itself or the folder that we defined. I ran into problems while making this tutorial and changing the name solved my problem. In short, keep the map name, folder name and the lua name, the same. You can open this file in any text editor of your choosing and start coding.
 
 ### Setting up the world
 
@@ -337,3 +337,13 @@ Missions:
 	mods/crossfire/maps/crossfire02
 	mods/crossfire/maps/tutorialmap
 ```
+
+## Running the mission
+
+Now we come to running the mission. Start OpenRA and fire the mod for which you made this map. Since I made it for my crossfire mod, I fire it up to get this green interface. Select Single Player -> Missions and then you will see the Tutorial map in the list of missions.
+
+![](http://i58.tinypic.com/2iup3sy.png)
+
+Select it and press Star Game to play your map. As we have programmed, the reinforcements will arrive at the 12 second mark and the Indian infantry will start arrive every 15 seconds. If they manage to destroy your construction yard, the mission will end in failure, but if you hold them off for 1 min, the mission will be a success! I do hope that this will get you started in making great maps and provide a lot of interesting single player maps.
+
+- made by Umair Azfar Khan
