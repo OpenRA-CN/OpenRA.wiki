@@ -16,7 +16,7 @@ Existing upgrade sources include:
 #### Iron Curtain
 The Iron Curtain in the Red Alert mod is now implemented using upgrades.
 
-The Iron Curtain structure (`IRON` in mods/ra/rules/structures.yaml) defines an upgrade source that sends an `invulnerability` notification:
+The Iron Curtain structure (`IRON` in mods/ra/rules/structures.yaml) defines an upgrade source that activates the `invulnerability` upgrade on targeted actors:
 ```
 GrantUpgradePower@IRONCURTAIN:
 	Icon: invuln
@@ -47,3 +47,29 @@ The `UpgradeOverlay` trait produces the red overlay color for invulnerable units
 The `InvulnerabilityUpgrade` trait grants the actual invulnerability effect.  This trait is also used in the Red Alert shellmap to prevent the Allied base from being destroyed.
 
 The `TimedUpgradeBar` trait displays the bar that shows the remaining effect time.  The color of the bar can be changed by defining a `Color` property.
+
+#### Stealth Generator
+
+The Stealth Generator (`NASTLH` in mods/ts/rules/structures.yaml) defines a proximity upgrade source that activates the `cloakgenerator` upgrade on actors within a range of 12 cells:
+```
+UpgradeActorsNear:
+	Upgrades: cloakgenerator
+	Range: 12c0
+	EnableSound: cloak5.aud
+	DisableSound: cloak5.aud
+	AffectsParent: true
+WithRangeCircle:
+	Range: 12c0
+	Type: cloakgenerator
+```
+
+The `AffectsParent` property allows the upgrade to be granted to the stealth generator actor itself.
+The `WithRangeCircle` trait draws the range circle around the actor.
+
+Each of the base default types in mods/ts/rules/defaults.yaml includes a cloak trait definition:
+```
+Cloak@CLOAKGENERATOR:
+	RequiresUpgrade: cloakgenerator
+	InitialDelay: 0
+	CloakDelay: 90
+```
