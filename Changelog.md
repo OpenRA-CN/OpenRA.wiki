@@ -11,17 +11,23 @@ Next Release
 * Changed the tooltips in single-player missions to be more simple and match the original games. [#6613]
 * Improved harvesters to start harvesting when they are built from a factory. [#6634]
 
-**Red Alert**
+**Red Alert:**
 
 * Added mission objectives to single-player missions. [#6377]
 * Added self-destruction to demolition trucks when using Iron Curtain on them. [#6556]
 * Added an invulnerability crate. [#6556]
+* Changed the size of the map chooser to match the lobby window. [#6676]
 * Removed Tanya's ability to plant C4 on vehicles (for real this time). [#6607]
 
-**Tiberian Dawn**
+**Tiberian Dawn:**
 
 * Reduced volume of cash tick sounds. [#6627]
 * Reduced Commando hit points from 200 to 150. [#6649]
+
+**Dune 2000:**
+
+* Changed the size of the map chooser to match the lobby window. [#6676]
+
 
 **Engine / Modding:**
 
