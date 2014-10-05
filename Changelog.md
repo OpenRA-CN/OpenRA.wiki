@@ -28,10 +28,6 @@ Next Release
 * Fixed issues with the new Lua API. [#6598, #6650]
 * Added Lua API methods for cell triggers and unit upgrades. [#6556, #6574]
 
-**Utility and Packaging**
-
-* Changed the Mono compiler that builds release packages to the latest available version. [#6605]
-
 playtest-20140927
 -----------------
 
