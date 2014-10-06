@@ -13,7 +13,7 @@ Next Release
 
 **Red Alert:**
 
-* Added mission objectives to single-player missions. [#6377]
+* Added mission objectives to single-player missions. [#6377, #6379]
 * Added self-destruction to demolition trucks when using Iron Curtain on them. [#6556]
 * Added an invulnerability crate. [#6556]
 * Changed the size of the map chooser to match the lobby window. [#6676]
