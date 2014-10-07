@@ -35,6 +35,7 @@ Next Release
 * Fixed issues with the new Lua API. [#6598, #6650]
 * Added Lua API methods for cell triggers and unit upgrades. [#6556, #6574]
 * Added support for mods to add their own sprite format parsers in their mod dll. [#6673]
+* Added general support for disabled units. [#6653]
 * Improved the handling of unresponsive clients, who will now be dropped after 90 seconds without network traffic. [#6546]
 
 
