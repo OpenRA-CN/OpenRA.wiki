@@ -29,12 +29,15 @@ Next Release
 
 * Changed the size of the map chooser to match the lobby window. [#6676]
 
-
 **Engine / Modding:**
 
 * Fixed issues with the new Lua API. [#6598, #6650]
 * Added Lua API methods for cell triggers and unit upgrades. [#6556, #6574]
 * Unresponsive clients will now drop after 90 seconds for the game to continue. [#6546]
+
+**Utility and Packaging**
+
+* Fixed a number of places in the code that older versions of mono would compile incorrectly. [#6612, #6691, #6704]
 
 playtest-20140927
 -----------------
