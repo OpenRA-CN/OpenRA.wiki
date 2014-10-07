@@ -33,7 +33,9 @@ Next Release
 
 * Fixed issues with the new Lua API. [#6598, #6650]
 * Added Lua API methods for cell triggers and unit upgrades. [#6556, #6574]
-* Unresponsive clients will now drop after 90 seconds for the game to continue. [#6546]
+* Added support for mods to add their own sprite format parsers in their mod dll. [#6673]
+* Improved the handling of unresponsive clients, who will now be dropped after 90 seconds without network traffic. [#6546]
+
 
 **Utility and Packaging**
 
