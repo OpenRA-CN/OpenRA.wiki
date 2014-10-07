@@ -7,6 +7,7 @@ Next Release
 * Added a dynamic search field to the map chooser. [#6504]
 * Added a button click sound when dismissing a drop-down panel. [#6621]
 * Added more UI improvements. [#6623]
+* Added support for FMV (full-motion video) playback to the asset browser. [#6643]
 * Changed turret realignment to be enabled by default. [#6503]
 * Changed the tooltips in single-player missions to be more simple and match the original games. [#6613]
 * Changed the unload order for transport helicopters to be accepted in-flight. [#6690]
