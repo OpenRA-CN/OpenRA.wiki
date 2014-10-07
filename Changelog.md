@@ -38,6 +38,7 @@ Next Release
 **Utility and Packaging**
 
 * Fixed a number of places in the code that older versions of mono would compile incorrectly. [#6612, #6691, #6704]
+* The `--transpose` command has been removed from the utility program, since it is not needed anymore. [#6673]
 
 playtest-20140927
 -----------------
