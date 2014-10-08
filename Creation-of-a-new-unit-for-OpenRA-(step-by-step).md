@@ -133,7 +133,9 @@ So set the new size to 3440x185 (with Image menu > Canvas size...)
 
 3) Type this command: 
 >`
-OpenRA.Utility.exe --shp aircraftcarrier.png 215
+OpenRA.Utility.exe ra --shp aircraftcarrier.png
 >`
+
+since we are making the SHP for ra mod, we type ra in the command
 
 This will convert the PNG file to SHP.
