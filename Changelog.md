@@ -37,6 +37,7 @@ Next Release
 * Added support for mods to add their own sprite format parsers in their mod dll. [#6673]
 * Added general support for disabled units. [#6653]
 * Improved the handling of unresponsive clients, who will now be dropped after 90 seconds without network traffic. [#6546]
+* Documented `BaseAttackNotifier` and `HarvesterAttackNotifier`. [#6675]
 
 
 **Utility and Packaging**
