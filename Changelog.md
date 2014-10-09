@@ -6,7 +6,7 @@ Next Release
 * Fixed units teleporting into transports. [#6528]
 * Added a dynamic search field to the map chooser. [#6504]
 * Added a button click sound when dismissing a drop-down panel. [#6621]
-* Added more UI improvements. [#6623]
+* Added button click sounds when operating scrollbars. [#6623]
 * Added support for FMV (full-motion video) playback to the asset browser. [#6643]
 * Changed turret realignment to be enabled by default. [#6503]
 * Changed the tooltips in single-player missions to be more simple and match the original games. [#6613]
