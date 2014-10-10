@@ -35,7 +35,7 @@ Next Release
 
 **Utility and Packaging**
 
-* The `--transpose` command has been removed from the utility program. [#6673]
+* Removed the obsolete `--transpose` command from the utility program. [#6673]
 
 playtest-20140927
 -----------------
