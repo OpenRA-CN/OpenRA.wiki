@@ -7,7 +7,6 @@ Next Release
 * Fixed transport helicopters ignoring an unload order while they are flying. [#6690]
 * Added a dynamic search field to the map chooser. [#6504, #6676]
 * Added a button click sounds when operating scrollbars and dismissing drop-down panels. [#6621, #6623]
-* Added support for FMV (full-motion video) playback to the asset browser. [#6643]
 * Added a simpler tooltip display for single-player missions. [#6613]
 * Improved the handling of unresponsive clients, who will now be dropped after 90 seconds without network traffic. [#6546]
 * Changed turreted units to move their turret to face forward after they have finished attacking. [#6503]
@@ -30,6 +29,7 @@ Next Release
 * Fixed issues with the new Lua API. [#6598, #6650]
 * Fixed upgrade-disabled units being able to move. [#6653]
 * Added Lua API methods for cell triggers and unit upgrades. [#6556, #6574]
+* Added support for FMV (full-motion video) playback to the asset browser. [#6643]
 * Added support for mods to add their own sprite format parsers in their mod dll. [#6673]
 * Added additional trait documentation. [#6675, #6681]
 
