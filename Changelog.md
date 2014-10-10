@@ -3,7 +3,7 @@ Next Release
 **General Improvements (all mods):**
 
 * Fixed mine and explosion crate damage. [#6606]
-* Fixed units teleporting into transports. [#6528]
+* Fixed units teleporting into transports. [#6528, #6662]
 * Added a dynamic search field to the map chooser. [#6504]
 * Added a button click sound when dismissing a drop-down panel. [#6621]
 * Added button click sounds when operating scrollbars. [#6623]
