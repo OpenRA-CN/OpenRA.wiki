@@ -4,21 +4,20 @@ Next Release
 
 * Fixed mine and explosion crate damage. [#6606]
 * Fixed units teleporting into transports. [#6528, #6662]
-* Added a dynamic search field to the map chooser. [#6504]
-* Added a button click sound when dismissing a drop-down panel. [#6621]
-* Added button click sounds when operating scrollbars. [#6623]
+* Fixed transport helicopters ignoring an unload order while they are flying. [#6690]
+* Added a dynamic search field to the map chooser. [#6504, #6676]
+* Added a button click sounds when operating scrollbars and dismissing drop-down panels. [#6621, #6623]
 * Added support for FMV (full-motion video) playback to the asset browser. [#6643]
-* Changed turret realignment to be enabled by default. [#6503]
-* Changed the tooltips in single-player missions to be more simple and match the original games. [#6613]
-* Changed the unload order for transport helicopters to be accepted in-flight. [#6690]
-* Improved harvesters to start harvesting when they are built from a factory. [#6634]
+* Added a simpler tooltip display for single-player missions. [#6613]
+* Improved the handling of unresponsive clients, who will now be dropped after 90 seconds without network traffic. [#6546]
+* Changed turreted units to move their turret to face forward after they have finished attacking. [#6503]
+* Changed harvesters to start harvesting when they are built from a factory. [#6634]
 
 **Red Alert:**
 
 * Added mission objectives to single-player missions. [#6377, #6379]
-* Added self-destruction to demolition trucks when using Iron Curtain on them. [#6556]
 * Added an invulnerability crate. [#6556]
-* Changed the size of the map chooser to match the lobby window. [#6676]
+* Changed demolition trucks to explode when targeted with an Iron Curtain. [#6556]
 * Removed Tanya's ability to plant C4 on vehicles (for real this time). [#6607]
 
 **Tiberian Dawn:**
@@ -26,24 +25,17 @@ Next Release
 * Reduced volume of cash tick sounds. [#6627]
 * Reduced Commando hit points from 200 to 150. [#6649]
 
-**Dune 2000:**
-
-* Changed the size of the map chooser to match the lobby window. [#6676]
-
 **Engine / Modding:**
 
 * Fixed issues with the new Lua API. [#6598, #6650]
+* Fixed upgrade-disabled units being able to move. [#6653]
 * Added Lua API methods for cell triggers and unit upgrades. [#6556, #6574]
 * Added support for mods to add their own sprite format parsers in their mod dll. [#6673]
-* Added general support for disabled units. [#6653]
-* Improved the handling of unresponsive clients, who will now be dropped after 90 seconds without network traffic. [#6546]
-* Documented `BaseAttackNotifier` and `HarvesterAttackNotifier`. [#6675]
-
+* Added additional trait documentation. [#6675, #6681]
 
 **Utility and Packaging**
 
-* Fixed a number of places in the code that older versions of mono would compile incorrectly. [#6612, #6691, #6704]
-* The `--transpose` command has been removed from the utility program, since it is not needed anymore. [#6673]
+* The `--transpose` command has been removed from the utility program. [#6673]
 
 playtest-20140927
 -----------------
