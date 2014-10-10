@@ -27,6 +27,7 @@
  - [[Tech levels and Prerequisites]]
  - [[Adding a new weapon]] 
  - [[Adding custom UI cameo]] :hammer:
+ - [[Adding your own effect]] :hammer:
  - [[Switching vehicle body and turret]]
 * [[Pixelart]]
 * [[Assets]]
