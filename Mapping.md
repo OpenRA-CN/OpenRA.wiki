@@ -27,3 +27,19 @@ Custom maps are stored in the user directories with sub-directories per mod.
 * Linux: `~/.openra/maps`
 
 An unzipped folder containing the necessary files will also work which is useful when the terrain editing is done and the text files are tweaked manually. When contributing maps to be distributed with the main game, only zip regular maps without custom rules. Otherwise the changes won't be visible in the revision control system. It is also suggested to avoid spaces in the map filename.
+
+## Singleplayer missions
+
+Singleplayer missions that appear in the missions menu should include a custom map preview by including a 360 x 200px map.png file in the map package.
+
+###
+Oh right. I had actually written some notes on that which I had meant to leave in my comment above.
+
+Creating previews from the TD campaign maps:
+
+1. Use XCC Mixer to find and convert the wsa animation to a set of png files.  They are located inside general.mix.
+2. Find the frames that correspond to the full map with and without the mission arrow, and open them in your image editor of choice.
+3. Select and erase black background from both images, and then copy the two layers into one image. Don't forget the two-px black region between Denmark and Germany!
+4. Correct the image's aspect ratio by rescale the image to 267 x 200px, and then increase the canvas width to 360px.
+* Extract the arrow images from the original (non-resized) imaged, copy to the resized image, and use the stretched-arrow layer as a guide to position the non-stretched arrows.  Delete the stretched-arrow layer.
+* Export the preview to png, and save the source file (with layers for the background and arrows) in the artsrc directory.
