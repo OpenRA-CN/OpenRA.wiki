@@ -18,6 +18,7 @@ Next Release
 * Added an invulnerability crate. [#6556]
 * Changed demolition trucks to explode when targeted with an Iron Curtain. [#6556]
 * Removed Tanya's ability to plant C4 on vehicles (for real this time). [#6607]
+* Removed Tanya's ability to auto-target on her own in mission allies-01. [#6722]
 
 **Tiberian Dawn:**
 
