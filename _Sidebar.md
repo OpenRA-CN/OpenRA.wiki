@@ -14,8 +14,8 @@
  - [[Adding Sounds]]
 * **[[Traits]]**
 * [[Palettes and Remaps]]
-* [[Map scripting]]
- - [[Creating a single player map]] :construction:
+* [[Map scripting]] (deprecated)
+ - [[Creating a single player map]]
 * **[[Actor-Upgrades]]** :new:
 * **[[New-Lua-API]]**
 * [[Mapping]] :construction: 
@@ -26,10 +26,8 @@
  - [[Adding a voxel unit ingame]]
  - [[Tech levels and Prerequisites]]
  - [[Adding a new weapon]] 
- - [[Adding custom UI cameo]] :hammer:
- - [[Adding your own effect]] :hammer:
  - [[Switching vehicle body and turret]]
-* [[Pixelart]]
+* [[Pixelart]] :art: 
 * [[Assets]]
 
 **Developers** :wrench:
@@ -37,7 +35,7 @@
 * **[[Compiling]]**
 * [[Hacking]]
 * [[Coding Standard]] :scroll:
-* [[Branches and Releases]]
+* [[Branches and Releases]] :calendar: 
 * [[Release Checklist|Playtest or Release Checklist]] :clipboard:
 * [[Sprite Sequences|Sequences - Introduction and Initialization]]
 * [[Glossary]]
