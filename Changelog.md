@@ -8,6 +8,7 @@ Next Release
 * Added a dynamic search field to the map chooser. [#6504, #6676]
 * Added a button click sounds when operating scrollbars and dismissing drop-down panels. [#6621, #6623]
 * Added a simpler tooltip display for single-player missions. [#6613]
+* Added a new force-move order for entering transports that will cause units to enter nearby transports if the selected one is already full. [#6528]
 * Improved the handling of unresponsive clients, who will now be dropped after 90 seconds without network traffic. [#6546]
 * Changed turreted units to move their turret to face forward after they have finished attacking. [#6503]
 * Changed harvesters to start harvesting when they are built from a factory. [#6634]
