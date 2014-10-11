@@ -30,12 +30,16 @@ An unzipped folder containing the necessary files will also work which is useful
 
 ## Singleplayer missions
 
-Singleplayer missions that appear in the missions menu should include a custom map preview by including a 360 x 200px map.png file in the map package.
+Singleplayer missions will appear in the missions menu if:
 
-###
-Oh right. I had actually written some notes on that which I had meant to leave in my comment above.
+1. they are specified in a mission group in one of the mission files referenced from mod.yaml, or
+2. they define `Selectable: False` and `Type: Mission` in their map.yaml.
 
-Creating previews from the TD campaign maps:
+Custom (third party) missions are currently restricted to the second option, where they will be included in the catch-all "Missions" group.  Support for custom campaigns will be added in a future release.
+
+Singleplayer missions should include a custom map preview by including a 360 x 200px map.png file in the map package.  Generic Allied and Soviet mission previews are included in the `artsrc/ra/campaign` directory.
+
+#### Creating previews from the TD campaign maps
 
 1. Use XCC Mixer to find and convert the wsa animation to a set of png files.  They are located inside general.mix.
 2. Find the frames that correspond to the full map with and without the mission arrow, and open them in your image editor of choice.
