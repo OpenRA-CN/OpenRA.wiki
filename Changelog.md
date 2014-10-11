@@ -20,11 +20,13 @@ Next Release
 * Changed demolition trucks to explode when targeted with an Iron Curtain. [#6556]
 * Removed Tanya's ability to plant C4 on vehicles (for real this time). [#6607]
 * Removed Tanya's ability to auto-target on her own in mission allies-01. [#6722]
+* Added briefing videos to the campaign mission selector. [#6706]
 
 **Tiberian Dawn:**
 
 * Reduced volume of cash tick sounds. [#6627]
 * Reduced Commando hit points from 200 to 150. [#6649]
+* Added briefing videos to the campaign mission selector. [#6706]
 
 **Engine / Modding:**
 
