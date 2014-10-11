@@ -11,6 +11,7 @@ Next Release
 * Improved the handling of unresponsive clients, who will now be dropped after 90 seconds without network traffic. [#6546]
 * Changed turreted units to move their turret to face forward after they have finished attacking. [#6503]
 * Changed harvesters to start harvesting when they are built from a factory. [#6634]
+* Added a notification when new single-player objectives are added. [#6699]
 
 **Red Alert:**
 
