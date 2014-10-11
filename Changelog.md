@@ -33,6 +33,7 @@ Next Release
 
 * Fixed issues with the new Lua API. [#6598, #6650]
 * Fixed upgrade-disabled units being able to move. [#6653]
+* Improved memory usage. [#6698] 
 * Added Lua API methods for cell triggers and unit upgrades. [#6556, #6574]
 * Added support for FMV (full-motion video) playback to the asset browser. [#6643]
 * Added support for mods to add their own sprite format parsers in their mod dll. [#6673]
