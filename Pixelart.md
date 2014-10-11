@@ -5,4 +5,4 @@ OpenRA comes with an easily understandable [map editor](Mapping). This tool allo
 * [How to create a new tileset using OpenRA TilesetBuilder](Tileset-Builder)
 * [Converting a 3D infantry model to sprites](Converting-a-3D-infantry-model-to-sprites)
 * [Adding your own effect](Adding-your-own-effect)
-
+* [Adding custom UI cameo](Adding-custom-UI-cameo)
