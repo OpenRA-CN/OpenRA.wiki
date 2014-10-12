@@ -31,7 +31,7 @@ Next Release
 
 **Engine / Modding:**
 
-* Fixed issues with the new Lua API. [#6598, #6650]
+* Fixed issues with the new Lua API. [#6598, #6650, #6736]
 * Fixed upgrade-disabled units being able to move. [#6653]
 * Improved memory usage. [#6698] 
 * Added Lua API methods for cell triggers and unit upgrades. [#6556, #6574]
