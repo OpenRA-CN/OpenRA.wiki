@@ -41,6 +41,7 @@ playtest-20141012
 
 **Utility and Packaging**
 
+* Added a new `--generate-dps-table` command that will calculate damage per second data for each type of actor and export it to a .csv file. [#6534]
 * Removed the obsolete `--transpose` command from the utility program. [#6673]
 
 playtest-20140927
