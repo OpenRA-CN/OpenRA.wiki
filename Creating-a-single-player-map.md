@@ -342,7 +342,7 @@ WorldLoaded = function()
 	player = OpenRA.GetPlayer("PAKISTAN")
 	india = OpenRA.GetPlayer("INDIA")
 
-        Trigger.OnObjectiveCompleted(player, function(p, id)
+	Trigger.OnObjectiveCompleted(player, function(p, id)
 		Media.DisplayMessage(p.GetObjectiveDescription(id), "Objective completed")
 	end)
 
@@ -352,7 +352,7 @@ WorldLoaded = function()
 	
 	Actor.OnKilled(Outpost, MissionFailed)
 
-        SurviveObjective = player.AddPrimaryObjective("The outpost must survive.")
+	SurviveObjective = player.AddPrimaryObjective("The outpost must survive.")
 	DestroyObjective = india.AddPrimaryObjective("The Pakistani outpost must be destroyed.")
 end
 ```
@@ -366,7 +366,7 @@ WorldLoaded = function()
 	player = OpenRA.GetPlayer("PAKISTAN")
 	india = OpenRA.GetPlayer("INDIA")
 
-        Trigger.OnObjectiveCompleted(player, function(p, id)
+	Trigger.OnObjectiveCompleted(player, function(p, id)
 		Media.DisplayMessage(p.GetObjectiveDescription(id), "Objective completed")
 	end)
 
@@ -376,10 +376,10 @@ WorldLoaded = function()
 	
 	Actor.OnKilled(Outpost, MissionFailed)
 
-        SurviveObjective = player.AddPrimaryObjective("The outpost must survive.")
-        DestroyObjective = india.AddPrimaryObjective("The Pakistani outpost must be destroyed.")
+	SurviveObjective = player.AddPrimaryObjective("The outpost must survive.")
+	DestroyObjective = india.AddPrimaryObjective("The Pakistani outpost must be destroyed.")
 
-        Trigger.AfterDelay(Utils.Seconds(60), function()
+	Trigger.AfterDelay(Utils.Seconds(60), function()
 		MissionAccomplished()
 		player.MarkCompletedObjective(SurviveObjective)
 		india.MarkFailedObjective(DestroyObjective)
@@ -463,7 +463,7 @@ WorldLoaded = function()
 	Trigger.OnKilled(Outpost, OutpostDestroyed)
 	
 	SurviveObjective = player.AddPrimaryObjective("The outpost must survive.")
-        DestroyObjective = india.AddPrimaryObjective("The Pakistani outpost must be destroyed.")
+	DestroyObjective = india.AddPrimaryObjective("The Pakistani outpost must be destroyed.")
 	
 	Trigger.AfterDelay(Utils.Seconds(60), function()
 		MissionAccomplished()
@@ -544,7 +544,7 @@ WorldLoaded = function()
 	Trigger.OnKilled(Outpost, OutpostDestroyed)
 	
 	SurviveObjective = player.AddPrimaryObjective("The outpost must survive.")
-        DestroyObjective = india.AddPrimaryObjective("The Pakistani outpost must be destroyed.")
+	DestroyObjective = india.AddPrimaryObjective("The Pakistani outpost must be destroyed.")
 	
 	Trigger.AfterDelay(Utils.Seconds(60), function()
 		MissionAccomplished()
