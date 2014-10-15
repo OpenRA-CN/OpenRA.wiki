@@ -160,8 +160,8 @@ Actors:
 		Location: 90,44
 		Owner: Neutral
 	McvDeployPoint: waypoint
-                Location: 89,51
-                Owner: Neutral
+		Location: 89,51
+		Owner: Neutral
 ```
 
 with the following code in `mission.lua` to send a mobile construction vehicle:
