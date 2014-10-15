@@ -579,6 +579,6 @@ Now we come to running the mission. Start OpenRA and fire the mod for which you 
 
 ![](http://i58.tinypic.com/2iup3sy.png)
 
-Select it and press Star Game to play your map. As we have programmed, the reinforcements will arrive at the 12 second mark and the Indian infantry will start to arrive every 15 seconds. If they manage to destroy your construction yard, the mission will end in failure, but if you hold them off for 1 min, the mission will be a success! I do hope that this will get you started in making great maps and provide a lot of interesting single player content and challenges.
+Select it and press Start Game to play your map. As we have programmed, the reinforcements will arrive at the 12 second mark and the Indian infantry will start to arrive every 15 seconds. If they manage to destroy your construction yard, the mission will end in failure, but if you hold them off for 1 min, the mission will be a success! I do hope that this will get you started in making great maps and provide a lot of interesting single player content and challenges.
 
 - made by Umair Azfar Khan
