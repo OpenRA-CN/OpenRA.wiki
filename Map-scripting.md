@@ -159,7 +159,7 @@ Actors:
 	ReinforcementsEntryPoint: waypoint
 		Location: 90,44
 		Owner: Neutral
-        McvDeployPoint: waypoint
+	McvDeployPoint: waypoint
                 Location: 89,51
                 Owner: Neutral
 ```
