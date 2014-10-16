@@ -17,6 +17,7 @@
 * [[Map scripting]] (deprecated)
  - [[Creating a single player map]]
  - [[Doing paradrops]]
+ - [[Triggers]]
 * **[[Actor-Upgrades]]** :new:
 * **[[New-Lua-API]]**
 * [[Mapping]] :construction: 
