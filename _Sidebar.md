@@ -16,6 +16,7 @@
 * [[Palettes and Remaps]]
 * [[Map scripting]] (deprecated)
  - [[Creating a single player map]]
+ - [[Doing paradrops]]
 * **[[Actor-Upgrades]]** :new:
 * **[[New-Lua-API]]**
 * [[Mapping]] :construction: 
