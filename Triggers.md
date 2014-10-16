@@ -173,3 +173,4 @@ WorldLoaded = function()
 	Trigger.OnAllKilled(AttackersTeam, AttackersKilled)
 end
 ```
+- created by Umair Azfar Khan
