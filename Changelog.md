@@ -27,6 +27,7 @@ playtest-20141012
 **Tiberian Dawn:**
 
 * Fixed unsellable comm centers on missions nod03a and nod03b.
+* Fixed graphics glitches with the gunboat. [#6772]
 * Reduced volume of cash tick sounds. [#6627]
 * Reduced Commando hit points from 200 to 150. [#6649]
 * Added briefing videos to the campaign mission selector. [#6706]
