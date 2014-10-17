@@ -5,13 +5,13 @@ Triggers are events that trigger when a certain condition has been met. You migh
 Since we are using the same map as was in the previous tutorial, we go to the map directory and open map.yaml
 
 Previously we had defined the IndiaRally point as this:
-```
+```lua
 IndiaRally: waypoint
 	Location: 31,27
 	Owner: Neutral
 ```
 What we will do is add two actors to the left and right of this rally point. so simply add these two actors below all the defined actors:
-```
+```lua
 Attacker1: e1
 	Location: 30,27
 	Owner: INDIA
@@ -25,7 +25,7 @@ Close this file and open your tutorialmap.lua file.
 
 ## Defining actors
 We first define the actors that will take part in our little trigger
-```
+```lua
 AttackersTeam = { Attacker1, Attacker2 }
 InsertionHelicopterType = "tran"
 SniperReinforcements = { "gnrl", "sniper" }
@@ -34,17 +34,17 @@ So **AttackersTeam** is the team that once we kill, the Insertion Helicopter, **
 
 ** The triggers
 Since we want the helicopter to appear when the team is killed, we add this line at the end of the WorldLoaded function:
-```
+```lua
 Trigger.OnAllKilled(AttackersTeam, AttackersKilled)
 ```
 This trigger says that if all members of the team, AttackersTeam are killed, call the function, **AttackersKilled**. But we have not defined that function, so we do just that. Define the following function in your code:
-```
+```lua
 AttackersKilled = function()
 	Trigger.AfterDelay(Utils.Seconds(5), SendSnipers)
 end
 ```
 In this function we add the second trigger which calls the function, **SendSnipers** after 5 seconds. SendSnipers function will create the helicopter which will land at a rally point and deploy our reinforcements.
-```
+```lua
 SendSnipers = function()
 	local passengers = Reinforcements.ReinforceWithTransport(player, InsertionHelicopterType,
 		SniperReinforcements, JeepReinforcementsPath, { PakEntry.Location })[2]	
@@ -59,7 +59,7 @@ the curious [2] in the end signifies that this function will be returning the pa
 
 In the next line we make the gnrl to be the vip, because we want the mission to fail if the general is killed. this is evident from the next line where a trigger is called if the vip is killed. Finally we set the stance of the vip to defend as soon as he is deployed so that he can get right to business. So that's about it. I will put the entire code here for your convenience if you missed something:
 ### Complete code
-```
+```lua
 JeepReinforcements = {"jeep", "jeep"}
 JeepReinforcementsPath = { PakEntry.Location, PakRally.Location }
 JeepDelay = 12
