@@ -18,6 +18,7 @@
  - [[Creating a single player map]]
  - [[Doing paradrops]]
  - [[Triggers]]
+ - [[Setting a patrol]]
 * **[[Actor-Upgrades]]** :new:
 * **[[New-Lua-API]]**
 * [[Mapping]] :construction: 
