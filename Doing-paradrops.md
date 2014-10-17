@@ -4,16 +4,20 @@
 
 First of all we assign the units that we will be dropping.
 
-`ParadropUnitTypes = { "e1", "e1", "e1", "e3", "e3"}`
+```lua
+ParadropUnitTypes = { "e1", "e1", "e1", "e3", "e3"}
+```
 
 Then we tell where to drop the units.
 
-`ParadropWaypoints = { PakRally, IndiaRally}`
+```lua
+ParadropWaypoints = { PakRally, IndiaRally}
+```
 
 ### Defining the paradrop function
 
 Now we define the function for para-dropping the units:
-```
+```lua
 ParadropIndianUnits = function()
 	local lz = Utils.Random(ParadropWaypoints).Location
 	local start = Utils.CenterOfCell(Map.RandomEdgeCell()) + WVec.New(0, 0, Actor.CruiseAltitude("badr"))
@@ -44,12 +48,14 @@ Then we tell the bomber to paradrop on the lz and finally on the last line, we c
 
 Finally, go to the WorldLoaded function and add this line in the end
 
-`ParadropIndianUnits()`
+```lua
+ParadropIndianUnits()
+```
 
 And that is that. Not too hard was it? I am putting the entire code here for your convenience:
 
 ### Complete code
-```
+```lua
 JeepReinforcements = {"jeep", "jeep"}
 JeepReinforcementsPath = { PakEntry.Location, PakRally.Location }
 JeepDelay = 12
