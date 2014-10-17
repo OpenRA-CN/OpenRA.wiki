@@ -5,6 +5,7 @@ playtest-20141012
 * Fixed mine and explosion crate damage. [#6606]
 * Fixed units teleporting into transports. [#6528, #6662]
 * Fixed transport helicopters ignoring an unload order while they are flying. [#6690]
+* Fixed tanks not crushing sandbags, fences etc. when driving over them at certain angles. [#6767]
 * Added a dynamic search field to the map chooser. [#6504, #6676]
 * Added a button click sounds when operating scrollbars and dismissing drop-down panels. [#6621, #6623]
 * Added a simpler tooltip display for single-player missions. [#6613]
