@@ -14,6 +14,7 @@ Next Release
 
 * Improved memory usage. [#6758] 
 * Improved Lua error handling and logging. [#6776]
+* Added Lua API methods for building repairs, patrols, owner changes and unit production. [#6762]
 
 **Utility and Packaging**
 
