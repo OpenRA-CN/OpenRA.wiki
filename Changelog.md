@@ -1,3 +1,22 @@
+Next Release
+-----------------
+**General Improvements (all mods):**
+
+* Fixed tanks not crushing sandbags, fences etc. when driving over them at certain angles. [#6767]
+
+**Tiberian Dawn:**
+
+* Fixed unsellable comm centers on missions nod03a and nod03b. [#6769]
+* Fixed graphics glitches with the gunboat. [#6772]
+
+**Engine / Modding:**
+
+* Improved memory usage. [#6758] 
+
+**Utility and Packaging**
+
+* Added a new `--generate-dps-table` command that will calculate damage per second data for each type of actor and export it to a .csv file. [#6534]
+
 playtest-20141012
 -----------------
 **General Improvements (all mods):**
@@ -5,7 +24,6 @@ playtest-20141012
 * Fixed mine and explosion crate damage. [#6606]
 * Fixed units teleporting into transports. [#6528, #6662]
 * Fixed transport helicopters ignoring an unload order while they are flying. [#6690]
-* Fixed tanks not crushing sandbags, fences etc. when driving over them at certain angles. [#6767]
 * Added a dynamic search field to the map chooser. [#6504, #6676]
 * Added a button click sounds when operating scrollbars and dismissing drop-down panels. [#6621, #6623]
 * Added a simpler tooltip display for single-player missions. [#6613]
@@ -26,8 +44,6 @@ playtest-20141012
 
 **Tiberian Dawn:**
 
-* Fixed unsellable comm centers on missions nod03a and nod03b.
-* Fixed graphics glitches with the gunboat. [#6772]
 * Reduced volume of cash tick sounds. [#6627]
 * Reduced Commando hit points from 200 to 150. [#6649]
 * Added briefing videos to the campaign mission selector. [#6706]
@@ -36,7 +52,7 @@ playtest-20141012
 
 * Fixed issues with the new Lua API. [#6598, #6650, #6736]
 * Fixed upgrade-disabled units being able to move. [#6653]
-* Improved memory usage. [#6698, #6758] 
+* Improved memory usage. [#6698] 
 * Added Lua API methods for cell triggers and unit upgrades. [#6556, #6574]
 * Added support for FMV (full-motion video) playback to the asset browser. [#6643]
 * Added support for mods to add their own sprite format parsers in their mod dll. [#6673]
@@ -44,7 +60,6 @@ playtest-20141012
 
 **Utility and Packaging**
 
-* Added a new `--generate-dps-table` command that will calculate damage per second data for each type of actor and export it to a .csv file. [#6534]
 * Removed the obsolete `--transpose` command from the utility program. [#6673]
 
 playtest-20140927
