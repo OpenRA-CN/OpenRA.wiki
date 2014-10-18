@@ -67,6 +67,9 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>Actor[] Reinforce(Player owner, String[] actorTypes, CPos[] entryPath, int interval = 25, LuaFunction actionFunc = nil)</strong></td><td>Send reinforcements consisting of multiple units. Supports ground-based, naval and air units. The first member of the entryPath array will be the units' spawnpoint, while the last one will be their destination.  If actionFunc is given, it will be executed once a unit has reached its destination. actionFunc will be called as actionFunc(Actor actor)</td></tr>
 <tr><td align="right" width="50%"><strong>LuaTable ReinforceWithTransport(Player owner, string actorType, String[] cargoTypes, CPos[] entryPath, CPos[] exitPath = nil, LuaFunction actionFunc = nil, LuaFunction exitFunc = nil)</strong></td><td>Send reinforcements in a transport. A transport can be a ground unit (APC etc.), ships and aircraft. The first member of the entryPath array will be the spawnpoint for the transport, while the last one will be its destination. The last member of the exitPath array is be the place where the transport will be removed from the game. When the transport has reached the destination, it will unload its cargo unless a custom actionFunc has been supplied. Afterwards, the transport will follow the exitPath and leave the map, unless a custom exitFunc has been supplied. actionFunc will be called as actionFunc(Actor transport, Actor[] cargo). exitFunc will be called as exitFunc(Actor transport).</td></tr>
 </table>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">Time</th></tr>
+<tr><td align="right" width="50%"><strong>int GameTime { get; }</strong></td><td>Get the current game time (in ticks)</td></tr>
+</table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Trigger</th></tr>
 <tr><td align="right" width="50%"><strong>void AfterDelay(int delay, LuaFunction func)</strong></td><td>Call a function after a specified delay. The callback function will be called as func().</td></tr>
 <tr><td align="right" width="50%"><strong>void Clear(Actor a, string triggerName)</strong></td><td>Removes the specified trigger from this actor.</td></tr>
@@ -116,19 +119,39 @@ The properties and commands available on each actor depends on the traits that t
 </table>
 <h3>Actor Properties / Commands</h3>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Combat</th></tr>
+<tr><td width="50%" align="right"><strong>void Attack(Actor target)</strong>
+</td><td>
+Fly an attack against the target actor.
+<br />
+<b>Requires Trait:</b> AttackPlane
+</td></tr>
 <tr><td width="50%" align="right"><strong>void AttackMove(CPos cell, int closeEnough = 0)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Move to a cell, but stop and attack anything within range on the way. closeEnough defines an optional range (in cells) that will be considered close enough to complete the activity.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Hunt()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Seek out and attack nearby targets.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
+</td></tr>
+<tr><td width="50%" align="right"><strong>void Patrol(CPos[] waypoints, bool loop = True, int wait = 0)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Patrol along a set of given waypoints.  The action is repeated by default, and the actor will wait for `wait` ticks at each waypoint.
+<br />
+<b>Requires Traits:</b> IMove, AttackBase
+</td></tr>
+<tr><td width="50%" align="right"><strong>void PatrolUntil(CPos[] waypoints, LuaFunction func, int wait = 0)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Patrol along a set of given waypoints until a condition becomes true. The actor will wait for `wait` ticks at each waypoint.
+<br />
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">General</th></tr>
@@ -200,7 +223,7 @@ Maximum health of the actor.
 <br />
 <b>Requires Trait:</b> Health
 </td></tr>
-<tr><td width="50%" align="right"><strong>Player Owner { get; }</strong>
+<tr><td width="50%" align="right"><strong>Player Owner { get; set; }</strong>
 </td><td>
 The player that owns the actor.
 </td></tr>
@@ -214,9 +237,21 @@ Revoke an upgrade that was previously granted using GrantUpgrade.
 </td><td>
 Current actor stance. Returns nil if this actor doesn't support stances.
 </td></tr>
+<tr><td width="50%" align="right"><strong>void StartBuildingRepairs(Player repairer = nil)</strong>
+</td><td>
+Start repairs on this building. `repairer` can be an allied player.
+<br />
+<b>Requires Trait:</b> RepairableBuilding
+</td></tr>
 <tr><td width="50%" align="right"><strong>void Stop()</strong>
 </td><td>
 Attempt to cancel any active activities.
+</td></tr>
+<tr><td width="50%" align="right"><strong>void StopBuildingRepairs(Player repairer = nil)</strong>
+</td><td>
+Stop repairs on this building. `repairer` can be an allied player.
+<br />
+<b>Requires Trait:</b> RepairableBuilding
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Teleport(CPos cell)</strong>
 <br /><em>Queued Activity</em>
@@ -239,7 +274,7 @@ Wait for a specified number of game ticks (25 ticks = 1 second).
 </td><td>
 Guard the target actor.
 <br />
-<b>Requires Traits:</b> Guard, IMove
+<b>Requires Traits:</b> IMove, Guard
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Harvester</th></tr>
@@ -289,12 +324,36 @@ Moves within the cell grid, ignoring lane biases.
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Production</th></tr>
+<tr><td width="50%" align="right"><strong>bool Build(String[] actorTypes, LuaFunction actionFunc = nil)</strong>
+</td><td>
+Build the specified set of actors using a TD-style (per building) production queue. The function will return true if production could be started, false otherwise. If an actionFunc is given, it will be called as actionFunc(Actor[] actors) once production of all actors has been completed.  The actors array is guaranteed to only contain alive actors.
+<br />
+<b>Requires Traits:</b> ProductionQueue, ScriptTriggers
+</td></tr>
+<tr><td width="50%" align="right"><strong>bool IsPrimaryBuilding { get; set; }</strong>
+</td><td>
+Query or set the factory's primary building status
+<br />
+<b>Requires Trait:</b> PrimaryBuilding
+</td></tr>
+<tr><td width="50%" align="right"><strong>bool IsProducing(string actorType)</strong>
+</td><td>
+Checks whether the factory is currently producing anything on the queue that produces this type of actor.
+<br />
+<b>Requires Traits:</b> ProductionQueue, ScriptTriggers
+</td></tr>
 <tr><td width="50%" align="right"><strong>void Produce(string actorType, string raceVariant = nil)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Build a unit, ignoring the production queue. The activity will wait if the exit is blocked.
 <br />
 <b>Requires Trait:</b> Production
+</td></tr>
+<tr><td width="50%" align="right"><strong>CPos RallyPoint { get; set; }</strong>
+</td><td>
+Query or set a factory's rally point
+<br />
+<b>Requires Trait:</b> RallyPoint
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Support Powers</th></tr>
@@ -359,6 +418,11 @@ Add a secondary mission objective for this player. The function returns the ID o
 </td><td>
 Returns the description of an objective.
 </td></tr>
+<tr><td width="50%" align="right"><strong>string GetObjectiveType(int id)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Returns the type of an objective.
+</td></tr>
 <tr><td width="50%" align="right"><strong>bool HasNoRequiredUnits()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
@@ -393,6 +457,20 @@ Returns an array of actors representing all ground attack units of this player.
 <tr><td width="50%" align="right"><strong>string Name { get; }</strong>
 </td><td>
 The player's name.
+</td></tr>
+</table>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">Production</th></tr>
+<tr><td width="50%" align="right"><strong>bool Build(String[] actorTypes, LuaFunction actionFunc = nil)</strong>
+</td><td>
+Build the specified set of actors using classic (RA-style) production queues. The function will return true if production could be started, false otherwise. If an actionFunc is given, it will be called as actionFunc(Actor[] actors) once production of all actors has been completed.  The actors array is guaranteed to only contain alive actors.
+<br />
+<b>Requires Traits:</b> ScriptTriggers, ClassicProductionQueue
+</td></tr>
+<tr><td width="50%" align="right"><strong>bool IsProducing(string actorType)</strong>
+</td><td>
+Checks whether the player is currently producing anything on the queue that produces this type of actor.
+<br />
+<b>Requires Traits:</b> ScriptTriggers, ClassicProductionQueue
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Resources</th></tr>
