@@ -12,6 +12,7 @@ Next Release
 **Engine / Modding:**
 
 * Improved memory usage. [#6758] 
+* Improved Lua error handling and logging. [#6776]
 
 **Utility and Packaging**
 
