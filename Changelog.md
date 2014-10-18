@@ -5,10 +5,14 @@ Next Release
 * Fixed tanks not crushing sandbags, fences etc. when driving over them at certain angles. [#6767]
 * Fixed the loss of CTRL+NUMBER control groups when transforming units such as MCVs. [#6765]
 
+**Red Alert:**
+* Added objectives to the Intervention mission. [#6762]
+
 **Tiberian Dawn:**
 
 * Fixed unsellable comm centers on missions nod03a and nod03b. [#6769]
 * Fixed graphics glitches with the gunboat. [#6772]
+* Added objectives to GDI04 missions. [#6762]
 
 **Engine / Modding:**
 
