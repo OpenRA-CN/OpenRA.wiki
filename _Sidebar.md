@@ -19,6 +19,7 @@
  - [[Doing paradrops]]
  - [[Triggers]]
  - [[Setting a patrol]]
+ - [[Making production buildings]]
 * **[[Actor-Upgrades]]** :new:
 * **[[New-Lua-API]]**
 * [[Mapping]] :construction: 
