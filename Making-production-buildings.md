@@ -10,7 +10,7 @@ Barracks2: barr
 ```
 We have defined two barracks, to the left top and right top of the Pakistani construction yard. These will produce units from time to time.
 ## tutorialmap.lua
-In your lua file, first of all define what each barracks will produce.
+In your lua file, first of all define what each barracks will produce. Keep in mind that I am making this tutorial for the crossfire mod, I recommend using _"e1"_ and _"e3"_ only as the produce-able units if you are using the RA mod. 
 ```lua
 ProducedUnitTypes =
 {
@@ -145,3 +145,4 @@ WorldLoaded = function()
 	Utils.Do(ProducedUnitTypes, ProduceUnits)
 end
 ```
+- made by Umair Azfar Khan
