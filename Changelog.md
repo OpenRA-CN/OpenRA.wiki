@@ -3,6 +3,7 @@ Next Release
 **General Improvements (all mods):**
 
 * Fixed tanks not crushing sandbags, fences etc. when driving over them at certain angles. [#6767]
+* Fixed the loss of CTRL+NUMBER control groups when transforming units such as MCVs. [#6765]
 
 **Tiberian Dawn:**
 
