@@ -4,6 +4,7 @@ Next Release
 
 * Fixed tanks not crushing sandbags, fences etc. when driving over them at certain angles. [#6767]
 * Fixed the loss of CTRL+NUMBER control groups when transforming units such as MCVs. [#6765]
+* Overhauled the observer sidebar. [#6737]
 
 **Red Alert:**
 * Added objectives to the Intervention mission. [#6762]
