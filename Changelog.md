@@ -17,6 +17,7 @@ Next Release
 
 **Engine / Modding:**
 
+* Fixed maps with invalid rules not being recognized as such and crashing the game. They will be flagged in the lobby as incompatible instead. [#6788]
 * Improved memory usage. [#6758] 
 * Improved Lua error handling and logging. [#6776]
 * Added Lua API methods for building repairs, patrols, owner changes and unit production. [#6762]
