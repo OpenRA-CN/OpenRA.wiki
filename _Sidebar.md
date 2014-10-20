@@ -16,10 +16,10 @@
 * [[Palettes and Remaps]]
 * [[Map scripting]] (deprecated)
  - [[Creating a single player map]]
- - [[Doing paradrops]]
+ - [[Custom Paradrops on a Map]]
  - [[Triggers]]
  - [[Setting a patrol]]
- - [[Making production buildings]]
+ - [[Making Production Buildings on a Map]]
 * **[[Actor-Upgrades]]** :new:
 * **[[New-Lua-API]]**
 * [[Mapping]] :construction: 
