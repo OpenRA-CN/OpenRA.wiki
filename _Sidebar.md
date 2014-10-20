@@ -14,7 +14,7 @@
  - [[Adding Sounds]]
 * **[[Traits]]**
 * [[Palettes and Remaps]]
-* [[Map scripting]] (deprecated)
+* [[Map scripting]]
  - [[Creating a single player map]]
  - [[Custom Paradrops on a Map]]
  - [[Triggers]]
