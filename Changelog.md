@@ -9,6 +9,7 @@ Next Release
 **Red Alert:**
 * Added objectives to the Intervention mission. [#6762]
 * Added Monster Tank Madness mission. [#6552]
+* Added additional sound effects. [#6799]
 
 **Tiberian Dawn:**
 
