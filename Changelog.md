@@ -28,6 +28,7 @@ Next Release
 
 * Added a new `--generate-dps-table` command that will calculate damage per second data for each type of actor and export it to a .csv file. [#6534]
 * Added a `utility.cmd` script for better usability of the command line tool on Windows. [#6764]
+* Move the crash-detection under windows into an external launcher. [#6791] 
 
 playtest-20141012
 -----------------
