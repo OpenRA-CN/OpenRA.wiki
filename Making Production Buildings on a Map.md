@@ -1,6 +1,6 @@
 For this tutorial we will be adding two barracks and make them produce units. To start off, we first place the two buildings on our map. All buildings are actors, so we add two actors to the map. As always, we will be using the map from the last tutorial.
 ## Adding production buildings
-```lua
+```yaml
 Barracks1: barr
 	Location: 34,24
 	Owner: INDIA
@@ -33,7 +33,7 @@ ProduceUnits = function(t)
 end
 ```
 
-We then setup the production buildingsto be ready and to bind triggers to the produced units.
+We then setup the production buildings to be ready and to bind triggers to the produced units.
 ```lua
 SetupFactories = function()
 	Utils.Do(ProducedUnitTypes, function(pair)
@@ -42,7 +42,7 @@ SetupFactories = function()
 end
 ```
 
-Then, in the WorldLoaded function, setup the production facilities first by calling **SetupFactories()** and then make the factories produce units by calling **Utils.Do(ProducedUnitTypes, ProduceUnits)**.
+Then, in the `WorldLoaded` function, setup the production facilities first by calling **SetupFactories()** and then make the factories produce units by calling **Utils.Do(ProducedUnitTypes, ProduceUnits)**.
 
 As always, I am providing the complete code below. Keep in mind that in order to keep the code clean, I removed everything from tutorial 2,3 and 4. The code is not long however, so you will have no problem in figuring it out.
 ### Complete code
