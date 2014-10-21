@@ -3,6 +3,7 @@ Thanks to the community there is now an exhaustive documentation on the game fil
 * [Audio specifications](http://vladan.bato.net/cnc/aud3.txt)
 * [Command & Conquer File Formats](http://vladan.bato.net/cnc/ccfiles4.txt)
 * [VQA File Format](http://vladan.bato.net/cnc/vqa_frmt.txt)
+* [HC-VQA File Format](http://multimedia.cx/HC-VQA.TXT)
 * [VQP File Format](http://xhp.xwis.net/documents/vqp_info.txt)
 * [Palette format](http://freecnc.org/dev/pal-format/)
 * [Fonts](http://xhp.xwis.net/documents/ccfonts.txt)
