@@ -83,6 +83,7 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>int OnEnteredFootprint(CPos[] cells, LuaFunction func)</strong></td><td>Call a function when a ground-based actor enters this cell footprint.Returns the trigger id for later removal using RemoveFootprintTrigger(int id).The callback function will be called as func(Actor a, int id).</td></tr>
 <tr><td align="right" width="50%"><strong>int OnExitedFootprint(CPos[] cells, LuaFunction func)</strong></td><td>Call a function when a ground-based actor leaves this cell footprint.Returns the trigger id for later removal using RemoveFootprintTrigger(int id).The callback function will be called as func(Actor a, int id).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnIdle(Actor a, LuaFunction func)</strong></td><td>Call a function each tick that the actor is idle. The callback function will be called as func(Actor self).</td></tr>
+<tr><td align="right" width="50%"><strong>void OnInfiltrated(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is infiltrated. The callback function will be called as func(Actor self, Actor infiltrator).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnKilled(Actor a, LuaFunction func)</strong></td><td>Call a function when the actor is killed. The callback function will be called as func(Actor self, Actor killer).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnObjectiveAdded(Player player, LuaFunction func)</strong></td><td>Call a function when this player is assigned a new objective. The callback function will be called as func(Player player, int objectiveID).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnObjectiveCompleted(Player player, LuaFunction func)</strong></td><td>Call a function when this player completes an objective. The callback function will be called as func(Player player, int objectiveID).</td></tr>
@@ -130,28 +131,28 @@ Fly an attack against the target actor.
 </td><td>
 Move to a cell, but stop and attack anything within range on the way. closeEnough defines an optional range (in cells) that will be considered close enough to complete the activity.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Hunt()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Seek out and attack nearby targets.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Patrol(CPos[] waypoints, bool loop = True, int wait = 0)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Patrol along a set of given waypoints.  The action is repeated by default, and the actor will wait for `wait` ticks at each waypoint.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void PatrolUntil(CPos[] waypoints, LuaFunction func, int wait = 0)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Patrol along a set of given waypoints until a condition becomes true. The actor will wait for `wait` ticks at each waypoint.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">General</th></tr>
@@ -212,6 +213,12 @@ Specifies whether the actor is idle (not performing any activities).
 <tr><td width="50%" align="right"><strong>bool IsInWorld { get; set; }</strong>
 </td><td>
 Specifies whether the actor is in the world.
+</td></tr>
+<tr><td width="50%" align="right"><strong>void Kill()</strong>
+</td><td>
+Kill the actor.
+<br />
+<b>Requires Trait:</b> Health
 </td></tr>
 <tr><td width="50%" align="right"><strong>CPos Location { get; }</strong>
 </td><td>
@@ -402,6 +409,16 @@ Command transport to unload passengers.
 </td></tr>
 </table>
 <h3>Player Properties / Commands</h3>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">Diplomacy</th></tr>
+<tr><td width="50%" align="right"><strong>bool IsAlliedWith(Player targetPlayer)</strong>
+</td><td>
+Returns true if the player is allied with the other player.
+</td></tr>
+<tr><td width="50%" align="right"><strong>void SetStance(Player targetPlayer, string newStance)</strong>
+</td><td>
+Changes the current stance of the player against the target player. Allowed keywords for new stance: Ally, Neutral, Enemy.
+</td></tr>
+</table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">MissionObjectives</th></tr>
 <tr><td width="50%" align="right"><strong>int AddPrimaryObjective(string description)</strong>
 <br /><em>Queued Activity</em>
@@ -464,13 +481,13 @@ The player's name.
 </td><td>
 Build the specified set of actors using classic (RA-style) production queues. The function will return true if production could be started, false otherwise. If an actionFunc is given, it will be called as actionFunc(Actor[] actors) once production of all actors has been completed.  The actors array is guaranteed to only contain alive actors.
 <br />
-<b>Requires Traits:</b> ScriptTriggers, ClassicProductionQueue
+<b>Requires Traits:</b> ClassicProductionQueue, ScriptTriggers
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsProducing(string actorType)</strong>
 </td><td>
 Checks whether the player is currently producing anything on the queue that produces this type of actor.
 <br />
-<b>Requires Traits:</b> ScriptTriggers, ClassicProductionQueue
+<b>Requires Traits:</b> ClassicProductionQueue, ScriptTriggers
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Resources</th></tr>
