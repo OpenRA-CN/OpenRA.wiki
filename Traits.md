@@ -2,13 +2,27 @@ This documentation is aimed at modders. It displays all traits with default valu
 
 * [DeadBuildingState](#deadbuildingstate)
 * [TiberiumRefinery](#tiberiumrefinery)
-* [WithFire](#withfire)
 * [PoisonedByTiberium](#poisonedbytiberium)
 * [IonCannonPower](#ioncannonpower)
+* [WithFire](#withfire)
 * [WithCargo](#withcargo)
+* [WithRoof](#withroof)
 * [SpawnViceroid](#spawnviceroid)
 * [ProductionAirdrop](#productionairdrop)
-* [WithRoof](#withroof)
+* [ResourceClaimLayer](#resourceclaimlayer)
+* [SmudgeLayer](#smudgelayer)
+* [RadarPings](#radarpings)
+* [PlayMusicOnMapLoad](#playmusiconmapload)
+* [PaletteFromFile](#palettefromfile)
+* [RallyPoint](#rallypoint)
+* [DevCommands](#devcommands)
+* [HelpCommand](#helpcommand)
+* [ChatCommands](#chatcommands)
+* [PlayerCommands](#playercommands)
+* [Contrail](#contrail)
+* [ProvidesRadar](#providesradar)
+* [JamsRadar](#jamsradar)
+* [JamsMissiles](#jamsmissiles)
 * [PaletteFromScaledPalette](#palettefromscaledpalette)
 * [D2kResourceLayer](#d2kresourcelayer)
 * [ThrowsShrapnel](#throwsshrapnel)
@@ -19,7 +33,7 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [FreeActor](#freeactor)
 * [SupplyTruck](#supplytruck)
 * [TargetableSubmarine](#targetablesubmarine)
-* [Contrail](#contrail)
+* [UpgradeOverlay](#upgradeoverlay)
 * [DisabledOverlay](#disabledoverlay)
 * [FrozenUnderFog](#frozenunderfog)
 * [HiddenUnderFog](#hiddenunderfog)
@@ -36,25 +50,16 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [C4Demolition](#c4demolition)
 * [Sellable](#sellable)
 * [TakeCover](#takecover)
-* [ProvidesRadar](#providesradar)
-* [JamsRadar](#jamsradar)
 * [BlocksBullets](#blocksbullets)
 * [Cloak](#cloak)
 * [Bridge](#bridge)
+* [WithRangeCircle](#withrangecircle)
 * [ScaredyCat](#scaredycat)
-* [DevCommands](#devcommands)
-* [HelpCommand](#helpcommand)
-* [ChatCommands](#chatcommands)
-* [PlayerCommands](#playercommands)
 * [ChronoshiftPaletteEffect](#chronoshiftpaletteeffect)
 * [BuildableTerrainLayer](#buildableterrainlayer)
 * [DomainIndex](#domainindex)
-* [ResourceClaimLayer](#resourceclaimlayer)
-* [SmudgeLayer](#smudgelayer)
-* [RadarPings](#radarpings)
 * [ResourceLayer](#resourcelayer)
 * [PathfinderDebugOverlay](#pathfinderdebugoverlay)
-* [PlayMusicOnMapLoad](#playmusiconmapload)
 * [Invulnerable](#invulnerable)
 * [ProductionBar](#productionbar)
 * [ProductionQueueFromSelection](#productionqueuefromselection)
@@ -62,6 +67,7 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [Fake](#fake)
 * [Guard](#guard)
 * [Guardable](#guardable)
+* [UpgradeActorsNear](#upgradeactorsnear)
 * [NukePaletteEffect](#nukepaletteeffect)
 * [RadarColorFromTerrain](#radarcolorfromterrain)
 * [Mine](#mine)
@@ -69,18 +75,20 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [CaptureNotification](#capturenotification)
 * [TransformOnCapture](#transformoncapture)
 * [AttackBomber](#attackbomber)
+* [KillsSelf](#killsself)
 * [StartGameNotification](#startgamenotification)
 * [ActorLostNotification](#actorlostnotification)
 * [BaseBuilding](#basebuilding)
 * [ExternalCapturableBar](#externalcapturablebar)
 * [HarvesterHuskModifier](#harvesterhuskmodifier)
+* [InvulnerabilityUpgrade](#invulnerabilityupgrade)
 * [ThrowsParticle](#throwsparticle)
 * [Production](#production)
 * [Exit](#exit)
 * [SupportPowerChargeBar](#supportpowerchargebar)
 * [ChronoshiftPower](#chronoshiftpower)
 * [ParatroopersPower](#paratrooperspower)
-* [IronCurtainPower](#ironcurtainpower)
+* [GrantUpgradePower](#grantupgradepower)
 * [GpsWatcher](#gpswatcher)
 * [GpsPower](#gpspower)
 * [SupportPowerManager](#supportpowermanager)
@@ -100,10 +108,10 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [TransformOnPassenger](#transformonpassenger)
 * [SelfHealing](#selfhealing)
 * [AcceptsSupplies](#acceptssupplies)
-* [RemoveOnConditions](#removeonconditions)
 * [PaletteFromRGBA](#palettefromrgba)
 * [LoadWidgetAtGameStart](#loadwidgetatgamestart)
 * [AutoHeal](#autoheal)
+* [DisableUpgrade](#disableupgrade)
 * [AnnounceOnBuild](#announceonbuild)
 * [ParaDrop](#paradrop)
 * [SeedsResource](#seedsresource)
@@ -130,6 +138,7 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [StrategicVictoryConditions](#strategicvictoryconditions)
 * [AutoTarget](#autotarget)
 * [AutoTargetIgnore](#autotargetignore)
+* [UpgradeManager](#upgrademanager)
 * [ExternalCaptures](#externalcaptures)
 * [ProximityCapturable](#proximitycapturable)
 * [PrimaryBuilding](#primarybuilding)
@@ -143,14 +152,12 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [Demolishable](#demolishable)
 * [ClonesProducedUnits](#clonesproducedunits)
 * [SmokeTrailWhenDamaged](#smoketrailwhendamaged)
-* [JamsMissiles](#jamsmissiles)
 * [RenderJammerCircle](#renderjammercircle)
 * [MPStartUnits](#mpstartunits)
 * [Cloneable](#cloneable)
 * [RepairsUnits](#repairsunits)
 * [Cargo](#cargo)
 * [BridgeLayer](#bridgelayer)
-* [PaletteFromFile](#palettefromfile)
 * [SpawnMPUnits](#spawnmpunits)
 * [Transforms](#transforms)
 * [Husk](#husk)
@@ -176,16 +183,14 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [Immobile](#immobile)
 * [Parachutable](#parachutable)
 * [LeavesHusk](#leaveshusk)
-* [RallyPoint](#rallypoint)
 * [GlobalUpgradable](#globalupgradable)
 * [RenderShroudCircle](#rendershroudcircle)
 * [DisguiseToolTip](#disguisetooltip)
 * [Disguise](#disguise)
 * [IgnoresDisguise](#ignoresdisguise)
 * [Valued](#valued)
+* [TimedUpgradeBar](#timedupgradebar)
 * [RenderDetectionCircle](#renderdetectioncircle)
-* [ScriptInvulnerable](#scriptinvulnerable)
-* [IronCurtainable](#ironcurtainable)
 * [Capturable](#capturable)
 * [CloakPaletteEffect](#cloakpaletteeffect)
 * [AnnounceOnKill](#announceonkill)
@@ -241,7 +246,7 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [RepairableBuilding](#repairablebuilding)
 * [SupportPowerCrateAction](#supportpowercrateaction)
 * [GiveUnitCrateAction](#giveunitcrateaction)
-* [UnitUpgradeCrateAction](#unitupgradecrateaction)
+* [GrantUpgradeCrateAction](#grantupgradecrateaction)
 * [DuplicateUnitCrateAction](#duplicateunitcrateaction)
 * [GiveMcvCrateAction](#givemcvcrateaction)
 * [HealUnitsCrateAction](#healunitscrateaction)
@@ -304,8 +309,6 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [WithCrumbleOverlay](#withcrumbleoverlay)
 * [WithDockingOverlay](#withdockingoverlay)
 * [WithBuildingPlacedOverlay](#withbuildingplacedoverlay)
-* [LuaScriptInterface](#luascriptinterface)
-* [LuaScriptEvents](#luascriptevents)
 * [LuaScript](#luascript)
 * [ScriptTriggers](#scripttriggers)
 * [EditorAppearance](#editorappearance)
@@ -352,17 +355,6 @@ Requires traits: `Health`, `RenderSimple`.
 <tr><td>DockAngle</td><td>64</td><td>Integer</td><td></td></tr>
 </table>
 
-### WithFire
-Renders a flame sprite on top of the actor.
-
-
-Requires trait: `RenderSprites`.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>StartSequence</td><td>fire-start</td><td>String</td><td></td></tr>
-<tr><td>LoopSequence</td><td>fire-loop</td><td>String</td><td></td></tr>
-</table>
-
 ### PoisonedByTiberium
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
@@ -402,6 +394,17 @@ Requires trait: `RenderSprites`.
 <tr><td>OrderName</td><td>IonCannonPowerInfoOrder</td><td>String</td><td></td></tr>
 </table>
 
+### WithFire
+Renders a flame sprite on top of the actor.
+
+
+Requires trait: `RenderSprites`.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>StartSequence</td><td>fire-start</td><td>String</td><td></td></tr>
+<tr><td>LoopSequence</td><td>fire-loop</td><td>String</td><td></td></tr>
+</table>
+
 ### WithCargo
 Renders the cargo loaded into the unit.
 
@@ -411,6 +414,16 @@ Requires trait: `Cargo`.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>LocalOffset</td><td></td><td>Multiple 3D World Vector</td><td>Cargo position relative to turret or body. (forward, right, up) triples </td></tr>
 <tr><td>DisplayTypes</td><td></td><td>Multiple String</td><td>Passenger CargoType to display. </td></tr>
+</table>
+
+### WithRoof
+Provides an overlay for the Tiberian Dawn hover craft.
+
+
+Requires trait: `RenderSprites`.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>roof</td><td>String</td><td></td></tr>
 </table>
 
 ### SpawnViceroid
@@ -431,14 +444,93 @@ Deliver the unit in production via skylift.
 <tr><td>Produces</td><td></td><td>Multiple String</td><td>e.g. Infantry, Vehicles, Aircraft, Buildings </td></tr>
 </table>
 
-### WithRoof
-Provides an overlay for the Tiberian Dawn hover craft.
+### ResourceClaimLayer
+Allows harvesters to coordinate their operations. Attach this to the world actor.
 
-
-Requires trait: `RenderSprites`.
+### SmudgeLayer
+Attach this to the world actor.
+Order of the layers defines the Z sorting.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>roof</td><td>String</td><td></td></tr>
+<tr><td>Type</td><td>Scorch</td><td>String</td><td></td></tr>
+<tr><td>Sequence</td><td>scorch</td><td>String</td><td>Sprite sequence name </td></tr>
+<tr><td>SmokePercentage</td><td>25</td><td>Integer</td><td></td></tr>
+<tr><td>SmokeType</td><td>smoke_m</td><td>String</td><td>Sprite sequence name </td></tr>
+<tr><td>Palette</td><td>terrain</td><td>String</td><td></td></tr>
+</table>
+
+### RadarPings
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>FromRadius</td><td>200</td><td>Integer</td><td></td></tr>
+<tr><td>ToRadius</td><td>15</td><td>Integer</td><td></td></tr>
+<tr><td>ShrinkSpeed</td><td>4</td><td>Integer</td><td></td></tr>
+<tr><td>RotationSpeed</td><td>0.12</td><td>Real Number</td><td></td></tr>
+</table>
+
+### PlayMusicOnMapLoad
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Music</td><td></td><td>String</td><td></td></tr>
+<tr><td>Loop</td><td>False</td><td>Boolean</td><td></td></tr>
+</table>
+
+### PaletteFromFile
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Name</td><td></td><td>String</td><td>internal palette name </td></tr>
+<tr><td>Tileset</td><td></td><td>String</td><td>If defined, load the palette only for this tileset. </td></tr>
+<tr><td>Filename</td><td></td><td>String</td><td>filename to load </td></tr>
+<tr><td>ShadowIndex</td><td></td><td>Multiple Integer</td><td>Map listed indices to shadow. Ignores previous color. </td></tr>
+<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td></td></tr>
+</table>
+
+### RallyPoint
+Used to waypoint units after production or repair is finished.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>RallyPoint</td><td>1,3</td><td>2D Cell Vector</td><td></td></tr>
+<tr><td>IndicatorPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
+</table>
+
+### DevCommands
+Enables developer cheats via the chatbox. Attach this to the world actor.
+
+### HelpCommand
+Shows a list of available commands in the chatbox. Attach this to the world actor.
+
+### ChatCommands
+Enables commands triggered by typing them into the chatbox. Attach this to the world actor.
+
+### PlayerCommands
+Allows the player to pause or surrender the game via the chatbox. Attach this to the world actor.
+
+### Contrail
+Draw a colored contrail behind this actor when they move.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
+<tr><td>TrailLength</td><td>25</td><td>Integer</td><td>Measured in pixels. </td></tr>
+<tr><td>Color</td><td>255,255,255,255</td><td>Color</td><td>RGB color of the contrail. </td></tr>
+<tr><td>UsePlayerColor</td><td>True</td><td>Boolean</td><td>Use player remap color instead of a custom color? </td></tr>
+</table>
+
+### ProvidesRadar
+This actor enables the radar minimap.
+
+### JamsRadar
+When an actor with this trait is in range of an actor with ProvidesRadar, it will temporarily disable the radar minimap for the enemy player.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Range</td><td>0</td><td>Integer</td><td>Range for jamming. </td></tr>
+</table>
+
+### JamsMissiles
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Range</td><td>0</td><td>Integer</td><td></td></tr>
+<tr><td>AlliedMissiles</td><td>True</td><td>Boolean</td><td></td></tr>
+<tr><td>Chance</td><td>100</td><td>Integer</td><td></td></tr>
 </table>
 
 ### PaletteFromScaledPalette
@@ -535,14 +627,12 @@ Requires trait: `Cloak`.
 <tr><td>RequiresForceFire</td><td>False</td><td>Boolean</td><td></td></tr>
 </table>
 
-### Contrail
-Draw a colored contrail behind this actor when they move.
+### UpgradeOverlay
+Display a colored overlay when a timed upgrade is active.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
-<tr><td>TrailLength</td><td>25</td><td>Integer</td><td>Measured in pixels. </td></tr>
-<tr><td>Color</td><td>255,255,255,255</td><td>Color</td><td>RGB color of the contrail. </td></tr>
-<tr><td>UsePlayerColor</td><td>True</td><td>Boolean</td><td>Use player remap color instead of a custom color? </td></tr>
+<tr><td>RequiresUpgrade</td><td></td><td>String</td><td>Upgrade that is required before this overlay is rendered </td></tr>
+<tr><td>Palette</td><td>invuln</td><td>String</td><td>Palette to use when rendering the overlay </td></tr>
 </table>
 
 ### DisabledOverlay
@@ -568,6 +658,9 @@ This actor can enter Cargo actors.
 <tr><td>CargoType</td><td></td><td>String</td><td></td></tr>
 <tr><td>PipType</td><td>Green</td><td>PipType</td><td></td></tr>
 <tr><td>Weight</td><td>1</td><td>Integer</td><td></td></tr>
+<tr><td>AlternateTransportsMode</td><td>Force</td><td>AlternateTransportsMode</td><td>Use to set when to use alternate transports (Never, Force, Default, Always). Force - use force move modifier (Alt) to enable. Default - use force move modifier (Alt) to disable. </td></tr>
+<tr><td>MaxAlternateTransportAttempts</td><td>1</td><td>Integer</td><td>Number of retries using alternate transports. </td></tr>
+<tr><td>AlternateTransportScanRange</td><td>5632</td><td>1D World Range</td><td>Range from self for looking for an alternate transport (default: 5.5 cells). </td></tr>
 </table>
 
 ### ExternalCapturable
@@ -671,6 +764,7 @@ This actor is crushable.
 <tr><td>FlashesDelay</td><td>4</td><td>Integer</td><td>Delay before the flashing starts </td></tr>
 <tr><td>FlashInterval</td><td>4</td><td>Integer</td><td>Interval between each flash </td></tr>
 <tr><td>FlashDuration</td><td>3</td><td>Integer</td><td>Duration of each flash </td></tr>
+<tr><td>Voice</td><td>Attack</td><td>String</td><td>Voice string when planting explosive charges. </td></tr>
 </table>
 
 ### Sellable
@@ -692,18 +786,8 @@ Make the unit go prone when under attack, in an attempt to reduce damage.
 <tr><td>Turret</td><td>primary</td><td>String</td><td></td></tr>
 <tr><td>ROT</td><td>255</td><td>Integer</td><td>Rate of Turning </td></tr>
 <tr><td>InitialFacing</td><td>128</td><td>Integer</td><td></td></tr>
-<tr><td>AlignWhenIdle</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>RealignDelay</td><td>40</td><td>Integer</td><td>Number of ticks before turret is realigned. (-1 turns off realignment) </td></tr>
 <tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Muzzle position relative to turret or body. (forward, right, up) triples </td></tr>
-</table>
-
-### ProvidesRadar
-This actor enables the radar minimap.
-
-### JamsRadar
-When an actor with this trait is in range of an actor with ProvidesRadar, it will temporarily disable the radar minimap for the enemy player.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Range</td><td>0</td><td>Integer</td><td>Range for jamming. </td></tr>
 </table>
 
 ### BlocksBullets
@@ -743,6 +827,15 @@ Requires trait: `Health`.
 <tr><td>DemolishWeapon</td><td>Demolish</td><td>String</td><td>The name of the weapon to use when demolishing the bridge </td></tr>
 </table>
 
+### WithRangeCircle
+Renders an arbitrary circle when selected or placing a structure
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Type</td><td></td><td>String</td><td>Type of range circle. used to decide which circles to draw on other structures during building placement. </td></tr>
+<tr><td>Color</td><td>128,255,255,255</td><td>Color</td><td>Color of the circle </td></tr>
+<tr><td>Range</td><td>0</td><td>1D World Range</td><td>Range of the circle </td></tr>
+</table>
+
 ### ScaredyCat
 Makes the unit automatically run around when taking damage.
 <table>
@@ -751,18 +844,6 @@ Makes the unit automatically run around when taking damage.
 <tr><td>PanicSpeedModifier</td><td>200</td><td>Integer</td><td>Panic movement speed as a precentage of the normal speed. </td></tr>
 <tr><td>AttackPanicChance</td><td>20</td><td>Integer</td><td>Chance (out of 100) the unit has to enter panic mode when attacked. </td></tr>
 </table>
-
-### DevCommands
-Enables developer cheats via the chatbox. Attach this to the world actor.
-
-### HelpCommand
-Shows a list of available commands in the chatbox. Attach this to the world actor.
-
-### ChatCommands
-Enables commands triggered by typing them into the chatbox. Attach this to the world actor.
-
-### PlayerCommands
-Allows the player to pause or surrender the game via the chatbox. Attach this to the world actor.
 
 ### ChronoshiftPaletteEffect
 Apply palette full screen rotations during chronoshifts. Add this to the world actor.
@@ -774,30 +855,6 @@ Attach this to the world actor. Required for LaysTerrain to work.
 Identify untraversable regions of the map for faster pathfinding, especially with AI.
 This trait is required. Every mod needs it attached to the world actor.
 
-### ResourceClaimLayer
-Allows harvesters to coordinate their operations. Attach this to the world actor.
-
-### SmudgeLayer
-Attach this to the world actor.
-Order of the layers defines the Z sorting.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Type</td><td>Scorch</td><td>String</td><td></td></tr>
-<tr><td>Sequence</td><td>scorch</td><td>String</td><td>Sprite sequence name </td></tr>
-<tr><td>SmokePercentage</td><td>25</td><td>Integer</td><td></td></tr>
-<tr><td>SmokeType</td><td>smoke_m</td><td>String</td><td>Sprite sequence name </td></tr>
-<tr><td>Palette</td><td>terrain</td><td>String</td><td></td></tr>
-</table>
-
-### RadarPings
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>FromRadius</td><td>200</td><td>Integer</td><td></td></tr>
-<tr><td>ToRadius</td><td>15</td><td>Integer</td><td></td></tr>
-<tr><td>ShrinkSpeed</td><td>4</td><td>Integer</td><td></td></tr>
-<tr><td>RotationSpeed</td><td>0.12</td><td>Real Number</td><td></td></tr>
-</table>
-
 ### ResourceLayer
 Attach this to the world actor.
 Order of the layers defines the Z sorting.
@@ -807,13 +864,6 @@ Requires trait: `ResourceType`.
 
 ### PathfinderDebugOverlay
 Required for the A* PathDebug from DeveloperMode. Attach this to the world actor.
-
-### PlayMusicOnMapLoad
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Music</td><td></td><td>String</td><td></td></tr>
-<tr><td>Loop</td><td>False</td><td>Boolean</td><td></td></tr>
-</table>
 
 ### Invulnerable
 This unit cannot be damaged.
@@ -853,6 +903,18 @@ This unit can be guarded (followed and protected) by a Guard unit.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Range</td><td>2</td><td>Integer</td><td></td></tr>
+</table>
+
+### UpgradeActorsNear
+Applies an upgrade to actors within a specified range.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Upgrades</td><td></td><td>Multiple String</td><td>The upgrades to grant. </td></tr>
+<tr><td>Range</td><td>3072</td><td>1D World Range</td><td>The range to search for actors to upgrade. </td></tr>
+<tr><td>ValidStances</td><td>Ally</td><td>Stance</td><td>What diplomatic stances are affected. </td></tr>
+<tr><td>AffectsParent</td><td>False</td><td>Boolean</td><td>Grant the upgrades apply to this actor. </td></tr>
+<tr><td>EnableSound</td><td></td><td>String</td><td></td></tr>
+<tr><td>DisableSound</td><td></td><td>String</td><td></td></tr>
 </table>
 
 ### NukePaletteEffect
@@ -901,6 +963,13 @@ Tag trait for stuff that should not trigger mines.
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 </table>
 
+### KillsSelf
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>RequiresUpgrade</td><td></td><td>String</td><td>Enable only if this upgrade is enabled. </td></tr>
+<tr><td>RemoveInstead</td><td>False</td><td>Boolean</td><td>Remove the actor from the world (and destroy it) instead of killing it. </td></tr>
+</table>
+
 ### StartGameNotification
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
@@ -929,6 +998,12 @@ Requires trait: `Harvester`.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>FullHuskActor</td><td></td><td>String</td><td></td></tr>
 <tr><td>FullnessThreshold</td><td>50</td><td>Integer</td><td></td></tr>
+</table>
+
+### InvulnerabilityUpgrade
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>RequiresUpgrade</td><td>invulnerability</td><td>String</td><td></td></tr>
 </table>
 
 ### ThrowsParticle
@@ -1034,12 +1109,13 @@ Display the time remaining until the super weapon attached to the actor is ready
 <tr><td>OrderName</td><td>ParatroopersPowerInfoOrder</td><td>String</td><td></td></tr>
 </table>
 
-### IronCurtainPower
+### GrantUpgradePower
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Duration</td><td>10</td><td>Integer</td><td>Seconds </td></tr>
+<tr><td>Upgrades</td><td></td><td>Multiple String</td><td>The upgrades to apply. </td></tr>
+<tr><td>Duration</td><td>0</td><td>Integer</td><td>Duration of the upgrade (in ticks). Set to 0 for a permanent upgrade. </td></tr>
 <tr><td>Range</td><td>1</td><td>Integer</td><td>Cells </td></tr>
-<tr><td>IronCurtainSound</td><td>ironcur9.aud</td><td>String</td><td></td></tr>
+<tr><td>GrantUpgradeSound</td><td>ironcur9.aud</td><td>String</td><td></td></tr>
 <tr><td>ChargeTime</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
@@ -1060,7 +1136,7 @@ Display the time remaining until the super weapon attached to the actor is ready
 <tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
 <tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td></td></tr>
-<tr><td>OrderName</td><td>IronCurtainPowerInfoOrder</td><td>String</td><td></td></tr>
+<tr><td>OrderName</td><td>GrantUpgradePowerInfoOrder</td><td>String</td><td></td></tr>
 </table>
 
 ### GpsWatcher
@@ -1324,15 +1400,6 @@ Requires trait: `Health`.
 ### AcceptsSupplies
 Tag trait for SupplyTruck: actors.
 
-### RemoveOnConditions
-Destroys the actor after a specified number of ticks if all conditions are met.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Prerequisites</td><td></td><td>Multiple String</td><td>Prerequisites required before removal </td></tr>
-<tr><td>Delay</td><td>0</td><td>Integer</td><td>Delay until it starts checking if you have the prerequisites 0 = Removal attempted on AddedToWorld </td></tr>
-<tr><td>KillInstead</td><td>False</td><td>Boolean</td><td>Should the trait kill instead of destroy? </td></tr>
-</table>
-
 ### PaletteFromRGBA
 Creates a single color palette without any base palette file.
 <table>
@@ -1359,7 +1426,14 @@ Used together with AttackMedic: to make the healer do it's job automatically to 
 
 Requires trait: `AttackBase`.
 
+### DisableUpgrade
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>RequiresUpgrade</td><td>disable</td><td>String</td><td></td></tr>
+</table>
+
 ### AnnounceOnBuild
+Play the Build voice of this actor when trained.
 
 ### ParaDrop
 This unit can spawn and eject other actors while flying.
@@ -1418,6 +1492,10 @@ Shown in the build palette widget.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>Name</td><td></td><td>String</td><td></td></tr>
+<tr><td>GenericName</td><td></td><td>String</td><td>An optional generic name (i.e. "Soldier" or "Structure")to be shown to chosen players. </td></tr>
+<tr><td>GenericStancePrefix</td><td>True</td><td>Boolean</td><td>Prefix generic tooltip name with 'Enemy' or 'Allied'. </td></tr>
+<tr><td>GenericVisibility</td><td>None</td><td>Stance</td><td>Player stances that the generic name should be shown to. </td></tr>
+<tr><td>ShowOwnerRow</td><td>True</td><td>Boolean</td><td>Show the actor's owner and their faction flag </td></tr>
 <tr><td>Icon</td><td>icon</td><td>String</td><td>Sequence of the actor that contains the cameo. </td></tr>
 </table>
 
@@ -1593,6 +1671,8 @@ Requires trait: `AttackBase`.
 ### AutoTargetIgnore
 Will not get automatically targeted by enemy (like walls)
 
+### UpgradeManager
+
 ### ExternalCaptures
 This actor can capture other actors which have the ExternalCapturable: trait.
 <table>
@@ -1696,14 +1776,6 @@ Requires traits: `Exit`, `Production`.
 <tr><td>MinDamage</td><td>Heavy</td><td>DamageState</td><td></td></tr>
 </table>
 
-### JamsMissiles
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Range</td><td>0</td><td>Integer</td><td></td></tr>
-<tr><td>AlliedMissiles</td><td>True</td><td>Boolean</td><td></td></tr>
-<tr><td>Chance</td><td>100</td><td>Integer</td><td></td></tr>
-</table>
-
 ### RenderJammerCircle
 
 ### MPStartUnits
@@ -1751,16 +1823,6 @@ This actor can transport Passenger actors.
 <tr><td>Bridges</td><td>bridge1, bridge2</td><td>Multiple String</td><td></td></tr>
 </table>
 
-### PaletteFromFile
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Name</td><td></td><td>String</td><td>internal palette name </td></tr>
-<tr><td>Tileset</td><td></td><td>String</td><td>If defined, load the palette only for this tileset. </td></tr>
-<tr><td>Filename</td><td></td><td>String</td><td>filename to load </td></tr>
-<tr><td>ShadowIndex</td><td></td><td>Multiple Integer</td><td>Map listed indices to shadow. Ignores previous color. </td></tr>
-<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td></td></tr>
-</table>
-
 ### SpawnMPUnits
 Spawn base actor at the spawnpoint and support units in an annulus around the base actor. Both are defined at MPStartUnits. Attach this to the world actor.
 
@@ -1798,6 +1860,7 @@ Actor becomes a specified actor type when this trait is triggered.
 <tr><td>Queue</td><td></td><td>Multiple String</td><td>Production queue(s) that can produce this. </td></tr>
 <tr><td>BuildAtProductionType</td><td></td><td>String</td><td>Override the production structure type (from the Production Produces list) that this unit should be built at. </td></tr>
 <tr><td>BuildLimit</td><td>0</td><td>Integer</td><td>Disable production when there are more than this many of this actor on the battlefield. Set to 0 to disable. </td></tr>
+<tr><td>InitialActivity</td><td></td><td>String</td><td>What the unit should start doing. Warning: If this is not a harvester it will break if you use FindResources. </td></tr>
 <tr><td>BuildPaletteOrder</td><td>9999</td><td>Integer</td><td></td></tr>
 </table>
 
@@ -1807,7 +1870,7 @@ Actor becomes a specified actor type when this trait is triggered.
 <tr><td>Turret</td><td>primary</td><td>String</td><td></td></tr>
 <tr><td>ROT</td><td>255</td><td>Integer</td><td>Rate of Turning </td></tr>
 <tr><td>InitialFacing</td><td>128</td><td>Integer</td><td></td></tr>
-<tr><td>AlignWhenIdle</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>RealignDelay</td><td>40</td><td>Integer</td><td>Number of ticks before turret is realigned. (-1 turns off realignment) </td></tr>
 <tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Muzzle position relative to turret or body. (forward, right, up) triples </td></tr>
 </table>
 
@@ -1829,6 +1892,8 @@ Requires trait: `AttackBase`.
 <tr><td>MuzzleSequence</td><td></td><td>String</td><td>Muzzle flash sequence to render </td></tr>
 <tr><td>MuzzlePalette</td><td>effect</td><td>String</td><td>Palette to render Muzzle flash sequence in </td></tr>
 <tr><td>MuzzleSplitFacings</td><td>0</td><td>Integer</td><td>Use multiple muzzle images if non-zero </td></tr>
+<tr><td>RequiresUpgrade</td><td></td><td>String</td><td>Enable only if this upgrade is enabled. </td></tr>
+<tr><td>RestrictedByUpgrade</td><td></td><td>String</td><td>Disable if this upgrade is enabled. </td></tr>
 </table>
 
 ### ShroudRenderer
@@ -1928,6 +1993,7 @@ You get money for playing this actor.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Mine</td><td>minv</td><td>String</td><td></td></tr>
 <tr><td>RearmBuildings</td><td>fix</td><td>Multiple String</td><td></td></tr>
+<tr><td>RearmSound</td><td>minelay1.aud</td><td>String</td><td></td></tr>
 <tr><td>MinefieldDepth</td><td>1.5</td><td>Real Number</td><td></td></tr>
 </table>
 
@@ -1995,15 +2061,8 @@ Can be paradropped by a ParaDrop actor.
 <tr><td>HuskActor</td><td></td><td>String</td><td></td></tr>
 </table>
 
-### RallyPoint
-Used to waypoint units after production or repair is finished.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>RallyPoint</td><td>1,3</td><td>2D Cell Vector</td><td></td></tr>
-<tr><td>IndicatorPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
-</table>
-
 ### GlobalUpgradable
+Requires trait: `UpgradeManager`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Upgrades</td><td></td><td>Multiple String</td><td></td></tr>
@@ -2021,6 +2080,10 @@ Requires trait: `Disguise`.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>Name</td><td></td><td>String</td><td></td></tr>
+<tr><td>GenericName</td><td></td><td>String</td><td>An optional generic name (i.e. "Soldier" or "Structure")to be shown to chosen players. </td></tr>
+<tr><td>GenericStancePrefix</td><td>True</td><td>Boolean</td><td>Prefix generic tooltip name with 'Enemy' or 'Allied'. </td></tr>
+<tr><td>GenericVisibility</td><td>None</td><td>Stance</td><td>Player stances that the generic name should be shown to. </td></tr>
+<tr><td>ShowOwnerRow</td><td>True</td><td>Boolean</td><td>Show the actor's owner and their faction flag </td></tr>
 <tr><td>Icon</td><td>icon</td><td>String</td><td>Sequence of the actor that contains the cameo. </td></tr>
 </table>
 
@@ -2035,18 +2098,24 @@ How much the unit is worth.
 <tr><td>Cost</td><td>0</td><td>Integer</td><td>Used in production, but also for bounties so remember to set it > 0 even for NPCs. </td></tr>
 </table>
 
+### TimedUpgradeBar
+Visualizes the remaining time for an upgrade.
+
+
+Requires trait: `UpgradeManager`.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Upgrade</td><td></td><td>String</td><td>Upgrade that this bar corresponds to </td></tr>
+<tr><td>Color</td><td>255,255,0,0</td><td>Color</td><td></td></tr>
+</table>
+
 ### RenderDetectionCircle
-
-### ScriptInvulnerable
-Allows map scripts to make this actor invulnerable via actor.Invulnerable = true.
-
-### IronCurtainable
 
 ### Capturable
 This actor can be captured by a unit with Captures: trait.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Type</td><td>building</td><td>String</td><td>Type of actor (the Captures: trait defines what Types it can capture). </td></tr>
+<tr><td>Type</td><td>building</td><td>String</td><td>Type listed under Types in Captures: trait of actors that can capture this). </td></tr>
 <tr><td>AllowAllies</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>AllowNeutral</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>AllowEnemies</td><td>True</td><td>Boolean</td><td></td></tr>
@@ -2057,6 +2126,11 @@ This actor can be captured by a unit with Captures: trait.
 ### CloakPaletteEffect
 
 ### AnnounceOnKill
+Play the Kill voice of this actor when eliminating enemies.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Interval</td><td>5</td><td>Integer</td><td>Minimum duration (in seconds) between sound events. </td></tr>
+</table>
 
 ### BridgeHut
 
@@ -2136,7 +2210,7 @@ Attach this to the player actor to collect observer stats.
 Attach this to a unit to update observer stats.
 
 ### ClassicProductionQueue
-Attach this to the world actor (not a building!) to define a new shared build queue.
+Attach this to the player actor (not a building!) to define a new shared build queue.
 Will only work together with the Production: trait on the actor that actually does the production.
 You will also want to add PrimaryBuildings: to let the user choose where new units should exit.
 
@@ -2190,16 +2264,23 @@ at the same time. Will only work together with the Production: trait.
 </table>
 
 ### BaseAttackNotifier
+Plays an audio notification and shows a radar ping when a building is attacked.
+Attach this to the player actor.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>NotifyInterval</td><td>30</td><td>Integer</td><td></td></tr>
+<tr><td>NotifyInterval</td><td>30</td><td>Integer</td><td>Minimum duration (in seconds) between notification events. </td></tr>
 <tr><td>RadarPingColor</td><td>255,255,0,0</td><td>Color</td><td></td></tr>
-<tr><td>RadarPingDuration</td><td>250</td><td>Integer</td><td></td></tr>
+<tr><td>RadarPingDuration</td><td>250</td><td>Integer</td><td>Length of time (in ticks) to display a location ping in the minimap. </td></tr>
+<tr><td>Notification</td><td>BaseAttack</td><td>String</td><td>The audio notification type to play. </td></tr>
 </table>
 
 ### TechTree
+Manages build limits and pre-requisites.
+ Attach this to the player actor.
 
 ### PlaceBuilding
+Allows to execute build orders.
+ Attach this to the player actor.
 
 ### GlobalUpgradeManager
 Attach this to the player actor.
@@ -2208,11 +2289,14 @@ Attach this to the player actor.
 Requires trait: `TechTree`.
 
 ### HarvesterAttackNotifier
+Plays an audio notification and shows a radar ping when a harvester is attacked.
+Attach this to the player actor.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>NotifyInterval</td><td>30</td><td>Integer</td><td></td></tr>
+<tr><td>NotifyInterval</td><td>30</td><td>Integer</td><td>Minimum duration (in seconds) between notification events. </td></tr>
 <tr><td>RadarPingColor</td><td>255,255,0,0</td><td>Color</td><td></td></tr>
-<tr><td>RadarPingDuration</td><td>250</td><td>Integer</td><td></td></tr>
+<tr><td>RadarPingDuration</td><td>250</td><td>Integer</td><td>Length of time (in ticks) to display a location ping in the minimap. </td></tr>
+<tr><td>Notification</td><td>HarvesterAttack</td><td>String</td><td>The audio notification type to play. </td></tr>
 </table>
 
 ### EjectOnDeath
@@ -2237,6 +2321,7 @@ Requires trait: `RenderSprites`.
 </table>
 
 ### Reservable
+Reserve landing places for aircraft.
 
 ### PaletteFromR8
 <table>
@@ -2515,11 +2600,12 @@ Spawns units when collected.
 <tr><td>ExcludedActorTypes</td><td></td><td>Multiple String</td><td>Actor types that this crate action will not occur for. </td></tr>
 </table>
 
-### UnitUpgradeCrateAction
+### GrantUpgradeCrateAction
 Grants an upgrade to the collector.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Upgrades</td><td></td><td>Multiple String</td><td>The upgrade to grant. </td></tr>
+<tr><td>Upgrades</td><td></td><td>Multiple String</td><td>The upgrades to apply. </td></tr>
+<tr><td>Duration</td><td>0</td><td>Integer</td><td>Duration of the upgrade (in ticks). Set to 0 for a permanent upgrade. </td></tr>
 <tr><td>Range</td><td>3</td><td>1D World Range</td><td>The range to search for extra collectors in. Extra collectors will also be granted the crate action. </td></tr>
 <tr><td>MaxExtraCollectors</td><td>4</td><td>Integer</td><td>The maximum number of extra collectors to grant the crate action to. -1 = no limit </td></tr>
 <tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
@@ -2619,6 +2705,8 @@ This structure can be infiltrated causing funds to be stolen.
 </table>
 
 ### PathFinder
+Calculates routes for mobile units based on the A* search algorithm.
+ Attach this to the world actor.
 
 ### Mobile
 Unit is able to move.
@@ -3182,19 +3270,6 @@ Requires trait: `RenderSprites`.
 <tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 </table>
 
-### LuaScriptInterface
-Part of the legacy Lua API.
-
-
-Requires trait: `SpawnMapActors`.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>LuaScripts</td><td></td><td>Multiple String</td><td></td></tr>
-</table>
-
-### LuaScriptEvents
-Part of the legacy Lua API.
-
 ### LuaScript
 Part of the new Lua API.
 
@@ -3310,8 +3385,9 @@ Can be used to make a unit partly uncontrollable by the player.
 ### Health
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>HP</td><td>0</td><td>Integer</td><td></td></tr>
+<tr><td>HP</td><td>0</td><td>Integer</td><td>HitPoints </td></tr>
 <tr><td>Radius</td><td>426</td><td>1D World Range</td><td>Physical size of the unit used for damage calculations.  Impacts within this radius apply full damage </td></tr>
+<tr><td>NotifyAppliedDamage</td><td>True</td><td>Boolean</td><td>Don't trigger interfaces such as AnnounceOnKill. </td></tr>
 </table>
 
 ### Armor
