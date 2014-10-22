@@ -3,6 +3,7 @@ Next Release
 **General Improvements (all mods):**
 
 * Fixed a crash when double-clicking a replay with an unknown map. [#6800]
+* Fixed missing slider thumb button. [#6814]
 
 playtest-20141020
 -----------------
