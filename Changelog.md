@@ -5,7 +5,12 @@ Next Release
 * Fixed a crash when double-clicking a replay with an unknown map. [#6800]
 * Fixed missing slider thumb button. [#6814]
 
+**Red Alert:**
+
+* Added mission Allies03a. [#6748]
+
 **Map editor:**
+
 * Fixed crashes when encountering unknown tile templates. [#6824]
 
 playtest-20141020
