@@ -9,6 +9,10 @@ Next Release
 
 * Added mission Allies03a. [#6748]
 
+**Tiberian Dawn:**
+
+* Increased Recon Bike cost from 500$ to 600$. [#6825]
+
 **Map editor:**
 
 * Fixed crashes when encountering unknown tile templates. [#6824]
