@@ -11,7 +11,8 @@ Next Release
 
 **Tiberian Dawn:**
 
-* Increased Recon Bike cost from 500$ to 600$. [#6825]
+* Added more polishing to scripted missions. [#6835]
+* Changed Recon Bike cost from 500$ to 600$. [#6825]
 
 **Map editor:**
 
