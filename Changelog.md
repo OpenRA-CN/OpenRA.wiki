@@ -5,6 +5,7 @@ Next Release
 * Fixed a crash when double-clicking a replay with an unknown map. [#6800]
 * Fixed missing slider thumb button. [#6814]
 * Fixed being able to start missions with invalid rules. [#6832]
+* Fixed passengers revealing shroud at their original position when exiting from a transport. [#6838]
 
 **Red Alert:**
 
