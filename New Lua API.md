@@ -37,13 +37,17 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>CVec New(int x, int y)</strong></td><td>Create a new CVec with the specified coordinates.</td></tr>
 <tr><td align="right" width="50%"><strong>CVec Zero { get; }</strong></td><td>The cell zero-vector.</td></tr>
 </table>
-<table align="center" width="1024"><tr><th colspan="2" width="1024">Date</th></tr>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">DateTime</th></tr>
+<tr><td align="right" width="50%"><strong>int GameTime { get; }</strong></td><td>Get the current game time (in ticks)</td></tr>
 <tr><td align="right" width="50%"><strong>bool IsHalloween { get; }</strong></td><td>True on the 31st of October.</td></tr>
+<tr><td align="right" width="50%"><strong>int Minutes(int minutes)</strong></td><td>Converts the number of minutes into game time (ticks).</td></tr>
+<tr><td align="right" width="50%"><strong>int Seconds(int seconds)</strong></td><td>Converts the number of seconds into game time (ticks).</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Map</th></tr>
 <tr><td align="right" width="50%"><strong>Actor[] ActorsInBox(WPos topLeft, WPos bottomRight, LuaFunction filter = nil)</strong></td><td>Returns a table of all actors within the requested rectangle, filtered using the specified function.</td></tr>
 <tr><td align="right" width="50%"><strong>Actor[] ActorsInCircle(WPos location, WRange radius, LuaFunction filter = nil)</strong></td><td>Returns a table of all actors within the requested region, filtered using the specified function.</td></tr>
 <tr><td align="right" width="50%"><strong>WPos BottomRight { get; }</strong></td><td>Returns the location of the bottom-right corner of the map.</td></tr>
+<tr><td align="right" width="50%"><strong>WPos CenterOfCell(CPos cell)</strong></td><td>Returns the center of a cell in world coordinates.</td></tr>
 <tr><td align="right" width="50%"><strong>string Difficulty { get; }</strong></td><td>Returns the difficulty selected by the player before starting the mission.</td></tr>
 <tr><td align="right" width="50%"><strong>bool IsNamedActor(Actor actor)</strong></td><td>Returns true if actor was originally specified in the map file.</td></tr>
 <tr><td align="right" width="50%"><strong>bool IsSinglePlayer { get; }</strong></td><td>Returns true if there is only one human player.</td></tr>
@@ -67,13 +71,10 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>Actor[] Reinforce(Player owner, String[] actorTypes, CPos[] entryPath, int interval = 25, LuaFunction actionFunc = nil)</strong></td><td>Send reinforcements consisting of multiple units. Supports ground-based, naval and air units. The first member of the entryPath array will be the units' spawnpoint, while the last one will be their destination.  If actionFunc is given, it will be executed once a unit has reached its destination. actionFunc will be called as actionFunc(Actor actor)</td></tr>
 <tr><td align="right" width="50%"><strong>LuaTable ReinforceWithTransport(Player owner, string actorType, String[] cargoTypes, CPos[] entryPath, CPos[] exitPath = nil, LuaFunction actionFunc = nil, LuaFunction exitFunc = nil)</strong></td><td>Send reinforcements in a transport. A transport can be a ground unit (APC etc.), ships and aircraft. The first member of the entryPath array will be the spawnpoint for the transport, while the last one will be its destination. The last member of the exitPath array is be the place where the transport will be removed from the game. When the transport has reached the destination, it will unload its cargo unless a custom actionFunc has been supplied. Afterwards, the transport will follow the exitPath and leave the map, unless a custom exitFunc has been supplied. actionFunc will be called as actionFunc(Actor transport, Actor[] cargo). exitFunc will be called as exitFunc(Actor transport).</td></tr>
 </table>
-<table align="center" width="1024"><tr><th colspan="2" width="1024">Time</th></tr>
-<tr><td align="right" width="50%"><strong>int GameTime { get; }</strong></td><td>Get the current game time (in ticks)</td></tr>
-</table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Trigger</th></tr>
 <tr><td align="right" width="50%"><strong>void AfterDelay(int delay, LuaFunction func)</strong></td><td>Call a function after a specified delay. The callback function will be called as func().</td></tr>
-<tr><td align="right" width="50%"><strong>void Clear(Actor a, string triggerName)</strong></td><td>Removes the specified trigger from this actor.</td></tr>
-<tr><td align="right" width="50%"><strong>void ClearAll(Actor a)</strong></td><td>Removes all triggers from this actor.</td></tr>
+<tr><td align="right" width="50%"><strong>void Clear(Actor a, string triggerName)</strong></td><td>Removes the specified trigger from this actor.Note that the removal will only take effect at the end of a tick, so you must not add new triggers at the same time that you are calling this function.</td></tr>
+<tr><td align="right" width="50%"><strong>void ClearAll(Actor a)</strong></td><td>Removes all triggers from this actor.Note that the removal will only take effect at the end of a tick, so you must not add new triggers at the same time that you are calling this function.</td></tr>
 <tr><td align="right" width="50%"><strong>void OnAddedToWorld(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is added to the world. The callback function will be called as func(Actor self).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnAllKilled(Actor[] actors, LuaFunction func)</strong></td><td>Call a function when all of the actors in a group are killed. The callback function will be called as func().</td></tr>
 <tr><td align="right" width="50%"><strong>void OnAllRemovedFromWorld(Actor[] actors, LuaFunction func)</strong></td><td>Call a function when all of the actors in a group have been removed from the world. The callback function will be called as func().</td></tr>
@@ -97,13 +98,10 @@ The properties and commands available on each actor depends on the traits that t
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Utils</th></tr>
 <tr><td align="right" width="50%"><strong>bool All(LuaValue[] collection, LuaFunction func)</strong></td><td>Returns true if func returns true for all elements in a collection.</td></tr>
 <tr><td align="right" width="50%"><strong>bool Any(LuaValue[] collection, LuaFunction func)</strong></td><td>Returns true if func returns true for any element in a collection.</td></tr>
-<tr><td align="right" width="50%"><strong>WPos CenterOfCell(CPos cell)</strong></td><td>Returns the center of a cell in world coordinates.</td></tr>
 <tr><td align="right" width="50%"><strong>void Do(LuaValue[] collection, LuaFunction func)</strong></td><td>Calls a function on every element in a collection.</td></tr>
 <tr><td align="right" width="50%"><strong>CPos[] ExpandFootprint(CPos[] footprint, bool allowDiagonal)</strong></td><td>Expands the given footprint one step along the coordinate axes, and (if requested) diagonals.</td></tr>
-<tr><td align="right" width="50%"><strong>int Minutes(int minutes)</strong></td><td>Converts the number of minutes into game time (ticks).</td></tr>
 <tr><td align="right" width="50%"><strong>LuaValue Random(LuaValue[] collection)</strong></td><td>Returns a random value from a collection.</td></tr>
 <tr><td align="right" width="50%"><strong>int RandomInteger(int low, int high)</strong></td><td>Returns a random integer x in the range low &lt;= x &lt; high.</td></tr>
-<tr><td align="right" width="50%"><strong>int Seconds(int seconds)</strong></td><td>Converts the number of seconds into game time (ticks).</td></tr>
 <tr><td align="right" width="50%"><strong>LuaTable Skip(LuaTable table, int numElements)</strong></td><td>Skips over the first numElements members of a table and return the rest.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">WPos</th></tr>
@@ -131,28 +129,28 @@ Fly an attack against the target actor.
 </td><td>
 Move to a cell, but stop and attack anything within range on the way. closeEnough defines an optional range (in cells) that will be considered close enough to complete the activity.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Hunt()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Seek out and attack nearby targets.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Patrol(CPos[] waypoints, bool loop = True, int wait = 0)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Patrol along a set of given waypoints.  The action is repeated by default, and the actor will wait for `wait` ticks at each waypoint.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 <tr><td width="50%" align="right"><strong>void PatrolUntil(CPos[] waypoints, LuaFunction func, int wait = 0)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Patrol along a set of given waypoints until a condition becomes true. The actor will wait for `wait` ticks at each waypoint.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">General</th></tr>
@@ -345,7 +343,7 @@ Query or set the factory's primary building status
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsProducing(string actorType)</strong>
 </td><td>
-Checks whether the factory is currently producing anything on the queue that produces this type of actor.
+Check whether the factory's production queue that builds this type of actor is currently busy.Note: it does not check whether this particular type of actor is being produced.
 <br />
 <b>Requires Traits:</b> ProductionQueue, ScriptTriggers
 </td></tr>
@@ -398,7 +396,7 @@ Teleport an existing actor inside this transport.
 </td><td>
 Command transport to paradrop passengers near the target cell.
 <br />
-<b>Requires Traits:</b> ParaDrop, Cargo
+<b>Requires Traits:</b> Cargo, ParaDrop
 </td></tr>
 <tr><td width="50%" align="right"><strong>void UnloadPassengers()</strong>
 <br /><em>Queued Activity</em>
@@ -481,13 +479,13 @@ The player's name.
 </td><td>
 Build the specified set of actors using classic (RA-style) production queues. The function will return true if production could be started, false otherwise. If an actionFunc is given, it will be called as actionFunc(Actor[] actors) once production of all actors has been completed.  The actors array is guaranteed to only contain alive actors.
 <br />
-<b>Requires Traits:</b> ClassicProductionQueue, ScriptTriggers
+<b>Requires Traits:</b> ScriptTriggers, ClassicProductionQueue
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsProducing(string actorType)</strong>
 </td><td>
-Checks whether the player is currently producing anything on the queue that produces this type of actor.
+Check whether the production queue that builds this type of actor is currently busy.Note: it does not check whether this particular type of actor is being produced.
 <br />
-<b>Requires Traits:</b> ClassicProductionQueue, ScriptTriggers
+<b>Requires Traits:</b> ScriptTriggers, ClassicProductionQueue
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Resources</th></tr>
