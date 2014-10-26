@@ -21,6 +21,10 @@ Next Release
 
 * Added new maps. [#6844]
 
+**Utility and Packaging**
+
+* Fixed breakage in the --png command. [#6847]
+
 **Map editor:**
 
 * Fixed crashes when encountering unknown tile templates. [#6824]
