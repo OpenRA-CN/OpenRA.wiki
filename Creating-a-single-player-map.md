@@ -319,10 +319,10 @@ MissionFailed = function()
 end
 
 WorldLoaded = function()
-	player = OpenRA.GetPlayer("PAKISTAN")
-	india = OpenRA.GetPlayer("INDIA")
+	player = Player.GetPlayer("PAKISTAN")
+	india = Player.GetPlayer("INDIA")
 	
-	Actor.OnKilled(Outpost, MissionFailed)
+	Trigger.OnKilled(Outpost, MissionFailed)
 end
 ```
 The MissionFailed function will fist play the speech notification that the mission has failed. Then for the player it will set the SurviveObjective as failed and for India, it will set the DestroyObjective as complete. This will be shown when the mission is finished. But we have not defined these objectives, so let us do that in the WorldLoaded Function.
@@ -339,8 +339,8 @@ MissionFailed = function()
 end
 
 WorldLoaded = function()
-	player = OpenRA.GetPlayer("PAKISTAN")
-	india = OpenRA.GetPlayer("INDIA")
+	player = Player.GetPlayer("PAKISTAN")
+	india = Player.GetPlayer("INDIA")
 
 	Trigger.OnObjectiveCompleted(player, function(p, id)
 		Media.DisplayMessage(p.GetObjectiveDescription(id), "Objective completed")
@@ -350,7 +350,7 @@ WorldLoaded = function()
 		Media.DisplayMessage(p.GetObjectiveDescription(id), "Objective failed")
 	end)
 	
-	Actor.OnKilled(Outpost, MissionFailed)
+	Trigger.OnKilled(Outpost, MissionFailed)
 
 	SurviveObjective = player.AddPrimaryObjective("The outpost must survive.")
 	DestroyObjective = india.AddPrimaryObjective("The Pakistani outpost must be destroyed.")
@@ -359,14 +359,14 @@ end
 
 You will notice that I have added two triggers. These basically tell the game when to show the **Objective completed** and **Objective failed** lines.
 
-It is important to add objectives to any players that is not a non-combatant (as defined the the map.yaml's `PlayerReferences:` section), otherwise the mission will fail to work correctly.
+It is important to add objectives to any players that is not a non-combatant (as defined the the map.yaml's `Players:` section), otherwise the mission will fail to work correctly.
 
 We now want the mission to be a success if we survive for 60 seconds, so we add another trigger to the World Loaded function
 
 ```lua
 WorldLoaded = function()
-	player = OpenRA.GetPlayer("PAKISTAN")
-	india = OpenRA.GetPlayer("INDIA")
+	player = Player.GetPlayer("PAKISTAN")
+	india = Player.GetPlayer("INDIA")
 
 	Trigger.OnObjectiveCompleted(player, function(p, id)
 		Media.DisplayMessage(p.GetObjectiveDescription(id), "Objective completed")
@@ -376,12 +376,12 @@ WorldLoaded = function()
 		Media.DisplayMessage(p.GetObjectiveDescription(id), "Objective failed")
 	end)
 	
-	Actor.OnKilled(Outpost, MissionFailed)
+	Trigger.OnKilled(Outpost, MissionFailed)
 
 	SurviveObjective = player.AddPrimaryObjective("The outpost must survive.")
 	DestroyObjective = india.AddPrimaryObjective("The Pakistani outpost must be destroyed.")
 
-	Trigger.AfterDelay(Utils.Seconds(60), function()
+	Trigger.AfterDelay(DateTime.Seconds(60), function()
 		MissionAccomplished()
 		player.MarkCompletedObjective(SurviveObjective)
 		india.MarkFailedObjective(DestroyObjective)
@@ -400,13 +400,13 @@ end
 We will now define the forces for both India and Pakistan. Pakistan will get jeeps while India will send infantry. put the following code on top:
 
 ```lua
-JeepReinforcements = {"jeep", "jeep"}
+JeepReinforcements = { "jeep", "jeep" }
 JeepReinforcementsPath = { PakEntry.Location, PakRally.Location }
 JeepDelay = 12
 JeepInterval = 2
 
 
-Force = { "e1", "e1", "e1", "e1", "e2"}
+Force = { "e1", "e1", "e1", "e1", "e2" }
 ForcePath = { IndiaEntry.Location, IndiaRally.Location }
 ForceDelay = 15
 ForceInterval = 2
@@ -432,7 +432,7 @@ SendIndianInfantry = function()
 	Utils.Do(units, function(unit)
 		BindActorTriggers(unit)
 	end)
-	Trigger.AfterDelay(Utils.Seconds(5), SendIndianInfantry)
+	Trigger.AfterDelay(DateTime.Seconds(5), SendIndianInfantry)
 end
 
 BindActorTriggers = function(a)
@@ -472,8 +472,8 @@ WorldLoaded = function()
 		player.MarkCompletedObjective(SurviveObjective)
 		india.MarkFailedObjective(DestroyObjective)
 	end)
-	Trigger.AfterDelay(Utils.Seconds(5), function() Actor.Create("camera", true, { Owner = player, Location = Outpost.CenterPosition }) end)
-	Trigger.AfterDelay(Utils.Seconds(5), SendJeeps) --Sending Allied reinforcements	
+	Trigger.AfterDelay(DateTime.Seconds(5), function() Actor.Create("camera", true, { Owner = player, Location = Outpost.CenterPosition }) end)
+	Trigger.AfterDelay(DateTime.Seconds(5), SendJeeps) --Sending Allied reinforcements	
 	SendIndianInfantry(IndiaEntry.Location, Force, ForceInterval) --Sending Indian ground troops every 15 seconds	
 	
 end
@@ -483,13 +483,13 @@ I do not think I missed something, but even if I did, I am posting the complete 
 
 ### Complete Code
 ```lua
-JeepReinforcements = {"jeep", "jeep"}
+JeepReinforcements = { "jeep", "jeep" }
 JeepReinforcementsPath = { PakEntry.Location, PakRally.Location }
 JeepDelay = 12
 JeepInterval = 2
 
 
-Force = { "e1", "e1", "e1", "e1", "e2"}
+Force = { "e1", "e1", "e1", "e1", "e2" }
 ForcePath = { IndiaEntry.Location, IndiaRally.Location }
 ForceDelay = 15
 ForceInterval = 2
@@ -504,7 +504,7 @@ SendIndianInfantry = function()
 	Utils.Do(units, function(unit)
 		BindActorTriggers(unit)
 	end)
-	Trigger.AfterDelay(Utils.Seconds(5), SendIndianInfantry)
+	Trigger.AfterDelay(DateTime.Seconds(5), SendIndianInfantry)
 end
 
 BindActorTriggers = function(a)
@@ -553,8 +553,8 @@ WorldLoaded = function()
 		player.MarkCompletedObjective(SurviveObjective)
 		india.MarkFailedObjective(DestroyObjective)
 	end)
-	Trigger.AfterDelay(Utils.Seconds(5), function() Actor.Create("camera", true, { Owner = player, Location = Outpost.CenterPosition }) end)
-	Trigger.AfterDelay(Utils.Seconds(5), SendJeeps) --Sending Allied reinforcements	
+	Trigger.AfterDelay(DateTime.Seconds(5), function() Actor.Create("camera", true, { Owner = player, Location = Outpost.CenterPosition }) end)
+	Trigger.AfterDelay(DateTime.Seconds(5), SendJeeps) --Sending Allied reinforcements	
 	SendIndianInfantry(IndiaEntry.Location, Force, ForceInterval) --Sending Indian ground troops every 15 seconds	
 	
 end
