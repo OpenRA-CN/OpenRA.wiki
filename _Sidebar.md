@@ -4,15 +4,15 @@
  - [[Game Content]] :cd:
  - [[User Created Content]]
 * [[Controls]] and [[Hotkeys]] :video_game: 
-* [[Strategies|Playing the game]]
+* [[Strategies|Playing the game]] :checkered_flag:
 * [[Settings]]
-* [[Dedicated]]
+* [[Dedicated]] :term
 * [[Changelog]] :notebook:
 
 **Modders** :pencil2: 
 * [[Audio guide]] :sound: 
  - [[Adding Sounds]]
-* **[[Traits]]**
+* **[[Traits]]** :memo:
 * [[Palettes and Remaps]]
 * [[Map scripting]]
  - [[Creating a single player map]]
@@ -21,7 +21,7 @@
  - [[Setting a patrol]]
  - [[Making Production Buildings on a Map]]
 * **[[Actor-Upgrades]]** :new:
-* **[[New-Lua-API]]**
+* **[[New-Lua-API]]** :clipboard:
 * [[Mapping]] :construction: 
 * [[Modding Guide]]
  - [[Adding a new faction]]
@@ -41,13 +41,13 @@
 * [[Assets]]
 
 **Developers** :wrench:
-* **[[Contributing]]**
+* **[[Contributing]]** :heart:
 * **[[Compiling]]**
 * [[Hacking]]
 * [[Coding Standard]] :scroll:
 * [[Branches and Releases]] :calendar: 
-* [[Release Checklist|Playtest or Release Checklist]] :clipboard:
+* [[Release Checklist|Playtest or Release Checklist]] :white_check_mark:
 * [[Sprite Sequences|Sequences - Introduction and Initialization]]
 * [[Glossary]]
-* [[Reverse engineering]]
+* [[Reverse engineering]] :lock:
 * [[License]] :copyright: 
