@@ -17,6 +17,10 @@ Next Release
 * Added more polishing to scripted missions. [#6835]
 * Changed Recon Bike cost from 500$ to 600$. [#6825]
 
+**Dune 2000:**
+
+* Added new maps. [#6844]
+
 **Map editor:**
 
 * Fixed crashes when encountering unknown tile templates. [#6824]
