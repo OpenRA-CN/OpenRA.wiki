@@ -5,13 +5,13 @@
 First of all we assign the units that we will be dropping.
 
 ```lua
-ParadropUnitTypes = { "e1", "e1", "e1", "e3", "e3"}
+ParadropUnitTypes = { "e1", "e1", "e1", "e3", "e3" }
 ```
 
 Then we tell where to drop the units.
 
 ```lua
-ParadropWaypoints = { PakRally, IndiaRally}
+ParadropWaypoints = { PakRally, IndiaRally }
 ```
 
 ### Defining the paradrop function
@@ -20,7 +20,7 @@ Now we define the function for para-dropping the units:
 ```lua
 ParadropIndianUnits = function()
 	local lz = Utils.Random(ParadropWaypoints).Location
-	local start = Utils.CenterOfCell(Map.RandomEdgeCell()) + WVec.New(0, 0, Actor.CruiseAltitude("badr"))
+	local start = Map.CenterOfCell(Map.RandomEdgeCell()) + WVec.New(0, 0, Actor.CruiseAltitude("badr"))
 	local transport = Actor.Create("badr", true, { CenterPosition = start, Owner = india, Facing = (Utils.CenterOfCell(lz) - start).Facing })
 
 	Utils.Do(ParadropUnitTypes, function(type)
@@ -56,13 +56,13 @@ And that is that. Not too hard was it? I am putting the entire code here for you
 
 ### Complete code
 ```lua
-JeepReinforcements = {"jeep", "jeep"}
+JeepReinforcements = { "jeep", "jeep" }
 JeepReinforcementsPath = { PakEntry.Location, PakRally.Location }
 JeepDelay = 12
 JeepInterval = 2
 
 
-Force = { "e1", "e1", "e1", "e1", "e2"}
+Force = { "e1", "e1", "e1", "e1", "e2" }
 ForcePath = { IndiaEntry.Location, IndiaRally.Location }
 ForceDelay = 15
 ForceInterval = 2
@@ -80,7 +80,7 @@ SendIndianInfantry = function()
 	Utils.Do(units, function(unit)
 		BindActorTriggers(unit)
 	end)
-	Trigger.AfterDelay(Utils.Seconds(5), SendIndianInfantry)
+	Trigger.AfterDelay(DateTo,e.Seconds(5), SendIndianInfantry)
 end
 
 BindActorTriggers = function(a)
@@ -109,7 +109,7 @@ end
 
 ParadropIndianUnits = function()
 	local lz = Utils.Random(ParadropWaypoints).Location
-	local start = Utils.CenterOfCell(Map.RandomEdgeCell()) + WVec.New(0, 0, Actor.CruiseAltitude("badr"))
+	local start = Map.CenterOfCell(Map.RandomEdgeCell()) + WVec.New(0, 0, Actor.CruiseAltitude("badr"))
 	local transport = Actor.Create("badr", true, { CenterPosition = start, Owner = india, Facing = (Utils.CenterOfCell(lz) - start).Facing })
 
 	Utils.Do(ParadropUnitTypes, function(type)
@@ -119,7 +119,7 @@ ParadropIndianUnits = function()
 	end)
 
 	transport.Paradrop(lz)
-	Trigger.AfterDelay(Utils.Seconds(15), ParadropIndianUnits)
+	Trigger.AfterDelay(DateTime.Seconds(15), ParadropIndianUnits)
 end
 
 WorldLoaded = function()
@@ -139,13 +139,13 @@ WorldLoaded = function()
 	SurviveObjective = player.AddPrimaryObjective("The outpost must survive.")
 	DestroyObjective = india.AddPrimaryObjective("The Pakistani outpost must be destroyed.")
 	
-	Trigger.AfterDelay(Utils.Seconds(60), function()
+	Trigger.AfterDelay(DateTime.Seconds(60), function()
 		MissionAccomplished()
 		player.MarkCompletedObjective(SurviveObjective)
 		india.MarkFailedObjective(DestroyObjective)
 	end)
-	Trigger.AfterDelay(Utils.Seconds(5), function() Actor.Create("camera", true, { Owner = player, Location = Outpost.CenterPosition }) end)
-	Trigger.AfterDelay(Utils.Seconds(5), SendJeeps) --Sending Allied reinforcements	
+	Trigger.AfterDelay(DateTime.Seconds(5), function() Actor.Create("camera", true, { Owner = player, Location = Outpost.CenterPosition }) end)
+	Trigger.AfterDelay(DateTime.Seconds(5), SendJeeps) --Sending Allied reinforcements	
 	SendIndianInfantry(IndiaEntry.Location, Force, ForceInterval) --Sending Indian ground troops every 15 seconds	
 	ParadropIndianUnits()
 end
