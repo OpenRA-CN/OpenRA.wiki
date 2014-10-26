@@ -10,6 +10,7 @@ Next Release
 **Red Alert:**
 
 * Added mission Allies03a. [#6748]
+* Added new KOTH map "Hopes Anchor". [#6841]
 
 **Tiberian Dawn:**
 
