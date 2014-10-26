@@ -33,6 +33,7 @@ SniperReinforcements = { "gnrl", "sniper" }
 So **AttackersTeam** is the team that once we kill, the Insertion Helicopter, **InsertionHelicopterType** will appear, bringing the reinforcements, given here as **SniperReinforcements**. If you are making the map for RA mod, simply change gnrl with e7. It will give you Tanya.
 
 ** The triggers
+
 Since we want the helicopter to appear when the team is killed, we add this line at the end of the WorldLoaded function:
 ```lua
 Trigger.OnAllKilled(AttackersTeam, AttackersKilled)
@@ -40,7 +41,7 @@ Trigger.OnAllKilled(AttackersTeam, AttackersKilled)
 This trigger says that if all members of the team, AttackersTeam are killed, call the function, **AttackersKilled**. But we have not defined that function, so we do just that. Define the following function in your code:
 ```lua
 AttackersKilled = function()
-	Trigger.AfterDelay(Utils.Seconds(5), SendSnipers)
+	Trigger.AfterDelay(DateTime.Seconds(5), SendSnipers)
 end
 ```
 In this function we add the second trigger which calls the function, **SendSnipers** after 5 seconds. SendSnipers function will create the helicopter which will land at a rally point and deploy our reinforcements.
@@ -60,18 +61,18 @@ the curious [2] in the end signifies that this function will be returning the pa
 In the next line we make the gnrl to be the vip, because we want the mission to fail if the general is killed. this is evident from the next line where a trigger is called if the vip is killed. Finally we set the stance of the vip to defend as soon as he is deployed so that he can get right to business. So that's about it. I will put the entire code here for your convenience if you missed something:
 ### Complete code
 ```lua
-JeepReinforcements = {"jeep", "jeep"}
+JeepReinforcements = { "jeep", "jeep" }
 JeepReinforcementsPath = { PakEntry.Location, PakRally.Location }
 JeepDelay = 12
 JeepInterval = 2
 
 
-Force = { "e1", "e1", "e1", "e1", "e2"}
+Force = { "e1", "e1", "e1", "e1", "e2" }
 ForcePath = { IndiaEntry.Location, IndiaRally.Location }
 ForceDelay = 15
 ForceInterval = 2
 
-ParadropUnitTypes = { "e1", "e1", "e1", "e3", "e3"}
+ParadropUnitTypes = { "e1", "e1", "e1", "e3", "e3" }
 ParadropWaypoints = { PakRally, IndiaRally}
 
 AttackersTeam = { Attacker1, Attacker2 }
@@ -79,7 +80,7 @@ InsertionHelicopterType = "tran"
 SniperReinforcements = { "gnrl", "sniper" }
 
 AttackersKilled = function()
-	Trigger.AfterDelay(Utils.Seconds(5), SendSnipers)
+	Trigger.AfterDelay(DateTime.Seconds(5), SendSnipers)
 end
 
 SendSnipers = function()
@@ -100,7 +101,7 @@ SendIndianInfantry = function()
 	Utils.Do(units, function(unit)
 		BindActorTriggers(unit)
 	end)
-	Trigger.AfterDelay(Utils.Seconds(5), SendIndianInfantry)
+	Trigger.AfterDelay(DateTime.Seconds(5), SendIndianInfantry)
 end
 
 BindActorTriggers = function(a)
@@ -129,7 +130,7 @@ end
 
 ParadropIndianUnits = function()
 	local lz = Utils.Random(ParadropWaypoints).Location
-	local start = Utils.CenterOfCell(Map.RandomEdgeCell()) + WVec.New(0, 0, Actor.CruiseAltitude("badr"))
+	local start = Map.CenterOfCell(Map.RandomEdgeCell()) + WVec.New(0, 0, Actor.CruiseAltitude("badr"))
 	local transport = Actor.Create("badr", true, { CenterPosition = start, Owner = india, Facing = (Utils.CenterOfCell(lz) - start).Facing })
 
 	Utils.Do(ParadropUnitTypes, function(type)
@@ -139,7 +140,7 @@ ParadropIndianUnits = function()
 	end)
 
 	transport.Paradrop(lz)
-	Trigger.AfterDelay(Utils.Seconds(15), ParadropIndianUnits)
+	Trigger.AfterDelay(DateTime.Seconds(15), ParadropIndianUnits)
 end
 
 
@@ -161,13 +162,13 @@ WorldLoaded = function()
 	SurviveObjective = player.AddPrimaryObjective("The outpost must survive.")
 	DestroyObjective = india.AddPrimaryObjective("The Pakistani outpost must be destroyed.")
 	
-	Trigger.AfterDelay(Utils.Seconds(60), function()
+	Trigger.AfterDelay(DateTime.Seconds(60), function()
 		MissionAccomplished()
 		player.MarkCompletedObjective(SurviveObjective)
 		india.MarkFailedObjective(DestroyObjective)
 	end)
-	Trigger.AfterDelay(Utils.Seconds(5), function() Actor.Create("camera", true, { Owner = player, Location = Outpost.CenterPosition }) end)
-	Trigger.AfterDelay(Utils.Seconds(5), SendJeeps) --Sending Allied reinforcements	
+	Trigger.AfterDelay(DateTime.Seconds(5), function() Actor.Create("camera", true, { Owner = player, Location = Outpost.CenterPosition }) end)
+	Trigger.AfterDelay(DateTime.Seconds(5), SendJeeps) --Sending Allied reinforcements	
 	SendIndianInfantry(IndiaEntry.Location, Force, ForceInterval) --Sending Indian ground troops every 15 seconds	
 	ParadropIndianUnits()
 	Trigger.OnAllKilled(AttackersTeam, AttackersKilled)
