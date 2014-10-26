@@ -60,7 +60,7 @@ UseAsShellmap: False
 Type: Campaign
 ```
 
-The important points to note are, Selectable: False, which means that it cannot be selected in multiplayer games and UseAsShellmap: False, which means that it will not be loaded when the mod starts. Setting Type: Campaign, means that it will only be shown among the list of singleplayer maps. The rest of the changes are self explanatory. You can change them as you see fit. Now to add some Options:
+The important points to note are, `Selectable: False`, which means that the map will be hidden in the skirmish map chooser dialog and `UseAsShellmap: False`, which means that it will not be loaded when the mod starts. Setting `Type: Campaign` means that the map will have to be listed in the missions.yaml file to appear in the mission browser dialog. However, maps that have set `Type: Mission` will be automatically added to the list of standalone missions. The rest of the changes are self explanatory. You can change them as you see fit. Now to add some Options:
 
 ```yaml
 Options:
@@ -274,7 +274,7 @@ Translations:
 ```
 ## tutorialmap.lua
 
-I must repeat that you should keep the name of the file exactly like the name of the map itself or the folder that we defined. I ran into problems while making this tutorial and changing the name solved my problem. In short, keep the map name, folder name and the lua name, the same. You can open this file in any text editor of your choosing and start coding.
+It is convention to base the name of the script file on the map's filename, but that is not required.  If necessary you can even split the script across several files, in which case all of them have to be listed in the World's `LuaScript:` trait. You shouldn't normally need this, though. You can open this file in any text editor of your choosing and start coding.
 
 ### Setting up the world
 
@@ -289,7 +289,7 @@ WorldLoaded = function()
 end
 ```
 
-This code is pretty simple. You acquire the two teams which will be taking part in this map. Player is Pakistan while india is... INDIA or the opponent.
+This code is pretty simple. You acquire the two teams which will be taking part in this map. `player` is Pakistan while `india` is... INDIA, or the opponent.
 `Trigger.OnKilled(Outpost, OutpostDestroyed)`
 means that if the Outpost is killed, the OutpostDestroyed function will be called. But we have not defined the OutpostDestroyed function so lets do that on top of the WorldLoaded Function like this:
 
@@ -302,7 +302,7 @@ WorldLoaded = function()
 	player = OpenRA.GetPlayer("PAKISTAN")
 	india = OpenRA.GetPlayer("INDIA")
 	
-	Actor.OnKilled(Outpost, MissionFailed)
+	Actor.OnKilled(Outpost, OutpostDestroyed)
 end
 ```
 The OutpostDestroyed function is calling the MissionFailed function. So what we want to do here is that, if the outpost is destroyed we must end the game by calling the MissionFailed function. There can be many functions that can cause the mission to fail, so this is how you can make them. So now, we create the MissionFailed function.
@@ -358,6 +358,8 @@ end
 ```
 
 You will notice that I have added two triggers. These basically tell the game when to show the **Objective completed** and **Objective failed** lines.
+
+It is important to add objectives to any players that is not a non-combatant (as defined the the map.yaml's `PlayerReferences:` section), otherwise the mission will fail to work correctly.
 
 We now want the mission to be a success if we survive for 60 seconds, so we add another trigger to the World Loaded function
 
