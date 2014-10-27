@@ -11,6 +11,7 @@ Next Release
 
 * Added mission Allies03a. [#6748]
 * Added new KOTH map "Hopes Anchor". [#6841]
+* Removed a number of maps that had various issues. [#6842]
 
 **Tiberian Dawn:**
 
