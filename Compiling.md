@@ -56,9 +56,9 @@ Now test that it still works. If so publish your changes:
 
 ### Windows
 
-Copy all native DLLs from [thirdparty\windows](https://github.com/OpenRA/OpenRA/tree/bleed/thirdparty/windows) and common language interface DLLs from [thirdparty](https://github.com/OpenRA/OpenRA/tree/bleed/thirdparty) into the root folder or type `make dependencies` in the command line (`cmd.exe` via Start → Run).
+* Before compiling, run make.cmd in the main OpenRA directory, and then type `dependencies` at the prompt.  This will copy the windows-specific dlls from the thirdparty directory into the game root.
 
-* Open **OpenRA.sln** with Visual Studio 2012 (Express). Then Build → Build Solution. (F7) Alternatively, run `make all` on the command line using the PowerShell script.
+* Open **OpenRA.sln** with Visual Studio 2012 (Express). Then Build → Build Solution. (F7) Alternatively, run `make all` using the PowerShell script.
 * Right click on OpenRA project in Solution Explorer → Properties. Change Single startup project into "OpenRA.Game".
 * And finally you can Debug → Start Without Debugging /  Start Debugging. (F5)
 
