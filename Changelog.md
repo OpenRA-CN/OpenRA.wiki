@@ -1,4 +1,4 @@
-release-20141028
+Next release
 ----------------
 
 **General Improvements (all mods):**
