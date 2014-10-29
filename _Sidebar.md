@@ -3,7 +3,7 @@
 * [[Installation]] :package: 
  - [[Game Content]] :cd:
  - [[User Created Content]]
-* [[Controls]] and [[Hotkeys]] :video_game: 
+* [[Hotkeys]] and [[Stances]] :video_game: 
 * [[Strategies|Playing the game]] :checkered_flag:
 * [[Settings]]
 * [[Dedicated]]
