@@ -3,6 +3,7 @@ Next release
 
 **Engine / Modding:**
 * Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [#6851]
+* Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [#6456]
 
 release-20141029
 ----------------
