@@ -1,4 +1,4 @@
-This is an automatically generated listing of the new Lua map scripting API, generated for {DEV_VERSION} of OpenRA.
+This is an automatically generated listing of the new Lua map scripting API, generated for release-20141029 of OpenRA.
 
 OpenRA allows custom maps and missions to be scripted using Lua 5.1.
 These scripts run in a sandbox that prevents access to unsafe functions (e.g. OS or file access), and limits the memory and CPU usage of the scripts.
@@ -403,7 +403,7 @@ Teleport an existing actor inside this transport.
 </td><td>
 Command transport to paradrop passengers near the target cell.
 <br />
-<b>Requires Traits:</b> Cargo, ParaDrop
+<b>Requires Traits:</b> ParaDrop, Cargo
 </td></tr>
 <tr><td width="50%" align="right"><strong>Actor UnloadPassenger()</strong>
 </td><td>
@@ -492,13 +492,13 @@ The player's name.
 </td><td>
 Build the specified set of actors using classic (RA-style) production queues. The function will return true if production could be started, false otherwise. If an actionFunc is given, it will be called as actionFunc(Actor[] actors) once production of all actors has been completed.  The actors array is guaranteed to only contain alive actors. Note: This function will fail to work when called during the first tick
 <br />
-<b>Requires Traits:</b> ClassicProductionQueue, ScriptTriggers
+<b>Requires Traits:</b> ScriptTriggers, ClassicProductionQueue
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsProducing(string actorType)</strong>
 </td><td>
 Check whether the production queue that builds this type of actor is currently busy.Note: it does not check whether this particular type of actor is being produced.
 <br />
-<b>Requires Traits:</b> ClassicProductionQueue, ScriptTriggers
+<b>Requires Traits:</b> ScriptTriggers, ClassicProductionQueue
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Resources</th></tr>
