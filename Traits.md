@@ -1,4 +1,4 @@
-This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version {DEV_VERSION} of OpenRA.
+This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version release-20141029 of OpenRA.
 
 * [DeadBuildingState](#deadbuildingstate)
 * [TiberiumRefinery](#tiberiumrefinery)
@@ -23,11 +23,18 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [ProvidesRadar](#providesradar)
 * [JamsRadar](#jamsradar)
 * [JamsMissiles](#jamsmissiles)
+* [PaletteFromR8](#palettefromr8)
 * [PaletteFromScaledPalette](#palettefromscaledpalette)
 * [D2kResourceLayer](#d2kresourcelayer)
+* [ChooseBuildTabOnSelect](#choosebuildtabonselect)
+* [FogPaletteFromR8](#fogpalettefromr8)
 * [ThrowsShrapnel](#throwsshrapnel)
 * [DamagedWithoutFoundation](#damagedwithoutfoundation)
-* [ChooseBuildTabOnSelect](#choosebuildtabonselect)
+* [WithDeliveryOverlay](#withdeliveryoverlay)
+* [WithProductionOverlay](#withproductionoverlay)
+* [WithCrumbleOverlay](#withcrumbleoverlay)
+* [WithDockingOverlay](#withdockingoverlay)
+* [WithBuildingPlacedOverlay](#withbuildingplacedoverlay)
 * [DeathSounds](#deathsounds)
 * [Harvester](#harvester)
 * [FreeActor](#freeactor)
@@ -218,8 +225,6 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [EjectOnDeath](#ejectondeath)
 * [Crate](#crate)
 * [Reservable](#reservable)
-* [PaletteFromR8](#palettefromr8)
-* [FogPaletteFromR8](#fogpalettefromr8)
 * [Huntable](#huntable)
 * [HackyAI](#hackyai)
 * [AttackPlane](#attackplane)
@@ -304,11 +309,6 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [RenderVoxels](#rendervoxels)
 * [WithDeliveryAnimation](#withdeliveryanimation)
 * [RenderGunboat](#rendergunboat)
-* [WithDeliveryOverlay](#withdeliveryoverlay)
-* [WithProductionOverlay](#withproductionoverlay)
-* [WithCrumbleOverlay](#withcrumbleoverlay)
-* [WithDockingOverlay](#withdockingoverlay)
-* [WithBuildingPlacedOverlay](#withbuildingplacedoverlay)
 * [LuaScript](#luascript)
 * [ScriptTriggers](#scripttriggers)
 * [EditorAppearance](#editorappearance)
@@ -533,6 +533,16 @@ When an actor with this trait is in range of an actor with ProvidesRadar, it wil
 <tr><td>Chance</td><td>100</td><td>Integer</td><td></td></tr>
 </table>
 
+### PaletteFromR8
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Name</td><td></td><td>String</td><td>Internal palette name </td></tr>
+<tr><td>Filename</td><td></td><td>String</td><td>Filename to load </td></tr>
+<tr><td>Offset</td><td>0</td><td>Int64</td><td>Palette byte offset </td></tr>
+<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td></td></tr>
+<tr><td>InvertColor</td><td>False</td><td>Boolean</td><td></td></tr>
+</table>
+
 ### PaletteFromScaledPalette
 Create a palette by applying a scale and offset to the colors in another palette.
 <table>
@@ -546,6 +556,22 @@ Create a palette by applying a scale and offset to the colors in another palette
 
 ### D2kResourceLayer
 Used to render spice with round borders.
+
+### ChooseBuildTabOnSelect
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>BuildPaletteWidgetName</td><td>INGAME_BUILD_PALETTE</td><td>String</td><td></td></tr>
+</table>
+
+### FogPaletteFromR8
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Name</td><td></td><td>String</td><td>Internal palette name </td></tr>
+<tr><td>Filename</td><td></td><td>String</td><td>Filename to load </td></tr>
+<tr><td>Offset</td><td>0</td><td>Int64</td><td>Palette byte offset </td></tr>
+<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td></td></tr>
+<tr><td>InvertColor</td><td>False</td><td>Boolean</td><td></td></tr>
+</table>
 
 ### ThrowsShrapnel
 Throws particles when the actor is destroyed that do damage on impact.
@@ -568,10 +594,69 @@ Requires trait: `Health`.
 <tr><td>DamageThreshold</td><td>50</td><td>Integer</td><td></td></tr>
 </table>
 
-### ChooseBuildTabOnSelect
+### WithDeliveryOverlay
+Rendered when ProductionAirdrop is in progress.
+
+
+Requires trait: `RenderSprites`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>BuildPaletteWidgetName</td><td>INGAME_BUILD_PALETTE</td><td>String</td><td></td></tr>
+<tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
+</table>
+
+### WithProductionOverlay
+Renders an animation when the Production trait of the actor is activated.
+Works both with per player ClassicProductionQueue and per building ProductionQueue, but needs any of these.
+
+
+Requires trait: `RenderSprites`.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>production-overlay</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
+</table>
+
+### WithCrumbleOverlay
+Rendered together with the "make" animation.
+
+
+Requires trait: `RenderSprites`.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>crumble-overlay</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
+</table>
+
+### WithDockingOverlay
+Rendered when a harvester is docked.
+
+
+Requires trait: `RenderSprites`.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>docking-overlay</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
+</table>
+
+### WithBuildingPlacedOverlay
+Rendered when the actor constructed a building.
+
+
+Requires trait: `RenderSprites`.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>crane-overlay</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 </table>
 
 ### DeathSounds
@@ -2315,33 +2400,13 @@ Eject a ground soldier or a paratrooper while in the air.
 Requires trait: `RenderSprites`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Lifetime</td><td>5</td><td>Integer</td><td>Seconds </td></tr>
+<tr><td>Lifetime</td><td>0</td><td>Integer</td><td>Length of time (in seconds) until the crate gets removed automatically. A value of zero disables auto-removal. </td></tr>
 <tr><td>TerrainTypes</td><td></td><td>Multiple String</td><td>Allowed to land on. </td></tr>
 <tr><td>CrushClass</td><td>crate</td><td>String</td><td>Define actors that can collect crates by setting this into the Crushes field from the Mobile trait. </td></tr>
 </table>
 
 ### Reservable
 Reserve landing places for aircraft.
-
-### PaletteFromR8
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Name</td><td></td><td>String</td><td>Internal palette name </td></tr>
-<tr><td>Filename</td><td></td><td>String</td><td>Filename to load </td></tr>
-<tr><td>Offset</td><td>0</td><td>Int64</td><td>Palette byte offset </td></tr>
-<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td></td></tr>
-<tr><td>InvertColor</td><td>False</td><td>Boolean</td><td></td></tr>
-</table>
-
-### FogPaletteFromR8
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Name</td><td></td><td>String</td><td>Internal palette name </td></tr>
-<tr><td>Filename</td><td></td><td>String</td><td>Filename to load </td></tr>
-<tr><td>Offset</td><td>0</td><td>Int64</td><td>Palette byte offset </td></tr>
-<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td></td></tr>
-<tr><td>InvertColor</td><td>False</td><td>Boolean</td><td></td></tr>
-</table>
 
 ### Huntable
 
@@ -3203,71 +3268,6 @@ Requires trait: `RenderBuilding`.
 <tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
 <tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
 <tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
-</table>
-
-### WithDeliveryOverlay
-Rendered when ProductionAirdrop is in progress.
-
-
-Requires trait: `RenderSprites`.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
-<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
-</table>
-
-### WithProductionOverlay
-Renders an animation when the Production trait of the actor is activated.
-Works both with per player ClassicProductionQueue and per building ProductionQueue, but needs any of these.
-
-
-Requires trait: `RenderSprites`.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>production-overlay</td><td>String</td><td>Sequence name to use </td></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
-<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
-</table>
-
-### WithCrumbleOverlay
-Rendered together with the "make" animation.
-
-
-Requires trait: `RenderSprites`.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>crumble-overlay</td><td>String</td><td>Sequence name to use </td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
-<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
-</table>
-
-### WithDockingOverlay
-Rendered when a harvester is docked.
-
-
-Requires trait: `RenderSprites`.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>docking-overlay</td><td>String</td><td>Sequence name to use </td></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
-<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
-</table>
-
-### WithBuildingPlacedOverlay
-Rendered when the actor constructed a building.
-
-
-Requires trait: `RenderSprites`.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>crane-overlay</td><td>String</td><td>Sequence name to use </td></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
-<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 </table>
 
 ### LuaScript
