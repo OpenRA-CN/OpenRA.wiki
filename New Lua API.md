@@ -129,28 +129,28 @@ Fly an attack against the target actor.
 </td><td>
 Move to a cell, but stop and attack anything within range on the way. closeEnough defines an optional range (in cells) that will be considered close enough to complete the activity.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Hunt()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Seek out and attack nearby targets.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Patrol(CPos[] waypoints, bool loop = True, int wait = 0)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Patrol along a set of given waypoints.  The action is repeated by default, and the actor will wait for `wait` ticks at each waypoint.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void PatrolUntil(CPos[] waypoints, LuaFunction func, int wait = 0)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Patrol along a set of given waypoints until a condition becomes true. The actor will wait for `wait` ticks at each waypoint.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">General</th></tr>
@@ -313,6 +313,13 @@ Fly within the cell grid.
 <br />
 <b>Requires Trait:</b> Plane
 </td></tr>
+<tr><td width="50%" align="right"><strong>void MoveIntoWorld(CPos cell)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Moves from outside the world into the cell grid
+<br />
+<b>Requires Trait:</b> Mobile
+</td></tr>
 <tr><td width="50%" align="right"><strong>void Scatter()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
@@ -398,6 +405,12 @@ Command transport to paradrop passengers near the target cell.
 <br />
 <b>Requires Traits:</b> Cargo, ParaDrop
 </td></tr>
+<tr><td width="50%" align="right"><strong>Actor UnloadPassenger()</strong>
+</td><td>
+Remove the first actor from the transport.  This actor is not added to the world.
+<br />
+<b>Requires Trait:</b> Cargo
+</td></tr>
 <tr><td width="50%" align="right"><strong>void UnloadPassengers()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
@@ -477,15 +490,15 @@ The player's name.
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Production</th></tr>
 <tr><td width="50%" align="right"><strong>bool Build(String[] actorTypes, LuaFunction actionFunc = nil)</strong>
 </td><td>
-Build the specified set of actors using classic (RA-style) production queues. The function will return true if production could be started, false otherwise. If an actionFunc is given, it will be called as actionFunc(Actor[] actors) once production of all actors has been completed.  The actors array is guaranteed to only contain alive actors.
+Build the specified set of actors using classic (RA-style) production queues. The function will return true if production could be started, false otherwise. If an actionFunc is given, it will be called as actionFunc(Actor[] actors) once production of all actors has been completed.  The actors array is guaranteed to only contain alive actors. Note: This function will fail to work when called during the first tick
 <br />
-<b>Requires Traits:</b> ScriptTriggers, ClassicProductionQueue
+<b>Requires Traits:</b> ClassicProductionQueue, ScriptTriggers
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsProducing(string actorType)</strong>
 </td><td>
 Check whether the production queue that builds this type of actor is currently busy.Note: it does not check whether this particular type of actor is being produced.
 <br />
-<b>Requires Traits:</b> ScriptTriggers, ClassicProductionQueue
+<b>Requires Traits:</b> ClassicProductionQueue, ScriptTriggers
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Resources</th></tr>
