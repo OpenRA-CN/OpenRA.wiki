@@ -15,9 +15,16 @@ Player:
 
 ### Setting a custom fullscreen resolution
 ```yaml
-	Graphics:
-		Mode: Fullscreen
-		FullscreenSize: <CUSTOM WIDTH>,<CUSTOM HEIGHT>
+Graphics:
+	Mode: Fullscreen
+	FullscreenSize: <CUSTOM WIDTH>,<CUSTOM HEIGHT>
+```
+
+### Setting windowed mode manually
+```yaml
+Graphics:
+	Mode: Windowed
+	WindowedSize: 1440,900
 ```
 
 ### Tweak the time for perf.log output
