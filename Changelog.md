@@ -1,7 +1,7 @@
 Next release
 ------------
 
-** Engine / Modding: **
+**Engine / Modding:**
 * The `AnnounceOnBuild` trait now correctly announces the actor only when it is built, not when it is created. [#6851]
 
 release-20141029
