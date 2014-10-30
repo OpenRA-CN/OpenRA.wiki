@@ -5,8 +5,13 @@ Next release
 * Fixed repairing unlinked bridges. [#6789]
 
 **Engine / Modding:**
+
 * Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [#6851]
 * Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [#6456]
+
+**Utility and Packaging**
+
+* Fixed a crash in the Utility when creating minimaps for some maps
 
 release-20141029
 ----------------
