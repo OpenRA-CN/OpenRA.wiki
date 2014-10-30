@@ -81,7 +81,7 @@ SetupFactories = function()
 end
 
 SendJeeps = function()
-	Reinforcements.Reinforce(player, JeepReinforcements, JeepReinforcementsPath, Utils.Seconds(JeepInterval))
+	Reinforcements.Reinforce(player, JeepReinforcements, JeepReinforcementsPath, DateTime.Seconds(JeepInterval))
 	Media.PlaySpeechNotification(player, "ReinforcementsArrived")
 end
 
@@ -90,7 +90,7 @@ SendIndianInfantry = function()
 	Utils.Do(units, function(unit)
 		BindActorTriggers(unit)
 	end)
-	Trigger.AfterDelay(Utils.Seconds(5), SendIndianInfantry)
+	Trigger.AfterDelay(DateTime.Seconds(5), SendIndianInfantry)
 end
 
 BindActorTriggers = function(a)
@@ -134,13 +134,13 @@ WorldLoaded = function()
 	SurviveObjective = player.AddPrimaryObjective("The outpost must survive.")
 	DestroyObjective = india.AddPrimaryObjective("The Pakistani outpost must be destroyed.")
 	SetupFactories()
-	Trigger.AfterDelay(Utils.Seconds(60), function()
+	Trigger.AfterDelay(DateTime.Seconds(60), function()
 		MissionAccomplished()
 		player.MarkCompletedObjective(SurviveObjective)
 		india.MarkFailedObjective(DestroyObjective)
 	end)
-	Trigger.AfterDelay(Utils.Seconds(5), function() Actor.Create("camera", true, { Owner = player, Location = Outpost.CenterPosition }) end)
-	Trigger.AfterDelay(Utils.Seconds(5), SendJeeps) --Sending Allied reinforcements	
+	Trigger.AfterDelay(DateTime.Seconds(5), function() Actor.Create("camera", true, { Owner = player, Location = Outpost.CenterPosition }) end)
+	Trigger.AfterDelay(DateTime.Seconds(5), SendJeeps) --Sending Allied reinforcements	
 	SendIndianInfantry(IndiaEntry.Location, Force, ForceInterval) --Sending Indian ground troops every 15 seconds	
 	Utils.Do(ProducedUnitTypes, ProduceUnits)
 end
