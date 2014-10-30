@@ -11,7 +11,7 @@ Next release
 
 **Utility and Packaging**
 
-* Fixed a crash in the Utility when creating minimaps for some maps
+* Fixed a crash in the Utility when creating minimaps for some maps. [#6861]
 
 release-20141029
 ----------------
