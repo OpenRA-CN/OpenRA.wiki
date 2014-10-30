@@ -299,8 +299,8 @@ OutpostDestroyed = function()
 end
 
 WorldLoaded = function()
-	player = OpenRA.GetPlayer("PAKISTAN")
-	india = OpenRA.GetPlayer("INDIA")
+	player = Player.GetPlayer("PAKISTAN")
+	india = Player.GetPlayer("INDIA")
 	
 	Actor.OnKilled(Outpost, OutpostDestroyed)
 end
