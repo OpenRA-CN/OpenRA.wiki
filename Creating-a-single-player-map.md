@@ -417,7 +417,7 @@ So the code for sending jeeps is as following:
 
 ```lua
 SendJeeps = function()
-	Reinforcements.Reinforce(player, JeepReinforcements, JeepReinforcementsPath, Utils.Seconds(JeepInterval))
+	Reinforcements.Reinforce(player, JeepReinforcements, JeepReinforcementsPath, DateTime.Seconds(JeepInterval))
 	Media.PlaySpeechNotification(player, "ReinforcementsArrived")
 end
 ```
@@ -467,7 +467,7 @@ WorldLoaded = function()
 	SurviveObjective = player.AddPrimaryObjective("The outpost must survive.")
 	DestroyObjective = india.AddPrimaryObjective("The Pakistani outpost must be destroyed.")
 	
-	Trigger.AfterDelay(Utils.Seconds(60), function()
+	Trigger.AfterDelay(DateTime.Seconds(60), function()
 		MissionAccomplished()
 		player.MarkCompletedObjective(SurviveObjective)
 		india.MarkFailedObjective(DestroyObjective)
@@ -495,7 +495,7 @@ ForceDelay = 15
 ForceInterval = 2
 
 SendJeeps = function()
-	Reinforcements.Reinforce(player, JeepReinforcements, JeepReinforcementsPath, Utils.Seconds(JeepInterval))
+	Reinforcements.Reinforce(player, JeepReinforcements, JeepReinforcementsPath, DateTime.Seconds(JeepInterval))
 	Media.PlaySpeechNotification(player, "ReinforcementsArrived")
 end
 
@@ -548,7 +548,7 @@ WorldLoaded = function()
 	SurviveObjective = player.AddPrimaryObjective("The outpost must survive.")
 	DestroyObjective = india.AddPrimaryObjective("The Pakistani outpost must be destroyed.")
 	
-	Trigger.AfterDelay(Utils.Seconds(60), function()
+	Trigger.AfterDelay(DateTime.Seconds(60), function()
 		MissionAccomplished()
 		player.MarkCompletedObjective(SurviveObjective)
 		india.MarkFailedObjective(DestroyObjective)
