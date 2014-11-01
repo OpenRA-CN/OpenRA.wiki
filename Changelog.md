@@ -6,6 +6,14 @@ Next release
 * Fixed the BuildAll debug option in TD. [#6689]
 * Changed renumbering of the production tabs when a production building was lost. The remaining buildings now keep their associated tab numbers and will not get shifted down. [#6689]
 
+**Tiberian Dawn:**
+
+* Removed map Year 501. [#6843]
+
+**Dune 2000:**
+
+* Removed map Brimstone. [#6843]
+
 **Engine / Modding:**
 
 * Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [#6851]
