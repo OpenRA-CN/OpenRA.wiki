@@ -5,6 +5,10 @@ Next release
 * Fixed repairing unlinked bridges. [#6789]
 * Fixed the BuildAll debug option in TD. [#6689]
 
+**Red Alert:**
+
+* Removed "Battle Control Initialized" notification from the start of single-player missions. [#6848]
+
 **Tiberian Dawn:**
 
 * Removed map Year 501. [#6843]
