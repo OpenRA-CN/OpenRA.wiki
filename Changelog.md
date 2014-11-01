@@ -3,6 +3,8 @@ Next release
 
 **General Improvements**
 * Fixed repairing unlinked bridges. [#6789]
+* Fixed the BuildAll debug option in TD. [#6689]
+* Changed renumbering of the production tabs when a production building was lost. The remaining buildings now keep their associated tab numbers and will not get shifted down. [#6689]
 
 **Engine / Modding:**
 
