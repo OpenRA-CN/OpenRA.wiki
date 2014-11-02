@@ -473,6 +473,7 @@ WorldLoaded = function()
 		india.MarkFailedObjective(DestroyObjective)
 	end)
 	Trigger.AfterDelay(DateTime.Seconds(5), function() Actor.Create("camera", true, { Owner = player, Location = Outpost.CenterPosition }) end)
+        Camera.Position = Outpost.CenterPosition
 	Trigger.AfterDelay(DateTime.Seconds(5), SendJeeps) --Sending Allied reinforcements	
 	SendIndianInfantry(IndiaEntry.Location, Force, ForceInterval) --Sending Indian ground troops every 15 seconds	
 	
@@ -554,6 +555,7 @@ WorldLoaded = function()
 		india.MarkFailedObjective(DestroyObjective)
 	end)
 	Trigger.AfterDelay(DateTime.Seconds(5), function() Actor.Create("camera", true, { Owner = player, Location = Outpost.CenterPosition }) end)
+        Camera.Position = Outpost.CenterPosition
 	Trigger.AfterDelay(DateTime.Seconds(5), SendJeeps) --Sending Allied reinforcements	
 	SendIndianInfantry(IndiaEntry.Location, Force, ForceInterval) --Sending Indian ground troops every 15 seconds	
 	
