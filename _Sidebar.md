@@ -21,7 +21,7 @@
  - [[Setting a patrol]]
  - [[Making Production Buildings on a Map]]
 * **[[Actor-Upgrades]]** :new:
-* **[[New-Lua-API]]** :clipboard:
+* **[[Lua-API]]** :clipboard:
 * [[Mapping]] :construction: 
 * [[Modding Guide]]
  - [[Adding a new faction]]
