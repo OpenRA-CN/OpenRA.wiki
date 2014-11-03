@@ -20,7 +20,7 @@ This guide assumes you have knowledge of creating and editing OpenRA maps (See [
 
 Lua script code is to be contained in one or more `.lua` files within the map archive, next to `map.yaml` and `map.bin`. All script files for a particular map must be within the map's archive.
 
-See [[New-Lua-API]] for more details.
+See [[Lua-API]] for more details.
 
 Examples
 --------
