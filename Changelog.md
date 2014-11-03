@@ -25,6 +25,7 @@ Next release
 
 * Added `SpriteFont` measurements to perf.log. #[6877]
 * Added support for unit testing. [#6797]
+* Added measuring the `BuildDomains` method in perf.log. [#6875]
 * Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [#6851]
 * Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [#6456]
 
