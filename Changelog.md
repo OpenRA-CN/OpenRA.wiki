@@ -2,8 +2,9 @@ Next release
 ------------
 
 **General Improvements**
+
 * Fixed repairing unlinked bridges. [#6789]
-* Fixed the BuildAll debug option in TD. [#6689]
+* Fixed a bug that would cause an MCV to get stuck in a limbo state when it was sold at the same time that a building was placed. [#6766]
 
 **Red Alert:**
 
@@ -11,6 +12,7 @@ Next release
 
 **Tiberian Dawn:**
 
+* Fixed the BuildAll debug option. [#6689]
 * Removed map Year 501. [#6843]
 
 **Dune 2000:**
