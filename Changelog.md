@@ -9,6 +9,7 @@ Next release
 
 **Red Alert:**
 
+* Added the first Soviet campaign mission. [#6796]
 * Removed "Battle Control Initialized" notification from the start of single-player missions. [#6848]
 
 **Tiberian Dawn:**
