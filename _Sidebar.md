@@ -6,7 +6,7 @@
 * [[Hotkeys]] and [[Stances]] :video_game: 
 * [[Strategies|Playing the game]] :checkered_flag:
 * [[Settings]]
-* [[Dedicated]]
+* [[Dedicated]] :black_medium_small_square: 
 * [[Changelog]] :notebook:
 
 **Modders** :pencil2: 
