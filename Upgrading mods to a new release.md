@@ -11,7 +11,7 @@ release-20140722 to release-YYYYMMDD
 
 *Upgrading a map:*
 
-1. Run `OpenRA.Utility.exe <mod id for map> --upgrade-map <path/to/map> 20131223` to automatically apply the majority of the rule changes.
+1. Run `OpenRA.Utility.exe <mod id for map> --upgrade-map <path/to/map> 20141029` to automatically apply the majority of the rule changes.
 2. Apply the manual changed described below.
 
 *Manual changes:*
