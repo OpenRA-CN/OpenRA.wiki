@@ -28,6 +28,7 @@ Next release
 * Added measuring the `BuildDomains` method in perf.log. [#6875]
 * Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [#6851]
 * Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [#6456]
+* Trait dependencies are now resolved in the correct order. [#6710]
 
 **Utility and Packaging**
 
