@@ -53,7 +53,7 @@ Note that Desura will show the default path of the cache folder:
 
 ![screenshot004](https://cloud.githubusercontent.com/assets/1732773/3526591/56d56694-077d-11e4-8e50-c2a87b7ca549.png)
 
-* **G.** Refresh the page
+* **G.** Refresh the page and click "Submit for approval"
 
 * **H.** On the new page, select **Playtest Windows** or **Release Windows Installer** (depending on what you want to upload, of course). 
 
