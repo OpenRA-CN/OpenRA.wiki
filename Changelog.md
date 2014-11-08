@@ -6,6 +6,7 @@ Next release
 * Fixed a glitch that caused the crash dialog to display when restarting after a settings change. [#6888]
 * Fixed repairing unlinked bridges. [#6789]
 * Fixed a bug that would cause an MCV to get stuck in a limbo state when it was sold at the same time that a building was placed. [#6766]
+* Fixed a performance regression that was noticeable in laggy games. [#6900]
 * Added player name and color configuration to the Display settings. [#6682]
 
 **Red Alert:**
