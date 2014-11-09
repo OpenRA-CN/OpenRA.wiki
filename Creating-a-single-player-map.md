@@ -472,7 +472,7 @@ WorldLoaded = function()
 		player.MarkCompletedObjective(SurviveObjective)
 		india.MarkFailedObjective(DestroyObjective)
 	end)
-	Trigger.AfterDelay(DateTime.Seconds(5), function() Actor.Create("camera", true, { Owner = player, Location = Outpost.CenterPosition }) end)
+	Trigger.AfterDelay(DateTime.Seconds(5), function() Actor.Create("camera", true, { Owner = player, Location = Outpost.Location }) end)
         Camera.Position = Outpost.CenterPosition
 	Trigger.AfterDelay(DateTime.Seconds(5), SendJeeps) --Sending Allied reinforcements	
 	SendIndianInfantry(IndiaEntry.Location, Force, ForceInterval) --Sending Indian ground troops every 15 seconds	
@@ -484,21 +484,22 @@ I do not think I missed something, but even if I did, I am posting the complete 
 
 ### Complete Code
 ```lua
-JeepReinforcements = { "jeep", "jeep" }
+JeepReinforcements = {"jeep", "jeep"}
 JeepReinforcementsPath = { PakEntry.Location, PakRally.Location }
 JeepDelay = 12
 JeepInterval = 2
 
 
-Force = { "e1", "e1", "e1", "e1", "e2" }
+Force = { "e1", "e1", "e1", "e1", "e2"}
 ForcePath = { IndiaEntry.Location, IndiaRally.Location }
 ForceDelay = 15
 ForceInterval = 2
 
 SendJeeps = function()
-	Reinforcements.Reinforce(player, JeepReinforcements, JeepReinforcementsPath, DateTime.Seconds(JeepInterval))
-	Media.PlaySpeechNotification(player, "ReinforcementsArrived")
+	Reinforcements.Reinforce(player, JeepReinforcements, JeepReinforcementsPath, DateTime.Seconds(2))
+	Media.PlaySpeechNotification(player, "ReinforcementsArrived")	
 end
+
 
 SendIndianInfantry = function()
 	local units = Reinforcements.Reinforce(india, Force, ForcePath, ForceInterval)
@@ -554,10 +555,12 @@ WorldLoaded = function()
 		player.MarkCompletedObjective(SurviveObjective)
 		india.MarkFailedObjective(DestroyObjective)
 	end)
-	Trigger.AfterDelay(DateTime.Seconds(5), function() Actor.Create("camera", true, { Owner = player, Location = Outpost.CenterPosition }) end)
-        Camera.Position = Outpost.CenterPosition
+	
 	Trigger.AfterDelay(DateTime.Seconds(5), SendJeeps) --Sending Allied reinforcements	
 	SendIndianInfantry(IndiaEntry.Location, Force, ForceInterval) --Sending Indian ground troops every 15 seconds	
+	
+	Trigger.AfterDelay(DateTime.Seconds(2), function() Actor.Create("camera", true, { Owner = player, Location = PakRally.Location }) end)
+	Camera.Position = Outpost.CenterPosition
 	
 end
 ```
