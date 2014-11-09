@@ -139,7 +139,8 @@ WorldLoaded = function()
 		player.MarkCompletedObjective(SurviveObjective)
 		india.MarkFailedObjective(DestroyObjective)
 	end)
-	Trigger.AfterDelay(DateTime.Seconds(5), function() Actor.Create("camera", true, { Owner = player, Location = Outpost.CenterPosition }) end)
+	Trigger.AfterDelay(DateTime.Seconds(2), function() Actor.Create("camera", true, { Owner = player, Location = PakRally.Location }) end)
+	Camera.Position = Outpost.CenterPosition
 	Trigger.AfterDelay(DateTime.Seconds(5), SendJeeps) --Sending Allied reinforcements	
 	SendIndianInfantry(IndiaEntry.Location, Force, ForceInterval) --Sending Indian ground troops every 15 seconds	
 	Utils.Do(ProducedUnitTypes, ProduceUnits)
