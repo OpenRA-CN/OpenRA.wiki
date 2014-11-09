@@ -1,4 +1,12 @@
-You will also need the *.MIX files from the original game CD. These should be placed in 
+Automatic installation (recommended)
+-----
+
+OpenRA will prompt you to install the original game content the first time that you launch a mod.  This process occurs automatically from inside the game: the game client can download a minimal set of game files from the internet, or copy the full game content (including music and movies) from an original install cd.
+
+Manual installation
+-----
+
+If you would like to install the game files manually then you may copy the *.MIX files to 
 
 * Windows: @%USERPROFILE%\My Documents\OpenRA\Content\$MOD@ or @%ProgramFiles%\OpenRA\Support@ (portable installation)
 * Mac OSX: @~/Library/Application Support/OpenRA/Content\$MOD@
