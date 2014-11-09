@@ -61,18 +61,18 @@ the curious [2] in the end signifies that this function will be returning the pa
 In the next line we make the gnrl to be the vip, because we want the mission to fail if the general is killed. this is evident from the next line where a trigger is called if the vip is killed. Finally we set the stance of the vip to defend as soon as he is deployed so that he can get right to business. So that's about it. I will put the entire code here for your convenience if you missed something:
 ### Complete code
 ```lua
-JeepReinforcements = { "jeep", "jeep" }
+JeepReinforcements = {"jeep", "jeep"}
 JeepReinforcementsPath = { PakEntry.Location, PakRally.Location }
 JeepDelay = 12
 JeepInterval = 2
 
 
-Force = { "e1", "e1", "e1", "e1", "e2" }
+Force = { "e1", "e1", "e1", "e1", "e2"}
 ForcePath = { IndiaEntry.Location, IndiaRally.Location }
 ForceDelay = 15
 ForceInterval = 2
 
-ParadropUnitTypes = { "e1", "e1", "e1", "e3", "e3" }
+ParadropUnitTypes = { "e1", "e1", "e1", "e3", "e3"}
 ParadropWaypoints = { PakRally, IndiaRally}
 
 AttackersTeam = { Attacker1, Attacker2 }
@@ -92,7 +92,7 @@ SendSnipers = function()
 end
 
 SendJeeps = function()
-	Reinforcements.Reinforce(player, JeepReinforcements, JeepReinforcementsPath, Utils.Seconds(JeepInterval))
+	Reinforcements.Reinforce(player, JeepReinforcements, JeepReinforcementsPath, DateTime.Seconds(JeepInterval))
 	Media.PlaySpeechNotification(player, "ReinforcementsArrived")
 end
 
@@ -131,7 +131,7 @@ end
 ParadropIndianUnits = function()
 	local lz = Utils.Random(ParadropWaypoints).Location
 	local start = Map.CenterOfCell(Map.RandomEdgeCell()) + WVec.New(0, 0, Actor.CruiseAltitude("badr"))
-	local transport = Actor.Create("badr", true, { CenterPosition = start, Owner = india, Facing = (Utils.CenterOfCell(lz) - start).Facing })
+	local transport = Actor.Create("badr", true, { CenterPosition = start, Owner = india, Facing = (Map.CenterOfCell(lz) - start).Facing })
 
 	Utils.Do(ParadropUnitTypes, function(type)
 		local a = Actor.Create(type, false, { Owner = india })
@@ -167,7 +167,8 @@ WorldLoaded = function()
 		player.MarkCompletedObjective(SurviveObjective)
 		india.MarkFailedObjective(DestroyObjective)
 	end)
-	Trigger.AfterDelay(DateTime.Seconds(5), function() Actor.Create("camera", true, { Owner = player, Location = Outpost.CenterPosition }) end)
+	Trigger.AfterDelay(DateTime.Seconds(2), function() Actor.Create("camera", true, { Owner = player, Location = PakRally.Location }) end)
+	Camera.Position = Outpost.CenterPosition
 	Trigger.AfterDelay(DateTime.Seconds(5), SendJeeps) --Sending Allied reinforcements	
 	SendIndianInfantry(IndiaEntry.Location, Force, ForceInterval) --Sending Indian ground troops every 15 seconds	
 	ParadropIndianUnits()
