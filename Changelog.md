@@ -11,11 +11,13 @@ Next release
 
 **Red Alert:**
 
+* Fixed incompatible map errors with Fort Lonestar and the Drop Zone maps. [#6872]
 * Added the first Soviet campaign mission. [#6796]
 * Removed "Battle Control Initialized" notification from the start of single-player missions. [#6848]
 
 **Tiberian Dawn:**
 
+* Fixed incompatible map errors with the Drop Zone maps. [#6872]
 * Fixed the BuildAll debug option. [#6689]
 * Removed map Year 501. [#6843]
 
