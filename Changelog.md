@@ -37,6 +37,7 @@ Next release
 **Utility and Packaging**
 
 * Fixed a crash in the Utility when creating minimaps for some maps. [#6861]
+* Updated the bundled MaxMind GeoIP2 library to version 2.1.0. [#6902]
 
 release-20141029
 ----------------
