@@ -24,8 +24,9 @@ Next release
 
 **Dune 2000:**
 
-* Removed map Brimstone. [#6843]
 * Fixed prerequisites for Stealth Raider [#6892]
+* Added more crate power-ups. [#6856]
+* Removed map Brimstone. [#6843]
 
 **Engine / Modding:**
 
