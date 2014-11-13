@@ -35,6 +35,7 @@ Next release
 * Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [#6851]
 * Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [#6456]
 * Trait dependencies are now resolved in the correct order. [#6710]
+* Passengers can provide upgrades to their transport. [#6770]
 
 **Utility and Packaging**
 
