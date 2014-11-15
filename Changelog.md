@@ -31,13 +31,13 @@ Next release
 
 **Engine / Modding:**
 
+* Fixed incorrect ordering of trait dependency resolution. [#6710]
 * Added `SpriteFont` measurements to perf.log. #[6877]
 * Added support for unit testing. [#6797]
 * Added measuring the `BuildDomains` method and long `TickRender` calls in perf.log. [#6875, #6876]
+* Added support for passengers to provide upgrades to their transport. [#6770]
 * Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [#6851]
 * Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [#6456]
-* Trait dependencies are now resolved in the correct order. [#6710]
-* Passengers can provide upgrades to their transport. [#6770]
 
 **Utility and Packaging**
 
