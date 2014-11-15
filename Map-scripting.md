@@ -29,7 +29,7 @@ Examples
 - [Tiberian Dawn Shellmap](https://github.com/OpenRA/OpenRA/tree/bleed/mods/cnc/maps/shellmap)
 
 #### See also
-* [[Mappping]]
+ - [[Mapping]]
  - [[Creating a single player map]]
  - [[Custom Paradrops on a Map]]
  - [[Triggers]]
