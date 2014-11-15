@@ -27,3 +27,11 @@ Examples
 
 - [Single-Player Missions](https://github.com/OpenRA/OpenRA/search?l=lua&q=mission&type=Code)
 - [Tiberian Dawn Shellmap](https://github.com/OpenRA/OpenRA/tree/bleed/mods/cnc/maps/shellmap)
+
+#### See also
+* [[Mappping]]
+ - [[Creating a single player map]]
+ - [[Custom Paradrops on a Map]]
+ - [[Triggers]]
+ - [[Setting a patrol]]
+ - [[Making Production Buildings on a Map]]
