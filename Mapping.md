@@ -47,3 +47,11 @@ Singleplayer missions should include a custom map preview by including a 360 x 2
 4. Correct the image's aspect ratio by rescale the image to 267 x 200px, and then increase the canvas width to 360px.
 * Extract the arrow images from the original (non-resized) imaged, copy to the resized image, and use the stretched-arrow layer as a guide to position the non-stretched arrows.  Delete the stretched-arrow layer.
 * Export the preview to png, and save the source file (with layers for the background and arrows) in the artsrc directory.
+
+#### See also
+* [[Map scripting]]
+ - [[Creating a single player map]]
+ - [[Custom Paradrops on a Map]]
+ - [[Triggers]]
+ - [[Setting a patrol]]
+ - [[Making Production Buildings on a Map]]
