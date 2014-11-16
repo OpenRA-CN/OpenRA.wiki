@@ -36,28 +36,19 @@ Now we make changes to the tutorialmap.lua file (or the file in which you do cod
 We first define the units that are going to be the part of our patrol and also the path that the patrol will begin with:
 ```lua
 apcPatrol = {"apc", "3tnk"}
-apcPath = { Patrol1.Location, Patrol2.Location }
+apcPath = { Patrol1.Location, Patrol2.Location, Patrol3.Location, Patrol4.Location }
 ```
 
 We then define the function that will be called to initiate the patrol
 ```lua
 SendPatrol = function()
-	Reinforcements.Reinforce(india, apcPatrol, apcPath, 15, function(vehicle)
-		vehicle.AttackMove(Patrol3.Location)
-		vehicle.AttackMove(Patrol4.Location)
-		Trigger.OnIdle(vehicle, function() SetPatrolPath(vehicle) end)
-	end)
+    Reinforcements.Reinforce(india, apcPatrol, apcPath, 15, function(vehicle)
+	vehicle.Patrol(apcPath, true, 5) 
+    end)
 end
 ```
-So the patrol will be called for india and once it reaches Patrol2, it will attack move to Patrol3 and from there to Patrol4. Once it reaches Patrol4, it will become idle, but we do not want it to remain idle. So we set the trigger that if the vehicle gets idle, set the patrol path. We now define the patrol path in the new function:
-```lua
-SetPatrolPath = function(vehicle)
-	vehicle.AttackMove(Patrol1.Location)
-	vehicle.AttackMove(Patrol2.Location)
-	vehicle.AttackMove(Patrol3.Location)
-	vehicle.AttackMove(Patrol4.Location)
-end
-```
+So the patrol will be called for india and once it reaches the last patrol point, the Patrol function will be called making the units to move from one point to another in attack move stance:
+
 You can see that the units will keep on going in a circle and engage anything that will come in their path. You can change the time to win the map from 60 to 120 seconds to see the units make their patrol journey. Now as always, I give you the complete code for the map.
 
 ### Complete code
@@ -67,14 +58,13 @@ JeepReinforcementsPath = { PakEntry.Location, PakRally.Location }
 JeepDelay = 12
 JeepInterval = 2
 
-
 Force = { "e1", "e1", "e1", "e1", "e2"}
 ForcePath = { IndiaEntry.Location, IndiaRally.Location }
 ForceDelay = 15
 ForceInterval = 2
 
 apcPatrol = {"apc", "3tnk"}
-apcPath = { Patrol1.Location, Patrol2.Location }
+apcPath = { Patrol1.Location, Patrol2.Location, Patrol3.Location, Patrol4.Location }
 apcInterval = 2
 
 
@@ -86,18 +76,7 @@ InsertionHelicopterType = "tran"
 SniperReinforcements = { "gnrl", "sniper" }
 
 SendPatrol = function()
-    Reinforcements.Reinforce(india, apcPatrol, apcPath, 15, function(vehicle)
-        vehicle.AttackMove(Patrol3.Location)
-        vehicle.AttackMove(Patrol4.Location)
-        Trigger.OnIdle(vehicle, function() SetPatrolPath(vehicle) end)
-    end)
-end
-
-SetPatrolPath = function(vehicle)
-    vehicle.AttackMove(Patrol1.Location)
-    vehicle.AttackMove(Patrol2.Location)
-    vehicle.AttackMove(Patrol3.Location)
-    vehicle.AttackMove(Patrol4.Location)
+    Reinforcements.Reinforce(india, apcPatrol, apcPath, 15, function(vehicle) vehicle.Patrol(apcPath, true, 5) end)
 end
 
 AttackersKilled = function()
