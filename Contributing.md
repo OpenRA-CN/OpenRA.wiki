@@ -8,7 +8,7 @@ A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub,
 ## **What you need**
 - A GitHub account (this website!)
 - Git
- - Windows: [GitHub for Windows](https://windows.github.com/) or [Git Extensions](https://code.google.com/p/gitextensions/) or [msysgit](http://msysgit.github.io/) or [SourceTree](http://www.sourcetreeapp.com/), etc.
+ - Windows: [GitHub for Windows](https://windows.github.com/) or [Git Extensions](https://code.google.com/p/gitextensions/) or [msysgit](http://msysgit.github.io/) or [SourceTree](http://www.sourcetreeapp.com/) or [SmartGit](http://www.syntevo.com/smartgit/), etc.
  - Linux/Mac: Git (via the command line) should come bundled with your OS (you may want to update it or use a GUI application).
 - C# IDE (if you intend on modifying code)
  - Windows: Visual Studio 2012 or 2013 ([Express (Free)](http://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx) and up)
