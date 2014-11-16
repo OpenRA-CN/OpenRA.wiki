@@ -13,6 +13,7 @@ Next release
 
 **Red Alert:**
 
+* Fixed glitches when attempting to chronoshift a deployed MAD tank. [#6945]
 * Fixed incompatible map errors with Fort Lonestar and the Drop Zone maps. [#6872]
 * Added the first Soviet campaign mission. [#6796]
 * Removed "Battle Control Initialized" notification from the start of single-player missions. [#6848]
