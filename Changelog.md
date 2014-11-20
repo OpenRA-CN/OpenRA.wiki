@@ -22,7 +22,6 @@ Next release
 **Tiberian Dawn:**
 
 * Fixed incompatible map errors with the Drop Zone maps. [#6872]
-* Fixed the BuildAll debug option. [#6689]
 * Removed map Year 501. [#6843]
 
 **Dune 2000:**
