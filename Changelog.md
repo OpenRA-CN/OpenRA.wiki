@@ -22,6 +22,7 @@ Next release
 **Tiberian Dawn:**
 
 * Fixed incompatible map errors with the Drop Zone maps. [#6872]
+* Added new mission gdi03. [#6795]
 * Removed map Year 501. [#6843]
 
 **Dune 2000:**
