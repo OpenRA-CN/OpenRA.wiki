@@ -12,7 +12,6 @@ h3. Community Resources
 
 * "Serverbrowser":http://openra.net/games/ -- List of current OpenRA games
 * "Master Server Stats":http://openra.ipdx.ru/graphs.html -- Player activity graphs
-* "Live Server Map":http://res0l.net/src/LiveORA/map.html -- Where are currently online servers hosted?
 * "OpenRA - Resources":http://resource.openra.net -- Exchange units, maps and replays
 * "OpenRA Charts":http://aaronfranks.com/openra_chart/ -- Unit costs and tech tree
 * IRC: "#openra":irc://chat.freenode.net/openra on freenode ("webchat":http://kiwiirc.com/client/irc.freenode.org/openra/, "logs":http://logs.openra.net/)
