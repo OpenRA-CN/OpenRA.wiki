@@ -8,6 +8,7 @@ Next release
 * Fixed a bug that would cause an MCV to get stuck in a limbo state when it was sold at the same time that a building was placed. [#6766]
 * Fixed a performance regression that was noticeable in laggy games. [#6900]
 * Fixed bad behavior when using AnyUnitsAt in a frame end task [#6905]
+* Fixed some performance issues with the pathfinder logic. [#6986]
 * Added player name and color configuration to the Display settings. [#6682]
 * Removed left-click mouse orders. [#6949]
 * Show spectators, playtime, password protection in the server browser. [#6983]
