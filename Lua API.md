@@ -1,4 +1,4 @@
-This is an automatically generated listing of the new Lua map scripting API, generated for {DEV_VERSION} of OpenRA.
+This is an automatically generated listing of the new Lua map scripting API, generated for release-20141029 of OpenRA.
 
 OpenRA allows custom maps and missions to be scripted using Lua 5.1.
 These scripts run in a sandbox that prevents access to unsafe functions (e.g. OS or file access), and limits the memory and CPU usage of the scripts.
@@ -77,19 +77,15 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>void ClearAll(Actor a)</strong></td><td>Removes all triggers from this actor.Note that the removal will only take effect at the end of a tick, so you must not add new triggers at the same time that you are calling this function.</td></tr>
 <tr><td align="right" width="50%"><strong>void OnAddedToWorld(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is added to the world. The callback function will be called as func(Actor self).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnAllKilled(Actor[] actors, LuaFunction func)</strong></td><td>Call a function when all of the actors in a group are killed. The callback function will be called as func().</td></tr>
-<tr><td align="right" width="50%"><strong>void OnAllKilledOrCaptured(Actor[] actors, LuaFunction func)</strong></td><td>Call a function when all of the actors in a group have been killed or captured. The callback function will be called as func().</td></tr>
 <tr><td align="right" width="50%"><strong>void OnAllRemovedFromWorld(Actor[] actors, LuaFunction func)</strong></td><td>Call a function when all of the actors in a group have been removed from the world. The callback function will be called as func().</td></tr>
 <tr><td align="right" width="50%"><strong>void OnAnyKilled(Actor[] actors, LuaFunction func)</strong></td><td>Call a function when one of the actors in a group is killed. The callback function will be called as func(Actor killed).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnCapture(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is captured. The callback function will be called as func(Actor self, Actor captor, Player oldOwner, Player newOwner).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnDamaged(Actor a, LuaFunction func)</strong></td><td>Call a function when the actor is damaged. The callback function will be called as func(Actor self, Actor attacker).</td></tr>
 <tr><td align="right" width="50%"><strong>int OnEnteredFootprint(CPos[] cells, LuaFunction func)</strong></td><td>Call a function when a ground-based actor enters this cell footprint.Returns the trigger id for later removal using RemoveFootprintTrigger(int id).The callback function will be called as func(Actor a, int id).</td></tr>
-<tr><td align="right" width="50%"><strong>int OnEnteredProximityTrigger(WPos pos, WRange range, LuaFunction func)</strong></td><td>Call a function when an actor enters this range.Returns the trigger id for later removal using RemoveProximityTrigger(int id).The callback function will be called as func(Actor a, int id).</td></tr>
 <tr><td align="right" width="50%"><strong>int OnExitedFootprint(CPos[] cells, LuaFunction func)</strong></td><td>Call a function when a ground-based actor leaves this cell footprint.Returns the trigger id for later removal using RemoveFootprintTrigger(int id).The callback function will be called as func(Actor a, int id).</td></tr>
-<tr><td align="right" width="50%"><strong>int OnExitedProximityTrigger(WPos pos, WRange range, LuaFunction func)</strong></td><td>Call a function when an actor leaves this range.Returns the trigger id for later removal using RemoveProximityTrigger(int id).The callback function will be called as func(Actor a, int id).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnIdle(Actor a, LuaFunction func)</strong></td><td>Call a function each tick that the actor is idle. The callback function will be called as func(Actor self).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnInfiltrated(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is infiltrated. The callback function will be called as func(Actor self, Actor infiltrator).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnKilled(Actor a, LuaFunction func)</strong></td><td>Call a function when the actor is killed. The callback function will be called as func(Actor self, Actor killer).</td></tr>
-<tr><td align="right" width="50%"><strong>void OnKilledOrCaptured(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is killed or captured. The callback function will be called as func().</td></tr>
 <tr><td align="right" width="50%"><strong>void OnObjectiveAdded(Player player, LuaFunction func)</strong></td><td>Call a function when this player is assigned a new objective. The callback function will be called as func(Player player, int objectiveID).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnObjectiveCompleted(Player player, LuaFunction func)</strong></td><td>Call a function when this player completes an objective. The callback function will be called as func(Player player, int objectiveID).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnObjectiveFailed(Player player, LuaFunction func)</strong></td><td>Call a function when this player fails an objective. The callback function will be called as func(Player player, int objectiveID).</td></tr>
@@ -98,7 +94,6 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>void OnProduction(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor produces another actor. The callback function will be called as func(Actor producer, Actor produced).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnRemovedFromWorld(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is removed from the world. The callback function will be called as func(Actor self).</td></tr>
 <tr><td align="right" width="50%"><strong>void RemoveFootprintTrigger(int id)</strong></td><td>Removes a previously created footprint trigger.</td></tr>
-<tr><td align="right" width="50%"><strong>void RemoveProximityTrigger(int id)</strong></td><td>Removes a previously created proximitry trigger.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Utils</th></tr>
 <tr><td align="right" width="50%"><strong>bool All(LuaValue[] collection, LuaFunction func)</strong></td><td>Returns true if func returns true for all elements in a collection.</td></tr>
@@ -134,28 +129,28 @@ Fly an attack against the target actor.
 </td><td>
 Move to a cell, but stop and attack anything within range on the way. closeEnough defines an optional range (in cells) that will be considered close enough to complete the activity.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Hunt()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Seek out and attack nearby targets.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Patrol(CPos[] waypoints, bool loop = True, int wait = 0)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Patrol along a set of given waypoints.  The action is repeated by default, and the actor will wait for `wait` ticks at each waypoint.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void PatrolUntil(CPos[] waypoints, LuaFunction func, int wait = 0)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Patrol along a set of given waypoints until a condition becomes true. The actor will wait for `wait` ticks at each waypoint.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">General</th></tr>
@@ -325,13 +320,6 @@ Moves from outside the world into the cell grid
 <br />
 <b>Requires Trait:</b> Mobile
 </td></tr>
-<tr><td width="50%" align="right"><strong>void ReturnToBase(Actor airfield = nil)</strong>
-<br /><em>Queued Activity</em>
-</td><td>
-Return to the base, which is either the airfield given, or an auto-selected one otherwise.
-<br />
-<b>Requires Trait:</b> Plane
-</td></tr>
 <tr><td width="50%" align="right"><strong>void Scatter()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
@@ -345,14 +333,6 @@ Leave the current position in a random direction.
 Moves within the cell grid, ignoring lane biases.
 <br />
 <b>Requires Trait:</b> Mobile
-</td></tr>
-</table>
-<table align="center" width="1024"><tr><th colspan="2" width="1024">Power</th></tr>
-<tr><td width="50%" align="right"><strong>int Power { get; }</strong>
-</td><td>
-Returns the power drained/provided by this actor.
-<br />
-<b>Requires Trait:</b> Power
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Production</th></tr>
@@ -423,7 +403,7 @@ Teleport an existing actor inside this transport.
 </td><td>
 Command transport to paradrop passengers near the target cell.
 <br />
-<b>Requires Traits:</b> Cargo, ParaDrop
+<b>Requires Traits:</b> ParaDrop, Cargo
 </td></tr>
 <tr><td width="50%" align="right"><strong>Actor UnloadPassenger()</strong>
 </td><td>
@@ -505,32 +485,6 @@ Returns an array of actors representing all ground attack units of this player.
 <tr><td width="50%" align="right"><strong>string Name { get; }</strong>
 </td><td>
 The player's name.
-</td></tr>
-</table>
-<table align="center" width="1024"><tr><th colspan="2" width="1024">Power</th></tr>
-<tr><td width="50%" align="right"><strong>int PowerDrained { get; }</strong>
-</td><td>
-Returns the power used by the player.
-<br />
-<b>Requires Trait:</b> PowerManager
-</td></tr>
-<tr><td width="50%" align="right"><strong>int PowerProvided { get; }</strong>
-</td><td>
-Returns the total of the power the player has.
-<br />
-<b>Requires Trait:</b> PowerManager
-</td></tr>
-<tr><td width="50%" align="right"><strong>string PowerState { get; }</strong>
-</td><td>
-Returns the player's power state ("Normal", "Low" or "Critical").
-<br />
-<b>Requires Trait:</b> PowerManager
-</td></tr>
-<tr><td width="50%" align="right"><strong>void TriggerPowerOutage(int ticks)</strong>
-</td><td>
-Triggers low power for the chosen amount of ticks.
-<br />
-<b>Requires Trait:</b> PowerManager
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Production</th></tr>
