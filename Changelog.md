@@ -20,6 +20,7 @@ Next release
 * Added the first Soviet campaign mission. [#6796]
 * Removed "Battle Control Initialized" notification from the start of single-player missions. [#6848]
 * Fixed a crash when playing the mission accomplished video in the first allies mission. [#6966]
+* Brought back an improved Survival 01 mission. [#6934]
 
 **Tiberian Dawn:**
 
@@ -43,6 +44,8 @@ Next release
 * Added an option to set the facing of passengers relative to their transport when unloading. [#6957]
 * Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [#6851]
 * Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [#6456]
+* Added Power, Proximity and KilledOrCaptured triggers to the Lua API. [#6934]
+* Added a difficulty selector for single-player missions. [#6934]
 
 **Utility and Packaging**
 
