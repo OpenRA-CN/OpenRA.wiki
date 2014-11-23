@@ -12,6 +12,7 @@ Next release
 * Added player name and color configuration to the Display settings. [#6682]
 * Removed left-click mouse orders. [#6949]
 * Show spectators, playtime, password protection in the server browser. [#6983]
+* Added documentation for more traits [#6995]
 
 **Red Alert:**
 
