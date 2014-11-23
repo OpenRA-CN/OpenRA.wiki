@@ -10,6 +10,7 @@ Next release
 * Fixed bad behavior when using AnyUnitsAt in a frame end task [#6905]
 * Added player name and color configuration to the Display settings. [#6682]
 * Removed left-click mouse orders. [#6949]
+* Show spectators, playtime, password protection in the server browser. [#6983]
 
 **Red Alert:**
 
