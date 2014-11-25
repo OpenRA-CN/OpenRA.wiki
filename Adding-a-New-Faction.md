@@ -14,14 +14,14 @@ The files we need to edit are:
 First, you need to edit your world.yaml file, located in the /rules/ directory, which contains stuff about your mod's world; such as the factions the game will render.
 
 Look for this code snippet:
-
+```yaml
 	Country@0:
 		Name: Allies
 		Race: allies
 	Country@1:
 		Name: Soviet
 		Race: soviet
-
+```
 Copy the Country@1 block (all three lines), and paste it under the Soviet part. Replace the @1 with a @2.
 
 (You can place it all in between or even above Country@0 as well. The rule is that they stay together in a group. The @ symbol is also just a way to label a trait that is repeatedly used, such as Country: here, so you can name them whatever you like, like @allies or @soviet. Also note that when creating a map, it will use the first listed faction as the defaults for "Neutral" and "Creeps" groups in a map.yaml file, so I usually also make a "Non-Playable Faction" definition; but this is not important for this tutorial.)
@@ -31,7 +31,7 @@ Replace the Name: trait with the faction's name. This should be the name that wi
 Replace the Race: trait with a name too. This one is special though, because this is what the game engine uses to read across your mod as the faction you define, so to make it easier for you, name it something short, sweet, and simple (ie: brits). So now, mod-wide, when you need to refer to the faction, you don't write Great Britain, but brits.
 
 The final code should look like this:
-
+```yaml
 	Country@0:
 		Name: Allies
 		Race: allies
@@ -41,11 +41,11 @@ The final code should look like this:
 	Country@2:
 		Name: Great Britain
 		Race: brits
-
+```
 So all of that helps "define" our faction. Now the game knows it exists by definition. But you will not get much else, because there is some more to do to make it truly playable.
 
 For our next step, we need to fix the starting units for our new faction. Search for this code now:
-
+```yaml
 	MPStartUnits@mcvonly:
 		Class: none
 		Races: soviet, allies
@@ -57,7 +57,7 @@ For our next step, we need to fix the starting units for our new faction. Search
 		SupportActors: e1,e1,e1,e3,e3,jeep,1tnk
 		InnerSupportRadius: 3
 		OuterSupportRadius: 5
-
+```
 Under MPStartUnits@mcvonly:, you add your faction in the races trait, using your faction's race label you gave it.
 
 Now if you clone allies or soviet, copy and paste the MPStartUnit@light(soviet/allies) and heavy(soviet/allies). Replace the @ name with your faction's name. In this example we would write @lightbrits. Replace the race trait with our faction's race name (again, brits).
@@ -65,7 +65,7 @@ Now if you clone allies or soviet, copy and paste the MPStartUnit@light(soviet/a
 The BaseActor is our main unit, the MCV. The Support Actors are the support units, like the spare soldiers/tanks you get. In the light starting unit class we start with 3 rifle infantry (e1), 2 rocket infantry (e3), one ranger (jeep), and a light tank (1tnk). These codes can be found under the /rules/ directory, in the infantry.yaml, vehicles.yaml, ships.yaml and aircraft.yaml files to get the unit codes. When you start designing your own units, you can throw your definitions here for your team to start with.
 
 The edited code should look like this now:
-
+```yaml
 	MPStartUnits@mcvonly:
 		Class: none
 		Races: soviet, allies, brits
@@ -84,7 +84,7 @@ The edited code should look like this now:
 		SupportActors: e1,e1,e1,e3,e3,jeep,1tnk,2tnk,2tnk,2tnk
 		InnerSupportRadius: 3
 		OuterSupportRadius: 5
-
+```
 Naturally, you want to keep the Allies/Soviet definitions. Do not remove them. I just took them out from this example to cut the size of this tutorial down.
 
 You also do not want to make a new "mcvonly" definition. Just throw in your faction's race name. And if you make another faction, throw that one's race name in there too. You only need one mcvonly definition here.
@@ -101,7 +101,7 @@ We're done with the world.yaml file now. Save it and close.
 The next of the files we need to edit is the chrome.yaml file, located in the main directory of the mod. This is the file that maintains your User Interface. Without this code, the game will crash.
 
 Start by copying/pasting this code:
-
+```yaml
 	chrome-allies: chrome-allies.png
 		specialbin-top: 0,0,30,51
 		specialbin-middle: 0,51,30,51
@@ -138,7 +138,7 @@ Start by copying/pasting this code:
 		7: 123,0,13,17
 		8: 136,0,13,17
 		9: 149,0,13,17
-
+```
 What this snippet does is it goes through the material in the /uibits/ directory, and makes cookie-cut rectangles of those graphics files, using the coordinates/dimensions written for the parts.
 
 (The four numbers are written as x,y,w,h; where x and y are the top-left coordinate of your rectangle, and w and h are your width and height sizes of the rectangle you are using to cut the piece out of the graphic. For example, to extract the digit number 9: from chrome-allies.png, the rectangle's top-left coordinate is at (149,0), and the rectangle is 13 pixels wide and 17 pixels tall.)
@@ -148,7 +148,7 @@ Replace anything that says "allies" with your faction's race name (here, brits).
 (You can make your own UI interfaces. Use your favorite image editor that supports transparency, such as Photoshop or GIMP, to make your own custom UI. Then you can point your faction's chrome definitions to the new file.)
 
 The next part to edit in this file is this part of the code:
-
+```yaml
 	tabs-selected: tabs.png
 		allies-Building: 0,0,27,41
 		allies-Defense: 0,40,27,41
@@ -196,7 +196,7 @@ The next part to edit in this file is this part of the code:
 		soviet-Plane: 134,160,27,41
 		soviet-Helicopter: 54,160,27,41
 		soviet-Ship: 134,200,27,41
-
+```
 These are the tabs that display the things you build in the game, such as units or structures. The three sections note what state the tab is in (ready, normal, selected), and of course, the cookie-cutter formula to pick specifically which part of the graphic represents which tabs and tab states.
 
 * tabs-normal is for the tabs in their unselected, unbuilt state.
@@ -204,7 +204,7 @@ These are the tabs that display the things you build in the game, such as units 
 * tabs-ready is when something in the tab is ready to be used.
 
 You can make your own tab images and cookie-cuts. But just to keep it simple, we will use the allies one for now. For all three tabs, just add this code:
-
+```yaml
 	tabs-selected: tabs.png
 		allies-Building: 0,0,27,41
 		allies-Defense: 0,40,27,41
@@ -227,28 +227,28 @@ You can make your own tab images and cookie-cuts. But just to keep it simple, we
 		brits-Plane: 80,160,27,41
 		brits-Helicopter: 0,160,27,41
 		brits-Ship: 0,200,27,41
-
+```
 We are almost done here. The last bit of code to change is the flags to represent your faction in the game.
-
+```yaml
 	flags: buttons.png
 		allies: 30,84,30,15
 		soviet: 0,84,30,15
 		random: 60,84,30,15
 		spectator: 60,84,30,15
-
+```
 You can use your program of choice to add a flag to the buttons.png, and then add it to the code, using the x,y,w,h formula to cut out the flag you want. Make sure they're all the same size of 30,15; unless you know how to edit the entire widget interface in the game's lobby system to accommodate larger flag sizes.
 
 (Alternatively, and my recommendation, you can make your own flags.png file and point the trait to that file instead, to keep it separate from the button graphics. It will be great for when you want to have a lot of factions. Some games have had as much as 18 teams, for example).
 
 The code snippet should look like this:
-
+```yaml
 	flags: buttons.png
 		allies: 30,84,30,15
 		soviet: 0,84,30,15
 		brits: 30,84,30,15
 		random: 60,84,30,15
 		spectator: 60,84,30,15
-
+```
 Here, we just use the same coordinates/size as the Allies flag.
 
 ### What have we accomplished?
@@ -260,7 +260,7 @@ Save the chrome.yaml file and close it.
 The next of the files we need to edit is the voices.yaml file, located in the main directory of the mod. This is the file that controls your units' voices. The game can run without this file, but you won't hear any of your units speak.
 
 The code we want is right on the top of the file. It looks like this:
-
+```yaml
 	GenericVoice:
 		Variants:
 			soviet: .r01,.r03
@@ -278,7 +278,7 @@ The code we want is right on the top of the file. It looks like this:
 		Voices:
 			Select: vehic1,yessir1,report1,await1
 			Move: ackno,affirm1
-
+```
 As you can probably guess, GenericVoice is used for infantry units, and VehicleVoice is used for the vehicles. Truth is, these names aren't engine-critical. You can make your own trait names; as long as you remember to assign your units that use the voice definition the very name you give the trait.
 
 Variants: define the 'extension' of the filename that the faction will use. For example, if I made my own collection of sound files and I made them end in .allies.wav or .soviet.wav, and assigned those to their race, now when I play the race, it will only use sound files that have that assigned extension. (Do be careful though, because you have to match the same amount of files for each team using this definition, otherwise it will render a non-existent sound and go silent. To remedy this, just define another voice set that the faction will specifically use.)
@@ -290,7 +290,7 @@ Altogether, say you are telling a Soviet tank to move. It will look for any soun
 So, choose which voice set you want your faction to sound like. Copy-paste the piece you want, and use your faction's race name in its place.
 
 The code should look like this now:
-
+```yaml
 	GenericVoice:
 		Variants:
 			soviet: .r01,.r03
@@ -310,7 +310,7 @@ The code should look like this now:
 		Voices:
 			Select: vehic1,yessir1,report1,await1
 			Move: ackno,affirm1
-
+```
 ### What have we accomplished?
 * The faction's units can now speak.
 
@@ -319,7 +319,7 @@ The code should look like this now:
 Now that we have our faction exist, have an interface, and a set of voices, it now needs its arsenal.
 
 Go into the structures.yaml file, located in the /rules/ directory, and look for this snippet:
-
+```yaml
 FACT:
 	Inherits: ^Building
 	Building:
@@ -336,7 +336,7 @@ FACT:
 	ProvidesCustomPrerequisite@soviet:
 		Race: soviet
 		Prerequisite: structures.soviet
-
+```
 Make a copy-paste of any of the "ProvidesCustomPrerequisite" blocks you see here, replace the @ label for your faction, and insert your faction's race name where it says race. Depending on which faction you're cloning, just keep the Prerequisite: trait, unless you're designing your own set of faction assets; in which case you start writing new definitions and assigning the prerequisites for your faction to them.
 
 ### What have we accomplished?
