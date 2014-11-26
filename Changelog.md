@@ -10,18 +10,18 @@ Next release
 * Fixed bad behavior when using AnyUnitsAt in a frame end task [#6905]
 * Fixed some performance issues with the pathfinder logic. [#6986]
 * Added player name and color configuration to the Display settings. [#6682]
-* Removed left-click mouse orders. [#6949]
-* Show spectators, playtime, password protection in the server browser. [#6983]
 * Added documentation for more traits [#6995]
+* Added info about spectators, playtime and password protection to the server browser. [#6983]
+* Removed left-click mouse orders. [#6949]
 
 **Red Alert:**
 
 * Fixed glitches when attempting to chronoshift a deployed MAD tank. [#6945]
 * Fixed incompatible map errors with Fort Lonestar and the Drop Zone maps. [#6872]
-* Added the first Soviet campaign mission. [#6796]
-* Removed "Battle Control Initialized" notification from the start of single-player missions. [#6848]
 * Fixed a crash when playing the mission accomplished video in the first allies mission. [#6966]
-* Brought back an improved Survival 01 mission. [#6934]
+* Added the first Soviet campaign mission. [#6796]
+* Added Survival 01 mission. [#6934]
+* Removed "Battle Control Initialized" notification from the start of single-player missions. [#6848]
 
 **Tiberian Dawn:**
 
@@ -43,10 +43,11 @@ Next release
 * Added measuring the `BuildDomains` method and long `TickRender` calls in perf.log. [#6875, #6876]
 * Added support for passengers to provide upgrades to their transport. [#6770]
 * Added an option to set the facing of passengers relative to their transport when unloading. [#6957]
-* Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [#6851]
-* Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [#6456]
 * Added Power, Proximity and KilledOrCaptured triggers to the Lua API. [#6934]
 * Added a difficulty selector for single-player missions. [#6934]
+* Added support for disabling traits with upgrades and upgrade levels. [#6750]
+* Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [#6851]
+* Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [#6456]
 
 **Utility and Packaging**
 
