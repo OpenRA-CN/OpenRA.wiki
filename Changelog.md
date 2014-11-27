@@ -21,6 +21,7 @@ Next release
 * Fixed a crash when playing the mission accomplished video in the first allies mission. [#6966]
 * Added the first Soviet campaign mission. [#6796]
 * Added Survival 01 mission. [#6934]
+* Added a flag decoration for KoTH or CTF-style games. [#6878]
 * Removed "Battle Control Initialized" notification from the start of single-player missions. [#6848]
 
 **Tiberian Dawn:**
