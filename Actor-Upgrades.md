@@ -1,7 +1,7 @@
 ### Introduction
-The actor upgrades system is a collection of traits and other objects that can be used to apply modifiers to individual actors.  There are three parts to the upgrade system:
+The actor upgrades system is a collection of traits and other objects that can be used to apply leveled modifiers to individual actors.  There are three parts to the upgrade system:
 
-* Upgrade sources that can send messages to an actor in order to activate or deactivate upgrades.  Upgrades can be permanent, timed, or added/removed based on a specific event.
+* Upgrade sources that can send messages to an actor in order to activate or deactivate upgrades.  Upgrade levels can be permanent, timed, or added/removed based on a specific event.
 Existing upgrade sources include:
   * Veterancy, via the `GainsExperience` trait.
   * Global prerequisites, via the `GlobalUpgradable` trait.
@@ -9,7 +9,7 @@ Existing upgrade sources include:
   * Crates, via the `GrantUpgradeCrateEffect` crate effect.
   * Proximity to another actor, via the `UpgradeActorsNear` trait on the source actor.
 * The `UpgradeManager` trait on each actor tracks these upgrade events and then notifies the upgrade consuming traits.  There is also a `GlobalUpgradeManager` trait that must be included on the player actor if you wish to use `GlobalUpgradable` sources.
-* Upgrade consumers respond to these events and activate additional functionality or apply attribute modifiers.  Traits that define a `RequiresUpgrade` property (see [full traits list](https://github.com/OpenRA/OpenRA/wiki/Traits)) can consume upgrade events.
+* Upgrade consumers respond to these events and activate additional functionality or apply attribute modifiers.  Traits that define a `UpgradeTypes` property (see [full traits list](https://github.com/OpenRA/OpenRA/wiki/Traits)) can consume upgrade events. The `UpgradeMinEnabledLevel` defines the minimum aggregate upgrade level of the upgrades in the `UpgradeTypes` property for the trait to be enabled. The `UpgradeMaxEnabledLevel` defines the maximum aggregate upgrade level of the upgrades in the `UpgradeTypes` property that enables the trait with higher levels disabling it if they are accepted. The `UpgradeMaxAcceptedLevel` defines the maximum aggregate upgrade level of the upgrades in the `UpgradeTypes` property accepted by the trait with higher levels ignored.
 
 ### Examples
 
@@ -35,9 +35,11 @@ GrantUpgradePower@IRONCURTAIN:
 The invulnerability effect is implemented using three upgrade consumers defined on the `^Vehicle`, `^Tank`, and `^Building` defaults (in mods/ra/rules/defaults.yaml).
 ```
 UpgradeOverlay@IRONCURTAIN:
-	RequiresUpgrade: invulnerability
+	UpgradeTypes: invulnerability
+	UpgradeMinEnabledLevel: 1
 InvulnerabilityUpgrade@IRONCURTAIN:
-	RequiresUpgrade: invulnerability
+	UpgradeTypes: invulnerability
+	UpgradeMinEnabledLevel: 1
 TimedUpgradeBar:
 	Upgrade: invulnerability
 ```
@@ -69,7 +71,8 @@ The `WithRangeCircle` trait draws the range circle around the actor.
 Each of the base default types in mods/ts/rules/defaults.yaml includes a cloak trait definition:
 ```
 Cloak@CLOAKGENERATOR:
-	RequiresUpgrade: cloakgenerator
+	UpgradeTypes: cloakgenerator
+	UpgradeMinEnabledLevel: 1
 	InitialDelay: 0
 	CloakDelay: 90
 ```
@@ -107,10 +110,12 @@ The `GrantUpgrade` warhead enables the `empdisable` upgrade for 250 ticks (10 se
 The `^Vehicle` and `^Tank` defaults in mods/ts/rules/defaults.yaml then define traits that implement the disabling effect:
 ```
 UpgradeOverlay@EMPDISABLE:
-	RequiresUpgrade: empdisable
+	UpgradeTypes: empdisable
+	UpgradeMinEnabledLevel: 1
 	Palette: disabled
 DisableUpgrade@EMPDISABLE:
-	RequiresUpgrade: empdisable
+	UpgradeTypes: empdisable
+	UpgradeMinEnabledLevel: 1
 TimedUpgradeBar@EMPDISABLE:
 	Upgrade: empdisable
 	Color: 255,255,255
@@ -161,14 +166,16 @@ GlobalUpgradable:
 	Prerequisites: ltnklaser
 Armament@gun:
 	Weapon: 70mm
-	RestrictedByUpgrade: ltnklaser
+	UpgradeTypes: ltnklaser
+	UpgradeMaxEnabledLevel: 0
 	Recoil: 85
 	RecoilRecovery: 17
 	LocalOffset: 720,0,90
 	MuzzleSequence: muzzle
 Armament@laser:
 	Weapon: Laser
-	RequiresUpgrade: ltnklaser
+	UpgradeTypes: ltnklaser
+	UpgradeMinEnabledLevel: 1
 	Recoil: 85
 	RecoilRecovery: 17
 	LocalOffset: 720,0,90
@@ -178,4 +185,4 @@ The `GlobalUpgradable` trait acts to bridge the (global) prerequisite provided b
 
 Because we are now specifying multiple `Armament`s we must distinguish them by adding different suffixes after the `@`.  These have the sole purpose of making the definitions unique (like the ModuleTag strings in the C&C Generals rules), but the game attributes no other meaning to them.
 
-The `RequiresUpgrade: ltnklaser` on the original `Armament` will cause the gun to be disabled when the `ltnklaser` upgrade is activated.  This is paired with our new laser `Armament` that becomes enabled with the upgrade.  This has the effect of switching the weapons.
+The `UpgradeTypes: ltnklaser` with `UpgradeMaxEnabledLevel: 0` on the original `Armament` will cause the gun to be disabled when the `ltnklaser` upgrade is activated.  This is paired with our new laser `Armament` that becomes enabled with the upgrade.  This has the effect of switching the weapons.
