@@ -14,6 +14,7 @@ Next release
 * Added info about spectators, playtime and password protection to the server browser. [#6983]
 * Removed left-click mouse orders. [#6949]
 * Fixed passenger loaded into transports showing up on the radar minimap. [#7010]
+* Fixed weird rocket physics in close combat infantry fights. [#7009]
 
 **Red Alert:**
 
