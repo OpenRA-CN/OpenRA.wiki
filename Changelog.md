@@ -13,6 +13,7 @@ Next release
 * Added documentation for more traits [#6995]
 * Added info about spectators, playtime and password protection to the server browser. [#6983]
 * Removed left-click mouse orders. [#6949]
+* Fixed passenger loaded into transports showing up on the radar minimap. [#7010]
 
 **Red Alert:**
 
