@@ -47,6 +47,7 @@ Next release
 * Added Power, Proximity and KilledOrCaptured triggers to the Lua API. [#6934]
 * Added a difficulty selector for single-player missions. [#6934]
 * Added support for disabling traits with upgrades and upgrade levels. [#6750]
+* Added support for Tiberian Sun (hqvqa) FMVs. [#6638]
 * Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [#6851]
 * Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [#6456]
 
