@@ -34,6 +34,7 @@ Next release
 
 * Fixed prerequisites for Stealth Raider [#6892]
 * Added more crate power-ups. [#6856]
+* Added the Carryall unit. [#6780]
 * Removed map Brimstone. [#6843]
 
 **Engine / Modding:**
