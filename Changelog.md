@@ -9,12 +9,13 @@ Next release
 * Fixed a performance regression that was noticeable in laggy games. [#6900]
 * Fixed bad behavior when using AnyUnitsAt in a frame end task [#6905]
 * Fixed some performance issues with the pathfinder logic. [#6986]
+* Fixed passenger loaded into transports showing up on the radar minimap. [#7010]
+* Fixed weird rocket physics in close combat infantry fights. [#7009]
+* Improved memory usage. [#6756]
 * Added player name and color configuration to the Display settings. [#6682]
 * Added documentation for more traits [#6995]
 * Added info about spectators, playtime and password protection to the server browser. [#6983]
 * Removed left-click mouse orders. [#6949]
-* Fixed passenger loaded into transports showing up on the radar minimap. [#7010]
-* Fixed weird rocket physics in close combat infantry fights. [#7009]
 
 **Red Alert:**
 
