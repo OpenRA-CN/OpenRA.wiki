@@ -52,6 +52,7 @@ Next release
 * Added a difficulty selector for single-player missions. [#6934]
 * Added support for disabling traits with upgrades and upgrade levels. [#6745, #6750, #6760]
 * Added support for Tiberian Sun (hqvqa) FMVs. [#6638]
+* Added and updated trait documentation. [#6890]
 * Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [#6851]
 * Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [#6456]
 
