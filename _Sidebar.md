@@ -23,6 +23,8 @@
 * **[[Actor-Upgrades]]** :new:
 * **[[Lua-API]]** :clipboard:
 * [[Mapping]] :construction: 
+  - [[Base Template Tool]]
+  - [[Mission Maker Tool]]
 * [[Modding Guide]]
  - [[Adding a new faction]]
  - [[Creating a new unit]]
