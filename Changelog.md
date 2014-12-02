@@ -15,6 +15,7 @@ Next release
 * Added player name and color configuration to the Display settings. [#6682]
 * Added documentation for more traits [#6995]
 * Added info about spectators, playtime and password protection to the server browser. [#6983]
+* Changed the unit composition for the AIs to include more advanced units. [#6884]
 * Removed left-click mouse orders. [#6949]
 
 **Red Alert:**
