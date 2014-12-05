@@ -42,6 +42,10 @@ Next release
 * Added the Carryall unit. [#6780]
 * Removed map Brimstone. [#6843]
 
+**Tiberian Sun**
+
+* Fixed a crash related to the stealth generator. [#7049]
+
 **Engine / Modding:**
 
 * Fixed incorrect ordering of trait dependency resolution. [#6710]
