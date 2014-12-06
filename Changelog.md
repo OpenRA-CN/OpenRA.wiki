@@ -50,6 +50,7 @@ Next release
 **Engine / Modding:**
 
 * Fixed incorrect ordering of trait dependency resolution. [#6710]
+* Fixed hard-coded move cursor definitions for mobile actors. [#7079]
 * Added `SpriteFont` measurements to perf.log. #[6877]
 * Added support for unit testing. [#6797]
 * Added measuring the `BuildDomains` method and long `TickRender` calls in perf.log. [#6875, #6876]
