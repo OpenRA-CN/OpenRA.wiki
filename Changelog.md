@@ -46,6 +46,7 @@ Next release
 **Tiberian Sun**
 
 * Fixed a crash related to the stealth generator. [#7049]
+* Added defense buildings to AI players. [#6896]
 
 **Engine / Modding:**
 
