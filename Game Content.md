@@ -8,36 +8,36 @@ Manual installation
 
 If you would like to install the game files manually then you may copy the *.MIX files to 
 
-* Windows: @%USERPROFILE%\My Documents\OpenRA\Content\$MOD@ or @%ProgramFiles%\OpenRA\Support@ (portable installation)
-* Mac OSX: @~/Library/Application Support/OpenRA/Content\$MOD@
-* Linux: @~/.openra/Content/$MOD@
+* Windows: `%USERPROFILE%\My Documents\OpenRA\Content\$MOD` or `%ProgramFiles%\OpenRA\Support` (portable installation)
+* Mac OSX: `~/Library/Application Support/OpenRA/Content\$MOD`
+* Linux: `~/.openra/Content/$MOD`
 
-where @$MOD@ is the mod ID:
-* @ra@ for Red Alert
-* @cnc@ for Tiberian Dawn
-* @d2k@ for Dune 2000
+where `$MOD` is the mod ID:
+* `ra` for Red Alert
+* `cnc` for Tiberian Dawn
+* `d2k` for Dune 2000
 
 On the first run the game will ask whether you want to download a stripped down version automatically as both the full motion video :clapper: and music soundtrack :musical_score: are optional. For a wholesome multimedia experience you should copy the complete *.MIX content from the original game CD. Red Alert and Tiberian Dawn have been released by EA Games as freeware. You can download the :cd: CD-Images:
 
-* "CNCNZ.com: Freeware Classic Command & Conquer Games":http://www.cncnz.com/features/freeware-classic-command-conquer-games/
+* [CNCNZ.com: Freeware Classic Command & Conquer Games](http://www.cncnz.com/features/freeware-classic-command-conquer-games/)
 
-* "EA.com: Download Red Alert for free!":http://web.archive.org/web/20080913232303/http://www.ea.com/redalert/news-detail.jsp?id=62
-* "ppmsite.com RA95 mirror":http://www.ppmsite.com/forum/viewtopic.php?t=36408
+* [EA.com: Download Red Alert for free!](http://web.archive.org/web/20080913232303/http://www.ea.com/redalert/news-detail.jsp?id=62)
+* [ppmsite.com RA95 mirror](http://www.ppmsite.com/forum/viewtopic.php?t=36408)
 
-* "ModDB.com: C&C: Gold Full Game":http://www.moddb.com/games/cc-gold/downloads/cc-gold-full-game
-* "Baxxster's C&C Gold Mirror (NOD and GDI)":http://openra.baxxster.no/C&CGold/
-* "ppmsite.com C&C Gold mirror":http://www.ppmsite.com/forum/viewtopic.php?t=36407
+* [ModDB.com: C&C: Gold Full Game](http://www.moddb.com/games/cc-gold/downloads/cc-gold-full-game)
+* [Baxxster's C&C Gold Mirror (NOD and GDI)](http://openra.baxxster.no/C&CGold/)
+* [ppmsite.com C&C Gold mirror](http://www.ppmsite.com/forum/viewtopic.php?t=36407)
 
 Please keep in mind that the CD extracting algorithm is hard-coded to those CD-Images. Localized installation CDs and expansion packs will not work.
 
-*Note for users of 64-bit Windows:* The original RA installer is 16-bit and so won't run on 64-bit operating systems. This can be worked around by using the "Red Alert Setup Manager.":http://ra.afraid.org/html/downloads/utilities-3.html Make sure you apply the no-CD protection fix so all the files needed are installed to the hard drive.
+*Note for users of 64-bit Windows:* The original RA installer is 16-bit and so won't run on 64-bit operating systems. This can be worked around by using the [Red Alert Setup Manager.](http://ra.afraid.org/html/downloads/utilities-3.html) Make sure you apply the no-CD protection fix so all the files needed are installed to the hard drive.
 
 There are various other distributions of Red Alert already where you can also grab the content from:
-* "PortableRA":http://iran.cnc-comm.com/ra/
-* "Red Alert 1 Installer":http://funkyfr3sh.cncnet.org
-* "Red Alert 1 bundled with CnCNet":http://redalert1.com/
+* [PortableRA](http://iran.cnc-comm.com/ra/)
+* [Red Alert 1 Installer](http://funkyfr3sh.cncnet.org)
+* [Red Alert 1 bundled with CnCNet](http://redalert1.com/)
 
 Same goes for Command & Conquer Tiberian Dawn:
-* "Command & Conquer Gold: Project 1.06":http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/
-* "Command & Conquer Gold: Media Packs":http://nyerguds.arsaneus-design.com/fullcnc/media/
-* "Command & Conquer Gold - Patched Installer for Windows 7, 8":http://digiex.net/downloads/download-center-2-0/games-downloads/2929-command-conquer-gold-full-hard-disk-install.html
+* [Command & Conquer Gold: Project 1.06](http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/)
+* [Command & Conquer Gold: Media Packs](http://nyerguds.arsaneus-design.com/fullcnc/media/)
+* [Command & Conquer Gold - Patched Installer for Windows 7, 8](http://digiex.net/downloads/download-center-2-0/games-downloads/2929-command-conquer-gold-full-hard-disk-install.html)
