@@ -68,6 +68,7 @@ Next release
 * Added and updated trait documentation. [#6890]
 * Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [#6851]
 * Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [#6456]
+* Fixed one failed primary objective being not enough to fail the mission properly. [#7081]
 
 **Utility and Packaging**
 
