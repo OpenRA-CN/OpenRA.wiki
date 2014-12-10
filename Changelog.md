@@ -44,6 +44,7 @@ Next release
 * Added more crate power-ups. [#6856]
 * Added the Carryall unit. [#6780, #7033]
 * Removed map Brimstone. [#6843]
+* Fixed infantry showing a muzzle flash when ordered to stop shooting. [#7090]
 * Fixed build palette icon glitches. [#7085]
 
 **Tiberian Sun**
