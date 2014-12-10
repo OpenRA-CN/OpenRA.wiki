@@ -12,6 +12,7 @@ Next release
 * Fixed passenger loaded into transports showing up on the radar minimap. [#7010]
 * Fixed weird rocket physics in close combat infantry fights. [#7009]
 * Fixed aircraft failing to attack targets that are within their minimum range. [#7088]
+* Fixed units moving in on their target with every new AttackMove order despite already being in range. [#7067]
 * Improved memory usage. [#6756]
 * Added player name and color configuration to the Display settings. [#6682]
 * Added documentation for more traits [#6995]
