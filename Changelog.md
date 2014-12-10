@@ -12,14 +12,14 @@ Next release
 * Fixed passenger loaded into transports showing up on the radar minimap. [#7010]
 * Fixed weird rocket physics in close combat infantry fights. [#7009]
 * Fixed aircraft failing to attack targets that are within their minimum range. [#7088]
+* Fixed vehicles being unable to move to nearby walled cells. [#7045]
 * Fixed units moving in on their target with every new AttackMove order despite already being in range. [#7067]
-* Improved memory usage. [#6756]
+* Improved memory usage and general performance. [#6756, #7091]
 * Added player name and color configuration to the Display settings. [#6682]
 * Added documentation for more traits [#6995]
 * Added info about spectators, playtime and password protection to the server browser. [#6983]
 * Changed the unit composition for the AIs to include more advanced units. [#6884]
 * Removed left-click mouse orders. [#6949]
-* Fixed vehicles being unable to move to nearby walled cells. [#7045]
 
 **Red Alert:**
 
