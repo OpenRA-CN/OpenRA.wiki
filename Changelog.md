@@ -14,6 +14,7 @@ Next release
 * Fixed aircraft failing to attack targets that are within their minimum range. [#7088]
 * Fixed vehicles being unable to move to nearby walled cells. [#7045]
 * Fixed units moving in on their target with every new AttackMove order despite already being in range. [#7067]
+* Fixed a division by zero error during plane repulsion calculations. [#7113]
 * Improved memory usage and performance in general. [#6756, #7091, #7093]
 * Added player name and color configuration to the Display settings. [#6682]
 * Added documentation for more traits [#6995]
