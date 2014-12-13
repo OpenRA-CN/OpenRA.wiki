@@ -51,6 +51,7 @@ Next release
 * Removed map Brimstone. [#6843]
 * Fixed infantry showing a muzzle flash when ordered to stop shooting. [#7090]
 * Fixed build palette icon glitches. [#7085]
+* Added the Sandworm. [#6821]
 
 **Tiberian Sun**
 
