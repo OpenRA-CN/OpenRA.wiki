@@ -15,6 +15,7 @@ Next release
 * Fixed vehicles being unable to move to nearby walled cells. [#7045]
 * Fixed units moving in on their target with every new AttackMove order despite already being in range. [#7067]
 * Fixed a division by zero error during plane repulsion calculations. [#7113]
+* Fixed units hunting cloaked units. [#7097]
 * Improved memory usage and performance in general. [#6756, #7091, #7093]
 * Added player name and color configuration to the Display settings. [#6682]
 * Added documentation for more traits [#6995]
@@ -31,6 +32,7 @@ Next release
 * Added the first Soviet campaign mission. [#6796]
 * Added Survival 01 mission. [#6934]
 * Added a flag decoration for KoTH or CTF-style games. [#6878]
+* Added difficulty levels to the Allies03a mission. [#7097]
 * Removed "Battle Control Initialized" notification from the start of single-player missions. [#6848]
 * Disallowed bots on Hopes Anchor since they don't understand KotH rules and have pathfinding problems on this map. [#7114]
 
