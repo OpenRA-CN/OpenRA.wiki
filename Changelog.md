@@ -76,6 +76,7 @@ Next release
 * Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [#6456]
 * Fixed one failed primary objective being not enough to fail the mission properly. [#7081]
 * Fixed the `Parachutable` trait to work properly for vehicle drops. [#7102]
+* Fixed the game dropping developers in single-player games when halting the executable on purpose. [#7066]
 
 **Utility and Packaging**
 
