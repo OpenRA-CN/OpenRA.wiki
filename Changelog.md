@@ -47,12 +47,13 @@ Next release
 **Dune 2000:**
 
 * Fixed prerequisites for Stealth Raider [#6892]
-* Added more crate power-ups. [#6856]
-* Added the Carryall unit. [#6780, #7033]
-* Removed map Brimstone. [#6843]
 * Fixed infantry showing a muzzle flash when ordered to stop shooting. [#7090]
 * Fixed build palette icon glitches. [#7085]
+* Added more crate power-ups. [#6856]
+* Added the Carryall unit. [#6780, #7033]
 * Added the Sandworm. [#6821]
+* Changed the Deviator unit to only change its target's allegiance temporarily. [#6679]
+* Removed map Brimstone. [#6843]
 
 **Tiberian Sun**
 
