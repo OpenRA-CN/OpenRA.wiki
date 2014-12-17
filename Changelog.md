@@ -74,6 +74,7 @@ Next release
 * Added support for disabling traits with upgrades and upgrade levels. [#6745, #6750, #6760, #6768, 7018]
 * Added support for Tiberian Sun (hqvqa) FMVs. [#6638]
 * Added and updated trait documentation. [#6890]
+* Added decloak interactions to Infiltrate and Demolition actions. [#7138]
 * Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [#6851]
 * Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [#6456]
 * Fixed one failed primary objective being not enough to fail the mission properly. [#7081]
