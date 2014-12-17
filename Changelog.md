@@ -20,9 +20,10 @@ Next release
 * Added player name and color configuration to the Display settings. [#6682]
 * Added documentation for more traits [#6995]
 * Added info about spectators, playtime and password protection to the server browser. [#6983]
-* Changed the unit composition for the AIs to include more advanced units. [#6884]
-* Removed left-click mouse orders. [#6949]
 * Added a cache of the initial path layer for faster path search startups. [#7108]
+* Changed the unit composition for the AIs to include more advanced units. [#6884]
+* Changed the key that toggles team chat back to Tab. [#7039]
+* Removed left-click mouse orders. [#6949]
 
 **Red Alert:**
 
@@ -35,7 +36,7 @@ Next release
 * Added a flag decoration for KoTH or CTF-style games. [#6878]
 * Added difficulty levels to the Allies03a mission. [#7097]
 * Removed "Battle Control Initialized" notification from the start of single-player missions. [#6848]
-* Disallowed bots on Hopes Anchor since they don't understand KotH rules and have pathfinding problems on this map. [#7114]
+* Removed bots on Hopes Anchor since they don't understand KotH rules and have pathfinding problems on this map. [#7114]
 
 **Tiberian Dawn:**
 
@@ -64,6 +65,9 @@ Next release
 
 * Fixed incorrect ordering of trait dependency resolution. [#6710]
 * Fixed hard-coded move cursor definitions for mobile actors. [#7079]
+* Fixed one failed primary objective being not enough to fail the mission properly. [#7081]
+* Fixed the `Parachutable` trait to work properly for vehicle drops. [#7102]
+* Fixed the game dropping developers in single-player games when halting the executable on purpose. [#7066]
 * Added `SpriteFont` measurements to perf.log. #[6877]
 * Added support for unit testing. [#6797]
 * Added measuring the `BuildDomains` method and long `TickRender` calls in perf.log. [#6875, #6876]
@@ -77,9 +81,6 @@ Next release
 * Added decloak interactions to Infiltrate and Demolition actions. [#7138]
 * Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [#6851]
 * Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [#6456]
-* Fixed one failed primary objective being not enough to fail the mission properly. [#7081]
-* Fixed the `Parachutable` trait to work properly for vehicle drops. [#7102]
-* Fixed the game dropping developers in single-player games when halting the executable on purpose. [#7066]
 
 **Utility and Packaging**
 
