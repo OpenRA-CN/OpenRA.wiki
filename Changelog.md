@@ -53,6 +53,7 @@ Next release
 * Added more crate power-ups. [#6856]
 * Added the Carryall unit. [#6780, #7033]
 * Added the Sandworm. [#6821]
+* Added more rifle infantry to the starting units. [#7146]
 * Changed the Deviator unit to only change its target's allegiance temporarily. [#6679]
 * Removed map Brimstone. [#6843]
 
