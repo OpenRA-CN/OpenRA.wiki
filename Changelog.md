@@ -21,6 +21,7 @@ Next release
 * Added documentation for more traits [#6995]
 * Added info about spectators, playtime and password protection to the server browser. [#6983]
 * Added a cache of the initial path layer for faster path search startups. [#7108]
+* Added a lobby option for disabling the "Short Game" mode. [#6964]
 * Changed the unit composition for the AIs to include more advanced units. [#6884]
 * Changed the key that toggles team chat back to Tab. [#7039]
 * Removed left-click mouse orders. [#6949]
