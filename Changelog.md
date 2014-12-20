@@ -15,6 +15,7 @@ Next release
 * Fixed units moving in on their target with every new attack-move order despite already being in range. [#7067]
 * Fixed a division by zero error during plane repulsion calculations. [#7113]
 * Fixed units hunting cloaked units. [#7097]
+* Fixed a crash when observers were using development commands. [#7149]
 * Improved memory usage and performance in general. [#6756, #7091, #7093]
 * Added player name and color configuration to the Display settings. [#6682]
 * Added info about spectators, playtime and password protection to the server browser. [#6983]
