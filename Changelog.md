@@ -21,6 +21,7 @@ Next release
 * Added info about spectators, playtime and password protection to the server browser. [#6983]
 * Added a lobby option for disabling the "Short Game" mode. [#6964]
 * Added an info video button for selected missions. [#7072]
+* Added a notification in the lobby chat window when port forwarding is not working properly. [#7152]
 * Changed the unit composition for the AIs to include more advanced units. [#6884]
 * Changed the key that toggles team chat back to Tab. [#7039]
 * Removed the unsupported and buggy left-click mouse orders. [#6949]
