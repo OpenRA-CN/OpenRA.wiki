@@ -94,6 +94,7 @@ Next release
 * Added decloak interactions to Infiltrate and Demolition actions. [#7138]
 * Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [#6851]
 * Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [#6456]
+* Merged Selectable and UseAsShellmap into one MapVisibility bit field. Map format incremented to revision 7. [#7134]
 
 **Utility and Packaging**
 
