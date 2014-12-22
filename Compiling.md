@@ -72,8 +72,7 @@ The preferred method of compiling the code is using `make`. MonoDevelop / Xamari
 
 From a terminal in the OpenRA source directory:
 * `./configure` to configure the paths to the system lua library.
-* Copy the thirdparty DLLs to the working directory:
-`make dependencies`
+* `make dependencies` will copy necessary thirdparty DLLs to the working directory
 * Build the source:
 `make all`
 * Run the game with:
