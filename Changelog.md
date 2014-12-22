@@ -36,8 +36,6 @@ Next release
 * Added Survival 01 mission. [#6934]
 * Added a flag decoration for KoTH or CTF-style games. [#6878]
 * Added difficulty levels to the Allies03a mission. [#7097]
-* Removed "Battle Control Initialized" notification from the start of single-player missions. [#6848]
-* Removed bots on Hopes Anchor since they don't understand KotH rules and have pathfinding problems on this map. [#7114]
 * Added country sub-factions [#7096]
  * Allies (Deceptions) can build fake structures
  * England (Espionage) can build phase transports and British spies.
@@ -46,6 +44,8 @@ Next release
  * Soviets (Infantry) can call in paratroopers and use the spy plane.
  * Russia (Tanks) can call in armor air drops and build the MAD tank.
  * Ukraine (Demolitions) can call in parabombs and build demo trucks.
+* Removed "Battle Control Initialized" notification from the start of single-player missions. [#6848]
+* Removed bots on Hopes Anchor since they don't understand KotH rules and have pathfinding problems on this map. [#7114]
 
 **Tiberian Dawn:**
 
