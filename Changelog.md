@@ -47,6 +47,7 @@ Next release
  * Soviets (Infantry) can call in paratroopers and use the spy plane.
     * Russia (Tanks) can call in armor air drops and build the MAD tank.
     * Ukraine (Demolitions) can call in parabombs and build demo trucks.
+* Added "Enemy units approaching" notification to Fort Lonestar [#7180]
 * Removed bots on Hopes Anchor since they don't understand KotH rules and have pathfinding problems on this map. [#7114]
 
 **Tiberian Dawn:**
