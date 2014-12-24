@@ -23,6 +23,7 @@ Next release
 * Added a lobby option for disabling the "Short Game" mode. [#6964]
 * Added an info video button for selected missions. [#7072]
 * Added a notification in the lobby chat window when port forwarding is not working properly. [#7152]
+* Added support for hardware cursors for better mouse responsiveness. [#7175]
 * Changed the unit composition for the AIs to include more advanced units. [#6884]
 * Changed the key that toggles team chat back to Tab. [#7039]
 * Removed the unsupported and buggy left-click mouse orders. [#6949]
