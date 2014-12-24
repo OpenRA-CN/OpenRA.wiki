@@ -53,6 +53,7 @@ Next release
 * Fixed incompatible map errors with the Drop Zone maps. [#6872]
 * Added new mission gdi03. [#6795]
 * Added categories to the tilesets in the map editor. [#7043]
+* Added some polish to mission gdi01. [#7052]
 * Removed map Year 501. [#6843]
 
 **Dune 2000:**
