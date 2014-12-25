@@ -25,8 +25,10 @@ Next release
 * Added a notification in the lobby chat window when port forwarding is not working properly. [#7152]
 * Added support for hardware cursors for better mouse responsiveness. [#7175]
 * Added a 'Launch.Connect' command-line parameter to directly connect to a server. [#7121]
+* Added the ability to connect to games from different mods from within the server browser. [#7187]
 * Changed the unit composition for the AIs to include more advanced units. [#6884]
 * Changed the key that toggles team chat back to Tab. [#7039]
+* Changed the server browser to group games by mod and version. [#7187]
 * Removed the unsupported and buggy left-click mouse orders. [#6949]
 
 **Red Alert:**
