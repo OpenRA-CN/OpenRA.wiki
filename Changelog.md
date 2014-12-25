@@ -35,6 +35,7 @@ Next release
 * Fixed incompatible map errors with Fort Lonestar and the Drop Zone maps. [#6872]
 * Fixed a crash when playing the mission accomplished video in the first allies mission. [#6966]
 * Fixed teleported enemy units not showing up at the intended destination under certain circumstances. [#7042]
+* Fixed not being able to cycle stances for helicopters (defaults to HoldFire to save ammo). [#7185]
 * Added the first Soviet campaign mission. [#6796]
 * Added Survival 01 mission. [#6934]
 * Added a flag decoration for KoTH or CTF-style games. [#6878]
