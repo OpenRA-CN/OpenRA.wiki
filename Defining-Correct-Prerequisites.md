@@ -156,8 +156,8 @@ All we need to do now is add the cncpowr or rapowr custom prerequisites we just 
   `Buildable: `
     `Prerequisite: ~rapowr, ~techlevel.infonly`
 
-`NUKE:`
-  `Buildable: `
-    `Prerequisite: ~cncpowr, ~techlevel.infonly`
+`NUKE:
+  Buildable:
+    Prerequisite: ~cncpowr, ~techlevel.infonly`
 
 And we are done! Enjoy coding!
