@@ -116,9 +116,9 @@ FACT: #Red Alert Construction Yard for Allies and Soviet
 
 Let's break this down:
 
-	`ProvidesCustomPrerequisite@gun:` gun is the name of the custom prerequisite. It can be anyhting
-		`Race: sog,allies`- to witch races this prerequisite applies to when they build or capture a construction yard.
-		`Prerequisite: buildgun`the name of the prerequisite. This name can be anything - and you need to add it to the Prerequisites: trait under Buildable: . 
+	ProvidesCustomPrerequisite@gun: #gun is the name of the custom prerequisite. It can be anyhting
+		Race: sog,allies #to witch races this prerequisite applies to when they build or capture a construction yard.
+		Prerequisite: buildgun #the name of the prerequisite. This name can be anything - and you need to add it to the Prerequisites: trait under Buildable:
 
 
 GUN: #Gun turret
