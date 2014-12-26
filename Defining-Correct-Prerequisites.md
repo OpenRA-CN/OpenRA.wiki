@@ -43,9 +43,9 @@ If for example you have more then two races in your mod, and some of them share 
 
 For example: The Tibrerian Origins mod has all four Command and Conquer sides - GDI, NOD, the Allies and the Soviet. The Red Alert sides should be able to build only the Red Alert units and buildings, and not the Tiberian Dawn ones. This is simple for unique structures, like the GDI War Factory and Nod Airstrip. We can have their respective sides build them by using the ~structures.gdi / ~structures.nod toggle in the Prerequisites trait. For example:
 
-`GFAC: #GDI War factory`
-      `Buildable:`
-         `Prerequisites: proc, ~structures.gdi, techlevel.medium `
+`GFAC: #GDI War factory
+      Buildable:
+         Prerequisites: proc, ~structures.gdi, techlevel.medium `
 
 - proc toggle requires a refinery to be built before letting the player build the War Factory. This toggle leaves the building grayed out in the build que, and specifies "requires Ore Refinery" on mouseover. 
 - ~structures.gdi assigns the building to the GDI build queue. Adding the ~ symbol will hide it from the build queue unless you play GDI
