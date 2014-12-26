@@ -43,10 +43,9 @@ If for example you have more then two races in your mod, and some of them share 
 
 For example: The Tibrerian Origins mod has all four Command and Conquer sides - GDI, NOD, the Allies and the Soviet. The Red Alert sides should be able to build only the Red Alert units and buildings, and not the Tiberian Dawn ones. This is simple for unique structures, like the GDI War Factory and Nod Airstrip. We can have their respective sides build them by using the ~structures.gdi / ~structures.nod toggle in the Prerequisites trait. For example:
 
-```GFAC: #GDI War factory
- Buildable:
-  Prerequisites: proc, ~structures.gdi, techlevel.medium 
-```
+GFAC: #GDI War factory
+   Buildable:
+      Prerequisites: proc, ~structures.gdi, techlevel.medium 
 
 - proc toggle requires a refinery to be built before letting the player build the War Factory. This toggle leaves the building grayed out in the build que, and specifies "requires Ore Refinery" on mouseover. 
 - ~structures.gdi assigns the building to the GDI build queue. Adding the ~ symbol will hide it from the build queue unless you play GDI
@@ -123,50 +122,46 @@ Let's break this down:
 		`Prerequisite: buildgun`the name of the prerequisite. This name can be anything - and you need to add it to the Prerequisites: trait under Buildable: . 
 
 
-```GUN: #Gun turret
- Buildable:
-  Prerequisites: barracks, ~buildgun  #this states that you need to build a barracks (witch is also a custom prerequisite applied to all races), and be one of the two sides using the Red Alert c-yard who are allowed to build the gun turret (as defined by the ~buildgun prerequisite).
-```
+GUN: #Gun turret
+  Buildable:
+      Prerequisites: barracks, ~buildgun  #this states that you need to build a barracks (witch is also a custom prerequisite applied to all races), and be one of the two sides using the Red Alert c-yard who are allowed to build the gun turret (as defined by the ~buildgun prerequisite).
+
 
 To get NOD to build the Gun Turret, we add under GFAC (CnC C-yard:)
 
-```GFAC:
+GFAC:
   ProvidesCustomPrerequisite@gun:
     Race: nod
     Prerequisite: buildgun
-```
 
 Now tree sides, two with different construction yards can build the Gun Turret, without it winding up grayed out in the Soviet and GDI build ques.
 
 Same goes for the Power Plants we discussed earlier:
 
-```FACT: #Red Alert Construction Yard for Allies and Soviet
+FACT: #Red Alert Construction Yard for Allies and Soviet
 	ProvidesCustomPrerequisite@cncpowr:
 		Race: sog - the only side with a Red Alert C-Yard and CnC power plants
 		Prerequisite: cncpowr
 	ProvidesCustomPrerequisite@rapowr:
 		Race: allies,soviet
 		Prerequisite: rapowr
-```
 
 and of course:
 
-```GFAC: #CnC Construction Yard for GDI and NOD
+GFAC: #CnC Construction Yard for GDI and NOD
 	ProvidesCustomPrerequisite@cncpowr:
 		Race: gdi,nod
 		Prerequisite: cncpowr
-```
 
 All we need to do now is add the cncpowr or rapowr custom prerequisites we just created under their respective actors like this:
 
-```POWR:
+POWR:
   Buildable:
     Prerequisite: ~rapowr, ~techlevel.infonly
 
 NUKE:
   Buildable:
     Prerequisite: ~cncpowr, ~techlevel.infonly
-```
 
 And we are done! Enjoy coding!
 
