@@ -53,7 +53,7 @@ GFAC: #GDI War factory
 
 Things get complicated when you are trying to have two sides build Red Alert power plants (POWR and APWR) and the other two build Tiberian Dawn power plants (NUKE and NUK2). This can be settled by defining a custom prerequisite for the side, applicable to a starting building like the construction yard: 
 
-```FACT: #Red Alert Construction Yard for Allies and Soviet
+FACT: #Red Alert Construction Yard for Allies and Soviet
 	Inherits: ^Building
 	Building:
 		Footprint: xxx xxx xxx
@@ -113,7 +113,6 @@ Things get complicated when you are trying to have two sides build Red Alert pow
 	ProvidesCustomPrerequisite@lfld:
 		Race: soviet,allies
 		Prerequisite: buildlfld
-```
 
 Let's break this down:
 
