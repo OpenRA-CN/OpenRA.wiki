@@ -21,7 +21,7 @@ Next release
 * Added player name and color configuration to the Display settings. [#6682]
 * Added info about spectators, playtime and password protection to the server browser. [#6983]
 * Added a lobby option for disabling the "Short Game" mode. [#6964]
-* Added an info video button for selected missions. [#7072]
+* Added an info video button for selected missions. [#7072, #7196]
 * Added a notification in the lobby chat window when port forwarding is not working properly. [#7152]
 * Added support for hardware cursors for better mouse responsiveness. [#7175]
 * Added a 'Launch.Connect' command-line parameter to directly connect to a server. [#7121]
