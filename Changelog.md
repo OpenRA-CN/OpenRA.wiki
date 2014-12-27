@@ -41,7 +41,7 @@ Next release
 * Added Survival 01 mission. [#6934]
 * Added a flag decoration for KoTH or CTF-style games. [#6878]
 * Added difficulty levels to the Allies03a mission. [#7097]
-* Added country sub-factions [#7096]
+* Added country sub-factions. [#7096]
  * Allies (Deceptions) can build fake structures
     * England (Espionage) can build phase transports and British spies.
     * France (Concealment) can build mobile and advanced gap generators.
@@ -49,7 +49,7 @@ Next release
  * Soviets (Infantry) can call in paratroopers and use the spy plane.
     * Russia (Tanks) can call in armor air drops and build the MAD tank.
     * Ukraine (Demolitions) can call in parabombs and build demo trucks.
-* Added "Enemy units approaching" notification to Fort Lonestar [#7180]
+* Added "Enemy units approaching" notification to Fort Lonestar. [#7180]
 * Removed bots on Hopes Anchor since they don't understand KotH rules and have pathfinding problems on this map. [#7114]
 
 **Tiberian Dawn:**
@@ -62,7 +62,7 @@ Next release
 
 **Dune 2000:**
 
-* Fixed prerequisites for Stealth Raider [#6892]
+* Fixed prerequisites for Stealth Raider. [#6892]
 * Fixed infantry showing a muzzle flash when ordered to stop shooting. [#7090]
 * Fixed build palette icon glitches. [#7085]
 * Added more crate power-ups. [#6856]
@@ -72,11 +72,6 @@ Next release
 * Changed the Deviator unit to only change its target's allegiance temporarily. [#6679]
 * Removed map Brimstone. [#6843]
 
-**Tiberian Sun**
-
-* Fixed a crash related to the stealth generator. [#7049]
-* Added defense buildings to AI players. [#6896]
-
 **Engine / Modding:**
 
 * Fixed incorrect ordering of trait dependency resolution. [#6710]
@@ -85,8 +80,9 @@ Next release
 * Fixed the `Parachutable` trait to work properly for vehicle drops. [#7102]
 * Fixed the game dropping developers in single-player games when halting the executable on purpose. [#7066]
 * Fixed bad behavior when using AnyUnitsAt in a frame end task [#6905]
+* Added support for terrain height maps. [#6855, #6901]
 * Added a 'Launch.Connect' command-line parameter to directly connect to a server. [#7121]
-* Added documentation for more traits [#6995]
+* Added documentation for more traits. [#6995]
 * Added a cache of the initial path layer for faster path search startups. [#7108]
 * Added `SpriteFont` measurements to perf.log. #[6877]
 * Added support for unit testing. [#6797]
