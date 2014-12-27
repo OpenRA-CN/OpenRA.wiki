@@ -7,10 +7,20 @@ We're sorry to hear that. Please have a look at the crash logs to collect the ba
 * Mac OSX: `~/Library/Application Support/OpenRA/Logs/`
 * Linux: `~/.openra/Logs/`
 
+
 Before you post this information on the forum or IRC, please **read the first line of the `exception.log`** and **check the common issues below**. If you have a problem that is not mentioned here, please let us know at [bugs.openra.net](http://bugs.openra.net).
 
 If the exception mentions a **out of sync**, please also post `syncreport.log`, which you will find in the same directory, and get everyone else who was playing the game to post it, too. The sync log is only useful if we have multiple players submit their log. You can use for example [diffchecker.com](http://www.diffchecker.com/) to find and post the trait that caused the desync exception.
 
+## My Logs files and Replays are suddently missing!
+Recently Updates to Cleaning tools as like "CCleaner" have additions 
+which can cleanup your OpenRA Support folders, they deletes Replays and Log files! 
+If you have one of that Tools so look for "OpenRA*" in the Settings of your Cleaning Tools
+and uncheck it!
+
+In CCleaner you can find it under:
+- Cleaner -> Applications -> Games -> OpenRA*
+  
 ## "No Valid Techniques"
 ## "Unsupported GPU"
 ## Unable to find an entry point named 'glGenBuffers' in DLL 'opengl32.dll'.
