@@ -18,7 +18,7 @@ Next release
 * Fixed a crash when observers were using development commands. [#7149, #7158]
 * Fixed GL_OUT_OF_MEMORY errors by disposing textures deterministically. [#6830]
 * Fixed not being able to configure the production tab shortcut keys. [#7215]
-* Improved memory usage and performance in general. [#6756, #7071, #7091, #7093, #7141]
+* Improved memory usage and performance in general. [#6756, #7071, #7091, #7093, #7141, #7232]
 * Added player name and color configuration to the Display settings. [#6682]
 * Added info about spectators, playtime and password protection to the server browser. [#6983]
 * Added a lobby option for disabling the "Short Game" mode. [#6964]
