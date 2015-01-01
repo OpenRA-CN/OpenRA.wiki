@@ -97,7 +97,7 @@ Next release
 * Added a difficulty selector for single-player missions. [[#6934](https://github.com/openra/openra/pull/6934)]
 * Added support for disabling traits with upgrades and upgrade levels. [[#6745](https://github.com/openra/openra/pull/6745), [#6750](https://github.com/openra/openra/pull/6750), [#6760](https://github.com/openra/openra/pull/6760), [#6768](https://github.com/openra/openra/pull/6768), [7018](https://github.com/openra/openra/pull/7018)]
 * Added support for Tiberian Sun (hqvqa) FMVs. [[#6638](https://github.com/openra/openra/pull/6638)]
-* Added and updated trait documentation. [[#6890](https://github.com/openra/openra/pull/6890)
+* Added and updated trait documentation. [[#6890](https://github.com/openra/openra/pull/6890)]
 * Added decloak interactions to Infiltrate and Demolition actions. [[#7138](https://github.com/openra/openra/pull/7138)]
 * Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [[#6851](https://github.com/openra/openra/pull/6851)]
 * Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [[#6456](https://github.com/openra/openra/pull/6456)]
