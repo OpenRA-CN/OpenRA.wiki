@@ -72,6 +72,7 @@ Next release
 * Added the Carryall unit. [#6780, #7033]
 * Added the Sandworm. [#6821, #7126, #7177, #7220]
 * Added more rifle infantry to the starting units. [#7146]
+* Added two new maps: Kanly and Eyes of the Desert. [#7220]
 * Changed the Deviator unit to only change its target's allegiance temporarily. [#6679]
 * Removed map Brimstone. [#6843]
 
