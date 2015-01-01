@@ -70,7 +70,7 @@ Next release
 * Fixed build palette icon glitches. [#7085]
 * Added more crate power-ups. [#6856]
 * Added the Carryall unit. [#6780, #7033]
-* Added the Sandworm. [#6821, #7177, #7220]
+* Added the Sandworm. [#6821, #7126, #7177, #7220]
 * Added more rifle infantry to the starting units. [#7146]
 * Changed the Deviator unit to only change its target's allegiance temporarily. [#6679]
 * Removed map Brimstone. [#6843]
