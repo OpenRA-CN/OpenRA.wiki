@@ -19,6 +19,7 @@ Next release
 * Fixed not being able to configure the production tab shortcut keys. [[#7215](https://github.com/openra/openra/pull/7215)]
 * Fixed spamming messages into the debug.log file when opening the observer shroud selector drop down. [[#7236](https://github.com/openra/openra/pull/7236)]
 * Fixed high CPU usage in the server loop on Linux. [[#7238](https://github.com/openra/openra/pull/7238)]
+* Fixed a crash while kicking unresponsive players. [[#6946](https://github.com/OpenRA/OpenRA/pull/6946)]
 * Improved memory usage and performance in general. [[#6756](https://github.com/openra/openra/pull/6756), [#7071](https://github.com/openra/openra/pull/7071), [#7091](https://github.com/openra/openra/pull/7091), [#7093](https://github.com/openra/openra/pull/7093), [#7141](https://github.com/openra/openra/pull/7141), [#7232](https://github.com/openra/openra/pull/7232)]
 * Added player name and color configuration to the Display settings. [[#6682](https://github.com/openra/openra/pull/6682)]
 * Added info about spectators, playtime and password protection to the server browser. [[#6983](https://github.com/openra/openra/pull/6983)]
