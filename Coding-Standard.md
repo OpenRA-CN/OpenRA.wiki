@@ -1,10 +1,11 @@
-As of release-20110511, this is the official coding standard, which should be used as part of the process for reviewing patches. It is based on the [.NET conventions](http://msdn.microsoft.com/en-us/library/czefa0ke), which should be consulted where guidelines are missing here. You can use [StyleCop](https://stylecop.codeplex.com/) to check your own code prior to submission.
+As of release-20110511, this is the official coding standard, which should be used as part of the process for reviewing patches. It is based on the [.NET conventions](http://msdn.microsoft.com/en-us/library/czefa0ke), which should be consulted where guidelines are missing here. You should use [StyleCop](https://stylecop.codeplex.com/) or the OpenRA.Utility `--check-code-style` command to check your code prior to submission.  Our automated test suite will fail if your code contains style violations.
 
 For your convenience this repository supports [EditorConfig](http://editorconfig.org/) to set up source code editors according to this projects format convention.
 
 ## The short version:
 
 * Use tabs for indentation, not spaces.
+* Write code, comments, and commit messages in English using standard ASCII encoding.  Patches that add a Byte Order Mark to a file will be rejected.
 * Use `var` when declaring temporary variables inside methods.
 * Naming:
   * Type, property, and method names are always PascalCase
