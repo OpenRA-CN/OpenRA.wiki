@@ -73,6 +73,7 @@ Next release
 * Added the Sandworm. [[#6821](https://github.com/openra/openra/pull/6821), [#7126](https://github.com/openra/openra/pull/7126), [#7177](https://github.com/openra/openra/pull/7177), [#7220](https://github.com/openra/openra/pull/7220)]
 * Added more rifle infantry to the starting units. [[#7146](https://github.com/openra/openra/pull/7146)]
 * Added two new maps: Kanly and Eyes of the Desert. [[#7220](https://github.com/openra/openra/pull/7220)]
+* Added Lua scripted harvester delivery by Carryalls to the shellmap. [[#7178](https://github.com/OpenRA/OpenRA/pull/7178)]
 * Changed the Deviator unit to only change its target's allegiance temporarily. [[#6679](https://github.com/openra/openra/pull/6679)]
 * Removed map Brimstone. [[#6843](https://github.com/openra/openra/pull/6843)]
 
