@@ -99,6 +99,7 @@ Next release
 * Added support for Tiberian Sun (hqvqa) FMVs. [[#6638](https://github.com/openra/openra/pull/6638)]
 * Added and updated trait documentation. [[#6890](https://github.com/openra/openra/pull/6890), [#6995](https://github.com/openra/openra/pull/6995)]
 * Added decloak interactions to Infiltrate and Demolition actions. [[#7138](https://github.com/openra/openra/pull/7138)]
+* Added a configurable move delay to `AttackWanders`. [[#7222](https://github.com/openra/openra/pull/7222)]
 * Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [[#6851](https://github.com/openra/openra/pull/6851)]
 * Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [[#6456](https://github.com/openra/openra/pull/6456)]
 * Merged Selectable and UseAsShellmap into one MapVisibility bit field. Map format incremented to revision 7. [[#7134](https://github.com/openra/openra/pull/7134)]
