@@ -10,6 +10,6 @@ Our current release cycle is as follows:
 
 * Several times per year, we make a new public release from the contents of /bleed. /master will be changed to point to the release, and all the packages are built and uploaded.
 
-* Several times during this cycling period, we might push playtest versions based on interim contents of /bleed. These are not recommended for most users -- they may crash horribly, etc.
+* Several times during this cycling period, we might push playtest versions based on interim contents of /bleed for feedback and wider testing. These are minimally tested and should never be completely broken, but may contain some bugs.
 
 For quality assurance follow the [[Playtest or Release Checklist]].
