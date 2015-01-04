@@ -22,7 +22,8 @@ Next release
 * Fixed a crash while kicking unresponsive players. [[#6946](https://github.com/OpenRA/OpenRA/pull/6946)]
 * Fixed a crash when removing (OnEntered) ProximityTriggers. [[#7269](https://github.com/OpenRA/OpenRA/pull/7269)]
 * Fixed drawing a selection rectangle when the mouse pointer leaves the minimap while changing the viewport. [[#7267](https://github.com/OpenRA/OpenRA/pull/7267)]
-* Improved memory usage and performance in general. [[#6756](https://github.com/openra/openra/pull/6756), [#7071](https://github.com/openra/openra/pull/7071), [#7091](https://github.com/openra/openra/pull/7091), [#7093](https://github.com/openra/openra/pull/7093), [#7141](https://github.com/openra/openra/pull/7141), [#7232](https://github.com/openra/openra/pull/7232), [7230](https://github.com/OpenRA/OpenRA/pull/7230)]
+* Improved memory usage and performance in general. [[#6756](https://github.com/openra/openra/pull/6756), [#7071](https://github.com/openra/openra/pull/7071), [#7091](https://github.com/openra/openra/pull/7091), [#7093](https://github.com/openra/openra/pull/7093), [#7141](https://github.com/openra/openra/pull/7141), [#7232](https://github.com/openra/openra/pull/7232), [7230](https://github.com/OpenRA/OpenRA/pull/7230)],
+[#7262](https://github.com/openra/openra/pull/7262)]
 * Added player name and color configuration to the Display settings. [[#6682](https://github.com/openra/openra/pull/6682)]
 * Added info about spectators, playtime and password protection to the server browser. [[#6983](https://github.com/openra/openra/pull/6983)]
 * Added a lobby option for disabling the "Short Game" mode. [[#6964](https://github.com/openra/openra/pull/6964)]
