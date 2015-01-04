@@ -67,12 +67,26 @@ In order to build and package OpenRA you will need to install the following depe
 * [Mono framework](http://www.go-mono.com/mono-downloads/download.html)
 * [SDL 2](http://www.libsdl.org/download-2.0.php)
 * [Lua 5.1](http://www.lua.org/)
+* [Nuget](http://www.nuget.org/)
+
+The "nuget" program is a relatively recent addition to the Linux world, so some distributions may lack a package for it. In particular, the current (as of January 2015) releases of Debian and Ubuntu do not include it. The upcoming Debian 8 (Jessy) and 15.04 (Vivid) will include it, however.
+
+To compile OpenRA on those "older" releases, you have to use the mono packages from Xamarin's mono repository instead of the ones provided by your distro. Use the steps below as a guide. Note that if you follow them to the letter, all mono-related packages will be removed from your system without further confirmation. You have been warned!
+
+```
+dpkg -l mono* libmono* | awk '/^ii/{ print $2 }' | sudo xargs apt-get purge -y cli-common libgdiplus
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
+echo "deb http://download.mono-project.com/repo/debian wheezy main" | sudo tee /etc/apt/sources.list.d/mono-xamarin.list
+sudo apt-get update
+sudo apt-get install mono-complete nuget
+mozroots --import --sync
+```
 
 The preferred method of compiling the code is using `make`. MonoDevelop / Xamarin Studio are useful IDEs, but the `xbuild` configuration leaves much to be desired.
 
 From a terminal in the OpenRA source directory:
 * `./configure` to configure the paths to the system lua library.
-* `make dependencies` will copy necessary thirdparty DLLs to the working directory
+* `make dependencies` will download and copy necessary thirdparty DLLs to the working directory
 * Build the source:
 `make all`
 * Run the game with:
