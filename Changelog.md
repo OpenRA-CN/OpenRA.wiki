@@ -69,7 +69,7 @@ Next release
 * Fixed infantry showing a muzzle flash when ordered to stop shooting. [[#7090](https://github.com/openra/openra/pull/7090)]
 * Fixed build palette icon glitches. [[#7085](https://github.com/openra/openra/pull/7085)]
 * Added more crate power-ups. [[#6856](https://github.com/openra/openra/pull/6856)]
-* Added the Carryall unit. [[#6780](https://github.com/openra/openra/pull/6780), [#7033](https://github.com/openra/openra/pull/7033)]
+* Added the Carryall unit. [[#6780](https://github.com/openra/openra/pull/6780), [#7033](https://github.com/openra/openra/pull/7033), [#7167](https://github.com/openra/openra/pull/7167)]
 * Added the Sandworm. [[#6821](https://github.com/openra/openra/pull/6821), [#7126](https://github.com/openra/openra/pull/7126), [#7177](https://github.com/openra/openra/pull/7177), [#7220](https://github.com/openra/openra/pull/7220)]
 * Added more rifle infantry to the starting units. [[#7146](https://github.com/openra/openra/pull/7146)]
 * Added two new maps: Kanly and Eyes of the Desert. [[#7220](https://github.com/openra/openra/pull/7220)]
