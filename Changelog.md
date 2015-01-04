@@ -20,6 +20,7 @@ Next release
 * Fixed spamming messages into the debug.log file when opening the observer shroud selector drop down. [[#7236](https://github.com/openra/openra/pull/7236)]
 * Fixed high CPU usage in the server loop on Linux. [[#7238](https://github.com/openra/openra/pull/7238)]
 * Fixed a crash while kicking unresponsive players. [[#6946](https://github.com/OpenRA/OpenRA/pull/6946)]
+* Fixed a crash when removing (OnEntered) ProximityTriggers. [[#7269](https://github.com/OpenRA/OpenRA/pull/7269)]
 * Improved memory usage and performance in general. [[#6756](https://github.com/openra/openra/pull/6756), [#7071](https://github.com/openra/openra/pull/7071), [#7091](https://github.com/openra/openra/pull/7091), [#7093](https://github.com/openra/openra/pull/7093), [#7141](https://github.com/openra/openra/pull/7141), [#7232](https://github.com/openra/openra/pull/7232), [7230](https://github.com/OpenRA/OpenRA/pull/7230)]
 * Added player name and color configuration to the Display settings. [[#6682](https://github.com/openra/openra/pull/6682)]
 * Added info about spectators, playtime and password protection to the server browser. [[#6983](https://github.com/openra/openra/pull/6983)]
@@ -31,6 +32,8 @@ Next release
 * Changed the unit composition for the AIs to include more advanced units. [[#6884](https://github.com/openra/openra/pull/6884)]
 * Changed the key that toggles team chat back to Tab. [[#7039](https://github.com/openra/openra/pull/7039)]
 * Changed the server browser to group games by mod and version. [[#7187](https://github.com/openra/openra/pull/7187)]
+* Changed exiting from the single-player lobby will now take you to the single-player menu instead of the main menu. [[#7269](https://github.com/OpenRA/OpenRA/pull/7269)]
+* Changed health bars to be two pixels shorter. [[#7269](https://github.com/OpenRA/OpenRA/pull/7269)]
 * Removed the unsupported and buggy left-click mouse orders. [[#6949](https://github.com/openra/openra/pull/6949)]
 
 **Red Alert:**
@@ -101,6 +104,7 @@ Next release
 * Added decloak interactions to Infiltrate and Demolition actions. [[#7138](https://github.com/openra/openra/pull/7138)]
 * Added a configurable move delay to `AttackWanders`. [[#7222](https://github.com/openra/openra/pull/7222)]
 * Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [[#6851](https://github.com/openra/openra/pull/6851)]
+* Changed the map importer to omit Health and Facing values from actors when they are at their default values. [[#7269](https://github.com/OpenRA/OpenRA/pull/7269)]
 * Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [[#6456](https://github.com/openra/openra/pull/6456)]
 * Merged Selectable and UseAsShellmap into one MapVisibility bit field. Map format incremented to revision 7. [[#7134](https://github.com/openra/openra/pull/7134)]
 
