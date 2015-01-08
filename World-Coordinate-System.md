@@ -20,11 +20,11 @@ Cells will typically contain one unit (or five infantry), although this isn't al
 ## CPos ( X, Y )
 Location on a grid.
 
-To convert a CPos to WPos, multiply by 1024, then offset by 512.
+~~To convert a CPos to WPos, multiply by 1024, then offset by 512.~~ Don't do this!
 
-CPos ( 0, 0 ) = WPos ( 512, 512 )
+~~CPos ( 0, 0 ) = WPos ( 512, 512 )~~
 
-CPos ( 1, 2 ) = WPos ( 1536, 2560 )
+~~CPos ( 1, 2 ) = WPos ( 1536, 2560 )~~
 
 ## CVec ( X, Y )
 Offset from a CPos origin.
