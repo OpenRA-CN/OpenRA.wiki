@@ -14,6 +14,7 @@
  - [[Adding Sounds]]
 * **[[Traits]]** :memo:
 * [[Palettes and Remaps]]
+* [[World Coordinate System]]
 * [[Map scripting]]
  - [[Creating a single player map]]
  - [[Custom Paradrops on a Map]]
