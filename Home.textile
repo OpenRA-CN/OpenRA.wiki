@@ -43,6 +43,7 @@ h2. Development Topics
 * [[License]] -- Legal blurb about Free/Libre Open Source Software
 * [[Sequences   Introduction and Initialization]] -- How to define sprite animation sequences
 * [[Palettes and Remaps]] -- How player colors are applied to sprites
+* [[World Coordinate System]] -- Differences between map and world coordinates
 * *[[Traits]]* -- Documentation of the available YAML rules
 * *[[Map scripting]]* -- How to write mission scripts in Lua
 * [[Veterancy]] -- How the unit promotion system works
