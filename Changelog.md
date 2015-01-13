@@ -48,7 +48,7 @@ Next release
 * Fixed teleported enemy units not showing up at the intended destination under certain circumstances. [[#7042](https://github.com/openra/openra/pull/7042)]
 * Fixed not being able to cycle stances for helicopters (defaults to HoldFire to save ammo). [[#7185](https://github.com/openra/openra/pull/7185)]
 * Added the first Soviet campaign mission. [[#6796](https://github.com/openra/openra/pull/6796)]
-* Added new stand-alone missions Survival 01 and 02. [[#6934](https://github.com/openra/openra/pull/6934), [[#7164](https://github.com/OpenRA/OpenRA/pull/7164)]
+* Added new stand-alone missions Survival 01 and 02. [[#6934](https://github.com/openra/openra/pull/6934), [#7164](https://github.com/OpenRA/OpenRA/pull/7164)]
 * Added a flag decoration for KoTH or CTF-style games. [[#6878](https://github.com/openra/openra/pull/6878)]
 * Added difficulty levels to the Allies03a mission. [[#7097](https://github.com/openra/openra/pull/7097)]
 * Added country sub-factions. [[#7096](https://github.com/openra/openra/pull/7096)]
