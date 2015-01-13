@@ -25,7 +25,7 @@ Next release
 * Fixed a race condition in the map download code. [[#7265](https://github.com/OpenRA/OpenRA/pull/7265)]
 * Fixed a crash with airdrop production that happened when the factory is destroyed in the same frame that the cargo actor is spawned. [[#7313](https://github.com/OpenRA/OpenRA/pull/7313)]
 * Improved memory usage and performance in general. [[#6756](https://github.com/openra/openra/pull/6756), [#7071](https://github.com/openra/openra/pull/7071), [#7091](https://github.com/openra/openra/pull/7091), [#7093](https://github.com/openra/openra/pull/7093), [#7141](https://github.com/openra/openra/pull/7141), [#7232](https://github.com/openra/openra/pull/7232), [#7230](https://github.com/OpenRA/OpenRA/pull/7230),
-[#7262](https://github.com/openra/openra/pull/7262), [#7203](https://github.com/OpenRA/OpenRA/pull/7203), [#7281](https://github.com/openra/openra/pull/7281), [#7288](https://github.com/openra/openra/pull/7288)]
+[#7262](https://github.com/openra/openra/pull/7262), [#7203](https://github.com/OpenRA/OpenRA/pull/7203), [#7281](https://github.com/openra/openra/pull/7281), [#7288](https://github.com/openra/openra/pull/7288), [#7291](https://github.com/openra/openra/pull/7291)]
 * Added player name and color configuration to the Display settings. [[#6682](https://github.com/openra/openra/pull/6682)]
 * Added info about spectators, playtime and password protection to the server browser. [[#6983](https://github.com/openra/openra/pull/6983)]
 * Added a lobby option for disabling the "Short Game" mode. [[#6964](https://github.com/openra/openra/pull/6964)]
