@@ -84,6 +84,7 @@ Next release
 * Added two new maps: Kanly and Eyes of the Desert. [[#7220](https://github.com/openra/openra/pull/7220)]
 * Added Lua scripted harvester delivery by Carryalls to the shellmap. [[#7178](https://github.com/OpenRA/OpenRA/pull/7178)]
 * Added repair notifications when using the repair pad. [[#7298](https://github.com/openra/openra/pull/7298)]
+* Added guarding voice notification. [[#7257](https://github.com/openra/openra/pull/7257)]
 * Changed the Deviator unit to only change its target's allegiance temporarily. [[#6679](https://github.com/openra/openra/pull/6679)]
 * Removed map Brimstone. [[#6843](https://github.com/openra/openra/pull/6843)]
 
