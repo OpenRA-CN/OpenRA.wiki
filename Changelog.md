@@ -89,6 +89,7 @@ Next release
 * Changed the Deviator unit to only change its target's allegiance temporarily. [[#6679](https://github.com/openra/openra/pull/6679)]
 * Removed map Brimstone. [[#6843](https://github.com/openra/openra/pull/6843)]
 * Removed factory dependency from starport orders. [[#7296](https://github.com/OpenRA/OpenRA/pull/7296)]
+* Removed the healing ability from the barracks. [[#7336](https://github.com/OpenRA/OpenRA/pull/7336)]
 
 **Engine / Modding:**
 
