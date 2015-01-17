@@ -88,6 +88,7 @@ Next release
 * Added guarding voice notification. [[#7257](https://github.com/openra/openra/pull/7257)]
 * Changed the Deviator unit to only change its target's allegiance temporarily. [[#6679](https://github.com/openra/openra/pull/6679)]
 * Removed map Brimstone. [[#6843](https://github.com/openra/openra/pull/6843)]
+* Removed factory dependency from starport orders. [[#7296](https://github.com/OpenRA/OpenRA/pull/7296)]
 
 **Engine / Modding:**
 
