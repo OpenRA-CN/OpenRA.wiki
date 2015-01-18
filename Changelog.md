@@ -1,7 +1,7 @@
 Next release
 ------------
 
-** Red Alert **
+**Red Alert**
 
 * Updated mission Monster Tank Madness. [[#7329](https://github.com/openra/openra/pull/7329)]
 
