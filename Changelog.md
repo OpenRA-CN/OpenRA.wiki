@@ -1,6 +1,13 @@
 Next release
 ------------
 
+** Red Alert **
+
+* Updated mission Monster Tank Madness. [[#7329](https://github.com/openra/openra/pull/7329)]
+
+playtest-20150118
+------------
+
 **General Improvements**
 
 * Fixed a glitch that caused the crash dialog to display when restarting after a settings change. [[#6888](https://github.com/openra/openra/pull/6888)]
