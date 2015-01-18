@@ -5,7 +5,7 @@ The [Lua scripting language](http://lua.org/) is used in OpenRA for scripting ma
 IDE support
 -----------
 
-You can use any programmers text editor or [Lua supporting IDE](http://lua-users.org/wiki/LuaIntegratedDevelopmentEnvironments) (integrated development environment). A convenient way is to also use [MonoDevelop](http://monodevelop.com/) for both the C# editing and Lua scripting. Go to _Tools_ - _Add-In-Manager_ and install the [MonoDevelop Lua bindings](https://github.com/KateAdams/LuaBinding).
+You can use any programmers text editor or [Lua supporting IDE](http://lua-users.org/wiki/LuaIntegratedDevelopmentEnvironments) (integrated development environment). A convenient way is to also use [MonoDevelop](http://monodevelop.com/) for both the C# editing and Lua scripting. Go to _Tools_ - _Add-In-Manager_ and install the [MonoDevelop Lua bindings](https://github.com/MonoDevelop/LuaBinding).
 
 ![MonoDevelop Lua bindings](http://i.imgur.com/TnF5Ra4.png)
 
