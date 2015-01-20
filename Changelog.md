@@ -5,6 +5,10 @@ Next release
 
 * Updated mission Monster Tank Madness. [[#7329](https://github.com/openra/openra/pull/7329)]
 
+**Engine / Modding**
+
+* Added support for indentation using spaces in .yaml files. [[#6984](https://github.com/openra/openra/pull/6984)]
+
 **Utility and Packaging**
 
 * Fixed a compilation error on old Mono 2.10 versions. [[#7357](https://github.com/OpenRA/OpenRA/pull/7357)]
