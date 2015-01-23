@@ -4,6 +4,7 @@ Next release
 **Red Alert**
 
 * Fixed mobile gap generator not being limited to the French faction. [[#7367](https://github.com/openra/openra/pull/7367)]
+* Added scroll buttons to the production palette when there is not enough space to display all icons. [[#7227](https://github.com/openra/openra/pull/7227)]
 * Updated mission Monster Tank Madness. [[#7329](https://github.com/openra/openra/pull/7329)]
 
 **Dune 2000**
