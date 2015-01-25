@@ -23,7 +23,6 @@ h3. Status
 * Uptime and Latency Measurement:
 ** "Webserver":http://stats.pingdom.com/syygqlg6525r/788293
 ** "Master Server":http://stats.pingdom.com/zaegmvlagqpe/788265
-** "Resource Center":http://resource.openra.net/uptime/
 
 h2. Guides
 * [[Playing the game]] - Learn the basics of gameplay
