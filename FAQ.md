@@ -106,7 +106,7 @@ You are right. This is in fact intended. OpenRA is not a clone. We introduced ma
 * Tabbed build palette which allows queuing
 * Bounties for kills and unit ranks
 * New effects: e.g. tank husks and aircraft trails
-* [Lua scripting](https://github.com/OpenRA/OpenRA/wiki/New-Lua-API) instead of hard-coded mission triggers
+* [Lua scripting](https://github.com/OpenRA/OpenRA/wiki/Lua-API) instead of hard-coded mission triggers
 * A non-cheating AI that is still challenging
 * Integration of a [content delivery platform for custom maps](http://resource.openra.net/).
 
