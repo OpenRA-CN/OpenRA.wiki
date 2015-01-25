@@ -7,6 +7,7 @@ Next release
 * Added scroll buttons to the production palette when there is not enough space to display all icons. [[#7227](https://github.com/openra/openra/pull/7227)]
 * Added some more fake structures to the Allies faction. [[#7372](https://github.com/openra/openra/pull/7372)]
 * Updated mission Monster Tank Madness. [[#7329](https://github.com/openra/openra/pull/7329)]
+* Fixed a crash in Survival 02 when attacking the soviet harvesters and suffering causalities. [[#7375](https://github.com/OpenRA/OpenRA/pull/7375)]
 
 **Dune 2000**
 
