@@ -18,6 +18,7 @@ Next release
 
 * Added support for indentation using spaces in .yaml files. [[#6984](https://github.com/openra/openra/pull/6984)]
 * Added support for notifying the player when enemy units come into view. [[#7170](https://github.com/openra/openra/pull/7170)]
+* Replaced the 'PlayMusicOnMapLoad' trait with a 'PlayMusic' Lua API function. [[#6880](https://github.com/openra/openra/pull/6880)]
 
 **Utility and Packaging**
 
