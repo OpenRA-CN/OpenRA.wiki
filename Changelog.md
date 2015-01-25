@@ -16,6 +16,7 @@ Next release
 
 **Engine / Modding**
 
+* Fixed sprite fonts leaking through mod switches. [[#7362](https://github.com/OpenRA/OpenRA/pull/7362)]
 * Added support for indentation using spaces in .yaml files. [[#6984](https://github.com/openra/openra/pull/6984)]
 * Added support for notifying the player when enemy units come into view. [[#7170](https://github.com/openra/openra/pull/7170)]
 * Replaced the 'PlayMusicOnMapLoad' trait with a 'PlayMusic' Lua API function. [[#6880](https://github.com/openra/openra/pull/6880)]
