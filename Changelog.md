@@ -4,18 +4,19 @@ Next release
 **Red Alert**
 
 * Fixed mobile gap generator not being limited to the French faction. [[#7367](https://github.com/openra/openra/pull/7367)]
+* Fixed a crash in Survival 02 when attacking the soviet harvesters and suffering causalities. [[#7375](https://github.com/OpenRA/OpenRA/pull/7375)]
 * Added scroll buttons to the production palette when there is not enough space to display all icons. [[#7227](https://github.com/openra/openra/pull/7227)]
 * Added some more fake structures to the Allies faction. [[#7372](https://github.com/openra/openra/pull/7372)]
 * Added new mission Allies03b. [[#7360](https://github.com/openra/openra/pull/7360)]
 * Added a new type of gem mine named 'GMINE'. The previous gem mine named 'RAILMINE' still exists, but no longer spawns gems. Maps that use it will no longer work as expected and will have to be updated manually. [[#6846](https://github.com/openra/openra/pull/6846)]
 * Updated mission Monster Tank Madness. [[#7329](https://github.com/openra/openra/pull/7329)]
 * Changed the chat beep sound. [[#7385](https://github.com/OpenRA/OpenRA/pull/7385)]
-* Fixed a crash in Survival 02 when attacking the soviet harvesters and suffering causalities. [[#7375](https://github.com/OpenRA/OpenRA/pull/7375)]
 
 **Dune 2000**
 
 * Added "Enemy unit approaching" warning. [[#7170](https://github.com/openra/openra/pull/7170)]
 * Changed the worm sign notification to only play when the sandworm comes into view. [[#7170](https://github.com/openra/openra/pull/7170)]
+* Changed the position of the Carryall in the starport production tab. [[#7388](https://github.com/openra/openra/pull/7388)]
 
 **Engine / Modding**
 
