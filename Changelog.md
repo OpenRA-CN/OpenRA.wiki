@@ -14,6 +14,7 @@ Next release
 
 **Dune 2000**
 
+* Fixed some minor tileset issues. [[#7259](https://github.com/openra/openra/pull/7259)]
 * Added "Enemy unit approaching" warning. [[#7170](https://github.com/openra/openra/pull/7170)]
 * Changed the worm sign notification to only play when the sandworm comes into view. [[#7170](https://github.com/openra/openra/pull/7170)]
 * Changed the position of the Carryall in the starport production tab. [[#7388](https://github.com/openra/openra/pull/7388)]
