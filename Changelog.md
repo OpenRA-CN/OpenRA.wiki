@@ -1,6 +1,10 @@
 Next release
 ------------
 
+**General Improvements**
+
+* Added a 'levelup' debug command that increases the veterancy levels of selected units. [[#7314](https://github.com/openra/openra/pull/7314)]
+
 **Red Alert**
 
 * Fixed mobile gap generator not being limited to the French faction. [[#7367](https://github.com/openra/openra/pull/7367)]
