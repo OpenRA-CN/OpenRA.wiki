@@ -22,6 +22,7 @@ Next release
 * Added "Enemy unit approaching" warning. [[#7170](https://github.com/openra/openra/pull/7170)]
 * Changed the worm sign notification to only play when the sandworm comes into view. [[#7170](https://github.com/openra/openra/pull/7170)]
 * Changed the position of the Carryall in the starport production tab. [[#7388](https://github.com/openra/openra/pull/7388)]
+* Changed infantry to only take 80% damage on rough terrain. [[#7331](https://github.com/openra/openra/pull/7331)]
 
 **Engine / Modding**
 
