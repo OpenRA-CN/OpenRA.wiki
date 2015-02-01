@@ -30,12 +30,15 @@ An unzipped folder containing the necessary files will also work which is useful
 
 ## Singleplayer missions
 
-Singleplayer missions will appear in the missions menu if:
+Singleplayer missions will appear in the missions menu if they are specified in a mission group in one of the mission files referenced from `mod.yaml` and have the following set
+```yaml
+Visibility: MissionSelector
 
-1. they are specified in a mission group in one of the mission files referenced from mod.yaml, or
-2. they define `Selectable: False` and `Type: Mission` in their map.yaml.
+Type: Campaign
+```
+in their map.yaml.
 
-Custom (third party) missions are currently restricted to the second option, where they will be included in the catch-all "Missions" group.  Support for custom campaigns will be added in a future release.
+Custom (third party) missions in standard mods are currently included in the unsorted catch-all "Missions" group. Support for custom campaigns will be added in a future release.
 
 Singleplayer missions should include a custom map preview by including a 360 x 200px map.png file in the map package.  Generic Allied and Soviet mission previews are included in the `artsrc/ra/campaign` directory.
 
