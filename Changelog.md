@@ -19,6 +19,10 @@ Next release
 * Changed the chat beep sound. [[#7385](https://github.com/OpenRA/OpenRA/pull/7385)]
 * Changed the spy plane to be non-targetable by AA weaponry. [[#7404](https://github.com/OpenRA/OpenRA/pull/7404)]
 
+**Tiberian Dawn**
+
+* Fixed mapping errors on the map "Break of Day". [[#7413](https://github.com/openra/openra/pull/7413)]
+
 **Dune 2000**
 
 * Fixed some minor tileset issues. [[#7259](https://github.com/openra/openra/pull/7259)]
