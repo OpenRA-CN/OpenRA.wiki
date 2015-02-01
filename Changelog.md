@@ -5,6 +5,7 @@ Next release
 
 * Fixed the diplomacy menu being displayed in mission or campaign maps. [[#7392](https://github.com/OpenRA/OpenRA/pull/7392)]
 * Added a 'levelup' debug command that increases the veterancy levels of selected units. [[#7314](https://github.com/openra/openra/pull/7314)]
+* Improved memory usage and performance in general. [[#7231](https://github.com/OpenRA/OpenRA/pull/7231)]
 
 **Red Alert**
 
