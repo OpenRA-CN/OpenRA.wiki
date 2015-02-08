@@ -43,6 +43,7 @@ Next release
 * Changed the 'GivesBuildableArea' trait to work with non-building actors. [[#7155](https://github.com/openra/openra/pull/7155)]
 * Replaced the 'PlayMusicOnMapLoad' trait with a 'PlayMusic' Lua API function. [[#6880](https://github.com/openra/openra/pull/6880)]
 * Replaced the 'TiberiumRefinery' and 'OreRefinery' traits with a single 'Refinery' trait. [[#7098](https://github.com/openra/openra/pull/7098)]
+* Removed the unused `Movies:` lists. [[#7418](https://github.com/OpenRA/OpenRA/pull/7418)]
 
 **Utility and Packaging**
 
