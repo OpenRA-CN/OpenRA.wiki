@@ -594,8 +594,8 @@ The following build orders have been documented so far:
 
 ## Sources
 
-[Original CnC Manual](http://cnc-comm.com/files/CC-Manual.pdf)
-[OpenRA YAML-Files](https://github.com/OpenRA/OpenRA/tree/c7c816f22e59e4ff5b2f851400a2373f66b4c140/mods/cnc/rules)
-[CnC Gold Let's Play](https://www.youtube.com/playlist?list=PLw2L04beHwWBCuZoFrv0teMAiQats6xmu)
-[CnC Gold Walkthrough](http://www.gamefaqs.com/pc/196961-command-and-conquer-gold-edition/faqs/53549)
-[Extracted CnC-Variables incl. BuildLevels](http://nyerguds.arsaneus-design.com/cnc95upd/inirules/)
+* [Original CnC Manual](http://cnc-comm.com/files/CC-Manual.pdf)
+* [OpenRA YAML-Files](https://github.com/OpenRA/OpenRA/tree/c7c816f22e59e4ff5b2f851400a2373f66b4c140/mods/cnc/rules)
+* [CnC Gold Let's Play](https://www.youtube.com/playlist?list=PLw2L04beHwWBCuZoFrv0teMAiQats6xmu)
+* [CnC Gold Walkthrough](http://www.gamefaqs.com/pc/196961-command-and-conquer-gold-edition/faqs/53549)
+* [Extracted CnC-Variables incl. BuildLevels](http://nyerguds.arsaneus-design.com/cnc95upd/inirules/)
