@@ -1,3 +1,5 @@
+# Construction times/costs & power production/consumption
+
 This wiki page contains, as stated in the headline, the construction times and costs, and power production and consumption of the structures, units, vehilces and aircrafts of the original CnC Gold (Tiberian Dawn).
 It additionally contains the OpenRA (ORA) configurations of these attributes, so one can easily compare these.
 - To change the construction cost, just change the value at `Valued: Cost:`
