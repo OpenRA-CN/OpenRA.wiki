@@ -269,7 +269,7 @@ The following build orders have been documented so far:
 <td colspan="1">15</td></tr>
 <tr>
 <td><strong>A-10 Ground Support Aircraft</strong></td>
-<td>Destruction of all NOD S.A.M. Sites (in Mission)</td>
+<td>Destruction of all Nod S.A.M. Sites (in Mission)</td>
 <td>A10</td>
 <td>aircraft.yaml</td>
 <td colspan="1">3</td>
@@ -290,7 +290,7 @@ The following build orders have been documented so far:
 <td colspan="1">99</td></tr></tbody></table>
 
 
-## NOD
+## Nod
 ### Buildings
 <table>
 <tbody>
@@ -438,7 +438,7 @@ The following build orders have been documented so far:
 <td>structures.yaml</td>
 <td colspan="1">13</td>
 <td colspan="1">13</td></tr></tbody></table>
-<p><sup>1</sup> After takeover of an opponent's building, which is true for the preconditions (on the oppponent's side). The Helipad and the accompanying units are only buildable in the multiplayer for the NOD.</p>
+<p><sup>1</sup> After takeover of an opponent's building, which is true for the preconditions (on the oppponent's side). The Helipad and the accompanying units are only buildable in the multiplayer for the Nod.</p>
 
 
 ### Units
