@@ -14,3 +14,18 @@ In the following we introduce terms relevant for the construction logic:
 We know which units and buildings are buildable in the individual missions. What we need to know is how these fit into a basic sequence context. Each unit and building has one or more preconditions, without which they cannot be explored and therefore not be built. They accordingly don't immerse in the build menus, but are choosable in custom order during the missions. _Custom order_ means in this context that for example after building a power plant you have the option to build a refinery first, or a barrack when available.
 
 The following build orders have been documented so far:
+
+## GDI
+### Buildings
+Type | Enables | Prerequisite | OpenRA ID | File | Mission (>=) | BuildLevel 
+:--:|:--|:--:|:--:|:--:|:--:|:--:
+||||||
+||||||
+||||||
+||||||
+### Units
+
+
+## NOD
+### Buildings
+### Units
