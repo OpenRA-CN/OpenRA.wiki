@@ -42,6 +42,7 @@
  - [[Adding-your-own-effect]]
  - [[Adding-custom-UI-cameo]]
 * [[Assets]]
+* [[Game Balancing]]
 
 **Developers** :wrench:
 * **[[Contributing]]** :heart:
