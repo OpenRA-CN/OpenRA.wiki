@@ -1,1 +1,1 @@
-## Building Costs, Energyproperties and Building Times
+## Building Costs, Energy Consumption and Building Times
