@@ -19,10 +19,24 @@ The following build orders have been documented so far:
 ### Buildings
 Type | Enables | Prerequisite | OpenRA ID | File | Mission (>=) | BuildLevel 
 :--:|:--|:--:|:--:|:--:|:--:|:--:
-||||||
-||||||
-||||||
-||||||
+Power Plant | Refinery, Barracks, Weapons Factory, Advanced Power Plant, Repair Facility | Construction Yard | NUKE | structures.yaml | 1 | 1
+Barracks | Guard Tower, Helipad | Power Plant | PYLE | structures.yaml | 1 | 1
+Refinery | Communications Center, Silo | Power Plant | PROC | structures.yaml | 2* | 2
+Communications Center | Advanced Communications Center, Advanced Guard Tower | Refinery | HQ | structures.yaml | 3 | 3
+Silo | -/- | Refinery | SILO | structures.yaml | 2* | 2
+Sandbag Barrier | -/- | Construction Yard | SBAG | structures.yaml | 8 | 5
+Guard Tower | -/- | Barracks | GTWR | structures.yaml | 7 | 7
+Advanced Guard Tower | -/- | Communications Center | ATWR | structures.yaml | 13 | 13
+Weapons Factory | -/- | Power Plant | WEAP | structures.yaml | 7 | 5
+Chain Link Barrier | -/- | Construction Yard | CYCL | structures.yaml | 9 | 9
+Advanced Power Plant | -/- | Power Plant | NUK2 | structures.yaml | 13 | 13
+Repair Facility | -/- | Power Plant | FIX | structures.yaml | 8 | 8
+Helipad | -/- | Barracks | HPAD | structures.yaml | 10 | 10
+Concrete Barrier | -/- | Construction Yard | BRIK | structures.yaml | 13 | 13
+Advanced Communications Center | -/- | Communications Center | EYE | structures.yaml | 13 | 13
+
+* After takeover of an opponent's building, which is true for the preconditions.
+
 ### Units
 
 
