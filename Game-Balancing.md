@@ -1,4 +1,4 @@
-# Game Balancing
+# Game Balancing (Original)
 
 ## Terminology
 In the following we introduce terms relevant for the construction logic:
