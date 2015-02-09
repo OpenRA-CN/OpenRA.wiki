@@ -1,1 +1,1 @@
-## Building Costs, Energy Consumption and Building Times
+## Game Balancing
