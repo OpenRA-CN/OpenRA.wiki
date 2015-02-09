@@ -43,7 +43,7 @@
  - [[Adding-custom-UI-cameo]]
 * [[Assets]]
 * [[Game Balancing]]
- - [[Construction-times-and-costs,-and-power-production-and-consumption-(of-the-original-CnC-Gold-(Tiberian-Dawn))]]
+ - [[Unit Specific Balance]]
 
 **Developers** :wrench:
 * **[[Contributing]]** :heart:
