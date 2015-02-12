@@ -35,7 +35,7 @@ Next release
 * Changed the worm sign notification to only play when the sandworm comes into view. [[#7170](https://github.com/openra/openra/pull/7170)]
 * Changed the position of the Carryall in the starport production tab. [[#7388](https://github.com/openra/openra/pull/7388)]
 * Changed infantry to only take 80% damage on rough terrain. [[#7331](https://github.com/openra/openra/pull/7331)]
-* Changed the build palette design. [[#7384](https://github.com/OpenRA/OpenRA/pull/7384)]
+* Changed the build palette design. [[#7384](https://github.com/OpenRA/OpenRA/pull/7384), [#7456](https://github.com/OpenRA/OpenRA/pull/7456)]
 
 **Engine / Modding**
 
