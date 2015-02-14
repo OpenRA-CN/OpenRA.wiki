@@ -26,7 +26,7 @@ Next release
 **Tiberian Dawn**
 
 * Fixed mapping errors on the map "Break of Day". [[#7413](https://github.com/openra/openra/pull/7413)]
-* Added missions GDI05a and Nod02a. [[#7415](https://github.com/OpenRA/OpenRA/pull/7415), [#7393](https://github.com/openra/openra/pull/7393)]
+* Added missions GDI05a, Nod02a and Nod02b. [[#7415](https://github.com/OpenRA/OpenRA/pull/7415), [#7393](https://github.com/openra/openra/pull/7393), [#7437](https://github.com/openra/openra/pull/7437)]
 
 **Dune 2000**
 
