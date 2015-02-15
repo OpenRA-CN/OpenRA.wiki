@@ -53,7 +53,7 @@ Next release
 **Utility and Packaging**
 
 * Fixed a compilation error on old Mono 2.10 versions. [[#7357](https://github.com/OpenRA/OpenRA/pull/7357)]
-
+* Added a `--replay-metadata` utility command to parse the info block from replay files. [[#7458](https://github.com/OpenRA/OpenRA/pull/7458)]
 
 playtest-20150118
 ------------
