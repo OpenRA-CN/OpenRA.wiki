@@ -8,7 +8,7 @@ Next release
 * Fixed actors not being able to force-fire on transports. [[#7445](https://github.com/openra/openra/pull/7445)]
 * Fixed music volume not getting restored after changing it to 0 and pressing reset in the settings. [[#7446](https://github.com/openra/openra/pull/7446)]
 * Added a 'levelup' debug command that increases the veterancy levels of selected units. [[#7314](https://github.com/openra/openra/pull/7314)]
-* Improved memory usage and performance in general. [[#7231](https://github.com/OpenRA/OpenRA/pull/7231)]
+* Improved memory usage and performance in general. [[#7231](https://github.com/OpenRA/OpenRA/pull/7231), [#7424](https://github.com/openra/openra/pull/7424)]
 * Added support for launching `.orarep` replays directly under Linux. [[#4528](https://github.com/OpenRA/OpenRA/pull/4528)]
 
 **Red Alert**
