@@ -246,9 +246,9 @@ Commonly the player will also use Artillery to fire over the wall
 It is usually very hard to attack this player but one Very well placed Nuke will usually do the trick since the base is usually compact. 
 
 ### Super Weapons 
-If your about to get nuked I am sorry, There is really nothing you can do but estimate where the nuke is coming down at, Move any units in that area away and sell any buildings before the nuke hits. 
+If you're about to get nuked, I am sorry as there is really nothing you can do but estimate where the nuke is coming down at, so move any units in that area away and sell any buildings before the nuke hits. 
 Although getting nuked sucks, there are preventative measures: 
-Don't put structures so close together, if you put 7 Advanced Power-plants together you going to have a bad time. 
+don't put structures too close together, if you put 7 Advanced Power-plants together you are going to have a bad time. 
 Also spread all your structures out when you are building. Also be sure to Concrete barrier up all your important structures as I said before. Also, use Gap generators to hide important structures and AA/Sams, that way the enemy player has to guess at what he nukes and nearby aircraft will get shot down. 
 
 ### Mines 
