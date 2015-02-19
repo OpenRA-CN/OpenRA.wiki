@@ -300,7 +300,7 @@ A spy is expensive, but can be compensated for if it infiltrates an enemy radar 
 The ultimate test of a great microing player. If you can master the use of a medic (keeping him out of harms way to heal infantry), then it is a very valuable unit to have in the battlefield. 
 
 ### Tanya 
-Expensive, very motile and armed with two Colt. 45's and C4. A very valuable unit if you have the money. Can mow down units fast at a large range and has much health. Can also blow up buildings with secondary attack. If one were to drop a few off in an enemy base with the help of a transport helicopter, the results are catastrophic.
+Expensive, very motile and armed with two Colt. 45's and C4. A very valuable unit if you have the money. Can mow down units fast at a large range and has much health. Can also blow up buildings with secondary attack. If one were to drop a few off in an enemy base with the help of a transport helicopter, the results are catastrophic, but you can only make one at a time, so be sure to make good use of her.
 
 ### ENGINEERS 
 This slow moving, easily preventable unit is ultimately the biggest game changer. One can go from losing a game to winning by capturing enemy structures and building off of them in the enemy's own base. Most novices will use engineers as a main strategic move to offset a player in early game. A good countermeasure versus these is to wall up structures like MCV's and super weapons. Most players use it as a last measure to downfall the opposition. Note that some players may feel offended if you focus solely on a tactic that can be considered trolling and have to surrender after a few minutes played, because you have no plan B.
