@@ -253,7 +253,7 @@ Also spread all your structures out when you are building. Also be sure to Concr
 
 ### Mines 
 
-Mines are A easy way to defend from tanks and Vehicles but You have to have very good microing skills to use the mine layer. Mines are sometimes used in games. 
+Mines are an easy way to defend against tanks and other vehicles but you need to have very good microing skills to use the Mine layer. Mines are only sometimes used in games. 
 
 ![placing mines properly](http://i.imgur.com/wUUnF.jpg)
 
