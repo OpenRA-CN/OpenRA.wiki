@@ -371,5 +371,5 @@ Hind's bigger brother. These balance out the MiGs. They are moderately fast and 
 
 Slow, low health, somewhat cheap. Used to move infantry into battle, can hold up to five infantry. Very useful for dropping Rocket soldiers, Flamethrowers, Tanya's, Engineers into an enemies base. Can deliver a _lot_ of damage if micro-ed into an enemy base wisely. Notable players that use Chinooks: Hamb and WurstSalat. 
 
-Remember to always try to avoid Sam/AA As much as you can and never send Aircraft straight into rocket soldiers or Flak. Only fly-by Sam/AA when it is vital to get by or to destroy something near them. With a little experience with Aircraft you will realize they are VERY valuable in the Battle field. 
+Remember to always try to avoid Sam/AA As much as you can and never send Aircraft straight into rocket soldiers or Flak. Only fly-by Sam/AA when it is vital to get by or to destroy something near them. With a little experience with Aircraft you will realize they are VERY valuable in the battlefield. 
 *Note: Aircraft do _not_ require money to reload* 
