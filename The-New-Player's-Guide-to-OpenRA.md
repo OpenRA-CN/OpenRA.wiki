@@ -335,7 +335,7 @@ Con Yard
 
 ### MiG 
 
-Yak's Bigger brother. Fastest Aircraft, most dangerous and has decent amount of health, but expensive. MiG's can take a while to get used to. When attacking with MiG's notice how if you don't click anywhere else while they attack they will just fly over and circle around still attacking the enemy until it is destroyed. This is fine but there is a better way. Once getting used to it, you can click to attack and once the missiles shoot out to attack, quickly pull your MiGs away to avoid any rocket soldiers or Sam/AA fire. This is the best and most effective way to strike with MiG's. MiG's are also risky, if you see a structure you want destroyed that is across an enemy base, be aware the enemy may throw down a Sam/AA at any time, so be careful! Always try different approaches every time with the MiGs, try not to attack the same position over and over again as the enemy will recognize this and throw up an AA/Sam. Also MiGs are _very deadly_ at taking out ore trucks! 
+Yak's bigger brother. Fastest aircraft, most dangerous and has decent amount of health, but expensive. MiG's can take a while to get used to. When attacking with MiG's notice how if you don't click anywhere else while they attack they will just fly over and circle around still attacking the enemy until it is destroyed. This is fine but there is a better way. Once getting used to it, you can click to attack and once the missiles shoot out to attack, quickly pull your MiGs away to avoid any rocket soldiers or Sam/AA fire. This is the best and most effective way to strike with MiG's. MiG's are also risky, if you see a structure you want destroyed that is across an enemy base, be aware the enemy may throw down a Sam/AA at any time, so be careful! Always try different approaches every time with the MiGs, try not to attack the same position over and over again as the enemy will recognize this and throw up an AA/Sam. Also MiGs are _very deadly_ at taking out ore trucks! 
 
 MiG Damage Calculations 
 *Only Important Structures* 
@@ -365,11 +365,11 @@ Slow moving helicopters, cheap and have decent health. Mostly used to wipe out R
 
 ### Longbows 
 
-Hind's bigger brother. These Balance out the MiGs. They are moderately fast and shoot rockets. Good for taking out structures, ore trucks and vehicles. They Can also shoot down Yaks, MiGs, Hinds, Chinooks and other Longbows. Useful for taking out MiG's by hiding in shroud awaiting MiG's to fly by.
+Hind's bigger brother. These balance out the MiGs. They are moderately fast and shoot rockets. Good for taking out structures, ore trucks and vehicles. They can also shoot down Yaks, MiGs, Hinds, Chinooks and other Longbows. Useful for taking out MiG's by hiding in shroud awaiting MiG's to fly by.
 
 ### Chinooks 
 
-Slow, low health, somewhat cheap. Used to move infantry into battle, can hold up to five infantry. Very useful for dropping Rocket soldiers, Flamethrowers, Tanya's, Engineers into an enemies base. Can deliver a _lot_ of damage if micro-ed into an enemies base wisely. Notable Players that use Chinooks, Hamb and WurstSalat. 
+Slow, low health, somewhat cheap. Used to move infantry into battle, can hold up to five infantry. Very useful for dropping Rocket soldiers, Flamethrowers, Tanya's, Engineers into an enemies base. Can deliver a _lot_ of damage if micro-ed into an enemy base wisely. Notable players that use Chinooks: Hamb and WurstSalat. 
 
-Remember to always try to avoid Sam/AA As much as you can and never send Aircraft straight into rocket soldiers or Flak. Only fly-by Sam/AA when it is vital to get by or to destroy something near them. With A little experience with Aircraft you will realize they are VERY valuable in the Battle field. 
+Remember to always try to avoid Sam/AA As much as you can and never send Aircraft straight into rocket soldiers or Flak. Only fly-by Sam/AA when it is vital to get by or to destroy something near them. With a little experience with Aircraft you will realize they are VERY valuable in the Battle field. 
 *Note: Aircraft do _not_ require money to reload* 
