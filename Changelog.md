@@ -51,6 +51,7 @@ Next release
 * Replaced the 'PlayMusicOnMapLoad' trait with a 'PlayMusic' Lua API function. [[#6880](https://github.com/openra/openra/pull/6880)]
 * Replaced the 'TiberiumRefinery' and 'OreRefinery' traits with a single 'Refinery' trait. [[#7098](https://github.com/openra/openra/pull/7098)]
 * Removed the unused `Movies:` lists. [[#7418](https://github.com/OpenRA/OpenRA/pull/7418)]
+* Removed the deprecated `PerCellDamage` warhead type. [[#7318](https://github.com/OpenRA/OpenRA/pull/7318)]
 
 **Utility and Packaging**
 
