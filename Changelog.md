@@ -56,6 +56,7 @@ Next release
 * Removed the unused `Movies:` lists. [[#7418](https://github.com/OpenRA/OpenRA/pull/7418)]
 * Removed the deprecated `PerCellDamage` warhead type. [[#7318](https://github.com/OpenRA/OpenRA/pull/7318)]
 * Removed `DeadBuildingState`. Use `WithDeathAnimation`. [[#7483](https://github.com/OpenRA/OpenRA/pull/7483)]
+* Removed the legacy sidebar. Mods using it will have to port their UI to the new sidebar. [[#7461](https://github.com/openra/openra/pull/7461)]
 
 **Utility and Packaging**
 
