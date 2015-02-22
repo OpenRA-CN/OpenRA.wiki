@@ -62,6 +62,7 @@ Next release
 **Utility and Packaging**
 
 * Fixed a compilation error on old Mono 2.10 versions. [[#7357](https://github.com/OpenRA/OpenRA/pull/7357)]
+* Fixed the uninstaller not working properly when the game was still running. [[#7510](https://github.com/openra/openra/pull/7510)]
 * Added a `--replay-metadata` utility command to parse the info block from replay files. [[#7458](https://github.com/OpenRA/OpenRA/pull/7458)]
 * Added support for importing Dune 2000 maps with the new `--import-d2k-map` utility command. [[#7135](https://github.com/openra/openra/pull/7135)]
 
