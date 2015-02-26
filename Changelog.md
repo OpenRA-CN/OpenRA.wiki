@@ -11,6 +11,7 @@ Next release
 * Fixed first animation frame of sprites being omitted. [[#7483](https://github.com/OpenRA/OpenRA/pull/7483)]
 * Fixed the "/all" debug command to not disable already enabled debug options. [[#7507](https://github.com/openra/openra/pull/7507), [#7521](https://github.com/openra/openra/pull/7521)] 
 * Fixed underscores not being visible on the lowest line in the lobby chat. [[#7527](https://github.com/openra/openra/pull/7527)]
+* Fixed resources not growing beneath units. [[#7555](https://github.com/openra/openra/pull/7555)]
 * Added a 'levelup' debug command that increases the veterancy levels of selected units. [[#7314](https://github.com/openra/openra/pull/7314)]
 * Improved memory usage and performance in general. [[#7231](https://github.com/OpenRA/OpenRA/pull/7231), [#7424](https://github.com/openra/openra/pull/7424), [#7488](https://github.com/openra/openra/pull/7488), [#7305](https://github.com/openra/openra/pull/7305)]
 * Added support for launching `.orarep` replays directly under Linux. [[#4528](https://github.com/OpenRA/OpenRA/pull/4528)]
