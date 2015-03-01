@@ -240,9 +240,9 @@ If you type these git commands (while on your branch):
 ```
 git fetch upstream
 git rebase upstream/bleed
-git push origin myfeature --force
+git push origin +myfeature
 ```
-> TIP: `--force` in a push will overwrite history, be careful!
+> TIP: `+myfeature` means to force a push to the `myfeature` branch, it will overwrite your branch history, be careful!
 
 > TIP: A force push is only required if you are overriding an existing branch (usually done when squashing commits).
 
