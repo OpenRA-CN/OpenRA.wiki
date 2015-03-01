@@ -48,6 +48,7 @@ Next release
 * Changed the position of the Carryall in the starport production tab. [[#7388](https://github.com/openra/openra/pull/7388)]
 * Changed infantry to only take 80% damage on rough terrain. [[#7331](https://github.com/openra/openra/pull/7331)]
 * Changed the build palette design. [[#7384](https://github.com/OpenRA/OpenRA/pull/7384), [#7456](https://github.com/OpenRA/OpenRA/pull/7456)]
+* Changed the description in the mod chooser. [[#7540](https://github.com/OpenRA/OpenRA/pull/7540)]
 
 **Engine / Modding**
 
