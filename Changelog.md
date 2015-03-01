@@ -22,6 +22,7 @@ Next release
 * Fixed a crash in Survival 02 when attacking the soviet harvesters and suffering casualties. [[#7375](https://github.com/OpenRA/OpenRA/pull/7375)]
 * Fixed the demo truck explosion not affecting the actor that killed the demo truck. [[#7423](https://github.com/openra/openra/pull/7423)]
 * Fixed aircraft pushing helicopters out of the way by increasing the planes' altitude. [[#7487](https://github.com/openra/openra/pull/7487)]
+* Fixed a bug exposed in the Allies03a mission which causes a crash when selling a captured building. [[#7562](https://github.com/openra/openra/pull/7562)]
 * Added scroll buttons to the production palette when there is not enough space to display all icons. [[#7227](https://github.com/openra/openra/pull/7227)]
 * Added some more fake structures to the Allies faction. [[#7372](https://github.com/openra/openra/pull/7372)]
 * Added new missions Allies03b and Allies05a. [[#7360](https://github.com/openra/openra/pull/7360), [#7406](https://github.com/openra/openra/pull/7406)]
