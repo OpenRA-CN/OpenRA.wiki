@@ -35,6 +35,7 @@ Next release
 * Fixed mapping errors on the map "Break of Day". [[#7413](https://github.com/openra/openra/pull/7413)]
 * Fixed guard towers shooting an extra shot when killed. [[#7483](https://github.com/OpenRA/OpenRA/pull/7483)]
 * Added missions GDI05a, Nod02a and Nod02b. [[#7415](https://github.com/OpenRA/OpenRA/pull/7415), [#7393](https://github.com/openra/openra/pull/7393), [#7437](https://github.com/openra/openra/pull/7437)]
+* Added buildable, faction-specific construction yards when debug options are enabled. [[#7477](https://github.com/openra/openra/pull/7477)]
 
 **Dune 2000**
 
@@ -47,6 +48,7 @@ Next release
 * Changed infantry to only take 80% damage on rough terrain. [[#7331](https://github.com/openra/openra/pull/7331)]
 * Changed the build palette design. [[#7384](https://github.com/OpenRA/OpenRA/pull/7384), [#7456](https://github.com/OpenRA/OpenRA/pull/7456)]
 * Changed the description in the mod chooser. [[#7540](https://github.com/OpenRA/OpenRA/pull/7540)]
+* Removed duplication from actor definitions. [[#7477](https://github.com/openra/openra/pull/7477)]
 
 **Engine / Modding**
 
@@ -58,6 +60,7 @@ Next release
 * Added support for indentation using spaces in .yaml files. [[#6984](https://github.com/openra/openra/pull/6984)]
 * Added support for notifying the player when enemy units come into view. [[#7170](https://github.com/openra/openra/pull/7170)]
 * Added new functions for playing in-game videos in the radar bin and showing floating texts on the map to the Lua API. [[#7156](https://github.com/openra/openra/pull/7156)]
+* Added support for faction-specific artwork variants. [[#7477](https://github.com/openra/openra/pull/7477)]
 * Changed the `GivesBuildableArea` trait to work with non-building actors. [[#7155](https://github.com/openra/openra/pull/7155), [#7462](https://github.com/openra/openra/pull/7462)]
 * Replaced the `PlayMusicOnMapLoad` trait with a `PlayMusic` Lua API function. [[#6880](https://github.com/openra/openra/pull/6880)]
 * Replaced the `TiberiumRefinery` and `OreRefinery` traits with a single `Refinery` trait. [[#7098](https://github.com/openra/openra/pull/7098)]
