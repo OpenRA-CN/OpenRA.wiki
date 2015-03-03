@@ -4,17 +4,15 @@ Next release
 **General Improvements**
 
 * Fixed the diplomacy menu being displayed in mission or campaign maps. [[#7392](https://github.com/OpenRA/OpenRA/pull/7392)]
-* Fixed scattering and nudging activities not cascading outwards when all paths are blocked. Also fixes exits of production buildings getting blocked. [[#7416](https://github.com/openra/openra/pull/7416)]
 * Fixed actors not being able to force-fire on transports. [[#7445](https://github.com/openra/openra/pull/7445)]
 * Fixed music volume not getting restored after changing it to 0 and pressing reset in the settings. [[#7446](https://github.com/openra/openra/pull/7446)]
-* Fixed first animation frame of sprites being omitted. [[#7483](https://github.com/OpenRA/OpenRA/pull/7483)]
 * Fixed the "/all" debug command to not disable already enabled debug options. [[#7507](https://github.com/openra/openra/pull/7507), [#7521](https://github.com/openra/openra/pull/7521)] 
 * Fixed underscores not being visible on the lowest line in the lobby chat. [[#7527](https://github.com/openra/openra/pull/7527)]
 * Fixed resources not growing beneath units. [[#7555](https://github.com/openra/openra/pull/7555)]
 * Improved memory usage and performance in general. [[#7231](https://github.com/OpenRA/OpenRA/pull/7231), [#7424](https://github.com/openra/openra/pull/7424), [#7488](https://github.com/openra/openra/pull/7488), [#7305](https://github.com/openra/openra/pull/7305)]
 * Added a 'levelup' debug command that increases the veterancy levels of selected units. [[#7314](https://github.com/openra/openra/pull/7314)]
 * Added support for launching `.orarep` replays directly under Linux. [[#4528](https://github.com/OpenRA/OpenRA/pull/4528)]
-* Added a re-implementation of the left-click orders feature. [[#7501](https://github.com/openra/openra/pull/7501)]
+* Re-implemented and improved the classic left-click mouse controls. [[#7501](https://github.com/openra/openra/pull/7501)]
 
 **Red Alert**
 
@@ -55,6 +53,8 @@ Next release
 * Fixed sprite fonts leaking through mod switches. [[#7362](https://github.com/OpenRA/OpenRA/pull/7362)]
 * Fixed a bug/exploit that allowed the player credits to overflow to a negative number. [[#7374](https://github.com/openra/openra/pull/7374)]
 * Fixed wrong usage of the `Stream.Read` method. [[#7531](https://github.com/openra/openra/pull/7531)]
+* Fixed scattering and nudging activities not cascading outwards when all paths are blocked. Also fixes exits of production buildings getting blocked. [[#7416](https://github.com/openra/openra/pull/7416)]
+* Fixed first animation frame of sprites being omitted. [[#7483](https://github.com/OpenRA/OpenRA/pull/7483)]
 * Added support for indentation using spaces in .yaml files. [[#6984](https://github.com/openra/openra/pull/6984)]
 * Added support for notifying the player when enemy units come into view. [[#7170](https://github.com/openra/openra/pull/7170)]
 * Added new functions for playing in-game videos in the radar bin and showing floating texts on the map to the Lua API. [[#7156](https://github.com/openra/openra/pull/7156)]
