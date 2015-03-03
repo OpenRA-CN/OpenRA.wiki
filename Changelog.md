@@ -6,7 +6,6 @@ Next release
 * Fixed the diplomacy menu being displayed in mission or campaign maps. [[#7392](https://github.com/OpenRA/OpenRA/pull/7392)]
 * Fixed scattering and nudging activities not cascading outwards when all paths are blocked. Also fixes exits of production buildings getting blocked. [[#7416](https://github.com/openra/openra/pull/7416)]
 * Fixed actors not being able to force-fire on transports. [[#7445](https://github.com/openra/openra/pull/7445)]
-* Fixed beacon posters and healthbars not being affected properly by palette effects. [[#7480](https://github.com/openra/openra/pull/7480)]
 * Fixed music volume not getting restored after changing it to 0 and pressing reset in the settings. [[#7446](https://github.com/openra/openra/pull/7446)]
 * Fixed first animation frame of sprites being omitted. [[#7483](https://github.com/OpenRA/OpenRA/pull/7483)]
 * Fixed the "/all" debug command to not disable already enabled debug options. [[#7507](https://github.com/openra/openra/pull/7507), [#7521](https://github.com/openra/openra/pull/7521)] 
@@ -34,7 +33,7 @@ Next release
 * Changed the icon for the `Debug` button to distinguish it from the `Options` button. [[#7554](https://github.com/openra/openra/pull/7554)]
 
 **Tiberian Dawn**
-
+* Fixed beacon posters desaturation when opening the menu. [[#7480](https://github.com/openra/openra/pull/7480)]
 * Fixed mapping errors on the map "Break of Day". [[#7413](https://github.com/openra/openra/pull/7413)]
 * Fixed guard towers shooting an extra shot when killed. [[#7483](https://github.com/OpenRA/OpenRA/pull/7483)]
 * Added missions GDI05a, Nod02a and Nod02b. [[#7415](https://github.com/OpenRA/OpenRA/pull/7415), [#7393](https://github.com/openra/openra/pull/7393), [#7437](https://github.com/openra/openra/pull/7437)]
