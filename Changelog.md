@@ -31,6 +31,7 @@ Next release
 * Changed the icon for the `Debug` button to distinguish it from the `Options` button. [[#7554](https://github.com/openra/openra/pull/7554)]
 
 **Tiberian Dawn**
+
 * Fixed beacon posters desaturation when opening the menu. [[#7480](https://github.com/openra/openra/pull/7480)]
 * Fixed mapping errors on the map "Break of Day". [[#7413](https://github.com/openra/openra/pull/7413)]
 * Fixed guard towers shooting an extra shot when killed. [[#7483](https://github.com/OpenRA/OpenRA/pull/7483)]
@@ -74,6 +75,7 @@ Next release
 
 * Fixed a compilation error on old Mono 2.10 versions. [[#7357](https://github.com/OpenRA/OpenRA/pull/7357)]
 * Fixed the uninstaller not working properly when the game was still running. [[#7510](https://github.com/openra/openra/pull/7510)]
+* Fixed asset browser frame index being off by one compared to the sequence definitions. [[#7580](https://github.com/OpenRA/OpenRA/pull/7580)]
 * Added a `--replay-metadata` utility command to parse the info block from replay files. [[#7458](https://github.com/OpenRA/OpenRA/pull/7458)]
 * Added support for importing Dune 2000 maps with the new `--import-d2k-map` utility command. [[#7135](https://github.com/openra/openra/pull/7135)]
 
