@@ -60,7 +60,7 @@ Next release
 * Fixed first animation frame of sprites being omitted. [[#7483](https://github.com/OpenRA/OpenRA/pull/7483)]
 * Added support for indentation using spaces in .yaml files. [[#6984](https://github.com/openra/openra/pull/6984)]
 * Added support for notifying the player when enemy units come into view. [[#7170](https://github.com/openra/openra/pull/7170)]
-* Added new functions for playing in-game videos in the radar bin and showing floating texts on the map to the Lua API. [[#7156](https://github.com/openra/openra/pull/7156)]
+* Added new functions for playing in-game videos in the radar bin and showing floating texts on the map to the Lua API. [[#7156](https://github.com/openra/openra/pull/7156), [#7599](https://github.com/OpenRA/OpenRA/pull/7599)]
 * Added support for faction-specific artwork variants. [[#7477](https://github.com/openra/openra/pull/7477)]
 * Changed the pathfinder as the first step of a larger performance and correctness overhaul. [[#7430](https://github.com/openra/openra/pull/7430)]
 * Changed the `GivesBuildableArea` trait to work with non-building actors. [[#7155](https://github.com/openra/openra/pull/7155), [#7462](https://github.com/openra/openra/pull/7462)]
