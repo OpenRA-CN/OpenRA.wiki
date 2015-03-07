@@ -53,6 +53,7 @@ Next release
 
 **Engine / Modding**
 
+* Added support for custom mod data definitions in mod.yaml. [[#7606](https://github.com/OpenRA/OpenRA/pull/7606)]
 * Fixed sprite fonts leaking through mod switches. [[#7362](https://github.com/OpenRA/OpenRA/pull/7362)]
 * Fixed a bug/exploit that allowed the player credits to overflow to a negative number. [[#7374](https://github.com/openra/openra/pull/7374)]
 * Fixed wrong usage of the `Stream.Read` method. [[#7531](https://github.com/openra/openra/pull/7531)]
