@@ -11,7 +11,7 @@ Next release
 * Fixed resources not growing beneath units. [[#7555](https://github.com/openra/openra/pull/7555)]
 * Improved memory usage and performance in general. [[#7231](https://github.com/OpenRA/OpenRA/pull/7231), [#7424](https://github.com/openra/openra/pull/7424), [#7488](https://github.com/openra/openra/pull/7488), [#7305](https://github.com/openra/openra/pull/7305)]
 * Added a 'levelup' debug command that increases the veterancy levels of selected units. [[#7314](https://github.com/openra/openra/pull/7314)]
-* Added support for launching `.orarep` replays directly under Linux. [[#4528](https://github.com/OpenRA/OpenRA/pull/4528)]
+* Added support for launching `.orarep` replays directly under Linux. [[#4528](https://github.com/OpenRA/OpenRA/pull/4528), [#7353](https://github.com/OpenRA/OpenRA/pull/7353)]
 * Re-implemented and improved the classic left-click mouse controls. [[#7501](https://github.com/openra/openra/pull/7501)]
 
 **Red Alert**
