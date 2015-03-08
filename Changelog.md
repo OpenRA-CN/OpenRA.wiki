@@ -44,7 +44,7 @@ Next release
 * Fixed harvesters getting killed when their assigned Carryall is killed during approach. [[#7421](https://github.com/openra/openra/pull/7421)]
 * Fixed build palette overflows on tech capturing. [[#7384](https://github.com/OpenRA/OpenRA/pull/7384)]
 * Added "Enemy unit approaching" warning. [[#7170](https://github.com/openra/openra/pull/7170)]
-* Changed the worm sign notification to only play when the sandworm comes into view. [[#7170](https://github.com/openra/openra/pull/7170)]
+* Changed the worm sign notification to only play when the sandworm comes into view. [[#7170](https://github.com/openra/openra/pull/7170), [#7524](https://github.com/openra/openra/pull/7524)]
 * Changed the position of the Carryall in the starport production tab. [[#7388](https://github.com/openra/openra/pull/7388)]
 * Changed infantry to only take 80% damage on rough terrain. [[#7331](https://github.com/openra/openra/pull/7331)]
 * Changed the build palette design. [[#7384](https://github.com/OpenRA/OpenRA/pull/7384), [#7456](https://github.com/OpenRA/OpenRA/pull/7456)]
