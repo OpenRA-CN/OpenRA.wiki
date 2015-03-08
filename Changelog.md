@@ -14,6 +14,7 @@ Next release
 * Improved memory usage and performance in general. [[#7231](https://github.com/OpenRA/OpenRA/pull/7231), [#7424](https://github.com/openra/openra/pull/7424), [#7488](https://github.com/openra/openra/pull/7488), [#7305](https://github.com/openra/openra/pull/7305)]
 * Added a 'levelup' debug command that increases the veterancy levels of selected units. [[#7314](https://github.com/openra/openra/pull/7314)]
 * Added support for launching `.orarep` replays directly under Linux. [[#4528](https://github.com/OpenRA/OpenRA/pull/4528), [#7353](https://github.com/OpenRA/OpenRA/pull/7353)]
+* Added key bindings to the Asset Browser to control playback of multi-frame .SHPs and videos. [Space] starts and pauses the playback, [Enter] stops it, and the left and right arrow keys can be used to move one frame back or forward, respectively, in .SHPs. [[#7601](https://github.com/openra/openra/pull/7601)]
 * Re-implemented and improved the classic left-click mouse controls. [[#7501](https://github.com/openra/openra/pull/7501)]
 
 **Red Alert**
