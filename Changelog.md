@@ -30,6 +30,7 @@ Next release
 * Added some more fake structures to the Allies faction. [[#7372](https://github.com/openra/openra/pull/7372)]
 * Added new missions Allies03b and Allies05a. [[#7360](https://github.com/openra/openra/pull/7360), [#7406](https://github.com/openra/openra/pull/7406)]
 * Added a new type of gem mine named `GMINE`. The previous gem mine named `RAILMINE` still exists, but no longer spawns gems. Maps that use it will no longer work as expected and will have to be updated manually. [[#6846](https://github.com/openra/openra/pull/6846)]
+* Added a cloak sound to the Phase Transport. [[#7641](https://github.com/OpenRA/OpenRA/pull/7641)]
 * Updated mission Monster Tank Madness. [[#7329](https://github.com/openra/openra/pull/7329)]
 * Changed the chat beep sound. [[#7385](https://github.com/OpenRA/OpenRA/pull/7385)]
 * Changed the spy plane to be non-targetable by AA weaponry. [[#7404](https://github.com/OpenRA/OpenRA/pull/7404)]
