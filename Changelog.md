@@ -17,6 +17,7 @@ Next release
 * Added support for launching `.orarep` replays directly under Linux. [[#4528](https://github.com/OpenRA/OpenRA/pull/4528), [#7353](https://github.com/OpenRA/OpenRA/pull/7353)]
 * Added key bindings to the Asset Browser to control playback of multi-frame .SHPs and videos. [Space] starts and pauses the playback, [Enter] stops it, and the left and right arrow keys can be used to move one frame back or forward, respectively, in .SHPs. [[#7601](https://github.com/openra/openra/pull/7601)]
 * Improved trait documentation. [[#7593](https://github.com/openra/openra/pull/7593), [#7634](https://github.com/openra/openra/pull/7634)]
+* Improved harvester unloading logic to avoid harvesters blocking each other at the refinery and to avoid multiple harvesters waiting in line to unload when there is another free refinery. [[#7618](https://github.com/openra/openra/pull/7618)]
 * Re-implemented and improved the classic left-click mouse controls. [[#7501](https://github.com/openra/openra/pull/7501)]
 
 **Red Alert**
