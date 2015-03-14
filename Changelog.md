@@ -12,6 +12,7 @@ Next release
 * Fixed a bug where selling powered-down defense structures while a target was in range did not properly remove the structure from the world. [[#7544](https://github.com/openra/openra/pull/7544)]
 * Fixed defenses firing at friendly units after being captured. [[#7544](https://github.com/openra/openra/pull/7544)]
 * Fixed the sell icon not showing up as disabled while the building is being captured. [[#7522](https://github.com/OpenRA/OpenRA/pull/7522)]
+* Fixed the AI not building near a new construction yard after deploying MCVs outside of the initial base. [[#7644](https://github.com/OpenRA/OpenRA/pull/7644)]
 * Improved memory usage and performance in general. [[#7231](https://github.com/OpenRA/OpenRA/pull/7231), [#7424](https://github.com/openra/openra/pull/7424), [#7488](https://github.com/openra/openra/pull/7488), [#7305](https://github.com/openra/openra/pull/7305)]
 * Added a 'levelup' debug command that increases the veterancy levels of selected units. [[#7314](https://github.com/openra/openra/pull/7314)]
 * Added support for launching `.orarep` replays directly under Linux. [[#4528](https://github.com/OpenRA/OpenRA/pull/4528), [#7353](https://github.com/OpenRA/OpenRA/pull/7353)]
