@@ -88,6 +88,7 @@ Next release
 * Fixed asset browser frame index being off by one compared to the sequence definitions. [[#7580](https://github.com/OpenRA/OpenRA/pull/7580)]
 * Added a `--replay-metadata` utility command to parse the info block from replay files. [[#7458](https://github.com/OpenRA/OpenRA/pull/7458)]
 * Added support for importing Dune 2000 maps with the new `--import-d2k-map` utility command. [[#7135](https://github.com/openra/openra/pull/7135)]
+* Added `/lib` and `/lib64` to the search path for the lua library on Linux. [[#7652](https://github.com/openra/openra/pull/7652)]
 
 playtest-20150118
 ------------
