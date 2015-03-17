@@ -39,6 +39,7 @@ Next release
 * Changed the chat beep sound. [[#7385](https://github.com/OpenRA/OpenRA/pull/7385)]
 * Changed the spy plane to be non-targetable by AA weaponry. [[#7404](https://github.com/OpenRA/OpenRA/pull/7404)]
 * Changed the icon for the `Debug` button to distinguish it from the `Options` button. [[#7554](https://github.com/openra/openra/pull/7554)]
+* Replaced the build palette icon for the flak truck with art from the public domain. [[#7679](https://github.com/openra/openra/pull/7679)]
 
 **Tiberian Dawn**
 
@@ -54,12 +55,12 @@ Next release
 * Fixed harvesters getting killed when their assigned Carryall is killed during approach. [[#7421](https://github.com/openra/openra/pull/7421)]
 * Fixed build palette overflows on tech capturing. [[#7384](https://github.com/OpenRA/OpenRA/pull/7384)]
 * Added "Enemy unit approaching" warning. [[#7170](https://github.com/openra/openra/pull/7170)]
+* Added a new map: Battle for Dune. [[#7656](https://github.com/OpenRA/OpenRA/pull/7656)]
 * Changed the worm sign notification to only play when the sandworm comes into view. [[#7170](https://github.com/openra/openra/pull/7170), [#7524](https://github.com/openra/openra/pull/7524)]
 * Changed the position of the Carryall in the starport production tab. [[#7388](https://github.com/openra/openra/pull/7388)]
 * Changed infantry to only take 80% damage on rough terrain. [[#7331](https://github.com/openra/openra/pull/7331)]
 * Changed the build palette design. [[#7384](https://github.com/OpenRA/OpenRA/pull/7384), [#7456](https://github.com/OpenRA/OpenRA/pull/7456)]
 * Changed the description in the mod chooser. [[#7540](https://github.com/OpenRA/OpenRA/pull/7540)]
-* Added a new map: Battle for Dune. [[#7656](https://github.com/OpenRA/OpenRA/pull/7656)]
 * Removed duplication from actor definitions. [[#7477](https://github.com/openra/openra/pull/7477)]
 
 **Engine / Modding**
