@@ -20,6 +20,7 @@ Next release
 * Improved memory usage and performance in general. [[#7231](https://github.com/OpenRA/OpenRA/pull/7231), [#7424](https://github.com/openra/openra/pull/7424), [#7488](https://github.com/openra/openra/pull/7488), [#7305](https://github.com/openra/openra/pull/7305)]
 * Improved trait documentation. [[#7593](https://github.com/openra/openra/pull/7593), [#7634](https://github.com/openra/openra/pull/7634)]
 * Improved harvester unloading logic to avoid harvesters blocking each other at the refinery and to avoid multiple harvesters waiting in line to unload when there is another free refinery. [[#7618](https://github.com/openra/openra/pull/7618)]
+* Improved shroud rendering performance especially in cases it is disabled and only the map borders are covered in black. [[#7561](https://github.com/OpenRA/OpenRA/pull/7561)]
 * Re-implemented and improved the classic left-click mouse controls. [[#7501](https://github.com/openra/openra/pull/7501)]
 
 **Red Alert**
