@@ -3,6 +3,7 @@ Next release
 
 **General Improvements**
 
+* Fixed `StartGameNotification` not taking race variants into account. [[#7681](https://github.com/OpenRA/OpenRA/pull/7681)]
 * Fixed the diplomacy menu being displayed in mission or campaign maps. [[#7392](https://github.com/OpenRA/OpenRA/pull/7392)]
 * Fixed actors not being able to force-fire on transports. [[#7445](https://github.com/openra/openra/pull/7445)]
 * Fixed music volume not getting restored after changing it to 0 and pressing reset in the settings. [[#7446](https://github.com/openra/openra/pull/7446)]
