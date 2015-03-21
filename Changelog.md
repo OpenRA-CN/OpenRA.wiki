@@ -70,6 +70,7 @@ Next release
 
 **Engine / Modding**
 
+* Added `OnDiscovered` and `OnPlayerDiscovered` triggers to the Lua API. [[#7492](https://github.com/OpenRA/OpenRA/pull/7492)]
 * Added a new field `SpriteSequenceFormat` in mod.yaml for pluggable sequence definitions. [[#7631](https://github.com/OpenRA/OpenRA/pull/7631)]
 * Added the ability for mod makers to group countries together for random country selection. [[#7476](https://github.com/OpenRA/OpenRA/pull/7476)]
 * Added support for custom mod data definitions in mod.yaml. [[#7606](https://github.com/OpenRA/OpenRA/pull/7606)]
