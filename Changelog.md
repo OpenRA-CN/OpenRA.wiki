@@ -78,6 +78,7 @@ Next release
 * Fixed wrong usage of the `Stream.Read` method. [[#7531](https://github.com/openra/openra/pull/7531)]
 * Fixed scattering and nudging activities not cascading outwards when all paths are blocked. Also fixes exits of production buildings getting blocked. [[#7416](https://github.com/openra/openra/pull/7416)]
 * Fixed first animation frame of sprites being omitted. [[#7483](https://github.com/OpenRA/OpenRA/pull/7483)]
+* Fixed shadow frames not being checked separately throwing confusing sequence errors. [[#7581](https://github.com/OpenRA/OpenRA/pull/7581)]
 * Added support for indentation using spaces in .yaml files. [[#6984](https://github.com/openra/openra/pull/6984)]
 * Added support for notifying the player when enemy units come into view. [[#7170](https://github.com/openra/openra/pull/7170)]
 * Added new functions for playing in-game videos in the radar bin and showing floating texts on the map to the Lua API. [[#7156](https://github.com/openra/openra/pull/7156), [#7599](https://github.com/OpenRA/OpenRA/pull/7599)]
