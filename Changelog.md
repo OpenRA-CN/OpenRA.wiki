@@ -88,6 +88,7 @@ Next release
 * Changed the `SoundOnDamageTransition` trait to support lists of sounds, from which one will be chosen at random. [[#7640](https://github.com/openra/openra/pull/7640)]
 * Replaced the `PlayMusicOnMapLoad` trait with a `PlayMusic` Lua API function. [[#6880](https://github.com/openra/openra/pull/6880)]
 * Replaced the `TiberiumRefinery` and `OreRefinery` traits with a single `Refinery` trait. [[#7098](https://github.com/openra/openra/pull/7098)]
+* Replaced the `RenderInfantry` and `RenderDisguise` traits with `WithInfantryBody` and `WithDisguisingInfantryBody`, respectively. [[#7638](https://github.com/openra/openra/pull/7638)]
 * Moved generic RTS code to the `OpenRA.Mods.Common` project. [[#7354](https://github.com/openra/openra/pull/7354), [#7435](https://github.com/openra/openra/pull/7435), [#7436](https://github.com/openra/openra/pull/7436), [#7564](https://github.com/openra/openra/pull/7564), [#7608](https://github.com/openra/openra/pull/7608)]
 * Removed the unused `Movies:` lists. [[#7418](https://github.com/OpenRA/OpenRA/pull/7418)]
 * Removed the deprecated `PerCellDamage` warhead type. [[#7318](https://github.com/OpenRA/OpenRA/pull/7318)]
