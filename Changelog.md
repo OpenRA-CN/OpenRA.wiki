@@ -88,6 +88,7 @@ Next release
 * Changed the `SoundOnDamageTransition` trait to support lists of sounds, from which one will be chosen at random. [[#7640](https://github.com/openra/openra/pull/7640)]
 * Replaced the `PlayMusicOnMapLoad` trait with a `PlayMusic` Lua API function. [[#6880](https://github.com/openra/openra/pull/6880)]
 * Replaced the `TiberiumRefinery` and `OreRefinery` traits with a single `Refinery` trait. [[#7098](https://github.com/openra/openra/pull/7098)]
+* Moved generic RTS code to the `OpenRA.Mods.Common` project. [[#7354](https://github.com/openra/openra/pull/7354), [#7435](https://github.com/openra/openra/pull/7435), [#7436](https://github.com/openra/openra/pull/7436), [#7564](https://github.com/openra/openra/pull/7564), [#7608](https://github.com/openra/openra/pull/7608)]
 * Removed the unused `Movies:` lists. [[#7418](https://github.com/OpenRA/OpenRA/pull/7418)]
 * Removed the deprecated `PerCellDamage` warhead type. [[#7318](https://github.com/OpenRA/OpenRA/pull/7318)]
 * Removed `DeadBuildingState`. Use `WithDeathAnimation`. [[#7483](https://github.com/OpenRA/OpenRA/pull/7483)]
@@ -220,6 +221,7 @@ playtest-20150118
 * Added a configurable move delay to `AttackWanders`. [[#7222](https://github.com/openra/openra/pull/7222)]
 * Changed the `AnnounceOnBuild` trait to only announce actors when they get built, not when they get created. [[#6851](https://github.com/openra/openra/pull/6851)]
 * Changed the map importer to omit Health and Facing values from actors when they are at their default values. [[#7269](https://github.com/OpenRA/OpenRA/pull/7269)]
+* Moved generic RTS code to the `OpenRA.Mods.Common` project. [[#6732](https://github.com/openra/openra/pull/6732), [#6733](https://github.com/openra/openra/pull/6733), [#6894](https://github.com/openra/openra/pull/6894), [#6897](https://github.com/openra/openra/pull/6897), [#6898](https://github.com/openra/openra/pull/6898), [#6906](https://github.com/openra/openra/pull/6906), [#6917](https://github.com/openra/openra/pull/6917), [#6921](https://github.com/openra/openra/pull/6921), [#6963](https://github.com/openra/openra/pull/6963), [#7013](https://github.com/openra/openra/pull/7013), [#7036](https://github.com/openra/openra/pull/7036), [#7106](https://github.com/openra/openra/pull/7106), [#7107](https://github.com/openra/openra/pull/7107), [#7122](https://github.com/openra/openra/pull/7122), [#7129](https://github.com/openra/openra/pull/7129), [#6964](https://github.com/openra/openra/pull/6964), [#7153](https://github.com/openra/openra/pull/7153), [#7157](https://github.com/openra/openra/pull/7157), [#7162](https://github.com/openra/openra/pull/7162), [#7194](https://github.com/openra/openra/pull/7194), [#7254](https://github.com/openra/openra/pull/7254), [#7263](https://github.com/openra/openra/pull/7263), [#7271](https://github.com/openra/openra/pull/7271), [#7282](https://github.com/openra/openra/pull/7282), [#7295](https://github.com/openra/openra/pull/7295), [#7316](https://github.com/openra/openra/pull/7316), [#7337](https://github.com/openra/openra/pull/7337), [#7307](https://github.com/openra/openra/pull/7307)]
 * Removed the `BelowUnits` trait, which has been replaced by per-sequence ZOffsets. [[#6456](https://github.com/openra/openra/pull/6456)]
 * Merged Selectable and UseAsShellmap into one MapVisibility bit field. Map format incremented to revision 7. [[#7134](https://github.com/openra/openra/pull/7134)]
 
@@ -390,6 +392,8 @@ release-20141029
 * Changed weapon versus definitions to use integer percentages (50 instead of 50%). [#6265]
 * Renamed `InfDeath` attributes to `DeathTypes`. [#6372]
 * Moved `SellSounds` from `Building` to `Sellable`. [#6362]
+* Moved generic RTS code to the `OpenRA.Mods.Common` project. [#6511, #6493, #6521, #6536, #6632, #6640, #6663,
+#6667, #6705, #6714, #6723, #6727, #6852]
 * Removed special case `RenderInfantryProne` and `RenderInfantryPanic`.  `RenderInfantry` now provides the required functionality. [#6224]
 * Removed `RemoveImmediately` trait and replaced it with `KillsSelf`. [#6556]
 * Removed the legacy Lua API. [#6786]
