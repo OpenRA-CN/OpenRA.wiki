@@ -58,7 +58,7 @@ Next release
 
 **Dune 2000**
 
-* Fixed some minor tileset issues. [[#7259](https://github.com/openra/openra/pull/7259)]
+* Fixed some minor tileset issues. [[#7259](https://github.com/openra/openra/pull/7259)], [[#7714](https://github.com/openra/openra/pull/7714)]
 * Fixed harvesters getting killed when their assigned Carryall is killed during approach. [[#7421](https://github.com/openra/openra/pull/7421)]
 * Fixed build palette overflows on tech capturing. [[#7384](https://github.com/OpenRA/OpenRA/pull/7384)]
 * Added "Enemy unit approaching" warning. [[#7170](https://github.com/openra/openra/pull/7170)]
