@@ -72,6 +72,7 @@ Next release
 
 **Engine / Modding**
 
+* Changed implicit tile definitions to explicit Clear tiles. [[#7707](https://github.com/OpenRA/OpenRA/pull/7707)]
 * Added support for per-sequence animation defaults. [[#7700](https://github.com/OpenRA/OpenRA/pull/7700)]
 * Added `OnDiscovered` and `OnPlayerDiscovered` triggers to the Lua API. [[#7492](https://github.com/OpenRA/OpenRA/pull/7492)]
 * Added a new field `SpriteSequenceFormat` in mod.yaml for pluggable sequence definitions. [[#7631](https://github.com/OpenRA/OpenRA/pull/7631)]
