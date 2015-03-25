@@ -69,7 +69,7 @@ Next release
 * Changed infantry to only take 80% damage on rough terrain. [[#7331](https://github.com/openra/openra/pull/7331)]
 * Changed the build palette design. [[#7384](https://github.com/OpenRA/OpenRA/pull/7384), [#7456](https://github.com/OpenRA/OpenRA/pull/7456), [#7541](https://github.com/OpenRA/OpenRA/pull/7541), [7693](https://github.com/OpenRA/OpenRA/pull/7693)]
 * Changed the description in the mod chooser. [[#7540](https://github.com/OpenRA/OpenRA/pull/7540)]
-* Changed harvesters spawned with refineries to be delivered by Carrycalls instead. [[#7664](https://github.com/openra/openra/pull/7664)]
+* Changed harvesters spawned with refineries to be delivered by Carryalls instead. [[#7664](https://github.com/openra/openra/pull/7664)]
 * Removed duplication from actor definitions. [[#7477](https://github.com/openra/openra/pull/7477)]
 
 **Engine / Modding**
