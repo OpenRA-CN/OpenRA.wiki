@@ -72,6 +72,7 @@ Next release
 
 **Engine / Modding**
 
+* Added Reverses field to sequences for TS/RA2. [[#7732](https://github.com/OpenRA/OpenRA/pull/7732)]
 * Changed implicit tile definitions to explicit Clear tiles. [[#7707](https://github.com/OpenRA/OpenRA/pull/7707)]
 * Added support for per-sequence animation defaults. [[#7700](https://github.com/OpenRA/OpenRA/pull/7700)]
 * Added `OnDiscovered` and `OnPlayerDiscovered` triggers to the Lua API. [[#7492](https://github.com/OpenRA/OpenRA/pull/7492)]
