@@ -92,7 +92,8 @@ Next release
 * Added support for notifying the player when enemy units come into view. [[#7170](https://github.com/openra/openra/pull/7170)]
 * Added new functions for playing in-game videos in the radar bin and showing floating texts on the map to the Lua API. [[#7156](https://github.com/openra/openra/pull/7156), [#7599](https://github.com/OpenRA/OpenRA/pull/7599)]
 * Added support for faction-specific artwork variants. [[#7477](https://github.com/openra/openra/pull/7477)]
-* Added support for faction specific actor type lists to the `EmitInfantryOnSell` trait. [[#7648](https://github.com/openra/openra/pull/7648])
+* Added support for faction specific actor type lists to the `EmitInfantryOnSell` trait. [[#7648](https://github.com/openra/openra/pull/7648])]
+* Improved weapon ammo configuration. [[#7324](https://github.com/OpenRA/OpenRA/pull/7324)]
 * Changed the pathfinder as the first step of a larger performance and correctness overhaul. [[#7430](https://github.com/openra/openra/pull/7430)]
 * Changed the `GivesBuildableArea` trait to work with non-building actors. [[#7155](https://github.com/openra/openra/pull/7155), [#7462](https://github.com/openra/openra/pull/7462)]
 * Changed the `SoundOnDamageTransition` trait to support lists of sounds, from which one will be chosen at random. [[#7640](https://github.com/openra/openra/pull/7640)]
