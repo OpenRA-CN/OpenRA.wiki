@@ -22,7 +22,8 @@ Next release
 * Added the kill/death ratio to the observer stats screen. [[#7529](https://github.com/OpenRA/OpenRA/pull/7529)]
 * Added a "givecashall" debug command. [[#7678](https://github.com/openra/openra/pull/7678)]
 * Changed chat messages from allied players to be marked as such. [[#7528](https://github.com/openra/openra/pull/7528)]
-* Improved memory usage and performance in general. [[#7231](https://github.com/OpenRA/OpenRA/pull/7231), [#7424](https://github.com/openra/openra/pull/7424), [#7488](https://github.com/openra/openra/pull/7488), [#7305](https://github.com/openra/openra/pull/7305), [#7560](https://github.com/OpenRA/OpenRA/pull/7560)]
+* Improved memory usage and performance in general. [[#7231](https://github.com/OpenRA/OpenRA/pull/7231), [#7424](https://github.com/openra/openra/pull/7424), [#7488](https://github.com/openra/openra/pull/7488), [#7305](https://github.com/openra/openra/pull/7305), [#7560](https://github.com/OpenRA/OpenRA/pull/7560),
+[#7671](https://github.com/openra/openra/pull/7671)]
 * Improved trait documentation. [[#7593](https://github.com/openra/openra/pull/7593), [#7634](https://github.com/openra/openra/pull/7634)]
 * Improved harvester unloading logic to avoid harvesters blocking each other at the refinery and to avoid multiple harvesters waiting in line to unload when there is another free refinery. [[#7618](https://github.com/openra/openra/pull/7618)]
 * Improved shroud visibility update performance especially in cases where multiple players (including AI) share visibility. [[#7577](https://github.com/OpenRA/OpenRA/pull/7577)]
