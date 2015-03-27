@@ -61,6 +61,7 @@ Next release
 * Fixed some minor tileset issues. [[#7259](https://github.com/openra/openra/pull/7259)], [[#7714](https://github.com/openra/openra/pull/7714)]
 * Fixed harvesters getting killed when their assigned Carryall is killed during approach. [[#7421](https://github.com/openra/openra/pull/7421)]
 * Fixed build palette overflows on tech capturing. [[#7384](https://github.com/OpenRA/OpenRA/pull/7384)]
+* Fixed smoke trails and Deviator explosions to use the correct art. [[#7703](https://github.com/openra/openra/pull/7703)]
 * Added "Enemy unit approaching" warning. [[#7170](https://github.com/openra/openra/pull/7170)]
 * Added a new map: Battle for Dune. [[#7656](https://github.com/OpenRA/OpenRA/pull/7656)]
 * Added "harvester insurance", meaning that a player receives a new harvester for free if their last one was eaten by a worm. [[#7664](https://github.com/openra/openra/pull/7664)]
