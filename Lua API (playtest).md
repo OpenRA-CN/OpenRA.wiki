@@ -290,7 +290,7 @@ Wait for a specified number of game ticks (25 ticks = 1 second).
 </td><td>
 Guard the target actor.
 <br />
-<b>Requires Traits:</b> Guard, IMove
+<b>Requires Traits:</b> IMove, Guard
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Harvester</th></tr>
@@ -562,13 +562,13 @@ Triggers low power for the chosen amount of ticks.
 </td><td>
 Build the specified set of actors using classic (RA-style) production queues. The function will return true if production could be started, false otherwise. If an actionFunc is given, it will be called as actionFunc(Actor[] actors) once production of all actors has been completed.  The actors array is guaranteed to only contain alive actors. Note: This function will fail to work when called during the first tick
 <br />
-<b>Requires Traits:</b> ScriptTriggers, ClassicProductionQueue
+<b>Requires Traits:</b> ClassicProductionQueue, ScriptTriggers
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsProducing(string actorType)</strong>
 </td><td>
 Check whether the production queue that builds this type of actor is currently busy.Note: it does not check whether this particular type of actor is being produced.
 <br />
-<b>Requires Traits:</b> ScriptTriggers, ClassicProductionQueue
+<b>Requires Traits:</b> ClassicProductionQueue, ScriptTriggers
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Resources</th></tr>
