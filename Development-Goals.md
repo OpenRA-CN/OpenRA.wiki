@@ -38,11 +38,7 @@ These mods are now essentially feature-complete for multiplayer gaming.  The foc
 
 ### Dune 2000
 
-Our eventual goal is for our D2K mod to be a faithful thematic recreation of the original game.  We are currently a long way from this goal, as there are a number of missing features.
-
-- Add support for the Starport global market and mass-delivery [[#2252](https://github.com/OpenRA/OpenRA/issues/2252)].
-- Implement building upgrades (engine support now exists, and this only needs mod-level changes).
-- Adjusting the game balance to be more like the original.
+Our eventual goal is for our D2K mod to be a faithful thematic recreation of the original game.  We are currently a long way from this goal, as there are a number of missing features.  The roadmap for D2K is tracked at [[#7751](https://github.com/OpenRA/OpenRA/issues/7751)].
 
 ### Tiberian Sun / Red Alert 2
 
