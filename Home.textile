@@ -44,7 +44,9 @@ h2. Development Topics
 * [[Palettes and Remaps]] -- How player colors are applied to sprites
 * [[World Coordinate System]] -- Differences between map and world coordinates
 * *[[Traits]]* -- Documentation of the available YAML rules
+** [[Traits (playtest)]] -- Documentation of the upcoming new YAML rules
 * *[[Map scripting]]* -- How to write mission scripts in Lua
+** [[Lua API]] and [[Lua API (playtest)]]
 * [[Veterancy]] -- How the unit promotion system works
 * [[Coding Standard]] -- please follow those when contributing patches
 * [[Playtest or Release Checklist]] -- how to fire up the build server and quality assurance
