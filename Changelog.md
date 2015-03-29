@@ -1,6 +1,10 @@
 Next release
 ------------
 
+
+playtest-20150118
+-----------------
+
 **General Improvements**
 
 * Fixed `StartGameNotification` not taking race variants into account. [[#7681](https://github.com/OpenRA/OpenRA/pull/7681)]
