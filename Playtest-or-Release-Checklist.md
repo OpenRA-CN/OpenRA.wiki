@@ -7,6 +7,7 @@
 **Warning:** The current `make version` does not use the latest, but the first tag so we need an extra commit to separate last playtest and new release. Don't forget to update the branches. [Travis](https://travis-ci.org/OpenRA/OpenRA/) will automatically start building and deploying the packages at [GitHub releases](https://github.com/OpenRA/OpenRA/releases).
 
 * Download the package and head over to [Publish on Desura](http://www.desura.com/games/publish/openra/execute). Create a new MCF file from a clean OpenRA installation, upload it and submit it for approval. See [Publishing releases on Desura](https://github.com/OpenRA/OpenRA/wiki/Publishing-releases-on-Desura) for detailed instructions on the process.
+* Update the Linux repositories at https://build.opensuse.org/project/show/games:openra
 
 ### Announce
 * [Update the website with the news](https://github.com/OpenRA/OpenRAWeb/pulls) including the current playtest/release tags and the in-game notifier.
