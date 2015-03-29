@@ -290,7 +290,7 @@ Wait for a specified number of game ticks (25 ticks = 1 second).
 </td><td>
 Guard the target actor.
 <br />
-<b>Requires Traits:</b> IMove, Guard
+<b>Requires Traits:</b> Guard, IMove
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Harvester</th></tr>
@@ -383,7 +383,7 @@ Returns the power drained/provided by this actor.
 </td><td>
 Build the specified set of actors using a TD-style (per building) production queue. The function will return true if production could be started, false otherwise. If an actionFunc is given, it will be called as actionFunc(Actor[] actors) once production of all actors has been completed.  The actors array is guaranteed to only contain alive actors.
 <br />
-<b>Requires Traits:</b> ScriptTriggers, ProductionQueue
+<b>Requires Traits:</b> ProductionQueue, ScriptTriggers
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsPrimaryBuilding { get; set; }</strong>
 </td><td>
@@ -395,7 +395,7 @@ Query or set the factory's primary building status
 </td><td>
 Check whether the factory's production queue that builds this type of actor is currently busy.Note: it does not check whether this particular type of actor is being produced.
 <br />
-<b>Requires Traits:</b> ScriptTriggers, ProductionQueue
+<b>Requires Traits:</b> ProductionQueue, ScriptTriggers
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Produce(string actorType, string raceVariant = nil)</strong>
 <br /><em>Queued Activity</em>
