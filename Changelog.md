@@ -1,6 +1,9 @@
 Next release
 ------------
 
+**General Improvements**
+
+* Fixed a number of crashes caused by over-enthusiastic optimizations. [[#7784](https://github.com/openra/openra/pull/7784)]
 
 playtest-20150329
 -----------------
