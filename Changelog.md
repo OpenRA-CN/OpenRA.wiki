@@ -5,6 +5,10 @@ Next release
 
 * Fixed a number of crashes caused by over-enthusiastic optimizations. [[#7784](https://github.com/openra/openra/pull/7784)]
 
+**Dune 2000**
+
+* Fixed prerequisites for the starport variants of the Trike and Carryall. [[#7770](https://github.com/openra/openra/pull/7770)]
+
 playtest-20150329
 -----------------
 
