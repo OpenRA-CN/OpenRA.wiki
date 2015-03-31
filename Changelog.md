@@ -8,6 +8,7 @@ Next release
 **Dune 2000**
 
 * Fixed prerequisites for the starport variants of the Trike and Carryall. [[#7770](https://github.com/openra/openra/pull/7770)]
+* Fixed airstrike squad size. [[#7796](https://github.com/openra/openra/pull/7796)]
 
 playtest-20150329
 -----------------
