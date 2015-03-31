@@ -9,6 +9,8 @@ Next release
 
 * Fixed prerequisites for the starport variants of the Trike and Carryall. [[#7770](https://github.com/openra/openra/pull/7770)]
 * Fixed airstrike squad size. [[#7796](https://github.com/openra/openra/pull/7796)]
+* Improved weapon/muzzle offsets on several units. [[#7771](https://github.com/openra/openra/pull/7771)]
+
 
 playtest-20150329
 -----------------
