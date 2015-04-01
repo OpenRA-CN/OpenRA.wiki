@@ -11,9 +11,14 @@ Next release
 * Fixed airstrike squad size. [[#7796](https://github.com/openra/openra/pull/7796)]
 * Improved weapon/muzzle offsets on several units. [[#7771](https://github.com/openra/openra/pull/7771)]
 
+**Tiberian Sun**
+
+* Added power turbines and component tower turrets. [[#7812](https://github.com/openra/openra/pull/7812)]
+
 **Engine / Modding**
 
 * Added support for heightmaps when calculating cursor position. [[#7748](https://github.com/openra/openra/pull/7748)]
+* Added support for pluggable upgrade modules on buildings [[#7812](https://github.com/openra/openra/pull/7812)]
 
 **Utility and Packaging**
 
