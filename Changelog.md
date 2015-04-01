@@ -11,6 +11,10 @@ Next release
 * Fixed airstrike squad size. [[#7796](https://github.com/openra/openra/pull/7796)]
 * Improved weapon/muzzle offsets on several units. [[#7771](https://github.com/openra/openra/pull/7771)]
 
+**Engine / Modding**
+
+* Added support for heightmaps when calculating cursor position. [[#7748](https://github.com/openra/openra/pull/7748)]
+
 **Utility and Packaging**
 
 * Removed the unmaintained TilesetBuilder. [[#7772](https://github.com/openra/openra/pull/7772)]
