@@ -4,6 +4,7 @@ Next release
 **General Improvements**
 
 * Fixed a number of crashes caused by over-enthusiastic optimizations. [[#7784](https://github.com/openra/openra/pull/7784)]
+* Fixed background textures getting garbled when navigating through the menus in a specific way. [[#7822](https://github.com/openra/openra/pull/7822)]
 
 **Dune 2000**
 
