@@ -18,8 +18,8 @@ Next release
 
 **Utility and Packaging**
 
-* Fixed a coding error that prevented compilation with mono 2.10. [[#7820](https://github.com/openra/openra/pull/7820])
-* Removed the unmaintained TilesetBuilder. [[#7772](https://github.com/openra/openra/pull/7772)]]
+* Fixed a coding error that prevented compilation with mono 2.10. [[#7820](https://github.com/openra/openra/pull/7820)]
+* Removed the unmaintained TilesetBuilder. [[#7772](https://github.com/openra/openra/pull/7772)]
 
 playtest-20150329
 -----------------
