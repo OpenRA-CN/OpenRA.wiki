@@ -8,7 +8,11 @@ Next release
 * Improved polish on the sell refund tooltip. [[#7827](https://github.com/openra/openra/pull/7827)]
 
 **Red Alert**
-* Fixed a scripting error in Allies mission 3b. [[#7830](https://github.com/OpenRA/OpenRA/pull/7830))
+* Fixed a scripting error in Allies mission 3b. [[#7830](https://github.com/OpenRA/OpenRA/pull/7830)]
+* Changed the sniper unit to be unbuildable in skirmish/multiplayer games. [[#7794](https://github.com/OpenRA/OpenRA/pull/7794)]
+* Changed pillboxes to deal twice the damage against units with armor type `None`. [[#7794](https://github.com/OpenRA/OpenRA/pull/7794)]
+* Changed the spy plane to available to all Soviet factions. [[#7794](https://github.com/OpenRA/OpenRA/pull/7794)]
+* Changed Shock trooper's weapon and vision ranges. [[#7794](https://github.com/OpenRA/OpenRA/pull/7794)]
 
 **Dune 2000**
 
