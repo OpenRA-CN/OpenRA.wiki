@@ -22,6 +22,7 @@ Next release
 * Added support for per-sequence image defaults. [[#7814](https://github.com/OpenRA/OpenRA/pull/7814)]
 * Added support for heightmaps when calculating cursor position. [[#7748](https://github.com/openra/openra/pull/7748)]
 * Added support for pluggable upgrade modules on buildings. [[#7812](https://github.com/openra/openra/pull/7812)]
+* Added support for RA2 audio.bag/.idx packages. [[#7573](https://github.com/OpenRA/OpenRA/pull/7573)]
 
 **Utility and Packaging**
 
