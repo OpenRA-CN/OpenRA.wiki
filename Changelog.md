@@ -5,6 +5,7 @@ Next release
 
 * Fixed a number of crashes caused by over-enthusiastic optimizations. [[#7784](https://github.com/openra/openra/pull/7784)]
 * Fixed background textures getting garbled when navigating through the menus in a specific way. [[#7822](https://github.com/openra/openra/pull/7822)]
+* Fixed visibility being updated even if both shroud and fog are disabled. [[#7686](https://github.com/openra/openra/pull/7686)]
 * Improved polish on the sell refund tooltip. [[#7827](https://github.com/openra/openra/pull/7827)]
 * Improved performance regarding rendering of actors frozen under fog. [[#7734](https://github.com/OpenRA/OpenRA/pull/7734), [#7746](https://github.com/OpenRA/OpenRA/pull/7746)]
 * Improved performance in general. [[#7834](https://github.com/OpenRA/OpenRA/pull/7834)]
