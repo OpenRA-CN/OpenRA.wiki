@@ -7,6 +7,9 @@ Next release
 * Fixed background textures getting garbled when navigating through the menus in a specific way. [[#7822](https://github.com/openra/openra/pull/7822)]
 * Improved polish on the sell refund tooltip. [[#7827](https://github.com/openra/openra/pull/7827)]
 
+**Red Alert**
+* Fixed a scripting error in Allies mission 3b. [[#7830](https://github.com/OpenRA/OpenRA/pull/7830))
+
 **Dune 2000**
 
 * Fixed prerequisites for the starport variants of the Trike and Carryall. [[#7770](https://github.com/openra/openra/pull/7770)]
