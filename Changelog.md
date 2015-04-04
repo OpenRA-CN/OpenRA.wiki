@@ -26,7 +26,7 @@ Next release
 
 **Engine / Modding**
 
-* Fixed hard-coded turn-to-attack delay by turning it into a property of the Plane trait. [[#7815](https://github.com/openra/openra/pull/7815)]
+* Fixed hard-coded turn-to-attack delay by turning it into a property of the AttackPlane trait. [[#7815](https://github.com/openra/openra/pull/7815), [#7846](https://github.com/OpenRA/OpenRA/pull/7846)]
 * Added support for per-sequence image defaults. [[#7814](https://github.com/OpenRA/OpenRA/pull/7814)]
 * Added support for heightmaps when calculating cursor position. [[#7748](https://github.com/openra/openra/pull/7748)]
 * Added support for pluggable upgrade modules on buildings. [[#7812](https://github.com/openra/openra/pull/7812)]
