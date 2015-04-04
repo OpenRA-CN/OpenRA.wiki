@@ -9,6 +9,7 @@ Next release
 * Improved polish on the sell refund tooltip. [[#7827](https://github.com/openra/openra/pull/7827)]
 * Improved performance regarding rendering of actors frozen under fog. [[#7734](https://github.com/OpenRA/OpenRA/pull/7734), [#7746](https://github.com/OpenRA/OpenRA/pull/7746)]
 * Improved performance in general. [[#7834](https://github.com/OpenRA/OpenRA/pull/7834)]
+* Removed the map control percentage from the gameplay statistics because it cost too much performance for little gain. [[#7845](https://github.com/openra/openra/pull/7845)]
 
 **Red Alert**
 * Fixed a scripting error in Allies mission 3b. [[#7830](https://github.com/OpenRA/OpenRA/pull/7830)]
