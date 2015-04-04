@@ -17,6 +17,7 @@ Next release
 * Changed pillboxes to deal twice the damage against units with armor type `None`. [[#7794](https://github.com/OpenRA/OpenRA/pull/7794)]
 * Changed the spy plane to available to all Soviet factions. [[#7794](https://github.com/OpenRA/OpenRA/pull/7794)]
 * Changed Shock trooper's weapon and vision ranges. [[#7794](https://github.com/OpenRA/OpenRA/pull/7794)]
+* Removed "Enemy Units Approaching" notification for now. [[#7841](https://github.com/OpenRA/OpenRA/pull/7841)]
 
 **Dune 2000**
 
@@ -24,6 +25,7 @@ Next release
 * Fixed airstrike squad size. [[#7796](https://github.com/openra/openra/pull/7796)]
 * Improved weapon/muzzle offsets on several units. [[#7771](https://github.com/openra/openra/pull/7771)]
 * Improved explosion effects on several units. [[#7811](https://github.com/OpenRA/OpenRA/pull/7811)]
+* Removed "Enemy Units Approaching" notification for now. [[#7841](https://github.com/OpenRA/OpenRA/pull/7841)]
 
 **Engine / Modding**
 
