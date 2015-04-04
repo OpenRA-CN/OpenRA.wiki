@@ -19,6 +19,9 @@ Next release
 * Changed Shock trooper's weapon and vision ranges. [[#7794](https://github.com/OpenRA/OpenRA/pull/7794)]
 * Removed "Enemy Units Approaching" notification for now. [[#7841](https://github.com/OpenRA/OpenRA/pull/7841)]
 
+**Tiberian Dawn**
+* Fixed a scripting error in GDI mission 5a. [[#7839](https://github.com/OpenRA/OpenRA/pull/7839)]
+
 **Dune 2000**
 
 * Fixed prerequisites for the starport variants of the Trike and Carryall. [[#7770](https://github.com/openra/openra/pull/7770)]
