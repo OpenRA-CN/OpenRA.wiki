@@ -17,6 +17,7 @@ Next release
 * Changed pillboxes to deal twice the damage against units with armor type `None`. [[#7794](https://github.com/OpenRA/OpenRA/pull/7794)]
 * Changed the spy plane to available to all Soviet factions. [[#7794](https://github.com/OpenRA/OpenRA/pull/7794)]
 * Changed Shock trooper's weapon and vision ranges. [[#7794](https://github.com/OpenRA/OpenRA/pull/7794)]
+* Changed the mod logo with a higher-quality image. [[#7864](https://github.com/OpenRA/OpenRA/pull/7864)]
 * Removed "Enemy Units Approaching" notification for now. [[#7841](https://github.com/OpenRA/OpenRA/pull/7841)]
 
 **Tiberian Dawn**
