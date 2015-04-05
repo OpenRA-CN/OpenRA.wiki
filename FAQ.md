@@ -20,9 +20,10 @@ and uncheck it!
 
 In CCleaner you can find it under:
 - Cleaner -> Applications -> Games -> OpenRA*
-  
-## "No Valid Techniques"
-## "Unsupported GPU"
+
+## No suitable renderers were found.
+## No Valid Techniques
+## Unsupported GPU
 ## Unable to find an entry point named 'glGenBuffers' in DLL 'opengl32.dll'.
 These errors occur if the game cannot start OpenGL.
 This could occur for a number of reasons, depending on your operating system and graphics card
