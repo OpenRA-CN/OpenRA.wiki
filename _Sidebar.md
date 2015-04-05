@@ -37,7 +37,7 @@
 * [[Pixelart]] :art: 
  - [[Creation of a new unit for OpenRA (step by step)]]
  - [[Utility]]
- - [[Tileset-Builder]]
+ - [Tileset Builder](https://github.com/OpenRA/TilesetBuilder/wiki)
  - [[Converting-a-3D-infantry-model-to-sprites]]
  - [[Adding-your-own-effect]]
  - [[Adding-custom-UI-cameo]]
