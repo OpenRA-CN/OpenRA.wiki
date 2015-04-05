@@ -290,7 +290,7 @@ Wait for a specified number of game ticks (25 ticks = 1 second).
 </td><td>
 Guard the target actor.
 <br />
-<b>Requires Traits:</b> Guard, IMove
+<b>Requires Traits:</b> IMove, Guard
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Harvester</th></tr>
@@ -359,7 +359,7 @@ Moves within the cell grid, ignoring lane biases.
 </td><td>
 Command transport to paradrop passengers near the target cell.
 <br />
-<b>Requires Traits:</b> Cargo, ParaDrop
+<b>Requires Traits:</b> ParaDrop, Cargo
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Paratroopers</th></tr>

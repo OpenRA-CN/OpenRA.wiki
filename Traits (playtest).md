@@ -151,6 +151,8 @@ This documentation is aimed at modders. It displays all traits with default valu
 * [StrategicPoint](#strategicpoint)
 * [StrategicVictoryConditions](#strategicvictoryconditions)
 * [TechTree](#techtree)
+* [Plug](#plug)
+* [Pluggable](#pluggable)
 * [AffectedByPowerOutage](#affectedbypoweroutage)
 * [CanPowerDown](#canpowerdown)
 * [PowerManager](#powermanager)
@@ -357,6 +359,10 @@ Requires traits: [`Building`](#building), [`RenderBuilding`](#renderbuilding), [
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### ProductionAirdrop
@@ -464,6 +470,10 @@ Requires trait: [`RenderSprites`](#rendersprites).
 <tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>OrderName</td><td>IonCannonPowerInfoOrder</td><td>String</td><td></td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### HackyAI
@@ -560,6 +570,10 @@ Tag trait for `SupplyTruck` actors.
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### AttackHeli
@@ -571,17 +585,26 @@ Tag trait for `SupplyTruck` actors.
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### AttackPlane
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>AttackTurnDelay</td><td>50</td><td>Integer</td><td>Delay, in game ticks, before turning to attack. </td></tr>
 <tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### FallsToEarth
@@ -706,6 +729,10 @@ Charges up before being able to attack.
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### AttackFollow
@@ -717,6 +744,10 @@ Actor will follow units until in range to attack them.
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### AttackFrontal
@@ -729,6 +760,10 @@ Unit got to face the target
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### AttackGarrisoned
@@ -746,6 +781,10 @@ Requires trait: [`Cargo`](#cargo).
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### AttackMedic
@@ -760,6 +799,10 @@ heal process then. It also won't work with buildings (use RepairsUnits: for them
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### AttackOmni
@@ -770,6 +813,10 @@ heal process then. It also won't work with buildings (use RepairsUnits: for them
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### AttackTurreted
@@ -783,6 +830,10 @@ Requires trait: [`Turreted`](#turreted).
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### AttackWander
@@ -1322,6 +1373,10 @@ Actor can reveal Cloak actors in a specified range.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>CloakTypes</td><td>Cloak</td><td>Multiple String</td><td>Specific cloak classifications I can reveal. </td></tr>
 <tr><td>Range</td><td>5</td><td>Integer</td><td>Measured in cells. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### EjectOnDeath
@@ -1432,7 +1487,7 @@ The player can give this unit the order to follow and protect friendly units wit
 This unit can be guarded (followed and protected) by a Guard unit.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Range</td><td>2</td><td>Integer</td><td></td></tr>
+<tr><td>Range</td><td>2</td><td>Integer</td><td>Maximum range that guarding actors will maintain. Measured in cells. </td></tr>
 </table>
 
 ### Harvester
@@ -1474,6 +1529,8 @@ Allows automatic targeting of disguised actors.
 
 ### ScaredyCat
 Makes the unit automatically run around when taking damage.
+
+Requires trait: [`Mobile`](#mobile).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>PanicLength</td><td>250</td><td>Integer</td><td>How long (in ticks) the actor should panic for. </td></tr>
@@ -1750,6 +1807,10 @@ Current options for PanelName are 'SKIRMISH_STATS' and 'MISSION_OBJECTIVES'.
 ### PlaceBuilding
 Allows to execute build orders.
  Attach this to the player actor.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Palette</td><td>terrain</td><td>String</td><td>Palette to use for rendering the placement sprite. </td></tr>
+</table>
 
 ### PlayerStatistics
 Attach this to the player actor to collect observer stats.
@@ -1811,6 +1872,20 @@ Requires trait: [`MissionObjectives`](#missionobjectives).
 ### TechTree
 Manages build limits and pre-requisites.
  Attach this to the player actor.
+
+### Plug
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Type</td><td></td><td>String</td><td>Plug type (matched against Upgrades in Pluggable) </td></tr>
+</table>
+
+### Pluggable
+Requires trait: [`UpgradeManager`](#upgrademanager).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Offset</td><td>0,0</td><td>2D Cell Vector</td><td>Footprint cell offset where a plug can be placed. </td></tr>
+<tr><td>Upgrades</td><td></td><td>Dictionary<String,Multiple String></td><td>Upgrades to grant for each accepted plug type. </td></tr>
+</table>
 
 ### AffectedByPowerOutage
 Disables the actor when a power outage is triggered (see `InfiltrateForPowerOutage` for more information).
@@ -2206,6 +2281,10 @@ Requires trait: [`RenderSprites`](#rendersprites).
 <tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
 <tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 <tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### WithInfantryBody
@@ -2234,6 +2313,10 @@ Requires traits: [`Armament`](#armament), [`AttackBase`](#attackbase), [`RenderS
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>IgnoreOffset</td><td>False</td><td>Boolean</td><td>Ignore the weapon position, and always draw relative to the center of the actor </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### WithProductionOverlay
@@ -2328,6 +2411,10 @@ Requires traits: [`RenderSprites`](#rendersprites), [`Turreted`](#turreted).
 <tr><td>AimSequence</td><td></td><td>String</td><td>Sequence name to use when prepared to fire </td></tr>
 <tr><td>Turret</td><td>primary</td><td>String</td><td>Turreted 'Turret' key to display </td></tr>
 <tr><td>Recoils</td><td>True</td><td>Boolean</td><td>Render recoil </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### Repairable
@@ -2494,6 +2581,10 @@ Donate money to actors with the `AcceptSupplies` trait.
 <tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>OrderName</td><td>AirstrikePowerInfoOrder</td><td>String</td><td></td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### GrantUpgradePower
@@ -2525,6 +2616,10 @@ Donate money to actors with the `AcceptSupplies` trait.
 <tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>OrderName</td><td>GrantUpgradePowerInfoOrder</td><td>String</td><td></td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### NukePower
@@ -2562,6 +2657,10 @@ Donate money to actors with the `AcceptSupplies` trait.
 <tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>OrderName</td><td>NukePowerInfoOrder</td><td>String</td><td></td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### SpawnActorPower
@@ -2595,6 +2694,10 @@ Spawns an actor that stays for a limited amount of time.
 <tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>OrderName</td><td>SpawnActorPowerInfoOrder</td><td>String</td><td></td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### SupportPowerManager
@@ -2914,6 +3017,10 @@ Sandworms use this attack model.
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### AttractsWorms
@@ -3143,6 +3250,10 @@ Dogs use this attack model.
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### ClonesProducedUnits
@@ -3248,9 +3359,9 @@ Requires traits: [`Explodes`](#explodes), [`RenderUnit`](#renderunit).
 <tr><td>ThumpShakeIntensity</td><td>3</td><td>Integer</td><td></td></tr>
 <tr><td>ThumpShakeMultiplier</td><td>1,0</td><td>2D Real Number</td><td></td></tr>
 <tr><td>ThumpShakeTime</td><td>10</td><td>Integer</td><td></td></tr>
-<tr><td>ChargeDelay</td><td>96</td><td>Integer</td><td></td></tr>
+<tr><td>ChargeDelay</td><td>96</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>ChargeSound</td><td>madchrg2.aud</td><td>String</td><td></td></tr>
-<tr><td>DetonationDelay</td><td>42</td><td>Integer</td><td></td></tr>
+<tr><td>DetonationDelay</td><td>42</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>DetonationSound</td><td>madexplo.aud</td><td>String</td><td></td></tr>
 <tr><td>DetonationWeapon</td><td>MADTankDetonate</td><td>String</td><td></td></tr>
 <tr><td>DriverActor</td><td>e1</td><td>String</td><td></td></tr>
@@ -3280,7 +3391,7 @@ Tag trait for stuff that should not trigger mines.
 Apply palette full screen rotations during chronoshifts. Add this to the world actor.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>ChronoEffectLength</td><td>60</td><td>Integer</td><td></td></tr>
+<tr><td>ChronoEffectLength</td><td>60</td><td>Integer</td><td>Measured in ticks. </td></tr>
 </table>
 
 ### PortableChrono
@@ -3363,6 +3474,10 @@ Requires traits: [`Disguise`](#disguise), [`RenderSprites`](#rendersprites).
 <tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>OrderName</td><td>ChronoshiftPowerInfoOrder</td><td>String</td><td></td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### GpsWatcher
@@ -3394,6 +3509,10 @@ Required for GpsPower. Attach this to the player actor.
 <tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>OrderName</td><td>GpsPowerInfoOrder</td><td>String</td><td></td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### ParatroopersPower
@@ -3431,6 +3550,10 @@ Required for GpsPower. Attach this to the player actor.
 <tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>OrderName</td><td>ParatroopersPowerInfoOrder</td><td>String</td><td></td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### TargetableSubmarine
