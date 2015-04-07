@@ -1,3 +1,10 @@
+Next release
+------------
+
+**Red Alert**
+
+* Fixed see-through pixels in the art for the flak truck. [[#7897](https://github.com/openra/openra/pull/7897)]
+
 Playtest-20150405
 -----------------
 
