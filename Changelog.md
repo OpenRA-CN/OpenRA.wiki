@@ -1,6 +1,10 @@
 Next release
 ------------
 
+**General Improvements**
+
+* Changed the server browser to flag started games that are password-protected as such. [[ #7894](https://github.com/OpenRA/OpenRA/pull/7894)]
+
 **Red Alert**
 
 * Fixed see-through pixels in the art for the flak truck. [[#7897](https://github.com/openra/openra/pull/7897)]
