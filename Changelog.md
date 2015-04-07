@@ -3,11 +3,17 @@ Next release
 
 **General Improvements**
 
-* Changed the server browser to flag started games that are password-protected as such. [[ #7894](https://github.com/OpenRA/OpenRA/pull/7894)]
+* Changed the server browser to flag started games that are password-protected as such. [[#7894](https://github.com/OpenRA/OpenRA/pull/7894)]
+* Fixed helicopters just standing still when target is inside the minimum weapon range. [[#7896](https://github.com/OpenRA/OpenRA/pull/7896)]
 
 **Red Alert**
 
+* Added minimal weapons range for helicopters. [[#7896](https://github.com/OpenRA/OpenRA/pull/7896)]
 * Fixed see-through pixels in the art for the flak truck. [[#7897](https://github.com/openra/openra/pull/7897)]
+
+**Tiberian Dawn**
+
+* Added minimal weapons range for Orcas and Apaches. [[#7896](https://github.com/OpenRA/OpenRA/pull/7896)]
 
 Playtest-20150405
 -----------------
