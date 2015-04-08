@@ -15,7 +15,7 @@ Next release
 * Changed paratroopers to be available to all Soviet factions. [[#7881](https://github.com/OpenRA/OpenRA/pull/7881)]
 * Changed fake structures to be buildable only by France. [[#7881](https://github.com/OpenRA/OpenRA/pull/7881)]
 * Changed parabombs support power bomber squadron size and cooldown. [[#7881](https://github.com/OpenRA/OpenRA/pull/7881)]
-* Changed Tesla Coil and Missile Silo power requirements. [[#7881](https://github.com/OpenRA/OpenRA/pull/7881)]
+* Changed Tesla Coil and Missile Silo power requirements. [[#7881](https://github.com/OpenRA/OpenRA/pull/7881), [#7903](https://github.com/OpenRA/OpenRA/pull/7903)]
 * Removed Advanced Gap generator. [[#7881](https://github.com/OpenRA/OpenRA/pull/7881)]
 * Removed vanilla Allies and Soviet factions from the country selection dropdown menu. [[#7881](https://github.com/OpenRA/OpenRA/pull/7881)]
 
