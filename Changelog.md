@@ -13,7 +13,7 @@ Next release
 * Fixed see-through pixels in the art for the flak truck. [[#7897](https://github.com/openra/openra/pull/7897)]
 * Changed Russia to be Tesla-themed. [[#7881](https://github.com/OpenRA/OpenRA/pull/7881)]
 * Changed paratroopers to be available to all Soviet factions. [[#7881](https://github.com/OpenRA/OpenRA/pull/7881)]
-* Changed face structures to be buildable only by France. [[#7881](https://github.com/OpenRA/OpenRA/pull/7881)]
+* Changed fake structures to be buildable only by France. [[#7881](https://github.com/OpenRA/OpenRA/pull/7881)]
 * Changed parabombs support power bomber squadron size and cooldown. [[#7881](https://github.com/OpenRA/OpenRA/pull/7881)]
 * Changed Tesla Coil and Missile Silo power requirements. [[#7881](https://github.com/OpenRA/OpenRA/pull/7881)]
 * Removed Advanced Gap generator. [[#7881](https://github.com/OpenRA/OpenRA/pull/7881)]
