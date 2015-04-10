@@ -203,8 +203,8 @@ Says that any allied ```Against: Ally```, air or ground or water units or buildi
 
 The sum of all these considerations are taken together, and the final answer must be > 3000 ```MinimumAttractiveness: 3000``` (in this example) for the AI to shoot at an area.
 So a lone war factory won't be attractive enough for the AI to shoot at.
-But 2 war factory together will.
-But 2 war factory with ally units nearby won't.
+But 2 war factories together will.
+But 2 war factories with ally units nearby won't.
 
 By adjusting these decisions we can define how the AI chooses their targets. We could even make a dumb AI that shoots itself!
 
