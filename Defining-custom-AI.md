@@ -199,7 +199,7 @@ Consideration@2:
 	TargetMetric: Value
 	CheckRadius: 7c0
 ```
-And that any allied ```Against: Ally```, air or ground or water units or buildings ```Types: Air, Ground, Water```, within 7 cells ```CheckRadius: 7c0```, have their cost value ```TargetMetric: Value``` multiplied by -10 ```Attractiveness: -10```. I.e. Even if there are only a few allies near a very lucrative spot, we still won't shoot there. Unless the enemy buildings are worth at least 10x times more than our ally units.
+Says that any allied ```Against: Ally```, air or ground or water units or buildings ```Types: Air, Ground, Water```, within 7 cells ```CheckRadius: 7c0```, have their cost value ```TargetMetric: Value``` multiplied by -10 ```Attractiveness: -10```. I.e. Even if there are only a few allies near a very lucrative spot, we still won't shoot there. Unless the enemy buildings are worth at least 10x times more than our ally units.
 
 The sum of all these considerations are taken together, and the final answer must be > 3000 ```MinimumAttractiveness: 3000``` (in this example) for the AI to shoot at an area.
 So a lone refinery won't be attractive enough for the AI to shoot at. 2 refineries together will. But 2 refineries with ally units nearby won't.
