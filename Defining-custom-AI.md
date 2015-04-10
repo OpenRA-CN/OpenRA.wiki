@@ -82,3 +82,132 @@ t72: 80%
 So now the AI will make a lot of your tanks plus a lot of long range units. Start up Skirmish, select your AI and have fun!
 
 - made by Umair Azfar Khan
+
+## Support Power Targeting
+
+You can also change how the AI decides to use its various support powers and super weapons, simply by editing the yaml.
+Take another look at the Rush AI, and look for the bit about Support Power decisions.
+```
+		SupportPowerDecision@spyplane:
+			OrderName: SovietSpyPlane
+			MinimumAttractiveness: 1
+			Consideration@1:
+				Against: Enemy
+				Types: Structure
+				Attractiveness: 1
+				TargetMetric: None
+				CheckRadius: 5c0
+		SupportPowerDecision@paratroopers:
+			OrderName: SovietParatroopers
+			MinimumAttractiveness: 5
+			Consideration@1:
+				Against: Enemy
+				Types: Structure
+				Attractiveness: 1
+				TargetMetric: None
+				CheckRadius: 10c0
+			Consideration@2:
+				Against: Enemy
+				Types: Vehicle, Tank, Infantry, Defense
+				Attractiveness: -10
+				TargetMetric: None
+				CheckRadius: 10c0
+		SupportPowerDecision@armordrop:
+			OrderName: RussiaArmorDrop
+			MinimumAttractiveness: 5
+			Consideration@1:
+				Against: Enemy
+				Types: Structure
+				Attractiveness: 1
+				TargetMetric: None
+				CheckRadius: 10c0
+			Consideration@2:
+				Against: Enemy
+				Types: Vehicle, Tank, Infantry, Defense
+				Attractiveness: -10
+				TargetMetric: None
+				CheckRadius: 10c0
+		SupportPowerDecision@parabombs:
+			OrderName: UkraineParabombs
+			MinimumAttractiveness: 1
+			Consideration@1:
+				Against: Enemy
+				Types: Structure
+				Attractiveness: 1
+				TargetMetric: None
+				CheckRadius: 5c0
+		SupportPowerDecision@nukepower:
+			OrderName: NukePowerInfoOrder
+			MinimumAttractiveness: 3000
+			Consideration@1:
+				Against: Enemy
+				Types: Structure
+				Attractiveness: 1
+				TargetMetric: Value
+				CheckRadius: 5c0
+			Consideration@2:
+				Against: Ally
+				Types: Air, Ground, Water
+				Attractiveness: -10
+				TargetMetric: Value
+				CheckRadius: 7c0
+```
+Don't worry, it is actually very easy, even if it is a lot.
+It is basically just explaining how a person would decide where to use its support powers and superweapons.
+
+Let's take a look at how it decides to use its atomic bombs:
+```
+		SupportPowerDecision@nukepower:
+			OrderName: NukePowerInfoOrder
+			MinimumAttractiveness: 3000
+			Consideration@1:
+				Against: Enemy
+				Types: Structure
+				Attractiveness: 1
+				TargetMetric: Value
+				CheckRadius: 5c0
+			Consideration@2:
+				Against: Ally
+				Types: Air, Ground, Water
+				Attractiveness: -10
+				TargetMetric: Value
+				CheckRadius: 7c0
+```
+
+```OrderName``` is the name of the order it gives when firing the atomic bomb. Don't worry, you can just copy it from the wiki. Look at https://github.com/OpenRA/OpenRA/wiki/Traits#nukepower at the OrderName entry. See, simple copy and paste. You can do the same for any other power.
+
+```MinimumAttractiveness``` is how 'juicy' a target must be before the AI will actually fire its atomic bomb at that location. In this case, the 3000 means that the total worth of the targets must be at least $3000 in that area before the AI will fire the atomic bomb there. How does it now to use buildings? How does it know to use their $ worth? How does it know how big the atoic bomb explodes? All of this is done by the next thing, namely...
+
+```Consideration``` these are the ways in which the AI makes it decisions. Each time it decides "Do I want to use this power here?" it can take multiple things into consideration. In this example, it wants to find a location that has a lot of enemy buildings, but avoid targets that have ally units nearby. It does this using two considerations:
+
+```
+Consideration@1:
+	Against: Enemy
+	Types: Structure
+	Attractiveness: 1
+	TargetMetric: Value
+	CheckRadius: 5c0
+```
+This says that when it looks at a particular spot to nuke, it is looking for enemies ```Against: Enemy```, structures only ```Types: Structure```, within 5 cells ```CheckRadius: 5c0```, each structure's cost value ```TargetMetric: Value``` is multiplied by 1 ```Attractiveness: 1```. I.e. We really like shooting really expensive enemy buildings, especially where there are many buildings together.
+
+While:
+```
+Consideration@2:
+	Against: Ally
+	Types: Air, Ground, Water
+	Attractiveness: -10
+	TargetMetric: Value
+	CheckRadius: 7c0
+```
+And that any allied ```Against: Ally```, air or ground or water units or buildings ```Types: Air, Ground, Water```, within 7 cells ```CheckRadius: 7c0```, have their cost value ```TargetMetric: Value``` multiplied by -10 ```Attractiveness: -10```. I.e. Even if there are only a few allies near a very lucrative spot, we still won't shoot there. Unless the enemy buildings are worth at least 10x times more than our ally units.
+
+The sum of all these considerations are taken together, and the final answer must be > 3000 ```MinimumAttractiveness: 3000``` (in this example) for the AI to shoot at an area.
+So a lone refinery won't be attractive enough for the AI to shoot at. 2 refineries together will. But 2 refineries with ally units nearby won't.
+
+By adjusting these decisions we can define how AI chooses their targets. We could even make a dumb AI that shoots itself!
+
+
+You see, it isn't really hard.
+Simply think of how you would use a particular support power, and then tell the AI to consider it in that manner.
+
+- Support Power Targeting section added by UberWaffe
