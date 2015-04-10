@@ -204,7 +204,7 @@ And that any allied ```Against: Ally```, air or ground or water units or buildin
 The sum of all these considerations are taken together, and the final answer must be > 3000 ```MinimumAttractiveness: 3000``` (in this example) for the AI to shoot at an area.
 So a lone refinery won't be attractive enough for the AI to shoot at. 2 refineries together will. But 2 refineries with ally units nearby won't.
 
-By adjusting these decisions we can define how AI chooses their targets. We could even make a dumb AI that shoots itself!
+By adjusting these decisions we can define how the AI chooses their targets. We could even make a dumb AI that shoots itself!
 
 
 You see, it isn't really hard.
