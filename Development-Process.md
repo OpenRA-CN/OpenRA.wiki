@@ -14,7 +14,7 @@ Pull requests will be opened against bleed as usual. Changes that will have to g
 
 ***Changelog***
 
-While the next branch is being stabilized, bleed will gain changes for which changelog entries will need to be written. Since the changelog is retrieved directly from the wiki during packaging, the changelog must not contain those entries that have been added to bleed. Therefore, a new changelog page is needed to which all changes that bleed accumulates get written. I propose [Changelog-(bleed)]. Things that get merged into next will get written to the [Changelog] page by the merging person. Also, PRs that have been tagged with "Stable" must not be added to bleed's changelog, otherwise you run the risk of the change appearing in the changelog of two different versions.
+While the next branch is being stabilized, bleed will gain changes for which changelog entries will need to be written. Since the changelog is retrieved directly from the wiki during packaging, the changelog must not contain those entries that have been added to bleed. Therefore, a new changelog page is needed to which all changes that bleed accumulates get written. I propose [Changelog-(bleed)](../Changelog-(bleed)). Things that get merged into next will get written to the [Changelog](../Changelog) page by the merging person. Also, PRs that have been tagged with "Stable" must not be added to bleed's changelog, otherwise you run the risk of the change appearing in the changelog of two different versions.
 
 ***Playtests***
 
@@ -26,6 +26,7 @@ At the time of release, the current state of next will be tagged and copied over
 
 ***Side effects***
 
+* Testing effort will be split across two branches, and care should be given to decide if a fix is needed only for bleed or for next as well.
 * There will no longer be a branch dedicated to pointing to the latest playtest.
 * The tags for releases and playtests will no longer be found in bleed's history.
 * The history of the master branch will likely only contain the playtest and release tags of the last cycle.
