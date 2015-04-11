@@ -10,7 +10,7 @@ The number and names of the currently existing branches will be kept under this 
 
 ***Pull Requests***
 
-Pull requests will be opened against bleed as usual. Changes that will have to go into both bleed and next need to be tagged with the "Stable" label. Changes that should only go to the stabilization branch should be opened directly against it.
+Pull requests will be opened against bleed as usual. Changes that will have to go into both bleed and next need to be tagged with the "Stable" label. Either the merging person or a dedicated one (to avoid "I thought you'd do it" type situations) should be tasked with keeping track of merged "stable" PRs and merging those into next.  Changes that should only go to the stabilization branch should be opened directly against it.
 
 ***Changelog***
 
