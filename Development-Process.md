@@ -31,3 +31,18 @@ At the time of release, the current state of next will be tagged and copied over
 * The tags for releases and playtests will no longer be found in bleed's history.
 * The history of the master branch will likely only contain the playtest and release tags of the last cycle.
 * Depending on the tested range, git bisect may work a bit differently when it needs to bisect across two branches. The first thing it asks the user for is to verify whether the commit where the two branches diverged is a good or a bad commit. After that, the bisect continues as normal.
+
+
+
+```
+       r_A                                      r_B                                  r_C
+         |                                        |                                    |
+master --o|                                       o|                                   o|
+       r_A   pt_B1       pt_B2    pt_B2     r_B  /      pt_C1       pt_C2        r_C  /
+         |   |               |        |       | /           |           |          | /
+next   --o|  o---------------o--------o-------o|            o-----------o----------o|
+            /                                              /
+          /                                               /
+bleed  --o-----------------------------------------------o-------------------------------------------->
+
+```
