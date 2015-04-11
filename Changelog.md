@@ -1,3 +1,10 @@
+Next Release
+------------
+
+**Red Alert**
+
+* Changed the silo to be buildable from the Defense/Support queue. [[#7921](https://github.com/openra/openra/pull/7921)]
+
 Playtest-20150408
 -----------------
 
