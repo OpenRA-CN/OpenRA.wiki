@@ -5,6 +5,9 @@ Next Release
 
 * Changed the silo to be buildable from the Defense/Support queue. [[#7921](https://github.com/openra/openra/pull/7921)]
 
+**Utility and Packaging**
+* Removed the dependency on XQuartz (Mac) which solves crashes (if it is not installed) and longer loading times due to font caching. [[#7915](https://github.com/OpenRA/OpenRA/pull/7915)]
+
 Playtest-20150408
 -----------------
 
