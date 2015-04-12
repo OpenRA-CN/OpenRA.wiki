@@ -1,6 +1,9 @@
 Next Release
 ------------
 
+**General Improvements**
+* Fixed maps providing custom previews in formats other than 32 bits per pixel PNG crashing the game for all Unix players looking at the server list. [[#7919](https://github.com/OpenRA/OpenRA/pull/7919)]
+
 **Red Alert**
 
 * Changed the silo to be buildable from the Defense/Support queue. [[#7921](https://github.com/openra/openra/pull/7921)]
