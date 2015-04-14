@@ -14,7 +14,7 @@ which are automatically loaded into the corresponding fields on the trait's ITra
     TraitInterfaces.cs.
     
 - Things an actor can be *doing* are represented as Activity subclasses.
-    Actor has a queue of these. The standard set of activities are in OpenRA.Mods.RA/Activities. Ground vehicle movement is more complex, and has bits in OpenRA.Mods.RA/Move. Aircraft use different bits again, in OpenRA.Mods.RA/Air. There are some bits elsewhere for custom infantry behaviors, etc. In some cases, a trait or activity will maintain an internal subqueue of activities. This works exactly the same way as the actor's main activity queue -- its state is evolved by Util.RunActivity().
+    Actor has a queue of these. The standard set of activities are in OpenRA.Mods.Common/Activities. Ground vehicle movement is more complex, and has bits in OpenRA.Mods.Common/Move. Aircraft use different bits again, in OpenRA.Mods.Common/Air. There are some bits elsewhere for custom infantry behaviors, etc. In some cases, a trait or activity will maintain an internal subqueue of activities. This works exactly the same way as the actor's main activity queue -- its state is evolved by Util.RunActivity().
 
 - Units offer orders they can perform (given context) through traits that implement IIssueOrder. There are two parts to this -- an Orders collection, which exposes IOrderTargeter objects, which describe orders that the actor *could* generate, and the rules for choosing which to perform when the "default action" button is pressed (RMB). The second part is IssueOrder() itself, which resolves an IOrderTargeter into an actual order object to be sent.
 
