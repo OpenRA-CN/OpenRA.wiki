@@ -29,18 +29,3 @@ After the release, the `prep` branch should be left around until at least the ne
 * The history of the `master` branch will likely only contain the playtest and release tags of the last cycle.
 * This history of the `next` branch will likely only contain the playtest tags of the last cycle.
 * Depending on the tested range, git bisect may work a bit differently when it needs to bisect across two branches. The first thing it asks the user for is to verify whether the commit where the two branches diverged is a good or a bad commit. After that, the bisect continues as normal.
-
-```
-       r_A  pt_B1       pt_B2    pt_B2   r_B |    pt_C1       pt_C2      r_C |
-         |  |               |        |       |        |           |          |
-master --o| o---------------o--------o-------o|       o-----------o----------o|
-            pt_B1       pt_B2    pt_B2       |    pt_C1       pt_C2          |
-            |               |        |       |        |           |          |
-next   --o| o---------------o--------o|      |        o-----------o          |
-            |               |        |       |        |           |          |
-prepMMYY    o---------------o--------o-------o|       o-----------o----------o|
-           /                                         /
-          /                                         /
-bleed  --o------------------------------------------o--------------------------------->
-
-```
