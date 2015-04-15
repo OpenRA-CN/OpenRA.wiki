@@ -3,6 +3,7 @@ Next Release
 
 **General Improvements**
 * Fixed maps providing custom previews in formats other than 32 bits per pixel PNG crashing the game for all Unix players looking at the server list. [[#7919](https://github.com/OpenRA/OpenRA/pull/7919)]
+* Fixed render traits not be being cached which improves performance. [[#7952](https://github.com/OpenRA/OpenRA/pull/7952)]
 
 **Red Alert**
 
