@@ -2,7 +2,7 @@ Next Release
 ------------
 
 **General Improvements**
-* Fixed maps providing custom previews in formats other than 32 bits per pixel PNG crashing the game for all Unix players looking at the server list. [[#7919](https://github.com/OpenRA/OpenRA/pull/7919)]
+
 * Fixed render traits not be being cached which improves performance. [[#7952](https://github.com/OpenRA/OpenRA/pull/7952)]
 * Fixed a bug in the pathfinder which lead to cells being evaluated over and over, causing freezes of several seconds and longer. [[#7959](https://github.com/openra/openra/pull/7959)]
 * Fixed a bug in the game lobby where maps which lock a certain faction to a player would crash the game if that faction is unplayable. [[#7966](https://github.com/OpenRA/OpenRA/pull/7966)]
@@ -14,9 +14,15 @@ Next Release
 * Added a lighthouse and a windmill as civilian map decoration. [[#7923](https://github.com/OpenRA/OpenRA/pull/7923), [#7924](https://github.com/OpenRA/OpenRA/pull/7924)]
 
 **Dune 2000**
+
 * Fixed a race condition in the carryall code. [[#7948](https://github.com/OpenRA/OpenRA/pull/7948)]
 
+**Engine / Modding**
+
+* Fixed maps providing custom previews in formats other than 32 bits per pixel PNG crashing the game for all Unix players looking at the server list. [[#7919](https://github.com/OpenRA/OpenRA/pull/7919), [#7951](https://github.com/OpenRA/OpenRA/pull/7951), [#7961](https://github.com/OpenRA/OpenRA/pull/7961)]
+
 **Utility and Packaging**
+
 * Fixed the accidental XQuartz dependency on OS X. [[#7915](https://github.com/OpenRA/OpenRA/pull/7915)]
 
 Playtest-20150408
