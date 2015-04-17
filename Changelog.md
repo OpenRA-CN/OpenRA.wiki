@@ -5,6 +5,7 @@ Next Release
 * Fixed maps providing custom previews in formats other than 32 bits per pixel PNG crashing the game for all Unix players looking at the server list. [[#7919](https://github.com/OpenRA/OpenRA/pull/7919)]
 * Fixed render traits not be being cached which improves performance. [[#7952](https://github.com/OpenRA/OpenRA/pull/7952)]
 * Fixed a bug in the pathfinder which lead to cells being evaluated over and over, causing freezes of several seconds and longer. [[#7959](https://github.com/openra/openra/pull/7959)]
+* Fixed a bug in the game lobby where maps which lock a certain faction to a player would crash the game if that faction is unplayable. [[#7966](https://github.com/OpenRA/OpenRA/pull/7966)]
 
 **Red Alert**
 
