@@ -12,6 +12,9 @@ Next Release
 * Changed the silo to be buildable from the Defense/Support queue. [[#7921](https://github.com/openra/openra/pull/7921)]
 * Added a lighthouse and a windmill as civilian map decoration. [[#7923](https://github.com/OpenRA/OpenRA/pull/7923), [#7924](https://github.com/OpenRA/OpenRA/pull/7924)]
 
+**Dune 2000**
+* Fixed a race condition in the carryall code. [[#7948](https://github.com/OpenRA/OpenRA/pull/7948)]
+
 **Utility and Packaging**
 * Fixed the accidental XQuartz dependency on OS X. [[#7915](https://github.com/OpenRA/OpenRA/pull/7915)]
 
