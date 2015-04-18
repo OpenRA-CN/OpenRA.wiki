@@ -19,7 +19,7 @@ Next Release
 
 **Engine / Modding**
 
-* Fixed maps providing custom previews in formats other than 32 bits per pixel PNG crashing the game for all Unix players looking at the server list. [[#7919](https://github.com/OpenRA/OpenRA/pull/7919), [#7951](https://github.com/OpenRA/OpenRA/pull/7951), [#7961](https://github.com/OpenRA/OpenRA/pull/7961)]
+* Fixed maps providing custom previews in formats other than 32 bits per pixel PNG crashing the game for all Unix players looking at the server list. [[#7919](https://github.com/OpenRA/OpenRA/pull/7919), [#7951](https://github.com/OpenRA/OpenRA/pull/7951), [#7961](https://github.com/OpenRA/OpenRA/pull/7961), [#7970](https://github.com/OpenRA/OpenRA/pull/7970)]
 
 **Utility and Packaging**
 
