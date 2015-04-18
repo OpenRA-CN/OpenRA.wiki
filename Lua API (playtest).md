@@ -1,4 +1,4 @@
-This is an automatically generated listing of the new Lua map scripting API, generated for {DEV_VERSION} of OpenRA.
+This is an automatically generated listing of the new Lua map scripting API, generated for playtest-20150418 of OpenRA.
 
 OpenRA allows custom maps and missions to be scripted using Lua 5.1.
 These scripts run in a sandbox that prevents access to unsafe functions (e.g. OS or file access), and limits the memory and CPU usage of the scripts.
@@ -359,7 +359,7 @@ Moves within the cell grid, ignoring lane biases.
 </td><td>
 Command transport to paradrop passengers near the target cell.
 <br />
-<b>Requires Traits:</b> ParaDrop, Cargo
+<b>Requires Traits:</b> Cargo, ParaDrop
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Paratroopers</th></tr>
