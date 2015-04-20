@@ -3,7 +3,7 @@ Next release
 
 **General Improvements**
 
-* Fixed a crash when asking for the offset of an invalid subcell. [[#7976](https://github.com/OpenRA/OpenRA/pull/7976)]
+* Fixed a crash when asking for the offset of an invalid subcell. [[#7976](https://github.com/OpenRA/OpenRA/pull/7976), [#7989](https://github.com/OpenRA/OpenRA/pull/7989)]
 
 Playtest-20150418
 -----------------
