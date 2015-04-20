@@ -11,6 +11,10 @@ Next release
 * Improved layout of the score screen. [[#7990](https://github.com/OpenRA/OpenRA/pull/7990)]
 * Fixed the worm sign announcements not playing in the first 20 seconds of the game. [[#7984](https://github.com/OpenRA/OpenRA/pull/7984)]
 
+**Red Alert**
+
+* Fixed a pixel error during harvester unloading from the original game assets. [[#7950](https://github.com/OpenRA/OpenRA/pull/7950)]
+
 Playtest-20150418
 -----------------
 
