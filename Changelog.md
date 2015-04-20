@@ -5,6 +5,10 @@ Next release
 
 * Fixed a crash when asking for the offset of an invalid subcell. [[#7976](https://github.com/OpenRA/OpenRA/pull/7976)]
 
+**Dune 2000**
+
+* Improved layout of the score screen. [[#7990](https://github.com/OpenRA/OpenRA/pull/7990)]
+
 Playtest-20150418
 -----------------
 
