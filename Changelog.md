@@ -7,6 +7,7 @@ Next release
 
 **Dune 2000**
 
+* Fixed spice blooms being drawn above harvesters under certain circumstances. [[#7992](https://github.com/openra/openra/pull/7992)]
 * Improved layout of the score screen. [[#7990](https://github.com/OpenRA/OpenRA/pull/7990)]
 
 Playtest-20150418
