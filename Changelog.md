@@ -1,6 +1,6 @@
 This is the changelog for the current stable release. The changelog for the development branch can be found [here](Changelog (bleed)).  Additionally, changes from earlier releases can be found on the [Historical Changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
-release-20150425
+release-20150424
 ----------------
 
 **General Improvements**
