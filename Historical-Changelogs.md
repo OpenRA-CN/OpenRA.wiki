@@ -1,4 +1,4 @@
-This page collates the changelogs from earlier releases.  See [[Changelog]] for the latest release and development version changes.
+This page collates the changelogs from earlier releases.  See [[Changelog]] for the latest release and [[Changelog (bleed)]] for development version changes.
 
 20141029
 ----------------
