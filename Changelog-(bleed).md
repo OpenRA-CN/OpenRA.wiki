@@ -27,6 +27,7 @@ Next release
 * Added support for configuring infantry ejection from demolished actors. [[#7726](https://github.com/OpenRA/OpenRA/pull/7726)]
 * Added support for per-cell colours in traits implementing `IRadarSignature`. [[#7983](https://github.com/openra/openra/pull/7983)]
 * Improved screen map performance. [[#7847](https://github.com/OpenRA/OpenRA/pull/7847)]
+* Removed `RenderBuildingWarFactory` trait in favor of the new `WithProductionDoorOverlay` trait. [[#7862](https://github.com/OpenRA/OpenRA/pull/7862)]
 
 **Utility and Packaging:**
 
