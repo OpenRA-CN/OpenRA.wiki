@@ -6,3 +6,7 @@ Next release
 **Tiberian Dawn:**
 
 * Added mission GDI05b. [[#7463](https://github.com/OpenRA/OpenRA/pull/7463)]
+
+**Engine / Modding:**
+
+* Added support for adjusting the global lighting via map or mod rules. [[#7863](https://github.com/OpenRA/OpenRA/pull/7863)]
