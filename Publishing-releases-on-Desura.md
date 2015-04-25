@@ -38,9 +38,9 @@ To do so, click on the link named "Upload", under RELEASES (top left) and then, 
 
 ![screenshot007](https://cloud.githubusercontent.com/assets/1732773/3526402/97319f5c-077b-11e4-8ccb-cceff57db657.png)
 
-* **D.** Now to generate a valid MCF file, at the bottom right, click on _create_.
+* **D.** Now to generate a valid MCF file, at the bottom left, click on _MCF File_.
 
-![screenshot003](https://cloud.githubusercontent.com/assets/1732773/3526648/c97a53b2-077d-11e4-85be-1e5cfae041c1.png)
+![5cfae041c1](https://cloud.githubusercontent.com/assets/1732773/7331912/5667bb58-eb25-11e4-9b32-f628ee565a03.png)
 
 * **E.** When it is finished, click on the CANCEL button (DON'T CLICK ON UPLOAD!!). For an update, it is normal that the file is about 2 MB, Desura only uploads differences.
 
