@@ -11,3 +11,4 @@ Next release
 
 * Added support for adjusting the global lighting via map or mod rules. [[#7863](https://github.com/OpenRA/OpenRA/pull/7863)]
 * Added support for configuring more render sequence types. [[#7887](https://github.com/OpenRA/OpenRA/pull/7887)]
+* Added additional logging when shader compilation fails. [[#7857](https://github.com/OpenRA/OpenRA/pull/7857)]
