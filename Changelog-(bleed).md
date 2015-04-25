@@ -5,6 +5,7 @@ Next release
 
 **General Improvements:**
 
+* Fixed YAML rule inheritance and merging problems especially with trait removals. [[#8000](https://github.com/OpenRA/OpenRA/pull/8000)]
 * Changed the `disableshroud` debug option to also enable the minimap display. [[#7908](https://github.com/openra/openra/pull/7908)]
 
 **Tiberian Dawn:**
