@@ -3,6 +3,10 @@ This is the changelog for the development branch. Last release's changelog is [h
 Next release
 ------------
 
+**General Improvements:**
+
+* Changed the `disableshroud` debug option to also enable the minimap display. [[#7908](https://github.com/openra/openra/pull/7908)]
+
 **Tiberian Dawn:**
 
 * Added mission GDI05b. [[#7463](https://github.com/OpenRA/OpenRA/pull/7463)]
