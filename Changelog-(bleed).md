@@ -6,6 +6,7 @@ Next release
 **General Improvements:**
 
 * Fixed YAML rule inheritance and merging problems especially with trait removals. [[#8000](https://github.com/OpenRA/OpenRA/pull/8000)]
+* Fixed assigning hotkeys to special keys such as a those found only on international keyboards. [[#7840](https://github.com/openra/openra/pull/7840)]
 * Changed the `disableshroud` debug option to also enable the minimap display. [[#7908](https://github.com/openra/openra/pull/7908)]
 
 **Tiberian Dawn:**
