@@ -27,3 +27,8 @@ Next release
 **Utility and Packaging:**
 
 * Improved nuget dependency fetch scripts. [[#7907](https://github.com/OpenRA/OpenRA/pull/7907)]
+* Fixed dialogs hijacking Finder on Mac OS. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933)]
+* Fixed dock icon being lost when restarting on for Mac OS. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933)]
+* Added `openra://` url handling for Mac OS. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933)]
+* Added `.orarep` file handling for Mac OS. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933)]
+* Added a new Apple launcher to check if Mono is installed. Minimum supported OS X version is now 10.6. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933)]
