@@ -12,6 +12,7 @@ Next release
 * Added support for adjusting the global lighting via map or mod rules. [[#7863](https://github.com/OpenRA/OpenRA/pull/7863)]
 * Added support for configuring more render sequence types. [[#7887](https://github.com/OpenRA/OpenRA/pull/7887)]
 * Added support for configuring deploy cursor types. [[#7865](https://github.com/OpenRA/OpenRA/pull/7865)]
+* Added support for configuring parabomb and laser sequence types. [[#7909](https://github.com/OpenRA/OpenRA/pull/7909)]
 * Added additional logging when shader compilation fails. [[#7857](https://github.com/OpenRA/OpenRA/pull/7857)]
 * Added `DeployToUpgrade` trait. [[#7865](https://github.com/OpenRA/OpenRA/pull/7865)]
 
