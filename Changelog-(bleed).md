@@ -17,6 +17,7 @@ Next release
 * Added additional logging when shader compilation fails. [[#7857](https://github.com/OpenRA/OpenRA/pull/7857)]
 * Added `DeployToUpgrade` trait. [[#7865](https://github.com/OpenRA/OpenRA/pull/7865)]
 * Added Multiplicative` and `DoubleMultiplicative` blend modes (TS/RA2 "AlphaImage"). [[#7853](https://github.com/OpenRA/OpenRA/pull/7853)]
+* Improved screen map performance. [[#7847](https://github.com/OpenRA/OpenRA/pull/7847)]
 
 **Utility and Packaging:**
 
