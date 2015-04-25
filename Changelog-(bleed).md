@@ -5,8 +5,7 @@ Next release
 
 **General Improvements:**
 
-* Fixed YAML rule inheritance and merging problems especially with trait removals. [[#8000](https://github.com/OpenRA/OpenRA/pull/8000)]
-* Fixed assigning hotkeys to special keys such as a those found only on international keyboards. [[#7840](https://github.com/openra/openra/pull/7840)]
+* Fixed assigning hotkeys to special keys such as those found only on international keyboards. [[#7840](https://github.com/openra/openra/pull/7840)]
 * Changed the `disableshroud` debug option to also enable the minimap display. [[#7908](https://github.com/openra/openra/pull/7908)]
 
 **Tiberian Dawn:**
@@ -16,6 +15,7 @@ Next release
 
 **Engine / Modding:**
 
+* Fixed YAML rule inheritance and merging problems especially with trait removals. [[#8000](https://github.com/OpenRA/OpenRA/pull/8000)]
 * Added support for adjusting the global lighting via map or mod rules. [[#7863](https://github.com/OpenRA/OpenRA/pull/7863)]
 * Added support for configuring more render sequence types. [[#7887](https://github.com/OpenRA/OpenRA/pull/7887)]
 * Added support for configuring deploy cursor types. [[#7865](https://github.com/OpenRA/OpenRA/pull/7865)]
@@ -23,15 +23,15 @@ Next release
 * Added support for configuring powerdown and repair indicator palettes. [[#7957](https://github.com/OpenRA/OpenRA/pull/7957)]
 * Added additional logging when shader compilation fails. [[#7857](https://github.com/OpenRA/OpenRA/pull/7857)]
 * Added `DeployToUpgrade` trait. [[#7865](https://github.com/OpenRA/OpenRA/pull/7865)]
-* Added `Multiplicative` and `DoubleMultiplicative` blend modes (TS/RA2 "AlphaImage"). [[#7853](https://github.com/OpenRA/OpenRA/pull/7853)]
+* Added `Multiplicative` and `DoubleMultiplicative` blend modes (TS/RA2 "AlphaImage"). [[#7853]
+* Added support for configuring infantry ejection from demolished actors. [[#7726](https://github.com/OpenRA/OpenRA/pull/7726)](https://github.com/OpenRA/OpenRA/pull/7853)]
 * Improved screen map performance. [[#7847](https://github.com/OpenRA/OpenRA/pull/7847)]
-* Added support for configuring infantry ejection from demolished actors. [[#7726](https://github.com/OpenRA/OpenRA/pull/7726)]
 
 **Utility and Packaging:**
 
 * Improved nuget dependency fetch scripts. [[#7907](https://github.com/OpenRA/OpenRA/pull/7907)]
 * Fixed dialogs hijacking Finder on Mac OS. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933)]
-* Fixed dock icon being lost when restarting on for Mac OS. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933)]
+* Fixed dock icon being lost when restarting on Mac OS. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933)]
 * Added `openra://` url handling for Mac OS. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933)]
 * Added `.orarep` file handling for Mac OS. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933)]
 * Added a new Apple launcher to check if Mono is installed. Minimum supported OS X version is now 10.6. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933)]
