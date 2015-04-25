@@ -9,6 +9,7 @@ Next release
 
 **Tiberian Dawn:**
 
+* Fixed flying sequences of the Orca unit to use the correct, forward-swept art. [[#7978](https://github.com/openra/openra/pull/7978)]
 * Added mission GDI05b. [[#7463](https://github.com/OpenRA/OpenRA/pull/7463)]
 
 **Engine / Modding:**
