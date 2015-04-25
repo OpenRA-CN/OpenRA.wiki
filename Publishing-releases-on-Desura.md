@@ -31,8 +31,8 @@ Check this forum: [http://www.desura.com/forum/thread/you-can-move-your-desura-c
 **STEPS TO CREATE AND PUBLISH A MCF FILE**
 
 * **A.** Install the latest Playtest somewhere in a new folder
-* **B.** Launch your Desura client
-* **C.** Browse to this page: [http://www.desura.com/games/publish/openra/execute](http://www.desura.com/games/publish/openra/execute). 
+* **B.** Launch your Desura client and browse to the OpenRA page
+* **C.** Click on PUBLISH (it should be this page: [http://www.desura.com/games/publish/openra/execute](http://www.desura.com/games/publish/openra/execute) ). 
 
 To do so, click on the link named "Upload", under RELEASES (top left) and then, you should see this page: 
 
