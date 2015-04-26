@@ -6,8 +6,9 @@ Next release
 **General Improvements:**
 
 * Fixed assigning hotkeys to special keys such as those found only on international keyboards. [[#7840](https://github.com/openra/openra/pull/7840)]
-* Changed the `disableshroud` debug option to also enable the minimap display. [[#7908](https://github.com/openra/openra/pull/7908)]
 * Fixed graphical glitches with factory doors. [[#7862](https://github.com/OpenRA/OpenRA/pull/7862)]
+* Added configurable hotkeys for support powers. [[#7829](https://github.com/OpenRA/OpenRA/pull/7829)]
+* Changed the `disableshroud` debug option to also enable the minimap display. [[#7908](https://github.com/openra/openra/pull/7908)]
 
 **Tiberian Dawn:**
 
