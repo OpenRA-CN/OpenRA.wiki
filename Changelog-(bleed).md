@@ -35,6 +35,7 @@ Next release
 * Added `Multiplicative` and `DoubleMultiplicative` blend modes (TS/RA2 "AlphaImage"). [[#7853](https://github.com/OpenRA/OpenRA/pull/7853)]
 * Added support for configuring infantry ejection from demolished actors. [[#7726](https://github.com/OpenRA/OpenRA/pull/7726)]
 * Added support for per-cell colours in traits implementing `IRadarSignature`. [[#7983](https://github.com/openra/openra/pull/7983)]
+* Added support for multiple logic objects on widgets. [[#8034](https://github.com/openra/openra/pull/8034)]
 * Improved performance. [[#7847](https://github.com/OpenRA/OpenRA/pull/7847), [#8028](https://github.com/OpenRA/OpenRA/pull/8028)]
 * Improved `ActorPreview`s to better match the actual in-game appearance of actors. [[#7937](https://github.com/openra/openra/pull/8037)]
 * Removed `RenderBuildingWarFactory` trait in favor of the new `WithProductionDoorOverlay` trait. [[#7862](https://github.com/OpenRA/OpenRA/pull/7862)]
