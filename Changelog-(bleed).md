@@ -13,6 +13,10 @@ Next release
 * Fixed flying sequences of the Orca unit to use the correct, forward-swept art. [[#7978](https://github.com/openra/openra/pull/7978)]
 * Added mission GDI05b. [[#7463](https://github.com/OpenRA/OpenRA/pull/7463)]
 
+**Dune 2000:**
+
+* Fixed the spice refinery being rendered twice. [[#7862](https://github.com/OpenRA/OpenRA/pull/7862)]
+
 **Engine / Modding:**
 
 * Fixed YAML rule inheritance and merging problems especially with trait removals. [[#8000](https://github.com/OpenRA/OpenRA/pull/8000)]
