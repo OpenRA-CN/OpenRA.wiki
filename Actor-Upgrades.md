@@ -8,6 +8,7 @@ Existing upgrade sources include:
   * Support powers, via the `GrantUpgradePower` power.
   * Crates, via the `GrantUpgradeCrateEffect` crate effect.
   * Proximity to another actor, via the `UpgradeActorsNear` trait on the source actor.
+  * Deploying, via the `DeployToUpgrade` trait.
 * The `UpgradeManager` trait on each actor tracks these upgrade events and then notifies the upgrade consuming traits.  There is also a `GlobalUpgradeManager` trait that must be included on the player actor if you wish to use `GlobalUpgradable` sources.
 * Upgrade consumers respond to these events and activate additional functionality or apply attribute modifiers.  Traits that define a `UpgradeTypes` property (see [full traits list](https://github.com/OpenRA/OpenRA/wiki/Traits)) can consume upgrade events. The `UpgradeMinEnabledLevel` defines the minimum aggregate upgrade level of the upgrades in the `UpgradeTypes` property for the trait to be enabled. The `UpgradeMaxEnabledLevel` defines the maximum aggregate upgrade level of the upgrades in the `UpgradeTypes` property that enables the trait with higher levels disabling it if they are accepted. The `UpgradeMaxAcceptedLevel` defines the maximum aggregate upgrade level of the upgrades in the `UpgradeTypes` property accepted by the trait with higher levels ignored.
 
