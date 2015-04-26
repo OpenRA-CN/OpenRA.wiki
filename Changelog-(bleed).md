@@ -46,4 +46,4 @@ Next release
 * Fixed dock icon being lost when restarting on Mac OS. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933)]
 * Added `openra://` url handling for Mac OS. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933)]
 * Added `.orarep` file handling for Mac OS. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933)]
-* Added a new Apple launcher to check if Mono is installed. Minimum supported OS X version is now 10.6. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933)]
+* Added a new Apple launcher to check if Mono is installed. Minimum supported OS X version is now 10.6. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933), [#8037](https://github.com/openra/openra/pull/8037)]
