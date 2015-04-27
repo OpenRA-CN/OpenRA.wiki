@@ -41,6 +41,7 @@ Next release
 * Improved `ActorPreview`s to better match the actual in-game appearance of actors. [[#7937](https://github.com/openra/openra/pull/8037)]
 * Removed `RenderBuildingWarFactory` trait in favor of the new `WithProductionDoorOverlay` trait. [[#7862](https://github.com/OpenRA/OpenRA/pull/7862)]
 * Removed `PreventProne` from `DamageWarhead`. Define `DamageTypes` instead and tie them together with `DamageTriggers` and `DamageModifiers` on the `TakeCover` trait. [[#8011](https://github.com/OpenRA/OpenRA/pull/8011)]
+* Removed `RenderSprites` animation keys. [[#7890](https://github.com/OpenRA/OpenRA/pull/7980)]
 
 
 **Utility and Packaging:**
