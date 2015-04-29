@@ -46,6 +46,7 @@ Next release
 * Removed `RenderBuildingWarFactory` trait in favor of the new `WithProductionDoorOverlay` trait. [[#7862](https://github.com/OpenRA/OpenRA/pull/7862), [#8045](https://github.com/openra/openra/pull/8045)]
 * Removed `PreventProne` from `DamageWarhead`. Define `DamageTypes` instead and tie them together with `DamageTriggers` and `DamageModifiers` on the `TakeCover` trait. [[#8011](https://github.com/OpenRA/OpenRA/pull/8011)]
 * Removed `RenderSprites` animation keys. [[#7890](https://github.com/OpenRA/OpenRA/pull/7980)]
+* Removed deprecated `Buildable.Owner` field. Faction-specific build prerequisites should be used instead. [[#8004](https://github.com/OpenRA/OpenRA/pull/8004)]
 
 **Editor**
 
