@@ -25,6 +25,7 @@ Next release
 
 **Engine / Modding:**
 
+* Add support for optional terrain restriction when unloading cargo. [[#7898](https://github.com/OpenRA/OpenRA/pull/7898)]
 * Fixed YAML rule inheritance and merging problems especially with trait removals. [[#8000](https://github.com/OpenRA/OpenRA/pull/8000)]
 * Added support for adjusting the global lighting via map or mod rules. [[#7863](https://github.com/OpenRA/OpenRA/pull/7863)]
 * Added support for configuring more render sequence types. [[#7887](https://github.com/OpenRA/OpenRA/pull/7887)]
