@@ -14,6 +14,10 @@ Next release
 * Changed the `disableshroud` debug option to also enable the minimap display. [[#7908](https://github.com/openra/openra/pull/7908)]
 * Changed the radar to use per-tile colours instead of terrain-type colours. [[#8025](https://github.com/openra/openra/pull/8025)]
 
+**Red Alert:**
+
+* Fixed units in the "Survival" missions continuing to carry out scripted orders after being hijacked by the player. [[#8014](https://github.com/openra/openra/pull/8014)]
+
 **Tiberian Dawn:**
 
 * Fixed flying sequences of the Orca unit to use the correct, forward-swept art. [[#7978](https://github.com/openra/openra/pull/7978)]
