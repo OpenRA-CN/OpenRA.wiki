@@ -50,6 +50,7 @@ Next release
 * Added support for permanent SpawnActorPower. [[#8068](https://github.com/OpenRA/OpenRA/pull/8068/)]
 * Improved performance. [[#7847](https://github.com/OpenRA/OpenRA/pull/7847), [#8028](https://github.com/OpenRA/OpenRA/pull/8028)]
 * Improved `ActorPreview`s to better match the actual in-game appearance of actors. [[#7937](https://github.com/openra/openra/pull/8037)]
+* Changed map `Health` initializer to use an integer percentage instead of a floating point multiplier. [[#7475](https://github.com/OpenRA/OpenRA/pull/7475)]
 * Removed `RenderBuildingWarFactory` trait in favor of the new `WithProductionDoorOverlay` trait. [[#7862](https://github.com/OpenRA/OpenRA/pull/7862), [#8045](https://github.com/openra/openra/pull/8045)]
 * Removed `PreventProne` from `DamageWarhead`. Define `DamageTypes` instead and tie them together with `DamageTriggers` and `DamageModifiers` on the `TakeCover` trait. [[#8011](https://github.com/OpenRA/OpenRA/pull/8011)]
 * Removed `RenderSprites` animation keys. [[#7890](https://github.com/OpenRA/OpenRA/pull/7980)]
