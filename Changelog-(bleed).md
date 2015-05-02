@@ -61,6 +61,7 @@ Next release
 
 **Utility and Packaging:**
 
+* Fixed `make clean` not taking the thirdparty directory into account. [[#7953](https://github.com/OpenRA/OpenRA/pull/7953)]
 * Improved nuget dependency fetch scripts. [[#7907](https://github.com/OpenRA/OpenRA/pull/7907)]
 * Improved OS X integration. Minimum supported OS X version is now 10.6. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933), [#8037](https://github.com/openra/openra/pull/8037)]
 * Removed remaining binary dependencies from the source repository. [[#7953](https://github.com/OpenRA/OpenRA/pull/7953)]
