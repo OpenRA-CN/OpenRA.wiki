@@ -47,7 +47,7 @@ Next release
 * Added upgrade rules support for map PlayerReferences. [[#7875](https://github.com/OpenRA/OpenRA/pull/7875)]
 * Added a setting to prevent resource growth on slopes [[#8038](https://github.com/OpenRA/OpenRA/pull/8038)]
 * Added an exit delay to keep vehicles inside factories for the doors to open. [[#8043](https://github.com/OpenRA/OpenRA/pull/8043)]
-* Added support for non-permanent SpawnActorPower. [[#8068](https://github.com/OpenRA/OpenRA/pull/8068/)]
+* Added support for permanent SpawnActorPower. [[#8068](https://github.com/OpenRA/OpenRA/pull/8068/)]
 * Improved performance. [[#7847](https://github.com/OpenRA/OpenRA/pull/7847), [#8028](https://github.com/OpenRA/OpenRA/pull/8028)]
 * Improved `ActorPreview`s to better match the actual in-game appearance of actors. [[#7937](https://github.com/openra/openra/pull/8037)]
 * Removed `RenderBuildingWarFactory` trait in favor of the new `WithProductionDoorOverlay` trait. [[#7862](https://github.com/OpenRA/OpenRA/pull/7862), [#8045](https://github.com/openra/openra/pull/8045)]
