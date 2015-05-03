@@ -68,3 +68,4 @@ Next release
 * Improved nuget dependency fetch scripts. [[#7907](https://github.com/OpenRA/OpenRA/pull/7907)]
 * Improved OS X integration. Minimum supported OS X version is now 10.6. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933), [#8037](https://github.com/openra/openra/pull/8037)]
 * Removed remaining binary dependencies from the source repository. [[#7953](https://github.com/OpenRA/OpenRA/pull/7953)]
+* Removed the `configure` script. Use `make native-dependencies` instead. [[#8082](https://github.com/OpenRA/OpenRA/pull/8082)]
