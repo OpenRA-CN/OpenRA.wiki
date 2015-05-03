@@ -28,6 +28,7 @@ Next release
 **Dune 2000:**
 
 * Fixed the spice refinery being rendered twice. [[#7862](https://github.com/OpenRA/OpenRA/pull/7862)]
+* Added the sandworm attack sound. [[#8013](https://github.com/openra/openra/pull/8013)]
 
 **Engine / Modding:**
 
