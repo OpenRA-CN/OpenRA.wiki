@@ -7,7 +7,7 @@ Next release
 
 * Fixed assigning hotkeys to special keys such as those found only on international keyboards. [[#7840](https://github.com/openra/openra/pull/7840)]
 * Fixed graphical glitches with factory doors. [[#7862](https://github.com/OpenRA/OpenRA/pull/7862)]
-* Fixed UI mouse over effects (tooltips, hover) not updating during scrolling. [[#8055](https://github.com/OpenRA/OpenRA/pull/8055)]
+* Fixed UI mouse over effects (tooltips, hover) not updating during scrolling. [[#8055](https://github.com/OpenRA/OpenRA/pull/8055), [#8099](https://github.com/openra/openra/pull/8099)]
 * Fixed hardware cursors sometimes not working on Windows. [[#8001](https://github.com/openra/openra/pul/8001)]
 * Added configurable hotkeys for support powers. [[#7829](https://github.com/OpenRA/OpenRA/pull/7829)]
 * Added a dev command called `terrainoverlay` that toggles the terrain geometry visualization. [[#8054](https://github.com/openra/openra/pull/8054)]
