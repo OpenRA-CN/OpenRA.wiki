@@ -11,6 +11,7 @@ Next release
 * Fixed hardware cursors sometimes not working on Windows. [[#8001](https://github.com/openra/openra/pul/8001)]
 * Added configurable hotkeys for support powers. [[#7829](https://github.com/OpenRA/OpenRA/pull/7829)]
 * Added a dev command called `terrainoverlay` that toggles the terrain geometry visualization. [[#8054](https://github.com/openra/openra/pull/8054)]
+* Added a "quick placement" feature that selects complete building for placement when you select a tab. [[#8021](https://github.com/OpenRA/OpenRA/pull/8021)]
 * Improved the load time of the replay browser. [[#7917](https://github.com/openra/openra/pull/7917), [#8102](https://github.com/OpenRA/OpenRA/pull/8102)]
 * Changed the `disableshroud` debug option to also enable the minimap display. [[#7908](https://github.com/openra/openra/pull/7908)]
 * Changed the radar to use per-tile colours instead of terrain-type colours. [[#8025](https://github.com/openra/openra/pull/8025)]
