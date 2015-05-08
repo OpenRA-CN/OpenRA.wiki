@@ -271,3 +271,8 @@ Search for the unit you cloned. In this case I searched for msub and found this,
 Well, we gone through two ways to add a new unit. Now it's time for you to save all the edit files and test the game!
 
 In depth guide by HSFOutcast.
+
+
+Its outdated and not going!!! The Game often crash after Edit a Value in a file
+
+example: structure.yaml --> edit the cost for Tesla Coil its crashed and after that you must reinstall 
