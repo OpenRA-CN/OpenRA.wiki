@@ -31,6 +31,7 @@ Next release
 * Fixed the spice refinery being rendered twice. [[#7862](https://github.com/OpenRA/OpenRA/pull/7862)]
 * Added the sandworm attack sound. [[#8013](https://github.com/openra/openra/pull/8013)]
 * Added a missing tile to the tileset. [[#8095](https://github.com/openra/openra/pull/8095)]
+* Added a `WithDecorationCarryable` trait and the "pickup" arrow displayed on actors that are waiting for a carryall. [[#8061](https://github.com/OpenRA/OpenRA/pull/8061)]
 
 **Engine / Modding:**
 
@@ -54,6 +55,7 @@ Next release
 * Added support for permanent SpawnActorPower. [[#8068](https://github.com/OpenRA/OpenRA/pull/8068/)]
 * Added support for looping ambient sounds. [[#7871](https://github.com/openra/openra/pull/7871)]
 * Added support for reading depth data from TS .tmp files. [[#7968](https://github.com/openra/openra/pull/7968)]
+* Added a `WithDecoration` trait for custom actor decorations. [[#8061](https://github.com/OpenRA/OpenRA/pull/8061)]
 * Improved performance. [[#7847](https://github.com/OpenRA/OpenRA/pull/7847), [#8028](https://github.com/OpenRA/OpenRA/pull/8028), [#8091](https://github.com/OpenRA/OpenRA/pull/8091)]
 * Improved `ActorPreview`s to better match the actual in-game appearance of actors. [[#7937](https://github.com/openra/openra/pull/8037)]
 * Changed map `Health` initializer to use an integer percentage instead of a floating point multiplier. [[#7475](https://github.com/OpenRA/OpenRA/pull/7475)]
