@@ -59,12 +59,14 @@ Next release
 * Improved performance. [[#7847](https://github.com/OpenRA/OpenRA/pull/7847), [#8028](https://github.com/OpenRA/OpenRA/pull/8028), [#8091](https://github.com/OpenRA/OpenRA/pull/8091)]
 * Improved `ActorPreview`s to better match the actual in-game appearance of actors. [[#7937](https://github.com/openra/openra/pull/8037)]
 * Changed map `Health` initializer to use an integer percentage instead of a floating point multiplier. [[#7475](https://github.com/OpenRA/OpenRA/pull/7475)]
+* Changed `ProvidesCustomPrerequisite` trait to `ProvidesPrerequisite`. [[#7805](https://github.com/OpenRA/OpenRA/pull/7805)]
 * Removed `RenderBuildingWarFactory` trait in favor of the new `WithProductionDoorOverlay` trait. [[#7862](https://github.com/OpenRA/OpenRA/pull/7862), [#8045](https://github.com/openra/openra/pull/8045)]
 * Removed `PreventProne` from `DamageWarhead`. Define `DamageTypes` instead and tie them together with `DamageTriggers` and `DamageModifiers` on the `TakeCover` trait. [[#8011](https://github.com/OpenRA/OpenRA/pull/8011)]
 * Removed `RenderSprites` animation keys. [[#7890](https://github.com/OpenRA/OpenRA/pull/7980)]
 * Removed deprecated `Buildable.Owner` field. Faction-specific build prerequisites should be used instead. [[#8004](https://github.com/OpenRA/OpenRA/pull/8004)]
 * Removed magic ActorReference and SmudgeReference handling. [[#8017](https://github.com/OpenRA/OpenRA/pull/8017)]
 * Removed `RenderFlare` and `WithFire` traits to use the generic `WithSpriteBody`. [[#8044](https://github.com/OpenRA/OpenRA/pull/8044)]
+* Removed automatic prerequisite granted by the `Building` trait.  Use `ProvidesPrerequisite` instead. [[#7805](https://github.com/OpenRA/OpenRA/pull/7805)]
 
 **Editor**
 
