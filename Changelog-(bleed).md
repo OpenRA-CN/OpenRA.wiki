@@ -32,6 +32,7 @@ Next release
 * Added the sandworm attack sound. [[#8013](https://github.com/openra/openra/pull/8013)]
 * Added a missing tile to the tileset. [[#8095](https://github.com/openra/openra/pull/8095)]
 * Added a `WithDecorationCarryable` trait and the "pickup" arrow displayed on actors that are waiting for a carryall. [[#8061](https://github.com/OpenRA/OpenRA/pull/8061)]
+* Added faction description tooltips for the lobby. [[#8104](https://github.com/OpenRA/OpenRA/pull/8104)]
 
 **Engine / Modding:**
 
