@@ -19,6 +19,7 @@ Next release
 **Red Alert:**
 
 * Fixed units in the "Survival" missions continuing to carry out scripted orders after being hijacked by the player. [[#8014](https://github.com/openra/openra/pull/8014)]
+* Added "Enemy detected" notification. [[#7849](https://github.com/OpenRA/OpenRA/pull/7849)]
 
 **Tiberian Dawn:**
 
@@ -32,6 +33,7 @@ Next release
 * Added a missing tile to the tileset. [[#8095](https://github.com/openra/openra/pull/8095)]
 * Added a `WithDecorationCarryable` trait and the "pickup" arrow displayed on actors that are waiting for a carryall. [[#8061](https://github.com/OpenRA/OpenRA/pull/8061)]
 * Added faction description tooltips for the lobby. [[#8104](https://github.com/OpenRA/OpenRA/pull/8104)]
+* Added "Enemy units detected" notification. [[#7849](https://github.com/OpenRA/OpenRA/pull/7849)]
 
 **Engine / Modding:**
 
