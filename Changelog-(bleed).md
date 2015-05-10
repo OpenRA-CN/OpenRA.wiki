@@ -60,6 +60,7 @@ Next release
 * Improved `ActorPreview`s to better match the actual in-game appearance of actors. [[#7937](https://github.com/openra/openra/pull/8037)]
 * Changed map `Health` initializer to use an integer percentage instead of a floating point multiplier. [[#7475](https://github.com/OpenRA/OpenRA/pull/7475)]
 * Changed `ProvidesCustomPrerequisite` trait to `ProvidesPrerequisite`. [[#7805](https://github.com/OpenRA/OpenRA/pull/7805)]
+* Changed palette loading so that all palettes will have to be defined on the World actor. Third-party mods will need to take care to move `PlayerColorPalette` and `PlayerHighlightPalette` from `Player` to `World` in their YAML rules. There is no automatic upgrade rule. [[#8125](https://github.com/openra/openra/pull/8125)]
 * Removed `RenderBuildingWarFactory` trait in favor of the new `WithProductionDoorOverlay` trait. [[#7862](https://github.com/OpenRA/OpenRA/pull/7862), [#8045](https://github.com/openra/openra/pull/8045)]
 * Removed `PreventProne` from `DamageWarhead`. Define `DamageTypes` instead and tie them together with `DamageTriggers` and `DamageModifiers` on the `TakeCover` trait. [[#8011](https://github.com/OpenRA/OpenRA/pull/8011)]
 * Removed `RenderSprites` animation keys. [[#7890](https://github.com/OpenRA/OpenRA/pull/7980)]
