@@ -24,7 +24,7 @@ Next release
 **Tiberian Dawn:**
 
 * Fixed flying sequences of the Orca unit to use the correct, forward-swept art. [[#7978](https://github.com/openra/openra/pull/7978)]
-* Added missions GDI05b, Nod04a and Nod04b. [[#7463](https://github.com/OpenRA/OpenRA/pull/7463), [#7534](https://github.com/OpenRA/OpenRA/pull/7534), [#8048](https://github.com/openra/openra/pull/8048)]
+* Added missions GDI05b, Nod04a, Nod04b and Nod05. [[#7463](https://github.com/OpenRA/OpenRA/pull/7463), [#7534](https://github.com/OpenRA/OpenRA/pull/7534), [#8048](https://github.com/openra/openra/pull/8048), [#8087](https://github.com/OpenRA/OpenRA/pull/8087)]
 
 **Dune 2000:**
 
