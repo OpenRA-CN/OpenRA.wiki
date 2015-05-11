@@ -70,6 +70,7 @@ Next release
 * Removed magic ActorReference and SmudgeReference handling. [[#8017](https://github.com/OpenRA/OpenRA/pull/8017)]
 * Removed `RenderFlare` and `WithFire` traits to use the generic `WithSpriteBody`. [[#8044](https://github.com/OpenRA/OpenRA/pull/8044)]
 * Removed automatic prerequisite granted by the `Building` trait.  Use `ProvidesPrerequisite` instead. [[#7805](https://github.com/OpenRA/OpenRA/pull/7805)]
+* Removed `ChargeAudio` from `RenderBuildingCharge` and added it to the `AttackCharge` trait. [[#7982](https://github.com/OpenRA/OpenRA/pull/7982)]
 
 **Editor**
 
