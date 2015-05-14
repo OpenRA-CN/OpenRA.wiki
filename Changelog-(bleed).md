@@ -37,6 +37,7 @@ Next release
 * Added a `WithDecorationCarryable` trait and the "pickup" arrow displayed on actors that are waiting for a carryall. [[#8061](https://github.com/OpenRA/OpenRA/pull/8061)]
 * Added faction description tooltips for the lobby. [[#8104](https://github.com/OpenRA/OpenRA/pull/8104)]
 * Added "Enemy units detected" notification. [[#7849](https://github.com/OpenRA/OpenRA/pull/7849)]
+* Improved the harvester sand out animation. [[#7979](https://github.com/OpenRA/OpenRA/pull/7979)]
 
 **Engine / Modding:**
 
@@ -52,6 +53,7 @@ Next release
 * Added `DeployToUpgrade` trait. [[#7865](https://github.com/OpenRA/OpenRA/pull/7865)]
 * Added `LeavesTrails` trait. [[#7974](https://github.com/OpenRA/OpenRA/pull/7974)]
 * Added `Multiplicative` and `DoubleMultiplicative` blend modes (TS/RA2 "AlphaImage"). [[#7853](https://github.com/OpenRA/OpenRA/pull/7853)]
+* Added an 'Alpha' parameter to blend modes and replaced hardcoded 'Translucency25/50/75' blend modes. [[#7979](https://github.com/OpenRA/OpenRA/pull/7979)]
 * Added support for configuring infantry ejection from demolished actors. [[#7726](https://github.com/OpenRA/OpenRA/pull/7726)]
 * Added support for per-cell colours in traits implementing `IRadarSignature`. [[#7983](https://github.com/openra/openra/pull/7983)]
 * Added support for multiple logic objects on widgets. [[#8034](https://github.com/openra/openra/pull/8034)]
