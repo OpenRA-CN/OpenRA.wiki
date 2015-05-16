@@ -217,3 +217,5 @@ In depth guide by HSFOutcast.
 # My voxel has incorrect scaling / bounds
 See [#4113](https://github.com/OpenRA/OpenRA/issues/4113#issuecomment-102659489):
 > The Scale variable in the VXL header is ignored in the Westwood engine while OpenRA acknowledges it. While ra2ff.txt notes Scale is usually 0.083, community-made voxels have this as 0.83 because of a bad default value in VXLSE.
+
+See [this post on Project Perfect Mod](http://www.ppmforums.com/viewtopic.php?p=530243&sid=ce41d1f72ec81aab774414429bf4089a#530243) on how to fix the issue.
