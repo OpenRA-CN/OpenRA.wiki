@@ -213,3 +213,7 @@ Save and close down mod.yaml.
 Start the game and test your new voxel unit.
 
 In depth guide by HSFOutcast.
+
+# My voxel has incorrect scaling / bounds
+See [#4113](https://github.com/OpenRA/OpenRA/issues/4113#issuecomment-102659489):
+> The Scale variable in the VXL header is ignored in the Westwood engine while OpenRA acknowledges it. While ra2ff.txt notes Scale is usually 0.083, community-made voxels have this as 0.83 because of a bad default value in VXLSE.
