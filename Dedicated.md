@@ -9,7 +9,7 @@ On Unix (Linux and Mac) take the [launch-dedicated.sh](https://github.com/OpenRA
 
 You can also run OpenRA as a [docker container](http://www.docker.com/) using the [OpenRA docker files](https://github.com/rmoriz/openra-dockerfile) provided by the community.
 
-Have a look [ihptru's script](http://github.com/ihptru/openra-server-hoster) if you want a server that auto-updates and hosts multiple (one per mod) servers in separate screen session.
+Have a look [ihptru's script](http://github.com/ihptru/openra-server-hoster) if you want a server that auto-updates and hosts multiple (one per mod) servers in separate screen sessions.
 
 ### Options
 
