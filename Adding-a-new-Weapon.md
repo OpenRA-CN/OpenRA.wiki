@@ -17,5 +17,3 @@ Now go to OpenRA\mods\ra\rules\vehicles.yaml file and search for V2RL (It will m
 Weapon: LRSCUD
 
 Now if you run it in game, the V2 Rocket Launcher will fire long range missiles.
-
--Made by Umair Azfar Khan
