@@ -52,7 +52,7 @@
 * [[Coding Standard]] :scroll:
 * [[Branches and Releases]] :calendar: 
 * [[Release Checklist|Playtest or Release Checklist]] :white_check_mark:
-* [[Sprite Sequences|Sequences]]
+* [[Sequences]]
 * [[Glossary]]
 * [[Reverse engineering]] :lock:
 * [[License]] :copyright: 
