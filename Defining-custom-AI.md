@@ -8,7 +8,7 @@ Go to your "Rules" folder and open ai.yaml
 
 Every AI that you use in the game is defined here. So copy the first AI code, which will be this:
 
-```
+```yaml
 HackyAI@RushAI:
 		Name: Rush AI
 		BuildingCommonNames:
@@ -66,7 +66,7 @@ HackyAI@RushAI:
 
 Go at the bottom of the page and paste it right after the last AI. We want our AI to be passive, that is it relies on long range weapons. so first of all we call it Passive AI and do these changes:
 
-```
+```yaml
 HackyAI@PassiveAI:
 		Name: Passive AI
 ```
@@ -75,19 +75,18 @@ We can ignore BuildingCommonNames: and UnitsCommonNames: and go right to Buildin
 
 We also ignore BuildingFractions: and go right to UnitsToBuild. This tells the AI which units it should build. Lets change v2rl and arty to 60% as we are going for a long range user and add our own entries. Suppose you defined t72 tank as a unit, so add this line.
 
-```
+```yaml
 t72: 80%
 ```
 
 So now the AI will make a lot of your tanks plus a lot of long range units. Start up Skirmish, select your AI and have fun!
 
-- made by Umair Azfar Khan
-
 ## Support Power Targeting
 
 You can also change how the AI decides to use its various support powers and super weapons, simply by editing the yaml.
 Take another look at the Rush AI, and look for the bit about Support Power decisions.
-```
+
+```yaml
 		SupportPowerDecision@spyplane:
 			OrderName: SovietSpyPlane
 			MinimumAttractiveness: 1
@@ -137,11 +136,12 @@ Take another look at the Rush AI, and look for the bit about Support Power decis
 				TargetMetric: Value
 				CheckRadius: 7c0
 ```
+
 Don't worry, it is actually very easy, even if it is a lot.
 It is basically just explaining how a person would decide where to use its support powers and superweapons.
 
 Let's take a look at how it decides to use its atomic bombs:
-```
+```yaml
 		SupportPowerDecision@nukepower:
 			OrderName: NukePowerInfoOrder
 			MinimumAttractiveness: 3000
@@ -159,13 +159,13 @@ Let's take a look at how it decides to use its atomic bombs:
 				CheckRadius: 7c0
 ```
 
-```OrderName``` is the name of the order it gives when firing the atomic bomb. Don't worry, you can just copy it from the wiki. Look at https://github.com/OpenRA/OpenRA/wiki/Traits#nukepower at the OrderName entry. See, simple copy and paste. You can do the same for any other power.
+`OrderName` is the name of the order it gives when firing the atomic bomb. Don't worry, you can just copy it from the wiki. Look at https://github.com/OpenRA/OpenRA/wiki/Traits#nukepower at the OrderName entry. See, simple copy and paste. You can do the same for any other power.
 
-```MinimumAttractiveness``` is how 'juicy' a target must be before the AI will actually fire its atomic bomb at that location. In this case, the 3000 means that the total worth of the targets must be at least $3000 in that area before the AI will fire the atomic bomb there. How does it know to use buildings? How does it know to use their $ worth? How does it know how big the atoic bomb explodes? All of this is done by the next thing, namely...
+`MinimumAttractiveness` is how 'juicy' a target must be before the AI will actually fire its atomic bomb at that location. In this case, the 3000 means that the total worth of the targets must be at least $3000 in that area before the AI will fire the atomic bomb there. How does it know to use buildings? How does it know to use their $ worth? How does it know how big the atoic bomb explodes? All of this is done by the next thing, namely...
 
-```Consideration``` these are the ways in which the AI makes it decisions. Each time it decides "Do I want to use this power here?" it can take multiple things into consideration. In this example, it wants to find a location that has a lot of enemy buildings, but avoid targets that have ally units nearby. It does this using two considerations:
+`Consideration` these are the ways in which the AI makes it decisions. Each time it decides "Do I want to use this power here?" it can take multiple things into consideration. In this example, it wants to find a location that has a lot of enemy buildings, but avoid targets that have ally units nearby. It does this using two considerations:
 
-```
+```yaml
 Consideration@1:
 	Against: Enemy
 	Types: Structure
@@ -173,10 +173,10 @@ Consideration@1:
 	TargetMetric: Value
 	CheckRadius: 5c0
 ```
-This says that when it looks at a particular spot to nuke, it is looking for enemies ```Against: Enemy```, structures only ```Types: Structure```, within 5 cells ```CheckRadius: 5c0```, each structure's cost value ```TargetMetric: Value``` is multiplied by 1 ```Attractiveness: 1```. I.e. We really like shooting really expensive enemy buildings, especially where there are many buildings together.
+This says that when it looks at a particular spot to nuke, it is looking for enemies ```Against: Enemy```, structures only `Types: Structure`, within 5 cells `CheckRadius: 5c0`, each structure's cost value `TargetMetric: Value` is multiplied by 1 `Attractiveness: 1`. I.e. We really like shooting really expensive enemy buildings, especially where there are many buildings together.
 
 While:
-```
+```yaml
 Consideration@2:
 	Against: Ally
 	Types: Air, Ground, Water
@@ -184,17 +184,14 @@ Consideration@2:
 	TargetMetric: Value
 	CheckRadius: 7c0
 ```
-Says that any allied ```Against: Ally```, air or ground or water units or buildings ```Types: Air, Ground, Water```, within 7 cells ```CheckRadius: 7c0```, have their cost value ```TargetMetric: Value``` multiplied by -10 ```Attractiveness: -10```. I.e. Even if there are only a few allies near a very lucrative spot, we still won't shoot there. Unless the enemy buildings are worth at least 10x times more than our ally units.
+Says that any allied `Against: Ally`, air or ground or water units or buildings `Types: Air, Ground, Water`, within 7 cells `CheckRadius: 7c0`, have their cost value `TargetMetric: Value` multiplied by -10 `Attractiveness: -10`. I.e. Even if there are only a few allies near a very lucrative spot, we still won't shoot there. Unless the enemy buildings are worth at least 10x times more than our ally units.
 
-The sum of all these considerations are taken together, and the final answer must be > 3000 ```MinimumAttractiveness: 3000``` (in this example) for the AI to shoot at an area.
+The sum of all these considerations are taken together, and the final answer must be > 3000 `MinimumAttractiveness: 3000` (in this example) for the AI to shoot at an area.
 So a lone war factory won't be attractive enough for the AI to shoot at.
 But 2 war factories together will.
 But 2 war factories with ally units nearby won't.
 
 By adjusting these decisions we can define how the AI chooses their targets. We could even make a dumb AI that shoots itself!
 
-
 You see, it isn't really hard.
 Simply think of how you would use a particular support power, and then tell the AI to consider it in that manner.
-
-- Support Power Targeting section added by UberWaffe
