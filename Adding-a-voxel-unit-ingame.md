@@ -15,60 +15,62 @@ All these files should be added to the mod.yaml file. Otherwise our game will cr
 # unit.yaml
 Before we start editing our unit (i.ex. our helicopter) we need to add the voxel to the game. Put the finished vxl into the bits folder. we also need a cameo (icon) for our unit, it should be named the same as the unit with icon writen at the end.
 
-	Example:
-	Apache.vxl
-	Apache.hva
-	Apacheicon.shp
+Example:
+* Apache.vxl
+* Apache.hva
+* Apacheicon.shp
 
 Lets start with the code for the unit. Open up our unit yaml file, in this example we would open the aircraft.yaml inside the rules folder. For simplicity you can just add this code at the bottom of the file, The most important part is that the name APACHE is the same name as the voxel.
 
-	APACHE:
-		Inherits: ^Helicopter
-		Valued:
-			Cost: 2000
-		Tooltip:
-			Name: Apache Longbow
-			Description: Gunship armed with Missiles.\n  Strong vs Tanks\n  Weak vs Infantry
-		Buildable:
-			Queue: Air
-			BuildPaletteOrder: 20
-			Prerequisites: hpad, atek
-			Owner: allies
-		Selectable:
-			Bounds: 30,24
-		Helicopter:
-			RearmBuildings: hpad
-			LandWhenIdle: false
-			InitialFacing: 20
-			ROT: 4
-			Speed: 16
-		Health:
-			HP: 200
-		Armor:
-			Type: Light
-		RevealsShroud:
-			Range: 12
-		Armament@PRIMARY:
-			Weapon: HellfireAA
-			LocalOffset: 0,-213,-85
-		Armament@SECONDARY:
-			Weapon: HellfireAG
-			LocalOffset: 0,213,-85
-		AttackHeli:
-			FacingTolerance: 20
-		LimitedAmmo:
-			Ammo: 12
-			PipCount: 4
-		AutoTarget:
-		WithRotor:
-			Offset: 85,0,384
-		RenderSprites:
-		RenderVoxels:
-			PlayerPalette:tibsun
-			Scale: 8
-			LightAmbientColor: 0.2, 0.2, 0.2
-			LightDiffuseColor: 0.6, 0.6, 0.6
-		WithVoxelBody:
+```yaml
+APACHE:
+	Inherits: ^Helicopter
+	Valued:
+		Cost: 2000
+	Tooltip:
+		Name: Apache Longbow
+		Description: Gunship armed with Missiles.\n  Strong vs Tanks\n  Weak vs Infantry
+	Buildable:
+		Queue: Air
+		BuildPaletteOrder: 20
+		Prerequisites: hpad, atek
+		Owner: allies
+	Selectable:
+		Bounds: 30,24
+	Helicopter:
+		RearmBuildings: hpad
+		LandWhenIdle: false
+		InitialFacing: 20
+		ROT: 4
+		Speed: 16
+	Health:
+		HP: 200
+	Armor:
+		Type: Light
+	RevealsShroud:
+		Range: 12
+	Armament@PRIMARY:
+		Weapon: HellfireAA
+		LocalOffset: 0,-213,-85
+	Armament@SECONDARY:
+		Weapon: HellfireAG
+		LocalOffset: 0,213,-85
+	AttackHeli:
+		FacingTolerance: 20
+	LimitedAmmo:
+		Ammo: 12
+		PipCount: 4
+	AutoTarget:
+	WithRotor:
+		Offset: 85,0,384
+	RenderSprites:
+	RenderVoxels:
+		PlayerPalette:tibsun
+		Scale: 8
+		LightAmbientColor: 0.2, 0.2, 0.2
+		LightDiffuseColor: 0.6, 0.6, 0.6
+	WithVoxelBody:
+```
 
 It's important that the code name of the unit is the same name as the voxel. Thats it for the unit, you might need to play around with the Scale trait to get your unit in the right size, and play around with the rotor offset to get the rotor(s) in the correct position. Everything else here should be straight forward. If something is unclear you can always check my [creating a new unit guide here](https://github.com/OpenRA/OpenRA/wiki/Creating-a-new-unit).
 
@@ -82,15 +84,17 @@ Now lets open up the Aircraft.yaml file in the sequences folder for our Apache H
 
 We need to add this line of code inside the aircraft.yaml (at the top, bottom or somewhere in the middle. Your choice)
 
-	apache:
-		icon: apacheicon
-			Start: 0
-		rotor: lrotor
-			Start: 0
-			Length: 4
-		slow-rotor: lrotor
-			Start: 4
-			Length: 8
+```yaml
+apache:
+	icon: apacheicon
+		Start: 0
+	rotor: lrotor
+		Start: 0
+		Length: 4
+	slow-rotor: lrotor
+		Start: 4
+		Length: 8
+```
 
 ### What have we accomplished?
 Added the icon (cameo) for our unit and gaved it a rotor so it wont look stupid when it flies. :)
@@ -102,69 +106,81 @@ Create a new file if you do not have a voxels.yaml and name it exactly that. Add
 
 Luckily for us, we aren't doing a tank, we are doing a helicopter so all we need to add is this.
 
-	apache:
-		idle:
+```yaml
+apache:
+	idle:
+```
 
 If you are interested in how the code for a tank should look like then here's an example.
 
-	4tnk:
-		idle:
-		turret: 4tnktur
-		barrel: 4tnkbarl
+```yaml
+4tnk:
+	idle:
+	turret: 4tnktur
+	barrel: 4tnkbarl
+```
 
-That would be the code for Tibsun Mammoth tank.
+That would be the code for Tiberian Sun Mammoth tank.
 
 ### What have we accomplished?
 We just made the game understand that our helicopter is a voxel and not a shp. If we made a tank we also made it understand what is what. (what voxel is the body, the turret and the barrel)
 
-Save and close voxels.yaml down. It's time to move on.
+Save and close `voxels.yaml` down. It's time to move on.
 
-# System.yaml
-The absolut first thing we will do is to insert the palette under the player: trait. Right after Player: insert this code:
+# System YAML
+The absolute first thing we will do is to insert the palette under the player: trait. Right after Player: insert this code:
 
-		PlayerColorPalette@tibsun:
-			BasePalette: tibsun
-			BaseName: tibsun
-			RemapIndex: 16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31
+```yaml
+PlayerColorPalette@tibsun:
+	BasePalette: tibsun
+	BaseName: tibsun
+	RemapIndex: 16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31
+```
 
 Your code should look something like something like this in system.yaml (From the beginning of the file):
 
-	Player:
-		PlayerColorPalette@tibsun:
-			BasePalette: tibsun
-			BaseName: tibsun
-			RemapIndex: 16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31
-		TechTree:
-		ClassicProductionQueue@Building:
-			Type: Building
-			...
+```yaml
+Player:
+	PlayerColorPalette@tibsun:
+		BasePalette: tibsun
+		BaseName: tibsun
+		RemapIndex: 16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31
+	TechTree:
+	ClassicProductionQueue@Building:
+		Type: Building
+```
+
 Okay, open up system.yaml inside the rules folder. inside this file search for "Country@0". Depending on what game the first country will be diffrent for RA it would be Allies. Above this post this little bit of code in.
 
-		PaletteFromFile@tibsun:
-			Name:tibsun
-			Filename: unittem.pal
-			ShadowIndex: 4
-			AllowModifiers: false
-		VoxelNormalsPalette@normals:
-			Name: normals
-			Type: TiberianSun
+```yaml
+PaletteFromFile@tibsun:
+	Name: tibsun
+	Filename: unittem.pal
+	ShadowIndex: 4
+	AllowModifiers: false
+VoxelNormalsPalette@normals:
+	Name: normals
+	Type: TiberianSun
+```
 
 Your code should look like this when its done.
 
-		PaletteFromFile@tibsun:
-			Name:tibsun
-			Filename: unittem.pal
-			ShadowIndex: 4
-			AllowModifiers: false
-		VoxelNormalsPalette@normals:
-			Name: normals
-			Type: TiberianSun
-		Country@0:
-			Name: Allies
-			Race: allies
-		Country@1:
-			Name: Soviet
-			Race: soviet
+```yaml
+PaletteFromFile@tibsun:
+	Name: tibsun
+	Filename: unittem.pal
+	ShadowIndex: 4
+	AllowModifiers: false
+VoxelNormalsPalette@normals:
+	Name: normals
+	Type: TiberianSun
+Country@0:
+	Name: Allies
+	Race: allies
+Country@1:
+	Name: Soviet
+	Race: soviet
+```
 
 As long as this code is under the world: trait you should be good, by putting the code right above the first country it will be in the very end of the palette code under the world: trait.
 
@@ -176,43 +192,31 @@ Lets save the system.yaml file and close it down. Almost done here.
 # Mod.yaml
 The Mod.yaml file is a very important file, the game reads this and the file tells the game what files to read, so you need to add all the files that are new. Search after sequences, something like this should pop up:
 
-	Sequences:
-		mods/yourmod/sequences/ships.yaml
-		mods/yourmod/sequences/vehicles.yaml
-		mods/yourmod/sequences/structures.yaml
-		mods/yourmod/sequences/infantry.yaml
-		mods/yourmod/sequences/aircraft.yaml
-		mods/yourmod/sequences/misc.yaml
-		mods/yourmod/sequences/decorations.yaml
+```yaml
+Sequences:
+	mods/yourmod/sequences/ships.yaml
+	mods/yourmod/sequences/vehicles.yaml
+	mods/yourmod/sequences/structures.yaml
+	mods/yourmod/sequences/infantry.yaml
+	mods/yourmod/sequences/aircraft.yaml
+	mods/yourmod/sequences/misc.yaml
+	mods/yourmod/sequences/decorations.yaml
+```
 
 Create this under sequences but above cursors:
 
-	VoxelSequences:
-		mods/yormod/sequences/voxels.yaml
-
-Your code should look like this:
-
-		...s/ra/sequences/decorations.yaml
-
-		VoxelSequences:
-			mods/yourmod/sequences/voxels.yaml
-
-		Cursors:
-			mods/yourmod/cursors.yaml
-
-		Chrome:
-			mods/yourmod/ch...
+```yaml
+VoxelSequences:
+	mods/yormod/sequences/voxels.yaml
+```
 
 ### What have we accomplished?
 We added the voxels sequences file to the mod.yaml file. The game will now load that file when it starts up!
 
-Save and close down mod.yaml.
-
+Save and close down `mod.yaml`.
 
 # What now?
 Start the game and test your new voxel unit.
-
-In depth guide by HSFOutcast.
 
 # My voxel has incorrect scaling / bounds
 See [#4113](https://github.com/OpenRA/OpenRA/issues/4113#issuecomment-102659489):
