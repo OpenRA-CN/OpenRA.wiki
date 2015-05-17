@@ -8,7 +8,7 @@ You can get Audacity from this [page](http://audacity.sourceforge.net/) and the 
 
 Now go into your mod directory and if you have not already added the voices.yaml file, then add it. Open the file and you will see this code:
 
-```
+```yaml
 GenericVoice:
 	Variants:
 		soviet: .r01,.r03
@@ -35,5 +35,3 @@ In the XCC Mixer you will have 3 columns. The left most is where we will work, t
 Now select the WAV file which I believe you have named await1.wav, right click on it and then select Copy as AUD. This will generate a file named await1.aud.
 
 We are almost done now. Just go to the location where await1.aud is and rename it to await1.r01. You can also make a copy and rename that to await1.r03. Copy both the files and put them in the bits folder of your mod. Thus, we replaced one of the generic sounds with our sound and the game should work without any trouble.
-
-- made by Umair Azfar Khan
