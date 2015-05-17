@@ -18,7 +18,7 @@ Existing upgrade sources include:
 The Iron Curtain in the Red Alert mod is now implemented using upgrades.
 
 The Iron Curtain structure (`IRON` in mods/ra/rules/structures.yaml) defines an upgrade source that activates the `invulnerability` upgrade on targeted actors:
-```
+```yaml
 GrantUpgradePower@IRONCURTAIN:
 	Icon: invuln
 	ChargeTime: 120
@@ -34,7 +34,7 @@ GrantUpgradePower@IRONCURTAIN:
 ```
 
 The invulnerability effect is implemented using three upgrade consumers defined on the `^Vehicle`, `^Tank`, and `^Building` defaults (in mods/ra/rules/defaults.yaml).
-```
+```yaml
 UpgradeOverlay@IRONCURTAIN:
 	UpgradeTypes: invulnerability
 	UpgradeMinEnabledLevel: 1
@@ -54,7 +54,7 @@ The `TimedUpgradeBar` trait displays the bar that shows the remaining effect tim
 #### Stealth Generator
 
 The Stealth Generator in the Tiberian Sun mod (`NASTLH` in mods/ts/rules/structures.yaml) defines a proximity upgrade source that activates the `cloakgenerator` upgrade on actors within a range of 12 cells:
-```
+```yaml
 UpgradeActorsNear:
 	Upgrades: cloakgenerator
 	Range: 12c0
@@ -70,7 +70,7 @@ The `AffectsParent` property allows the upgrade to be granted to the stealth gen
 The `WithRangeCircle` trait draws the range circle around the actor.
 
 Each of the base default types in mods/ts/rules/defaults.yaml includes a cloak trait definition:
-```
+```yaml
 Cloak@CLOAKGENERATOR:
 	UpgradeTypes: cloakgenerator
 	UpgradeMinEnabledLevel: 1
@@ -81,7 +81,7 @@ Cloak@CLOAKGENERATOR:
 #### EMP Weapons
 
 The EMP weapons in the Tiberian Sun mod are implemented using a warhead upgrade source.  The `EMPulseCannon` weapon in mods/ts/weapons.yaml defines:
-```
+```yaml
 EMPulseCannon:
 	ReloadDelay: 100
 	Range: 10c0
@@ -109,7 +109,7 @@ EMPulseCannon:
 The `GrantUpgrade` warhead enables the `empdisable` upgrade for 250 ticks (10 seconds) on any actor that defines the `Vehicle` target type within its impact range.  The `SpreadDamage` warhead is currently required for targeting purposes, but does no damage of its own.
 
 The `^Vehicle` and `^Tank` defaults in mods/ts/rules/defaults.yaml then define traits that implement the disabling effect:
-```
+```yaml
 UpgradeOverlay@EMPDISABLE:
 	UpgradeTypes: empdisable
 	UpgradeMinEnabledLevel: 1
@@ -133,7 +133,7 @@ The ability to purchase upgrades and switch weapons is illustrated by adding an 
 First check that the `Player` actor (mods/cnc/rules/player.yaml) defines the `GlobalUpgradeManager` trait.  The Tiberian Dawn mod already includes this, so we can move to the next step.
 
 Next, we define a system actor that allows the upgrade to be purchased.  In mods/cnc/rules/misc.yaml we add:
-```
+```yaml
 upgrade.lasertanks:
 	Tooltip:
 		Name: Light Tank Lasers
@@ -152,7 +152,7 @@ upgrade.lasertanks:
 ```
 
 We must now tweak the construction yard rules so that it can produce the upgrade actor.  Change the `FACT` definition in mods/cnc/rules/structures.yaml to specify:
-```
+```yaml
 	Production:
 		Produces: Building.GDI, Buildings.Nod, Defence.GDI, Defence.Nod
 		MoveIntoWorld: false
@@ -161,7 +161,7 @@ We must now tweak the construction yard rules so that it can produce the upgrade
 The combination of `MoveIntoWorld: false` and the empty `Exit` trait allows the construction to complete, spawning the system actor outside the world.
 
 Finally, we can modify the `ltnk` definition (in mods/cnc/rules/vehicles.yaml) to enable the upgrade.  Replace the existing armament definition with:
-```
+```yaml
 GlobalUpgradable:
 	Upgrades: ltnklaser
 	Prerequisites: ltnklaser
