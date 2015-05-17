@@ -45,6 +45,7 @@ Next release
 * Added support for optional terrain restriction when unloading cargo. [[#7898](https://github.com/OpenRA/OpenRA/pull/7898)]
 * Fixed YAML rule inheritance and merging problems especially with trait removals. [[#8000](https://github.com/OpenRA/OpenRA/pull/8000)]
 * Fixed voxel rendering traits being unavailable to modders. [[#8164](https://github.com/OpenRA/OpenRA/pull/8164)]
+* Fixed idle overlay animations ticking before the make animation completes. [[#8109](https://github.com/OpenRA/OpenRA/pull/8109)]
 * Added support for adjusting the global lighting via map or mod rules. [[#7863](https://github.com/OpenRA/OpenRA/pull/7863)]
 * Added support for configuring more render sequence types. [[#7887](https://github.com/OpenRA/OpenRA/pull/7887)]
 * Added support for configuring deploy cursor types. [[#7865](https://github.com/OpenRA/OpenRA/pull/7865)]
