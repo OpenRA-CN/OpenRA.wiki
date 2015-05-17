@@ -8,11 +8,8 @@ to make/build them unless you have fulfilled the prerequisite.
 
 Prerequisites could be fulfilled in two ways:
 
-     1. Using the name of another actor (in lowercase letters) as a prerequisite, that makes you unable to
-        build your actor unless you already own the other actor.
-
-     2. Use the ProvidesCustomPrerequisite, this trait allows you to "provide" a prerequisite that other
-        actors can require to be built.
+1. Using the name of another actor (in lowercase letters) as a prerequisite, that makes you unable to build your actor unless you already own the other actor.
+2. Use the `ProvidesCustomPrerequisite`, this trait allows you to "provide" a prerequisite that other actors can require to be built.
 
 This allows for a basic tiered system, have to build this before you can build this and so on.
 
@@ -35,28 +32,26 @@ infantry tech level or anything you really want.
 
 The only thing you would need to add an infantry only tech level is add this to the player.yaml
 
-    ProvidesTechPrerequisite:
-        Name: Infantry Only
-        Prerequisites: infonly
+```yaml
+	ProvidesTechPrerequisite:
+		Name: Infantry Only
+		Prerequisites: infonly
+```
 
 and add _**~!infonly**_ to everything you are not supposed to be able to build, this will disable and hide the actor that has it as long as you have infonly, and that will be provided by the Tech provider.
 
 Example:
 
-    ...
-    Inherits: ^Vehicle
-    Buildable:
-        Queue: Vehicle
-        BuildPaletteOrder: 40
-        Prerequisites: dome, ~!infonly
-        Owner: soviet
-        Hotkey: v
-    Valued:
-        Cost: 900
-    ...
+```yaml
+Inherits: ^Vehicle
+Buildable:
+	Queue: Vehicle
+	BuildPaletteOrder: 40
+	Prerequisites: dome, ~!infonly
+	Owner: soviet
+	Hotkey: v
+Valued:
+	Cost: 900
+```
 
-There is a much better way to do this but this is basicly how the provider works.
-
-More coming soon... however you can look into this brief tutorial about defining the correct prerequisites:
-
-[Click here for in depth guide](Defining-Correct-Prerequisites)
+There is a much better way to do this but this is basically how the provider works.
