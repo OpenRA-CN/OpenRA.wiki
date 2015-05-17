@@ -1,22 +1,21 @@
 OpenRA has a fake dedicated server mode which
-* uses a null (empty) graphics Renderer and a null (silent) sound engine.
+* uses a null (empty) graphics renderer and a null (silent) sound engine.
 * ignores development versions to join.
 * sets the first client that joins as admin; if the admin leaves, admin rights are assigned to a client who joined the server earlier then any other client.
 * spawns a new instance  once previous game is finished (counting that you are using `Server.DedicatedLoop=True`).
 
 ### Setup
-On Unix (Linux and Mac) take the [launch-dedicated.sh](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.sh) shell script and on Windows take the [launch-dedicated.cmd](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.cmd) batch script as an example and adapt it to your needs. It enables the dedicated server mode by changing settings via commandline parameters. On Linux you can click run [launch-game.sh](https://github.com/OpenRA/OpenRA/blob/bleed/launch-game.sh) to quickly set it back to behave like a normal client with sound and graphical output.
+On Unix (Linux and Mac) take the [launch-dedicated.sh](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.sh) shell script and on Windows take the [launch-dedicated.cmd](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.cmd) batch script as an example and adapt it to your needs. It enables the dedicated server mode by changing settings via command-line parameters. On Linux you can click run [launch-game.sh](https://github.com/OpenRA/OpenRA/blob/bleed/launch-game.sh) to quickly set it back to behave like a normal client with sound and graphical output.
 
 You can also run OpenRA as a [docker container](http://www.docker.com/) using the [OpenRA docker files](https://github.com/rmoriz/openra-dockerfile) provided by the community.
 
-Have a look 
-
+Have a look [ihptru's script](http://github.com/ihptru/openra-server-hoster) if you want a server that auto-updates and hosts multiple (one per mod) servers in separate screen session.
 
 ### Options
 
 You can
 * configure a timeout after which started game have to be self-eliminated. by stating `Server.TimeOut=value`
-where `value` is a digit in miliseconds (1000 miliseconds = 1 second)
+where `value` is a digit in milliseconds (1000 milliseconds = 1 second)
 * create a blacklist containing IP addresses which are forbidden to join server by using `Server.Ban=IP1,IP2,IP3,...,IPn`
 * use `Server.LockBots=True` to forbid bots on your server.
 
@@ -28,7 +27,7 @@ Create the file `motd.txt` in the OpenRA Support Directory:
 * Linux: `~/.openra/motd.txt`
 
 ### Synchronizing maps
-To synchronize maps from [http://resource.openra.net](http://resource.openra.net) use [this guide](https://github.com/OpenRA/OpenRA-Resources/wiki/Sync-maps-over-RSYNC-%28for-dedicated-servers%29).
+To synchronize maps from [http://resource.openra.net](http://resource.openra.net) use [this guide](https://github.com/OpenRA/OpenRA-Resources/wiki/Sync-maps-over-RSYNC-(for-dedicated-servers)).
 
 ### Problems
 Search for dedicated server related [bug reports](https://github.com/OpenRA/OpenRA/labels/Dedicated)
