@@ -8,45 +8,45 @@ You will need a system that satisfies the hardware [[requirements]] for running 
 ##  Git Commands
 
 Setting up:
-```bash
+```shell
 	git config --global user.name $YOU
 	git config --global user.email you@example.com
 ```
 
 Fork the repo on GitHub then clone it locally and set up your pushurl.
-```bash
+```shell
 	git clone git://github.com/$YOU/OpenRA.git
 	cd OpenRA
 	git config remote.origin.pushurl git@github.com:$YOU/OpenRA.git
 ```
 
 Now add upstream so you can track it:
-```bash
+```shell
 	git remote add upstream -f git://github.com/OpenRA/OpenRA.git
 ```
 
 Do the same for any other repos you want to track.
 
 Now sync with upstream:
-```bash
+```shell
 	git fetch --all
 	git checkout upstream/bleed
 ```
 
 To work on something:
-```bash
+```shell
 	git checkout -b myfeature
 	... hack, add, commit ...
 ```
 
 Before publishing your changes it's a good idea to `rebase` them up to the latest upstream version:
-```bash
+```shell
 	git fetch --all
 	git rebase upstream/bleed
 ```
 
 Now test that it still works. If so publish your changes:
-```bash
+```shell
 	git push origin myfeature
 ```
 
@@ -73,7 +73,7 @@ The "nuget" program is a relatively recent addition to the Linux world, so some 
 
 To compile OpenRA on those "older" releases, you have to use the mono packages from Xamarin's mono repository instead of the ones provided by your distro. Use the steps below as a guide. Note that if you follow them to the letter, all mono-related packages will be removed from your system without further confirmation. You have been warned!
 
-```
+```shell
 dpkg -l mono* libmono* | awk '/^ii/{ print $2 }' | sudo xargs apt-get purge -y cli-common libgdiplus
 sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
 echo "deb http://download.mono-project.com/repo/debian wheezy main" | sudo tee /etc/apt/sources.list.d/mono-xamarin.list
