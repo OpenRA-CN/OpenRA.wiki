@@ -9,6 +9,8 @@ Next release
 * Fixed graphical glitches with factory doors. [[#7862](https://github.com/OpenRA/OpenRA/pull/7862)]
 * Fixed UI mouse over effects (tooltips, hover) not updating during scrolling. [[#8055](https://github.com/OpenRA/OpenRA/pull/8055), [#8099](https://github.com/openra/openra/pull/8099)]
 * Fixed hardware cursors sometimes not working on Windows. [[#8001](https://github.com/openra/openra/pul/8001)]
+* Fixed rarely occurring graphical glitches in the main menu. [[#8103](https://github.com/OpenRA/OpenRA/pull/8103)]
+* Fixed seldom OpenGL errors crashing the game on startup. [[#8103](https://github.com/OpenRA/OpenRA/pull/8103)]
 * Added configurable hotkeys for support powers. [[#7829](https://github.com/OpenRA/OpenRA/pull/7829)]
 * Added a dev command called `terrainoverlay` that toggles the terrain geometry visualization. [[#8054](https://github.com/openra/openra/pull/8054)]
 * Added a "quick placement" feature that selects complete building for placement when you select a tab. [[#8021](https://github.com/OpenRA/OpenRA/pull/8021)]
