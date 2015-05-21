@@ -92,7 +92,7 @@ Next release
 
 * Fixed infantry missing from the actor palette. [[#8046](https://github.com/OpenRA/OpenRA/pull/8046)]
 * Fixed being able to place actors on terrains for which they were not designed. [[#8130](https://github.com/openra/openra/pull/8130)]
-* Added an in-game map editor. [[#8065](https://github.com/openra/openra/pull/8065)]
+* Added an in-game map editor. Click `Extras` - `Map Editor` on the main menu. [[#8065](https://github.com/openra/openra/pull/8065)]
 
 **Utility and Packaging:**
 
