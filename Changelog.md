@@ -1,4 +1,4 @@
-This is the changelog for the current stable release. The changelog for the development branch can be found [here](Changelog (bleed)).  Additionally, changes from earlier releases can be found on the [Historical Changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
+This is the changelog for the _current stable release_. The [changelog for the development branch](Changelog (bleed)) can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
 release-20150424
 ----------------
