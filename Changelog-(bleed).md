@@ -88,10 +88,11 @@ Next release
 * Removed automatic prerequisite granted by the `Building` trait.  Use `ProvidesPrerequisite` instead. [[#7805](https://github.com/OpenRA/OpenRA/pull/7805)]
 * Removed `ChargeAudio` from `RenderBuildingCharge` and added it to the `AttackCharge` trait. [[#7982](https://github.com/OpenRA/OpenRA/pull/7982)]
 
-**Editor**
+**External and In-game Map Editor**
 
 * Fixed infantry missing from the actor palette. [[#8046](https://github.com/OpenRA/OpenRA/pull/8046)]
 * Fixed being able to place actors on terrains for which they were not designed. [[#8130](https://github.com/openra/openra/pull/8130)]
+* Added an in-game map editor. [[#8065](https://github.com/openra/openra/pull/8065)]
 
 **Utility and Packaging:**
 
