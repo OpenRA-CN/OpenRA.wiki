@@ -91,6 +91,7 @@ Next release
 **Editor**
 
 * Fixed infantry missing from the actor palette. [[#8046](https://github.com/OpenRA/OpenRA/pull/8046)]
+* Fixed being able to place actors on terrains for which they were not designed. [[#8130](https://github.com/openra/openra/pull/8130)]
 
 **Utility and Packaging:**
 
