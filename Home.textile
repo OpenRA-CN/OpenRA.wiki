@@ -12,7 +12,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 h3. Community Resources
 
 * "Serverbrowser":http://openra.net/games/ -- List of current OpenRA games
-* "Master Server Stats":http://openra.ipdx.ru/graphs.html -- Player activity graphs
+* "Master Server Stats":http://activity.openra.net/ -- Player activity graphs
 * "OpenRA - Resources":http://resource.openra.net -- Exchange units, maps and replays
 * "OpenRA Charts":http://aaronfranks.com/openra_chart/ -- Unit costs and tech tree
 * IRC: "#openra":irc://chat.freenode.net/openra on freenode ("webchat":http://kiwiirc.com/client/irc.freenode.org/openra/, "logs":http://logs.openra.net/)
