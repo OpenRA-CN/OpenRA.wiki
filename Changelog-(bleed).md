@@ -79,6 +79,7 @@ Next release
 * Added support for reading depth data from TS .tmp files. [[#7968](https://github.com/openra/openra/pull/7968)]
 * Added a `WithDecoration` trait for custom actor decorations. [[#8061](https://github.com/OpenRA/OpenRA/pull/8061)]
 * Added `Voiced` trait and separated it from `Selectable`. [[#8012](https://github.com/OpenRA/OpenRA/pull/8012)]
+* Added `DeathTypes` to `WithDeathAnimation`. [[#8066](https://github.com/OpenRA/OpenRA/pull/8066)]
 * Improved performance. [[#7847](https://github.com/OpenRA/OpenRA/pull/7847), [#8028](https://github.com/OpenRA/OpenRA/pull/8028), [#8091](https://github.com/OpenRA/OpenRA/pull/8091)]
 * Improved `ActorPreview`s to better match the actual in-game appearance of actors. [[#7937](https://github.com/openra/openra/pull/8037)]
 * Changed map `Health` initializer to use an integer percentage instead of a floating point multiplier. [[#7475](https://github.com/OpenRA/OpenRA/pull/7475)]
@@ -92,6 +93,7 @@ Next release
 * Removed `RenderFlare` and `WithFire` traits to use the generic `WithSpriteBody`. [[#8044](https://github.com/OpenRA/OpenRA/pull/8044)]
 * Removed automatic prerequisite granted by the `Building` trait.  Use `ProvidesPrerequisite` instead. [[#7805](https://github.com/OpenRA/OpenRA/pull/7805)]
 * Removed `ChargeAudio` from `RenderBuildingCharge` and added it to the `AttackCharge` trait. [[#7982](https://github.com/OpenRA/OpenRA/pull/7982)]
+* Removed `DeathType` from `DamageWarhead` and replaced it with `DamageTypes`. [[#8066](https://github.com/OpenRA/OpenRA/pull/8066)]
 
 **External and In-game Map Editor**
 
