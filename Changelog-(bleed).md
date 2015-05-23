@@ -103,6 +103,8 @@ Next release
 
 * Added an [*Appstream*](http://www.freedesktop.org/software/appstream/docs/index.html) metadata file to Linux packages. [[#7938](https://github.com/openra/openra/pull/7938)]
 * Added support for the `openra://` URL handler for joining servers directly on Linux. [[#7934](https://github.com/OpenRA/OpenRA/pull/7934)]
+* Added support for the `openra://` URL handler and direct `.orarep` playback on Windows. [[#8208](
+https://github.com/OpenRA/OpenRA/pull/8208)]
 * Fixed `make clean` not taking the thirdparty directory into account. [[#7953](https://github.com/OpenRA/OpenRA/pull/7953)]
 * Fixed the documentation not showing all traits. [[#8078](https://github.com/OpenRA/OpenRA/pull/8078)]
 * Improved nuget dependency fetch scripts. [[#7907](https://github.com/OpenRA/OpenRA/pull/7907)]
