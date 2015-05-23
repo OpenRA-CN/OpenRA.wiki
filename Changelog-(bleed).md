@@ -15,7 +15,6 @@ Next release
 * Added configurable hotkeys for support powers. [[#7829](https://github.com/OpenRA/OpenRA/pull/7829)]
 * Added a dev command called `terrainoverlay` that toggles the terrain geometry visualization. [[#8054](https://github.com/openra/openra/pull/8054)]
 * Added a "quick placement" feature that selects complete building for placement when you select a tab. [[#8021](https://github.com/OpenRA/OpenRA/pull/8021)]
-* Added support for the `openra://` protocol for joining servers directly on Linux. [[#7934](https://github.com/OpenRA/OpenRA/pull/7934)]
 * Improved "team health bar color" behaviour. [[#7538](https://github.com/OpenRA/OpenRA/pull/7538)]
 * Improved the load time of the replay browser. [[#7917](https://github.com/openra/openra/pull/7917), [#8102](https://github.com/OpenRA/OpenRA/pull/8102)]
 * Improved general ingame performance. [[#8193](https://github.com/OpenRA/OpenRA/pull/8193)]
@@ -102,6 +101,7 @@ Next release
 **Utility and Packaging:**
 
 * Added an [*Appstream*](http://www.freedesktop.org/software/appstream/docs/index.html) metadata file to Linux packages. [[#7938](https://github.com/openra/openra/pull/7938)]
+* Added support for the `openra://` URL handler for joining servers directly on Linux. [[#7934](https://github.com/OpenRA/OpenRA/pull/7934)]
 * Fixed `make clean` not taking the thirdparty directory into account. [[#7953](https://github.com/OpenRA/OpenRA/pull/7953)]
 * Fixed the documentation not showing all traits. [[#8078](https://github.com/OpenRA/OpenRA/pull/8078)]
 * Improved nuget dependency fetch scripts. [[#7907](https://github.com/OpenRA/OpenRA/pull/7907)]
