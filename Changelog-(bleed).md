@@ -25,6 +25,7 @@ Next release
 
 * Fixed units in the "Survival" missions continuing to carry out scripted orders after being hijacked by the player. [[#8014](https://github.com/openra/openra/pull/8014)]
 * Fixed cloaked units being revealed by attack lines when a spy satellite was available. [[#8097](https://github.com/openra/openra/pull/8097)]
+* Fixed the tooltip for flares. [[#8215](https://github.com/OpenRA/OpenRA/pull/8215)]
 * Added "Enemy detected" notification. [[#7849](https://github.com/OpenRA/OpenRA/pull/7849)]
 * Add a low power overlay to fake structures [[#8144](https://github.com/OpenRA/OpenRA/pull/8144)]
 * Removed the spy's ability to disguise as Attack Dog or Giant Ant. [[#8158](https://github.com/OpenRA/OpenRA/pull/8158)]
