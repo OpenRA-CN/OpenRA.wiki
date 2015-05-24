@@ -59,7 +59,7 @@ Next release
 * Fixed YAML rule inheritance and merging problems especially with trait removals. [[#8000](https://github.com/OpenRA/OpenRA/pull/8000)]
 * Fixed voxel rendering traits being unavailable to modders. [[#8164](https://github.com/OpenRA/OpenRA/pull/8164)]
 * Fixed idle overlay animations ticking before the make animation completes. [[#8109](https://github.com/OpenRA/OpenRA/pull/8109)]
-* Fixed a SystemNotSupportedException caused by thirdparty mod DLLs under certain circumstances. [[#8198](https://github.com/OpenRA/OpenRA/pull/8198)]
+* Fixed a SystemNotSupportedException caused by third-party mod DLLs on .NET version 4.0 and above. [[#8198](https://github.com/OpenRA/OpenRA/pull/8198), [#8232](https://github.com/OpenRA/OpenRA/pull/8232)]
 * Fixed crashes related to incorrect cross-thread OpenGL calls. [[#8200](https://github.com/OpenRA/OpenRA/pull/8200)]
 * Added support for optional terrain restriction when unloading cargo. [[#7898](https://github.com/OpenRA/OpenRA/pull/7898)]
 * Added support for adjusting the global lighting via map or mod rules. [[#7863](https://github.com/OpenRA/OpenRA/pull/7863)]
