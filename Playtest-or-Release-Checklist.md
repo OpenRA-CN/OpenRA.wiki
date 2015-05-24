@@ -11,8 +11,7 @@ We'll assume the upstream openra repository is aliased to `upstream`.
 **Tagging a new playtest during stabilization**
 
 * `git fetch upstream`
-* `git checkout -b prep-YYMM upstream/prep-YYMM` if the branch doesn't exist yet,
-* or `git checkout prep-YYMM && git reset --hard upstream/prep-YYMM` if it does.
+* `git checkout -B prep-YYMM upstream/prep-YYMM`
 * `git tag playtest-20yymmdd`
 * `git push upstream playtest-20yymmdd HEAD`
 * `git push upstream +HEAD:next`
@@ -20,8 +19,7 @@ We'll assume the upstream openra repository is aliased to `upstream`.
 **Tagging a release**
 
 * `git fetch upstream`
-* `git checkout -b prep-YYMM upstream/prep-YYMM` if the branch doesn't exist yet,
-* or `git checkout prep-YYMM && git reset --hard upstream/prep-YYMM` if it does.
+* `git checkout -B prep-YYMM upstream/prep-YYMM`
 * `git tag release-20yymmdd`
 * `git push upstream release-20yymmdd HEAD`
 * `git push upstream +HEAD:master`
