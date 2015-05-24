@@ -1,8 +1,30 @@
-* Assuming you aliased the upstream repository with openra `git fetch openra` then `git checkout bleed && git reset --hard openra/bleed`. Warning: this overwrites your own bleed branch.
-* Tag the commit you intend to release. `git checkout openra/bleed && git tag playtest/release-yyyymmdd`
-* Push the tag to OpenRA/OpenRA, and advance either the `next` or `master` branch as appropriate for the release type:
-  * `git push openra playtest-yyyymmdd bleed:next`
-  * or `git push openra release-yyyymmdd next:master`
+We'll assume the upstream openra repository is aliased to `upstream`.
+
+**Branching off a new stabilization branch while tagging a new playtest**
+
+* `git fetch upstream`
+* `git checkout -b prep-YYMM upstream/bleed`
+* `git tag playtest-20yymmdd`
+* `git push upstream playtest-20yymmdd HEAD`
+* `git push upstream HEAD:next`
+
+**Tagging a new playtest during stabilization**
+
+* `git fetch upstream`
+* `git checkout -b prep-YYMM upstream/prep-YYMM` if the branch doesn't exist yet,
+* or `git checkout prep-YYMM && git reset --hard upstream/prep-YYMM` if it does.
+* `git tag playtest-20yymmdd`
+* `git push upstream playtest-20yymmdd HEAD`
+* `git push upstream HEAD:next`
+
+**Tagging a release**
+
+* `git fetch upstream`
+* `git checkout -b prep-YYMM upstream/prep-YYMM` if the branch doesn't exist yet,
+* or `git checkout prep-YYMM && git reset --hard upstream/prep-YYMM` if it does.
+* `git tag release-20yymmdd`
+* `git push upstream release-20yymmdd HEAD`
+* `git push upstream HEAD:master`
 
 **Warning:** The current `make version` does not use the latest, but the first tag so we need an extra commit to separate last playtest and new release. Don't forget to update the branches. [Travis](https://travis-ci.org/OpenRA/OpenRA/) will automatically start building and deploying the packages at [GitHub releases](https://github.com/OpenRA/OpenRA/releases).
 
