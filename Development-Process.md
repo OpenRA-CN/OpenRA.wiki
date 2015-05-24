@@ -39,8 +39,8 @@ This works well when a pull consist of only a single commit.
 ```
 $ git fetch upstream
 $ git checkout -B prep-YYMM upstream/prep-YYMM
-$ git cherry-pick pr/1234 # if it is a single commit
-$ git cherry-pick a1b2c3d4 # or if it contains a single
+$ git cherry-pick pr/1234                      # if the PR is a single commit
+$ git cherry-pick a1b2c3d4                     # or if it contains multiple
 $ git push upstream HEAD
 ```
 
