@@ -30,8 +30,9 @@ Next release
 * Fixed cloaked units being revealed by attack lines when a spy satellite was available. [[#8097](https://github.com/openra/openra/pull/8097)]
 * Fixed the tooltip for flares. [[#8215](https://github.com/OpenRA/OpenRA/pull/8215)]
 * Fixed parachuted bombs in Fort Lonestar and Survival 02 crashing the game. [[#8220](https://github.com/OpenRA/OpenRA/pull/8220)]
+* Improved the AI paratrooper logic to avoid deploying troops within range of naval units. [[#8222](https://github.com/OpenRA/OpenRA/pull/8222)]
 * Added "Enemy detected" notification. [[#7849](https://github.com/OpenRA/OpenRA/pull/7849)]
-* Add a low power overlay to fake structures [[#8144](https://github.com/OpenRA/OpenRA/pull/8144)]
+* Added a low power overlay to fake structures [[#8144](https://github.com/OpenRA/OpenRA/pull/8144)]
 * Removed the spy's ability to disguise as Attack Dog or Giant Ant. [[#8158](https://github.com/OpenRA/OpenRA/pull/8158)]
 
 **Tiberian Dawn:**
