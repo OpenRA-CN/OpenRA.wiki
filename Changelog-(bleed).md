@@ -52,7 +52,7 @@ Next release
 * Added faction description tooltips to the lobby. [[#8104](https://github.com/OpenRA/OpenRA/pull/8104)]
 * Added "Enemy units detected" notification. [[#7849](https://github.com/OpenRA/OpenRA/pull/7849)]
 * Added building upgrades and fixed the tech tree. [[#8114](https://github.com/OpenRA/OpenRA/pull/8114)]
-* Improved the harvester sand out animation. [[#7979](https://github.com/OpenRA/OpenRA/pull/7979)]
+* Improved the harvester sand out animation. [[#7979](https://github.com/OpenRA/OpenRA/pull/7979), [#8176](https://github.com/openra/openra/pull/8176)]
 
 **Engine / Modding:**
 
@@ -71,7 +71,6 @@ Next release
 * Added `DeployToUpgrade` trait. [[#7865](https://github.com/OpenRA/OpenRA/pull/7865)]
 * Added `LeavesTrails` trait. [[#7974](https://github.com/OpenRA/OpenRA/pull/7974)]
 * Added `Multiplicative` and `DoubleMultiplicative` blend modes (TS/RA2 "AlphaImage"). [[#7853](https://github.com/OpenRA/OpenRA/pull/7853)]
-* Added an 'Alpha' parameter to blend modes and replaced hardcoded 'Translucency25/50/75' blend modes. [[#7979](https://github.com/OpenRA/OpenRA/pull/7979)]
 * Added support for configuring infantry ejection from demolished actors. [[#7726](https://github.com/OpenRA/OpenRA/pull/7726)]
 * Added support for per-cell colours in traits implementing `IRadarSignature`. [[#7983](https://github.com/openra/openra/pull/7983)]
 * Added support for multiple logic objects on widgets. [[#8034](https://github.com/openra/openra/pull/8034)]
@@ -84,6 +83,7 @@ Next release
 * Added a `WithDecoration` trait for custom actor decorations. [[#8061](https://github.com/OpenRA/OpenRA/pull/8061)]
 * Added `Voiced` trait and separated it from `Selectable`. [[#8012](https://github.com/OpenRA/OpenRA/pull/8012)]
 * Added `DeathTypes` to `WithDeathAnimation`. [[#8066](https://github.com/OpenRA/OpenRA/pull/8066)]
+* Added support for palettes with pre-multiplied alpha being applied to a base palette. [[#8176](https://github.com/openra/openra/pull/8176)]
 * Improved `ActorPreview`s to better match the actual in-game appearance of actors. [[#7937](https://github.com/openra/openra/pull/8037)]
 * Changed map `Health` initializer to use an integer percentage instead of a floating point multiplier. [[#7475](https://github.com/OpenRA/OpenRA/pull/7475)]
 * Changed `ProvidesCustomPrerequisite` trait to `ProvidesPrerequisite`. [[#7805](https://github.com/OpenRA/OpenRA/pull/7805)]
