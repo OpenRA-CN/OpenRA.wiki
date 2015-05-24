@@ -1,4 +1,4 @@
-This is an automatically generated listing of the new Lua map scripting API, generated for playtest-20150418 of OpenRA.
+This is an automatically generated listing of the new Lua map scripting API, generated for playtest-20150524 of OpenRA.
 
 OpenRA allows custom maps and missions to be scripted using Lua 5.1.
 These scripts run in a sandbox that prevents access to unsafe functions (e.g. OS or file access), and limits the memory and CPU usage of the scripts.
@@ -111,9 +111,11 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>bool Any(LuaValue[] collection, LuaFunction func)</strong></td><td>Returns true if func returns true for any element in a collection.</td></tr>
 <tr><td align="right" width="50%"><strong>void Do(LuaValue[] collection, LuaFunction func)</strong></td><td>Calls a function on every element in a collection.</td></tr>
 <tr><td align="right" width="50%"><strong>CPos[] ExpandFootprint(CPos[] footprint, bool allowDiagonal)</strong></td><td>Expands the given footprint one step along the coordinate axes, and (if requested) diagonals.</td></tr>
+<tr><td align="right" width="50%"><strong>string FormatTime(int ticks, bool leadingMinuteZero = True)</strong></td><td>Returns the ticks formatted to HH:MM:SS.</td></tr>
 <tr><td align="right" width="50%"><strong>LuaValue Random(LuaValue[] collection)</strong></td><td>Returns a random value from a collection.</td></tr>
 <tr><td align="right" width="50%"><strong>int RandomInteger(int low, int high)</strong></td><td>Returns a random integer x in the range low &lt;= x &lt; high.</td></tr>
 <tr><td align="right" width="50%"><strong>LuaTable Skip(LuaTable table, int numElements)</strong></td><td>Skips over the first numElements members of a table and return the rest.</td></tr>
+<tr><td align="right" width="50%"><strong>LuaValue[] Take(int n, LuaValue[] source)</strong></td><td>Returns the first n values from a collection.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">WPos</th></tr>
 <tr><td align="right" width="50%"><strong>WPos New(int x, int y, int z)</strong></td><td>Create a new WPos with the specified coordinates.</td></tr>
@@ -308,7 +310,7 @@ Search for nearby resources and begin harvesting.
 </td><td>
 Fly within the cell grid.
 <br />
-<b>Requires Trait:</b> Helicopter
+<b>Requires Trait:</b> Plane
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Move(CPos cell, int closeEnough = 0)</strong>
 <br /><em>Queued Activity</em>
@@ -322,7 +324,7 @@ Moves within the cell grid. closeEnough defines an optional range (in cells) tha
 </td><td>
 Fly within the cell grid.
 <br />
-<b>Requires Trait:</b> Plane
+<b>Requires Trait:</b> Helicopter
 </td></tr>
 <tr><td width="50%" align="right"><strong>void MoveIntoWorld(CPos cell)</strong>
 <br /><em>Queued Activity</em>
@@ -359,7 +361,7 @@ Moves within the cell grid, ignoring lane biases.
 </td><td>
 Command transport to paradrop passengers near the target cell.
 <br />
-<b>Requires Traits:</b> Cargo, ParaDrop
+<b>Requires Traits:</b> ParaDrop, Cargo
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Paratroopers</th></tr>
@@ -522,6 +524,10 @@ Mark an objective as failed.  This needs the objective ID returned by AddObjecti
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Player</th></tr>
+<tr><td width="50%" align="right"><strong>Actor[] GetActorsByType(string type)</strong>
+</td><td>
+Returns all living actors of the specified type of this player
+</td></tr>
 <tr><td width="50%" align="right"><strong>Actor[] GetGroundAttackers()</strong>
 </td><td>
 Returns an array of actors representing all ground attack units of this player.
