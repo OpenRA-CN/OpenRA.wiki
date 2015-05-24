@@ -16,7 +16,7 @@ As the feature freeze is in effect, only fixes should go to the `prep` branch, w
 
 There will be situations where a fix should only be applied to the `prep` branch. In those cases a PR should be filed directly against the `prep` branch, and the PR be tagged with a "Stable" label as usual.
  
-Maintainers that merge a PR marked with "Stable" into `bleed` should also take care of merging it into the `prep` branch. To do so, they should fetch and checkout the `prep` branch on their local machine and cherry-pick(!) the commits from the PR. Afterwards the local branch should be pushed back to the upstream repository. Do not use force-push to avoid losing changes when multiple maintainers merge PRs at the same time. After pushing, a changelog entry should be made on [the regular changelog page](../Changelog) and a comment with a link to that changelog diff be left on the PR.
+Maintainers that merge a PR marked with "Stable" into `bleed` should also take care of merging it into the `prep` branch. To do so, they should fetch and checkout the `prep` branch on their local machine and cherry-pick(!) the commits from the PR. Afterwards the local branch should be pushed back to the upstream repository. Do not use force-push to avoid losing changes when multiple maintainers merge PRs at the same time. After pushing, a changelog entry should be made on [the regular changelog page](../Changelog) and a comment with a link to that changelog diff be left on the PR. See below for examples.
 
 Playtests and releases will be tagged on the `prep` branch. For convenience, the tagged commit should be (force-)pushed to the `next` or `master` branches as well, for playtests and releases respectively, as is it practice now.  The first playtest would probably coincide with splitting off the `prep` branch.
 
@@ -27,5 +27,31 @@ After the release, the `prep` branch should be left around until at least the ne
 * Testing effort will be split across two branches, and care should be given to decide if a fix is needed only for `bleed` or for `prep` as well.
 * The tags for releases and playtests will no longer be found in `bleed`'s history.
 * The history of the `master` branch will likely only contain the playtest and release tags of the last cycle.
-* This history of the `next` branch will likely only contain the playtest tags of the last cycle.
+* The history of the `next` branch will likely only contain the playtest tags of the last cycle.
 * Depending on the tested range, git bisect may work a bit differently when it needs to bisect across two branches. The first thing it asks the user for is to verify whether the commit where the two branches diverged is a good or a bad commit. After that, the bisect continues as normal.
+
+***How to apply PRs to the prep branch***
+
+**git cherry-pick**
+
+This works well when a pull consist of only a single commit.
+
+```
+$ git fetch upstream
+$ git checkout -B prep-YYMM upstream/prep-YYMM
+$ git cherry-pick pr/1234 # if it is a single commit
+$ git cherry-pick a1b2c3d4 # or if it contains a single
+$ git push upstream HEAD
+```
+
+**git apply-mail**
+
+Despite its name, `git am` can be used to easily apply a series of patches downloaded from Github, and should probably be the preferred way to apply PRs to prep. It even works with patches containing binary files.
+
+```
+$ git fetch upstream
+$ git checkout -B prep-YYMM upstream/prep-YYMM
+$ wget -q -O - https://github.com/openra/openra/pull/1234.patch | git am
+$ curl -Lso - https://github.com/openra/openra/pull/1234.patch | git am
+$ git push upstream HEAD
+```
