@@ -52,6 +52,7 @@ Next release
 * Added a `WithDecorationCarryable` trait and the "pickup" arrow displayed on actors that are waiting for a carryall. [[#8061](https://github.com/OpenRA/OpenRA/pull/8061)]
 * Added faction description tooltips for the lobby. [[#8104](https://github.com/OpenRA/OpenRA/pull/8104)]
 * Added "Enemy units detected" notification. [[#7849](https://github.com/OpenRA/OpenRA/pull/7849)]
+* Added building upgrades and fixed the tech tree. [[#8114](https://github.com/OpenRA/OpenRA/pull/8114)]
 * Improved the harvester sand out animation. [[#7979](https://github.com/OpenRA/OpenRA/pull/7979)]
 
 **Engine / Modding:**
