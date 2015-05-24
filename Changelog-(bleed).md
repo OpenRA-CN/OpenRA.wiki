@@ -109,6 +109,6 @@ Next release
 * Fixed the documentation not showing all traits. [[#8078](https://github.com/OpenRA/OpenRA/pull/8078)]
 * Added an [*Appstream*](http://www.freedesktop.org/software/appstream/docs/index.html) metadata file to Linux packages. [[#7938](https://github.com/openra/openra/pull/7938)]
 * Added registering file associations for `.orarep` replay files and the `openra://` URL handler for joining servers to packages on all supported operating systems. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933), [#7934](https://github.com/OpenRA/OpenRA/pull/7934), [#8208](https://github.com/OpenRA/OpenRA/pull/8208)]
-* Improved dependency fetching, build and packaging scripts. [[#7907](https://github.com/OpenRA/OpenRA/pull/7907), [#7953](https://github.com/OpenRA/OpenRA/pull/7953), [#8083](https://github.com/OpenRA/OpenRA/pull/8083)]
+* Improved dependency fetching, build and packaging scripts. [[#7907](https://github.com/OpenRA/OpenRA/pull/7907), [#7953](https://github.com/OpenRA/OpenRA/pull/7953), [#8083](https://github.com/OpenRA/OpenRA/pull/8083), [#8229](https://github.com/openra/openra/pull/8229)]
 * Improved OS X integration. Minimum supported OS X version is now 10.6. [[#7933](https://github.com/OpenRA/OpenRA/pull/7933), [#8037](https://github.com/openra/openra/pull/8037)]
 * Removed the `configure` script. Use `make linux-native-dependencies`, `make dependencies` or just `make all` instead. [[#8082](https://github.com/OpenRA/OpenRA/pull/8082), [#8083](https://github.com/OpenRA/OpenRA/pull/8083)]
