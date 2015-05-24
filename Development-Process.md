@@ -34,7 +34,7 @@ After the release, the `prep` branch should be left around until at least the ne
 
 **git cherry-pick**
 
-This works well when a pull consist of only a single commit.
+This works well when a pull consists of only a single commit.
 
 ```
 $ git fetch upstream
