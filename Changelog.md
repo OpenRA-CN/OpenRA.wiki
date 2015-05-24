@@ -1,5 +1,16 @@
 This is the changelog for the _upcoming stable release_. The [changelog for the development branch](Changelog (bleed)) can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+Next release
+------------
+
+**Red Alert**
+
+* Fixed rendering glitches during the nuke explosion. [[#8240](https://github.com/openra/openra/pull/8240)]
+
+**Dune 2000**
+
+* Fixed the missing Deathhand Missile explosion effect. [[#8240](https://github.com/openra/openra/pull/8240)]
+
 playtest-20150524
 -----------------
 
