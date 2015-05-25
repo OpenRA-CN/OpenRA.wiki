@@ -9,4 +9,4 @@ Next+1 release
 
 **Engine**
 
-* Fixed a resource leak discovered in a Coverity scan. [[#8251](https://github.com/openra/openra/pull/8251)]
+* Fixed resource leaks discovered in a Coverity scan. [[#8251](https://github.com/openra/openra/pull/8251), [#8252](https://github.com/openra/openra/pull/8252)]
