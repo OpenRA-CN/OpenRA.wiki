@@ -3,3 +3,6 @@ This is the changelog for the development branch. The changelog for the upcoming
 Next+1 release
 --------------
 
+**Tiberian Dawn**
+
+* Added mission Nod06b. [[#8199](https://github.com/openra/openra/pull/8199)]
