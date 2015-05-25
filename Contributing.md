@@ -1,6 +1,6 @@
 A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub, source control, or open source projects.
 
-**TODO**
+**TODO** :construction_worker: 
 - "make test" might not be descriptive enough (provide a link to Compiling section, which may need improving?)
 - A better explanation of pull request tags?
 - Move images onto OpenRA's wiki (off imgur)
@@ -11,7 +11,7 @@ A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub,
  - Windows: We recommend [Git Extensions](https://code.google.com/p/gitextensions/) or [msysgit](http://msysgit.github.io/). Experience showed that the GitHub for Windows client is not suited for our workflow.
  - Linux/Mac: Git (via the command line) should come bundled with your OS (you may want to update it or use a GUI application).
 - C# IDE (if you intend on modifying code)
- - Windows: Visual Studio Community 2013 (free and fully featured edition) (http://www.visualstudio.com/en-us/products/free-developer-offers-vs) or older 2013/2012 Express (also free but cut down versions) (http://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx) and up)
+ - Windows: [Microsoft Visual Studio](https://www.visualstudio.com/) 2013 or above or [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/Default.aspx)
  - Linux/Mac: [MonoDevelop](http://monodevelop.com/) is very similar to Visual Studio and is the most common Mono/.NET IDE.
 
 ## **GitHub account setup**
