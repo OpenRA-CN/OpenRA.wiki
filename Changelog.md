@@ -7,6 +7,10 @@ Next release
 
 * Fixed rendering glitches during the nuke explosion. [[#8240](https://github.com/openra/openra/pull/8240)]
 
+**Tiberian Dawn**
+
+* Fixed Nod attacking bridges and other world-owned actors in gdi05b. [[#8271](https://github.com/OpenRA/OpenRA/pull/8271)]
+
 **Dune 2000**
 
 * Fixed the missing Deathhand Missile explosion effect. [[#8240](https://github.com/openra/openra/pull/8240)]
