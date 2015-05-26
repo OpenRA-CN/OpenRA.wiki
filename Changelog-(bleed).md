@@ -3,9 +3,17 @@ This is the changelog for the development branch. The changelog for the upcoming
 Next+1 release
 --------------
 
+**General Improvements**
+
+* Added ability to send units to a repair pad using the wrench button. [[#8056](https://github.com/openra/openra/pull/8056)]
+
 **Tiberian Dawn**
 
 * Added mission Nod06b. [[#8199](https://github.com/openra/openra/pull/8199)]
+
+**Dune 2000**
+
+* Added units being transported to repair pads by Carryalls. [[#8056](https://github.com/openra/openra/pull/8056)]
 
 **Engine / Modding**
 
