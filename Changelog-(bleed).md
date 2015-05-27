@@ -13,7 +13,7 @@ Next+1 release
 
 **Tiberian Dawn**
 
-* Added mission Nod06b. [[#8199](https://github.com/openra/openra/pull/8199)]
+* Added missions Nod06b and Nod06c. [[#8199](https://github.com/openra/openra/pull/8199), [#8250](https://github.com/openra/openra/pull/8250)]
 
 **Dune 2000**
 
