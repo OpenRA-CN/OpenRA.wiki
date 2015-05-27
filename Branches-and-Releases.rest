@@ -6,7 +6,9 @@ The official repository is http://github.com/OpenRA/OpenRA. It has three or four
 
 * prep-YYMM: This is the stabilization branch used for preparing new releases. Playtests and releases will be tagged on this branch and the copied to next or master accordingly. If there is currently no stabilization happening, this branch might not exist.
 
-* bleed: This is the integration branch which will become the next playtest.  Patches should be written against this branch.
+* bleed: This is the integration branch which will become the next playtest. Patches should be written against this branch.
+
+See the [[Development Process]] documentation for instructions.
 
 Our current release cycle is as follows:
 
