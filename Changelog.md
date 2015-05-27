@@ -6,10 +6,12 @@ Next release
 **Red Alert**
 
 * Fixed rendering glitches during the nuke explosion. [[#8240](https://github.com/openra/openra/pull/8240)]
+* Removed Hijackers from the Monster Tank Madness mission. [[#8243](https://github.com/openra/openra/pull/8243)]
 
 **Tiberian Dawn**
 
 * Fixed Nod attacking bridges and other world-owned actors in gdi05b. [[#8271](https://github.com/OpenRA/OpenRA/pull/8271)]
+* Fixed issues with capturing production buildings in missions. [[#8243](https://github.com/openra/openra/pull/8243)]
 
 **Dune 2000**
 
