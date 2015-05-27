@@ -9,7 +9,7 @@ You can use any programmers text editor or [Lua supporting IDE](http://lua-users
 
 ![MonoDevelop Lua bindings](http://i.imgur.com/TnF5Ra4.png)
 
-You will then get syntax high-lighting and basic code completion for the .lua files referenced in the OpenRA.sln main project file.
+You will then get syntax highlighting and basic code completion for the .lua files referenced in the OpenRA.sln main project file.
 
 ![MonoDevelop OpenRA Lua](http://i.imgur.com/S6hN2uU.png)
 
