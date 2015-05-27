@@ -7,6 +7,10 @@ Next+1 release
 
 * Added ability to send units to a repair pad using the wrench button. [[#8056](https://github.com/openra/openra/pull/8056)]
 
+**Red Alert**
+
+* Added status message display to several missions. [[#8273](https://github.com/openra/openra/pull/8273)]
+
 **Tiberian Dawn**
 
 * Added mission Nod06b. [[#8199](https://github.com/openra/openra/pull/8199)]
@@ -19,6 +23,7 @@ Next+1 release
 
 * Fixed resource leaks discovered in a Coverity scan. [[#8251](https://github.com/openra/openra/pull/8251), [#8252](https://github.com/openra/openra/pull/8252)]
 * Fixed NREs discovered in a Coverity scan. [[#8253](https://github.com/OpenRA/OpenRA/pull/8253), [#8254](https://github.com/OpenRA/OpenRA/pull/8254), [#8255](https://github.com/OpenRA/OpenRA/pull/8255), [#8256](https://github.com/OpenRA/OpenRA/pull/8256), [#8257](https://github.com/OpenRA/OpenRA/pull/8257), [#8259](https://github.com/OpenRA/OpenRA/pull/8259)]
-* Added HSLColor support to the Lua API. [[#8191](https://github.com/openra/openra/pull/8191)]
-* Added support for displaying permanent text messages to the Lua API. [[#8191](https://github.com/openra/openra/pull/8191)]
+* Added HSLColor support to the Lua API. [[#8191](https://github.com/openra/openra/pull/8191), [#8273](https://github.com/openra/openra/pull/8273)]
+* Added support for displaying permanent text messages to the Lua API [[#8191](https://github.com/openra/openra/pull/8191)]
+* Added more player properties to the Lua API. [[#8273](https://github.com/openra/openra/pull/8273)]
 * Changed the news button in the main menu to be optional for mods. [[#8259](https://github.com/OpenRA/OpenRA/pull/8259)]
