@@ -16,6 +16,7 @@ Next release
 **Dune 2000**
 
 * Fixed the missing Deathhand Missile explosion effect. [[#8240](https://github.com/openra/openra/pull/8240)]
+* Fixed a crash when deviators attack harvesters to be picked up by carryalls. [[#8268](https://github.com/OpenRA/OpenRA/pull/8268)]
 
 playtest-20150524
 -----------------
