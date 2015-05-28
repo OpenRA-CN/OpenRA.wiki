@@ -6,6 +6,7 @@ Next+1 release
 **General Improvements**
 
 * Added ability to send units to a repair pad using the wrench button. [[#8056](https://github.com/openra/openra/pull/8056)]
+* Fixed an edge case in the disguise logic where disguising didn't work properly. [[#8216](https://github.com/OpenRA/OpenRA/pull/8216)]
 
 **Red Alert**
 
