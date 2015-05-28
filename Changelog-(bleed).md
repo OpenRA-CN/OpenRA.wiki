@@ -10,6 +10,7 @@ Next+1 release
 
 **Red Alert**
 
+* Fixed skipped heal/repair animations from medic/mechanic. [[#8265](https://github.com/OpenRA/OpenRA/pull/8265)]
 * Added status message display to several missions. [[#8273](https://github.com/openra/openra/pull/8273)]
 
 **Tiberian Dawn**
