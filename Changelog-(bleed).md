@@ -21,6 +21,7 @@ Next+1 release
 **Dune 2000**
 
 * Added units being transported to repair pads by Carryalls. [[#8056](https://github.com/openra/openra/pull/8056)]
+* Added mission Atreides01a. [[#8117](https://github.com/OpenRA/OpenRA/pull/8117)]
 
 **Engine / Modding**
 
