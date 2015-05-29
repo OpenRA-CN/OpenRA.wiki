@@ -18,6 +18,10 @@ Next release
 * Fixed the missing Deathhand Missile explosion effect. [[#8240](https://github.com/openra/openra/pull/8240)]
 * Fixed a crash when deviators attack harvesters to be picked up by carryalls. [[#8268](https://github.com/OpenRA/OpenRA/pull/8268)]
 
+**Engine / Modding**
+
+* Fixed transparency breakage on quad and line rendering. [[#8248](https://github.com/openra/openra/pull/8248)]
+
 playtest-20150524
 -----------------
 
