@@ -37,3 +37,4 @@ Next+1 release
 **Packaging & Utility**
 
 * Added detection of missing and duplicate spawn points to `make test`. [[#8154](https://github.com/openra/openra/pull/8154)]
+* Added a lint check for invalid `DeathAnimations`. [[#8286](https://github.com/OpenRA/OpenRA/pull/8286)]
