@@ -30,3 +30,7 @@ Next+1 release
 * Added more player properties to the Lua API. [[#8273](https://github.com/openra/openra/pull/8273)]
 * Added facing constants for the eight (inter-)cardinal directions to the Lua API. [[#8275](https://github.com/openra/openra/pull/8275)]
 * Changed the news button in the main menu to be optional for mods. [[#8259](https://github.com/OpenRA/OpenRA/pull/8259)]
+
+**Packaging & Utility**
+
+* Added detection of missing and duplicate spawn points to `make test`. [[#8154](https://github.com/openra/openra/pull/8154)]
