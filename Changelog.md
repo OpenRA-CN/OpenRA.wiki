@@ -20,7 +20,7 @@ Next release
 
 **Engine / Modding**
 
-* Fixed transparency breakage on quad and line rendering. [[#8248](https://github.com/openra/openra/pull/8248)]
+* Fixed transparency breakage on quad and line rendering. [[#8248](https://github.com/openra/openra/pull/8248), [#8289](https://github.com/OpenRA/OpenRA/pull/8289)]
 
 playtest-20150524
 -----------------
