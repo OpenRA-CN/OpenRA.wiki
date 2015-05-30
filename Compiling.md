@@ -85,8 +85,7 @@ mozroots --import --sync
 The preferred method of compiling the code is using `make`. MonoDevelop / Xamarin Studio are useful IDEs, but the `xbuild` configuration leaves much to be desired.
 
 From a terminal in the OpenRA source directory:
-* `./configure` to configure the paths to the system lua library.
-* `make dependencies` will download and copy necessary thirdparty DLLs to the working directory
+* `make dependencies` will download and copy necessary thirdparty DLLs to the working directory and configure the paths to the system Lua library.
 * Build the source:
 `make all`
 * Run the game with:
