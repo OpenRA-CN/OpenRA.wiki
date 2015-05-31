@@ -6,6 +6,7 @@ Next release
 **Red Alert**
 
 * Fixed rendering glitches during the nuke explosion. [[#8240](https://github.com/openra/openra/pull/8240)]
+* Fixed tesla zaps being visible under fog [[#8295](https://github.com/OpenRA/OpenRA/pull/8295)]
 * Removed Hijackers from the Monster Tank Madness mission. [[#8243](https://github.com/openra/openra/pull/8243)]
 
 **Tiberian Dawn**
