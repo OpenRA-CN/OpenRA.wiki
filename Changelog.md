@@ -1,11 +1,16 @@
 This is the changelog for the _upcoming stable release_. The [changelog for the development branch](Changelog (bleed)) can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
-Next release
-------------
+playtest-20150531
+-----------------
+
+**General Improvements**
+
+* Fixed rendering glitches during the nuke explosion. [[#8240](https://github.com/openra/openra/pull/8240)]
+* Fixed transparency breakage on quad and line rendering. [[#8248](https://github.com/openra/openra/pull/8248), [#8289](https://github.com/OpenRA/OpenRA/pull/8289)]
+* Fixed a regression where speed modifiers (used in `TakeCover` or `ScaredyCat` traits) were not being applied. [[#8304](https://github.com/OpenRA/OpenRA/pull/8304)]
 
 **Red Alert**
 
-* Fixed rendering glitches during the nuke explosion. [[#8240](https://github.com/openra/openra/pull/8240)]
 * Fixed tesla zaps being visible under fog [[#8295](https://github.com/OpenRA/OpenRA/pull/8295)]
 * Removed Hijackers from the Monster Tank Madness mission. [[#8243](https://github.com/openra/openra/pull/8243)]
 
@@ -19,13 +24,8 @@ Next release
 **Dune 2000**
 
 * Fixed the missing Deathhand Missile explosion effect. [[#8240](https://github.com/openra/openra/pull/8240)]
-* Fixed a crash when deviators attack harvesters to be picked up by carryalls. [[#8268](https://github.com/OpenRA/OpenRA/pull/8268)]
+* Fixed a crash when deviators attack harvesters being picked up by carryalls. [[#8268](https://github.com/OpenRA/OpenRA/pull/8268)]
 * Fixed prerequisites of the Stealth Raider to include the Hi-tech Factory. [[#8293](https://github.com/openra/openra/pull/8293)]
-
-**Engine / Modding**
-
-* Fixed transparency breakage on quad and line rendering. [[#8248](https://github.com/openra/openra/pull/8248), [#8289](https://github.com/OpenRA/OpenRA/pull/8289)]
-* Fixed a regression where speed modifiers (used in `TakeCover` or `ScaredyCat` traits) were not being applied. [[#8304](https://github.com/OpenRA/OpenRA/pull/8304)]
 
 playtest-20150524
 -----------------
