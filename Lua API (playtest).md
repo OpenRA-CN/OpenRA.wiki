@@ -1,4 +1,4 @@
-This is an automatically generated listing of the new Lua map scripting API, generated for playtest-20150524 of OpenRA.
+This is an automatically generated listing of the new Lua map scripting API, generated for playtest-20150531 of OpenRA.
 
 OpenRA allows custom maps and missions to be scripted using Lua 5.1.
 These scripts run in a sandbox that prevents access to unsafe functions (e.g. OS or file access), and limits the memory and CPU usage of the scripts.
@@ -142,28 +142,28 @@ Fly an attack against the target actor.
 </td><td>
 Move to a cell, but stop and attack anything within range on the way. closeEnough defines an optional range (in cells) that will be considered close enough to complete the activity.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Hunt()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Seek out and attack nearby targets.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Patrol(CPos[] waypoints, bool loop = True, int wait = 0)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Patrol along a set of given waypoints.  The action is repeated by default, and the actor will wait for `wait` ticks at each waypoint.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void PatrolUntil(CPos[] waypoints, LuaFunction func, int wait = 0)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Patrol along a set of given waypoints until a condition becomes true. The actor will wait for `wait` ticks at each waypoint.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">General</th></tr>
@@ -361,7 +361,7 @@ Moves within the cell grid, ignoring lane biases.
 </td><td>
 Command transport to paradrop passengers near the target cell.
 <br />
-<b>Requires Traits:</b> ParaDrop, Cargo
+<b>Requires Traits:</b> Cargo, ParaDrop
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Paratroopers</th></tr>
