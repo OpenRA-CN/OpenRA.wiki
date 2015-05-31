@@ -23,6 +23,7 @@ Next release
 **Engine / Modding**
 
 * Fixed transparency breakage on quad and line rendering. [[#8248](https://github.com/openra/openra/pull/8248), [#8289](https://github.com/OpenRA/OpenRA/pull/8289)]
+* Fixed a regression where speed modifiers (used in `TakeCover` or `ScaredyCat` traits) were not being applied. [[#8304](https://github.com/OpenRA/OpenRA/pull/8304)]
 
 playtest-20150524
 -----------------
