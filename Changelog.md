@@ -14,6 +14,7 @@ Next release
 * Fixed Nod attacking bridges and other world-owned actors in gdi05b. [[#8271](https://github.com/OpenRA/OpenRA/pull/8271)]
 * Fixed issues with capturing production buildings in missions. [[#8243](https://github.com/openra/openra/pull/8243)]
 * Fixed fuzzy edges on the gdi05a map. [[#8288](https://github.com/OpenRA/OpenRA/pull/8288)]
+* Fixed a missing civilian asset on nod05. [[#8302](https://github.com/OpenRA/OpenRA/pull/8302)]
 
 **Dune 2000**
 
