@@ -24,6 +24,9 @@ Next+1 release
 
 * Added units being transported to repair pads by Carryalls. [[#8056](https://github.com/openra/openra/pull/8056)]
 * Added mission Atreides01a. [[#8117](https://github.com/OpenRA/OpenRA/pull/8117), [#8292](https://github.com/openra/openra/pull/8292)]
+* Added a 4th variant for all fremen voices. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
+* Added an attack voice for the saboteur. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
+* Fixed attack voices not playing. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
 
 **Engine / Modding**
 
