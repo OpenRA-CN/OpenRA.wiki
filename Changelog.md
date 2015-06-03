@@ -1,5 +1,12 @@
 This is the changelog for the _upcoming stable release_. The [changelog for the development branch](Changelog (bleed)) can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+Next release
+------------
+
+**Red Alert**
+
+* Fixed a potential crash when attacking AI harvesters in mission Allies-05a with units that are getting killed quickly in the process. [[#8349](https://github.com/OpenRA/OpenRA/pull/8349)]
+
 playtest-20150531
 -----------------
 
