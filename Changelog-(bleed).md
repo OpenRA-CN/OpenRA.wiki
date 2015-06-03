@@ -27,6 +27,7 @@ Next+1 release
 * Added a 4th variant for all fremen voices. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
 * Added an attack voice for the saboteur. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
 * Fixed attack voices not playing. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
+* Improved the mission browser layout. [[#8290](https://github.com/OpenRA/OpenRA/pull/8290)]
 
 **Engine / Modding**
 
