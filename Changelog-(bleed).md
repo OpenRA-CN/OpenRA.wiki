@@ -9,6 +9,7 @@ Next+1 release
 * Fixed a bug where GPS icons were drawn over frozen actors for a split second. [[#8167](https://github.com/openra/openra/pull/8167)]
 * Added ability to send units to a repair pad using the wrench button. [[#8056](https://github.com/openra/openra/pull/8056)]
 * Added player and server name sanitation. [[#8137](https://github.com/OpenRA/OpenRA/pull/8137)]
+* Removed the ability to change player name and color outside the main menu and lobby. [[#8342](https://github.com/OpenRA/OpenRA/pull/8342)]
 
 **Red Alert**
 
