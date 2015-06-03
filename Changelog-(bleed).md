@@ -37,7 +37,7 @@ Next+1 release
 * Added support for displaying permanent text messages to the Lua API [[#8191](https://github.com/openra/openra/pull/8191)]
 * Added more player properties to the Lua API. [[#8273](https://github.com/openra/openra/pull/8273)]
 * Added facing constants for the eight (inter-)cardinal directions to the Lua API. [[#8275](https://github.com/openra/openra/pull/8275)]
-* Added groundwork for allowing map bounds to change dynamically. [[#8221](https://github.com/openra/openra/pull/8221)]
+* Added groundwork for allowing map bounds to change dynamically. [[#8221](https://github.com/openra/openra/pull/8221)], [[#8299](https://github.com/OpenRA/OpenRA/pull/8299)]
 * Changed the news button in the main menu to be optional for mods. [[#8259](https://github.com/OpenRA/OpenRA/pull/8259)]
 * Changed the `Cursor` definitions for the `IonCannonPower` and `NukePower` to not be pre-defined anymore. [[#8070](https://github.com/openra/openra/pull/8070)]
 
