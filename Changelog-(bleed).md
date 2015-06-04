@@ -20,6 +20,7 @@ Next+1 release
 **Tiberian Dawn**
 
 * Added missions Nod06b and Nod06c. [[#8199](https://github.com/openra/openra/pull/8199), [#8250](https://github.com/openra/openra/pull/8250), [[#8359](https://github.com/OpenRA/OpenRA/pull/8359)]
+* Fixed infantry not going visually prone. [[#8072](https://github.com/OpenRA/OpenRA/pull/8072)]
 
 **Dune 2000**
 
@@ -27,7 +28,9 @@ Next+1 release
 * Added mission Atreides01a. [[#8117](https://github.com/OpenRA/OpenRA/pull/8117), [#8292](https://github.com/openra/openra/pull/8292)]
 * Added a 4th variant for all fremen voices. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
 * Added an attack voice for the saboteur. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
+* Added engineer and medic/thumper prone sequences. [[#8072](https://github.com/OpenRA/OpenRA/pull/8072)]
 * Fixed attack voices not playing. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
+* Fixed grenadier sequences offset to match other infantry. [[#8072](https://github.com/OpenRA/OpenRA/pull/8072)]
 * Improved the mission browser layout. [[#8290](https://github.com/OpenRA/OpenRA/pull/8290)]
 
 **Engine / Modding**
