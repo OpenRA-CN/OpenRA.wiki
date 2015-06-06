@@ -19,29 +19,28 @@ Next+1 release
 
 **Tiberian Dawn**
 
-* Added missions Nod06b and Nod06c. [[#8199](https://github.com/openra/openra/pull/8199), [#8250](https://github.com/openra/openra/pull/8250), [[#8359](https://github.com/OpenRA/OpenRA/pull/8359)]
 * Fixed infantry not going visually prone. [[#8072](https://github.com/OpenRA/OpenRA/pull/8072)]
+* Added missions Nod06b and Nod06c. [[#8199](https://github.com/openra/openra/pull/8199), [#8250](https://github.com/openra/openra/pull/8250), [#8359](https://github.com/OpenRA/OpenRA/pull/8359)]
 * Changed light tank HP to 350 from 360 and damage vs heavy to 90 from 100. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
-* Increased bike price to 500 from 600 credits. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
+* Changed bike price to 500 from 600 credits. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
+* Changed chem warrior reload delay from 65 from 70. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
+* Changed grenade projectile speed 140 from 119. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
+* Changed humvee and buggy damage vs. heavy to 15 from 20. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
 * Removed the 75% percent chance of exploding artillery. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
-* Decreased chem warrior reload delay from 65 from 70. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
-* Increased grenade projectile speed 140 from 119. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
-* Decreased humvee and buggy damage vs. heavy to 15 from 20. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
 
 **Dune 2000**
 
+* Fixed attack voices not playing. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
+* Fixed grenadier sequences offset to match other infantry. [[#8072](https://github.com/OpenRA/OpenRA)]
 * Added units being transported to repair pads by Carryalls. [[#8056](https://github.com/openra/openra/pull/8056)]
 * Added mission Atreides01a. [[#8117](https://github.com/OpenRA/OpenRA/pull/8117), [#8292](https://github.com/openra/openra/pull/8292)]
 * Added a 4th variant for all fremen voices. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
 * Added an attack voice for the saboteur. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
 * Added engineer and medic/thumper prone sequences. [[#8072](https://github.com/OpenRA/OpenRA/pull/8072)]
-* Fixed attack voices not playing. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
-* Fixed grenadier sequences offset to match other infantry. [[#8072](https://github.com/OpenRA/OpenRA/pull/8072)]
 * Improved the mission browser layout. [[#8290](https://github.com/OpenRA/OpenRA/pull/8290)]
 
 **Engine / Modding**
 
-* Added upgrade support for several more traits. [[#8090](https://github.com/OpenRA/OpenRA/pull/8090)]
 * Fixed resource leaks discovered in a Coverity scan. [[#8251](https://github.com/openra/openra/pull/8251), [#8252](https://github.com/openra/openra/pull/8252)]
 * Fixed NREs discovered in a Coverity scan. [[#8253](https://github.com/OpenRA/OpenRA/pull/8253), [#8254](https://github.com/OpenRA/OpenRA/pull/8254), [#8255](https://github.com/OpenRA/OpenRA/pull/8255), [#8256](https://github.com/OpenRA/OpenRA/pull/8256), [#8257](https://github.com/OpenRA/OpenRA/pull/8257), [#8259](https://github.com/OpenRA/OpenRA/pull/8259), [#8315](https://github.com/openra/openra/pull/8315), [#8318](https://github.com/openra/openra/pull/8318), [#8319](https://github.com/openra/openra/pull/8319), [#8320](https://github.com/openra/openra/pull/8320), [#8322](https://github.com/openra/openra/pull/8322), [#8327](https://github.com/openra/openra/pull/8327), [#8328](https://github.com/openra/openra/pull/8328), [#8329](https://github.com/openra/openra/pull/8329)]
 * Fixed actors not properly cleaning up their state upon destruction under certain circumstances. [[#8226](https://github.com/openra/openra/pull/8226)]
@@ -49,7 +48,8 @@ Next+1 release
 * Added support for displaying permanent text messages to the Lua API [[#8191](https://github.com/openra/openra/pull/8191)]
 * Added more player properties to the Lua API. [[#8273](https://github.com/openra/openra/pull/8273)]
 * Added facing constants for the eight (inter-)cardinal directions to the Lua API. [[#8275](https://github.com/openra/openra/pull/8275)]
-* Added groundwork for allowing map bounds to change dynamically. [[#8221](https://github.com/openra/openra/pull/8221)], [[#8299](https://github.com/OpenRA/OpenRA/pull/8299)]
+* Added groundwork for allowing map bounds to change dynamically. [[#8221](https://github.com/openra/openra/pull/8221), [#8299](https://github.com/OpenRA/OpenRA/pull/8299)]
+* Added upgrade support for several more traits. [[#8090](https://github.com/OpenRA/OpenRA/pull/8090)]
 * Changed the news button in the main menu to be optional for mods. [[#8259](https://github.com/OpenRA/OpenRA/pull/8259)]
 * Changed the `Cursor` definitions for the `IonCannonPower` and `NukePower` to not be pre-defined anymore. [[#8070](https://github.com/openra/openra/pull/8070)]
 
