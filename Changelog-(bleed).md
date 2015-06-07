@@ -7,7 +7,7 @@ Next+1 release
 
 * Fixed an edge case in the disguise logic where disguising didn't work properly. [[#8216](https://github.com/OpenRA/OpenRA/pull/8216)]
 * Fixed a bug where GPS icons were drawn over frozen actors for a split second. [[#8167](https://github.com/openra/openra/pull/8167)]
-* Fixed turrets not firing at fast moving targets. [[#7940](https://github.com/OpenRA/OpenRA/pull/7940)
+* Fixed turrets not firing at fast moving targets. [[#7940](https://github.com/OpenRA/OpenRA/pull/7940)]
 * Added ability to send units to a repair pad using the wrench button. [[#8056](https://github.com/openra/openra/pull/8056)]
 * Added player and server name sanitation. [[#8137](https://github.com/OpenRA/OpenRA/pull/8137)]
 * Removed the ability to change player name and color outside the main menu and lobby. [[#8342](https://github.com/OpenRA/OpenRA/pull/8342)]
