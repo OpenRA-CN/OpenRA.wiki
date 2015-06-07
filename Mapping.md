@@ -9,6 +9,19 @@ It has a drag and drop interface which should be intuitive and self-explaining e
 
 You can middle mouse drag to move and use the mouse wheel to zoom in and out.
 
+## Converting maps for the original games to the OpenRA map format
+
+The `OpenRA.Utility.exe` command can be used to convert TD, RA and D2k maps to the OpenRA .oramap format. The syntax is as follows:
+
+```
+OpenRA.Utility.exe cnc --map-import filename.ini
+OpenRA.Utility.exe ra --map-import filename.ini
+OpenRA.Utility.exe d2k --import-d2k-map filename.map TILESET
+```
+where TILESET is something like BLOXBASE.
+
+The converted map will be saved in the current working directory as `filename.oramap`.
+
 ## File Format
 Maps are created with the `.oramap` extension by default. These files basically work as a [ZIP archive](http://en.wikipedia.org/wiki/ZIP_(file_format)) with a custom file ending. You can open these files with an archive program. At minimum each map contains a `map.bin` containing the terrain and resource information in binary format as well as `map.yaml` which describes actor placement, weapon definitions, even override default game rules using all [Traits](Traits). For missions you can use [[Map scripting]] powered by Lua.
 
