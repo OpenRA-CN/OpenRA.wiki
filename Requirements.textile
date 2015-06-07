@@ -22,13 +22,13 @@ These CLI libraries are cross-platform and included in the *thirdparty* folder:
 
 <h4>Windows Vista, 7, 8 (x86 and x64)</h4>
 * "NET Framework (Client Profile)":http://www.microsoft.com/en-us/download/details.aspx?id=17113 >= 4.0
-* "OpenAL":http://connect.creativelabs.com/openal/Downloads/oalinst.zip >= 1.1
+* "OpenAL":http://www.openal.org/creative-installers/oalinst.zip >= 1.1
 * "SDL":http://www.libsdl.org/download-2.0.php >= 2.0.2
 * "freetype6.dll":http://gnuwin32.sourceforge.net/downlinks/freetype-bin-zip.php
 * "zlib1.dll":http://gnuwin32.sourceforge.net/downlinks/zlib-bin-zip.php
 
 <h4>Mac OS X 10.6</h4>
-* "Mono Framework":http://www.go-mono.com/mono-downloads/download.html >= 2.10
+* "Mono Framework":http://www.mono-project.com/download/ >= 2.10
 * "XQuartz":http://xquartz.macosforge.org
 
 <h4>Ubuntu 14.04</h4>
