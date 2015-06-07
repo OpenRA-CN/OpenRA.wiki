@@ -54,6 +54,10 @@ Next+1 release
 * Added upgrade support for several more traits. [[#8090](https://github.com/OpenRA/OpenRA/pull/8090)]
 * Changed the news button in the main menu to be optional for mods. [[#8259](https://github.com/OpenRA/OpenRA/pull/8259)]
 * Changed the `Cursor` definitions for the `IonCannonPower` and `NukePower` to not be pre-defined anymore. [[#8070](https://github.com/openra/openra/pull/8070)]
+* Deprecated `RenderSimple`, use `RenderSprites` plus `WithSpriteBody` and `AutoSelectionSize` instead. [[#8171](https://github.com/OpenRA/OpenRA/pull/8171/)]
+* Deprecated `RenderUnit`, use `RenderSprites` plus `WithFacingSpriteBody` and `AutoSelectionSize` instead. [[#8171](https://github.com/OpenRA/OpenRA/pull/8171/)]
+* Deprecated `RenderUnitReload`, use `RenderSprites` plus `WithAttackAnimation` and `AutoSelectionSize` instead. [[#8171](https://github.com/OpenRA/OpenRA/pull/8171/)]
+* Deprecated `RenderUnitFlying`, use `RenderSprites` plus `WithMoveAnimation` and `AutoSelectionSize` instead. [[#8171](https://github.com/OpenRA/OpenRA/pull/8171/)]
 
 **Packaging & Utility**
 
