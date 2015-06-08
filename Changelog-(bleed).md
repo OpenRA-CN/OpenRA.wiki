@@ -70,4 +70,5 @@ Next+1 release
 * Added a lint check for invalid `DeathAnimations`. [[#8286](https://github.com/OpenRA/OpenRA/pull/8286)]
 * Added a lint check for invalid `Owner` entries in actor references. [[#8308](https://github.com/openra/openra/pull/8308)]
 * Added a lint check for Neutral players having allies or enemies defined. [[#8309](https://github.com/OpenRA/OpenRA/pull/8309)]
+* Added namespace information to the trait documentation. [[#8433](https://github.com/openra/openra/pull/8433)]
 * Changed a number of shell scripts to be POSIX compliant. [[#8405](https://github.com/openra/openra/pull/8405)]
