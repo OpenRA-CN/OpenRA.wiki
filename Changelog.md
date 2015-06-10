@@ -7,6 +7,10 @@ Next release
 
 * Fixed a potential crash when attacking AI harvesters in mission Allies-05a with units that are getting killed quickly in the process. [[#8349](https://github.com/OpenRA/OpenRA/pull/8349)]
 
+**Engine / Modding:**
+
+* Fixed ConYards playing the "place building" animations while still deploying, resulting in a permanent lock of the ConYard. [[#8402](https://github.com/OpenRA/OpenRA/pull/8402)]
+
 playtest-20150531
 -----------------
 
