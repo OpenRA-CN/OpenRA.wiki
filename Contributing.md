@@ -83,7 +83,7 @@ You should see the message `Switched bleed set up to track remote branch bleed f
 - Next (contains code and tags for playtests).
 - Bleed (contains code at the latest state).
 
-### **Keeping up to date (merging/rebasing)**
+### **Keeping up to date (rebasing)**
 Your copy of the code will eventually fall behind and no longer be the most recent. If you are curious if your `bleed` branch has fallen behind, type `git status`.
 
 If you're up to date, you'll see: `Your branch is up-to-date with 'upstream/bleed'`.
@@ -96,11 +96,6 @@ git fetch upstream
 git rebase upstream/bleed
 ```
 > TIP: You may run into a merge conflict, which means that your committed code has a conflicting change with other code that has changed in `upstream`. Unfortunately at this time we do not have documentation on how to solve merge conflicts, but the internet does - feel free to ask via IRC for help.
-
-This tip doesn't apply for those who switches to different branches when working on different features and doesn't mix his changes with upstream changes. In this case it is safe to perform Git pull (git pull is shorthand for git fetch followed by git merge) instead of executing previous commands:
-```
-git pull upstream bleed
-```
 
 ## **Compiling**
 Please see the [Compiling -> Test your changes](https://github.com/OpenRA/OpenRA/wiki/Compiling#test-your-changes) wiki page for how to build.
