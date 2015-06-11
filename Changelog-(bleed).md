@@ -58,6 +58,7 @@ Next+1 release
 * Added facing constants for the eight (inter-)cardinal directions to the Lua API. [[#8275](https://github.com/openra/openra/pull/8275)]
 * Added groundwork for allowing map bounds to change dynamically. [[#8221](https://github.com/openra/openra/pull/8221), [#8299](https://github.com/OpenRA/OpenRA/pull/8299)]
 * Added upgrade support for several more traits. [[#8090](https://github.com/OpenRA/OpenRA/pull/8090)]
+* Added a `WithRankDecoration` trait. [[#8300](https://github.com/OpenRA/OpenRA/pull/8300)]
 * Improved the shroud renderer. [[#8337](https://github.com/openra/openra/pull/8337), [#8432](https://github.com/openra/openra/pull/8432)]
 * Changed the news button in the main menu to be optional for mods. [[#8259](https://github.com/OpenRA/OpenRA/pull/8259)]
 * Changed the `Cursor` definitions for the `IonCannonPower` and `NukePower` to not be pre-defined anymore. [[#8070](https://github.com/openra/openra/pull/8070)]
