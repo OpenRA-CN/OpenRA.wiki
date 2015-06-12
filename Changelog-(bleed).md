@@ -52,6 +52,7 @@ Next+1 release
 * Fixed actors not properly cleaning up their state upon destruction under certain circumstances. [[#8226](https://github.com/openra/openra/pull/8226)]
 * Fixed an improbable division through zero. [[#8422](https://github.com/openra/openra/pull/8422)]
 * Fixed using an ill-suited variable as a lock. [[#8425](https://github.com/openra/openra/pull/8425)]
+* Fixed map cordon tiles not being visible in the ingame map editor. [[#8430](https://github.com/OpenRA/OpenRA/pull/8430)]
 * Added HSLColor support to the Lua API. [[#8191](https://github.com/openra/openra/pull/8191), [#8273](https://github.com/openra/openra/pull/8273)]
 * Added support for displaying permanent text messages to the Lua API [[#8191](https://github.com/openra/openra/pull/8191)]
 * Added more player properties to the Lua API. [[#8273](https://github.com/openra/openra/pull/8273)]
