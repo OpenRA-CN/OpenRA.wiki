@@ -20,6 +20,7 @@ Next+1 release
 * Fixed skipped heal/repair animations from medic/mechanic. [[#8265](https://github.com/OpenRA/OpenRA/pull/8265)]
 * Added status message display to several missions. [[#8273](https://github.com/openra/openra/pull/8273), [#8350](https://github.com/OpenRA/OpenRA/pull/8350)]
 * Removed "Enemy detected" warnings from missions. [[#8352](https://github.com/openra/openra/pull/8352)]
+* Changed some tooltip descriptions. [[#8277](https://github.com/OpenRA/OpenRA/pull/8277)]
 
 **Tiberian Dawn**
 
