@@ -39,6 +39,7 @@ Next+1 release
 
 * Fixed attack voices not playing. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
 * Fixed grenadier sequences offset to match other infantry. [[#8072](https://github.com/OpenRA/OpenRA)]
+* Fixed selecting units by type not working properly for starport units. [[#8212](https://github.com/OpenRA/OpenRA/pull/8212)]
 * Added units being transported to repair pads by Carryalls. [[#8056](https://github.com/openra/openra/pull/8056)]
 * Added mission Atreides01a. [[#8117](https://github.com/OpenRA/OpenRA/pull/8117), [#8292](https://github.com/openra/openra/pull/8292)]
 * Added a 4th variant for all fremen voices. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
