@@ -10,20 +10,19 @@ We're sorry to hear that. Please have a look at the crash logs to collect the ba
 
 Before you post this information on the forum or IRC, please **read the first line of the `exception.log`** and **check the common issues below**. If you have a problem that is not mentioned here, please let us know at [bugs.openra.net](http://bugs.openra.net).
 
-If the exception mentions a **out of sync**, please also post `syncreport.log`, which you will find in the same directory, and get everyone else who was playing the game to post it, too. The sync log is only useful if we have multiple players submit their log. You can use for example [diffchecker.com](http://www.diffchecker.com/) to find and post the trait that caused the desync exception.
+If the exception mentions an **out of sync** error, please also post `syncreport.log`, which you will find in the same directory and get everyone else who was playing the game to post it, too. The sync log is only useful if we have multiple players submit their log. You can use, for example, [diffchecker.com](http://www.diffchecker.com/) to find and post the trait that caused the desync exception.
 
-## My Logs files and Replays are suddently missing!
-Recently Updates to Cleaning tools as like "CCleaner" have additions 
-which can cleanup your OpenRA Support folders, they deletes Replays and Log files! 
-If you have one of that Tools so look for "OpenRA*" in the Settings of your Cleaning Tools
-and uncheck it!
+## My Logs files and Replays are suddenly missing!
+Recently, updates to cleaning tools, such as "CCleaner", have additions 
+which can cleanup your OpenRA Support folders. **They may delete your replays and log files!** 
+If you have one of these tools, look for "OpenRA*" in your cleaning tool's settings and uncheck it!
 
 In CCleaner you can find it under:
 - Cleaner -> Applications -> Games -> OpenRA*
 
 ## No suitable renderers were found.
-## No Valid Techniques
-## Unsupported GPU
+## No Valid Techniques.
+## Unsupported GPU.
 ## Unable to find an entry point named 'glGenBuffers' in DLL 'opengl32.dll'.
 These errors occur if the game cannot start OpenGL.
 This could occur for a number of reasons, depending on your operating system and graphics card
@@ -31,7 +30,7 @@ This could occur for a number of reasons, depending on your operating system and
 * Update your graphics card driver to a recent version. In particular, the Intel drivers that are bundled with Windows ("Vendor: Microsoft Corporation") do not include *any* OpenGL support. See your graphics card manufacturer website to download the latest drivers.
 * You have an old graphics card that doesn't support OpenGL 2.0 via its drivers and chipset. Although OpenRA may look like an old game, we make use of modern hardware capabilities. Have a look at the [minimum hardware requirements](https://github.com/OpenRA/OpenRA/wiki/Requirements#hardware) page.
 
-If you are sure that none of the above issues apply, create a forum thread or see us on IRC.
+If you are sure that none of the above issues apply, create a forum thread or see us on the IRC.
 
 ## Unable to load DLL - System.DllNotFoundException
 Download the [external dependencies](Requirements) and extract them into the main OpenRA folder.
@@ -49,15 +48,15 @@ The OpenRA Master Server might be down. Check the [master.open-ra.org uptime mon
 # Can the server and clients be running different versions?
 No. While there are currently no checks in place for this except comparing version strings, it is advised that you only run identical versions of the game when playing multi-player games. While the network protocol may not change, differences in unit behavior between versions can cause desynchronization between clients.
 
-# Old replays crash the game!
-That is intentional. The replay is a raw order stream to debug the engine. Every change makes it incompatible so you can't watch replays from older versions.
+# My old replays crash the game!
+This is intentional. The replay is a raw order stream that is fed to the engine. Every change makes it incompatible so you can't watch replays from older versions.
 
 # My FPS is way too low!
 OpenRA is a work in progress, and we are doing our best to improve performance.
 
 Some hints on what you can do:
 * On Linux spawn a separate XServer to launch OpenRA in.
-* If you are running KDE press **SHIFT+ALT+F12** to temporarily turn composition effects.
+* If you are running KDE press **SHIFT+ALT+F12** to temporarily turn off composition effects.
 * Upgrade to [Mono 3.0](http://www.mono-project.com/Release_Notes_Mono_3.0) on Linux/Mac and start with `mono-sgen OpenRA.Game.exe` or `mono --gc=sgen OpenRA.Game.exe` to use the new and improved garbage collector.
 
 Still not getting better? To help us fix this, we will need some information from you.
@@ -77,25 +76,25 @@ Please report yours to [issue tracker](https://github.com/OpenRA/OpenRA/issues) 
 * If it's a crash, the contents of `exception.log`.
 
 # When will you release the next version?
-See [[Branches and Releases]] for more information about the release process. Also check the bug tracker for [milestones](https://github.com/OpenRA/OpenRA/issues/milestones) that block the next release.
+See [[Branches and Releases]] for more information about the release process. Also, check the bug tracker for [milestones](https://github.com/OpenRA/OpenRA/issues/milestones) that block the next release.
 
 # How can I help?
-Get involved. There are a few ways you can do this.
+Get involved! There are a few ways you can do this.
 
 * [Fork](https://github.com/OpenRA/OpenRA/fork_select) the repository and start hacking. Fix that issue that's been annoying you. Have a look at [Compiling](https://github.com/OpenRA/OpenRA/wiki/Compiling) to get started.
 * Add feature requests to our bug-tracker and place [bounties](https://www.bountysource.com/trackers/36085-openra) on them if you want someone else to work on it.
 * Join the community: The [forums](http://www.sleipnirstuff.com/forum/viewforum.php?f=80) as well as [IRC chat](irc://chat.freenode.net/openra) are a great place for future mod discussions and game-play ideas.
 
 # Do I need the original RA/C&C game installed?
-No. OpenRA is completely standalone. When you run the game for the first time it will download a minimal copy of the game files that it needs to run or extract the game-files from the CD.
+No. OpenRA is completely standalone. When you run the game for the first time, it will download a copy of the game's files that it needs to run, or it will extract the game's files from the CD.
 
 ## Is that legal?
 OpenRA is a clean-room implementation of the original Westwood engine based on [reverse engineering](Reverse Engineering) the game-files without any disassembling, DLL injections or binary patches of the original executables. This is a completely Free/Libre and Open Source real-time strategy engine whose default mods depend on the original game files.
 
-Since Electronic Arts have released both C&C and RA as Freeware we mirror stripped down version separately therefore saving EA bandwidth by hosting only the ~15MB of files that we need to run the game, instead of making everyone download the 700MB game ISO CD image. Those game assets are not covered by OpenRA's GNU General Public License. We assume the files are available for individual use and may not be put for commercial gain.
+Since Electronic Arts have released both C&C and RA as freeware, we mirror stripped-down versions of the game's assets separately. This saves EA bandwidth by mitigating hosting to our sponsor's servers and further reduces the bandwidth required by packaging only the ~15MB of files that we need to run the game, instead of making everyone download the 700MB game ISO CD image. These game assets are not covered by OpenRA's GNU General Public License. We assume the files are available for individual use and may not be put for commercial gain.
 
 # This is not true to the original!
-You are right. This is in fact intended. OpenRA is not a clone. We introduced many features found in today's RTS games. The changes include:
+You are right. This is, in fact, intended. OpenRA is not a clone. We have introduced many features found in modern RTS games. These changes include:
 
 * Careful rebalance of the factions and units
 * [Modular MiniYAML game logic parser](https://github.com/OpenRA/OpenRA/wiki/Traits) instead of simple INI rules
