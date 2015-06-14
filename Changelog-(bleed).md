@@ -76,6 +76,7 @@ Next+1 release
 
 * Fixed `make dependencies` not working correctly on *BSD operating systems. [[#8408](https://github.com/openra/openra/pull/8408)]
 * Fixed missing ships when importing legacy RA maps. [[#8426](https://github.com/OpenRA/OpenRA/pull/8426)]
+* Fixed tracked `*.exe.config` files being removed by `make clean` on Windows. [[#8475](https://github.com/openra/openra/pull/8475)]
 * Added detection of missing and duplicate spawn points to `make test`. [[#8154](https://github.com/openra/openra/pull/8154)]
 * Added a lint check for invalid `DeathAnimations`. [[#8286](https://github.com/OpenRA/OpenRA/pull/8286)]
 * Added a lint check for invalid `Owner` entries in actor references. [[#8308](https://github.com/openra/openra/pull/8308)]
