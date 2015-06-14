@@ -58,6 +58,7 @@ release-20150614
 * Fixed the missing Deathhand Missile explosion effect. [[#8240](https://github.com/openra/openra/pull/8240)]
 * Fixed a crash when deviators attack harvesters being picked up by carryalls. [[#8268](https://github.com/OpenRA/OpenRA/pull/8268)]
 * Fixed prerequisites of the Stealth Raider to include the Hi-tech Factory. [[#8293](https://github.com/openra/openra/pull/8293)]
+* Fixed translucent tooltip backgrounds. [[#8482](https://github.com/openra/openra/pull/8482)]
 * Added the sandworm attack sound. [[#8013](https://github.com/openra/openra/pull/8013)]
 * Added a missing tile to the tileset. [[#8095](https://github.com/openra/openra/pull/8095)]
 * Added a `WithDecorationCarryable` trait and the "pickup" indicator shown on actors that are waiting for a carryall. [[#8061](https://github.com/OpenRA/OpenRA/pull/8061)]
