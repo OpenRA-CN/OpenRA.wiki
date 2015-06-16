@@ -12,6 +12,7 @@ Next release
 * Fixed content installation failures on Windows while music is playing. [[#8119](https://github.com/OpenRA/OpenRA/pull/8119)]
 * Added ability to send units to a repair pad using the wrench button. [[#8056](https://github.com/openra/openra/pull/8056)]
 * Added player and server name sanitation. [[#8137](https://github.com/OpenRA/OpenRA/pull/8137)]
+* Added UI skin support to the DropDownButtonWidget separator. [[#8472](https://github.com/OpenRA/OpenRA/pull/8472)]
 * Changed the battlefield news applet to open instead of blinking when there is a new entry. [[#8370](https://github.com/openra/openra/pull/8370)]
 * Changed the player color validation to be more strict. [[#8380](https://github.com/openra/openra/pull/8380)]
 * Removed the ability to change player name and color outside the main menu and lobby. [[#8342](https://github.com/OpenRA/OpenRA/pull/8342)]
