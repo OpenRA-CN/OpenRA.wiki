@@ -4,7 +4,7 @@ Upgrades are implemented by
 * first identifying the actor which will be using the modifiable behavior.
 * If the fundamental behavior is already implemented in an actor's trait, consider modifying the trait to work with the upgrade system. Otherwise create a new trait that will implement the fundamental and modified behavior using the upgrade system.
 * The trait, that will define the upgradable behavior, will need to implement the `IUpgradable` interface.
-* The behavior of the upgradable trait is to be made dependent on any number (usually one, but may be more if deemed necessary) of non-negative (usually small) integer parameters. These parameters are called upgrades in the continuation. Upgradable traits may specify upper bounds for the upgrades to signal absence of modified behavior for out-of-bounds values. Note that these upper bounds are allowed to change in time.
+* The behavior of the upgradable trait is to be made dependent on some number (usually one, but may be more if deemed necessary) of non-negative (usually small) integer parameters. These parameters are called upgrades in the continuation. Upgradable traits may specify upper bounds for the upgrades to signal absence of modified behavior for out-of-bounds values. Note that these upper bounds are allowed to change in time.
 
 As a simple example, consider implementing a trait that provides upgradable firepower for an armed unit. The used upgrade might be called `firepower` and its upper bound set to `4`. The trait would then use the current value of the upgrade `firepower` to decide by how much to modify the unit's weapon's damage, e.g.
 * if `firepower == 0`, do not modify;
