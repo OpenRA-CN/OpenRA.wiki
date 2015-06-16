@@ -27,7 +27,7 @@ Upgradable traits are also referred to as upgrade consumers.
 
 * `GainsStatUpgrades` trait
 
-	The above `firepower` example is actually one taken from this trait. Similar functionality is present in this trait using upgrades `damage`, `speed`, `reload` and `inaccuracy`.
+	The above `firepower` example is actually one taken from this trait. Similar functionality is present in this trait using the `damage`, `speed`, `reload` and `inaccuracy` upgrades.
 
 * `UpgradableTrait` class
 
