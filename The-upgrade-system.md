@@ -73,11 +73,11 @@ Traits that interact with an actor's upgrade manager are called upgrade provider
 
 * `UpgradeActorsNear` trait
 
-	Makes the possessing actor grant upgrades to all surrounding actors.
+	Makes the possessing actor grant upgrades to surrounding actors.
 
 * `GrantUpgrade` warhead
 
-	Grants upgrades to all actors in the warhead's impact range.
+	Grants upgrades to actors in the warhead's impact range.
 
 * `GlobalUpgradable` trait
 
