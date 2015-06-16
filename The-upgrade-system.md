@@ -35,7 +35,7 @@ Upgradable traits are also referred to as upgrade consumers.
 	* either on a single non-negative bounded integer parameter defining the trait's modification level,
 	* or on a single boolean parameter defining whether or not the trait is activated.
  
-	The trait's modification level is defined as the sum of values of all upgrades that the trait uses. The latter boolean parameter is obtained as a function of the modification level. An upper bound for the modification level is normally specified which is then used to reject futher increments of the individual upgrades.
+	The trait's modification level is defined as the sum of values of all upgrades that the trait uses. The latter boolean parameter is obtained as a function of the modification level. Normally an upper bound for the modification level is specified and is used to reject further increments of the individual upgrades.
 
 * `UpgradeOverlay : UpgradableTrait`
 
