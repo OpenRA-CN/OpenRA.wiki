@@ -9,6 +9,7 @@ Next release
 * Fixed a bug where GPS icons were drawn over frozen actors for a split second. [[#8167](https://github.com/openra/openra/pull/8167)]
 * Fixed turrets not firing at fast moving targets. [[#7940](https://github.com/OpenRA/OpenRA/pull/7940)]
 * Fixed an exploit where choosing another player's color crashes the game. [[#8401](https://github.com/OpenRA/OpenRA/pull/8401)]
+* Fixed content installation failures on Windows while music is playing. [[#8119](https://github.com/OpenRA/OpenRA/pull/8119)]
 * Added ability to send units to a repair pad using the wrench button. [[#8056](https://github.com/openra/openra/pull/8056)]
 * Added player and server name sanitation. [[#8137](https://github.com/OpenRA/OpenRA/pull/8137)]
 * Changed the battlefield news applet to open instead of blinking when there is a new entry. [[#8370](https://github.com/openra/openra/pull/8370)]
@@ -45,6 +46,7 @@ Next release
 * Added a 4th variant for all fremen voices. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
 * Added an attack voice for the saboteur. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
 * Added engineer and medic/thumper prone sequences. [[#8072](https://github.com/OpenRA/OpenRA/pull/8072)]
+* Added movie installation from CD. [[#8119](https://github.com/OpenRA/OpenRA/pull/8119)]
 * Improved the mission browser layout. [[#8290](https://github.com/OpenRA/OpenRA/pull/8290)]
 * Improved shrapnel animation. [[#8411](https://github.com/OpenRA/OpenRA/pull/8411)]
 
