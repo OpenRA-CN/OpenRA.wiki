@@ -17,7 +17,7 @@ For values of `firepower > 4` there would be no change of behavior with respect 
 
 ### Implementation: upgradable trait
 
-The upgradable trait specifies the names of upgrades it wishes to use through the `UpgradeTypes` property. It specifies the upper bounds for these upgrades during calls to the function `AcceptsUpgradeLevel` by saying whether or not the proposed value (passed as an argument) for the upgrade is within the usable range or not. When any of the upgrades has its value changed, the trait is notified of changes through the `UpgradeLevelChanged` method.
+The upgradable trait specifies the names of upgrades it wishes to use through the `UpgradeTypes` property. It specifies the upper bounds for these upgrades during calls to the function `AcceptsUpgradeLevel` by saying whether or not the proposed value (passed as an argument) for the upgrade is within the usable range. When any of the upgrades has its value changed, the trait is notified of changes through the `UpgradeLevelChanged` method.
 
 Note that upgrades are parameters defined on the actor level. Thus at a given point in time all upgradable traits using upgrades with the same name will see the same value of the upgrade (through the notification method). The obvious exception are traits for which the upgrade's value is at that moment out-of-bounds.
 
