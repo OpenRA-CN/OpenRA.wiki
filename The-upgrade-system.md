@@ -1,7 +1,7 @@
 ### The basic idea
 
 Upgrades are implemented by
-* first identifying the actor which will be using the modifyiable behavior.
+* first identifying the actor which will be using the modifiable behavior.
 * If the fundamental behavior is already implemented in an actor's trait, consider modifying the trait to work with the upgrade system. Otherwise create a new trait that will implement the fundamental and modified behavior using the upgrade system.
 * The trait, that will define the upgradable behavior, will need to implement the `IUpgradable` interface.
 * The behavior of the upgradable trait is to be made dependent on any number (usually one, but may be more if deemed necessary) of non-negative (usually small) integer parameters. These parameters are called upgrades in the continuation. Upgradable traits may specify upper bounds for the upgrades to signal absence of modified behavior for out-of-bounds values. Note that these upper bounds are allowed to change in time.
@@ -33,9 +33,9 @@ Upgradable traits are also referred to as upgrade consumers.
 
 	This class is imagined as a base class for upgradable traits that might not wish to use the full parameter flexibility as described above, but only wish to depend
 	* either on a single non-negative bounded integer parameter defining the trait's modification level,
-	* or on a single boolean parameter defining whether or not the trait is activated.
+	* or on a single Boolean parameter defining whether or not the trait is activated.
  
-	The trait's modification level is defined as the sum of values of all upgrades that the trait uses. The latter boolean parameter is obtained as a function of the modification level. Normally an upper bound for the modification level is specified and is used to reject further increments of the individual upgrades.
+	The trait's modification level is defined as the sum of values of all upgrades that the trait uses. The latter Boolean parameter is obtained as a function of the modification level. Normally an upper bound for the modification level is specified and is used to reject further increments of the individual upgrades.
 
 * `UpgradeOverlay : UpgradableTrait`
 
@@ -61,7 +61,7 @@ To change the value of an upgrade for an actor, it is necessary to call that act
 
 To temporarily increment the value of an upgrade for an actor, use `UpgradeManager.GrantTimedUpgrade`. To receive notification on the remaining duration of the timed upgrade, use `UpgradeManager.RegisterWatcher`.
 
-To check if incrementing a given upgrade would leave at least one actor's upgrade consumer with non-violated corresponding upper bound, use `UpgradeManager.AcceptsUpgrade`.
+To check if granting a certain upgrade would leave at least one upgrade consumer with non-violated corresponding upper bound, use `UpgradeManager.AcceptsUpgrade`.
 
 ### Examples: upgrade providers
 
@@ -69,7 +69,7 @@ Traits that interact with an actor's upgrade manager are called upgrade provider
 
 * `GrantUpgradePower` trait
 
-	Defines a support power that, when charged, grants upgrades to targted actors.
+	Defines a support power that, when charged, grants upgrades to targeted actors.
 
 * `UpgradeActorsNear` trait
 
