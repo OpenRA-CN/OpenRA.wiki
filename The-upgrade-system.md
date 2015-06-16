@@ -61,7 +61,7 @@ To change the value of an upgrade for an actor, it is necessary to call that act
 
 To temporarily increment the value of an upgrade for an actor, use `UpgradeManager.GrantTimedUpgrade`. To receive notification on the remaining duration of the timed upgrade, use `UpgradeManager.RegisterWatcher`.
 
-To check for a given upgrade if incrementing it would leave at least one actor's upgrade consumer with non-violated corresponding upper bound, use `UpgradeManager.AcceptsUpgrade`.
+To check if incrementing a given upgrade would leave at least one actor's upgrade consumer with non-violated corresponding upper bound, use `UpgradeManager.AcceptsUpgrade`.
 
 ### Examples: upgrade providers
 
