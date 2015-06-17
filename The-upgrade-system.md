@@ -57,7 +57,7 @@ Upgradable traits are also referred to as upgrade consumers.
 
 The upgrades' values are handled exclusively by the actor's `UpgradeManager` trait. The upgradable traits attached to an actor without this trait will not be used and are considered bogus.
 
-To change the value of an upgrade for an actor, it is necessary to call that actor's `UpgradeManager.GrantUpgrade` and `UpgradeManager.RevokeUpgrade` in order to increment or decrement, respectively, the upgrade's value. It is not possible for a calling object to revoke more upgrades than it had granted. Consequently, upgrades cannot have negative values.
+To change the value of an upgrade for an actor, it is necessary to call that actor's `UpgradeManager.GrantUpgrade` and `UpgradeManager.RevokeUpgrade` in order to increment or decrement, respectively, the upgrade's value. It is not possible for a calling object to revoke more upgrades than it had granted. Consequently, upgrades will never have negative values.
 
 To temporarily increment the value of an upgrade for an actor, use `UpgradeManager.GrantTimedUpgrade`. To receive notification on the remaining duration of the timed upgrade, use `UpgradeManager.RegisterWatcher`.
 
