@@ -21,6 +21,7 @@ Next release
 **Red Alert**
 
 * Fixed skipped heal/repair animations from medic/mechanic. [[#8265](https://github.com/OpenRA/OpenRA/pull/8265)]
+* Fixed a visual glitch in the mission "Intervention!". [[#8453](https://github.com/OpenRA/OpenRA/pull/8453)]
 * Added status message display to several missions. [[#8273](https://github.com/openra/openra/pull/8273), [#8350](https://github.com/OpenRA/OpenRA/pull/8350)]
 * Removed "Enemy detected" warnings from missions. [[#8352](https://github.com/openra/openra/pull/8352)]
 * Changed some tooltip descriptions. [[#8277](https://github.com/OpenRA/OpenRA/pull/8277)]
@@ -29,6 +30,7 @@ Next release
 
 * Fixed infantry not going visually prone. [[#8072](https://github.com/OpenRA/OpenRA/pull/8072)]
 * Fixed inconsistent punctuation in mission objective descriptions. [[#8356](https://github.com/openra/openra/pull/8356)]
+* Fixed  visual glitches in the maps "Chokepoint, "Haos Ridges", "The Hot Box", "Instant Karma" and "Into the River Below". [[#8453](https://github.com/OpenRA/OpenRA/pull/8453)]
 * Added missions Nod06b and Nod06c. [[#8199](https://github.com/openra/openra/pull/8199), [#8250](https://github.com/openra/openra/pull/8250), [#8359](https://github.com/OpenRA/OpenRA/pull/8359)]
 * Changed light tank HP to 350 from 360 and damage vs heavy to 90 from 100. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
 * Changed bike price to 500 from 600 credits. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
