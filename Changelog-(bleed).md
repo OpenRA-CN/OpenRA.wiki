@@ -90,3 +90,9 @@ Next release
 * Added a non-default release profile to the solution, and added a way to disable debug builds using the Makefile. [[#8282](https://github.com/openra/openra/pull/8282)]
 * Added checks for OpenRA.Utility.exe in the makefile to prevent errors when the utility isn't compiled. [[#8415](https://github.com/OpenRA/OpenRA/pull/8415)]
 * Improved shell scripts and Makefile to be more POSIX compliant and compatible with non-Linux UNIX systems in general. [[#8405](https://github.com/openra/openra/pull/8405), [#8428](https://github.com/openra/openra/pull/8428), [#8431](https://github.com/openra/openra/pull/8431)]
+
+**Dedicated Server**
+
+* Parametrized the example dedicated server launch script for Unix systems. [[#8413](https://github.com/OpenRA/OpenRA/pull/8413)]
+* Fixed `AllowPortForward` being enabled by default in the dedicated server launch script. [[#8413](https://github.com/OpenRA/OpenRA/pull/8413)]
+* Fixed `AdvertiseOnline` being disabled by default in the dedicated server launch script. [[#8413](https://github.com/OpenRA/OpenRA/pull/8413)]
