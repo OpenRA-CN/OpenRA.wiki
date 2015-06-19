@@ -17,7 +17,7 @@ Next release
 * Changed the player color validation to be more strict. [[#8380](https://github.com/openra/openra/pull/8380)]
 * Removed the ability to change player name and color outside the main menu and lobby. [[#8342](https://github.com/OpenRA/OpenRA/pull/8342)]
 * Improved the selection logic by adding selection classes. [[#8212](https://github.com/OpenRA/OpenRA/pull/8212)]
-* Improved selection logic and selection decorations. [[#8388](https://github.com/OpenRA/OpenRA/pull/8388)]
+* Improved selection logic and selection decorations configurability. [[#8388](https://github.com/OpenRA/OpenRA/pull/8388)]
 
 **Red Alert**
 
