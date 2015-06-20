@@ -24,6 +24,7 @@ Next release
 * Fixed skipped heal/repair animations from medic/mechanic. [[#8265](https://github.com/OpenRA/OpenRA/pull/8265)]
 * Fixed a visual glitch in the mission "Intervention!". [[#8453](https://github.com/OpenRA/OpenRA/pull/8453)]
 * Added status message display to several missions. [[#8273](https://github.com/openra/openra/pull/8273), [#8350](https://github.com/OpenRA/OpenRA/pull/8350)]
+* Added a new singleplayer mission: Soviet05. [[#8484](https://github.com/OpenRA/OpenRA/pull/8484)]
 * Removed "Enemy detected" warnings from missions. [[#8352](https://github.com/openra/openra/pull/8352)]
 * Changed some tooltip descriptions. [[#8277](https://github.com/OpenRA/OpenRA/pull/8277)]
 
