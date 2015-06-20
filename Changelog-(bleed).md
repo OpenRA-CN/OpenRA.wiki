@@ -79,6 +79,10 @@ Next release
 * Deprecated `RenderUnitReload`, use `RenderSprites` plus `WithAttackAnimation` and `AutoSelectionSize` instead. [[#8171](https://github.com/OpenRA/OpenRA/pull/8171/)]
 * Deprecated `RenderUnitFlying`, use `RenderSprites` plus `WithMoveAnimation` and `AutoSelectionSize` instead. [[#8171](https://github.com/OpenRA/OpenRA/pull/8171/)]
 
+**Map Editor**
+
+* Removed the external map editor. [[#8511](https://github.com/openra/openra/pull/8511)]
+
 **Packaging & Utility**
 
 * Fixed `make dependencies` not working correctly on *BSD operating systems. [[#8408](https://github.com/openra/openra/pull/8408)]
