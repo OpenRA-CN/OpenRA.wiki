@@ -87,6 +87,7 @@ Next release
 * Added a lint check for invalid `DeathAnimations`. [[#8286](https://github.com/OpenRA/OpenRA/pull/8286)]
 * Added a lint check for invalid `Owner` entries in actor references. [[#8308](https://github.com/openra/openra/pull/8308)]
 * Added a lint check for Neutral players having allies or enemies defined. [[#8309](https://github.com/OpenRA/OpenRA/pull/8309)]
+* Added a lint check for missing voice definitions. [[#8412](https://github.com/openra/openra/pull/8412)]
 * Added namespace information to the trait documentation. [[#8433](https://github.com/openra/openra/pull/8433)]
 * Added a non-default release profile to the solution, and added a way to disable debug builds using the Makefile. [[#8282](https://github.com/openra/openra/pull/8282)]
 * Added checks for OpenRA.Utility.exe in the makefile to prevent errors when the utility isn't compiled. [[#8415](https://github.com/OpenRA/OpenRA/pull/8415)]
