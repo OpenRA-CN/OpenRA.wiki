@@ -24,7 +24,6 @@ The following list is a work in progress, and may be out of date.
 - Renaming game-specific trait names (such as IronCurtain or Chronoshift) to generic names (such as Shield or Teleport). [[#6336](https://github.com/OpenRA/OpenRA/issues/6336)]
 - Moving file parsers for assets and asset containers into mod code to allow other projects to implement their own file types.
 - Move the mod-specific asset installation code into our common mod chooser.
-- Implement a new map editor that uses the same rendering code as regular gameplay [[#4496](https://github.com/OpenRA/OpenRA/issues/4496)].
 - Improve support for map scripting by exposing more useful gameplay features to the lua scripts.
 
 ### Tiberian Dawn and Red Alert
@@ -45,5 +44,4 @@ The next major step in OpenRA is to add support for the "second generation" West
 
 - Add support for TS/RA2 tilesets and height-mapped terrain [[#5350](https://github.com/OpenRA/OpenRA/issues/5350)]
 - Rewrite the graphics renderer to support the depth-buffer manipulation required by TS/RA2.
-- Add support for global lighting effects (implemented using a palette modifier).
 - Implement support for actor-specific logic (subterranean units, laser walls, gates, etc).
