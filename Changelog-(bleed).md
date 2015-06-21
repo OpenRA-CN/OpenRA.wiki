@@ -26,8 +26,8 @@ Next release
 * Fixed infantry take cover prone sequence clashes with other sequence modifying traits. [[#8497](https://github.com/OpenRA/OpenRA/pull/8497)]
 * Added status message display to several missions. [[#8273](https://github.com/openra/openra/pull/8273), [#8350](https://github.com/OpenRA/OpenRA/pull/8350)]
 * Added a new singleplayer mission: Soviet05. [[#8484](https://github.com/OpenRA/OpenRA/pull/8484)]
-* Removed "Enemy detected" warnings from missions. [[#8352](https://github.com/openra/openra/pull/8352)]
 * Changed some tooltip descriptions. [[#8277](https://github.com/OpenRA/OpenRA/pull/8277)]
+* Removed "Enemy detected" warnings. [[#8352](https://github.com/openra/openra/pull/8352), [#8524](https://github.com/openra/openra/pull/8524)]
 
 **Tiberian Dawn**
 
@@ -57,6 +57,7 @@ Next release
 * Added movie installation from CD. [[#8119](https://github.com/OpenRA/OpenRA/pull/8119)]
 * Improved the mission browser layout. [[#8290](https://github.com/OpenRA/OpenRA/pull/8290)]
 * Improved shrapnel animation. [[#8411](https://github.com/OpenRA/OpenRA/pull/8411)]
+* Removed "Enemy detected" warnings. [[#8524](https://github.com/openra/openra/pull/8524)]
 
 **Engine / Modding**
 
