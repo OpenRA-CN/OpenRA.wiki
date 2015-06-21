@@ -35,6 +35,9 @@ If you are sure that none of the above issues apply, create a forum thread or se
 ## Unable to load DLL - System.DllNotFoundException
 Download the [external dependencies](Requirements) and extract them into the main OpenRA folder.
 
+## DllNotFoundException: Unable to load DLL 'freetype6.dll'
+This one is a bit confusing and misleading. You need to have the [Visual C++ 2010 redistributable](http://www.microsoft.com/en-us/download/details.aspx?id=5555) installed.
+
 # Nobody can join my online game!
 For others to join your game, you must forward a port in your router for them to connect to. By default, OpenRA uses TCP port 1234. You can test this on sites like [canyouseeme.org](http://canyouseeme.org/) yourself.
 
