@@ -84,6 +84,7 @@ Next release
 
 **Map Editor**
 
+* Fixed not correctly updating the map preview cache when saving maps. [[#8519](https://github.com/openra/openra/pull/8519)]
 * Removed the external map editor. [[#8511](https://github.com/openra/openra/pull/8511)]
 
 **Packaging & Utility**
