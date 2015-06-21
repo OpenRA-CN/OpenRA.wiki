@@ -23,6 +23,7 @@ Next release
 
 * Fixed skipped heal/repair animations from medic/mechanic. [[#8265](https://github.com/OpenRA/OpenRA/pull/8265)]
 * Fixed a visual glitch in the mission "Intervention!". [[#8453](https://github.com/OpenRA/OpenRA/pull/8453)]
+* Fixed infantry take cover prone sequence clashes with other sequence modifying traits. [[#8497](https://github.com/OpenRA/OpenRA/pull/8497)]
 * Added status message display to several missions. [[#8273](https://github.com/openra/openra/pull/8273), [#8350](https://github.com/OpenRA/OpenRA/pull/8350)]
 * Added a new singleplayer mission: Soviet05. [[#8484](https://github.com/OpenRA/OpenRA/pull/8484)]
 * Removed "Enemy detected" warnings from missions. [[#8352](https://github.com/openra/openra/pull/8352)]
@@ -31,6 +32,7 @@ Next release
 **Tiberian Dawn**
 
 * Fixed infantry not going visually prone. [[#8072](https://github.com/OpenRA/OpenRA/pull/8072)]
+* Fixed infantry take cover prone sequence clashes with other sequence modifying traits. [[#8497](https://github.com/OpenRA/OpenRA/pull/8497)]
 * Fixed inconsistent punctuation in mission objective descriptions. [[#8356](https://github.com/openra/openra/pull/8356)]
 * Fixed  visual glitches in the maps "Chokepoint, "Haos Ridges", "The Hot Box", "Instant Karma" and "Into the River Below". [[#8453](https://github.com/OpenRA/OpenRA/pull/8453)]
 * Added missions Nod06b and Nod06c. [[#8199](https://github.com/openra/openra/pull/8199), [#8250](https://github.com/openra/openra/pull/8250), [#8359](https://github.com/OpenRA/OpenRA/pull/8359)]
@@ -46,6 +48,7 @@ Next release
 * Fixed attack voices not playing. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
 * Fixed grenadier sequences offset to match other infantry. [[#8072](https://github.com/OpenRA/OpenRA)]
 * Fixed selecting units by type not working properly for starport units. [[#8212](https://github.com/OpenRA/OpenRA/pull/8212)]
+* Fixed infantry take cover prone sequence clashes with other sequence modifying traits. [[#8497](https://github.com/OpenRA/OpenRA/pull/8497)]
 * Added units being transported to repair pads by Carryalls. [[#8056](https://github.com/openra/openra/pull/8056)]
 * Added missions Atreides01a and Atreides01b. [[#8117](https://github.com/OpenRA/OpenRA/pull/8117), [#8292](https://github.com/openra/openra/pull/8292), [#8157](https://github.com/OpenRA/OpenRA/pull/8157)]
 * Added a 4th variant for all fremen voices. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
