@@ -99,7 +99,8 @@ Next release
 * Added a lint check for missing sequence definitions. [[#7709](https://github.com/openra/openra/pull/7709)]
 * Added namespace information to the trait documentation. [[#8433](https://github.com/openra/openra/pull/8433)]
 * Added a non-default release profile to the solution, and added a way to disable debug builds using the Makefile. [[#8282](https://github.com/openra/openra/pull/8282)]
-* Added checks for OpenRA.Utility.exe in the makefile to prevent errors when the utility isn't compiled. [[#8415](https://github.com/OpenRA/OpenRA/pull/8415)]
+* Added checks for OpenRA.Utility.exe in the Windows make script to prevent errors when the utility isn't compiled. [[#8415](https://github.com/OpenRA/OpenRA/pull/8415)]
+* Added a FreeBSD rc.d script for running dedicated servers. [[#8424](https://github.com/OpenRA/OpenRA/pull/8424)]
 * Improved shell scripts and Makefile to be more POSIX compliant and compatible with non-Linux UNIX systems in general. [[#8405](https://github.com/openra/openra/pull/8405), [#8428](https://github.com/openra/openra/pull/8428), [#8431](https://github.com/openra/openra/pull/8431)]
 
 **Dedicated Server**
