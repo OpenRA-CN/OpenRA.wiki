@@ -1,12 +1,8 @@
-OpenRA comes with a easy to understand standalone map editor: `OpenRA.Editor.exe`. With this tool you can create new or edit maps that already exist. It needs the graphical assets so be sure to start the game for the first time to install those properly. **Note:** The editor will look glitchy on Linux and crash on Mac OS X because it relies on WinForms. You will also notice various rendering problems on all platforms.
+OpenRA comes with a easy to understand ingame map editor. You can access it from the main menu: `-> Extras -> Map Editor`. With this tool you can create new or edit maps that already exist.
 
-![Screenshot](http://i.imgur.com/ifuWOA1.png)
+![Screenshot](http://i.imgur.com/zkcoXkT.png)
 
-It has a drag and drop interface which should be intuitive and self-explaining except some functions:
-
-* `Map` - `Fix Open Areas` will randomize the 1x1 tiles to make them look less wallpaper like.
-* `Map` - `Setup Default Players` will create a multiplayer slot for every spawnpoint placed.
-
+It has a drag and drop interface which should be intuitive.
 You can middle mouse drag to move and use the mouse wheel to zoom in and out.
 
 ## Converting maps for the original games to the OpenRA map format
