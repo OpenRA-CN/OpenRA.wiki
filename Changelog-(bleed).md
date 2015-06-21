@@ -78,7 +78,7 @@ Next release
 * Added upgrade support for several more traits. [[#8090](https://github.com/OpenRA/OpenRA/pull/8090)]
 * Added a `WithRankDecoration` trait. [[#8300](https://github.com/OpenRA/OpenRA/pull/8300)]
 * Added support for individual cameo icon palettes. [[#8464](https://github.com/OpenRA/OpenRA/pull/8464)]
-* Improved the shroud renderer. [[#8337](https://github.com/openra/openra/pull/8337), [#8432](https://github.com/openra/openra/pull/8432), [#8474](https://github.com/OpenRA/OpenRA/pull/8474), [#8477](https://github.com/openra/openra/pull/8477)]
+* Improved the shroud renderer. [[#8337](https://github.com/openra/openra/pull/8337), [#8432](https://github.com/openra/openra/pull/8432), [#8474](https://github.com/OpenRA/OpenRA/pull/8474), [#8477](https://github.com/openra/openra/pull/8477), [#8479](https://github.com/OpenRA/OpenRA/pull/8479)]
 * Changed the news button in the main menu to be optional for mods. [[#8259](https://github.com/OpenRA/OpenRA/pull/8259)]
 * Changed the `Cursor` definitions for the `IonCannonPower` and `NukePower` to not be pre-defined anymore. [[#8070](https://github.com/openra/openra/pull/8070)]
 * Deprecated `RenderSimple`, use `RenderSprites` plus `WithSpriteBody` and `AutoSelectionSize` instead. [[#8171](https://github.com/OpenRA/OpenRA/pull/8171/)]
