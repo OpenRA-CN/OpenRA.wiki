@@ -25,6 +25,7 @@ Next release
 * Fixed a visual glitch in the mission "Intervention!". [[#8453](https://github.com/OpenRA/OpenRA/pull/8453)]
 * Fixed infantry take cover prone sequence clashes with other sequence modifying traits. [[#8497](https://github.com/OpenRA/OpenRA/pull/8497)]
 * Fixed wrong wording in mission objective descriptions. [[#8509](https://github.com/OpenRA/OpenRA/pull/8509)]
+* Fixed the demo truck explosion not affecting the actor that killed the demo truck. [[#8550](https://github.com/openra/openra/pull/8550)]
 * Added status message display to several missions. [[#8273](https://github.com/openra/openra/pull/8273), [#8350](https://github.com/OpenRA/OpenRA/pull/8350)]
 * Added a new singleplayer mission: Soviet05. [[#8484](https://github.com/OpenRA/OpenRA/pull/8484)]
 * Changed some tooltip descriptions. [[#8277](https://github.com/OpenRA/OpenRA/pull/8277)]
