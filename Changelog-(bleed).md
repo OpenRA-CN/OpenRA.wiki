@@ -112,6 +112,7 @@ Next release
 
 **Dedicated Server**
 
+* Added server messages output to the command-line console. [[#7851](https://github.com/OpenRA/OpenRA/pull/7851)]
 * Parametrized the example dedicated server launch script for Unix systems. [[#8413](https://github.com/OpenRA/OpenRA/pull/8413)]
 * Fixed `AllowPortForward` being enabled by default in the dedicated server launch script. [[#8413](https://github.com/OpenRA/OpenRA/pull/8413)]
 * Fixed `AdvertiseOnline` being disabled by default in the dedicated server launch script. [[#8413](https://github.com/OpenRA/OpenRA/pull/8413)]
