@@ -52,6 +52,7 @@ Next release
 * Fixed grenadier sequences offset to match other infantry. [[#8072](https://github.com/OpenRA/OpenRA)]
 * Fixed selecting units by type not working properly for starport units. [[#8212](https://github.com/OpenRA/OpenRA/pull/8212)]
 * Fixed infantry take cover prone sequence clashes with other sequence modifying traits. [[#8497](https://github.com/OpenRA/OpenRA/pull/8497)]
+* Fixed the victory condition in nod05. [[#8561](https://github.com/OpenRA/OpenRA/pull/8561)]
 * Added units being transported to repair pads by Carryalls. [[#8056](https://github.com/openra/openra/pull/8056)]
 * Added missions Atreides01a and Atreides01b. [[#8117](https://github.com/OpenRA/OpenRA/pull/8117), [#8292](https://github.com/openra/openra/pull/8292), [#8157](https://github.com/OpenRA/OpenRA/pull/8157)]
 * Added a 4th variant for all fremen voices. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
