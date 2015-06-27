@@ -28,6 +28,7 @@ Next release
 * Fixed the demo truck explosion not affecting the actor that killed the demo truck. [[#8550](https://github.com/openra/openra/pull/8550)]
 * Added status message display to several missions. [[#8273](https://github.com/openra/openra/pull/8273), [#8350](https://github.com/OpenRA/OpenRA/pull/8350)]
 * Added a new singleplayer mission: Soviet05. [[#8484](https://github.com/OpenRA/OpenRA/pull/8484)]
+* Added a mission to the campaign: Soviet02a [[#8285](https://github.com/OpenRA/OpenRA/pull/8285)]
 * Changed some tooltip descriptions. [[#8277](https://github.com/OpenRA/OpenRA/pull/8277)]
 * Removed "Enemy detected" warnings. [[#8352](https://github.com/openra/openra/pull/8352), [#8524](https://github.com/openra/openra/pull/8524)]
 
