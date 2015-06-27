@@ -104,6 +104,7 @@ Next release
 * Added a lint check for Neutral players having allies or enemies defined. [[#8309](https://github.com/OpenRA/OpenRA/pull/8309)]
 * Added a lint check for missing voice definitions. [[#8412](https://github.com/openra/openra/pull/8412)]
 * Added a lint check for missing sequence definitions. [[#7709](https://github.com/openra/openra/pull/7709)]
+* Added a lint check for unused and not grantable upgrades. [[#8321](https://github.com/openra/openra/pull/8321)]
 * Added namespace information to the trait documentation. [[#8433](https://github.com/openra/openra/pull/8433)]
 * Added a non-default release profile to the solution, and added a way to disable debug builds using the Makefile. [[#8282](https://github.com/openra/openra/pull/8282)]
 * Added checks for OpenRA.Utility.exe in the Windows make script to prevent errors when the utility isn't compiled. [[#8415](https://github.com/OpenRA/OpenRA/pull/8415)]
