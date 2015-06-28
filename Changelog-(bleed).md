@@ -11,6 +11,7 @@ Next release
 * Fixed an exploit where choosing another player's color crashes the game. [[#8401](https://github.com/OpenRA/OpenRA/pull/8401)]
 * Fixed content installation failures on Windows while music is playing. [[#8119](https://github.com/OpenRA/OpenRA/pull/8119)]
 * Fixed actors not losing their target when it moves under fog or shroud. [[#8084](https://github.com/OpenRA/OpenRA/pull/8084)]
+* Fixed upgrades not being applied when the trait order is not right. [[#8586](https://github.com/OpenRA/OpenRA/pull/8586)]
 * Added ability to send units to a repair pad using the wrench button. [[#8056](https://github.com/openra/openra/pull/8056)]
 * Added the ability to take ingame screenshots with a configurable hotkey. [[#7930](https://github.com/OpenRA/OpenRA/pull/7930)]
 * Added player and server name sanitation. [[#8137](https://github.com/OpenRA/OpenRA/pull/8137)]
