@@ -77,6 +77,7 @@ Next release
 * Added support for displaying permanent text messages to the Lua API [[#8191](https://github.com/openra/openra/pull/8191)]
 * Added more player properties to the Lua API. [[#8273](https://github.com/openra/openra/pull/8273)]
 * Added facing constants for the eight (inter-)cardinal directions to the Lua API. [[#8275](https://github.com/openra/openra/pull/8275)]
+* Added demolishing to the Lua API. [[#8576](https://github.com/OpenRA/OpenRA/pull/8576)]
 * Added groundwork for allowing map bounds to change dynamically. [[#8221](https://github.com/openra/openra/pull/8221), [#8299](https://github.com/OpenRA/OpenRA/pull/8299)]
 * Added upgrade support for several more traits. [[#8090](https://github.com/OpenRA/OpenRA/pull/8090)]
 * Added a `WithRankDecoration` trait. [[#8300](https://github.com/OpenRA/OpenRA/pull/8300)]
