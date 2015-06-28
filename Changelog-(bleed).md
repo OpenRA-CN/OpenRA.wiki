@@ -72,7 +72,6 @@ Next release
 * Fixed actors not properly cleaning up their state upon destruction under certain circumstances. [[#8226](https://github.com/openra/openra/pull/8226), [#8536](https://github.com/OpenRA/OpenRA/pull/8536), [#8529](https://github.com/OpenRA/OpenRA/pull/8529)]
 * Fixed division by zero bugs. [[#8325](https://github.com/openra/openra/pull/8325), [#8422](https://github.com/openra/openra/pull/8422)]
 * Fixed using an ill-suited variable as a lock. [[#8425](https://github.com/openra/openra/pull/8425)]
-* Fixed map cordon tiles not being visible in the ingame map editor. [[#8430](https://github.com/OpenRA/OpenRA/pull/8430)]
 * Fixed errors in the screen bounds calculation. [[#8518](https://github.com/openra/openra/pull/8518)]
 * Added HSLColor support to the Lua API. [[#8191](https://github.com/openra/openra/pull/8191), [#8273](https://github.com/openra/openra/pull/8273)]
 * Added support for displaying permanent text messages to the Lua API [[#8191](https://github.com/openra/openra/pull/8191)]
@@ -97,6 +96,7 @@ Next release
 **Map Editor**
 
 * Fixed not correctly updating the map preview cache when saving maps. [[#8519](https://github.com/openra/openra/pull/8519)]
+* Fixed map cordon tiles not being visible in the ingame map editor. [[#8430](https://github.com/OpenRA/OpenRA/pull/8430)]
 * Removed the external map editor. [[#8511](https://github.com/openra/openra/pull/8511)]
 
 **Packaging & Utility**
