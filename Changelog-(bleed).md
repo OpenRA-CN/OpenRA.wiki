@@ -97,6 +97,7 @@ Next release
 
 * Fixed not correctly updating the map preview cache when saving maps. [[#8519](https://github.com/openra/openra/pull/8519)]
 * Fixed map cordon tiles not being visible in the ingame map editor. [[#8430](https://github.com/OpenRA/OpenRA/pull/8430)]
+* Fixed inconsistent tooltip texts between actor palette and editor world. [[#8556](https://github.com/OpenRA/OpenRA/pull/8556)]
 * Removed the external map editor. [[#8511](https://github.com/openra/openra/pull/8511)]
 
 **Packaging & Utility**
