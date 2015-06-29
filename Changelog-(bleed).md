@@ -1,2 +1,8 @@
 This is the changelog for the development branch. The changelog for the latest stable release is [here](Changelog). Archived changelogs from previous releases can be found on the [historical changelogs](Historical-Changelogs) page
 
+Next release
+------------
+
+**Packaging & Utility**
+
+* Added automated uploads to Coverity Scan to the CI builds. [[#8313](https://github.com/openra/openra/pull/8313)]
