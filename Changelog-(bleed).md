@@ -3,6 +3,11 @@ This is the changelog for the development branch. The changelog for the latest s
 Next release
 ------------
 
+**General Improvements**
+
+* Added support for customizing objective descriptions. [[#8590](https://github.com/OpenRA/OpenRA/pull/8590)]
+* Fixed unnecessary blinking of the options button in non-mission type maps. [[#8590](https://github.com/OpenRA/OpenRA/pull/8590)]
+
 **Packaging & Utility**
 
 * Added automated uploads to Coverity Scan to the CI builds. [[#8313](https://github.com/openra/openra/pull/8313)]
