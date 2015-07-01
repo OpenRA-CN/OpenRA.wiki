@@ -21,3 +21,7 @@ Next release
 **Packaging & Utility**
 
 * Added automated uploads to Coverity Scan to the CI builds. [[#8313](https://github.com/openra/openra/pull/8313)]
+
+**Engine**
+
+* Fixed more possible NREs discovered by Coverity. [[#8612](https://github.com/OpenRA/OpenRA/pull/8612)]
