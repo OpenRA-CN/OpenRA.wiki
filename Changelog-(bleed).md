@@ -25,3 +25,4 @@ Next release
 **Engine**
 
 * Fixed more possible NREs discovered by Coverity. [[#8612](https://github.com/OpenRA/OpenRA/pull/8612)]
+* Added an infiltrate function to the Lua API. [[#8416](https://github.com/OpenRA/OpenRA/pull/8416)]
