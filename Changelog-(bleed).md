@@ -10,6 +10,10 @@ Next release
 * Fixed unnecessary blinking of the options button in non-mission type maps. [[#8590](https://github.com/OpenRA/OpenRA/pull/8590)]
 * Fixed range circle not being visible to allies and spectators. [[#8589](https://github.com/OpenRA/OpenRA/pull/8589)]
 
+**Red Alert**
+
+* Added new challenging difficulties to Allies05 including a no-bridgehead mode. [[#8359](https://github.com/OpenRA/OpenRA/pull/8359)]
+
 **Tiberian Dawn**
 
 * Changed the content installation dialog to be consistent with the other mods. [[#8585](https://github.com/openra/openra/pull/8585)]
