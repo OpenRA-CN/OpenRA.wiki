@@ -30,7 +30,8 @@ Next release
 
 * Added automated uploads to Coverity Scan to the CI builds. [[#8313](https://github.com/openra/openra/pull/8313)]
 
-**Engine**
+**Engine / Modding**
 
 * Fixed more possible NREs discovered by Coverity. [[#8612](https://github.com/OpenRA/OpenRA/pull/8612)]
-* Added an infiltrate function to the Lua API. [[#8416](https://github.com/OpenRA/OpenRA/pull/8416)]
+* Added an Infiltrate function to the Lua API. [[#8416](https://github.com/OpenRA/OpenRA/pull/8416)]
+* Added a Capture function to the Lua API. [[#8614](https://github.com/OpenRA/OpenRA/pull/8614)]
