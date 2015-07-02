@@ -13,6 +13,7 @@ Next release
 **Red Alert**
 
 * Added new challenging difficulties to Allies05 including a no-bridgehead mode. [[#8359](https://github.com/OpenRA/OpenRA/pull/8359)]
+* Added the ability to detect cloaked units and enemy spies to spies. [[#8616](https://github.com/OpenRA/OpenRA/pull/8616)]
 
 **Tiberian Dawn**
 
