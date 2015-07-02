@@ -9,6 +9,7 @@ Next release
 * Added a keyboard shortcut that toggles displaying the UI. [[#8582](https://github.com/openra/openra/pull/8582)]
 * Fixed unnecessary blinking of the options button in non-mission type maps. [[#8590](https://github.com/OpenRA/OpenRA/pull/8590)]
 * Fixed range circle not being visible to allies and spectators. [[#8589](https://github.com/OpenRA/OpenRA/pull/8589)]
+* Fixed a bug in the colorpicker where it will not display properly. [[#8618](https://github.com/OpenRA/OpenRA/pull/8618)]
 
 **Red Alert**
 
