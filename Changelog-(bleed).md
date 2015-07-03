@@ -28,7 +28,7 @@ Next release
 
 **Packaging & Utility**
 
-* Added automated uploads to Coverity Scan to the CI builds. [[#8313](https://github.com/openra/openra/pull/8313)]
+* Added automated uploads to Coverity Scan to the CI builds. [[#8313](https://github.com/openra/openra/pull/8313), [#8610](https://github.com/openra/openra/pull/8610)]
 
 **Engine / Modding**
 
