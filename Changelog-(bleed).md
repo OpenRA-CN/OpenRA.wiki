@@ -24,6 +24,11 @@ Next release
 
 **Tiberian Dawn**
 
+* Fixed not every mission playing the mission accomplished audio. [[#8528](https://github.com/OpenRA/OpenRA/pull/8528)]
+* Fixed missing reinforcements have arrived announcements. [[#8528](https://github.com/OpenRA/OpenRA/pull/8528)]
+* Fixed sandbags getting crushed by defenders of the base. [[#8528](https://github.com/OpenRA/OpenRA/pull/8528)]
+* Fixed the initial camera placement in mission Mao Civil War (a). [[#8528](https://github.com/OpenRA/OpenRA/pull/8528)]
+* Added missing music tracks to many campaign missions. [[#8528](https://github.com/OpenRA/OpenRA/pull/8528)]
 * Changed the content installation dialog to be consistent with the other mods. [[#8585](https://github.com/openra/openra/pull/8585)]
 
 **Dune 2000**
