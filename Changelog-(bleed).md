@@ -29,7 +29,7 @@ Next release
 
 **Engine / Modding**
 
-* Fixed more potential NREs discovered by Coverity. [[#8612](https://github.com/OpenRA/OpenRA/pull/8612), [#8631](https://github.com/openra/openra/pull/8631)]
+* Fixed more potential NREs discovered by Coverity. [[#8612](https://github.com/OpenRA/OpenRA/pull/8612), [#8631](https://github.com/openra/openra/pull/8631), [#8645](https://github.com/openra/openra/pull/8645)]
 * Added an Infiltrate function to the Lua API. [[#8416](https://github.com/OpenRA/OpenRA/pull/8416)]
 * Added a Capture function to the Lua API. [[#8614](https://github.com/OpenRA/OpenRA/pull/8614)]
 * Added a new `VisibilityType` field to `HiddenUnderFog`, `HiddenUnderShroud` and `RevealsShroud` traits. [[#8527](https://github.com/OpenRA/OpenRA/pull/8527)]
