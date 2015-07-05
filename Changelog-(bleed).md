@@ -26,11 +26,6 @@ Next release
 
 * Changed the content installation dialog to be consistent with the other mods. [[#8585](https://github.com/openra/openra/pull/8585)]
 
-**Packaging & Utility**
-
-* Added automated uploads to Coverity Scan to the CI builds. [[#8313](https://github.com/openra/openra/pull/8313), [#8610](https://github.com/openra/openra/pull/8610)]
-* Added extra debug information to linux builds. [[#8460](https://github.com/OpenRA/OpenRA/pull/8460)]
-
 **Engine / Modding**
 
 * Fixed more potential NREs discovered by Coverity. [[#8612](https://github.com/OpenRA/OpenRA/pull/8612), [#8631](https://github.com/openra/openra/pull/8631)]
@@ -39,3 +34,9 @@ Next release
 * Added a new `VisibilityType` field to `HiddenUnderFog`, `HiddenUnderShroud` and `RevealsShroud` traits. [[#8527](https://github.com/OpenRA/OpenRA/pull/8527)]
 * Added a new lint rule to check the validity of actor footprints regarding visibility. [[#8527](https://github.com/OpenRA/OpenRA/pull/8527)]
 * Removed `RenderUnit` and inheriting traits (`RenderHarvester`, `RenderLandingCraft`). Use `WithHarvestAnimation`, `WithDockingAnimation` and `WithLandingCraftAnimation` instead. [[#8553](https://github.com/OpenRA/OpenRA/pull/8553)]
+
+**Packaging & Utility**
+
+* Added automated uploads to Coverity Scan to the CI builds. [[#8313](https://github.com/openra/openra/pull/8313), [#8610](https://github.com/openra/openra/pull/8610)]
+* Added extra debug information to linux builds. [[#8460](https://github.com/OpenRA/OpenRA/pull/8460)]
+* Changed the help screen to be a lot more readable. [[#8637](https://github.com/openra/openra/pull/8637)]
