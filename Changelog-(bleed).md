@@ -5,23 +5,23 @@ Next release
 
 **General Improvements**
 
-* Added support for customizing objective descriptions. [[#8590](https://github.com/OpenRA/OpenRA/pull/8590)]
-* Added a keyboard shortcut that toggles displaying the UI. [[#8582](https://github.com/openra/openra/pull/8582)]
-* Added a log message to a client's server.log file when that client gets kicked due to broken maps. [[#8629](https://github.com/openra/openra/pull/8629)]
 * Fixed unnecessary blinking of the options button in non-mission type maps. [[#8590](https://github.com/OpenRA/OpenRA/pull/8590)]
 * Fixed range circle not being visible to allies and spectators. [[#8589](https://github.com/OpenRA/OpenRA/pull/8589)]
 * Fixed a bug in the colorpicker where it will not display properly. [[#8618](https://github.com/OpenRA/OpenRA/pull/8618)]
+* Added support for customizing objective descriptions. [[#8590](https://github.com/OpenRA/OpenRA/pull/8590)]
+* Added a keyboard shortcut that toggles displaying the UI. [[#8582](https://github.com/openra/openra/pull/8582)]
+* Added a log message to a client's server.log file when that client gets kicked due to broken maps. [[#8629](https://github.com/openra/openra/pull/8629)]
 * Improved hotkey resolution performance. [[#8624](https://github.com/OpenRA/OpenRA/pull/8624)]
 * Improved ingame performance. [[#8625](https://github.com/OpenRA/OpenRA/pull/8625)]
 
 **Red Alert**
 
-* Added new challenging difficulties to Allies05 including a no-bridgehead mode. [[#8359](https://github.com/OpenRA/OpenRA/pull/8359)]
-* Added the ability to detect cloaked units and enemy spies to spies. [[#8616](https://github.com/OpenRA/OpenRA/pull/8616)]
-* Added DisguiseAs and DisguiseAsType functions to the Lua API. [[#8417](https://github.com/OpenRA/OpenRA/pull/8417)]
 * Fixed drop zone / hot box mini games not supporting team games. [[#8598](https://github.com/OpenRA/OpenRA/pull/8598)]
 * Fixed a crash in Soviet mission 5 (Distant Thunder). [[#8615](https://github.com/OpenRA/OpenRA/pull/8615)]
 * Fixed a visual glitch with the closing animation of the Landing Craft. [[#8642](https://github.com/OpenRA/OpenRA/pull/8642)]
+* Added new challenging difficulties to Allies05 including a no-bridgehead mode. [[#8359](https://github.com/OpenRA/OpenRA/pull/8359)]
+* Added the ability to detect cloaked units and enemy spies to spies. [[#8616](https://github.com/OpenRA/OpenRA/pull/8616)]
+* Added DisguiseAs and DisguiseAsType functions to the Lua API. [[#8417](https://github.com/OpenRA/OpenRA/pull/8417)]
 
 **Tiberian Dawn**
 
