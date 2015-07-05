@@ -11,6 +11,7 @@ Next release
 * Fixed range circle not being visible to allies and spectators. [[#8589](https://github.com/OpenRA/OpenRA/pull/8589)]
 * Fixed a bug in the colorpicker where it will not display properly. [[#8618](https://github.com/OpenRA/OpenRA/pull/8618)]
 * Improved hotkey resolution performance. [[#8624](https://github.com/OpenRA/OpenRA/pull/8624)]
+* Improved ingame performance. [[#8625](https://github.com/OpenRA/OpenRA/pull/8625)]
 
 **Red Alert**
 
