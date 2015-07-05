@@ -22,6 +22,7 @@ Next release
 * Added new challenging difficulties to Allies05 including a no-bridgehead mode. [[#8359](https://github.com/OpenRA/OpenRA/pull/8359)]
 * Added the ability to detect cloaked units and enemy spies to spies. [[#8616](https://github.com/OpenRA/OpenRA/pull/8616)]
 * Added DisguiseAs and DisguiseAsType functions to the Lua API. [[#8417](https://github.com/OpenRA/OpenRA/pull/8417)]
+* Added weather effects to the Fort Lonestar map. [[#7872](https://github.com/openra/openra/pull/7872)]
 
 **Tiberian Dawn**
 
@@ -44,6 +45,9 @@ Next release
 * Added a Capture function to the Lua API. [[#8614](https://github.com/OpenRA/OpenRA/pull/8614)]
 * Added a new `VisibilityType` field to `HiddenUnderFog`, `HiddenUnderShroud` and `RevealsShroud` traits. [[#8527](https://github.com/OpenRA/OpenRA/pull/8527)]
 * Added a new lint rule to check the validity of actor footprints regarding visibility. [[#8527](https://github.com/OpenRA/OpenRA/pull/8527)]
+* Added a method for flashing the screen to the Lua API. [[#7872](https://github.com/openra/openra/pull/7872)]
+* Added a method for playing non-notification sounds to the Lua API. [[#7872](https://github.com/openra/openra/pull/7872)]
+* Added the ability for `AmbientSound` to emanate from a single actor. [[#7872](https://github.com/openra/openra/pull/7872)]
 * Removed `RenderUnit` and inheriting traits (`RenderHarvester`, `RenderLandingCraft`). Use `WithHarvestAnimation`, `WithDockingAnimation` and `WithLandingCraftAnimation` instead. [[#8553](https://github.com/OpenRA/OpenRA/pull/8553)]
 
 **Packaging & Utility**
