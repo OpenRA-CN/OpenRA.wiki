@@ -17,6 +17,7 @@ Next release
 * Added the ability to detect cloaked units and enemy spies to spies. [[#8616](https://github.com/OpenRA/OpenRA/pull/8616)]
 * Fixed drop zone / hot box mini games not supporting team games. [[#8598](https://github.com/OpenRA/OpenRA/pull/8598)]
 * Fixed a crash in Soviet mission 5 (Distant Thunder). [[#8615](https://github.com/OpenRA/OpenRA/pull/8615)]
+* Fixed a visual glitch with the closing animation of the Landing Craft. [[#8642](https://github.com/OpenRA/OpenRA/pull/8642)]
 
 **Tiberian Dawn**
 
