@@ -24,6 +24,7 @@ Next release
 * Added the ability to detect cloaked units and enemy spies to spies. [[#8616](https://github.com/OpenRA/OpenRA/pull/8616)]
 * Added DisguiseAs and DisguiseAsType functions to the Lua API. [[#8417](https://github.com/OpenRA/OpenRA/pull/8417)]
 * Added weather effects to the Fort Lonestar map. [[#7872](https://github.com/openra/openra/pull/7872)]
+* Added units spawning with veterancy upon spy infiltration of enemy production buildings. [[#8210](https://github.com/OpenRA/OpenRA/pull/8210)]
 
 **Tiberian Dawn**
 
@@ -49,6 +50,7 @@ Next release
 * Added a method for flashing the screen to the Lua API. [[#7872](https://github.com/openra/openra/pull/7872)]
 * Added a method for playing arbitrary sound files to the Lua API. [[#7872](https://github.com/openra/openra/pull/7872)]
 * Added the ability for `AmbientSound` to emanate from a single actor. [[#7872](https://github.com/openra/openra/pull/7872)]
+* Added `VeteranProductionIconOverlay` and `ProduceableWithLevel`. [[#8210](https://github.com/OpenRA/OpenRA/pull/8210)]
 * Removed `RenderUnit` and inheriting traits (`RenderHarvester`, `RenderLandingCraft`). Use `WithHarvestAnimation`, `WithDockingAnimation` and `WithLandingCraftAnimation` instead. [[#8553](https://github.com/OpenRA/OpenRA/pull/8553)]
 
 **Packaging & Utility**
