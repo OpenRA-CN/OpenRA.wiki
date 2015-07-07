@@ -41,6 +41,7 @@ Next release
 
 **Engine / Modding**
 
+* Moved remaining warheads from Game to Mods.Common. [[#8635](https://github.com/OpenRA/OpenRA/pull/8635)]
 * Fixed more potential NREs discovered by Coverity. [[#8612](https://github.com/OpenRA/OpenRA/pull/8612), [#8631](https://github.com/openra/openra/pull/8631), [#8645](https://github.com/openra/openra/pull/8645)]
 * Fixed maps being unable to lock players' teams. [[#8653](https://github.com/OpenRA/OpenRA/pull/8653)]
 * Added an Infiltrate function to the Lua API. [[#8416](https://github.com/OpenRA/OpenRA/pull/8416)]
