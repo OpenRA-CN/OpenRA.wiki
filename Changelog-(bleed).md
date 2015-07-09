@@ -54,6 +54,7 @@ Next release
 * Added the ability for `AmbientSound` to emanate from a single actor. [[#7872](https://github.com/openra/openra/pull/7872)]
 * Added `VeteranProductionIconOverlay` and `ProduceableWithLevel`. [[#8210](https://github.com/OpenRA/OpenRA/pull/8210)]
 * Removed `RenderUnit` and inheriting traits (`RenderHarvester`, `RenderLandingCraft`). Use `WithHarvestAnimation`, `WithDockingAnimation` and `WithLandingCraftAnimation` instead. [[#8553](https://github.com/OpenRA/OpenRA/pull/8553)]
+* Changed `WRange` to `WDist`. [[#8667](https://github.com/OpenRA/OpenRA/pull/8667)]
 
 **Packaging & Utility**
 
