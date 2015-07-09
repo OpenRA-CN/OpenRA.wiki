@@ -17,6 +17,7 @@ For your convenience this repository supports [EditorConfig](http://editorconfig
 * Include a single space around binary operators. StyleCop will flag this error.
 * Do not explicitly declare `private` methods. Methods are private by default in C#.
 * Don't use excessive xml documentation. A short `/// <summary />` is usually sufficient.  If you find that you need to explain what each of your parameters does, then you should consider renaming the parameters or splitting the function into smaller chunks.
+* Comments go on the line above what you want to comment on.
 * Avoid unnecessary trait lookups by using `TraitOrDefault<MyTrait>` and a null check instead of `HasTrait<MyTrait>` followed by `Trait<MyTrait>` query.
 
 ## Additional details
