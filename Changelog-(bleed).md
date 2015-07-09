@@ -43,7 +43,6 @@ Next release
 
 **Engine / Modding**
 
-* Moved remaining warheads from Game to Mods.Common. [[#8635](https://github.com/OpenRA/OpenRA/pull/8635)]
 * Fixed more potential NREs discovered by Coverity. [[#8612](https://github.com/OpenRA/OpenRA/pull/8612), [#8631](https://github.com/openra/openra/pull/8631), [#8645](https://github.com/openra/openra/pull/8645)]
 * Fixed maps being unable to lock players' teams. [[#8653](https://github.com/OpenRA/OpenRA/pull/8653)]
 * Added an Infiltrate function to the Lua API. [[#8416](https://github.com/OpenRA/OpenRA/pull/8416)]
@@ -54,8 +53,9 @@ Next release
 * Added a method for playing arbitrary sound files to the Lua API. [[#7872](https://github.com/openra/openra/pull/7872)]
 * Added the ability for `AmbientSound` to emanate from a single actor. [[#7872](https://github.com/openra/openra/pull/7872)]
 * Added `VeteranProductionIconOverlay` and `ProduceableWithLevel`. [[#8210](https://github.com/OpenRA/OpenRA/pull/8210)]
-* Removed `RenderUnit` and inheriting traits (`RenderHarvester`, `RenderLandingCraft`). Use `WithHarvestAnimation`, `WithDockingAnimation` and `WithLandingCraftAnimation` instead. [[#8553](https://github.com/OpenRA/OpenRA/pull/8553)]
 * Changed `WRange` to `WDist`. [[#8667](https://github.com/OpenRA/OpenRA/pull/8667)]
+* Moved remaining warheads from Game to Mods.Common. [[#8635](https://github.com/OpenRA/OpenRA/pull/8635)]
+* Removed `RenderUnit` and inheriting traits (`RenderHarvester`, `RenderLandingCraft`). Use `WithHarvestAnimation`, `WithDockingAnimation` and `WithLandingCraftAnimation` instead. [[#8553](https://github.com/OpenRA/OpenRA/pull/8553)]
 
 **Packaging & Utility**
 
