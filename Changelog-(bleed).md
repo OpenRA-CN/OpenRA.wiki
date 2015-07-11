@@ -57,6 +57,7 @@ Next release
 * Moved remaining warheads from Game to Mods.Common. [[#8635](https://github.com/OpenRA/OpenRA/pull/8635)]
 * Removed `RenderUnit` and inheriting traits (`RenderHarvester`, `RenderLandingCraft`). Use `WithHarvestAnimation`, `WithDockingAnimation` and `WithLandingCraftAnimation` instead. [[#8553](https://github.com/OpenRA/OpenRA/pull/8553)]
 * Removed the `InitialActivities` property on the `FreeActor` and `Buildable` traits. [[#8674](https://github.com/openra/openra/pull/8674)]
+* Removed the hard-coded default Upgrades from `GainsExperience`. Set them manually or run the rule upgrade utiltiy. [[#8698](https://github.com/OpenRA/OpenRA/pull/8698)]
 
 **Packaging & Utility**
 
