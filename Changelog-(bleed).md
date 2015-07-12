@@ -16,6 +16,7 @@ Next release
 * Added a lobby notification to players when a map with custom rules is chosen. [[#8652](https://github.com/OpenRA/OpenRA/pull/8652)]
 * Improved hotkey resolution performance. [[#8624](https://github.com/OpenRA/OpenRA/pull/8624)]
 * Improved ingame performance. [[#8625](https://github.com/OpenRA/OpenRA/pull/8625), [#8649](https://github.com/OpenRA/OpenRA/pull/8649)]
+* Changed the way music playback works. Map- or mod-defined music now always takes precedence over the user's choice and plays per map. The Map Music setting is gone. Use the volume slider to disable music instead. [[#8562](https://github.com/openra/openra/pull/8562)]
 
 **Red Alert**
 
