@@ -33,6 +33,7 @@ Playtest 20150628
 * Added a new singleplayer mission: Soviet05. [[#8484](https://github.com/OpenRA/OpenRA/pull/8484)]
 * Added a mission to the campaign: Soviet02a [[#8285](https://github.com/OpenRA/OpenRA/pull/8285)]
 * Added a disguise decoration for spies. [[#8478](https://github.com/OpenRA/OpenRA/pull/8478)]
+* Added score screen music. [[#8710](https://github.com/openra/openra/pull/8710)]
 * Changed some tooltip descriptions. [[#8277](https://github.com/OpenRA/OpenRA/pull/8277)]
 * Removed "Enemy detected" warnings. [[#8352](https://github.com/openra/openra/pull/8352), [#8524](https://github.com/openra/openra/pull/8524)]
 
@@ -44,6 +45,7 @@ Playtest 20150628
 * Fixed  visual glitches in the maps "Chokepoint, "Haos Ridges", "The Hot Box", "Instant Karma" and "Into the River Below". [[#8453](https://github.com/OpenRA/OpenRA/pull/8453)]
 * Fixed wrong wording in mission objective descriptions. [[#8509](https://github.com/OpenRA/OpenRA/pull/8509)]
 * Added missions Nod06b and Nod06c. [[#8199](https://github.com/openra/openra/pull/8199), [#8250](https://github.com/openra/openra/pull/8250), [#8359](https://github.com/OpenRA/OpenRA/pull/8359)]
+* Added score screen music. [[#8710](https://github.com/openra/openra/pull/8710)]
 * Changed light tank HP to 350 from 360 and damage vs heavy to 90 from 100. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
 * Changed bike price to 500 from 600 credits. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
 * Changed chem warrior reload delay from 65 from 70. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
@@ -64,6 +66,7 @@ Playtest 20150628
 * Added an attack voice for the saboteur. [[#8336](https://github.com/OpenRA/OpenRA/pull/8336)]
 * Added engineer and medic/thumper prone sequences. [[#8072](https://github.com/OpenRA/OpenRA/pull/8072)]
 * Added movie installation from CD. [[#8119](https://github.com/OpenRA/OpenRA/pull/8119)]
+* Added score screen music. [[#8710](https://github.com/openra/openra/pull/8710)]
 * Improved the mission browser layout. [[#8290](https://github.com/OpenRA/OpenRA/pull/8290)]
 * Improved shrapnel animation. [[#8411](https://github.com/OpenRA/OpenRA/pull/8411)]
 * Removed "Enemy detected" warnings. [[#8524](https://github.com/openra/openra/pull/8524)]
