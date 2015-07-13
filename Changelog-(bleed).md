@@ -10,6 +10,7 @@ Next release
 * Fixed a bug in the colorpicker where it will not display properly. [[#8618](https://github.com/OpenRA/OpenRA/pull/8618)]
 * Fixed the AI not maintaining enough reserve power. Configurable per bot via `MinimumExcessPower`. [[#8679](https://github.com/OpenRA/OpenRA/pull/8679)]
 * Fixed a crash when activating a nuke during sudden powerdown. [[#8682](https://github.com/OpenRA/OpenRA/pull/8682)]
+* Fixed a crash during building placement under rare circumstances. [[#8701](https://github.com/OpenRA/OpenRA/pull/8701)]
 * Added support for customizing objective descriptions. [[#8590](https://github.com/OpenRA/OpenRA/pull/8590)]
 * Added a keyboard shortcut that toggles displaying the UI. [[#8582](https://github.com/openra/openra/pull/8582)]
 * Added a log message to a client's server.log file when that client gets kicked due to broken maps. [[#8629](https://github.com/openra/openra/pull/8629)]
