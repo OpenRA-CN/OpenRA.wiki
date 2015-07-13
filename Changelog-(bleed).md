@@ -30,6 +30,7 @@ Next release
 * Added DisguiseAs and DisguiseAsType functions to the Lua API. [[#8417](https://github.com/OpenRA/OpenRA/pull/8417)]
 * Added weather effects to the Fort Lonestar map. [[#7872](https://github.com/openra/openra/pull/7872)]
 * Added units spawning with veterancy upon spy infiltration of enemy production buildings. [[#8210](https://github.com/OpenRA/OpenRA/pull/8210)]
+* Added score screen music. [[#8710](https://github.com/openra/openra/pull/8710)]
 
 **Tiberian Dawn**
 
@@ -38,10 +39,12 @@ Next release
 * Fixed sandbags getting crushed by defenders of the base. [[#8528](https://github.com/OpenRA/OpenRA/pull/8528)]
 * Fixed the initial camera placement in mission Mao Civil War (a). [[#8528](https://github.com/OpenRA/OpenRA/pull/8528)]
 * Added missing music tracks to many campaign missions. [[#8528](https://github.com/OpenRA/OpenRA/pull/8528)]
+* Added score screen music. [[#8710](https://github.com/openra/openra/pull/8710)]
 * Changed the content installation dialog to be consistent with the other mods. [[#8585](https://github.com/openra/openra/pull/8585)]
 
 **Dune 2000**
 
+* Added score screen music. [[#8710](https://github.com/openra/openra/pull/8710)]
 * Changed the content installation dialog to be consistent with the other mods. [[#8585](https://github.com/openra/openra/pull/8585)]
 
 **Engine / Modding**
