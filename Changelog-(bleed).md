@@ -59,12 +59,13 @@ Next release
 * Added `VeteranProductionIconOverlay` and `ProduceableWithLevel`. [[#8210](https://github.com/OpenRA/OpenRA/pull/8210)]
 * Added upgrade support for `TargetableUnit`. [[#8662](https://github.com/OpenRA/OpenRA/pull/8662)]
 * Changed `WRange` to `WDist`. The `WRange` type in Lua scripts will be deprecated in a future release, so update your maps now! [[#8667](https://github.com/OpenRA/OpenRA/pull/8667), [#8691](https://github.com/openra/openra/pull/8691)]
+* Improved caching in harvester-related activities. [[#8708](https://github.com/openra/openra/pull/8708)]
 * Moved remaining warheads from Game to Mods.Common. [[#8635](https://github.com/OpenRA/OpenRA/pull/8635)]
 * Removed `RenderUnit` and inheriting traits (`RenderHarvester`, `RenderLandingCraft`). Use `WithHarvestAnimation`, `WithDockingAnimation` and `WithLandingCraftAnimation` instead. [[#8553](https://github.com/OpenRA/OpenRA/pull/8553)]
 * Removed the `InitialActivities` property on the `FreeActor` and `Buildable` traits. [[#8674](https://github.com/openra/openra/pull/8674)]
 * Removed the hard-coded default Upgrades from `GainsExperience`. Set them manually or run the rule upgrade utiltiy. [[#8698](https://github.com/OpenRA/OpenRA/pull/8698)]
 * Fixed sound and delay values from `PlaceBuilding` being hard-coded. [[#8688](https://github.com/OpenRA/OpenRA/pull/8688)]
-* Replaced `GainsStatUpgrades`, `InvulnerabilityUpgrade` and `Invulnerable` with multiplier modifier traits[[#8572](https://github.com/OpenRA/OpenRA/pull/8572)]
+* Replaced `GainsStatUpgrades`, `InvulnerabilityUpgrade` and `Invulnerable` with multiplier modifier traits. [[#8572](https://github.com/OpenRA/OpenRA/pull/8572)]
 
 **Packaging & Utility**
 
