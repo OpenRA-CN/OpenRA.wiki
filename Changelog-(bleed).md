@@ -23,6 +23,7 @@ Next release
 * Fixed drop zone / hot box mini games not supporting team games. [[#8598](https://github.com/OpenRA/OpenRA/pull/8598)]
 * Fixed a crash in Soviet mission 5 (Distant Thunder). [[#8615](https://github.com/OpenRA/OpenRA/pull/8615)]
 * Fixed a visual glitch with the closing animation of the Landing Craft. [[#8642](https://github.com/OpenRA/OpenRA/pull/8642)]
+* Fixed a crash when disguising the spy as infantry without stand2. [[#8663](https://github.com/OpenRA/OpenRA/pull/8663)]
 * Added new challenging difficulties to Allies05 including a no-bridgehead mode. [[#8359](https://github.com/OpenRA/OpenRA/pull/8359)]
 * Added the ability to detect cloaked units and enemy spies to spies. [[#8616](https://github.com/OpenRA/OpenRA/pull/8616)]
 * Added DisguiseAs and DisguiseAsType functions to the Lua API. [[#8417](https://github.com/OpenRA/OpenRA/pull/8417)]
