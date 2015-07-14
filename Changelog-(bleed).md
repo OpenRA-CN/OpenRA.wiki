@@ -60,7 +60,7 @@ Next release
 * Added a method for playing arbitrary sound files to the Lua API. [[#7872](https://github.com/openra/openra/pull/7872)]
 * Added a method for adjusting `GlobalPaletteEffect` to the Lua API. [[#8684](https://github.com/OpenRA/OpenRA/pull/8684)]
 * Added the ability for `AmbientSound` to emanate from a single actor. [[#7872](https://github.com/openra/openra/pull/7872)]
-* Added `VeteranProductionIconOverlay` and `ProducibleWithLevel`. [[#8210](https://github.com/OpenRA/OpenRA/pull/8210), [#8712](https://github.com/OpenRA/OpenRA/pull/8712)]
+* Added `VeteranProductionIconOverlay` and `ProducibleWithLevel`. [[#8210](https://github.com/OpenRA/OpenRA/pull/8210), [#8712](https://github.com/OpenRA/OpenRA/pull/8712), [#8714](https://github.com/OpenRA/OpenRA/pull/8714)]
 * Added upgrade support for `TargetableUnit`. [[#8662](https://github.com/OpenRA/OpenRA/pull/8662)]
 * Changed `WRange` to `WDist`. The `WRange` type in Lua scripts will be deprecated in a future release, so update your maps now! [[#8667](https://github.com/OpenRA/OpenRA/pull/8667), [#8691](https://github.com/openra/openra/pull/8691)]
 * Improved caching in harvester-related activities. [[#8708](https://github.com/openra/openra/pull/8708)]
