@@ -73,6 +73,7 @@ Next release
 * Replaced `GainsStatUpgrades`, `InvulnerabilityUpgrade` and `Invulnerable` with multiplier modifier traits. [[#8572](https://github.com/OpenRA/OpenRA/pull/8572)]
 * Renamed the `Race` and `LockRace` fields in `PlayerReference`s to `Faction` and `LockFaction`, respectively. [[#8659](https://github.com/openra/openra/pull/8659)]
 * Renamed `Country` to `Faction`, and its `Race` field to `InternalName`. [[#8661](https://github.com/openra/openra/pull/8661)]
+* Renamed internal `Country` and `Race` references to `Faction`. [[#8718](https://github.com/OpenRA/OpenRA/pull/8718)]
 
 **Packaging & Utility**
 
