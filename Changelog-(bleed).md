@@ -79,6 +79,7 @@ Next release
 * Renamed internal `Country` and `Race` references to `Faction`. [[#8718](https://github.com/OpenRA/OpenRA/pull/8718)]
 * Unhardcoded `Sequence` and `ShadowPalette` of `Bullet` projectiles, added property descriptions. [[#8732](https://github.com/OpenRA/OpenRA/pull/8732)]
 * Improved caching to reduce unnecessary memory allocations. [[#8729](https://github.com/OpenRA/OpenRA/pull/8729)]
+* Updated SDL2-CS library to latest upstream version. [[#8690](https://github.com/OpenRA/OpenRA/pull/8690)]
 
 **Packaging & Utility**
 
