@@ -79,7 +79,6 @@ Next release
 * Renamed internal `Country` and `Race` references to `Faction`. [[#8718](https://github.com/OpenRA/OpenRA/pull/8718)]
 * Unhardcoded `Sequence` and `ShadowPalette` of `Bullet` projectiles, added property descriptions. [[#8732](https://github.com/OpenRA/OpenRA/pull/8732)]
 * Improved caching to reduce unnecessary memory allocations. [[#8729](https://github.com/OpenRA/OpenRA/pull/8729)]
-* Updated SDL2-CS library to latest upstream version. [[#8690](https://github.com/OpenRA/OpenRA/pull/8690)]
 
 **Packaging & Utility**
 
@@ -87,3 +86,4 @@ Next release
 * Added extra debug information to linux builds. [[#8460](https://github.com/OpenRA/OpenRA/pull/8460)]
 * Added utility checks for required trait properties in MiniYaml. [[#8703](https://github.com/OpenRA/OpenRA/pull/8703)]
 * Changed the help screen to be a lot more readable. [[#8637](https://github.com/openra/openra/pull/8637)]
+* Updated SDL2-CS library to latest upstream version. [[#8690](https://github.com/OpenRA/OpenRA/pull/8690)]
