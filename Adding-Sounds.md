@@ -4,7 +4,7 @@ There will come a time when your units are inside the mod and you want to give t
 
 First of all, you will require two software namely Audacity and XCC Mixer
 
-You can get Audacity from this [page](http://audacity.sourceforge.net/) and the XCC Mixer from this [one](http://xhp.xwis.net/utilities/).
+You can get Audacity from this [page](http://audacityteam.org/) and the XCC Mixer from this [one](http://xhp.xwis.net/utilities/).
 
 Now go into your mod directory and if you have not already added the voices.yaml file, then add it. Open the file and you will see this code:
 
