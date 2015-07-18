@@ -6,7 +6,7 @@ The best way to learn how to play this game is by watching recorded games. Analy
 
 ## Tips & Tricks
 
-* Learn the [Controls](https://github.com/OpenRA/OpenRA/wiki/Controls) and shortcuts.
+* Learn the [Hotkeys](https://github.com/OpenRA/OpenRA/wiki/Hotkeys) and shortcuts.
 * Concentrate on harvesters and refineries in the early game. (To ensure a strong economy.)
 * To effectively attack early in the game, use long-distance weapons. Make sure you can back up those weapons with anti-air or anti-tank units, and...
 * Do not waste units. Example: do not attack with one Medium Tank against the enemy. Such an attack will result in both lost production time and money. This will also alert the enemy to build defenses which could be difficult to overcome later in game.
