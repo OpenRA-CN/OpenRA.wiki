@@ -64,7 +64,7 @@ Now test that it still works. If so publish your changes:
 
 ### Linux/Mac
 In order to build and package OpenRA you will need to install the following dependencies. Most Linux distributions will include packages for these - Mac users should install these manually (or via [Homebrew](https://github.com/Homebrew/homebrew)).
-* [Mono framework](http://www.go-mono.com/mono-downloads/download.html)
+* [Mono framework](http://www.mono-project.com/download/)
 * [SDL 2](http://www.libsdl.org/download-2.0.php)
 * [Lua 5.1](http://www.lua.org/)
 * [Nuget](http://www.nuget.org/)
