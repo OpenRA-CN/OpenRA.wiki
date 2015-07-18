@@ -1,6 +1,6 @@
 You need to convert to your audio files to 16-bit 22050 hz WAV with a program of your choice:
 * http://kwave.sourceforge.net/
-* http://audacity.sourceforge.net/
+* http://audacityteam.org/
 
 For the conversion to WAV to AUD you can use:
 * http://www.winamp.com/plugin/xcc-aud-writer/24475
