@@ -48,7 +48,7 @@ Next release
 
 **Dune 2000**
 
-* Added score screen music. [[#8710](https://github.com/openra/openra/pull/8710)]
+* Added score screen music. [[#8710](https://github.com/openra/openra/pull/8710), [#8726](https://github.com/OpenRA/OpenRA/pull/8726)]
 * Changed the content installation dialog to be consistent with the other mods. [[#8585](https://github.com/openra/openra/pull/8585)]
 
 **Engine / Modding**
