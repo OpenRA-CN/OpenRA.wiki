@@ -15,6 +15,7 @@ Next release
 * Added a keyboard shortcut that toggles displaying the UI. [[#8582](https://github.com/openra/openra/pull/8582)]
 * Added a log message to a client's server.log file when that client gets kicked due to broken maps. [[#8629](https://github.com/openra/openra/pull/8629)]
 * Added a lobby notification to players when a map with custom rules is chosen. [[#8652](https://github.com/OpenRA/OpenRA/pull/8652)]
+* Added an option to disable target lines. [[#8752](https://github.com/OpenRA/OpenRA/pull/8752)]
 * Improved hotkey resolution performance. [[#8624](https://github.com/OpenRA/OpenRA/pull/8624)]
 * Improved ingame performance. [[#8625](https://github.com/OpenRA/OpenRA/pull/8625), [#8649](https://github.com/OpenRA/OpenRA/pull/8649), [#8672](https://github.com/openra/openra/pull/8672)]
 * Changed the way music playback works. Map- or mod-defined music now always takes precedence over the user's choice and plays per map. The Map Music setting is gone. Use the volume slider to disable music instead. [[#8562](https://github.com/openra/openra/pull/8562)]
