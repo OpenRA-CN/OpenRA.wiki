@@ -75,7 +75,7 @@ Next release
 * Removed the `InitialActivities` property on the `FreeActor` and `Buildable` traits. [[#8674](https://github.com/openra/openra/pull/8674)]
 * Removed the hard-coded default Upgrades from `GainsExperience`. Set them manually or run the rule upgrade utiltiy. [[#8698](https://github.com/OpenRA/OpenRA/pull/8698)]
 * Fixed sound and delay values from `PlaceBuilding` being hard-coded. [[#8688](https://github.com/OpenRA/OpenRA/pull/8688)]
-* Replaced `GainsStatUpgrades`, `InvulnerabilityUpgrade` and `Invulnerable` with multiplier modifier traits. [[#8572](https://github.com/OpenRA/OpenRA/pull/8572), [#8737](https://github.com/OpenRA/OpenRA/pull/8737)]
+* Replaced `GainsStatUpgrades`, `InvulnerabilityUpgrade` and `Invulnerable` with multiplier modifier traits. [[#8572](https://github.com/OpenRA/OpenRA/pull/8572), [#8737](https://github.com/OpenRA/OpenRA/pull/8737), [#8756](https://github.com/OpenRA/OpenRA/pull/8756)]
 * Renamed the `Race` and `LockRace` fields in `PlayerReference`s to `Faction` and `LockFaction`, respectively. [[#8659](https://github.com/openra/openra/pull/8659)]
 * Renamed `Country` to `Faction`, and its `Race` field to `InternalName`. [[#8661](https://github.com/openra/openra/pull/8661)]
 * Renamed internal `Country` and `Race` references to `Faction`. [[#8718](https://github.com/OpenRA/OpenRA/pull/8718)]
