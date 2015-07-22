@@ -17,7 +17,9 @@ Next release
 * Added a lobby notification to players when a map with custom rules is chosen. [[#8652](https://github.com/OpenRA/OpenRA/pull/8652)]
 * Added an option to disable target lines. [[#8752](https://github.com/OpenRA/OpenRA/pull/8752)]
 * Improved hotkey resolution performance. [[#8624](https://github.com/OpenRA/OpenRA/pull/8624)]
-* Improved ingame performance. [[#8625](https://github.com/OpenRA/OpenRA/pull/8625), [#8649](https://github.com/OpenRA/OpenRA/pull/8649), [#8672](https://github.com/openra/openra/pull/8672)]
+* Improved ingame performance. [[#8625](https://github.com/OpenRA/OpenRA/pull/8625), [#8649](https://github.com/OpenRA/OpenRA/pull/8649), [#8672](https://github.com/openra/openra/pull/8672), [#8622]
+(https://github.com/openra/openra/pull/8622)]
+* Improved harvester logic. [[#8622](https://github.com/openra/openra/pull/8622)]
 * Changed the way music playback works. Map- or mod-defined music now always takes precedence over the user's choice and plays per map. The Map Music setting is gone. Use the volume slider to disable music instead. [[#8562](https://github.com/openra/openra/pull/8562)]
 * Changed the 'Empty' filter in the server browser to match the behaviour of the website's server browser. [[#8713](https://github.com/openra/openra/pull/8713)]
 
