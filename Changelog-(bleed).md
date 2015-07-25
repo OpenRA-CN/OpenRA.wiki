@@ -70,6 +70,7 @@ Next release
 * Added `VeteranProductionIconOverlay` and `ProducibleWithLevel`. [[#8210](https://github.com/OpenRA/OpenRA/pull/8210), [#8712](https://github.com/OpenRA/OpenRA/pull/8712), [#8714](https://github.com/OpenRA/OpenRA/pull/8714)]
 * Added upgrade support for `TargetableUnit`. [[#8662](https://github.com/OpenRA/OpenRA/pull/8662)]
 * Added support for customizing objective descriptions. [[#8590](https://github.com/OpenRA/OpenRA/pull/8590)]
+* Added support for multiple `WithDeathAnimation` traits on a single actor. [[#8742](https://github.com/OpenRA/OpenRA/pull/8742)]
 * Changed `WRange` to `WDist`. The `WRange` type in Lua scripts will be deprecated in a future release, so update your maps now! [[#8667](https://github.com/OpenRA/OpenRA/pull/8667), [#8691](https://github.com/openra/openra/pull/8691)]
 * Changed timed upgrades to accumulate instead of refreshing if they are granted from different sources. [[#8658](https://github.com/openra/openra/pull/8658)]
 * Changed the colours for game status messages in the server browser to be customizable. Mods with custom UI will need to be updated as there are no default colours. [[#8683](https://github.com/openra/openra/pull/8683)]
