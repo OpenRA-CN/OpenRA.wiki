@@ -86,7 +86,7 @@ Next release
 * Replaced `GainsStatUpgrades`, `InvulnerabilityUpgrade` and `Invulnerable` with multiplier modifier traits. [[#8572](https://github.com/OpenRA/OpenRA/pull/8572), [#8737](https://github.com/OpenRA/OpenRA/pull/8737), [#8756](https://github.com/OpenRA/OpenRA/pull/8756)]
 * Renamed the `Race` and `LockRace` fields in `PlayerReference`s to `Faction` and `LockFaction`, respectively. [[#8659](https://github.com/openra/openra/pull/8659)]
 * Renamed `Country` to `Faction`, and its `Race` field to `InternalName`. [[#8661](https://github.com/openra/openra/pull/8661)]
-* Renamed internal `Country` and `Race` references to `Faction`. [[#8718](https://github.com/OpenRA/OpenRA/pull/8718)]
+* Renamed `Country` and `Race` references to `Faction`. Upgrade rules will not touch the chrome yaml files, so those will have to be updated manually. [[#8718](https://github.com/OpenRA/OpenRA/pull/8718), [#8721](https://github.com/openra/openra/pull/8721)]
 * Unhardcoded `Sequence` and `ShadowPalette` of `Bullet` projectiles, added property descriptions. [[#8732](https://github.com/OpenRA/OpenRA/pull/8732)]
 * Improved caching to reduce unnecessary memory allocations. [[#8729](https://github.com/OpenRA/OpenRA/pull/8729)]
 * Improved file handle management. [[#8762][https://github.com/OpenRA/OpenRA/pull/8762]
