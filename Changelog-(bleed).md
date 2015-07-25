@@ -39,6 +39,7 @@ Next release
 * Added units spawning with veterancy upon spy infiltration of enemy production buildings. [[#8210](https://github.com/OpenRA/OpenRA/pull/8210)]
 * Added score screen music. [[#8710](https://github.com/openra/openra/pull/8710)]
 * Changed parachuting units to be able to receive orders from the player during their descent. [[#8339](https://github.com/openra/openra/pull/8339)]
+* Changed the screen position of the support power timer display slightly in observer mode. [[#8771](https://github.com/openra/openra/pull/8771)]
 
 **Tiberian Dawn**
 
@@ -54,6 +55,7 @@ Next release
 
 * Added score screen music. [[#8710](https://github.com/openra/openra/pull/8710), [#8726](https://github.com/OpenRA/OpenRA/pull/8726)]
 * Changed the content installation dialog to be consistent with the other mods. [[#8585](https://github.com/openra/openra/pull/8585)]
+* Changed the screen position of the support power timer display slightly in observer mode. [[#8771](https://github.com/openra/openra/pull/8771)]
 
 **Engine / Modding**
 
