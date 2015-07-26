@@ -16,6 +16,7 @@ Next release
 * Added a log message to a client's server.log file when that client gets kicked due to broken maps. [[#8629](https://github.com/openra/openra/pull/8629)]
 * Added a lobby notification to players when a map with custom rules is chosen. [[#8652](https://github.com/OpenRA/OpenRA/pull/8652)]
 * Added an option to disable target lines. [[#8752](https://github.com/OpenRA/OpenRA/pull/8752)]
+* Added back replay support for single-player missions. [[#8783](https://github.com/OpenRA/OpenRA/pull/8783)]
 * Improved hotkey resolution performance. [[#8624](https://github.com/OpenRA/OpenRA/pull/8624)]
 * Improved ingame performance. [[#8625](https://github.com/OpenRA/OpenRA/pull/8625), [#8649](https://github.com/OpenRA/OpenRA/pull/8649), [#8672](https://github.com/openra/openra/pull/8672), [#8622]
 (https://github.com/openra/openra/pull/8622)]
