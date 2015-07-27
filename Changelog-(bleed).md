@@ -13,6 +13,7 @@ Next release
 * Fixed a crash during building placement under rare circumstances. [[#8701](https://github.com/OpenRA/OpenRA/pull/8701)]
 * Fixed a crash on Windows when switching mods after launching the game via an `openra://` URL. [[#8716](https://github.com/openra/openra/pull/8716)]
 * Fixed a crash when canceling a repair order at the wrong time. [[#8791](https://github.com/openra/openra/pull/8791)]
+* Fixed performance problems due to the AI ordering their units too fast. [[#8770](https://github.com/OpenRA/OpenRA/pull/8770)]
 * Added a keyboard shortcut that toggles displaying the UI. [[#8582](https://github.com/openra/openra/pull/8582)]
 * Added a log message to a client's server.log file when that client gets kicked due to broken maps. [[#8629](https://github.com/openra/openra/pull/8629)]
 * Added a lobby notification to players when a map with custom rules is chosen. [[#8652](https://github.com/OpenRA/OpenRA/pull/8652)]
