@@ -39,6 +39,8 @@ Next release
 * Fixed hard to read password protected color in the server browser. [[#8683](https://github.com/openra/openra/pull/8683)]
 * Fixed a helicopter overlapping a building due to a too low flight height. [[#8018](https://github.com/OpenRA/OpenRA/issues/8018)]
 * Fixed chronoshift duration being visible to enemy players. [[#8805](https://github.com/OpenRA/OpenRA/pull/8805)]
+* Fixed AI bots being too picky for viable paratrooper drop zones. [[#8809](https://github.com/OpenRA/OpenRA/pull/8809)]
+* Fixed AI bots building dogs in excess by disabling it entirely. [[#8809](https://github.com/OpenRA/OpenRA/pull/8809)]
 * Added new difficulties to the Allies02 and Allies05 missions. [[#8359](https://github.com/OpenRA/OpenRA/pull/8359), [#8693](https://github.com/openra/openra/pull/8693)]
 * Added the ability to detect cloaked units and enemy spies to spies. [[#8616](https://github.com/OpenRA/OpenRA/pull/8616)]
 * Added DisguiseAs and DisguiseAsType functions to the Lua API. [[#8417](https://github.com/OpenRA/OpenRA/pull/8417)]
