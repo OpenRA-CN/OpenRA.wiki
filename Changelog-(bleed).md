@@ -49,7 +49,7 @@ Next release
 * Added new difficulties to the Allies02 and Allies05 missions. [[#8359](https://github.com/OpenRA/OpenRA/pull/8359), [#8693](https://github.com/openra/openra/pull/8693)]
 * Added the ability to detect cloaked units and enemy spies to spies. [[#8616](https://github.com/OpenRA/OpenRA/pull/8616)]
 * Added DisguiseAs and DisguiseAsType functions to the Lua API. [[#8417](https://github.com/OpenRA/OpenRA/pull/8417)]
-* Added weather effects to the Fort Lonestar map. [[#7872](https://github.com/openra/openra/pull/7872)]
+* Added weather effects to the Fort Lonestar map. [[#7872](https://github.com/openra/openra/pull/7872), [#8842](https://github.com/OpenRA/OpenRA/pull/8842)]
 * Added units spawning with veterancy upon spy infiltration of enemy production buildings. [[#8210](https://github.com/OpenRA/OpenRA/pull/8210)]
 * Added score screen music. [[#8710](https://github.com/openra/openra/pull/8710)]
 * Changed parachuting units to be able to receive orders from the player during their descent. [[#8339](https://github.com/openra/openra/pull/8339)]
