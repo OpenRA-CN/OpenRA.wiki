@@ -90,7 +90,7 @@ Next release
 * Added support for multiple `WithDeathAnimation` traits on a single actor. [[#8742](https://github.com/OpenRA/OpenRA/pull/8742)]
 * Added damage state awareness to `WithSpriteBody` and `WithHarvestAnimation`. [[#8725](https://github.com/OpenRA/OpenRA/pull/8725)]
 * Added `StartSequence` to `WithIdleOverlay`. [[#8774](https://github.com/OpenRA/OpenRA/pull/8774)]
-* Added heightmap awareness to the shroud. [[#8781](https://github.com/openra/openra/pull/8781)]
+* Added support for terrain heightmaps to the shroud and map borders. [[#8781](https://github.com/openra/openra/pull/8781), [#8847](https://github.com/OpenRA/OpenRA/pull/8847)]
 * Changed `WRange` to `WDist`. The `WRange` type in Lua scripts will be deprecated in a future release, so update your maps now! [[#8667](https://github.com/OpenRA/OpenRA/pull/8667), [#8691](https://github.com/openra/openra/pull/8691)]
 * Changed timed upgrades to accumulate instead of refreshing if they are granted from different sources. [[#8658](https://github.com/openra/openra/pull/8658)]
 * Changed the colours for game status messages in the server browser to be customizable. Mods with custom UI will need to be updated as there are no default colours. [[#8683](https://github.com/openra/openra/pull/8683)]
