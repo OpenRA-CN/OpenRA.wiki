@@ -117,6 +117,7 @@ Next release
 
 * Added automated uploads to Coverity Scan to the CI builds. [[#8313](https://github.com/openra/openra/pull/8313), [#8610](https://github.com/openra/openra/pull/8610)]
 * Added extra debug information to linux builds. [[#8460](https://github.com/OpenRA/OpenRA/pull/8460)]
+* Added a UNIX man page. [[#8247](https://github.com/OpenRA/OpenRA/pull/8247)]
 * Added utility checks for required trait properties in MiniYaml. [[#8703](https://github.com/OpenRA/OpenRA/pull/8703)]
 * Unhardcoded projectile sequences and extended utility checks to cover them. [[#8685](https://github.com/OpenRA/OpenRA/pull/8685)]
 * Changed the help screen to be a lot more readable. [[#8637](https://github.com/openra/openra/pull/8637)]
