@@ -64,6 +64,7 @@ Next release
 * Fixed the initial camera placement in mission Mao Civil War (a). [[#8528](https://github.com/OpenRA/OpenRA/pull/8528)]
 * Added missing music tracks to many campaign missions. [[#8528](https://github.com/OpenRA/OpenRA/pull/8528)]
 * Added score screen music. [[#8710](https://github.com/openra/openra/pull/8710)]
+* Added ammo-dependent turret art for the Mobile SAM. [[#8814](https://github.com/OpenRA/OpenRA/pull/8814)]
 * Changed the content installation dialog to be consistent with the other mods. [[#8585](https://github.com/openra/openra/pull/8585)]
 
 **Dune 2000**
