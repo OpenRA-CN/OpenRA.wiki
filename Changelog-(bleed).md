@@ -76,6 +76,8 @@ Next release
 
 * Fixed more potential NREs discovered by Coverity. [[#8612](https://github.com/OpenRA/OpenRA/pull/8612), [#8631](https://github.com/openra/openra/pull/8631), [#8645](https://github.com/openra/openra/pull/8645)]
 * Fixed maps being unable to lock players' teams. [[#8653](https://github.com/OpenRA/OpenRA/pull/8653)]
+#8846
+* Fixed radar minimap rendering of maps with isometric tiles. [[#8846](https://github.com/openra/openra/pull/8846)]
 * Fixed map preview rendering of maps with isometric tiles. [[#8825](https://github.com/openra/openra/pull/8825)]
 * Fixed the building placement tiles being misaligned when the building is moved over sloped terrain. [[#8860](https://github.com/OpenRA/OpenRA/pull/8860)]
 * Added an Infiltrate function to the Lua API. [[#8416](https://github.com/OpenRA/OpenRA/pull/8416)]
