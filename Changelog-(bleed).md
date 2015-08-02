@@ -110,7 +110,7 @@ Next release
 * Removed the hard-coded default Upgrades from `GainsExperience`. Set them manually or run the rule upgrade utiltiy. [[#8698](https://github.com/OpenRA/OpenRA/pull/8698)]
 * Fixed sound and delay values from `PlaceBuilding` being hard-coded. [[#8688](https://github.com/OpenRA/OpenRA/pull/8688)]
 * Replaced `GainsStatUpgrades`, `InvulnerabilityUpgrade` and `Invulnerable` with multiplier modifier traits. [[#8572](https://github.com/OpenRA/OpenRA/pull/8572), [#8737](https://github.com/OpenRA/OpenRA/pull/8737), [#8756](https://github.com/OpenRA/OpenRA/pull/8756)]
-* Renamed fields containing `Race` to `Faction` throughout the engine. [[#8659](https://github.com/openra/openra/pull/8659), [#8661](https://github.com/openra/openra/pull/8661), [#8718](https://github.com/OpenRA/OpenRA/pull/8718), [#8721](https://github.com/openra/openra/pull/8721), [#8851](https://github.com/openra/openra/pull/8851)]
+* Renamed fields containing `Race` and `Country` to `Faction` throughout the engine. [[#8659](https://github.com/openra/openra/pull/8659), [#8661](https://github.com/openra/openra/pull/8661), [#8718](https://github.com/OpenRA/OpenRA/pull/8718), [#8721](https://github.com/openra/openra/pull/8721), [#8851](https://github.com/openra/openra/pull/8851)]
 * Renamed `RenderEditorOnly` to `RenderSpritesEditorOnly`. [[#8725](https://github.com/OpenRA/OpenRA/pull/8725)]
 * Unhardcoded `Sequence` and `ShadowPalette` of `Bullet` projectiles, added property descriptions. [[#8732](https://github.com/OpenRA/OpenRA/pull/8732)]
 * Improved caching to reduce unnecessary memory allocations. [[#8729](https://github.com/OpenRA/OpenRA/pull/8729)]
