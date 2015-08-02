@@ -28,7 +28,7 @@ Next release
 (https://github.com/openra/openra/pull/8622)]
 * Improved harvester logic. [[#8622](https://github.com/openra/openra/pull/8622)]
 * Improved handling of pressing the ESC key in text fields. [[#8680](https://github.com/openra/openra/pull/8680)]
-* Changed the way music playback works. Map- or mod-defined music now always takes precedence over the user's choice and plays per map. The Map Music setting is gone. Use the volume slider to disable music instead. [[#8562](https://github.com/openra/openra/pull/8562)]
+* Changed the way music playback works. Map- or mod-defined music now always takes precedence over the user's choice and plays per map. The Map Music setting is gone. Use the volume slider to disable music instead. [[#8562](https://github.com/openra/openra/pull/8562), [#8876](https://github.com/openra/openra/pull/8876)]
 * Changed the 'Empty' filter in the server browser to match the behaviour of the website's server browser. [[#8713](https://github.com/openra/openra/pull/8713)]
 * Changed the score screen so that viewing the map after game-over is possible again. [[#8105](https://github.com/openra/openra/pull/8105)]
 
