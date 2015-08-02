@@ -67,6 +67,7 @@ Next release
 * Added score screen music. [[#8710](https://github.com/openra/openra/pull/8710)]
 * Added ammo-dependent turret art for the Mobile SAM. [[#8814](https://github.com/OpenRA/OpenRA/pull/8814)]
 * Changed the content installation dialog to be consistent with the other mods. [[#8585](https://github.com/openra/openra/pull/8585)]
+* Removed the unit duplication crate. [[#8873](https://github.com/openra/openra/pull/8873)]
 
 **Dune 2000**
 
