@@ -115,7 +115,7 @@ Next release
 * Renamed `RenderEditorOnly` to `RenderSpritesEditorOnly`. [[#8725](https://github.com/OpenRA/OpenRA/pull/8725)]
 * Unhardcoded `Sequence` and `ShadowPalette` of `Bullet` projectiles, added property descriptions. [[#8732](https://github.com/OpenRA/OpenRA/pull/8732)]
 * Improved caching to reduce unnecessary memory allocations. [[#8729](https://github.com/OpenRA/OpenRA/pull/8729)]
-* Improved file handle management. [[#8762][https://github.com/OpenRA/OpenRA/pull/8762]
+* Improved file handle management. [[#8762](https://github.com/OpenRA/OpenRA/pull/8762)]
 
 **Packaging & Utility**
 
