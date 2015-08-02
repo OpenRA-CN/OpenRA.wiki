@@ -99,6 +99,7 @@ Next release
 * Added `StartSequence` to `WithIdleOverlay`. [[#8774](https://github.com/OpenRA/OpenRA/pull/8774)]
 * Added support for terrain heightmaps to the shroud and map borders. [[#8781](https://github.com/openra/openra/pull/8781), [#8813](https://github.com/openra/openra/pull/8813), [#8824](https://github.com/openra/openra/pull/8824), [#8847](https://github.com/OpenRA/OpenRA/pull/8847), [#8880](https://github.com/openra/openra/pull/8880)]
 * Added an alternative weapon to be used for explosions to the `Explodes` trait. [[#8765](https://github.com/openra/openra/pull/8765)]
+* Added support for specifying the package/folder in the virtual file system for faction-specific voices and icons [[#8799](https://github.com/OpenRA/OpenRA/pull/8799)]
 * Changed `WRange` to `WDist`. The `WRange` type in Lua scripts will be deprecated in a future release, so update your maps now! [[#8667](https://github.com/OpenRA/OpenRA/pull/8667), [#8691](https://github.com/openra/openra/pull/8691)]
 * Changed timed upgrades to accumulate instead of refreshing if they are granted from different sources. [[#8658](https://github.com/openra/openra/pull/8658)]
 * Changed the colours for game status messages in the server browser to be customizable. Mods with custom UI will need to be updated as there are no default colours. [[#8683](https://github.com/openra/openra/pull/8683)]
