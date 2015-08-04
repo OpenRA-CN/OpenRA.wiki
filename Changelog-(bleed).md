@@ -103,6 +103,7 @@ Next release
 * Added an alternative weapon to be used for explosions to the `Explodes` trait. [[#8765](https://github.com/openra/openra/pull/8765)]
 * Added support for specifying the package/folder in the virtual file system for faction-specific voices and icons [[#8799](https://github.com/OpenRA/OpenRA/pull/8799)]
 * Added support for multiple sequences on `WithBuildingExplosion`. [[#8911](https://github.com/OpenRA/OpenRA/pull/8911)]
+* Added support for helicopter takeoff and landing sounds. [[#8784](https://github.com/OpenRA/OpenRA/pull/8784)]
 * Changed `WRange` to `WDist`. The `WRange` type in Lua scripts will be deprecated in a future release, so update your maps now! [[#8667](https://github.com/OpenRA/OpenRA/pull/8667), [#8691](https://github.com/openra/openra/pull/8691)]
 * Changed timed upgrades to accumulate instead of refreshing if they are granted from different sources. [[#8658](https://github.com/openra/openra/pull/8658)]
 * Changed the colours for game status messages in the server browser to be customizable. Mods with custom UI will need to be updated as there are no default colours. [[#8683](https://github.com/openra/openra/pull/8683)]
