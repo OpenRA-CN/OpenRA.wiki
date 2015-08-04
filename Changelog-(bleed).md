@@ -84,7 +84,6 @@ Next release
 * Fixed radar minimap rendering of maps with isometric tiles. [[#8846](https://github.com/openra/openra/pull/8846)]
 * Fixed map preview rendering of maps with isometric tiles. [[#8825](https://github.com/openra/openra/pull/8825)]
 * Fixed the building placement tiles being misaligned when the building is moved over sloped terrain. [[#8860](https://github.com/OpenRA/OpenRA/pull/8860)]
-* Fixed sync checks not hashing inherited fields. [[#8858](https://github.com/openra/openra/pull/8858)]
 * Added an Infiltrate function to the Lua API. [[#8416](https://github.com/OpenRA/OpenRA/pull/8416)]
 * Added a Capture function to the Lua API. [[#8614](https://github.com/OpenRA/OpenRA/pull/8614)]
 * Added a new `VisibilityType` field to `HiddenUnderFog`, `HiddenUnderShroud` and `RevealsShroud` traits. [[#8527](https://github.com/OpenRA/OpenRA/pull/8527)]
