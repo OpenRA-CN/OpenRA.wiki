@@ -4,7 +4,7 @@ It may be hard for new players to see the difference between the 3 houses in Dun
 Atreides's fighting style is to use long-range units with reasonable speed and maneuverability. 
 
 Atreides' unique units:
-* **Grenadier** _(Unfortunately, for technical reasons the D2K mod does not yet support the grenadier unit)_
+* **Grenadier** Infantry artillery unit that is strong against buildings. Has a chance to explode on death. Don't group them together.
 * **Atreides Tank** The Atreides combat tank's advantage is its long range. It has a weapon range of 7, while other combat tanks have a range of 5. If utilized properly, its long range can be deadly. The best place to use the range advantage is when a ridge separates your units from your opponent's. Even in open desert, the longer range can sometimes be an advantage. The Atreides tank's speed is modest, but it has good rotation speed and turret rotation speed.
 * **Sonic Tank** The Atreides' other unique vehicle is the sonic tank. Building the Ix research center unlocks this unit. It cannot be bought from the starport. Its weapon is long range and quite powerful, but the tank does not have high hitpoints, so it keep its distance from enemies. 
 * **Fremen** Once you get a palace, you can build the fremen infantry unit. They are invisible and have a sniper rifle, as well as a rocket launcher. Cloaked units can be detected by turrets and outposts.
