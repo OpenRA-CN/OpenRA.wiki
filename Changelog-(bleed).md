@@ -113,6 +113,7 @@ Next release
 * Removed the `InitialActivities` property on the `FreeActor` and `Buildable` traits. [[#8674](https://github.com/openra/openra/pull/8674)]
 * Removed the hard-coded default Upgrades from `GainsExperience`. Set them manually or run the rule upgrade utiltiy. [[#8698](https://github.com/OpenRA/OpenRA/pull/8698)]
 * Fixed sound and delay values from `PlaceBuilding` being hard-coded. [[#8688](https://github.com/OpenRA/OpenRA/pull/8688)]
+* Fixed helicopters transforming in air. [[#8953](https://github.com/OpenRA/OpenRA/pull/8953)]
 * Replaced `GainsStatUpgrades`, `InvulnerabilityUpgrade` and `Invulnerable` with multiplier modifier traits. [[#8572](https://github.com/OpenRA/OpenRA/pull/8572), [#8737](https://github.com/OpenRA/OpenRA/pull/8737), [#8756](https://github.com/OpenRA/OpenRA/pull/8756)]
 * Renamed fields containing `Race` and `Country` to `Faction` throughout the engine. [[#8659](https://github.com/openra/openra/pull/8659), [#8661](https://github.com/openra/openra/pull/8661), [#8718](https://github.com/OpenRA/OpenRA/pull/8718), [#8721](https://github.com/openra/openra/pull/8721), [#8851](https://github.com/openra/openra/pull/8851)]
 * Renamed `RenderEditorOnly` to `RenderSpritesEditorOnly`. [[#8725](https://github.com/OpenRA/OpenRA/pull/8725)]
