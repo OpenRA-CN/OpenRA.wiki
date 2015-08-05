@@ -17,6 +17,7 @@ Next release
 * Fixed AI bots re-trying to place buildings even though there is no empty space. [[#8759](https://github.com/OpenRA/OpenRA/pull/8759)]
 * Fixed the bot AI to get it into a state of low power due to bad building choices. [[#8759](https://github.com/OpenRA/OpenRA/pull/8759)]
 * Fixed drop-down selectors opening at the top instead of scrolling to the selected item. [[#8902](https://github.com/OpenRA/OpenRA/pull/8902)]
+* Fixed tooltips not disappearing when closing a dropdown menu. [[#8946](https://github.com/OpenRA/OpenRA/pull/8946)]
 * Added a keyboard shortcut that toggles displaying the UI. [[#8582](https://github.com/openra/openra/pull/8582)]
 * Added a log message to a client's server.log file when that client gets kicked due to broken maps. [[#8629](https://github.com/openra/openra/pull/8629)]
 * Added a lobby notification to players when a map with custom rules is chosen. [[#8652](https://github.com/OpenRA/OpenRA/pull/8652)]
