@@ -51,6 +51,7 @@ Next release
 * Fixed grenadier prone-stand sequences [[#8874](https://github.com/OpenRA/OpenRA/pull/8874)]
 * Fixed crate drop aircraft spawning at too high altitudes. [[#8878](https://github.com/openra/openra/pull/8878)]
 * Fixed `Einstein` and `Chan` missing a shadow on frame 25. [[#8914](https://github.com/OpenRA/OpenRA/pull/8914)]
+* Added three new maps: `Cold Front`, `Barracuda` and `Mad Science`. [[#8976](https://github.com/OpenRA/OpenRA/pull/8976)]
 * Added new difficulties to the Allies02 and Allies05 missions. [[#8359](https://github.com/OpenRA/OpenRA/pull/8359), [#8693](https://github.com/openra/openra/pull/8693)]
 * Added the ability to detect cloaked units and enemy spies to spies. [[#8616](https://github.com/OpenRA/OpenRA/pull/8616)]
 * Added DisguiseAs and DisguiseAsType functions to the Lua API. [[#8417](https://github.com/OpenRA/OpenRA/pull/8417)]
