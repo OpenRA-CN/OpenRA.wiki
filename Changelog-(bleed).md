@@ -3,3 +3,6 @@ This is the changelog for the development branch. The changelog for the latest s
 Next release
 ------------
 
+**General Improvements**
+
+* Fixed a crash when using the `WithBarrel` trait. [[#8838](https://github.com/OpenRA/OpenRA/pull/8838)]
