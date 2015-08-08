@@ -4,6 +4,6 @@
 - Purge or update severely outdated articles.
 - Expand asset creation tutorials.
 - Expand map-making tutorials.
-- Create map/mission scripting tutorials.
+- Expand map/mission scripting tutorials.
 
 Grammar, language and style cleanups are always welcome.
