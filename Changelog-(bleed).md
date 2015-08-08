@@ -134,3 +134,5 @@ Next release
 * Unhardcoded projectile sequences and extended utility checks to cover them. [[#8685](https://github.com/OpenRA/OpenRA/pull/8685)]
 * Changed the help screen to be a lot more readable. [[#8637](https://github.com/openra/openra/pull/8637)]
 * Updated SDL2-CS library to latest upstream version. [[#8690](https://github.com/OpenRA/OpenRA/pull/8690)]
+* Updated FreeType library to latest upstream version. [[#8983](https://github.com/OpenRA/OpenRA/pull/8983)]
+* Removed dependency on Microsoft Visual C++ 2010 redistributable. [[#8983](https://github.com/OpenRA/OpenRA/pull/8983)]
