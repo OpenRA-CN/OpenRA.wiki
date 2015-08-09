@@ -6,6 +6,7 @@ Next release
 **General Improvements**
 
 * Fixed a crash when using the `WithBarrel` trait. [[#8838](https://github.com/OpenRA/OpenRA/pull/8838)]
+* Fixed `WithAttackAnimation` breaking `WithMoveAnimation`. [[#8988](https://github.com/OpenRA/OpenRA/pull/8988)]
 
 **Engine / Modding**
 
