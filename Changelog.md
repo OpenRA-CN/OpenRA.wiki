@@ -6,6 +6,7 @@ Next release
 **General Improvements**
 
 * Fixed a regression introduced in the last playtest which made crushing walls and entering pillboxes impossible. [[#9014](https://github.com/OpenRA/OpenRA/pull/9014)]
+* Fixed shroud outside map bounds being transparent on screenshots. [[#9020](https://github.com/OpenRA/OpenRA/pull/9020)]
 
 
 Playtest 20150808
