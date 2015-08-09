@@ -22,7 +22,7 @@ Playtests and releases will be tagged on the `prep` branch. For convenience, the
 
 After the release, the `prep` branch should be left around until at least the next release has been made, but can ultimately be deleted.
 
-***Things to be aware of***
+### Things to be aware of
 
 * Testing effort will be split across two branches, and care should be given to decide if a fix is needed only for `bleed` or for `prep` as well.
 * The tags for releases and playtests will no longer be found in `bleed`'s history.
@@ -30,7 +30,7 @@ After the release, the `prep` branch should be left around until at least the ne
 * The history of the `next` branch will likely only contain the playtest tags of the last cycle.
 * Depending on the tested range, git bisect may work a bit differently when it needs to bisect across two branches. The first thing it asks the user for is to verify whether the commit where the two branches diverged is a good or a bad commit. After that, the bisect continues as normal.
 
-***How to apply PRs to the prep branch***
+### How to apply PRs to the prep branch
 
 **git cherry-pick**
 
