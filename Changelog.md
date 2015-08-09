@@ -94,7 +94,6 @@ Playtest 20150808
 * Added a new lint rule to check the validity of actor footprints regarding visibility. [[#8527](https://github.com/OpenRA/OpenRA/pull/8527)]
 * Added methods for adjusting the map lighting to the Lua API. [[#7872](https://github.com/openra/openra/pull/7872), [#8684](https://github.com/OpenRA/OpenRA/pull/8684), [#8865](https://github.com/OpenRA/OpenRA/pull/8865)]
 * Added a method for playing arbitrary sound files to the Lua API. [[#7872](https://github.com/openra/openra/pull/7872)]
-* Added a method for adjusting `GlobalPaletteEffect` to the Lua API. []
 * Added the ability for `AmbientSound` to emanate from a single actor. [[#7872](https://github.com/openra/openra/pull/7872)]
 * Added `VeteranProductionIconOverlay` and `ProducibleWithLevel`. [[#8210](https://github.com/OpenRA/OpenRA/pull/8210), [#8712](https://github.com/OpenRA/OpenRA/pull/8712), [#8714](https://github.com/OpenRA/OpenRA/pull/8714)]
 * Added upgrade support for `TargetableUnit`. [[#8662](https://github.com/OpenRA/OpenRA/pull/8662)]
