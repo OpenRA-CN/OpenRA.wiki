@@ -6,3 +6,7 @@ Next release
 **General Improvements**
 
 * Fixed a crash when using the `WithBarrel` trait. [[#8838](https://github.com/OpenRA/OpenRA/pull/8838)]
+
+**Engine / Modding**
+
+* Deprecated `SpawnViceroid` and `LeavesHusk`. Use `SpawnActorOnDeath` instead. [[#8744](https://github.com/OpenRA/OpenRA/pull/8744)]
