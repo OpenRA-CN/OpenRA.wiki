@@ -7,6 +7,7 @@ Next release
 
 * Fixed a crash when using the `WithBarrel` trait. [[#8838](https://github.com/OpenRA/OpenRA/pull/8838)]
 * Fixed `WithAttackAnimation` breaking `WithMoveAnimation`. [[#8988](https://github.com/OpenRA/OpenRA/pull/8988)]
+* Fixed veterancy bonuses being too high across all official mods. [[#9017](https://github.com/OpenRA/OpenRA/pull/9017)]
 * Improved in-game performance. [[#9023](https://github.com/OpenRA/OpenRA/pull/9023)]
 
 **Engine / Modding**
