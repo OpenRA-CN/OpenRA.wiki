@@ -9,6 +9,7 @@ Next release
 * Fixed `WithAttackAnimation` breaking `WithMoveAnimation`. [[#8988](https://github.com/OpenRA/OpenRA/pull/8988)]
 * Fixed veterancy bonuses being too high across all official mods. [[#9017](https://github.com/OpenRA/OpenRA/pull/9017)]
 * Improved in-game performance. [[#9023](https://github.com/OpenRA/OpenRA/pull/9023)]
+* Improved how aircraft unreserve structures. [[#9036](https://github.com/OpenRA/OpenRA/pull/9036)]
 
 **Engine / Modding**
 
