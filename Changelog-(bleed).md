@@ -11,6 +11,11 @@ Next release
 * Fixed queued commands not working for aircraft. [[#8886](https://github.com/OpenRA/OpenRA/pull/8886)]
 * Improved in-game performance. [[#9023](https://github.com/OpenRA/OpenRA/pull/9023)]
 * Improved how aircraft unreserve structures. [[#9036](https://github.com/OpenRA/OpenRA/pull/9036)]
+* Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
+
+**Red Alert**
+
+* Fixed gap technology not working when `Shroud` is disabled. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
 
 **Engine / Modding**
 
