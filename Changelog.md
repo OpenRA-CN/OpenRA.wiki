@@ -7,6 +7,7 @@ Next release
 
 * Fixed a regression introduced in the last playtest which made crushing walls and entering pillboxes impossible. [[#9014](https://github.com/OpenRA/OpenRA/pull/9014)]
 * Fixed shroud outside map bounds being transparent on screenshots. [[#9020](https://github.com/OpenRA/OpenRA/pull/9020)]
+* Fixed the observer widgets being loaded multiple times at game end. [[#9032](https://github.com/OpenRA/OpenRA/pull/9032)]
 
 
 Playtest 20150808
