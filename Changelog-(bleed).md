@@ -17,6 +17,10 @@ Next release
 
 * Fixed gap technology not working when `Shroud` is disabled. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
 
+**Dedicated server**
+
+* Changed default time stamp format to be easily sortable. [[#9026](https://github.com/OpenRA/OpenRA/pull/9026)]
+
 **Engine / Modding**
 
 * Deprecated `SpawnViceroid` and `LeavesHusk`. Use `SpawnActorOnDeath` instead. [[#8744](https://github.com/OpenRA/OpenRA/pull/8744)]
