@@ -9,6 +9,9 @@ Next release
 * Fixed shroud outside map bounds being transparent on screenshots. [[#9020](https://github.com/OpenRA/OpenRA/pull/9020)]
 * Fixed the observer widgets being loaded multiple times at game end. [[#9032](https://github.com/OpenRA/OpenRA/pull/9032)]
 
+**Tiberian Dawn**
+
+* Fixed the missing music installation button. [[#9050](https://github.com/OpenRA/OpenRA/pull/9050)]
 
 Playtest 20150808
 -----------------
