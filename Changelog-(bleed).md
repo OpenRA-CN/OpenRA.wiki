@@ -13,6 +13,10 @@ Next release
 * Improved how aircraft unreserve structures. [[#9036](https://github.com/OpenRA/OpenRA/pull/9036)]
 * Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
 
+**Tiberian Dawn**
+
+* Changed "Defence" building queue name to "Support". [[#9062](https://github.com/OpenRA/OpenRA/pull/9062)]
+
 **Red Alert**
 
 * Fixed gap technology not working when `Shroud` is disabled. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
