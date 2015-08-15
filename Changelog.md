@@ -13,6 +13,10 @@ Next release
 
 * Fixed the missing music installation button. [[#9050](https://github.com/OpenRA/OpenRA/pull/9050)]
 
+**Red Alert**
+
+* Fixed a crash in the "Drop Zone W" map. [[#9053](https://github.com/OpenRA/OpenRA/pull/9053)]
+
 Playtest 20150808
 -----------------
 
