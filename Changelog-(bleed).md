@@ -20,6 +20,7 @@ Next release
 **Red Alert**
 
 * Fixed gap technology not working when `Shroud` is disabled. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
+* Changed the sonar pulse to not reveal shroud. [[#9084](https://github.com/OpenRA/OpenRA/pull/9084)]
 
 **Dedicated server**
 
