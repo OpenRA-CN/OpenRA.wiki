@@ -16,6 +16,7 @@ Next release
 **Red Alert**
 
 * Fixed a crash in the "Drop Zone W" map. [[#9053](https://github.com/OpenRA/OpenRA/pull/9053)]
+* Added veterancy build palette overlays in RA95 style. [[#9080](https://github.com/OpenRA/OpenRA/pull/9080)]
 
 Playtest 20150808
 -----------------
