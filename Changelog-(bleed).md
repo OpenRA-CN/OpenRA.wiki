@@ -29,4 +29,4 @@ Next release
 **Engine / Modding**
 
 * Fixed aircraft not caring about terrain height. [[#8938](https://github.com/OpenRA/OpenRA/pull/8938)]
-* Deprecated `SpawnViceroid` and `LeavesHusk`. Use `SpawnActorOnDeath` instead. [[#8744](https://github.com/OpenRA/OpenRA/pull/8744)]
+* Deprecated `SpawnViceroid` and `LeavesHusk`. Use `SpawnActorOnDeath` instead. [[#8744](https://github.com/OpenRA/OpenRA/pull/8744), [#9051](https://github.com/OpenRA/OpenRA/pull/9051)]
