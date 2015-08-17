@@ -5,7 +5,7 @@
  - [[User Created Content]]
 * [[Hotkeys]] and [[Stances]] :video_game: 
 * [[Strategies|Playing the game]] :checkered_flag:
-* [[Settings]]
+* [[Settings]] :wrench: 
 * [[Dedicated]] :black_medium_small_square: 
 * [[Changelog]] :notebook:
 
