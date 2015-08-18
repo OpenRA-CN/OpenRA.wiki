@@ -9,7 +9,7 @@ Manual installation
 If you would like to install the game files manually then you may copy the *.MIX files to 
 
 * Windows: `%USERPROFILE%\My Documents\OpenRA\Content\$MOD` or `%ProgramFiles%\OpenRA\Support` (portable installation)
-* Mac OSX: `~/Library/Application Support/OpenRA/Content\$MOD`
+* Mac OSX: `~/Library/Application Support/OpenRA/Content/$MOD`
 * Linux: `~/.openra/Content/$MOD`
 
 where `$MOD` is the mod ID:
