@@ -34,3 +34,7 @@ Next release
 * Fixed aircraft not caring about terrain height. [[#8938](https://github.com/OpenRA/OpenRA/pull/8938)]
 * Added a lint check for palette references. [[#8749](https://github.com/OpenRA/OpenRA/pull/8749)]
 * Deprecated `SpawnViceroid` and `LeavesHusk`. Use `SpawnActorOnDeath` instead. [[#8744](https://github.com/OpenRA/OpenRA/pull/8744), [#9051](https://github.com/OpenRA/OpenRA/pull/9051)]
+
+**Packaging & Utility**
+
+* Added checks for syntax errors in Lua scripts. [[#8939](https://github.com/OpenRA/OpenRA/pull/8939)]
