@@ -38,3 +38,4 @@ Next release
 **Packaging & Utility**
 
 * Added checks for syntax errors in Lua scripts. [[#8939](https://github.com/OpenRA/OpenRA/pull/8939)]
+* Fixed the content installer not working on case sensitive OSes. [[#8773](https://github.com/OpenRA/OpenRA/pull/8773)]
