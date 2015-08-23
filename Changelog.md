@@ -20,6 +20,10 @@ Next release
 * Fixed force fire allowing spy infiltration of allies. [[#9117](https://github.com/OpenRA/OpenRA/pull/9117)]
 * Added veterancy build palette overlays in RA95 style. [[#9080](https://github.com/OpenRA/OpenRA/pull/9080)]
 
+**Engine / Modding**
+
+* Fixed a number of issues with `HideMapCrateAction` and `RevealMapCrateAction`. [[#9075](https://github.com/OpenRA/OpenRA/pull/9075)]
+
 Playtest 20150808
 -----------------
 
