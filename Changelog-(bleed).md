@@ -16,7 +16,6 @@ Next but one release
 * Improved how aircraft unreserve structures. [[#9036](https://github.com/OpenRA/OpenRA/pull/9036)]
 * Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
 
-
 **Tiberian Dawn**
 
 * Changed "Defence" building queue name to "Support". [[#9062](https://github.com/OpenRA/OpenRA/pull/9062)]
@@ -39,6 +38,7 @@ Next but one release
 * Un-hardcoded several UI aspects related to icons. [[#9129](https://github.com/OpenRA/OpenRA/pull/9129)]
 * Fixed aircraft not caring about terrain height. [[#8938](https://github.com/OpenRA/OpenRA/pull/8938)]
 * Added a lint check for palette references. [[#8749](https://github.com/OpenRA/OpenRA/pull/8749)]
+* Added a `Shrapnel` projectile. [[#8952](https://github.com/OpenRA/OpenRA/pull/8952)]
 * Deprecated `SpawnViceroid` and `LeavesHusk`. Use `SpawnActorOnDeath` instead. [[#8744](https://github.com/OpenRA/OpenRA/pull/8744), [#9051](https://github.com/OpenRA/OpenRA/pull/9051)]
 
 **Packaging & Utility**
