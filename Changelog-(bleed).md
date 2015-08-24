@@ -9,6 +9,7 @@ Next but one release
 * Fixed `WithAttackAnimation` breaking `WithMoveAnimation`. [[#8988](https://github.com/OpenRA/OpenRA/pull/8988)]
 * Fixed veterancy bonuses being too high across all official mods. [[#9017](https://github.com/OpenRA/OpenRA/pull/9017)]
 * Fixed queued commands not working for aircraft. [[#8886](https://github.com/OpenRA/OpenRA/pull/8886)]
+* Fixed some minor LUA and documentation errors. [[#9134](https://github.com/OpenRA/OpenRA/pull/#9134)]
 * Added a coordinate display to the map editor. [[#9089](https://github.com/OpenRA/OpenRA/pull/9089)]
 * Improved in-game performance and memory usage. [[#9023](https://github.com/OpenRA/OpenRA/pull/9023), [#9058](https://github.com/OpenRA/OpenRA/pull/9058)]
 * Improved network game performance. [[#9022](https://github.com/OpenRA/OpenRA/pull/9022)]
