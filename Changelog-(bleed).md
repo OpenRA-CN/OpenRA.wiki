@@ -13,7 +13,7 @@ Next but one release
 * Added a coordinate display to the map editor. [[#9089](https://github.com/OpenRA/OpenRA/pull/9089)]
 * Improved in-game performance and memory usage. [[#9023](https://github.com/OpenRA/OpenRA/pull/9023), [#9058](https://github.com/OpenRA/OpenRA/pull/9058)]
 * Improved harvester and AI resource finding performance especially on island maps. [[#9144](https://github.com/OpenRA/OpenRA/pull/9144)]
-* Improved network game performance. [[#9022](https://github.com/OpenRA/OpenRA/pull/9022)]
+* Improved order issuing game performance. [[#9022](https://github.com/OpenRA/OpenRA/pull/9022)]
 * Improved how aircraft unreserve structures. [[#9036](https://github.com/OpenRA/OpenRA/pull/9036)]
 * Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
 
