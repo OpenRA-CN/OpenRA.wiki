@@ -22,6 +22,7 @@ Next release
 
 **Engine / Modding**
 
+* Fixed a desync involving WithCargo. [[#9172](https://github.com/OpenRA/OpenRA/pull/9172)]
 * Fixed a number of issues with `HideMapCrateAction` and `RevealMapCrateAction`. [[#9075](https://github.com/OpenRA/OpenRA/pull/9075)]
 
 Playtest 20150808
