@@ -30,6 +30,10 @@ Next but one release
 * Changed the sonar pulse to not reveal shroud. [[#9084](https://github.com/OpenRA/OpenRA/pull/9084)]
 * Added 7th mission to the Soviet campaign. [[#9034](https://github.com/OpenRA/OpenRA/pull/9034)]
 
+**Dune 2000**
+
+* Fixed some cliffs in the `ARAKIS` tileset not blocking paths. [[#9185](https://github.com/OpenRA/OpenRA/pull/9185)]
+
 **Dedicated server**
 
 * Changed default time stamp format to be easily sortable. [[#9026](https://github.com/OpenRA/OpenRA/pull/9026)]
