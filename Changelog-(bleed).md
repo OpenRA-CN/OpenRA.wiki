@@ -46,6 +46,7 @@ Next but one release
 * Added a lint check for palette references. [[#8749](https://github.com/OpenRA/OpenRA/pull/8749)]
 * Added a `Shrapnel` projectile. [[#8952](https://github.com/OpenRA/OpenRA/pull/8952)]
 * Deprecated `SpawnViceroid` and `LeavesHusk`. Use `SpawnActorOnDeath` instead. [[#8744](https://github.com/OpenRA/OpenRA/pull/8744), [#9051](https://github.com/OpenRA/OpenRA/pull/9051)]
+* Added `QuantizeFacingsFromSequence` to derive facings from sprites. This trait or `BodyOrientation` is a mandatory requirement now. [[#9004](https://github.com/OpenRA/OpenRA/pull/9004)]
 
 **Packaging & Utility**
 
