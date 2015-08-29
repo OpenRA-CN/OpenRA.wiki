@@ -75,14 +75,21 @@ IEnumerable<T> Cycle<T>(this IEnumerable<T> ts)
 
 ## Additional Tips
 
-### Setting Visual Studio to Use Tabs Instead of Spaces
+### Set Visual Studio to Use Tabs Instead of Spaces
 
-By default, Visual Studio will use spaces instead of tabs for C# code. As OpenRA mandates the use of tabs, you might want to set using tabs to be the default for C# code.
+By default, Visual Studio will use spaces instead of tabs for C# code. To make sure you use tabs while writing code for OpenRA, you can set Visual Studio to use tabs for C# code.
 
-![](https://github.com/LavenderMoon/Docs/raw/master/VisualStudioUseTabs.Figure1.png)
+![](https://github.com/LavenderMoon/Docs/raw/master/VisualStudioUseTabs.Figure1.png)  
 First, select `Tools` from the Visual Studio main menu, and click `Options...`.
 
-![](https://github.com/LavenderMoon/Docs/raw/master/VisualStudioUseTabs.Figure2.png)
-Next, navigate to `Text Editor` -> `C#` -> `Tabs` and click `Use Tabs`.
+![](https://github.com/LavenderMoon/Docs/raw/master/VisualStudioUseTabs.Figure2.png)  
+Next, navigate to `Text Editor` > `C#` > `Tabs` and click `Use Tabs`. Visual Studio should now use tabs when you edit C# code.
 
-TODO: Talk about a lot more things.
+### Install StyleCop
+
+Your code will not be accepted if it doesn't pass StyleCop's inspections. You can install StyleCop from [it's official CodePlex page](https://stylecop.codeplex.com/). After you restart Visual Studio, StyleCop should be available from the `Tools` menu, or by pressing "Ctrl+Shift+Y".
+
+## TODO
+
+Talk about a lot more things.
+How do you install StyleCop if you're developing on Mac or Linux?
