@@ -87,9 +87,9 @@ Next, navigate to `Text Editor` > `C#` > `Tabs` and click `Use Tabs`. Visual Stu
 
 ### Install StyleCop
 
-Your code will not be accepted if it doesn't pass StyleCop's inspections. You can install StyleCop from [it's official CodePlex page](https://stylecop.codeplex.com/). After you restart Visual Studio, StyleCop should be available from the `Tools` menu, or by pressing "Ctrl+Shift+Y".
+Your code will not be accepted if it doesn't pass StyleCop's inspections. You can install StyleCop from [it's official CodePlex page](https://stylecop.codeplex.com/). After you restart Visual Studio, StyleCop should be available from the `Tools` menu, or by pressing `Ctrl+Shift+Y`.
 
 ## TODO
 
-Talk about a lot more things.
-How do you install StyleCop if you're developing on Mac or Linux?
+* Talk about a lot more things.
+* How do you install StyleCop if you're developing on Mac or Linux?
