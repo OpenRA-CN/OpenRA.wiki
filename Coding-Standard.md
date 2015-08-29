@@ -2,7 +2,7 @@ As of release-20110511, this is the official coding standard, which should be us
 
 For your convenience this repository supports [EditorConfig](http://editorconfig.org/) to set up source code editors according to this projects format convention.
 
-## The short version:
+## The Short Version
 
 * Use tabs for indentation, not spaces.
 * Write code, comments, and commit messages in English using standard ASCII encoding.  Patches that add a Byte Order Mark to a file will be rejected.
@@ -20,15 +20,15 @@ For your convenience this repository supports [EditorConfig](http://editorconfig
 * Comments go on the line above what you want to comment on.
 * Avoid unnecessary trait lookups by using `TraitOrDefault<MyTrait>` and a null check instead of `HasTrait<MyTrait>` followed by `Trait<MyTrait>` query.
 
-## Additional details
+## Additional Details
 
-### Structure:
+### Structure
   * One class per file, except in very special cases. The only common exception is traits, which require a `Foo/FooInfo` pair. TraitsInterfaces is another prominent exception. The rationale here is that having a bunch of largely one-line interfaces all in one file is easier for mod authors. This might change at some point.
   * Files should have the same name as the (primary) class they contain.
   * Don't create new dependencies between assemblies unless you have a really good reason for it.
   * Put classes in the namespace which fits their purpose best. A long-standing example of doing this *wrong* is putting client-side master server support in the `OpenRA.Server` namespace. It belongs in `OpenRA.Network`.
 
-### Naming:
+### Naming
   * Type names are PascalCase. If a typename contains an acronym longer than two characters, don't capitalize the whole thing. For two character acronyms, the correct case depends on context. GL, AL, etc should probably be capitalized; but Cg is always written with the lowercase 'g'. RA is capitalized by convention. Command & Conquer should be abbreviated Cnc.
   * All methods, properties, and events are PascalCase, regardless of visibility.
   * Public fields are PascalCase. There is nothing evil about public fields -- they are preferable to 'dumb' properties.
@@ -46,10 +46,10 @@ For your convenience this repository supports [EditorConfig](http://editorconfig
   * `int2` or `float2` values are often `u` or `v`.
   * An exception object should be named `e` or `ex`. If you don't actually want the object, don't give it a name at all [`catch(FooException) {}` or `catch {}`]. In most cases you *do* want the object, at least to log.
 
-### Use of variables, etc.
+### Use of Variables, etc.
   * Assign to each local variable exactly once, at its point of definition. Use `var` instead of writing a typename if at all possible (there are a few cases where you can't).
 
-### Use of types:
+### Use of Types:
   * Do not declare your own delegate types, unless it is impossible to use `Action<>` or `Func<>`. A rare but valid case where this *is* impossible is if a delegate type must take an `out` or `ref` parameter. To obtain a delegate type which would match `void Foo(ref int x)`, you cannot say `Action<ref int>`, since `ref int` is not a valid type parameter. This occurs in the Blowfish implementation, don't treat it as a good pattern to copy.
   * If you need pairs of things, use `Pair<>`. `Pair.New()` enables type inference for this. If at some point you need a third item, don't do `Pair<A,Pair<B,C>>`; that way lies madness. That's a good time to make a real type.
   * If computing some value repeatedly is expensive, don't roll your own caching. Use `Lazy<>`, and use the `Lazy.New()` wrapper to enable type inference.
@@ -72,5 +72,17 @@ IEnumerable<T> Cycle<T>(this IEnumerable<T> ts)
 			yield return t;
 }
 ```
+
+## Additional Tips
+
+### Setting Visual Studio to Use Tabs Instead of Spaces
+
+By default, Visual Studio will use spaces instead of tabs for C# code. As OpenRA mandates the use of tabs, you might want to set using tabs to be the default for C# code.
+
+![](https://github.com/LavenderMoon/Docs/raw/master/VisualStudioUseTabs.Figure1.png)
+First, select `Tools` from the Visual Studio main menu, and click `Options...`.
+
+![](https://github.com/LavenderMoon/Docs/raw/master/VisualStudioUseTabs.Figure2.png)
+Next, navigate to `Text Editor` -> `C#` -> `Tabs` and click `Use Tabs`.
 
 TODO: Talk about a lot more things.
