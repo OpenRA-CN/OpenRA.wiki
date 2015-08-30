@@ -27,6 +27,7 @@ Next but one release
 * Fixed gap technology not working when `Shroud` is disabled. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
 * Fixed smudges being displayed on interior clear tiles. [[#9133](https://github.com/OpenRA/OpenRA/pull/9133)]
 * Fixed buildings remaining visible under fog after being destroyed if the player has a GPS. [[#8797](https://github.com/OpenRA/OpenRA/pull/8797)]
+* Fixed spies not showing their real owner to allies when disguised. [[#8699](https://github.com/OpenRA/OpenRA/pull/8699)]
 * Changed the sonar pulse to not reveal shroud. [[#9084](https://github.com/OpenRA/OpenRA/pull/9084)]
 * Added 7th mission to the Soviet campaign. [[#9034](https://github.com/OpenRA/OpenRA/pull/9034)]
 
