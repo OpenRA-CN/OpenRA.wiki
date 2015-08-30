@@ -1,6 +1,6 @@
 This is the changelog for the _upcoming stable release_. The [changelog for the development branch](Changelog (bleed)) can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
-Next release
+Playtest 20150830
 -----------------
 
 **General Improvements**
@@ -8,7 +8,7 @@ Next release
 * Fixed a regression introduced in the last playtest which made crushing walls and entering pillboxes impossible. [[#9014](https://github.com/OpenRA/OpenRA/pull/9014)]
 * Fixed shroud outside map bounds being transparent on screenshots. [[#9020](https://github.com/OpenRA/OpenRA/pull/9020)]
 * Fixed the observer widgets being loaded multiple times at game end. [[#9032](https://github.com/OpenRA/OpenRA/pull/9032)]
-* Fixed Healthbars being visible through shroud. [[#9071](https://github.com/OpenRA/OpenRA/pull/9071)]
+* Fixed health bars being visible through shroud. [[#9071](https://github.com/OpenRA/OpenRA/pull/9071)]
 
 **Tiberian Dawn**
 
@@ -22,7 +22,7 @@ Next release
 
 **Engine / Modding**
 
-* Fixed a desync involving WithCargo. [[#9172](https://github.com/OpenRA/OpenRA/pull/9172)]
+* Fixed a desync involving `WithCargo`. [[#9172](https://github.com/OpenRA/OpenRA/pull/9172)]
 * Fixed a number of issues with `HideMapCrateAction` and `RevealMapCrateAction`. [[#9075](https://github.com/OpenRA/OpenRA/pull/9075)]
 
 Playtest 20150808
