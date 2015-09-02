@@ -17,6 +17,7 @@ Next but one release
 * Improved order issuing game performance. [[#9022](https://github.com/OpenRA/OpenRA/pull/9022)]
 * Improved how aircraft unreserve structures. [[#9036](https://github.com/OpenRA/OpenRA/pull/9036)]
 * Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
+* Limited the amount of harvesters build by the AI. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
 
 **Tiberian Dawn**
 
@@ -32,6 +33,7 @@ Next but one release
 * Changed the sonar pulse to not reveal shroud. [[#9084](https://github.com/OpenRA/OpenRA/pull/9084)]
 * Added 7th mission to the Soviet campaign. [[#9034](https://github.com/OpenRA/OpenRA/pull/9034)]
 * Added GPS icons to badger planes. [[#9218](https://github.com/OpenRA/OpenRA/pull/9218)]
+* Limited the amount of dogs trained by the AI. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
 
 **Dune 2000**
 
@@ -53,6 +55,7 @@ Next but one release
 * Added `QuantizeFacingsFromSequence` to derive facings from sprites. This trait or `BodyOrientation` is a mandatory requirement now. [[#9004](https://github.com/OpenRA/OpenRA/pull/9004)]
 * Enhanced DeployToUpgrade to support various new features. [[#9124](https://github.com/OpenRA/OpenRA/pull/#9124)]
 * Added upgrade support to `SeedsResources` [[#9200](https://github.com/OpenRA/OpenRA/pull/9200)]
+* Added `UnitLimits` to the AI configuration. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
 
 **Packaging & Utility**
 
