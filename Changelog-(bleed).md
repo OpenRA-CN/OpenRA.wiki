@@ -34,6 +34,7 @@ Next release cycle
 * Added 7th mission to the Soviet campaign. [[#9034](https://github.com/OpenRA/OpenRA/pull/9034)]
 * Added GPS icons to badger planes. [[#9218](https://github.com/OpenRA/OpenRA/pull/9218)]
 * Limited the amount of dogs trained by the AI. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
+* Fixed prisoners being immune to to barrel explosions in Allies 03. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
 
 **Dune 2000**
 
@@ -57,6 +58,8 @@ Next release cycle
 * Enhanced DeployToUpgrade to support various new features. [[#9124](https://github.com/OpenRA/OpenRA/pull/#9124)]
 * Added upgrade support to `SeedsResources` [[#9200](https://github.com/OpenRA/OpenRA/pull/9200)]
 * Added `UnitLimits` to the AI configuration. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
+* Added `TargetTypes` by upgrade. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
+* Replaced `TargetableSubmarine`, `TargetableAircraft`, `TargetableUnit`, `TargetableBuilding` with a generic `Targetable` trait. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
 
 **Packaging & Utility**
 
