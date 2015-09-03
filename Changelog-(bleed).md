@@ -51,6 +51,7 @@ Next release cycle
 * Fixed aircraft not caring about terrain height. [[#8938](https://github.com/OpenRA/OpenRA/pull/8938)]
 * Added a lint check for palette references. [[#8749](https://github.com/OpenRA/OpenRA/pull/8749)]
 * Added support for random sprite sequences in the `Bullet` projectile. [[#8952](https://github.com/OpenRA/OpenRA/pull/8952), [#9186](https://github.com/OpenRA/OpenRA/pull/9186)]
+* Added support for initial plugs in map placed actors. [#9159](https://github.com/OpenRA/OpenRA/pull/9159)]
 * Deprecated `SpawnViceroid` and `LeavesHusk`. Use `SpawnActorOnDeath` instead. [[#8744](https://github.com/OpenRA/OpenRA/pull/8744), [#9051](https://github.com/OpenRA/OpenRA/pull/9051)]
 * Added `QuantizeFacingsFromSequence` to derive facings from sprites. This trait or `BodyOrientation` is a mandatory requirement now. [[#9004](https://github.com/OpenRA/OpenRA/pull/9004)]
 * Enhanced DeployToUpgrade to support various new features. [[#9124](https://github.com/OpenRA/OpenRA/pull/#9124)]
