@@ -18,6 +18,7 @@ Next release cycle
 * Improved how aircraft unreserve structures. [[#9036](https://github.com/OpenRA/OpenRA/pull/9036)]
 * Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
 * Limited the amount of harvesters build by the AI. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
+* Improved performance of maps with large numbers of trees and rocks. [[#9250](https://github.com/OpenRA/OpenRA/pull/9250)]
 
 **Tiberian Dawn**
 
