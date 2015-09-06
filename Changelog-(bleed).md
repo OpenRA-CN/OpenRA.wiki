@@ -12,7 +12,7 @@ Next release cycle
 * Fixed some minor LUA and documentation errors. [[#9134](https://github.com/OpenRA/OpenRA/pull/#9134)]
 * Added a coordinate display to the map editor. [[#9089](https://github.com/OpenRA/OpenRA/pull/9089)]
 * Improved pathfinder performance. [[#9140](https://github.com/OpenRA/OpenRA/pull/9140), [#9141](https://github.com/OpenRA/OpenRA/pull/9141)]
-* Improved in-game performance and memory usage. [[#9023](https://github.com/OpenRA/OpenRA/pull/9023), [#9058](https://github.com/OpenRA/OpenRA/pull/9058), [#9105](https://github.com/OpenRA/OpenRA/pull/9105), [#9246](https://github.com/OpenRA/OpenRA/pull/9246), [#9279](https://github.com/OpenRA/OpenRA/pull/9279)]
+* Improved in-game performance and memory usage. [[#9023](https://github.com/OpenRA/OpenRA/pull/9023), [#9058](https://github.com/OpenRA/OpenRA/pull/9058), [#9105](https://github.com/OpenRA/OpenRA/pull/9105), [#9246](https://github.com/OpenRA/OpenRA/pull/9246), [#9279](https://github.com/OpenRA/OpenRA/pull/9279), [#9293](https://github.com/OpenRA/OpenRA/pull/9293)]
 * Improved the radar widget performance. [[#9264](https://github.com/OpenRA/OpenRA/pull/9264)]
 * Improved harvester and AI resource finding performance especially on island maps. [[#9144](https://github.com/OpenRA/OpenRA/pull/9144)]
 * Improved order issuing game performance. [[#9022](https://github.com/OpenRA/OpenRA/pull/9022)]
