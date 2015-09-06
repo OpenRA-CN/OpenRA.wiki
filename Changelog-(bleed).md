@@ -34,13 +34,13 @@ Next release cycle
 * Fixed smudges being displayed on interior clear tiles. [[#9133](https://github.com/OpenRA/OpenRA/pull/9133)]
 * Fixed buildings remaining visible under fog after being destroyed if the player has a GPS. [[#8797](https://github.com/OpenRA/OpenRA/pull/8797)]
 * Fixed spies not showing their real owner to allies when disguised. [[#8699](https://github.com/OpenRA/OpenRA/pull/8699)]
+* Fixed water palette rotation effects in the DESERT tileset. [[#9103](https://github.com/OpenRA/OpenRA/pull/9103)]
+* Fixed prisoners being immune to to barrel explosions in Allies 03. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
 * Changed the sonar pulse to not reveal shroud. [[#9084](https://github.com/OpenRA/OpenRA/pull/9084)]
 * Added 7th mission to the Soviet campaign. [[#9034](https://github.com/OpenRA/OpenRA/pull/9034)]
 * Added GPS icons to badger planes. [[#9218](https://github.com/OpenRA/OpenRA/pull/9218)]
 * Limited the amount of dogs trained by the AI. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
-* Fixed prisoners being immune to to barrel explosions in Allies 03. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
 * Added weather effects to Fort Lonestar & Snow Town. [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
-
 **Dune 2000**
 
 * Fixed some cliffs in the `ARAKIS` tileset not blocking paths. [[#9185](https://github.com/OpenRA/OpenRA/pull/9185)]
@@ -68,6 +68,7 @@ Next release cycle
 * Added `UnitLimits` to the AI configuration. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
 * Added `TargetTypes` by upgrade. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
 * Replaced `TargetableSubmarine`, `TargetableAircraft`, `TargetableUnit`, `TargetableBuilding` with a generic `Targetable` trait. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
+* Removed `WaterPaletteRotation`. Use `RotationPaletteEffect` instead. [[#9103](https://github.com/OpenRA/OpenRA/pull/9103)]
 
 **Packaging & Utility**
 
