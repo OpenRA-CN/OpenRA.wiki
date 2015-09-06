@@ -40,6 +40,7 @@ Next release cycle
 
 **Dune 2000**
 
+* Removed kill bounties. [[#9282](https://github.com/OpenRA/OpenRA/pull/9282)]
 * Fixed some cliffs in the `ARAKIS` tileset not blocking paths. [[#9185](https://github.com/OpenRA/OpenRA/pull/9185)]
 
 **Dedicated server**
