@@ -20,6 +20,7 @@ Next release cycle
 * Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
 * Limited the amount of harvesters build by the AI. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
 * Improved performance of maps with large numbers of trees and rocks. [[#9250](https://github.com/OpenRA/OpenRA/pull/9250)]
+* Added support for weather effects [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
 
 **Tiberian Dawn**
 
@@ -38,6 +39,7 @@ Next release cycle
 * Added GPS icons to badger planes. [[#9218](https://github.com/OpenRA/OpenRA/pull/9218)]
 * Limited the amount of dogs trained by the AI. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
 * Fixed prisoners being immune to to barrel explosions in Allies 03. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
+* Added weather effects to Fort Lonestar & Snow Town. [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
 
 **Dune 2000**
 
