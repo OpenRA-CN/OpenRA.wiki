@@ -18,6 +18,7 @@ Next release cycle
 * Improved order issuing game performance. [[#9022](https://github.com/OpenRA/OpenRA/pull/9022)]
 * Improved how aircraft unreserve structures. [[#9036](https://github.com/OpenRA/OpenRA/pull/9036)]
 * Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
+* Changed crates to be hidden under fog. [[#9096](https://github.com/OpenRA/OpenRA/pull/9096)]
 * Limited the amount of harvesters build by the AI. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
 * Improved performance of maps with large numbers of trees and rocks. [[#9250](https://github.com/OpenRA/OpenRA/pull/9250)]
 * Added support for weather effects [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
