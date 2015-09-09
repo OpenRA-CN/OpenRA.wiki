@@ -68,6 +68,7 @@ Next release cycle
 * Added upgrade support to `SeedsResources` [[#9200](https://github.com/OpenRA/OpenRA/pull/9200)]
 * Added `UnitLimits` to the AI configuration. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
 * Added `TargetTypes` by upgrade. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
+* Changed the map editor to use mouse scrolling for rotating actors instead of left-clicking on them. [[#9258](https://github.com/OpenRA/OpenRA/pull/9258)]
 * Replaced `TargetableSubmarine`, `TargetableAircraft`, `TargetableUnit`, `TargetableBuilding` with a generic `Targetable` trait. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
 * Removed `WaterPaletteRotation`. Use `RotationPaletteEffect` instead. [[#9103](https://github.com/OpenRA/OpenRA/pull/9103)]
 
