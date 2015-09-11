@@ -5,23 +5,11 @@ Next release cycle
 
 **General Improvements**
 
-* Fixed a crash when using the `WithBarrel` trait. [[#8838](https://github.com/OpenRA/OpenRA/pull/8838)]
-* Fixed `WithAttackAnimation` breaking `WithMoveAnimation`. [[#8988](https://github.com/OpenRA/OpenRA/pull/8988)]
 * Fixed veterancy bonuses being too high across all official mods. [[#9017](https://github.com/OpenRA/OpenRA/pull/9017)]
-* Fixed queued commands not working for aircraft. [[#8886](https://github.com/OpenRA/OpenRA/pull/8886)]
-* Fixed some minor Lua and documentation errors. [[#9134](https://github.com/OpenRA/OpenRA/pull/#9134)]
-* Added a coordinate display to the map editor. [[#9089](https://github.com/OpenRA/OpenRA/pull/9089)]
-* Improved pathfinder performance. [[#9140](https://github.com/OpenRA/OpenRA/pull/9140), [#9141](https://github.com/OpenRA/OpenRA/pull/9141)]
-* Improved in-game performance and memory usage. [[#9023](https://github.com/OpenRA/OpenRA/pull/9023), [#9058](https://github.com/OpenRA/OpenRA/pull/9058), [#9105](https://github.com/OpenRA/OpenRA/pull/9105), [#9246](https://github.com/OpenRA/OpenRA/pull/9246), [#9279](https://github.com/OpenRA/OpenRA/pull/9279), [#9293](https://github.com/OpenRA/OpenRA/pull/9293), [#9295](https://github.com/OpenRA/OpenRA/pull/9295), [#9296](https://github.com/OpenRA/OpenRA/pull/9296)]
-* Improved the radar widget performance. [[#9264](https://github.com/OpenRA/OpenRA/pull/9264)]
-* Improved harvester and AI resource finding performance especially on island maps. [[#9144](https://github.com/OpenRA/OpenRA/pull/9144)]
-* Improved order issuing game performance. [[#9022](https://github.com/OpenRA/OpenRA/pull/9022)]
-* Improved how aircraft unreserve structures. [[#9036](https://github.com/OpenRA/OpenRA/pull/9036)]
 * Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
 * Changed crates to be hidden under fog. [[#9096](https://github.com/OpenRA/OpenRA/pull/9096)]
-* Limited the amount of harvesters build by the AI. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
-* Improved performance of maps with large numbers of trees and rocks. [[#9250](https://github.com/OpenRA/OpenRA/pull/9250)]
-* Added support for weather effects [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
+* Limited the amount of harvesters built by the AI. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
+* Improved performance of maps with large numbers of trees and rocks in RA and TD. [[#9250](https://github.com/OpenRA/OpenRA/pull/9250)]
 
 **Tiberian Dawn**
 
@@ -58,6 +46,18 @@ Next release cycle
 
 **Engine / Modding**
 
+* Fixed a crash when using the `WithBarrel` trait. [[#8838](https://github.com/OpenRA/OpenRA/pull/8838)]
+* Fixed `WithAttackAnimation` breaking `WithMoveAnimation`. [[#8988](https://github.com/OpenRA/OpenRA/pull/8988)]
+* Fixed queued commands not working for aircraft. [[#8886](https://github.com/OpenRA/OpenRA/pull/8886)]
+* Fixed some minor Lua and documentation errors. [[#9134](https://github.com/OpenRA/OpenRA/pull/#9134)]
+* Added a coordinate display to the map editor. [[#9089](https://github.com/OpenRA/OpenRA/pull/9089)]
+* Improved pathfinder performance. [[#9140](https://github.com/OpenRA/OpenRA/pull/9140), [#9141](https://github.com/OpenRA/OpenRA/pull/9141)]
+* Improved in-game performance and memory usage. [[#9023](https://github.com/OpenRA/OpenRA/pull/9023), [#9058](https://github.com/OpenRA/OpenRA/pull/9058), [#9105](https://github.com/OpenRA/OpenRA/pull/9105), [#9246](https://github.com/OpenRA/OpenRA/pull/9246), [#9279](https://github.com/OpenRA/OpenRA/pull/9279), [#9293](https://github.com/OpenRA/OpenRA/pull/9293), [#9295](https://github.com/OpenRA/OpenRA/pull/9295), [#9296](https://github.com/OpenRA/OpenRA/pull/9296)]
+* Improved the radar widget performance. [[#9264](https://github.com/OpenRA/OpenRA/pull/9264)]
+* Improved harvester and AI resource finding performance especially on island maps. [[#9144](https://github.com/OpenRA/OpenRA/pull/9144)]
+* Improved order issuing game performance. [[#9022](https://github.com/OpenRA/OpenRA/pull/9022)]
+* Improved how aircraft unreserve structures. [[#9036](https://github.com/OpenRA/OpenRA/pull/9036)]
+* Added support for weather effects [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
 * Removed engine assumption that 0% versus an armor type means actors with that armor are not targetable. Use ValidTargets/InvalidTargets instead. [[#9006](https://github.com/OpenRA/OpenRA/pull/9006)]
 * Removed `RenderBuilding` and its derivatives. Use `RenderSprites` + `WithSpriteBody` and its derivatives instead. [[#9189](https://github.com/OpenRA/OpenRA/pull/9189)]
 * Removed `RenderSimple`. Use `RenderSprites` + `WithSpriteBody` instead. [[#9231](https://github.com/OpenRA/OpenRA/pull/9231)]
