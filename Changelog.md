@@ -43,7 +43,6 @@ Next Release
 **Red Alert**
 
 * Fixed the GPS icon flickering when a building becomes hidden under fog. [[#8167](https://github.com/openra/openra/pull/8167)]
-* Fixed a crash in Soviet mission 5 (Distant Thunder). [[#8615](https://github.com/OpenRA/OpenRA/pull/8615)]
 * Fixed a crash when disguising the spy as certain infantry types. [[#8663](https://github.com/OpenRA/OpenRA/pull/8663)]
 * Fixed a crash caused by crate-drop planes on large maps. [[#8833](https://github.com/OpenRA/OpenRA/pull/8833)]
 * Fixed the chronoshift-return time bar being visible to enemy players. [[#8805](https://github.com/OpenRA/OpenRA/pull/8805)]
@@ -58,7 +57,7 @@ Next Release
 * Added cloak and spy detection ability to spies. [[#8616](https://github.com/OpenRA/OpenRA/pull/8616)]
 * Added weather effects to the Fort Lonestar minigame. [[#7872](https://github.com/openra/openra/pull/7872), [#8842](https://github.com/OpenRA/OpenRA/pull/8842), [#8865](https://github.com/OpenRA/OpenRA/pull/8865)]
 * Added veteran unit production after infiltrating an enemy production building with a spy. [[#8210](https://github.com/OpenRA/OpenRA/pull/8210), [#9080](https://github.com/OpenRA/OpenRA/pull/9080), [#9117](https://github.com/OpenRA/OpenRA/pull/9117)]
-* Added new missions Soviet02a, Soviet04a and Soviet04b, Soviet05. [[#8285](https://github.com/OpenRA/OpenRA/pull/8285), [#8484](https://github.com/OpenRA/OpenRA/pull/8484), [#8545](https://github.com/openra/openra/pull/8545)]
+* Added new missions Soviet02a, Soviet04a and Soviet04b, Soviet05. [[#8285](https://github.com/OpenRA/OpenRA/pull/8285), [#8484](https://github.com/OpenRA/OpenRA/pull/8484), [#8545](https://github.com/openra/openra/pull/8545), [#8615](https://github.com/OpenRA/OpenRA/pull/8615)]
 * Added status message display to several missions. [[#8273](https://github.com/openra/openra/pull/8273), [#8350](https://github.com/OpenRA/OpenRA/pull/8350)]
 * Added a disguise decoration for spies. [[#8478](https://github.com/OpenRA/OpenRA/pull/8478)]
 * Added team support to the drop zone mini games. [[#8598](https://github.com/OpenRA/OpenRA/pull/8598)]
