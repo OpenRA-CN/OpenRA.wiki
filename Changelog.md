@@ -77,7 +77,7 @@ Next Release
 * Fixed visual glitches in certain civilian infantry. [[#8914](https://github.com/OpenRA/OpenRA/pull/8914)]
 * Fixed visual glitches in several maps. [[#8453](https://github.com/OpenRA/OpenRA/pull/8453)]
 * Fixed visual glitches in the Mobile SAM vehicle. [[#8814](https://github.com/OpenRA/OpenRA/pull/8814)]
-* Fixed the victory condition in nod05. [[#8561](https://github.com/OpenRA/OpenRA/pull/8561)]
+* Fixed the victory condition in Nod05. [[#8561](https://github.com/OpenRA/OpenRA/pull/8561)]
 * Added missions Nod06b and Nod06c. [[#8199](https://github.com/openra/openra/pull/8199), [#8250](https://github.com/openra/openra/pull/8250), [#8359](https://github.com/OpenRA/OpenRA/pull/8359)]
 * Added team support to the drop zone and hot box mini games. [[#8598](https://github.com/OpenRA/OpenRA/pull/8598)]
 * Changed the wording of the content installation dialog. [[#8585](https://github.com/openra/openra/pull/8585)]
