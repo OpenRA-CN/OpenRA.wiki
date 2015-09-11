@@ -25,6 +25,7 @@ Next release cycle
 
 **Tiberian Dawn**
 
+* Fixed GDI production in Nod mission 5 (Warthog Hunt). [[#9280](https://github.com/OpenRA/OpenRA/pull/9280)]
 * Fixed some cliff tiles that were marked as buildable on. [[#9273](https://github.com/OpenRA/OpenRA/pull/9273)]
 * Changed "Defence" building queue name to "Support". [[#9062](https://github.com/OpenRA/OpenRA/pull/9062)]
 * Added 5 new multiplayer maps: Avocado (JUNGLE), Morbid Aimless Poseidon v2 (DESERT), Mt.Nukebait (TEMPERAT), Treasure Island v2 (SNOW), Two Ponds v2 (DESERT). [[#9018](https://github.com/OpenRA/OpenRA/pull/9018)]
