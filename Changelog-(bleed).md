@@ -40,6 +40,7 @@ Next release cycle
 * Fixed some cliffs in the `ARAKIS` tileset not blocking paths. [[#9185](https://github.com/OpenRA/OpenRA/pull/9185)]
 * Changed weapon names to match their legacy engine counterparts. [[#9283](https://github.com/OpenRA/OpenRA/pull/9283)]
 * Changed actor names internally to match their legacy engine counterparts. Use the utility to upgrade your maps automatically. [[#9278](https://github.com/OpenRA/OpenRA/pull/9278)]
+* Changed Carryalls and Ornithopters to be targetable by anti-air weapons. [[#9341](https://github.com/OpenRA/OpenRA/pull/9341)]
 * Removed unused weapon definitions. [[#9283](https://github.com/OpenRA/OpenRA/pull/9283)]
 * Removed kill bounties. [[#9282](https://github.com/OpenRA/OpenRA/pull/9282)]
 * Removed the Paratroopers support power. [[#9338](https://github.com/OpenRA/OpenRA/pull/9338)]
