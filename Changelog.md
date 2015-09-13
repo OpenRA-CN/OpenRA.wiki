@@ -73,6 +73,7 @@ Next Release
 
 **Tiberian Dawn**
 
+* Fixed a potential AI crash. [[#9328](https://github.com/OpenRA/OpenRA/pull/9328)]
 * Fixed glitches in the campaign missions. [[#8528](https://github.com/OpenRA/OpenRA/pull/8528)]
 * Fixed visual glitches in certain civilian infantry. [[#8914](https://github.com/OpenRA/OpenRA/pull/8914)]
 * Fixed visual glitches in several maps. [[#8453](https://github.com/OpenRA/OpenRA/pull/8453)]
