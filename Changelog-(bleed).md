@@ -5,6 +5,7 @@ Next release cycle
 
 **General Improvements**
 
+* Added an ingame IRC client. [[#8636](https://github.com/OpenRA/OpenRA/pull/8636)]
 * Fixed veterancy bonuses being too high across all official mods. [[#9017](https://github.com/OpenRA/OpenRA/pull/9017)]
 * Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
 * Changed crates to be hidden under fog. [[#9096](https://github.com/OpenRA/OpenRA/pull/9096)]
