@@ -83,6 +83,7 @@ Next release cycle
 **Packaging & Utility**
 
 * Added checks for syntax errors in Lua scripts. [[#8939](https://github.com/OpenRA/OpenRA/pull/8939)]
+* Added a check for missing `luac` installations. [[#9330](https://github.com/OpenRA/OpenRA/pull/9330)]
 * Fixed the content installer not working on case sensitive OSes. [[#8773](https://github.com/OpenRA/OpenRA/pull/8773)]
 * Updated the MaxMind GeoIP dependencies to the 2.3.1 version. [[#9175](https://github.com/OpenRA/OpenRA/pull/9175)]
 * Removed the actor stats export command. [[#9272](https://github.com/OpenRA/OpenRA/pull/9272)]
