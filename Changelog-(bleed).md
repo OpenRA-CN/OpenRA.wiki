@@ -6,7 +6,6 @@ Next release cycle
 **General Improvements**
 
 * Added an ingame IRC client. [[#8636](https://github.com/OpenRA/OpenRA/pull/8636)]
-* Added pre-multiplied alpha palettes for cloak effects. [[#8996](https://github.com/OpenRA/OpenRA/pull/8996)]
 * Fixed veterancy bonuses being too high across all official mods. [[#9017](https://github.com/OpenRA/OpenRA/pull/9017)]
 * Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
 * Changed crates to be hidden under fog. [[#9096](https://github.com/OpenRA/OpenRA/pull/9096)]
@@ -56,6 +55,7 @@ Next release cycle
 * Fixed queued commands not working for aircraft. [[#8886](https://github.com/OpenRA/OpenRA/pull/8886)]
 * Fixed some minor Lua and documentation errors. [[#9134](https://github.com/OpenRA/OpenRA/pull/9134)]
 * Fixed potential crash in Attack* if no armaments are enabled. [[#9304](https://github.com/OpenRA/OpenRA/pull/9304)]
+* Added pre-multiplied alpha palettes for cloak effects. [[#8996](https://github.com/OpenRA/OpenRA/pull/8996)]
 * Added a coordinate display to the map editor. [[#9089](https://github.com/OpenRA/OpenRA/pull/9089)]
 * Improved pathfinder performance. [[#9140](https://github.com/OpenRA/OpenRA/pull/9140), [#9141](https://github.com/OpenRA/OpenRA/pull/9141)]
 * Improved in-game performance and memory usage. [[#9023](https://github.com/OpenRA/OpenRA/pull/9023), [#9058](https://github.com/OpenRA/OpenRA/pull/9058), [#9105](https://github.com/OpenRA/OpenRA/pull/9105), [#9246](https://github.com/OpenRA/OpenRA/pull/9246), [#9279](https://github.com/OpenRA/OpenRA/pull/9279), [#9293](https://github.com/OpenRA/OpenRA/pull/9293), [#9295](https://github.com/OpenRA/OpenRA/pull/9295), [#9296](https://github.com/OpenRA/OpenRA/pull/9296), [#9356](https://github.com/OpenRA/OpenRA/pull/9356), [#9359](https://github.com/OpenRA/OpenRA/pull/9359), [#9332](https://github.com/OpenRA/OpenRA/pull/9332)]
