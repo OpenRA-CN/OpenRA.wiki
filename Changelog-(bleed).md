@@ -83,6 +83,7 @@ Next release cycle
 * Changed the map editor to use mouse scrolling for rotating actors instead of left-clicking on them. [[#9258](https://github.com/OpenRA/OpenRA/pull/9258)]
 * Replaced `TargetableSubmarine`, `TargetableAircraft`, `TargetableUnit`, `TargetableBuilding` with a generic `Targetable` trait. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
 * Removed `WaterPaletteRotation`. Use `RotationPaletteEffect` instead. [[#9103](https://github.com/OpenRA/OpenRA/pull/9103)]
+* Fixed a crash when the client has problems to get the IP-Adress from the NAT Devices. [[#9215](https://github.com/OpenRA/OpenRA/pull/9215)]
 
 **Packaging & Utility**
 
