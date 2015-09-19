@@ -30,6 +30,7 @@ Release 20150919
 * Improved AI behaviour. [[#8679](https://github.com/OpenRA/OpenRA/pull/8679), [#8759](https://github.com/OpenRA/OpenRA/pull/8759)]
 * Improved focus behaviour of text fields. [[#8680](https://github.com/openra/openra/pull/8680), [#8888](https://github.com/openra/openra/pull/8888)]
 * Improved the integration and behaviour of the in-game music. [[#8119](https://github.com/OpenRA/OpenRA/pull/8119), [#8528](https://github.com/OpenRA/OpenRA/pull/8528), [#8562](https://github.com/openra/openra/pull/8562), [#8710](https://github.com/openra/openra/pull/8710), [#8726](https://github.com/OpenRA/OpenRA/pull/8726), [#8876](https://github.com/openra/openra/pull/8876), [#9050](https://github.com/OpenRA/OpenRA/pull/9050)]
+* Changed Battlefield News layout to be consistent across mods. [[#9376](https://github.com/openra/openra/pull/9376)]
 * Improved the visibility of new Battlefield News entries. [[#8370](https://github.com/openra/openra/pull/8370)]
 * Improved harvester unit AI. [[#8622](https://github.com/openra/openra/pull/8622)]
 * Improved performance. [[#8625](https://github.com/OpenRA/OpenRA/pull/8625), [#8649](https://github.com/OpenRA/OpenRA/pull/8649), [#8672](https://github.com/openra/openra/pull/8672), [#8622]
