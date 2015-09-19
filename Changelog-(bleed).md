@@ -84,6 +84,7 @@ Next release cycle
 * Replaced `TargetableSubmarine`, `TargetableAircraft`, `TargetableUnit`, `TargetableBuilding` with a generic `Targetable` trait. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
 * Removed `WaterPaletteRotation`. Use `RotationPaletteEffect` instead. [[#9103](https://github.com/OpenRA/OpenRA/pull/9103)]
 * Fixed a crash when the client has problems to get the IP-Adress from the NAT Devices. [[#9215](https://github.com/OpenRA/OpenRA/pull/9215)]
+* Fixed a crash when trying to host a server on a busy port. [[#9355](https://github.com/OpenRA/OpenRA/pull/9355)]
 
 **Packaging & Utility**
 
