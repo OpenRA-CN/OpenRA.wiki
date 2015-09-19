@@ -85,7 +85,7 @@ Release 20150919
 * Changed the wording of the content installation dialog. [[#8585](https://github.com/openra/openra/pull/8585)]
 * Changed light tank HP to 350 from 360 and damage vs heavy to 90 from 100. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
 * Changed bike price to 500 from 600 credits. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
-* Changed chem warrior reload delay from 65 from 70. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
+* Changed chem warrior reload delay to 65 from 70. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
 * Changed grenade projectile speed 140 from 119. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
 * Changed humvee and buggy damage vs. heavy to 15 from 20. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
 * Removed the 75% percent chance of exploding artillery. [[#8303](https://github.com/OpenRA/OpenRA/pull/8303)]
