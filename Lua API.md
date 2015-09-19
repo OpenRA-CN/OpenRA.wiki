@@ -1,4 +1,4 @@
-This is an automatically generated listing of the new Lua map scripting API, generated for release-20150614 of OpenRA.
+This is an automatically generated listing of the new Lua map scripting API, generated for release-20150919 of OpenRA.
 
 OpenRA allows custom maps and missions to be scripted using Lua 5.1.
 These scripts run in a sandbox that prevents access to unsafe functions (e.g. OS or file access), and limits the memory and CPU usage of the scripts.
@@ -26,6 +26,9 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>Actor Create(string type, bool addToWorld, LuaTable initTable)</strong></td><td>Create a new actor. initTable specifies a list of key-value pairs that defines the initial parameters for the actor's traits.</td></tr>
 <tr><td align="right" width="50%"><strong>int CruiseAltitude(string type)</strong></td><td>Returns the cruise altitude of the requested unit type (zero if it is ground-based).</td></tr>
 </table>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">Beacon</th></tr>
+<tr><td align="right" width="50%"><strong>Beacon New(Player owner, WPos position, int duration = 750, bool showRadarPings = True, string palettePrefix = player)</strong></td><td>Creates a new beacon that stays for the specified time at the specified WPos.Does not remove player set beacons, nor gets removed by placing them.</td></tr>
+</table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Camera</th></tr>
 <tr><td align="right" width="50%"><strong>WPos Position { get; set; }</strong></td><td>The center of the visible viewport.</td></tr>
 </table>
@@ -43,10 +46,36 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>int Minutes(int minutes)</strong></td><td>Converts the number of minutes into game time (ticks).</td></tr>
 <tr><td align="right" width="50%"><strong>int Seconds(int seconds)</strong></td><td>Converts the number of seconds into game time (ticks).</td></tr>
 </table>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">Facing</th></tr>
+<tr><td align="right" width="50%"><strong>int East { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>int North { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>int NorthEast { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>int NorthWest { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>int South { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>int SouthEast { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>int SouthWest { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>int West { get; }</strong></td><td></td></tr>
+</table>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">HSLColor</th></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Black { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Blue { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Green { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor New(int hue, int saturation, int luminosity)</strong></td><td>Create a new HSL color with the specified hue/saturation/luminosity.</td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Red { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor White { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Yellow { get; }</strong></td><td></td></tr>
+</table>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">Lighting</th></tr>
+<tr><td align="right" width="50%"><strong>Double Ambient { get; set; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Double Blue { get; set; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>void Flash(string type = nil, int ticks = -1)</strong></td><td>Controls the `FlashPaletteEffect` trait.</td></tr>
+<tr><td align="right" width="50%"><strong>Double Green { get; set; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Double Red { get; set; }</strong></td><td></td></tr>
+</table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Map</th></tr>
 <tr><td align="right" width="50%"><strong>Actor[] ActorsInBox(WPos topLeft, WPos bottomRight, LuaFunction filter = nil)</strong></td><td>Returns a table of all actors within the requested rectangle, filtered using the specified function.</td></tr>
-<tr><td align="right" width="50%"><strong>Actor[] ActorsInCircle(WPos location, WRange radius, LuaFunction filter = nil)</strong></td><td>Returns a table of all actors within the requested region, filtered using the specified function.</td></tr>
-<tr><td align="right" width="50%"><strong>WPos BottomRight { get; }</strong></td><td>Returns the location of the bottom-right corner of the map.</td></tr>
+<tr><td align="right" width="50%"><strong>Actor[] ActorsInCircle(WPos location, WDist radius, LuaFunction filter = nil)</strong></td><td>Returns a table of all actors within the requested region, filtered using the specified function.</td></tr>
+<tr><td align="right" width="50%"><strong>WPos BottomRight { get; }</strong></td><td>Returns the location of the bottom-right corner of the map (assuming zero terrain height).</td></tr>
 <tr><td align="right" width="50%"><strong>WPos CenterOfCell(CPos cell)</strong></td><td>Returns the center of a cell in world coordinates.</td></tr>
 <tr><td align="right" width="50%"><strong>string Difficulty { get; }</strong></td><td>Returns the difficulty selected by the player before starting the mission.</td></tr>
 <tr><td align="right" width="50%"><strong>bool IsNamedActor(Actor actor)</strong></td><td>Returns true if actor was originally specified in the map file.</td></tr>
@@ -55,14 +84,15 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>Actor[] NamedActors { get; }</strong></td><td>Returns a table of all the actors that were specified in the map file.</td></tr>
 <tr><td align="right" width="50%"><strong>CPos RandomCell()</strong></td><td>Returns a random cell inside the visible region of the map.</td></tr>
 <tr><td align="right" width="50%"><strong>CPos RandomEdgeCell()</strong></td><td>Returns a random cell on the visible border of the map.</td></tr>
-<tr><td align="right" width="50%"><strong>WPos TopLeft { get; }</strong></td><td>Returns the location of the top-left corner of the map.</td></tr>
+<tr><td align="right" width="50%"><strong>WPos TopLeft { get; }</strong></td><td>Returns the location of the top-left corner of the map (assuming zero terrain height).</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Media</th></tr>
-<tr><td align="right" width="50%"><strong>void DisplayMessage(string text, string prefix = Mission)</strong></td><td>Display a text message to the player.</td></tr>
-<tr><td align="right" width="50%"><strong>void FloatingText(string text, WPos position, int duration = 30)</strong></td><td>Display a text message at the specified location.</td></tr>
+<tr><td align="right" width="50%"><strong>void DisplayMessage(string text, string prefix = Mission, Nullable`1 color = nil)</strong></td><td>Display a text message to the player.</td></tr>
+<tr><td align="right" width="50%"><strong>void FloatingText(string text, WPos position, int duration = 30, Nullable`1 color = nil)</strong></td><td>Display a text message at the specified location.</td></tr>
 <tr><td align="right" width="50%"><strong>void PlayMovieFullscreen(string movie, LuaFunction func = nil)</strong></td><td>Play a VQA video fullscreen. File name has to include the file extension.</td></tr>
 <tr><td align="right" width="50%"><strong>bool PlayMovieInRadar(string movie, LuaFunction playComplete = nil)</strong></td><td>Play a VQA video in the radar window. File name has to include the file extension. Returns true on success, if the movie wasn't found the function returns false and the callback is executed.</td></tr>
 <tr><td align="right" width="50%"><strong>void PlayMusic(string track = nil, LuaFunction func = nil)</strong></td><td>Play track defined in music.yaml or keep it empty for a random song.</td></tr>
+<tr><td align="right" width="50%"><strong>void PlaySound(string file)</strong></td><td>Play a sound file</td></tr>
 <tr><td align="right" width="50%"><strong>void PlaySoundNotification(Player player, string notification)</strong></td><td>Play a sound listed in notifications.yaml</td></tr>
 <tr><td align="right" width="50%"><strong>void PlaySpeechNotification(Player player, string notification)</strong></td><td>Play an announcer voice listed in notifications.yaml</td></tr>
 <tr><td align="right" width="50%"><strong>void StopMusic()</strong></td><td>Stop the current song.</td></tr>
@@ -88,9 +118,9 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>void OnDamaged(Actor a, LuaFunction func)</strong></td><td>Call a function when the actor is damaged. The callback function will be called as func(Actor self, Actor attacker).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnDiscovered(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is discovered by an enemy or a player with a Neutral stance. The callback function will be called as func(Actor discovered, Player discoverer)</td></tr>
 <tr><td align="right" width="50%"><strong>int OnEnteredFootprint(CPos[] cells, LuaFunction func)</strong></td><td>Call a function when a ground-based actor enters this cell footprint.Returns the trigger id for later removal using RemoveFootprintTrigger(int id).The callback function will be called as func(Actor a, int id).</td></tr>
-<tr><td align="right" width="50%"><strong>int OnEnteredProximityTrigger(WPos pos, WRange range, LuaFunction func)</strong></td><td>Call a function when an actor enters this range.Returns the trigger id for later removal using RemoveProximityTrigger(int id).The callback function will be called as func(Actor a, int id).</td></tr>
+<tr><td align="right" width="50%"><strong>int OnEnteredProximityTrigger(WPos pos, WDist range, LuaFunction func)</strong></td><td>Call a function when an actor enters this range.Returns the trigger id for later removal using RemoveProximityTrigger(int id).The callback function will be called as func(Actor a, int id).</td></tr>
 <tr><td align="right" width="50%"><strong>int OnExitedFootprint(CPos[] cells, LuaFunction func)</strong></td><td>Call a function when a ground-based actor leaves this cell footprint.Returns the trigger id for later removal using RemoveFootprintTrigger(int id).The callback function will be called as func(Actor a, int id).</td></tr>
-<tr><td align="right" width="50%"><strong>int OnExitedProximityTrigger(WPos pos, WRange range, LuaFunction func)</strong></td><td>Call a function when an actor leaves this range.Returns the trigger id for later removal using RemoveProximityTrigger(int id).The callback function will be called as func(Actor a, int id).</td></tr>
+<tr><td align="right" width="50%"><strong>int OnExitedProximityTrigger(WPos pos, WDist range, LuaFunction func)</strong></td><td>Call a function when an actor leaves this range.Returns the trigger id for later removal using RemoveProximityTrigger(int id).The callback function will be called as func(Actor a, int id).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnIdle(Actor a, LuaFunction func)</strong></td><td>Call a function each tick that the actor is idle. The callback function will be called as func(Actor self).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnInfiltrated(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is infiltrated. The callback function will be called as func(Actor self, Actor infiltrator).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnKilled(Actor a, LuaFunction func)</strong></td><td>Call a function when the actor is killed. The callback function will be called as func(Actor self, Actor killer).</td></tr>
@@ -106,6 +136,9 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>void RemoveFootprintTrigger(int id)</strong></td><td>Removes a previously created footprint trigger.</td></tr>
 <tr><td align="right" width="50%"><strong>void RemoveProximityTrigger(int id)</strong></td><td>Removes a previously created proximitry trigger.</td></tr>
 </table>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">UserInterface</th></tr>
+<tr><td align="right" width="50%"><strong>void SetMissionText(string text, Nullable`1 color = nil)</strong></td><td>Displays a text message at the top center of the screen.</td></tr>
+</table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Utils</th></tr>
 <tr><td align="right" width="50%"><strong>bool All(LuaValue[] collection, LuaFunction func)</strong></td><td>Returns true if func returns true for all elements in a collection.</td></tr>
 <tr><td align="right" width="50%"><strong>bool Any(LuaValue[] collection, LuaFunction func)</strong></td><td>Returns true if func returns true for any element in a collection.</td></tr>
@@ -117,25 +150,51 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>LuaTable Skip(LuaTable table, int numElements)</strong></td><td>Skips over the first numElements members of a table and return the rest.</td></tr>
 <tr><td align="right" width="50%"><strong>LuaValue[] Take(int n, LuaValue[] source)</strong></td><td>Returns the first n values from a collection.</td></tr>
 </table>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">WDist</th></tr>
+<tr><td align="right" width="50%"><strong>WDist FromCells(int numCells)</strong></td><td>Create a new WDist by cell distance</td></tr>
+<tr><td align="right" width="50%"><strong>WDist New(int r)</strong></td><td>Create a new WDist.</td></tr>
+</table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">WPos</th></tr>
 <tr><td align="right" width="50%"><strong>WPos New(int x, int y, int z)</strong></td><td>Create a new WPos with the specified coordinates.</td></tr>
 <tr><td align="right" width="50%"><strong>WPos Zero { get; }</strong></td><td>The world coordinate origin.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">WRange</th></tr>
-<tr><td align="right" width="50%"><strong>WRange FromCells(int numCells)</strong></td><td>Create a new WRange by cell distance</td></tr>
-<tr><td align="right" width="50%"><strong>WRange New(int r)</strong></td><td>Create a new WRange.</td></tr>
+<tr><td align="right" width="50%"><strong>WDist FromCells(int numCells)</strong></td><td>Create a new WRange by cell distance. DEPRECATED! Will be removed.</td></tr>
+<tr><td align="right" width="50%"><strong>WDist New(int r)</strong></td><td>Create a new WRange. DEPRECATED! Will be removed.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">WVec</th></tr>
 <tr><td align="right" width="50%"><strong>WVec New(int x, int y, int z)</strong></td><td>Create a new WVec with the specified coordinates.</td></tr>
 <tr><td align="right" width="50%"><strong>WVec Zero { get; }</strong></td><td>The world zero-vector.</td></tr>
 </table>
 <h3>Actor Properties / Commands</h3>
-<table align="center" width="1024"><tr><th colspan="2" width="1024">Combat</th></tr>
-<tr><td width="50%" align="right"><strong>void Attack(Actor target)</strong>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">Ability</th></tr>
+<tr><td width="50%" align="right"><strong>void Capture(Actor target)</strong>
 </td><td>
-Fly an attack against the target actor.
+Captures the target actor.
+</td></tr>
+<tr><td width="50%" align="right"><strong>void DisguiseAs(Actor target)</strong>
+</td><td>
+Disguises as the target actor.
 <br />
-<b>Requires Trait:</b> AttackPlane
+<b>Requires Trait:</b> Disguise
+</td></tr>
+<tr><td width="50%" align="right"><strong>void DisguiseAsType(string actorType, Player newOwner)</strong>
+</td><td>
+Disguises as the target type with the specified owner.
+<br />
+<b>Requires Trait:</b> Disguise
+</td></tr>
+<tr><td width="50%" align="right"><strong>void Infiltrate(Actor target)</strong>
+</td><td>
+Infiltrate the target actor.
+</td></tr>
+</table>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">Combat</th></tr>
+<tr><td width="50%" align="right"><strong>void Attack(Actor targetActor, bool allowMove = True)</strong>
+</td><td>
+Attack the target actor. The target actor needs to be visible.
+<br />
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void AttackMove(CPos cell, int closeEnough = 0)</strong>
 <br /><em>Queued Activity</em>
@@ -143,6 +202,13 @@ Fly an attack against the target actor.
 Move to a cell, but stop and attack anything within range on the way. closeEnough defines an optional range (in cells) that will be considered close enough to complete the activity.
 <br />
 <b>Requires Traits:</b> AttackBase, IMove
+</td></tr>
+<tr><td width="50%" align="right"><strong>void Demolish(Actor target)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Demolish the target actor.
+<br />
+<b>Requires Traits:</b> C4Demolition, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Hunt()</strong>
 <br /><em>Queued Activity</em>
@@ -292,7 +358,7 @@ Wait for a specified number of game ticks (25 ticks = 1 second).
 </td><td>
 Guard the target actor.
 <br />
-<b>Requires Traits:</b> IMove, Guard
+<b>Requires Traits:</b> Guard, IMove
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Harvester</th></tr>
@@ -305,10 +371,10 @@ Search for nearby resources and begin harvesting.
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Movement</th></tr>
-<tr><td width="50%" align="right"><strong>void Move(CPos cell, int closeEnough = 0)</strong>
+<tr><td width="50%" align="right"><strong>void EnterTransport(Actor transport)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
-Moves within the cell grid. closeEnough defines an optional range (in cells) that will be considered close enough to complete the activity.
+Move to and enter the transport.
 <br />
 <b>Requires Trait:</b> Mobile
 </td></tr>
@@ -318,6 +384,13 @@ Moves within the cell grid. closeEnough defines an optional range (in cells) tha
 Fly within the cell grid.
 <br />
 <b>Requires Trait:</b> Helicopter
+</td></tr>
+<tr><td width="50%" align="right"><strong>void Move(CPos cell, int closeEnough = 0)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Moves within the cell grid. closeEnough defines an optional range (in cells) that will be considered close enough to complete the activity.
+<br />
+<b>Requires Trait:</b> Mobile
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Move(CPos cell)</strong>
 <br /><em>Queued Activity</em>
@@ -524,6 +597,14 @@ Mark an objective as failed.  This needs the objective ID returned by AddObjecti
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Player</th></tr>
+<tr><td width="50%" align="right"><strong>HSLColor Color { get; }</strong>
+</td><td>
+The player's color.
+</td></tr>
+<tr><td width="50%" align="right"><strong>string Faction { get; }</strong>
+</td><td>
+The player's faction.
+</td></tr>
 <tr><td width="50%" align="right"><strong>Actor[] GetActorsByType(string type)</strong>
 </td><td>
 Returns all living actors of the specified type of this player
@@ -532,9 +613,25 @@ Returns all living actors of the specified type of this player
 </td><td>
 Returns an array of actors representing all ground attack units of this player.
 </td></tr>
+<tr><td width="50%" align="right"><strong>bool IsBot { get; }</strong>
+</td><td>
+Returns true if the player is a bot.
+</td></tr>
 <tr><td width="50%" align="right"><strong>string Name { get; }</strong>
 </td><td>
 The player's name.
+</td></tr>
+<tr><td width="50%" align="right"><strong>string Race { get; }</strong>
+</td><td>
+The player's race. (DEPRECATED! Use the `Faction` property.)
+</td></tr>
+<tr><td width="50%" align="right"><strong>int Spawn { get; }</strong>
+</td><td>
+The player's spawnpoint ID.
+</td></tr>
+<tr><td width="50%" align="right"><strong>int Team { get; }</strong>
+</td><td>
+The player's team ID.
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Power</th></tr>
