@@ -17,6 +17,7 @@ Next release cycle
 * Fixed GDI production in Nod mission 5 (Warthog Hunt). [[#9280](https://github.com/OpenRA/OpenRA/pull/9280)]
 * Fixed some cliff tiles that were marked as buildable on. [[#9273](https://github.com/OpenRA/OpenRA/pull/9273)]
 * Changed "Defence" building queue name to "Support". [[#9062](https://github.com/OpenRA/OpenRA/pull/9062)]
+* Changed sandbags and chain link barriers to no longer block projectiles. [[#9339](https://github.com/OpenRA/OpenRA/pull/9339)]
 * Added 5 new multiplayer maps: Avocado (JUNGLE), Morbid Aimless Poseidon v2 (DESERT), Mt.Nukebait (TEMPERAT), Treasure Island v2 (SNOW), Two Ponds v2 (DESERT). [[#9018](https://github.com/OpenRA/OpenRA/pull/9018)]
 
 **Red Alert**
@@ -33,6 +34,7 @@ Next release cycle
 * Added GPS icons to badger planes. [[#9218](https://github.com/OpenRA/OpenRA/pull/9218)]
 * Limited the amount of dogs trained by the AI. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
 * Added weather effects to Fort Lonestar & Snow Town. [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
+* Changed sandbags and chain link barriers to no longer block projectiles. [[#9339](https://github.com/OpenRA/OpenRA/pull/9339)]
 
 **Dune 2000**
 
