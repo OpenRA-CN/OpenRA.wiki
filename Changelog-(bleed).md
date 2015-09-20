@@ -57,6 +57,7 @@ Next release cycle
 * Fixed queued commands not working for aircraft. [[#8886](https://github.com/OpenRA/OpenRA/pull/8886)]
 * Fixed some minor Lua and documentation errors. [[#9134](https://github.com/OpenRA/OpenRA/pull/9134)]
 * Fixed potential crash in Attack* if no armaments are enabled. [[#9304](https://github.com/OpenRA/OpenRA/pull/9304)]
+* Fixed `WithBuildingPlacedOverlay` and `WithRepairOverlay` not disappearing after the animation completes. [[#9377](https://github.com/OpenRA/OpenRA/pull/9377)]
 * Added pre-multiplied alpha palettes for cloak effects. [[#8996](https://github.com/OpenRA/OpenRA/pull/8996)]
 * Added a coordinate display to the map editor. [[#9089](https://github.com/OpenRA/OpenRA/pull/9089)]
 * Improved pathfinder performance. [[#9140](https://github.com/OpenRA/OpenRA/pull/9140), [#9141](https://github.com/OpenRA/OpenRA/pull/9141)]
