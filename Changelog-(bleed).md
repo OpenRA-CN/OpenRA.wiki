@@ -78,7 +78,7 @@ Next release cycle
 * Added support for initial plugs in map placed actors. [#9159](https://github.com/OpenRA/OpenRA/pull/9159)]
 * Deprecated `SpawnViceroid` and `LeavesHusk`. Use `SpawnActorOnDeath` instead. [[#8744](https://github.com/OpenRA/OpenRA/pull/8744), [#9051](https://github.com/OpenRA/OpenRA/pull/9051)]
 * Added `QuantizeFacingsFromSequence` to derive facings from sprites. This trait or `BodyOrientation` is a mandatory requirement now. [[#9004](https://github.com/OpenRA/OpenRA/pull/9004)]
-* Enhanced DeployToUpgrade to support various new features. [[#9124](https://github.com/OpenRA/OpenRA/pull/#9124)]
+* Enhanced DeployToUpgrade to support various new features. [[#9124](https://github.com/OpenRA/OpenRA/pull/9124)]
 * Added upgrade support to `SeedsResources` [[#9200](https://github.com/OpenRA/OpenRA/pull/9200)]
 * Added `UnitLimits` to the AI configuration. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
 * Added `TargetTypes` by upgrade. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
