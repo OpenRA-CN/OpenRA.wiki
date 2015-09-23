@@ -29,6 +29,7 @@ Next release cycle
 * Fixed water palette rotation effects in the DESERT tileset. [[#9103](https://github.com/OpenRA/OpenRA/pull/9103)]
 * Fixed prisoners being immune to to barrel explosions in Allies 03. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
 * Fixed initial Yak formation flight in Soviet 01. [[#9314](https://github.com/OpenRA/OpenRA/pull/9314)]
+* Fixed the timer announcements in Allies 02. [[#9412](https://github.com/OpenRA/OpenRA/pull/9412)]
 * Changed the sonar pulse to not reveal shroud. [[#9084](https://github.com/OpenRA/OpenRA/pull/9084)]
 * Added 7th mission to the Soviet campaign. [[#9034](https://github.com/OpenRA/OpenRA/pull/9034)]
 * Added GPS icons to badger planes. [[#9218](https://github.com/OpenRA/OpenRA/pull/9218)]
