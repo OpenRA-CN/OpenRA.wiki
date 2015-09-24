@@ -11,6 +11,7 @@ Next release cycle
 * Changed crates to be hidden under fog. [[#9096](https://github.com/OpenRA/OpenRA/pull/9096)]
 * Limited the amount of harvesters built by the AI. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
 * Improved performance of maps with large numbers of trees and rocks in RA and TD. [[#9250](https://github.com/OpenRA/OpenRA/pull/9250)]
+* Added number of players to choose map filter [[#9361](https://github.com/OpenRA/OpenRA/pull/9361)].
 
 **Tiberian Dawn**
 
