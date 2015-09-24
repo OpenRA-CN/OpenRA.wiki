@@ -5,13 +5,13 @@ Next release cycle
 
 **General Improvements**
 
-* Added an ingame IRC client. [[#8636](https://github.com/OpenRA/OpenRA/pull/8636)]
 * Fixed veterancy bonuses being too high across all official mods. [[#9017](https://github.com/OpenRA/OpenRA/pull/9017)]
+* Added an ingame IRC client. [[#8636](https://github.com/OpenRA/OpenRA/pull/8636)]
+* Added number of players to choose map filter. [[#9361](https://github.com/OpenRA/OpenRA/pull/9361)]
 * Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
 * Changed crates to be hidden under fog. [[#9096](https://github.com/OpenRA/OpenRA/pull/9096)]
 * Limited the amount of harvesters built by the AI. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
 * Improved performance of maps with large numbers of trees and rocks in RA and TD. [[#9250](https://github.com/OpenRA/OpenRA/pull/9250)]
-* Added number of players to choose map filter [[#9361](https://github.com/OpenRA/OpenRA/pull/9361)].
 
 **Tiberian Dawn**
 
@@ -49,10 +49,6 @@ Next release cycle
 * Removed kill bounties. [[#9282](https://github.com/OpenRA/OpenRA/pull/9282)]
 * Removed the Paratroopers support power. [[#9338](https://github.com/OpenRA/OpenRA/pull/9338)]
 
-**Dedicated server**
-
-* Changed default time stamp format to be easily sortable. [[#9026](https://github.com/OpenRA/OpenRA/pull/9026)]
-
 **Engine / Modding**
 
 * Fixed a crash when using the `WithBarrel` trait. [[#8838](https://github.com/OpenRA/OpenRA/pull/8838)]
@@ -62,7 +58,6 @@ Next release cycle
 * Fixed potential crash in Attack* if no armaments are enabled. [[#9304](https://github.com/OpenRA/OpenRA/pull/9304)]
 * Fixed `WithBuildingPlacedOverlay` and `WithRepairOverlay` not disappearing after the animation completes. [[#9377](https://github.com/OpenRA/OpenRA/pull/9377)]
 * Added pre-multiplied alpha palettes for cloak effects. [[#8996](https://github.com/OpenRA/OpenRA/pull/8996)]
-* Added a coordinate display to the map editor. [[#9089](https://github.com/OpenRA/OpenRA/pull/9089)]
 * Improved pathfinder performance. [[#9140](https://github.com/OpenRA/OpenRA/pull/9140), [#9141](https://github.com/OpenRA/OpenRA/pull/9141)]
 * Improved in-game performance and memory usage. [[#9023](https://github.com/OpenRA/OpenRA/pull/9023), [#9058](https://github.com/OpenRA/OpenRA/pull/9058), [#9105](https://github.com/OpenRA/OpenRA/pull/9105), [#9246](https://github.com/OpenRA/OpenRA/pull/9246), [#9279](https://github.com/OpenRA/OpenRA/pull/9279), [#9293](https://github.com/OpenRA/OpenRA/pull/9293), [#9295](https://github.com/OpenRA/OpenRA/pull/9295), [#9296](https://github.com/OpenRA/OpenRA/pull/9296), [#9356](https://github.com/OpenRA/OpenRA/pull/9356), [#9359](https://github.com/OpenRA/OpenRA/pull/9359), [#9332](https://github.com/OpenRA/OpenRA/pull/9332)]
 * Improved the radar widget performance. [[#9264](https://github.com/OpenRA/OpenRA/pull/9264)]
@@ -86,12 +81,21 @@ Next release cycle
 * Added `UnitLimits` to the AI configuration. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
 * Added `TargetTypes` by upgrade. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
 * Added support for mods defining different "game speeds", which are then selectable from the lobby. [[#9255](https://github.com/OpenRA/OpenRA/pull/9255)]
-* Changed the map editor to use mouse scrolling for rotating actors instead of left-clicking on them. [[#9258](https://github.com/OpenRA/OpenRA/pull/9258)]
 * Replaced `TargetableSubmarine`, `TargetableAircraft`, `TargetableUnit`, `TargetableBuilding` with a generic `Targetable` trait. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
 * Removed `WaterPaletteRotation`. Use `RotationPaletteEffect` instead. [[#9103](https://github.com/OpenRA/OpenRA/pull/9103)]
 * Fixed a crash when the client has problems to get the IP-Adress from the NAT Devices. [[#9215](https://github.com/OpenRA/OpenRA/pull/9215)]
 * Fixed a crash when trying to host a server on a busy port. [[#9355](https://github.com/OpenRA/OpenRA/pull/9355)]
 * Changed several trait properties from cell ranges to world ranges. [[#9301](https://github.com/OpenRA/OpenRA/pull/9301)]
+
+**Dedicated server**
+
+* Changed default time stamp format to be easily sortable. [[#9026](https://github.com/OpenRA/OpenRA/pull/9026)]
+
+**Map Editor**
+
+* Added a coordinate display to the map editor. [[#9089](https://github.com/OpenRA/OpenRA/pull/9089)]
+* Added a map cash counter to the map editor. [[#9139](https://github.com/OpenRA/OpenRA/pull/9139)]
+* Changed the map editor to use mouse scrolling for rotating actors instead of left-clicking on them. [[#9258](https://github.com/OpenRA/OpenRA/pull/9258)]
 
 **Packaging & Utility**
 
