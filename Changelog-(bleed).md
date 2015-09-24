@@ -74,7 +74,7 @@ Next release cycle
 * Removed engine assumption that 0% versus an armor type means actors with that armor are not targetable. Use ValidTargets/InvalidTargets instead. [[#9006](https://github.com/OpenRA/OpenRA/pull/9006)]
 * Removed `RenderBuilding` and its derivatives. Use `RenderSprites` + `WithSpriteBody` and its derivatives instead. [[#9189](https://github.com/OpenRA/OpenRA/pull/9189)]
 * Removed `RenderSimple`. Use `RenderSprites` + `WithSpriteBody` instead. [[#9231](https://github.com/OpenRA/OpenRA/pull/9231)]
-* Un-hardcoded several UI aspects related to icons. [[#9129](https://github.com/OpenRA/OpenRA/pull/9129)]
+* Un-hardcoded several UI aspects related to icons. [[#9129](https://github.com/OpenRA/OpenRA/pull/9129), [#9220](https://github.com/OpenRA/OpenRA/pull/9220)]
 * Fixed aircraft not caring about terrain height. [[#8938](https://github.com/OpenRA/OpenRA/pull/8938)]
 * Added a lint check for palette references. [[#8749](https://github.com/OpenRA/OpenRA/pull/8749)]
 * Added support for random sprite sequences in the `Bullet` projectile. [[#8952](https://github.com/OpenRA/OpenRA/pull/8952), [#9186](https://github.com/OpenRA/OpenRA/pull/9186)]
