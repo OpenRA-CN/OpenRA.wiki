@@ -6,6 +6,7 @@ Next release cycle
 **General Improvements**
 
 * Fixed veterancy bonuses being too high across all official mods. [[#9017](https://github.com/OpenRA/OpenRA/pull/9017)]
+* Fixed a crash when the client has problems to get the IP-Adress from the NAT Devices. [[#9215](https://github.com/OpenRA/OpenRA/pull/9215)]
 * Added an ingame IRC client. [[#8636](https://github.com/OpenRA/OpenRA/pull/8636)]
 * Added number of players to choose map filter. [[#9361](https://github.com/OpenRA/OpenRA/pull/9361)]
 * Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
@@ -83,7 +84,6 @@ Next release cycle
 * Added support for mods defining different "game speeds", which are then selectable from the lobby. [[#9255](https://github.com/OpenRA/OpenRA/pull/9255)]
 * Replaced `TargetableSubmarine`, `TargetableAircraft`, `TargetableUnit`, `TargetableBuilding` with a generic `Targetable` trait. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
 * Removed `WaterPaletteRotation`. Use `RotationPaletteEffect` instead. [[#9103](https://github.com/OpenRA/OpenRA/pull/9103)]
-* Fixed a crash when the client has problems to get the IP-Adress from the NAT Devices. [[#9215](https://github.com/OpenRA/OpenRA/pull/9215)]
 * Fixed a crash when trying to host a server on a busy port. [[#9355](https://github.com/OpenRA/OpenRA/pull/9355)]
 * Changed several trait properties from cell ranges to world ranges. [[#9301](https://github.com/OpenRA/OpenRA/pull/9301)]
 
