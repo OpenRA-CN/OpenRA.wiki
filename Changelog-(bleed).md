@@ -12,6 +12,7 @@ Next release cycle
 * Added an ingame IRC client. [[#8636](https://github.com/OpenRA/OpenRA/pull/8636)]
 * Added number of players to choose map filter. [[#9361](https://github.com/OpenRA/OpenRA/pull/9361)]
 * Added building placement awareness to units. They will move out of the way if they occupy the location at which a player wants to place a building. [[#9239](https://github.com/OpenRA/OpenRA/pull/9239)]
+* Added an initial spawn delay of five minutes to crates. [[#9060](https://github.com/openra/openra/pull/9060)]
 * Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
 * Changed crates to be hidden under fog. [[#9096](https://github.com/OpenRA/OpenRA/pull/9096)]
 * Limited the amount of harvesters built by the AI. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
