@@ -22,6 +22,7 @@ Next release cycle
 * Changed "Defence" building queue name to "Support". [[#9062](https://github.com/OpenRA/OpenRA/pull/9062)]
 * Changed sandbags and chain link barriers to no longer block projectiles. [[#9339](https://github.com/OpenRA/OpenRA/pull/9339)]
 * Added 5 new multiplayer maps: Avocado (JUNGLE), Morbid Aimless Poseidon v2 (DESERT), Mt.Nukebait (TEMPERAT), Treasure Island v2 (SNOW), Two Ponds v2 (DESERT). [[#9018](https://github.com/OpenRA/OpenRA/pull/9018)]
+* Added more tiles to the DESERT tileset. [[#9284](https://github.com/OpenRA/OpenRA/pull/9284)]
 
 **Red Alert**
 
