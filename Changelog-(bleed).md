@@ -7,6 +7,7 @@ Next release cycle
 
 * Fixed veterancy bonuses being too high across all official mods. [[#9017](https://github.com/OpenRA/OpenRA/pull/9017)]
 * Fixed a crash when the client has problems to get the IP-Adress from the NAT Devices. [[#9215](https://github.com/OpenRA/OpenRA/pull/9215)]
+* Fixed a crash in the map browser caused by maps with missing Author. [[#9425](https://github.com/OpenRA/OpenRA/pull/9425)]
 * Added an ingame IRC client. [[#8636](https://github.com/OpenRA/OpenRA/pull/8636)]
 * Added number of players to choose map filter. [[#9361](https://github.com/OpenRA/OpenRA/pull/9361)]
 * Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
