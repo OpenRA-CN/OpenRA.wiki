@@ -86,7 +86,7 @@ Next release cycle
 * Removed `WaterPaletteRotation`. Use `RotationPaletteEffect` instead. [[#9103](https://github.com/OpenRA/OpenRA/pull/9103)]
 * Fixed a crash when trying to host a server on a busy port. [[#9355](https://github.com/OpenRA/OpenRA/pull/9355)]
 * Changed several trait properties from cell ranges to world ranges. [[#9301](https://github.com/OpenRA/OpenRA/pull/9301)]
-* Renamed `WithMuzzleFlash` trait to `WithMuzzleOverlay` [[#9390](https://github.com/OpenRA/OpenRA/pull/9390)]
+* Renamed `WithMuzzleFlash` trait to `WithMuzzleOverlay`. [[#9390](https://github.com/OpenRA/OpenRA/pull/9390)]
 
 **Dedicated server**
 
