@@ -52,6 +52,7 @@ Next release cycle
 **Dune 2000**
 
 * Fixed some cliffs and rocks in the `ARAKIS` tileset not blocking paths. [[#9185](https://github.com/OpenRA/OpenRA/pull/9185), [#9323](https://github.com/OpenRA/OpenRA/pull/9323)]
+* Added fremen without stealth ability for the campaign. [[#9407](https://github.com/OpenRA/OpenRA/pull/9407)]
 * Changed weapon names to match their legacy engine counterparts. [[#9283](https://github.com/OpenRA/OpenRA/pull/9283)]
 * Changed actor names internally to match their legacy engine counterparts. Use the utility to upgrade your maps automatically. [[#9278](https://github.com/OpenRA/OpenRA/pull/9278)]
 * Changed actor Health Points, Armor Types and weapon damage to match the original game. [[#9340](https://github.com/OpenRA/OpenRA/pull/9340)]
