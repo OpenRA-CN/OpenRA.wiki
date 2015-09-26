@@ -100,6 +100,8 @@ Next release cycle
 * Fixed a crash when trying to host a server on a busy port. [[#9355](https://github.com/OpenRA/OpenRA/pull/9355)]
 * Changed several trait properties from cell ranges to world ranges. [[#9301](https://github.com/OpenRA/OpenRA/pull/9301)]
 * Renamed `WithMuzzleFlash` trait to `WithMuzzleOverlay`. [[#9390](https://github.com/OpenRA/OpenRA/pull/9390)]
+* Added `IRulesetLoaded` which traits can implement to query information from the rules or other traits. [[#8760](https://github.com/OpenRA/OpenRA/pull/8760)]
+* Added `RangeMultiplier`. [[#8760](https://github.com/OpenRA/OpenRA/pull/8760)]
 
 **Dedicated server**
 
