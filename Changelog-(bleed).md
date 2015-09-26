@@ -15,6 +15,7 @@ Next release cycle
 * Added an initial spawn delay of five minutes to crates. [[#9060](https://github.com/openra/openra/pull/9060)]
 * Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
 * Changed crates to be hidden under fog. [[#9096](https://github.com/OpenRA/OpenRA/pull/9096)]
+* Changed mod asset installation to use the shared mod chooser. [[#9263](https://github.com/OpenRA/OpenRA/pull/9263)]
 * Limited the amount of harvesters built by the AI. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
 * Improved performance of maps with large numbers of trees and rocks in RA and TD. [[#9250](https://github.com/OpenRA/OpenRA/pull/9250)]
 
