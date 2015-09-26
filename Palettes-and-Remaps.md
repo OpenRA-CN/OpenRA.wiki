@@ -44,8 +44,3 @@ Actor rendering is handled by the family of the Render* traits. The behavior for
 Render* will render the unit with the default player palette by default. This can be overridden with a custom player palette by adding a PlayerPalette override that gives the BaseName of the desired PlayerColorPalette.
 
 If you want to disable player colors, you can also specify a static palette by overriding the Palette with the name of the palette to use.
-
-### Palette Modifiers
-The `WaterPaletteRotation:` will add rotating blue pixels starting at `Base: 96` (RA tilesets) and `Base: 32` (C&C tilesets) for beaches and waterfalls.
-
-`LightPaletteRotator:` uses the same mechanism to have blinking dots on the RA radar building. You can define exceptions with `ExcludePalettes`. 
