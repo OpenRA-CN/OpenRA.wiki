@@ -21,6 +21,7 @@ Next release cycle
 * Changed radar notifications to be visible to allies and spectators. [[#9307](https://github.com/OpenRA/OpenRA/pull/9307)]
 * Limited the amount of harvesters built by the AI. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
 * Improved performance of maps with large numbers of trees and rocks in RA and TD. [[#9250](https://github.com/OpenRA/OpenRA/pull/9250)]
+* Fixed bridge rendering glitches [[#9327](https://github.com/OpenRA/OpenRA/pull/9327)]
 
 **Tiberian Dawn**
 
