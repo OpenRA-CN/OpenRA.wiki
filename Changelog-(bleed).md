@@ -57,6 +57,7 @@ Next release cycle
 * Changed actor Health Points, Armor Types and weapon damage to match the original game. [[#9340](https://github.com/OpenRA/OpenRA/pull/9340)]
 * Changed Carryalls and Ornithopters to be targetable by anti-air weapons. [[#9341](https://github.com/OpenRA/OpenRA/pull/9341)]
 * Changed movement speeds to match the original game. [[#9418](https://github.com/OpenRA/OpenRA/pull/9418)]
+* Changed the building explosion debris to match the original game. [[#9408](https://github.com/OpenRA/OpenRA/pull/9408)]
 * Removed unused weapon definitions. [[#9283](https://github.com/OpenRA/OpenRA/pull/9283)]
 * Removed kill bounties. [[#9282](https://github.com/OpenRA/OpenRA/pull/9282)]
 * Removed the Paratroopers support power. [[#9338](https://github.com/OpenRA/OpenRA/pull/9338)]
