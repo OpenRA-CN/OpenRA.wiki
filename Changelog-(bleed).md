@@ -51,6 +51,7 @@ Next release cycle
 * Added weather effects to Fort Lonestar & Snow Town. [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
 * Changed sandbags and chain link barriers to no longer block projectiles. [[#9339](https://github.com/OpenRA/OpenRA/pull/9339)]
 * Lua (oil derricks) clean-up for allies-03a [[#9417](https://github.com/OpenRA/OpenRA/pull/9417)]
+* Don't show "Oil Pump" owner in campaign mission tooltips. [[#9448](https://github.com/OpenRA/OpenRA/pull/9448)]
 
 **Dune 2000**
 
