@@ -84,6 +84,7 @@ Next release cycle
 * Improved how aircraft unreserve structures. [[#9036](https://github.com/OpenRA/OpenRA/pull/9036)]
 * Added support for weather effects [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
 * Added a fallback resource search for AI bots that scans the whole map and avoids threats. [[#9256](https://github.com/OpenRA/OpenRA/pull/9256)]
+* Added a lint check for validating player palette definitions. [[#9384](https://github.com/OpenRA/OpenRA/pull/9384)]
 * Removed engine assumption that 0% versus an armor type means actors with that armor are not targetable. Use ValidTargets/InvalidTargets instead. [[#9006](https://github.com/OpenRA/OpenRA/pull/9006)]
 * Removed `RenderBuilding` and its derivatives. Use `RenderSprites` + `WithSpriteBody` and its derivatives instead. [[#9189](https://github.com/OpenRA/OpenRA/pull/9189)]
 * Removed `RenderSimple`. Use `RenderSprites` + `WithSpriteBody` instead. [[#9231](https://github.com/OpenRA/OpenRA/pull/9231)]
