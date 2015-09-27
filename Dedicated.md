@@ -18,6 +18,7 @@ You can
 where `value` is a digit in milliseconds (1000 milliseconds = 1 second)
 * create a blacklist containing IP addresses which are forbidden to join server by using `Server.Ban=IP1,IP2,IP3,...,IPn`
 * use `Server.LockBots=True` to forbid bots on your server.
+* specify a password for your server with `Server.Password=PASSWORD`
 
 ### Message of the Day
 You can add a MotD on your server.
