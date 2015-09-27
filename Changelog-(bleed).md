@@ -105,6 +105,7 @@ Next release cycle
 * Renamed `WithMuzzleFlash` trait to `WithMuzzleOverlay`. [[#9390](https://github.com/OpenRA/OpenRA/pull/9390)]
 * Added `IRulesetLoaded` which traits can implement to query information from the rules or other traits. [[#8760](https://github.com/OpenRA/OpenRA/pull/8760)]
 * Added `RangeMultiplier`. [[#8760](https://github.com/OpenRA/OpenRA/pull/8760)]
+* Moved map grid info to `MapGrid` in mod manifest. [[#9342](https://github.com/OpenRA/OpenRA/pull/9342)]
 
 **Dedicated server**
 
