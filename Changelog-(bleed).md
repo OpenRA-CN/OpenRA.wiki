@@ -69,6 +69,7 @@ Next release cycle
 * Removed unused weapon definitions. [[#9283](https://github.com/OpenRA/OpenRA/pull/9283)]
 * Removed kill bounties. [[#9282](https://github.com/OpenRA/OpenRA/pull/9282)]
 * Removed the Paratroopers support power. [[#9338](https://github.com/OpenRA/OpenRA/pull/9338)]
+* Removed mouse.r8 from bits folder, MOUSE.R8 from downloaded/installed files is now used instead. [[#9441](https://github.com/OpenRA/OpenRA/pull/9441)]
 
 **Engine / Modding**
 
