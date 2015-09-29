@@ -54,6 +54,7 @@ Next release cycle
 * Changed shocktroopers health from `100` to `60`. [[#9248](https://github.com/OpenRA/OpenRA/pull/9248)]
 * Changed the sonar pulse to not reveal shroud. [[#9084](https://github.com/OpenRA/OpenRA/pull/9084)]
 * Changed sandbags and chain link barriers to no longer block projectiles. [[#9339](https://github.com/OpenRA/OpenRA/pull/9339)]
+* Changed destroyed planes to hit the ground faster. [[#9469](https://github.com/OpenRA/OpenRA/pull/9469)]
 
 **Dune 2000**
 
