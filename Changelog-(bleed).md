@@ -134,3 +134,4 @@ Next release cycle
 * Added a check for missing `luac` installations. [[#9330](https://github.com/OpenRA/OpenRA/pull/9330)]
 * Updated the MaxMind GeoIP dependencies to the 2.3.1 version. [[#9175](https://github.com/OpenRA/OpenRA/pull/9175)]
 * Removed the actor stats export command. [[#9272](https://github.com/OpenRA/OpenRA/pull/9272)]
+* Reduced the size of shipped image files. [[#9478](https://github.com/openra/openra/pull/9478)]
