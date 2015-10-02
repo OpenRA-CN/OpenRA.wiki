@@ -120,6 +120,7 @@ Next release cycle
 * Removed `RenderSimple`. Use `RenderSprites` + `WithSpriteBody` instead. [[#9231](https://github.com/OpenRA/OpenRA/pull/9231)]
 * Un-hardcoded several UI aspects related to icons. [[#9129](https://github.com/OpenRA/OpenRA/pull/9129), [#9220](https://github.com/OpenRA/OpenRA/pull/9220)]
 * Removed `WaterPaletteRotation`. Use `RotationPaletteEffect` instead. [[#9103](https://github.com/OpenRA/OpenRA/pull/9103)]
+* Merged Plane and Helicopter traits into Aircraft trait. [[#9054](https://github.com/OpenRA/OpenRA/pull/9054)]
 
 **Dedicated server**
 
