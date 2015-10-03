@@ -24,6 +24,7 @@ Next release cycle
 * Changed mod asset installation to use the shared mod chooser. [[#9263](https://github.com/OpenRA/OpenRA/pull/9263)]
 * Changed radar notifications to be visible to allies and spectators. [[#9307](https://github.com/OpenRA/OpenRA/pull/9307)]
 * Changed the AI to limit the number of harvesters it builds. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
+* Improved AI base building performance. [[#9400](https://github.com/OpenRA/OpenRA/pull/9400)]
 
 **Tiberian Dawn**
 
