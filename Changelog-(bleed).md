@@ -6,6 +6,7 @@ Next release cycle
 **General Improvements**
 
 * Fixed veterancy bonuses being too high across all official mods. [[#9017](https://github.com/OpenRA/OpenRA/pull/9017)]
+* Fixed that aircraft would stop reloading when ordered to "Stop". [[#9054](https://github.com/OpenRA/OpenRA/pull/9054)]
 * Fixed a crash when the client has problems to get the IP-Adress from the NAT Devices. [[#9215](https://github.com/OpenRA/OpenRA/pull/9215)]
 * Fixed a crash in the map browser caused by maps with missing Author. [[#9425](https://github.com/OpenRA/OpenRA/pull/9425)]
 * Fixed a long-standing issue that caused sporadic crashes on Windows systems. [[#9437](https://github.com/openra/openra/pull/9437)]
@@ -120,7 +121,7 @@ Next release cycle
 * Removed `RenderSimple`. Use `RenderSprites` + `WithSpriteBody` instead. [[#9231](https://github.com/OpenRA/OpenRA/pull/9231)]
 * Un-hardcoded several UI aspects related to icons. [[#9129](https://github.com/OpenRA/OpenRA/pull/9129), [#9220](https://github.com/OpenRA/OpenRA/pull/9220)]
 * Removed `WaterPaletteRotation`. Use `RotationPaletteEffect` instead. [[#9103](https://github.com/OpenRA/OpenRA/pull/9103)]
-* Merged Plane and Helicopter traits into Aircraft trait. [[#9054](https://github.com/OpenRA/OpenRA/pull/9054)]
+* Merged Plane and Helicopter traits into Aircraft trait. Reinforcements can be scripted with all aircraft now.[[#9054](https://github.com/OpenRA/OpenRA/pull/9054)]
 
 **Dedicated server**
 
