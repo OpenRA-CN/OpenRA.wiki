@@ -116,6 +116,7 @@ Next release cycle
 * Changed DeployToUpgrade to support various new features. [[#9124](https://github.com/OpenRA/OpenRA/pull/9124)]
 * Changed several trait properties from cell ranges to world ranges. [[#9301](https://github.com/OpenRA/OpenRA/pull/9301)]
 * Renamed `WithMuzzleFlash` trait to `WithMuzzleOverlay`. [[#9390](https://github.com/OpenRA/OpenRA/pull/9390)]
+* Renamed `WithRotor` trait to `WithSpriteRotorOverlay`. [[#9542](https://github.com/OpenRA/OpenRA/pull/9542)]
 * Replaced `SpawnViceroid` and `LeavesHusk` with `SpawnActorOnDeath`. [[#8744](https://github.com/OpenRA/OpenRA/pull/8744), [#9051](https://github.com/OpenRA/OpenRA/pull/9051)]
 * Replaced `TargetableSubmarine`, `TargetableAircraft`, `TargetableUnit`, `TargetableBuilding` with a generic `Targetable` trait. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
 * Replaced the separate `TileSize`, `TileShape` and `SubCells` fields in the mod manifests (`mod.yaml`) with a single `MapGrid` field. [[#9342](https://github.com/OpenRA/OpenRA/pull/9342)]
