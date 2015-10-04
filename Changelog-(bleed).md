@@ -14,6 +14,7 @@ Next release cycle
 * Fixed cloaked buildings getting revealed by tooltips. [[#9090](https://github.com/openra/openra/pull/9090)]
 * Fixed bridge rendering glitches [[#9327](https://github.com/OpenRA/OpenRA/pull/9327)]
 * Fixed "jump to" hotkeys not working when the shroud debug option is enabled. [[#9540](https://github.com/OpenRA/OpenRA/pull/9540)]
+* Fixed a crash when spawning resources near the edges on maps with bogus cordons. [[#9528](https://github.com/OpenRA/OpenRA/pull/9528)]
 * Added an ingame IRC client. [[#8636](https://github.com/OpenRA/OpenRA/pull/8636)]
 * Added number of players to choose map filter. [[#9361](https://github.com/OpenRA/OpenRA/pull/9361)]
 * Added building placement awareness to units. They will move out of the way if they occupy the location at which a player wants to place a building. [[#9239](https://github.com/OpenRA/OpenRA/pull/9239)]
