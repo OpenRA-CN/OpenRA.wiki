@@ -64,6 +64,7 @@ Next release cycle
 **Dune 2000**
 
 * Fixed some cliffs and rocks in the `ARAKIS` tileset not blocking paths. [[#9185](https://github.com/OpenRA/OpenRA/pull/9185), [#9323](https://github.com/OpenRA/OpenRA/pull/9323)]
+* Fixed Fremen sietches being damaged without concrete foundations. [[#9527](https://github.com/OpenRA/OpenRA/pull/9527)]
 * Added fremen without stealth ability for the campaign. [[#9407](https://github.com/OpenRA/OpenRA/pull/9407)]
 * Added new mission Atreides02a. [[#9402](https://github.com/openra/openra/pull/9402)]
 * Changed weapon names to match their legacy engine counterparts. [[#9283](https://github.com/OpenRA/OpenRA/pull/9283)]
