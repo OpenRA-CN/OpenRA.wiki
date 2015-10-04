@@ -102,7 +102,7 @@ Next release cycle
 * Added `UnitLimits` to the AI configuration. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
 * Added `TargetTypes` by upgrade. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
 * Added support for mods defining different "game speeds", which are then selectable from the lobby and mission browser. [[#9255](https://github.com/OpenRA/OpenRA/pull/9255), [#9387](https://github.com/openra/openra/pull/9387)]
-* Added `IRulesetLoaded` which traits can implement to query information from the rules or other traits. [[#8760](https://github.com/OpenRA/OpenRA/pull/8760)]
+* Added `IRulesetLoaded` which traits can implement to query information from the rules or other traits. [[#8760](https://github.com/OpenRA/OpenRA/pull/8760), [#9532](https://github.com/OpenRA/OpenRA/pull/9532)]
 * Added `RangeMultiplier`. [[#8760](https://github.com/OpenRA/OpenRA/pull/8760)]
 * Added the ability to include allies to the `HideMapCrateAction` trait. [[#9219](https://github.com/OpenRA/OpenRA/pull/9219)]
 * Added `TargetExtraSearchRadius` to `SpreadDamageWarhead` to ensure actors with a large health radius take damage. [[#9174](https://github.com/OpenRA/OpenRA/pull/9174)]
