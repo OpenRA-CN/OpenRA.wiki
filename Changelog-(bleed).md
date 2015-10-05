@@ -42,6 +42,7 @@ Next release cycle
 * Changed sandbags and chain link barriers to no longer block projectiles. [[#9339](https://github.com/OpenRA/OpenRA/pull/9339)]
 * Renamed Lua GDI/Nod player reference variables to player/enemy. [[#9464](https://github.com/OpenRA/OpenRA/pull/9464)]
 * Removed the maps `Deterring Democracy` and `Letters from Lexington`. [#9534](https://github.com/OpenRA/OpenRA/pull/9534)
+* Added a transparent panel type to allow more complex UI without excessive darkening [#9546]
 
 **Red Alert**
 
