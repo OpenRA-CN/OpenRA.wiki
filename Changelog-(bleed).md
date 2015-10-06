@@ -113,6 +113,7 @@ Next release cycle
 * Added support for toggling the `BlocksProjectiles` trait using upgradables. [[#9270](https://github.com/OpenRA/OpenRA/pull/9270)]
 * Added a `DisableMovementOnUpgrade` trait. [[#9435](https://github.com/OpenRA/OpenRA/pull/9435)]
 * Added warhead visualization to combat debug overlay. [[#9465](https://github.com/OpenRA/OpenRA/pull/9465)]
+* Added a function to check for prerequisites to the Lua API. [[#9471](https://github.com/openra/openra/pull/9471)]
 * Improved pathfinder performance. [[#9140](https://github.com/OpenRA/OpenRA/pull/9140), [#9141](https://github.com/OpenRA/OpenRA/pull/9141)]
 * Improved in-game performance and memory usage. [[#9023](https://github.com/OpenRA/OpenRA/pull/9023), [#9058](https://github.com/OpenRA/OpenRA/pull/9058), [#9105](https://github.com/OpenRA/OpenRA/pull/9105), [#9246](https://github.com/OpenRA/OpenRA/pull/9246), [#9279](https://github.com/OpenRA/OpenRA/pull/9279), [#9293](https://github.com/OpenRA/OpenRA/pull/9293), [#9295](https://github.com/OpenRA/OpenRA/pull/9295), [#9296](https://github.com/OpenRA/OpenRA/pull/9296), [#9356](https://github.com/OpenRA/OpenRA/pull/9356), [#9359](https://github.com/OpenRA/OpenRA/pull/9359), [#9332](https://github.com/OpenRA/OpenRA/pull/9332), [#9313](https://github.com/OpenRA/OpenRA/pull/9313), [#9262](https://github.com/openra/openra/pull/9262), [#9445](https://github.com/openra/openra/pull/9445), [#9302](https://github.com/openra/openra/pull/9302)]
 * Improved the radar widget performance. [[#9264](https://github.com/OpenRA/OpenRA/pull/9264)]
