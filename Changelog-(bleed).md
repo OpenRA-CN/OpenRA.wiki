@@ -41,6 +41,13 @@ Next release cycle
 * Added four new maps: `LostSouls`, `Island Duel`, `Sandstorm`, and `Aggressive Tendencies`. [#9534](https://github.com/OpenRA/OpenRA/pull/9534)
 * Changed "Defence" building queue name to "Support". [[#9062](https://github.com/OpenRA/OpenRA/pull/9062)]
 * Changed sandbags and chain link barriers to no longer block projectiles. [[#9339](https://github.com/OpenRA/OpenRA/pull/9339)]
+* Changed balance: [[#9506](https://github.com/openra/openra/pull/9506)]
+  * Reduced price of SAM sites from 750 to 700.
+  * Reduced price for the MLRS from 1200 to 1000.
+  * Reduced value of blue Tiberium.
+  * Increased repair speed of the repair pad.
+  * Increased chance of infantry evading being crushed.
+  * Increased delay between air strikes to 3:30min from 3:00min.
 * Renamed Lua GDI/Nod player reference variables to player/enemy. [[#9464](https://github.com/OpenRA/OpenRA/pull/9464)]
 * Removed the maps `Deterring Democracy` and `Letters from Lexington`. [#9534](https://github.com/OpenRA/OpenRA/pull/9534)
 * Added a transparent panel type to allow more complex UI without excessive darkening [#9546]
