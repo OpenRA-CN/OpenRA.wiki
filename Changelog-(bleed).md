@@ -65,6 +65,8 @@ Next release cycle
 * Fixed tooltips for the oil pumps in missions. [[#9448](https://github.com/OpenRA/OpenRA/pull/9448)]
 * Fixed owner of oil derricks in allies-03a [[#9417](https://github.com/OpenRA/OpenRA/pull/9417)]
 * Fixed a crash in the two Soviet 04 missions. [[#9462](https://github.com/openra/openra/pull/9462)]
+* Fixed friendly civilians being crushed in `Monster-tank-madness`. [[#9563](https://github.com/OpenRA/OpenRA/pull/9563)]
+* Fixed the oil derricks in `Arctic Triangle Affair` belonging to `Creeps`. [[#9563](https://github.com/OpenRA/OpenRA/pull/9563)]
 * Added 7th mission to the Soviet campaign. [[#9034](https://github.com/OpenRA/OpenRA/pull/9034)]
 * Added GPS icons to badger planes. [[#9218](https://github.com/OpenRA/OpenRA/pull/9218)]
 * Added weather effects to Fort Lonestar & Snow Town. [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
