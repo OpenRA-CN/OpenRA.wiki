@@ -15,6 +15,7 @@ Next release cycle
 * Fixed bridge rendering glitches [[#9327](https://github.com/OpenRA/OpenRA/pull/9327)]
 * Fixed a crash when spawning resources near the edges on maps with bogus cordons. [[#9528](https://github.com/OpenRA/OpenRA/pull/9528)]
 * Fixed incorrect "In progress" time shown in the server browser. [[#9491](https://github.com/OpenRA/OpenRA/pull/9491)]
+* Fixed a crash when using the 'Select units by type' hotkey just when a selected unit died. [[#9545](https://github.com/openra/openra/pull/9545)]
 * Added an ingame IRC client. [[#8636](https://github.com/OpenRA/OpenRA/pull/8636)]
 * Added number of players to choose map filter. [[#9361](https://github.com/OpenRA/OpenRA/pull/9361)]
 * Added building placement awareness to units. They will move out of the way if they occupy the location at which a player wants to place a building. [[#9239](https://github.com/OpenRA/OpenRA/pull/9239)]
