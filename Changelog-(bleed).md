@@ -49,8 +49,8 @@ Next release cycle
   * Increased chance of infantry evading being crushed.
   * Increased delay between air strikes to 3:30min from 3:00min.
 * Renamed Lua GDI/Nod player reference variables to player/enemy. [[#9464](https://github.com/OpenRA/OpenRA/pull/9464)]
-* Removed the map `Letters from Lexington`. [#9534](https://github.com/OpenRA/OpenRA/pull/9534)
-* Added a transparent panel type to allow more complex UI without excessive darkening [#9546]
+* Removed the map `Letters from Lexington`. [[#9534](https://github.com/OpenRA/OpenRA/pull/9534)]
+* Added a transparent panel type to allow more complex UI without excessive darkening [[#9546](https://github.com/OpenRA/OpenRA/pull/9546)]
 
 **Red Alert**
 
