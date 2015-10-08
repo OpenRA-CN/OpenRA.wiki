@@ -153,6 +153,7 @@ Next release cycle
 
 **Map Editor**
 
+* Fixed tile/overlay/actor list widget not using the full screen height. [[#9551](https://github.com/OpenRA/OpenRA/pull/9551)]
 * Added a coordinate display to the map editor. [[#9089](https://github.com/OpenRA/OpenRA/pull/9089)]
 * Added a map cash counter to the map editor. [[#9139](https://github.com/OpenRA/OpenRA/pull/9139)]
 * Changed the map editor to use mouse scrolling for rotating actors instead of left-clicking on them. [[#9258](https://github.com/OpenRA/OpenRA/pull/9258)]
