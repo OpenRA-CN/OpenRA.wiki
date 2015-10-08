@@ -52,7 +52,6 @@ Next release cycle
 * Changed lobby UI to use proper tabs instead of buttons. [[#9549](https://github.com/openra/openra/pull/9549)]
 * Renamed Lua GDI/Nod player reference variables to player/enemy. [[#9464](https://github.com/OpenRA/OpenRA/pull/9464)]
 * Removed the map `Letters from Lexington`. [[#9534](https://github.com/OpenRA/OpenRA/pull/9534)]
-* Added a transparent panel type to allow more complex UI without excessive darkening [[#9546](https://github.com/OpenRA/OpenRA/pull/9546)]
 
 **Red Alert**
 
@@ -133,6 +132,7 @@ Next release cycle
 * Added warhead visualization to combat debug overlay. [[#9465](https://github.com/OpenRA/OpenRA/pull/9465)]
 * Added a function to check for prerequisites to the Lua API. [[#9471](https://github.com/openra/openra/pull/9471)]
 * Added support for actor-producing support powers. [[#9521](https://github.com/openra/openra/pull/9521)]
+* Added a transparent panel type to allow more complex UI without excessive darkening [[#9546](https://github.com/OpenRA/OpenRA/pull/9546)]
 * Improved pathfinder performance. [[#9140](https://github.com/OpenRA/OpenRA/pull/9140), [#9141](https://github.com/OpenRA/OpenRA/pull/9141)]
 * Improved in-game performance and memory usage. [[#9023](https://github.com/OpenRA/OpenRA/pull/9023), [#9058](https://github.com/OpenRA/OpenRA/pull/9058), [#9105](https://github.com/OpenRA/OpenRA/pull/9105), [#9246](https://github.com/OpenRA/OpenRA/pull/9246), [#9279](https://github.com/OpenRA/OpenRA/pull/9279), [#9293](https://github.com/OpenRA/OpenRA/pull/9293), [#9295](https://github.com/OpenRA/OpenRA/pull/9295), [#9296](https://github.com/OpenRA/OpenRA/pull/9296), [#9356](https://github.com/OpenRA/OpenRA/pull/9356), [#9359](https://github.com/OpenRA/OpenRA/pull/9359), [#9332](https://github.com/OpenRA/OpenRA/pull/9332), [#9313](https://github.com/OpenRA/OpenRA/pull/9313), [#9262](https://github.com/openra/openra/pull/9262), [#9445](https://github.com/openra/openra/pull/9445), [#9302](https://github.com/openra/openra/pull/9302)]
 * Improved the radar widget performance. [[#9264](https://github.com/OpenRA/OpenRA/pull/9264)]
@@ -146,12 +146,12 @@ Next release cycle
 * Replaced `SpawnViceroid` and `LeavesHusk` with `SpawnActorOnDeath`. [[#8744](https://github.com/OpenRA/OpenRA/pull/8744), [#9051](https://github.com/OpenRA/OpenRA/pull/9051)]
 * Replaced `TargetableSubmarine`, `TargetableAircraft`, `TargetableUnit`, `TargetableBuilding` with a generic `Targetable` trait. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
 * Replaced the separate `TileSize`, `TileShape` and `SubCells` fields in the mod manifests (`mod.yaml`) with a single `MapGrid` field. [[#9342](https://github.com/OpenRA/OpenRA/pull/9342)]
+* Replaced the Plane and Helicopter traits with a single Aircraft trait. Reinforcements can be scripted with all aircraft now.[[#9054](https://github.com/OpenRA/OpenRA/pull/9054)]
 * Removed engine assumption that 0% versus an armor type means actors with that armor are not targetable. Use ValidTargets/InvalidTargets instead. [[#9006](https://github.com/OpenRA/OpenRA/pull/9006)]
 * Removed `RenderBuilding` and its derivatives. Use `RenderSprites` + `WithSpriteBody` and its derivatives instead. [[#9189](https://github.com/OpenRA/OpenRA/pull/9189)]
 * Removed `RenderSimple`. Use `RenderSprites` + `WithSpriteBody` instead. [[#9231](https://github.com/OpenRA/OpenRA/pull/9231)]
-* Un-hardcoded several UI aspects related to icons. [[#9129](https://github.com/OpenRA/OpenRA/pull/9129), [#9220](https://github.com/OpenRA/OpenRA/pull/9220)]
 * Removed `WaterPaletteRotation`. Use `RotationPaletteEffect` instead. [[#9103](https://github.com/OpenRA/OpenRA/pull/9103)]
-* Merged Plane and Helicopter traits into Aircraft trait. Reinforcements can be scripted with all aircraft now.[[#9054](https://github.com/OpenRA/OpenRA/pull/9054)]
+* Un-hardcoded several UI aspects related to icons. [[#9129](https://github.com/OpenRA/OpenRA/pull/9129), [#9220](https://github.com/OpenRA/OpenRA/pull/9220)]
 
 **Dedicated server**
 
