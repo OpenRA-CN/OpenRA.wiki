@@ -69,6 +69,7 @@ Next release cycle
 * Fixed friendly civilians being crushed in `Monster-tank-madness`. [[#9563](https://github.com/OpenRA/OpenRA/pull/9563)]
 * Fixed the oil derricks in `Arctic Triangle Affair` belonging to `Creeps`. [[#9563](https://github.com/OpenRA/OpenRA/pull/9563)]
 * Fixed the chinook selection size. [[#9568](https://github.com/OpenRA/OpenRA/pull/9568)]
+* Fixed the Soviet forward command showing an owner row in missions. [[#9567](https://github.com/OpenRA/OpenRA/pull/9567)]
 * Added 7th mission to the Soviet campaign. [[#9034](https://github.com/OpenRA/OpenRA/pull/9034)]
 * Added GPS icons to badger planes. [[#9218](https://github.com/OpenRA/OpenRA/pull/9218)]
 * Added weather effects to Fort Lonestar & Snow Town. [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
