@@ -16,7 +16,8 @@ Next release cycle
 * Fixed a crash when spawning resources near the edges on maps with bogus cordons. [[#9528](https://github.com/OpenRA/OpenRA/pull/9528)]
 * Fixed incorrect "In progress" time shown in the server browser. [[#9491](https://github.com/OpenRA/OpenRA/pull/9491)]
 * Fixed a crash when using the 'Select units by type' hotkey just when a selected unit died. [[#9545](https://github.com/openra/openra/pull/9545)]
-* Added an ingame IRC client. [[#8636](https://github.com/OpenRA/OpenRA/pull/8636)]
+* Added a chat dialog to the server browser. [[#8636](https://github.com/OpenRA/OpenRA/pull/8636)]
+* Added a music tab to the lobby. [[#9549](https://github.com/openra/openra/pull/9549)]
 * Added number of players to choose map filter. [[#9361](https://github.com/OpenRA/OpenRA/pull/9361)]
 * Added building placement awareness to units. They will move out of the way if they occupy the location at which a player wants to place a building. [[#9239](https://github.com/OpenRA/OpenRA/pull/9239)]
 * Added an initial spawn delay of five minutes to crates. [[#9060](https://github.com/openra/openra/pull/9060)]
@@ -49,7 +50,6 @@ Next release cycle
   * Increased repair speed of the repair pad.
   * Increased chance of infantry evading being crushed.
   * Increased delay between air strikes to 3:30min from 3:00min.
-* Changed lobby UI to use proper tabs instead of buttons. [[#9549](https://github.com/openra/openra/pull/9549)]
 * Renamed Lua GDI/Nod player reference variables to player/enemy. [[#9464](https://github.com/OpenRA/OpenRA/pull/9464)]
 * Removed the map `Letters from Lexington`. [[#9534](https://github.com/OpenRA/OpenRA/pull/9534)]
 
@@ -73,32 +73,19 @@ Next release cycle
 * Added 7th mission to the Soviet campaign. [[#9034](https://github.com/OpenRA/OpenRA/pull/9034)]
 * Added GPS icons to badger planes. [[#9218](https://github.com/OpenRA/OpenRA/pull/9218)]
 * Added weather effects to Fort Lonestar & Snow Town. [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
-* Added a music tab to the lobby. [[#9549](https://github.com/openra/openra/pull/9549)]
 * Changed AI to limit the amount of dogs trained. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
 * Changed shocktroopers health from `100` to `60`. [[#9248](https://github.com/OpenRA/OpenRA/pull/9248)]
 * Changed the sonar pulse to not reveal shroud. [[#9084](https://github.com/OpenRA/OpenRA/pull/9084)]
 * Changed sandbags and chain link barriers to no longer block projectiles. [[#9339](https://github.com/OpenRA/OpenRA/pull/9339)]
 * Changed destroyed planes to hit the ground faster. [[#9469](https://github.com/OpenRA/OpenRA/pull/9469)]
-* Changed lobby UI to use proper tabs instead of buttons. [[#9549](https://github.com/openra/openra/pull/9549)]
 
 **Dune 2000**
 
 * Fixed some cliffs and rocks in the `ARAKIS` tileset not blocking paths. [[#9185](https://github.com/OpenRA/OpenRA/pull/9185), [#9323](https://github.com/OpenRA/OpenRA/pull/9323)]
 * Fixed Fremen sietches being damaged without concrete foundations. [[#9527](https://github.com/OpenRA/OpenRA/pull/9527)]
-* Added fremen without stealth ability for the campaign. [[#9407](https://github.com/OpenRA/OpenRA/pull/9407)]
 * Added new mission Atreides02a. [[#9402](https://github.com/openra/openra/pull/9402)]
-* Added a music tab to the lobby. [[#9549](https://github.com/openra/openra/pull/9549)]
-* Changed weapon names to match their legacy engine counterparts. [[#9283](https://github.com/OpenRA/OpenRA/pull/9283)]
-* Changed actor names internally to match their legacy engine counterparts. Use the utility to upgrade your maps automatically. [[#9278](https://github.com/OpenRA/OpenRA/pull/9278)]
-* Changed actor Health Points, Armor Types and weapon damage to match the original game. [[#9340](https://github.com/OpenRA/OpenRA/pull/9340)]
-* Changed Carryalls and Ornithopters to be targetable by anti-air weapons. [[#9341](https://github.com/OpenRA/OpenRA/pull/9341)]
-* Changed movement speeds to match the original game. [[#9418](https://github.com/OpenRA/OpenRA/pull/9418)]
-* Changed the building explosion debris to match the original game. [[#9408](https://github.com/OpenRA/OpenRA/pull/9408)]
-* Changed the saboteur and fremen units to be spawned as support powers instead of being available for regular production. [[#9521](https://github.com/openra/openra/pull/9521)]
-* Changed lobby UI to use proper tabs instead of buttons. [[#9549](https://github.com/openra/openra/pull/9549)]
-* Removed unused weapon definitions. [[#9283](https://github.com/OpenRA/OpenRA/pull/9283)]
-* Removed kill bounties. [[#9282](https://github.com/OpenRA/OpenRA/pull/9282)]
-* Removed the Paratroopers support power. [[#9338](https://github.com/OpenRA/OpenRA/pull/9338)]
+* Changed internal actor and weapon names to match the original game. Use the utility to upgrade your maps automatically. [[#9278](https://github.com/OpenRA/OpenRA/pull/9278), [#9283](https://github.com/OpenRA/OpenRA/pull/9283)]
+* Changed game balance to match the original game. [[#9282](https://github.com/OpenRA/OpenRA/pull/9282), [#9338](https://github.com/OpenRA/OpenRA/pull/9338), [#9340](https://github.com/OpenRA/OpenRA/pull/9340),[#9341](https://github.com/OpenRA/OpenRA/pull/9341), [#9407](https://github.com/OpenRA/OpenRA/pull/9407), [#9408](https://github.com/OpenRA/OpenRA/pull/9408), [#9418](https://github.com/OpenRA/OpenRA/pull/9418), [#9521](https://github.com/openra/openra/pull/9521)]
 * Removed mouse.r8 from bits folder, MOUSE.R8 from downloaded/installed files is now used instead. [[#9441](https://github.com/OpenRA/OpenRA/pull/9441)]
 
 **Engine / Modding**
