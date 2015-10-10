@@ -159,6 +159,7 @@ Next release cycle
 
 **Dedicated server**
 
+* Removed the game content check in headless mode. [[#9537](https://github.com/OpenRA/OpenRA/pull/9537)]
 * Changed default time stamp format to be easily sortable. [[#9026](https://github.com/OpenRA/OpenRA/pull/9026)]
 
 **Map Editor**
