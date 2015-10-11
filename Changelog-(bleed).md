@@ -26,12 +26,12 @@ Next release cycle
 * Added support for "Joystick" scrolling, which works like in Tiberian Sun and Red Alert 2. [[#9518](https://github.com/OpenRA/OpenRA/pull/9518)]
 * Added hotkey configuration for map scrolling. [[#9520](https://github.com/OpenRA/OpenRA/pull/9520)]
 * Improved performance of maps with large numbers of trees and rocks in RA and TD. [[#9250](https://github.com/OpenRA/OpenRA/pull/9250)]
+* Improved AI base building performance. [[#9400](https://github.com/OpenRA/OpenRA/pull/9400)]
 * Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
 * Changed crates to be hidden under fog. [[#9096](https://github.com/OpenRA/OpenRA/pull/9096)]
 * Changed mod asset installation to use the shared mod chooser. [[#9263](https://github.com/OpenRA/OpenRA/pull/9263)]
 * Changed radar notifications to be visible to allies and spectators. [[#9307](https://github.com/OpenRA/OpenRA/pull/9307)]
 * Changed the AI to limit the number of harvesters it builds. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
-* Improved AI base building performance. [[#9400](https://github.com/OpenRA/OpenRA/pull/9400)]
 
 **Tiberian Dawn**
 
@@ -123,7 +123,7 @@ Next release cycle
 * Added a function to check for prerequisites to the Lua API. [[#9471](https://github.com/openra/openra/pull/9471)]
 * Added support for actor-producing support powers. [[#9521](https://github.com/openra/openra/pull/9521)]
 * Added a transparent panel type to allow more complex UI without excessive darkening [[#9546](https://github.com/OpenRA/OpenRA/pull/9546)]
-* Add a `CanDeployOnRamps` property to `DeployToUpgrade`. [[#9578](https://github.com/OpenRA/OpenRA/pull/9578)]
+* Added a `CanDeployOnRamps` property to `DeployToUpgrade`. [[#9578](https://github.com/OpenRA/OpenRA/pull/9578)]
 * Improved pathfinder performance. [[#9140](https://github.com/OpenRA/OpenRA/pull/9140), [#9141](https://github.com/OpenRA/OpenRA/pull/9141)]
 * Improved in-game performance and memory usage. [[#9023](https://github.com/OpenRA/OpenRA/pull/9023), [#9058](https://github.com/OpenRA/OpenRA/pull/9058), [#9105](https://github.com/OpenRA/OpenRA/pull/9105), [#9246](https://github.com/OpenRA/OpenRA/pull/9246), [#9279](https://github.com/OpenRA/OpenRA/pull/9279), [#9293](https://github.com/OpenRA/OpenRA/pull/9293), [#9295](https://github.com/OpenRA/OpenRA/pull/9295), [#9296](https://github.com/OpenRA/OpenRA/pull/9296), [#9356](https://github.com/OpenRA/OpenRA/pull/9356), [#9359](https://github.com/OpenRA/OpenRA/pull/9359), [#9332](https://github.com/OpenRA/OpenRA/pull/9332), [#9313](https://github.com/OpenRA/OpenRA/pull/9313), [#9262](https://github.com/openra/openra/pull/9262), [#9445](https://github.com/openra/openra/pull/9445), [#9302](https://github.com/openra/openra/pull/9302)]
 * Improved the radar widget performance. [[#9264](https://github.com/OpenRA/OpenRA/pull/9264)]
