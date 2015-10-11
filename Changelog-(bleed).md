@@ -113,7 +113,7 @@ Next release cycle
 * Added `UnitLimits` to the AI configuration. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
 * Added `TargetTypes` by upgrade. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727)]
 * Added support for mods defining different "game speeds", which are then selectable from the lobby and mission browser. [[#9255](https://github.com/OpenRA/OpenRA/pull/9255), [#9387](https://github.com/openra/openra/pull/9387)]
-* Added `IRulesetLoaded` which traits can implement to query information from the rules or other traits. [[#8760](https://github.com/OpenRA/OpenRA/pull/8760), [#9532](https://github.com/OpenRA/OpenRA/pull/9532)]
+* Added `IRulesetLoaded` which traits can implement to query information from the rules or other traits. [[#8760](https://github.com/OpenRA/OpenRA/pull/8760), [#9447](https://github.com/openra/openra/pull/9447), [#9450](https://github.com/openra/openra/pull/9450), [#9532](https://github.com/OpenRA/OpenRA/pull/9532)]
 * Added `RangeMultiplier`. [[#8760](https://github.com/OpenRA/OpenRA/pull/8760)]
 * Added the ability to include allies to the `HideMapCrateAction` trait. [[#9219](https://github.com/OpenRA/OpenRA/pull/9219)]
 * Added `TargetExtraSearchRadius` to `SpreadDamageWarhead` to ensure actors with a large health radius take damage. [[#9174](https://github.com/OpenRA/OpenRA/pull/9174)]
@@ -130,6 +130,7 @@ Next release cycle
 * Improved harvester and AI resource finding performance especially on island maps. [[#9144](https://github.com/OpenRA/OpenRA/pull/9144)]
 * Improved order issuing game performance. [[#9022](https://github.com/OpenRA/OpenRA/pull/9022)]
 * Improved how aircraft unreserve structures. [[#9036](https://github.com/OpenRA/OpenRA/pull/9036)]
+* Improved error reporting on errors in .yaml files. [[#
 * Changed DeployToUpgrade to support various new features. [[#9124](https://github.com/OpenRA/OpenRA/pull/9124)]
 * Changed several trait properties from cell ranges to world ranges. [[#9301](https://github.com/OpenRA/OpenRA/pull/9301)]
 * Added cursor and stances definitions to the Armament trait. [[#8768](https://github.com/openra/openra/pull/8768)]
