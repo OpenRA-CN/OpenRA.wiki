@@ -32,6 +32,8 @@ After the release, the `prep` branch should be left around until at least the ne
 
 ### How to apply PRs to the prep branch
 
+:bulb: **ProTip!** Add `fetch = +refs/pull/*/head:refs/remotes/upstream/pr/*` under `[remote "upstream"]` in your `git/.config` file.
+
 **git cherry-pick**
 
 This works well when a pull consists of only a single commit.
