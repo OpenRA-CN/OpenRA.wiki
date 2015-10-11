@@ -17,6 +17,7 @@ Next release cycle
 * Fixed incorrect "In progress" time shown in the server browser. [[#9491](https://github.com/OpenRA/OpenRA/pull/9491)]
 * Fixed a crash when using the 'Select units by type' hotkey just when a selected unit died. [[#9545](https://github.com/openra/openra/pull/9545)]
 * Fixed the AI queueing structure build orders twice at higher game speeds. [[#9486](https://github.com/OpenRA/OpenRA/pull/9486)]
+* Fixed sprite turret recoil. [[#9588](https://github.com/OpenRA/OpenRA/pull/9588)]
 * Added a chat dialog to the server browser. [[#8636](https://github.com/OpenRA/OpenRA/pull/8636)]
 * Added a music tab to the lobby. [[#9549](https://github.com/openra/openra/pull/9549)]
 * Added number of players to choose map filter. [[#9361](https://github.com/OpenRA/OpenRA/pull/9361)]
