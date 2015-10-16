@@ -28,7 +28,7 @@ Next release cycle
 * Added support for "Joystick" scrolling, which works like in Tiberian Sun and Red Alert 2. [[#9518](https://github.com/OpenRA/OpenRA/pull/9518)]
 * Added hotkey configuration for map scrolling. [[#9520](https://github.com/OpenRA/OpenRA/pull/9520)]
 * Improved performance of maps with large numbers of trees and rocks in RA and TD. [[#9250](https://github.com/OpenRA/OpenRA/pull/9250)]
-* Improved AI base building performance. [[#9400](https://github.com/OpenRA/OpenRA/pull/9400)]
+* Improved AI base building performance. [[#9400](https://github.com/OpenRA/OpenRA/pull/9400), [#9636](https://github.com/OpenRA/OpenRA/pull/9636)]
 * Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
 * Changed crates to be hidden under fog. [[#9096](https://github.com/OpenRA/OpenRA/pull/9096)]
 * Changed mod asset installation to use the shared mod chooser. [[#9263](https://github.com/OpenRA/OpenRA/pull/9263)]
