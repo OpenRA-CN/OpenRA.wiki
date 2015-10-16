@@ -88,6 +88,7 @@ Next release cycle
 
 **Dune 2000**
 
+* Added spice blooms. [[#8987](https://github.com/OpenRA/OpenRA/pull/8987)]
 * Fixed some cliffs and rocks in the `ARAKIS` tileset not blocking paths. [[#9185](https://github.com/OpenRA/OpenRA/pull/9185), [#9323](https://github.com/OpenRA/OpenRA/pull/9323)]
 * Fixed Fremen sietches being damaged without concrete foundations. [[#9527](https://github.com/OpenRA/OpenRA/pull/9527)]
 * Added new mission Atreides02a. [[#9402](https://github.com/openra/openra/pull/9402)]
