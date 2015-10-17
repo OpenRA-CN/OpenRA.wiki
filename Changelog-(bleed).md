@@ -155,6 +155,7 @@ Next release cycle
 * Removed `WaterPaletteRotation`. Use `RotationPaletteEffect` instead. [[#9103](https://github.com/OpenRA/OpenRA/pull/9103)]
 * Removed the Heal and AutoHeal traits. Use the regular Attack* traits instead. [[#8768](https://github.com/openra/openra/pull/8768)]
 * Un-hardcoded several UI aspects related to icons. [[#9129](https://github.com/OpenRA/OpenRA/pull/9129), [#9220](https://github.com/OpenRA/OpenRA/pull/9220)]
+* Un-hardcoded player color RemapIndex: to support any number of entries. [[#9654](https://github.com/OpenRA/OpenRA/pull/9654)]
 
 **Dedicated server**
 
