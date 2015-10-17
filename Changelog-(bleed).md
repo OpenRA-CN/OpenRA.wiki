@@ -23,7 +23,7 @@ Next release cycle
 * Added a music tab to the lobby. [[#9549](https://github.com/openra/openra/pull/9549)]
 * Added number of players to choose map filter. [[#9361](https://github.com/OpenRA/OpenRA/pull/9361)]
 * Added building placement awareness to units. They will move out of the way if they occupy the location at which a player wants to place a building. [[#9239](https://github.com/OpenRA/OpenRA/pull/9239)]
-* Added an initial spawn delay of five minutes to crates. [[#9060](https://github.com/openra/openra/pull/9060)]
+* Added an initial spawn delay of five minutes to crates. [[#9060](https://github.com/openra/openra/pull/9060), [#9637](https://github.com/OpenRA/OpenRA/pull/9637)]
 * Added support for more hotkeys for spectators. [[#9307](https://github.com/OpenRA/OpenRA/pull/9307), [#9540](https://github.com/OpenRA/OpenRA/pull/9540)]
 * Added support for "Joystick" scrolling, which works like in Tiberian Sun and Red Alert 2. [[#9518](https://github.com/OpenRA/OpenRA/pull/9518), [#9638](https://github.com/OpenRA/OpenRA/pull/9638)]
 * Added hotkey configuration for map scrolling. [[#9520](https://github.com/OpenRA/OpenRA/pull/9520)]
