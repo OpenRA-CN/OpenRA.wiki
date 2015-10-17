@@ -25,7 +25,7 @@ Next release cycle
 * Added building placement awareness to units. They will move out of the way if they occupy the location at which a player wants to place a building. [[#9239](https://github.com/OpenRA/OpenRA/pull/9239)]
 * Added an initial spawn delay of five minutes to crates. [[#9060](https://github.com/openra/openra/pull/9060)]
 * Added support for more hotkeys for spectators. [[#9307](https://github.com/OpenRA/OpenRA/pull/9307), [#9540](https://github.com/OpenRA/OpenRA/pull/9540)]
-* Added support for "Joystick" scrolling, which works like in Tiberian Sun and Red Alert 2. [[#9518](https://github.com/OpenRA/OpenRA/pull/9518)]
+* Added support for "Joystick" scrolling, which works like in Tiberian Sun and Red Alert 2. [[#9518](https://github.com/OpenRA/OpenRA/pull/9518), [#9638](https://github.com/OpenRA/OpenRA/pull/9638)]
 * Added hotkey configuration for map scrolling. [[#9520](https://github.com/OpenRA/OpenRA/pull/9520)]
 * Improved performance of maps with large numbers of trees and rocks in RA and TD. [[#9250](https://github.com/OpenRA/OpenRA/pull/9250)]
 * Improved AI base building performance. [[#9400](https://github.com/OpenRA/OpenRA/pull/9400), [#9636](https://github.com/OpenRA/OpenRA/pull/9636)]
