@@ -27,6 +27,7 @@ Next release cycle
 * Added support for more hotkeys for spectators. [[#9307](https://github.com/OpenRA/OpenRA/pull/9307), [#9540](https://github.com/OpenRA/OpenRA/pull/9540)]
 * Added support for "Joystick" scrolling, which works like in Tiberian Sun and Red Alert 2. [[#9518](https://github.com/OpenRA/OpenRA/pull/9518), [#9638](https://github.com/OpenRA/OpenRA/pull/9638)]
 * Added hotkey configuration for map scrolling. [[#9520](https://github.com/OpenRA/OpenRA/pull/9520)]
+* Added support for defining music tracks in `map.yaml`. [[#9488](https://github.com/OpenRA/OpenRA/pull/9488)]
 * Improved performance of maps with large numbers of trees and rocks in RA and TD. [[#9250](https://github.com/OpenRA/OpenRA/pull/9250)]
 * Improved AI base building performance. [[#9400](https://github.com/OpenRA/OpenRA/pull/9400), [#9636](https://github.com/OpenRA/OpenRA/pull/9636)]
 * Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
