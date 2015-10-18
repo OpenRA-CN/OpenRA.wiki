@@ -108,6 +108,7 @@ Next release cycle
 * Fixed aircraft ignoring terrain height. [[#8938](https://github.com/OpenRA/OpenRA/pull/8938)]
 * Fixed a crash when trying to host a server on a busy port. [[#9355](https://github.com/OpenRA/OpenRA/pull/9355)]
 * Fixed bots attempting to issue orders to units outside the world. [[#9442](https://github.com/OpenRA/OpenRA/pull/9442)]
+* Added support for aggregate sequences. [[#9547](https://github.com/OpenRA/OpenRA/pull/9547)]
 * Added pre-multiplied alpha palettes for cloak effects. [[#8996](https://github.com/OpenRA/OpenRA/pull/8996)]
 * Added support for weather effects [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
 * Added a fallback resource search for AI bots that scans the whole map and avoids threats. [[#9256](https://github.com/OpenRA/OpenRA/pull/9256)]
