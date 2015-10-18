@@ -77,7 +77,7 @@ Next release cycle
 * Fixed the chinook selection size. [[#9568](https://github.com/OpenRA/OpenRA/pull/9568)]
 * Fixed the Soviet forward command showing an owner row in missions. [[#9567](https://github.com/OpenRA/OpenRA/pull/9567)]
 * Fixed Tanya not being able to shoot at oil barrels. [[#9600](https://github.com/OpenRA/OpenRA/pull/9600)]
-* Added new single-player missions: Soviet 02b, Soviet 03 and Soviet 07. [[#9515](https://github.com/OpenRA/OpenRA/pull/9515), [#9034](https://github.com/OpenRA/OpenRA/pull/9034), [#9562](https://github.com/openra/openra/pull/9562), [#9655](https://github.com/openra/openra/pull/9655)]
+* Added new single-player missions: Soviet 02b, Soviet 03, Soviet06a and Soviet 07. [[#9515](https://github.com/OpenRA/OpenRA/pull/9515), [#9034](https://github.com/OpenRA/OpenRA/pull/9034), [#9562](https://github.com/openra/openra/pull/9562), [#9655](https://github.com/openra/openra/pull/9655), [#9656](https://github.com/OpenRA/OpenRA/pull/9656)]
 * Added GPS icons to badger planes. [[#9218](https://github.com/OpenRA/OpenRA/pull/9218)]
 * Added weather effects to Fort Lonestar & Snow Town. [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
 * Added tesla coil boost to shock troopers and tesla tanks. [[#8563](https://github.com/openra/openra/pull/8563)]
