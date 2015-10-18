@@ -19,7 +19,7 @@ Next release cycle
 * Fixed the AI queueing structure build orders twice at higher game speeds. [[#9486](https://github.com/OpenRA/OpenRA/pull/9486)]
 * Fixed sprite turret recoil. [[#9588](https://github.com/OpenRA/OpenRA/pull/9588)]
 * Fixed attack move for units adhering to the defend stance with armaments containing different ranges. [[#9581](https://github.com/OpenRA/OpenRA/pull/9581)]
-* Added a chat dialog to the server browser. [[#8636](https://github.com/OpenRA/OpenRA/pull/8636)]
+* Added a chat dialog to the server browser. [[#8636](https://github.com/OpenRA/OpenRA/pull/8636), [#9586](https://github.com/openra/openra/pull/9586)]
 * Added a music tab to the lobby. [[#9549](https://github.com/openra/openra/pull/9549)]
 * Added number of players to choose map filter. [[#9361](https://github.com/OpenRA/OpenRA/pull/9361)]
 * Added building placement awareness to units. They will move out of the way if they occupy the location at which a player wants to place a building. [[#9239](https://github.com/OpenRA/OpenRA/pull/9239)]
