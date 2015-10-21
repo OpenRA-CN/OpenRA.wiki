@@ -117,6 +117,7 @@ Next release cycle
 * Added a fallback resource search for AI bots that scans the whole map and avoids threats. [[#9256](https://github.com/OpenRA/OpenRA/pull/9256)]
 * Added a lint check for validating player palette definitions. [[#9384](https://github.com/OpenRA/OpenRA/pull/9384)]
 * Added a lint check for palette references. [[#8749](https://github.com/OpenRA/OpenRA/pull/8749)]
+* Added a lint check for widget logic validity. [[#9701](https://github.com/OpenRA/OpenRA/pull/9701)]
 * Added support for random sprite sequences in the `Bullet` projectile. [[#8952](https://github.com/OpenRA/OpenRA/pull/8952), [#9186](https://github.com/OpenRA/OpenRA/pull/9186)]
 * Added support for initial plugs in map placed actors. [#9159](https://github.com/OpenRA/OpenRA/pull/9159)]
 * Added `QuantizeFacingsFromSequence` to derive facings from sprites. This trait or `BodyOrientation` is a mandatory requirement now. [[#9004](https://github.com/OpenRA/OpenRA/pull/9004)]
