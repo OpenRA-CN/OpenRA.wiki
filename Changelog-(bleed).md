@@ -86,8 +86,8 @@ Next release cycle
 * Changed the sonar pulse to not reveal shroud. [[#9084](https://github.com/OpenRA/OpenRA/pull/9084)]
 * Changed sandbags and chain link barriers to no longer block projectiles. [[#9339](https://github.com/OpenRA/OpenRA/pull/9339)]
 * Changed destroyed planes to hit the ground faster. [[#9469](https://github.com/OpenRA/OpenRA/pull/9469)]
+* Changed chrono tanks to use a support-power-like charge bar instead of pips.[[#9700](https://github.com/OpenRA/OpenRA/pull/9700)]
 * Removed chance of a crate spawning an MCV unless the player has lost his last one. [[#9649](https://github.com/OpenRA/OpenRA/pull/9649)]
-* Use support power like charge bar for Chronotank instead of pips.[[#9700](https://github.com/OpenRA/OpenRA/pull/9700)]
 
 **Dune 2000**
 
