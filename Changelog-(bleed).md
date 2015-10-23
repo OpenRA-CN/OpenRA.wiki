@@ -175,6 +175,7 @@ Next release cycle
 * Fixed minimap preview getting duplicated after map save. [[#9661](https://github.com/OpenRA/OpenRA/pull/9661)]
 * Added a coordinate display to the map editor. [[#9089](https://github.com/OpenRA/OpenRA/pull/9089)]
 * Added a map cash counter to the map editor. [[#9139](https://github.com/OpenRA/OpenRA/pull/9139), [#9711](https://github.com/openra/openra/pull/9711)]
+* Added owner and faction of units to tooltips [[#9715](https://github.com/OpenRA/OpenRA/pull/9715)]
 * Changed the map editor to use mouse scrolling for rotating actors instead of left-clicking on them. [[#9258](https://github.com/OpenRA/OpenRA/pull/9258)]
 
 **Packaging & Utility**
