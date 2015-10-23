@@ -20,6 +20,7 @@ Next release cycle
 * Fixed sprite turret recoil. [[#9588](https://github.com/OpenRA/OpenRA/pull/9588)]
 * Fixed attack move for units adhering to the defend stance with armaments containing different ranges. [[#9581](https://github.com/OpenRA/OpenRA/pull/9581)]
 * Fixed map `StartingMusic` overriding `BackgroundMusic`. [[#9666](https://github.com/OpenRA/OpenRA/pull/9666)]
+* Fixed a number of targeting and visibility issues. [[#9672](https://github.com/openra/openra/pull/9672)]
 * Added a global chat dialog to the server browser and lobby. [[#8636](https://github.com/OpenRA/OpenRA/pull/8636), [#9586](https://github.com/openra/openra/pull/9586), [#9682](https://github.com/openra/openra/pull/9682), [#9692](https://github.com/openra/openra/pull/9692)]
 * Added a music tab to the lobby. [[#9549](https://github.com/openra/openra/pull/9549)]
 * Added number of players to choose map filter. [[#9361](https://github.com/OpenRA/OpenRA/pull/9361)]
