@@ -151,6 +151,7 @@ Next release cycle
 * Changed DeployToUpgrade to support various new features. [[#9124](https://github.com/OpenRA/OpenRA/pull/9124)]
 * Changed several trait properties from cell ranges to world ranges. [[#9301](https://github.com/OpenRA/OpenRA/pull/9301)]
 * Changed the missile code to respect height differences between target and attacker.  [[#8717](https://github.com/openra/openra/pull/8717)]
+* Renamed `ChargeTime` to `ChargeDelay` and changed it to use ticks instead of seconds. [[#9708](https://github.com/OpenRA/OpenRA/pull/9708)]
 * Moved the `Health` trait to the `OpenRA.Mods.Common` project. [[#9593](https://github.com/OpenRA/OpenRA/pull/9593)]
 * Renamed `WithMuzzleFlash` trait to `WithMuzzleOverlay`. [[#9390](https://github.com/OpenRA/OpenRA/pull/9390)]
 * Renamed `WithRotor` trait to `WithSpriteRotorOverlay`. [[#9542](https://github.com/OpenRA/OpenRA/pull/9542)]
