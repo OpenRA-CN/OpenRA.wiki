@@ -81,13 +81,17 @@ Next release cycle
 * Added new single-player missions: Soviet 02b, Soviet 03, Soviet06a, Soviet06b and Soviet 07. [[#9515](https://github.com/OpenRA/OpenRA/pull/9515), [#9034](https://github.com/OpenRA/OpenRA/pull/9034), [#9562](https://github.com/openra/openra/pull/9562), [#9655](https://github.com/openra/openra/pull/9655), [#9656](https://github.com/OpenRA/OpenRA/pull/9656), [#9657](https://github.com/OpenRA/OpenRA/pull/9657)]
 * Added GPS icons to badger planes. [[#9218](https://github.com/OpenRA/OpenRA/pull/9218)]
 * Added weather effects to Fort Lonestar & Snow Town. [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
+* Changed balance:
+   * Shock trooper health reduced from `100` to `60`. [[#9248](https://github.com/OpenRA/OpenRA/pull/9248)]
+   * Sonar pulse no longer reveals shroud. [[#9084](https://github.com/OpenRA/OpenRA/pull/9084)]
+   * Sandbags and chain link barriers no longer block projectiles. [[#9339](https://github.com/OpenRA/OpenRA/pull/9339)]
+   * Destroyed planes crash at a steeper angle. [[#9469](https://github.com/OpenRA/OpenRA/pull/9469)]
+   * MCVs can only be found in crates if the player has lost their last one. [[#9649](https://github.com/OpenRA/OpenRA/pull/9649)]
+   * Hijackers now cloak when stationary, and are less likely to be crushed. [[#9668](https://github.com/openra/openra/pull/9668)]
+   * Reduced chinook sight range from 12 to 10 cells. [[#9668](https://github.com/openra/openra/pull/9668)]
+   * Reduced flak truck weapon range from 8 to 6 cells. [[#9668](https://github.com/openra/openra/pull/9668)]
 * Changed AI to limit the amount of dogs trained. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
-* Changed shock troopers health from `100` to `60`. [[#9248](https://github.com/OpenRA/OpenRA/pull/9248)]
-* Changed the sonar pulse to not reveal shroud. [[#9084](https://github.com/OpenRA/OpenRA/pull/9084)]
-* Changed sandbags and chain link barriers to no longer block projectiles. [[#9339](https://github.com/OpenRA/OpenRA/pull/9339)]
-* Changed destroyed planes to hit the ground faster. [[#9469](https://github.com/OpenRA/OpenRA/pull/9469)]
 * Changed chrono tanks to use a support-power-like charge bar instead of pips.[[#9700](https://github.com/OpenRA/OpenRA/pull/9700)]
-* Removed chance of a crate spawning an MCV unless the player has lost his last one. [[#9649](https://github.com/OpenRA/OpenRA/pull/9649)]
 
 **Dune 2000**
 
