@@ -139,6 +139,7 @@ Next release cycle
 * Added a `DisableMovementOnUpgrade` trait. [[#9435](https://github.com/OpenRA/OpenRA/pull/9435)]
 * Added warhead visualization to combat debug overlay. [[#9465](https://github.com/OpenRA/OpenRA/pull/9465)]
 * Added a function to check for prerequisites to the Lua API. [[#9471](https://github.com/openra/openra/pull/9471)]
+* Added a function for changing background audio to the Lua API. [[#9494](https://github.com/OpenRA/OpenRA/pull/9494)]
 * Added support for actor-producing support powers. [[#9521](https://github.com/openra/openra/pull/9521)]
 * Added a transparent panel type to allow more complex UI without excessive darkening [[#9546](https://github.com/OpenRA/OpenRA/pull/9546)]
 * Added a `CanDeployOnRamps` property to `DeployToUpgrade`. [[#9578](https://github.com/OpenRA/OpenRA/pull/9578)]
