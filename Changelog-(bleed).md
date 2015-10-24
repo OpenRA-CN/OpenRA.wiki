@@ -139,7 +139,7 @@ Next release cycle
 * Added a transparent panel type to allow more complex UI without excessive darkening [[#9546](https://github.com/OpenRA/OpenRA/pull/9546)]
 * Added a `CanDeployOnRamps` property to `DeployToUpgrade`. [[#9578](https://github.com/OpenRA/OpenRA/pull/9578)]
 * Added cursor and stances definitions to the Armament trait. [[#8768](https://github.com/openra/openra/pull/8768)]
-* Added support for cruise altitude, delayed homing activation and airbursts to missiles. [[#8717](https://github.com/openra/openra/pull/8717), [#9646](https://github.com/openra/openra/pull/9646)]
+* Added support for cruise altitude, delayed homing activation and airbursts to missiles. [[#8717](https://github.com/openra/openra/pull/8717), [#9646](https://github.com/openra/openra/pull/9646), [#9746](https://github.com/openra/openra/pull/9746)]
 * Added initial support for tileset depth sprites. [[#9476](https://github.com/OpenRA/OpenRA/pull/9476)]
 * Added information about movement classes to the debug output of the domain calculation. [[#9633](https://github.com/openra/openra/pull/9633)]
 * Improved pathfinder performance. [[#9140](https://github.com/OpenRA/OpenRA/pull/9140), [#9141](https://github.com/OpenRA/OpenRA/pull/9141)]
