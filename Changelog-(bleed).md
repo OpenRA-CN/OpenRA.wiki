@@ -187,6 +187,7 @@ Next release cycle
 * Added checks for syntax errors in Lua scripts. [[#8939](https://github.com/OpenRA/OpenRA/pull/8939)]
 * Added a check for missing `luac` installations. [[#9330](https://github.com/OpenRA/OpenRA/pull/9330)]
 * Added basic argument checking to the utility. [[#9397](https://github.com/openra/openra/pull/9397), [#9714](https://github.com/openra/openra/pull/9714)]
+* Added checks for missing map metadata to the `--check-yaml` command. [[#9748](https://github.com/openra/openra/pull/9748)]
 * Updated the MaxMind GeoIP dependencies to the 2.3.1 version. [[#9175](https://github.com/OpenRA/OpenRA/pull/9175)]
 * Removed the actor stats export command. [[#9272](https://github.com/OpenRA/OpenRA/pull/9272)]
 * Removed redundant palette and cursor files. [[#9483](https://github.com/openra/openra/pull/9483)]
