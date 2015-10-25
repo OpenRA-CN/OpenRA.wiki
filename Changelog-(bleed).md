@@ -53,7 +53,6 @@ Next release cycle
 
 **Red Alert**
 
-* Fixed gap technology not working when `Shroud` is disabled. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
 * Fixed smudges being displayed on interior clear tiles. [[#9133](https://github.com/OpenRA/OpenRA/pull/9133)]
 * Fixed buildings remaining visible under fog after being destroyed if the player has a GPS. [[#8797](https://github.com/OpenRA/OpenRA/pull/8797)]
 * Fixed spies not showing their real owner to allies when disguised. [[#8699](https://github.com/OpenRA/OpenRA/pull/8699)]
@@ -65,6 +64,7 @@ Next release cycle
 * Added GPS icons to badger planes. [[#9218](https://github.com/OpenRA/OpenRA/pull/9218)]
 * Added weather effects to Fort Lonestar & Snow Town. [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
 * Changed balance:
+   * Gap generators remain active when shroud is disabled in the lobby. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
    * Shock trooper health reduced from `100` to `60`. [[#9248](https://github.com/OpenRA/OpenRA/pull/9248)]
    * Sonar pulse no longer reveals shroud. [[#9084](https://github.com/OpenRA/OpenRA/pull/9084)]
    * Sandbags and chain link barriers no longer block projectiles. [[#9339](https://github.com/OpenRA/OpenRA/pull/9339)]
