@@ -4,10 +4,8 @@ Next release cycle
 --------------------
 
 **General Improvements**
-
-* Fixed veterancy bonuses being too high across all official mods. [[#9017](https://github.com/OpenRA/OpenRA/pull/9017)]
-* Fixed that aircraft would stop reloading when ordered to "Stop". [[#9054](https://github.com/OpenRA/OpenRA/pull/9054)]
-* Fixed a crash when the client has problems to get the IP-Adress from the NAT Devices. [[#9215](https://github.com/OpenRA/OpenRA/pull/9215)]
+* Fixed several issues with aircraft behaviour. [[#8886](https://github.com/OpenRA/OpenRA/pull/8886), #8938](https://github.com/OpenRA/OpenRA/pull/8938), [#9036](https://github.com/OpenRA/OpenRA/pull/9036), [#9054](https://github.com/OpenRA/OpenRA/pull/9054)]
+* Fixed a crash when the client has problems to get the IP-Address from the NAT Devices. [[#9215](https://github.com/OpenRA/OpenRA/pull/9215)]
 * Fixed a crash in the map browser caused by maps with missing Author. [[#9425](https://github.com/OpenRA/OpenRA/pull/9425)]
 * Fixed a long-standing issue that caused sporadic crashes on Windows systems. [[#9437](https://github.com/openra/openra/pull/9437)]
 * Fixed UI actions being queued in disordered sequence. [[#9288](https://github.com/OpenRA/OpenRA/pull/9288)]
@@ -16,7 +14,7 @@ Next release cycle
 * Fixed a crash when spawning resources near the edges on maps with bogus cordons. [[#9528](https://github.com/OpenRA/OpenRA/pull/9528)]
 * Fixed incorrect "In progress" time shown in the server browser. [[#9491](https://github.com/OpenRA/OpenRA/pull/9491)]
 * Fixed a crash when using the 'Select units by type' hotkey just when a selected unit died. [[#9545](https://github.com/openra/openra/pull/9545)]
-* Fixed sprite turret recoil. [[#9588](https://github.com/OpenRA/OpenRA/pull/9588)]
+* Fixed missing turret recoil. [[#9588](https://github.com/OpenRA/OpenRA/pull/9588)]
 * Fixed attack move for units adhering to the defend stance with armaments containing different ranges. [[#9581](https://github.com/OpenRA/OpenRA/pull/9581)]
 * Fixed map `StartingMusic` overriding `BackgroundMusic`. [[#9666](https://github.com/OpenRA/OpenRA/pull/9666)]
 * Fixed a number of targeting and visibility issues. [[#9672](https://github.com/openra/openra/pull/9672)]
@@ -29,6 +27,7 @@ Next release cycle
 * Added support for "Joystick" scrolling, which works like in Tiberian Sun and Red Alert 2. [[#9518](https://github.com/OpenRA/OpenRA/pull/9518), [#9638](https://github.com/OpenRA/OpenRA/pull/9638)]
 * Added hotkey configuration for map scrolling. [[#9520](https://github.com/OpenRA/OpenRA/pull/9520)]
 * Added support for defining music tracks in `map.yaml`. [[#9488](https://github.com/OpenRA/OpenRA/pull/9488)]
+* Added support for weather effects [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
 * Improved performance of maps with large numbers of trees and rocks in RA and TD. [[#9250](https://github.com/OpenRA/OpenRA/pull/9250)]
 * Improved AI base building performance. [[#9400](https://github.com/OpenRA/OpenRA/pull/9400), [#9636](https://github.com/OpenRA/OpenRA/pull/9636)]
 * Changed `Shroud` lobby setting to `Explored map`. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
@@ -55,6 +54,7 @@ Next release cycle
   * Increased repair speed of the repair pad.
   * Increased chance of infantry evading being crushed.
   * Increased delay between air strikes to 3:30min from 3:00min.
+  * Reduced veterancy bonuses. [[#9017](https://github.com/OpenRA/OpenRA/pull/9017)]
 * Changed airplanes cruise altitude from 1280 to 2560. [[#9618](https://github.com/OpenRA/OpenRA/pull/9618)]
 * Renamed Lua GDI/Nod player reference variables to player/enemy. [[#9464](https://github.com/OpenRA/OpenRA/pull/9464)]
 * Removed the map `Letters from Lexington`. [[#9534](https://github.com/OpenRA/OpenRA/pull/9534)]
@@ -89,17 +89,17 @@ Next release cycle
    * Hijackers now cloak when stationary, and are less likely to be crushed. [[#9668](https://github.com/openra/openra/pull/9668)]
    * Reduced chinook sight range from 12 to 10 cells. [[#9668](https://github.com/openra/openra/pull/9668)]
    * Reduced flak truck weapon range from 8 to 6 cells. [[#9668](https://github.com/openra/openra/pull/9668)]
+   * Reduced veterancy bonuses. [[#9017](https://github.com/OpenRA/OpenRA/pull/9017)]
 * Changed AI to limit the amount of dogs trained. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
-* Changed chrono tanks to use a support-power-like charge bar instead of pips.[[#9700](https://github.com/OpenRA/OpenRA/pull/9700)]
+* Changed chrono tanks to use a support-power-like charge bar instead of pips.[[#9700](https://github.com/OpenRA/OpenRA/pull/9700), [#9708](https://github.com/OpenRA/OpenRA/pull/9708)]
 
 **Dune 2000**
 
-* Added spice blooms. [[#8987](https://github.com/OpenRA/OpenRA/pull/8987)]
 * Fixed some cliffs and rocks in the `ARAKIS` tileset not blocking paths. [[#9185](https://github.com/OpenRA/OpenRA/pull/9185), [#9323](https://github.com/OpenRA/OpenRA/pull/9323)]
 * Fixed Fremen sietches being damaged without concrete foundations. [[#9527](https://github.com/OpenRA/OpenRA/pull/9527)]
-* Fixed the 4th Fremen selection voice. [[#9674](https://github.com/OpenRA/OpenRA/pull/9674)]
-* Fixed observers not having a clock. [[#9719](https://github.com/OpenRA/OpenRA/pull/9719)]
-* Added new missions Atreides02a and Atreides02b. [[#9402](https://github.com/openra/openra/pull/9402), [#9512](https://github.com/openra/openra/pull/9512)]
+* Fixed missing Fremen selection voice. [[#9674](https://github.com/OpenRA/OpenRA/pull/9674)]
+* Fixed missing observer clock. [[#9719](https://github.com/OpenRA/OpenRA/pull/9719)]
+* Added spice blooms. [[#8987](https://github.com/OpenRA/OpenRA/pull/8987)]* Added new missions Atreides02a and Atreides02b. [[#9402](https://github.com/openra/openra/pull/9402), [#9512](https://github.com/openra/openra/pull/9512)]
 * Changed internal actor and weapon names to match the original game. Use the utility to upgrade your maps automatically. [[#9278](https://github.com/OpenRA/OpenRA/pull/9278), [#9283](https://github.com/OpenRA/OpenRA/pull/9283)]
 * Changed game balance to match the original game. [[#9282](https://github.com/OpenRA/OpenRA/pull/9282), [#9338](https://github.com/OpenRA/OpenRA/pull/9338), [#9340](https://github.com/OpenRA/OpenRA/pull/9340),[#9341](https://github.com/OpenRA/OpenRA/pull/9341), [#9407](https://github.com/OpenRA/OpenRA/pull/9407), [#9406](https://github.com/OpenRA/OpenRA/pull/9406), [#9408](https://github.com/OpenRA/OpenRA/pull/9408), [#9418](https://github.com/OpenRA/OpenRA/pull/9418), [#9453](https://github.com/OpenRA/OpenRA/pull/9453), [#9521](https://github.com/openra/openra/pull/9521), [#9459](https://github.com/OpenRA/OpenRA/pull/9459), [#9702](https://github.com/OpenRA/OpenRA/pull/9702)]
 
@@ -107,18 +107,14 @@ Next release cycle
 
 * Fixed a crash when using the `WithBarrel` trait. [[#8838](https://github.com/OpenRA/OpenRA/pull/8838)]
 * Fixed `WithAttackAnimation` breaking `WithMoveAnimation`. [[#8988](https://github.com/OpenRA/OpenRA/pull/8988)]
-* Fixed queued commands not working for aircraft. [[#8886](https://github.com/OpenRA/OpenRA/pull/8886)]
 * Fixed some minor Lua and documentation errors. [[#9134](https://github.com/OpenRA/OpenRA/pull/9134)]
 * Fixed potential crash in Attack* if no armaments are enabled. [[#9304](https://github.com/OpenRA/OpenRA/pull/9304)]
 * Fixed `WithBuildingPlacedOverlay` and `WithRepairOverlay` not disappearing after the animation completes. [[#9377](https://github.com/OpenRA/OpenRA/pull/9377)]
 * Fixed error message when OpenGL context creation fails. [[#9474](https://github.com/openra/openra/pull/9474)]
-* Fixed aircraft ignoring terrain height. [[#8938](https://github.com/OpenRA/OpenRA/pull/8938)]
 * Fixed a crash when trying to host a server on a busy port. [[#9355](https://github.com/OpenRA/OpenRA/pull/9355)]
 * Fixed bots attempting to issue orders to units outside the world. [[#9442](https://github.com/OpenRA/OpenRA/pull/9442)]
 * Added support for aggregate sequences. [[#9547](https://github.com/OpenRA/OpenRA/pull/9547)]
-* Added engine support for tesla coil boost. [[#8563](https://github.com/openra/openra/pull/8563)]
 * Added pre-multiplied alpha palettes for cloak effects. [[#8996](https://github.com/OpenRA/OpenRA/pull/8996)]
-* Added support for weather effects [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
 * Added a fallback resource search for AI bots that scans the whole map and avoids threats. [[#9256](https://github.com/OpenRA/OpenRA/pull/9256)]
 * Added a lint check for validating player palette definitions. [[#9384](https://github.com/OpenRA/OpenRA/pull/9384)]
 * Added a lint check for palette references. [[#8749](https://github.com/OpenRA/OpenRA/pull/8749)]
@@ -140,22 +136,16 @@ Next release cycle
 * Added a function to check for prerequisites to the Lua API. [[#9471](https://github.com/openra/openra/pull/9471)]
 * Added a function for changing background audio to the Lua API. [[#9494](https://github.com/OpenRA/OpenRA/pull/9494)]
 * Added support for actor-producing support powers. [[#9521](https://github.com/openra/openra/pull/9521)]
-* Added a transparent panel type to allow more complex UI without excessive darkening [[#9546](https://github.com/OpenRA/OpenRA/pull/9546)]
-* Added a `CanDeployOnRamps` property to `DeployToUpgrade`. [[#9578](https://github.com/OpenRA/OpenRA/pull/9578)]
 * Added cursor and stances definitions to the Armament trait. [[#8768](https://github.com/openra/openra/pull/8768)]
 * Added support for cruise altitude, delayed homing activation and airbursts to missiles. [[#8717](https://github.com/openra/openra/pull/8717), [#9646](https://github.com/openra/openra/pull/9646), [#9746](https://github.com/openra/openra/pull/9746)]
 * Added initial support for tileset depth sprites. [[#9476](https://github.com/OpenRA/OpenRA/pull/9476)]
 * Added information about movement classes to the debug output of the domain calculation. [[#9633](https://github.com/openra/openra/pull/9633)]
-* Improved pathfinder performance. [[#9140](https://github.com/OpenRA/OpenRA/pull/9140), [#9141](https://github.com/OpenRA/OpenRA/pull/9141)]
-* Improved in-game performance and memory usage. [[#9023](https://github.com/OpenRA/OpenRA/pull/9023), [#9058](https://github.com/OpenRA/OpenRA/pull/9058), [#9105](https://github.com/OpenRA/OpenRA/pull/9105), [#9246](https://github.com/OpenRA/OpenRA/pull/9246), [#9279](https://github.com/OpenRA/OpenRA/pull/9279), [#9293](https://github.com/OpenRA/OpenRA/pull/9293), [#9295](https://github.com/OpenRA/OpenRA/pull/9295), [#9296](https://github.com/OpenRA/OpenRA/pull/9296), [#9356](https://github.com/OpenRA/OpenRA/pull/9356), [#9359](https://github.com/OpenRA/OpenRA/pull/9359), [#9332](https://github.com/OpenRA/OpenRA/pull/9332), [#9313](https://github.com/OpenRA/OpenRA/pull/9313), [#9262](https://github.com/openra/openra/pull/9262), [#9445](https://github.com/openra/openra/pull/9445), [#9302](https://github.com/openra/openra/pull/9302), [#9635](https://github.com/openra/openra/pull/9635), [#9753](https://github.com/openra/openra/pull/9753)]
-* Improved the radar widget performance. [[#9264](https://github.com/OpenRA/OpenRA/pull/9264)]
-* Improved harvester and AI resource finding performance especially on island maps. [[#9144](https://github.com/OpenRA/OpenRA/pull/9144)]
-* Improved order issuing game performance. [[#9022](https://github.com/OpenRA/OpenRA/pull/9022)]
-* Improved how aircraft unreserve structures. [[#9036](https://github.com/OpenRA/OpenRA/pull/9036)]
-* Changed DeployToUpgrade to support various new features. [[#9124](https://github.com/OpenRA/OpenRA/pull/9124)]
+
+* Improved in-game performance and memory usage. [[#9022](https://github.com/OpenRA/OpenRA/pull/9022), [#9023](https://github.com/OpenRA/OpenRA/pull/9023), [#9058](https://github.com/OpenRA/OpenRA/pull/9058), [#9105](https://github.com/OpenRA/OpenRA/pull/9105), [#9140](https://github.com/OpenRA/OpenRA/pull/9140), [#9141](https://github.com/OpenRA/OpenRA/pull/9141), [#9144](https://github.com/OpenRA/OpenRA/pull/9144), [#9246](https://github.com/OpenRA/OpenRA/pull/9246), [#9264](https://github.com/OpenRA/OpenRA/pull/9264), [#9279](https://github.com/OpenRA/OpenRA/pull/9279), [#9293](https://github.com/OpenRA/OpenRA/pull/9293), [#9295](https://github.com/OpenRA/OpenRA/pull/9295), [#9296](https://github.com/OpenRA/OpenRA/pull/9296), [#9356](https://github.com/OpenRA/OpenRA/pull/9356), [#9359](https://github.com/OpenRA/OpenRA/pull/9359), [#9332](https://github.com/OpenRA/OpenRA/pull/9332), [#9313](https://github.com/OpenRA/OpenRA/pull/9313), [#9262](https://github.com/openra/openra/pull/9262), [#9445](https://github.com/openra/openra/pull/9445), [#9302](https://github.com/openra/openra/pull/9302), [#9635](https://github.com/openra/openra/pull/9635), [#9753](https://github.com/openra/openra/pull/9753)]
+
+* Changed DeployToUpgrade to support various new features. [[#9124](https://github.com/OpenRA/OpenRA/pull/9124), [#9578](https://github.com/OpenRA/OpenRA/pull/9578)]
 * Changed several trait properties from cell ranges to world ranges. [[#9301](https://github.com/OpenRA/OpenRA/pull/9301)]
 * Changed the missile code to respect height differences between target and attacker.  [[#8717](https://github.com/openra/openra/pull/8717)]
-* Renamed `ChargeTime` to `ChargeDelay` and changed it to use ticks instead of seconds. [[#9708](https://github.com/OpenRA/OpenRA/pull/9708)]
 * Moved the `Health` trait to the `OpenRA.Mods.Common` project. [[#9593](https://github.com/OpenRA/OpenRA/pull/9593)]
 * Renamed `WithMuzzleFlash` trait to `WithMuzzleOverlay`. [[#9390](https://github.com/OpenRA/OpenRA/pull/9390)]
 * Renamed `WithRotor` trait to `WithSpriteRotorOverlay`. [[#9542](https://github.com/OpenRA/OpenRA/pull/9542)]
