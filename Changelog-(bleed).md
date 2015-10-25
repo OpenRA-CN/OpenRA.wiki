@@ -92,6 +92,7 @@ Next release cycle
 
 **Engine / Modding**
 
+* Fixed a crash when an actor doesn't define an Owner [[#9720](https://github.com/OpenRA/OpenRA/pull/9720)]
 * Fixed a crash when using the `WithBarrel` trait. [[#8838](https://github.com/OpenRA/OpenRA/pull/8838)]
 * Fixed `WithAttackAnimation` breaking `WithMoveAnimation`. [[#8988](https://github.com/OpenRA/OpenRA/pull/8988)]
 * Fixed some minor Lua and documentation errors. [[#9134](https://github.com/OpenRA/OpenRA/pull/9134)]
