@@ -40,6 +40,7 @@ Next release cycle
 * Added several new multiplayer maps. [[#9018](https://github.com/OpenRA/OpenRA/pull/9018), [#9534](https://github.com/OpenRA/OpenRA/pull/9534), [#9564](https://github.com/OpenRA/OpenRA/pull/9564)]
 * Added more tiles to the DESERT tileset. [[#9284](https://github.com/OpenRA/OpenRA/pull/9284)]
 * Added a new single-player mission, Special Ops GDI01 from the Nintendo 64 version of C&C TD. [[#9118](https://github.com/openra/openra/pull/9118), [#9485](https://github.com/openra/openra/pull/9485)]
+* Added GDI mission 6 including weather effects. [[#9550](https://github.com/OpenRA/OpenRA/pull/9550)]
 * Changed "Defence" building queue name to "Support". [[#9062](https://github.com/OpenRA/OpenRA/pull/9062)]
 * Changed balance: [[#9506](https://github.com/openra/openra/pull/9506)]
   * Reduced price of SAM sites from 750 to 700.
