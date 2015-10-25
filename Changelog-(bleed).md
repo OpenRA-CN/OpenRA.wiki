@@ -4,7 +4,7 @@ Next release cycle
 --------------------
 
 **General Improvements**
-* Fixed several issues with aircraft behaviour. [[#8886](https://github.com/OpenRA/OpenRA/pull/8886), #8938](https://github.com/OpenRA/OpenRA/pull/8938), [#9036](https://github.com/OpenRA/OpenRA/pull/9036), [#9054](https://github.com/OpenRA/OpenRA/pull/9054)]
+* Fixed several issues with aircraft behaviour. [[#8886](https://github.com/OpenRA/OpenRA/pull/8886), [#8938](https://github.com/OpenRA/OpenRA/pull/8938), [#9036](https://github.com/OpenRA/OpenRA/pull/9036), [#9054](https://github.com/OpenRA/OpenRA/pull/9054)]
 * Fixed a crash when the client has problems to get the IP-Address from the NAT Devices. [[#9215](https://github.com/OpenRA/OpenRA/pull/9215)]
 * Fixed a crash in the map browser caused by maps with missing Author. [[#9425](https://github.com/OpenRA/OpenRA/pull/9425)]
 * Fixed a long-standing issue that caused sporadic crashes on Windows systems. [[#9437](https://github.com/openra/openra/pull/9437)]
@@ -140,12 +140,9 @@ Next release cycle
 * Added support for cruise altitude, delayed homing activation and airbursts to missiles. [[#8717](https://github.com/openra/openra/pull/8717), [#9646](https://github.com/openra/openra/pull/9646), [#9746](https://github.com/openra/openra/pull/9746)]
 * Added initial support for tileset depth sprites. [[#9476](https://github.com/OpenRA/OpenRA/pull/9476)]
 * Added information about movement classes to the debug output of the domain calculation. [[#9633](https://github.com/openra/openra/pull/9633)]
-
 * Improved in-game performance and memory usage. [[#9022](https://github.com/OpenRA/OpenRA/pull/9022), [#9023](https://github.com/OpenRA/OpenRA/pull/9023), [#9058](https://github.com/OpenRA/OpenRA/pull/9058), [#9105](https://github.com/OpenRA/OpenRA/pull/9105), [#9140](https://github.com/OpenRA/OpenRA/pull/9140), [#9141](https://github.com/OpenRA/OpenRA/pull/9141), [#9144](https://github.com/OpenRA/OpenRA/pull/9144), [#9246](https://github.com/OpenRA/OpenRA/pull/9246), [#9264](https://github.com/OpenRA/OpenRA/pull/9264), [#9279](https://github.com/OpenRA/OpenRA/pull/9279), [#9293](https://github.com/OpenRA/OpenRA/pull/9293), [#9295](https://github.com/OpenRA/OpenRA/pull/9295), [#9296](https://github.com/OpenRA/OpenRA/pull/9296), [#9356](https://github.com/OpenRA/OpenRA/pull/9356), [#9359](https://github.com/OpenRA/OpenRA/pull/9359), [#9332](https://github.com/OpenRA/OpenRA/pull/9332), [#9313](https://github.com/OpenRA/OpenRA/pull/9313), [#9262](https://github.com/openra/openra/pull/9262), [#9445](https://github.com/openra/openra/pull/9445), [#9302](https://github.com/openra/openra/pull/9302), [#9635](https://github.com/openra/openra/pull/9635), [#9753](https://github.com/openra/openra/pull/9753)]
-
 * Changed DeployToUpgrade to support various new features. [[#9124](https://github.com/OpenRA/OpenRA/pull/9124), [#9578](https://github.com/OpenRA/OpenRA/pull/9578)]
 * Changed several trait properties from cell ranges to world ranges. [[#9301](https://github.com/OpenRA/OpenRA/pull/9301)]
-* Changed the missile code to respect height differences between target and attacker.  [[#8717](https://github.com/openra/openra/pull/8717)]
 * Moved the `Health` trait to the `OpenRA.Mods.Common` project. [[#9593](https://github.com/OpenRA/OpenRA/pull/9593)]
 * Renamed `WithMuzzleFlash` trait to `WithMuzzleOverlay`. [[#9390](https://github.com/OpenRA/OpenRA/pull/9390)]
 * Renamed `WithRotor` trait to `WithSpriteRotorOverlay`. [[#9542](https://github.com/OpenRA/OpenRA/pull/9542)]
