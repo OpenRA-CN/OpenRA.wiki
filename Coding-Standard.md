@@ -12,7 +12,7 @@ For your convenience this repository supports [EditorConfig](http://editorconfig
   * Private variable names are camelCase
   * Public variable names are PascalCase.
 * Keep functions short, and return early instead of nesting conditionals.
-* Braces around code blocks should reside on their own line, and should be omitted if the block contains a single statement.  The exception to this rule is when there is a short statement (such as a property definition) where the entire statement can reside on a single line.
+* Braces around code blocks should reside on their own line, and should be omitted if the block contains a single statement (applies to each block separately for if-else statements).  The exception to this rule is when there is a short statement (such as a property definition) where the entire statement can reside on a single line.
 * Avoid excessive parenthesis around calculations.  StyleCop will flag this error.
 * Include a single space around binary operators. StyleCop will flag this error.
 * Do not explicitly declare `private` methods. Methods are private by default in C#.
