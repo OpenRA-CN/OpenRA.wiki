@@ -62,6 +62,7 @@ Next release cycle
 * Fixed units automatically attacking oil derricks in `Arctic Triangle Affair`. [[#9563](https://github.com/OpenRA/OpenRA/pull/9563)]
 * Fixed the chinook selection box size. [[#9568](https://github.com/OpenRA/OpenRA/pull/9568)]
 * Fixed a collection of mission issues. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727), [#9314](https://github.com/OpenRA/OpenRA/pull/9314), [#9412](https://github.com/OpenRA/OpenRA/pull/9412), [#9417](https://github.com/OpenRA/OpenRA/pull/9417), [#9448](https://github.com/OpenRA/OpenRA/pull/9448), [#9462](https://github.com/openra/openra/pull/9462), [#9563](https://github.com/OpenRA/OpenRA/pull/9563), [#9567](https://github.com/OpenRA/OpenRA/pull/9567), [#9600](https://github.com/OpenRA/OpenRA/pull/9600)]
+* Fixed the health bars from explosive barrels being visible. [[#9758](https://github.com/OpenRA/OpenRA/pull/9758)]
 * Added new single-player missions: Soviet 02b, Soviet 03, Soviet06a, Soviet06b and Soviet 07. [[#9515](https://github.com/OpenRA/OpenRA/pull/9515), [#9034](https://github.com/OpenRA/OpenRA/pull/9034), [#9562](https://github.com/openra/openra/pull/9562), [#9655](https://github.com/openra/openra/pull/9655), [#9656](https://github.com/OpenRA/OpenRA/pull/9656), [#9657](https://github.com/OpenRA/OpenRA/pull/9657)]
 * Added GPS icons to badger planes. [[#9218](https://github.com/OpenRA/OpenRA/pull/9218)]
 * Added weather effects to Fort Lonestar & Snow Town. [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
