@@ -75,6 +75,7 @@ Next release cycle
    * Reduced chinook sight range from 12 to 10 cells. [[#9668](https://github.com/openra/openra/pull/9668)]
    * Reduced flak truck weapon range from 8 to 6 cells. [[#9668](https://github.com/openra/openra/pull/9668)]
    * Reduced veterancy bonuses. [[#9017](https://github.com/OpenRA/OpenRA/pull/9017)]
+   * Fake structures are no longer revealed by their health bar. [[#9730](https://github.com/OpenRA/OpenRA/pull/9730)]
 * Changed AI to limit the amount of dogs trained. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222)]
 * Changed chrono tanks to use a support-power-like charge bar instead of pips.[[#9700](https://github.com/OpenRA/OpenRA/pull/9700), [#9708](https://github.com/OpenRA/OpenRA/pull/9708)]
 
