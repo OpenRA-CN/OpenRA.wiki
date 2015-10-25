@@ -93,7 +93,6 @@ Next release cycle
 
 **Engine / Modding**
 
-* Fixed a crash when an actor doesn't define an Owner [[#9720](https://github.com/OpenRA/OpenRA/pull/9720)]
 * Fixed a crash when using the `WithBarrel` trait. [[#8838](https://github.com/OpenRA/OpenRA/pull/8838)]
 * Fixed `WithAttackAnimation` breaking `WithMoveAnimation`. [[#8988](https://github.com/OpenRA/OpenRA/pull/8988)]
 * Fixed some minor Lua and documentation errors. [[#9134](https://github.com/OpenRA/OpenRA/pull/9134)]
@@ -106,7 +105,7 @@ Next release cycle
 * Added support for aggregate sequences. [[#9547](https://github.com/OpenRA/OpenRA/pull/9547)]
 * Added pre-multiplied alpha palettes for cloak effects. [[#8996](https://github.com/OpenRA/OpenRA/pull/8996)]
 * Added a fallback resource search for AI bots that scans the whole map and avoids threats. [[#9256](https://github.com/OpenRA/OpenRA/pull/9256)]
-* Added new lint checks for validating mod and map rules. [[#8749](https://github.com/OpenRA/OpenRA/pull/8749), [#9701](https://github.com/OpenRA/OpenRA/pull/9701), [#9384](https://github.com/OpenRA/OpenRA/pull/9384), [#9748](https://github.com/openra/openra/pull/9748)]
+* Added new lint checks for validating mod and map rules. [[#8749](https://github.com/OpenRA/OpenRA/pull/8749), [#9701](https://github.com/OpenRA/OpenRA/pull/9701), [#9384](https://github.com/OpenRA/OpenRA/pull/9384), [#9748](https://github.com/openra/openra/pull/9748), [#9720](https://github.com/OpenRA/OpenRA/pull/9720)]
 * Added support for random sprite sequences in the `Bullet` projectile. [[#8952](https://github.com/OpenRA/OpenRA/pull/8952), [#9186](https://github.com/OpenRA/OpenRA/pull/9186)]
 * Added support for initial plugs in map placed actors. [#9159](https://github.com/OpenRA/OpenRA/pull/9159)]
 * Added `QuantizeFacingsFromSequence` to derive facings from sprites. This trait or `BodyOrientation` is a mandatory requirement now. [[#9004](https://github.com/OpenRA/OpenRA/pull/9004)]
