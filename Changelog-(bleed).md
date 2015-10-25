@@ -36,6 +36,7 @@ Next release cycle
 * Fixed GDI production in Nod mission 5 (Warthog Hunt). [[#9280](https://github.com/OpenRA/OpenRA/pull/9280)]
 * Fixed some cliff tiles that were marked as buildable on. [[#9273](https://github.com/OpenRA/OpenRA/pull/9273)]
 * Fixed issues in the mission scripts of gdi01, nod02 (a & b), nod05. [[#9417](https://github.com/OpenRA/OpenRA/pull/9417)]
+* Fixed SAM sites not closing after killing their target or being ordered to stop. [[#9762](https://github.com/OpenRA/OpenRA/pull/9762)]
 * Added several new multiplayer maps. [[#9018](https://github.com/OpenRA/OpenRA/pull/9018), [#9534](https://github.com/OpenRA/OpenRA/pull/9534), [#9564](https://github.com/OpenRA/OpenRA/pull/9564)]
 * Added more tiles to the DESERT tileset. [[#9284](https://github.com/OpenRA/OpenRA/pull/9284)]
 * Added a new single-player mission, Special Ops GDI01 from the Nintendo 64 version of C&C TD. [[#9118](https://github.com/openra/openra/pull/9118), [#9485](https://github.com/openra/openra/pull/9485)]
@@ -53,7 +54,6 @@ Next release cycle
 
 **Red Alert**
 
-* Fake structures are no longer revealed by their health bar. [[#9730](https://github.com/OpenRA/OpenRA/pull/9730)]
 * Fixed smudges being displayed on interior clear tiles. [[#9133](https://github.com/OpenRA/OpenRA/pull/9133)]
 * Fixed buildings remaining visible under fog after being destroyed if the player has a GPS. [[#8797](https://github.com/OpenRA/OpenRA/pull/8797)]
 * Fixed spies not showing their real owner to allies when disguised. [[#8699](https://github.com/OpenRA/OpenRA/pull/8699)]
