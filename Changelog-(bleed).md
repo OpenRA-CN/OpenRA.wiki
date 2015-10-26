@@ -4,30 +4,25 @@ Next release cycle
 --------------------
 
 **General Improvements**
-* Fixed a crash when the client has problems to get the IP-Address from the NAT Devices. [[#9215](https://github.com/OpenRA/OpenRA/pull/9215)]
+
+* Fixed a crash when checking the player IP in the lobby. [[#9215](https://github.com/OpenRA/OpenRA/pull/9215)]
 * Fixed a crash in the map browser caused by maps with missing Author. [[#9425](https://github.com/OpenRA/OpenRA/pull/9425)]
-* Fixed a long-standing issue that caused sporadic crashes on Windows systems. [[#9437](https://github.com/openra/openra/pull/9437)]
-* Fixed cloaked buildings getting revealed by tooltips. [[#9090](https://github.com/openra/openra/pull/9090)]
+* Fixed a long-standing memory-corruption issue that caused sporadic crashes on Windows systems. [[#9437](https://github.com/openra/openra/pull/9437)]
 * Fixed bridge rendering glitches [[#9327](https://github.com/OpenRA/OpenRA/pull/9327)]
-* Fixed a crash when spawning resources near the edges on maps with bogus cordons. [[#9528](https://github.com/OpenRA/OpenRA/pull/9528)]
 * Fixed a crash when using the 'Select units by type' hotkey just when a selected unit died. [[#9545](https://github.com/openra/openra/pull/9545)]
 * Fixed missing turret recoil. [[#9588](https://github.com/OpenRA/OpenRA/pull/9588)]
-* Fixed attack move for units adhering to the defend stance with armaments containing different ranges. [[#9581](https://github.com/OpenRA/OpenRA/pull/9581)]
-* Fixed map `StartingMusic` overriding `BackgroundMusic`. [[#9666](https://github.com/OpenRA/OpenRA/pull/9666)]
-* Fixed a number of targeting and visibility issues. [[#9672](https://github.com/openra/openra/pull/9672)]
-* Fixed replays freezing when another player disconnects. [[#9389](https://github.com/openra/openra/pull/9389), [#9769](https://github.com/OpenRA/OpenRA/pull/9769)]
+* Fixed attack move not working properly in certain situations. [[#9581](https://github.com/OpenRA/OpenRA/pull/9581)]
+* Fixed replay playback freezing after a player disconnects. [[#9389](https://github.com/openra/openra/pull/9389), [#9769](https://github.com/OpenRA/OpenRA/pull/9769)]
+* Fixed a collection of targeting and visibility issues. [[#9090](https://github.com/openra/openra/pull/9090), [#9672](https://github.com/openra/openra/pull/9672)]
 * Fixed a collection of AI bugs and limitations. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222), [#9256](https://github.com/OpenRA/OpenRA/pull/9256), [#9442](https://github.com/OpenRA/OpenRA/pull/9442)]
 * Fixed a collection of issues with aircraft behaviour. [[#8886](https://github.com/OpenRA/OpenRA/pull/8886), [#8938](https://github.com/OpenRA/OpenRA/pull/8938), [#9036](https://github.com/OpenRA/OpenRA/pull/9036), [#9054](https://github.com/OpenRA/OpenRA/pull/9054)]
 * Added a new server browser and lobby designed around a new global chat channel. [[#8636](https://github.com/OpenRA/OpenRA/pull/8636), [#8792](https://github.com/OpenRA/OpenRA/pull/8792), [#9355](https://github.com/OpenRA/OpenRA/pull/9355), [#9491](https://github.com/OpenRA/OpenRA/pull/9491), [#9546](https://github.com/openra/openra/pull/9546), [#9586](https://github.com/openra/openra/pull/9586), [#9682](https://github.com/openra/openra/pull/9682), [#9692](https://github.com/openra/openra/pull/9692), [#9744](https://github.com/OpenRA/OpenRA/pull/9744)]
 * Added a game speed selector for single- and multiplayer- games. [[#9255](https://github.com/OpenRA/OpenRA/pull/9255), [#9387](https://github.com/openra/openra/pull/9387), [#9486](https://github.com/OpenRA/OpenRA/pull/9486), [#9628](https://github.com/OpenRA/OpenRA/pull/9628)]
 * Added number of players to choose map filter. [[#9361](https://github.com/OpenRA/OpenRA/pull/9361)]
-* Added building placement awareness to units. They will move out of the way if they occupy the location at which a player wants to place a building. [[#9239](https://github.com/OpenRA/OpenRA/pull/9239)]
-* Added an initial spawn delay of one minutes to crates. [[#9060](https://github.com/openra/openra/pull/9060), [#9637](https://github.com/OpenRA/OpenRA/pull/9637)]
-* Added support for more hotkeys for spectators. [[#9307](https://github.com/OpenRA/OpenRA/pull/9307), [#9540](https://github.com/OpenRA/OpenRA/pull/9540)]
+* Added building placement awareness to units.  They will move out of the way if they occupy the location at which a player wants to place a building. [[#9239](https://github.com/OpenRA/OpenRA/pull/9239)]
+* Added support for more hotkeys for spectators, and for scrolling the map. [[#9307](https://github.com/OpenRA/OpenRA/pull/9307), [#9520](https://github.com/OpenRA/OpenRA/pull/9520), [#9540](https://github.com/OpenRA/OpenRA/pull/9540)]
 * Added support for "joystick" scrolling using the right mouse button in Tiberian Sun and Red Alert 2. [[#9518](https://github.com/OpenRA/OpenRA/pull/9518), [#9638](https://github.com/OpenRA/OpenRA/pull/9638)]
-* Added support for defining custom map scrolling hotkeys. [[#9520](https://github.com/OpenRA/OpenRA/pull/9520)]
 * Added support for weather particle effects for maps and missions. [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
-* Changed crates to be hidden under fog. [[#9096](https://github.com/OpenRA/OpenRA/pull/9096)]
 * Changed mod asset installation to use the shared mod chooser. [[#8773](https://github.com/OpenRA/OpenRA/pull/8773), [#9263](https://github.com/OpenRA/OpenRA/pull/9263), [#9537](https://github.com/OpenRA/OpenRA/pull/9537)]
 * Changed radar notifications to be visible to allies and spectators. [[#9307](https://github.com/OpenRA/OpenRA/pull/9307)]
 
@@ -51,6 +46,7 @@ Next release cycle
   * Increased delay between air strikes to 3:30min from 3:00min.
   * Reduced veterancy bonuses. [[#9017](https://github.com/OpenRA/OpenRA/pull/9017)]
   * Sandbags and chain link barriers no longer block projectiles. [[#9339](https://github.com/OpenRA/OpenRA/pull/9339)]
+  * Crates are now hidden under the fog, and spawn only after one minute. [[#9096](https://github.com/OpenRA/OpenRA/pull/9096), [#9060](https://github.com/openra/openra/pull/9060), [#9637](https://github.com/OpenRA/OpenRA/pull/9637)]
 * Changed airplanes cruise altitude from 1280 to 2560. [[#9618](https://github.com/OpenRA/OpenRA/pull/9618)]
 
 **Red Alert**
@@ -78,6 +74,7 @@ Next release cycle
    * Reduced flak truck weapon range from 8 to 6 cells. [[#9668](https://github.com/openra/openra/pull/9668)]
    * Reduced veterancy bonuses. [[#9017](https://github.com/OpenRA/OpenRA/pull/9017)]
    * Fake structures are no longer revealed by their health bar. [[#9730](https://github.com/OpenRA/OpenRA/pull/9730)]
+   * Crates are now hidden under the fog, and spawn only after one minute. [[#9096](https://github.com/OpenRA/OpenRA/pull/9096), [#9060](https://github.com/openra/openra/pull/9060), [#9637](https://github.com/OpenRA/OpenRA/pull/9637)]
 * Changed chrono tanks to use a support-power-like charge bar instead of pips.[[#9700](https://github.com/OpenRA/OpenRA/pull/9700), [#9708](https://github.com/OpenRA/OpenRA/pull/9708)]
 * Changed the cloak effect to use tranlucency instead of shadow. [[#8996](https://github.com/OpenRA/OpenRA/pull/8996)]
 
@@ -99,6 +96,8 @@ Next release cycle
 * Fixed overlay traits being visible when they are not active. [[#9377](https://github.com/OpenRA/OpenRA/pull/9377), [#9681](https://github.com/OpenRA/OpenRA/pull/9681)]
 * Fixed queued actions running in a different order to which they were queued. [[#9288](https://github.com/OpenRA/OpenRA/pull/9288), [#9749](https://github.com/openra/openra/pull/9749)]
 * Fixed actors with large health radii not recieving damage from some warhead impacts. [[#9174](https://github.com/OpenRA/OpenRA/pull/9174)]
+* Fixed map `StartingMusic` overriding `BackgroundMusic`. [[#9666](https://github.com/OpenRA/OpenRA/pull/9666)]
+* Fixed a crash when spawning resources near the edges on maps with bogus cordons. [[#9528](https://github.com/OpenRA/OpenRA/pull/9528)]
 * Added support for sequences that combine art from multiple sprites. [[#9547](https://github.com/OpenRA/OpenRA/pull/9547)]
 * Added new lint checks for validating mod and map rules. [[#8749](https://github.com/OpenRA/OpenRA/pull/8749), [#9701](https://github.com/OpenRA/OpenRA/pull/9701), [#9384](https://github.com/OpenRA/OpenRA/pull/9384), [#9748](https://github.com/openra/openra/pull/9748), [#9720](https://github.com/OpenRA/OpenRA/pull/9720)]
 * Added support for random sprite sequences in the `Bullet` projectile. [[#8952](https://github.com/OpenRA/OpenRA/pull/8952), [#9186](https://github.com/OpenRA/OpenRA/pull/9186)]
