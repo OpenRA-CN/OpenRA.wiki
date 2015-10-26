@@ -8,7 +8,7 @@ Next release cycle
 * Fixed a crash when checking the player IP in the lobby. [[#9215](https://github.com/OpenRA/OpenRA/pull/9215)]
 * Fixed a crash in the map browser caused by maps with missing Author. [[#9425](https://github.com/OpenRA/OpenRA/pull/9425)]
 * Fixed a long-standing memory-corruption issue that caused sporadic crashes on Windows systems. [[#9437](https://github.com/openra/openra/pull/9437)]
-* Fixed bridge rendering glitches [[#9327](https://github.com/OpenRA/OpenRA/pull/9327)]
+* Fixed bridge rendering glitches. [[#9327](https://github.com/OpenRA/OpenRA/pull/9327)]
 * Fixed a crash when using the 'Select units by type' hotkey just when a selected unit died. [[#9545](https://github.com/openra/openra/pull/9545)]
 * Fixed missing turret recoil. [[#9588](https://github.com/OpenRA/OpenRA/pull/9588)]
 * Fixed attack move not working properly in certain situations. [[#9581](https://github.com/OpenRA/OpenRA/pull/9581)]
@@ -17,7 +17,7 @@ Next release cycle
 * Fixed a collection of AI bugs and limitations. [[#9222](https://github.com/OpenRA/OpenRA/pull/9222), [#9256](https://github.com/OpenRA/OpenRA/pull/9256), [#9442](https://github.com/OpenRA/OpenRA/pull/9442)]
 * Fixed a collection of issues with aircraft behaviour. [[#8886](https://github.com/OpenRA/OpenRA/pull/8886), [#8938](https://github.com/OpenRA/OpenRA/pull/8938), [#9036](https://github.com/OpenRA/OpenRA/pull/9036), [#9054](https://github.com/OpenRA/OpenRA/pull/9054)]
 * Added a new server browser and lobby designed around a new global chat channel. [[#8636](https://github.com/OpenRA/OpenRA/pull/8636), [#8792](https://github.com/OpenRA/OpenRA/pull/8792), [#9355](https://github.com/OpenRA/OpenRA/pull/9355), [#9491](https://github.com/OpenRA/OpenRA/pull/9491), [#9546](https://github.com/openra/openra/pull/9546), [#9586](https://github.com/openra/openra/pull/9586), [#9682](https://github.com/openra/openra/pull/9682), [#9692](https://github.com/openra/openra/pull/9692), [#9744](https://github.com/OpenRA/OpenRA/pull/9744)]
-* Added a game speed selector for single- and multiplayer- games. [[#9255](https://github.com/OpenRA/OpenRA/pull/9255), [#9387](https://github.com/openra/openra/pull/9387), [#9486](https://github.com/OpenRA/OpenRA/pull/9486), [#9628](https://github.com/OpenRA/OpenRA/pull/9628)]
+* Added a game speed selector for both singleplayer (skirmish/missions) and multiplayer games. [[#9255](https://github.com/OpenRA/OpenRA/pull/9255), [#9387](https://github.com/openra/openra/pull/9387), [#9486](https://github.com/OpenRA/OpenRA/pull/9486), [#9628](https://github.com/OpenRA/OpenRA/pull/9628)]
 * Added number of players to choose map filter. [[#9361](https://github.com/OpenRA/OpenRA/pull/9361)]
 * Added building placement awareness to units.  They will move out of the way if they occupy the location at which a player wants to place a building. [[#9239](https://github.com/OpenRA/OpenRA/pull/9239)]
 * Added support for more hotkeys for spectators, and for scrolling the map. [[#9307](https://github.com/OpenRA/OpenRA/pull/9307), [#9520](https://github.com/OpenRA/OpenRA/pull/9520), [#9540](https://github.com/OpenRA/OpenRA/pull/9540)]
@@ -28,14 +28,12 @@ Next release cycle
 
 **Tiberian Dawn**
 
-* Fixed GDI production in Nod mission 5 (Warthog Hunt). [[#9280](https://github.com/OpenRA/OpenRA/pull/9280)]
-* Fixed some cliff tiles that were marked as buildable on. [[#9273](https://github.com/OpenRA/OpenRA/pull/9273)]
-* Fixed issues in the mission scripts of gdi01, nod02 (a & b), nod05. [[#9417](https://github.com/OpenRA/OpenRA/pull/9417)]
 * Fixed SAM sites not closing after killing their target or being ordered to stop. [[#9762](https://github.com/OpenRA/OpenRA/pull/9762)]
+* Fixed GDI production in Nod mission 5 (Warthog Hunt). [[#9280](https://github.com/OpenRA/OpenRA/pull/9280)]
+* Fixed issues in the mission scripts of GDI01, Nod02 (a & b), and Nod05. [[#9417](https://github.com/OpenRA/OpenRA/pull/9417)]
 * Added several new multiplayer maps. [[#9018](https://github.com/OpenRA/OpenRA/pull/9018), [#9534](https://github.com/OpenRA/OpenRA/pull/9534), [#9564](https://github.com/OpenRA/OpenRA/pull/9564)]
-* Added more tiles to the DESERT tileset. [[#9284](https://github.com/OpenRA/OpenRA/pull/9284)]
-* Added a new single-player mission, Special Ops GDI01 from the Nintendo 64 version of C&C TD. [[#9118](https://github.com/openra/openra/pull/9118), [#9485](https://github.com/openra/openra/pull/9485)]
-* Added GDI mission 6 including weather effects. [[#9550](https://github.com/OpenRA/OpenRA/pull/9550)]
+* Added more tiles to the DESERT tileset, and fixed some cliff tiles that were incorrectly marked as buildable. [[#9273](https://github.com/OpenRA/OpenRA/pull/9273), [#9284](https://github.com/OpenRA/OpenRA/pull/9284)]
+* Added two new single-player missions: Special Ops GDI01 from the Nintendo 64 version of C&C TD, and GDI06 featuring the Commando. [[#9118](https://github.com/openra/openra/pull/9118), [#9485](https://github.com/openra/openra/pull/9485), [#9550](https://github.com/OpenRA/OpenRA/pull/9550)]
 * Changed "Defence" building queue name to "Support". [[#9062](https://github.com/OpenRA/OpenRA/pull/9062)]
 * Changed balance: [[#9506](https://github.com/openra/openra/pull/9506)]
   * Reduced price of SAM sites from 750 to 700.
@@ -47,7 +45,7 @@ Next release cycle
   * Reduced veterancy bonuses. [[#9017](https://github.com/OpenRA/OpenRA/pull/9017)]
   * Sandbags and chain link barriers no longer block projectiles. [[#9339](https://github.com/OpenRA/OpenRA/pull/9339)]
   * Crates are now hidden under the fog, and spawn only after one minute. [[#9096](https://github.com/OpenRA/OpenRA/pull/9096), [#9060](https://github.com/openra/openra/pull/9060), [#9637](https://github.com/OpenRA/OpenRA/pull/9637)]
-* Changed airplanes cruise altitude from 1280 to 2560. [[#9618](https://github.com/OpenRA/OpenRA/pull/9618)]
+* Changed airplanes cruise altitude to twice its former value. [[#9618](https://github.com/OpenRA/OpenRA/pull/9618)]
 
 **Red Alert**
 
@@ -75,7 +73,7 @@ Next release cycle
    * Reduced veterancy bonuses. [[#9017](https://github.com/OpenRA/OpenRA/pull/9017)]
    * Fake structures are no longer revealed by their health bar. [[#9730](https://github.com/OpenRA/OpenRA/pull/9730)]
    * Crates are now hidden under the fog, and spawn only after one minute. [[#9096](https://github.com/OpenRA/OpenRA/pull/9096), [#9060](https://github.com/openra/openra/pull/9060), [#9637](https://github.com/OpenRA/OpenRA/pull/9637)]
-* Changed chrono tanks to use a support-power-like charge bar instead of pips.[[#9700](https://github.com/OpenRA/OpenRA/pull/9700), [#9708](https://github.com/OpenRA/OpenRA/pull/9708)]
+* Changed chrono tanks to use a support-power-like charge bar instead of pips. [[#9700](https://github.com/OpenRA/OpenRA/pull/9700), [#9708](https://github.com/OpenRA/OpenRA/pull/9708)]
 * Changed the cloak effect to use tranlucency instead of shadow. [[#8996](https://github.com/OpenRA/OpenRA/pull/8996)]
 
 **Dune 2000**
@@ -84,7 +82,8 @@ Next release cycle
 * Fixed Fremen sietches being damaged without concrete foundations. [[#9527](https://github.com/OpenRA/OpenRA/pull/9527)]
 * Fixed missing Fremen selection voice. [[#9674](https://github.com/OpenRA/OpenRA/pull/9674)]
 * Fixed missing observer clock. [[#9719](https://github.com/OpenRA/OpenRA/pull/9719)]
-* Added spice blooms. [[#8987](https://github.com/OpenRA/OpenRA/pull/8987)]* Added new missions Atreides02a and Atreides02b. [[#9402](https://github.com/openra/openra/pull/9402), [#9512](https://github.com/openra/openra/pull/9512)]
+* Added spice blooms. [[#8987](https://github.com/OpenRA/OpenRA/pull/8987)]
+* Added new missions Atreides02a and Atreides02b. [[#9402](https://github.com/openra/openra/pull/9402), [#9512](https://github.com/openra/openra/pull/9512)]
 * Changed internal actor and weapon names to match the original game. Use the utility to upgrade your maps automatically. [[#9278](https://github.com/OpenRA/OpenRA/pull/9278), [#9283](https://github.com/OpenRA/OpenRA/pull/9283)]
 * Changed game balance to match the original game. [[#9282](https://github.com/OpenRA/OpenRA/pull/9282), [#9338](https://github.com/OpenRA/OpenRA/pull/9338), [#9340](https://github.com/OpenRA/OpenRA/pull/9340),[#9341](https://github.com/OpenRA/OpenRA/pull/9341), [#9407](https://github.com/OpenRA/OpenRA/pull/9407), [#9406](https://github.com/OpenRA/OpenRA/pull/9406), [#9408](https://github.com/OpenRA/OpenRA/pull/9408), [#9418](https://github.com/OpenRA/OpenRA/pull/9418), [#9453](https://github.com/OpenRA/OpenRA/pull/9453), [#9521](https://github.com/openra/openra/pull/9521), [#9459](https://github.com/OpenRA/OpenRA/pull/9459), [#9702](https://github.com/OpenRA/OpenRA/pull/9702)]
 
@@ -102,7 +101,7 @@ Next release cycle
 * Added new lint checks for validating mod and map rules. [[#8749](https://github.com/OpenRA/OpenRA/pull/8749), [#9701](https://github.com/OpenRA/OpenRA/pull/9701), [#9384](https://github.com/OpenRA/OpenRA/pull/9384), [#9748](https://github.com/openra/openra/pull/9748), [#9720](https://github.com/OpenRA/OpenRA/pull/9720)]
 * Added support for random sprite sequences in the `Bullet` projectile. [[#8952](https://github.com/OpenRA/OpenRA/pull/8952), [#9186](https://github.com/OpenRA/OpenRA/pull/9186)]
 * Added support for map-placed actors with plug upgrades. [#9159](https://github.com/OpenRA/OpenRA/pull/9159)]
-* Added upgrade support to several traits [[#8727](https://github.com/OpenRA/OpenRA/pull/8727), [#8838](https://github.com/OpenRA/OpenRA/pull/8838), [#9200](https://github.com/OpenRA/OpenRA/pull/9200), [#9270](https://github.com/OpenRA/OpenRA/pull/9270)]
+* Added upgrade support to several traits. [[#8727](https://github.com/OpenRA/OpenRA/pull/8727), [#8838](https://github.com/OpenRA/OpenRA/pull/8838), [#9200](https://github.com/OpenRA/OpenRA/pull/9200), [#9270](https://github.com/OpenRA/OpenRA/pull/9270)]
 * Added `RangeMultiplier` trait to apply a range modifier via an upgrade. [[#8760](https://github.com/OpenRA/OpenRA/pull/8760)]
 * Added a `DisableMovementOnUpgrade` trait to disable an actors movement via an upgrade. [[#9435](https://github.com/OpenRA/OpenRA/pull/9435)]
 * Added `IRulesetLoaded` interface for TraitInfos that need to query information during initalization. [[#8760](https://github.com/OpenRA/OpenRA/pull/8760), [#9447](https://github.com/openra/openra/pull/9447), [#9450](https://github.com/openra/openra/pull/9450), [#9532](https://github.com/OpenRA/OpenRA/pull/9532)]
@@ -139,7 +138,7 @@ Next release cycle
 * Fixed maps appearing multiple times in the map chooser after saving. [[#9661](https://github.com/OpenRA/OpenRA/pull/9661)]
 * Added a cell coordinate display. [[#9089](https://github.com/OpenRA/OpenRA/pull/9089)]
 * Added a map cash counter. [[#9139](https://github.com/OpenRA/OpenRA/pull/9139), [#9711](https://github.com/openra/openra/pull/9711)]
-* Added owner and faction information to tooltips [[#9715](https://github.com/OpenRA/OpenRA/pull/9715)]
+* Added owner and faction information to tooltips. [[#9715](https://github.com/OpenRA/OpenRA/pull/9715)]
 * Changed actor rotation to use the mouse scrollwheel instead of left-clicking on them. [[#9258](https://github.com/OpenRA/OpenRA/pull/9258)]
 * Changed the tile/overlay/actor list to use the full screen height. [[#9551](https://github.com/OpenRA/OpenRA/pull/9551)]
 
