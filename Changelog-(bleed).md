@@ -25,6 +25,7 @@ Next release cycle
 * Added support for weather particle effects for maps and missions. [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
 * Changed mod asset installation to use the shared mod chooser. [[#8773](https://github.com/OpenRA/OpenRA/pull/8773), [#9263](https://github.com/OpenRA/OpenRA/pull/9263), [#9537](https://github.com/OpenRA/OpenRA/pull/9537)]
 * Changed radar notifications to be visible to allies and spectators. [[#9307](https://github.com/OpenRA/OpenRA/pull/9307)]
+* Changed the default unit stance to `Defend` for human players. [[#9611](https://github.com/OpenRA/OpenRA/pull/9611)]
 
 **Tiberian Dawn**
 
@@ -121,6 +122,7 @@ Next release cycle
 * Added initial support for tileset depth sprites. [[#9476](https://github.com/OpenRA/OpenRA/pull/9476)]
 * Added information about movement classes to the debug output of the domain calculation. [[#9633](https://github.com/openra/openra/pull/9633)]
 * Added checks for invalid HVA files. [[#9718](https://github.com/OpenRA/OpenRA/pull/9718)]
+* Added an ActorInit for unit stances. [[#9611](https://github.com/OpenRA/OpenRA/pull/9611)]
 * Improved logging for OpenGL errors that occur at game start. [[#9474](https://github.com/openra/openra/pull/9474)]
 * Improved in-game performance and memory usage. [[#9022](https://github.com/OpenRA/OpenRA/pull/9022), [#9023](https://github.com/OpenRA/OpenRA/pull/9023), [#9058](https://github.com/OpenRA/OpenRA/pull/9058), [#9105](https://github.com/OpenRA/OpenRA/pull/9105), [#9140](https://github.com/OpenRA/OpenRA/pull/9140), [#9141](https://github.com/OpenRA/OpenRA/pull/9141), [#9144](https://github.com/OpenRA/OpenRA/pull/9144), [#9246](https://github.com/OpenRA/OpenRA/pull/9246), [#9250](https://github.com/OpenRA/OpenRA/pull/9250), [#9264](https://github.com/OpenRA/OpenRA/pull/9264), [#9279](https://github.com/OpenRA/OpenRA/pull/9279), [#9293](https://github.com/OpenRA/OpenRA/pull/9293), [#9295](https://github.com/OpenRA/OpenRA/pull/9295), [#9296](https://github.com/OpenRA/OpenRA/pull/9296), [#9302](https://github.com/OpenRA/OpenRA/pull/9302), [#9356](https://github.com/OpenRA/OpenRA/pull/9356), [#9359](https://github.com/OpenRA/OpenRA/pull/9359), [#9332](https://github.com/OpenRA/OpenRA/pull/9332), [#9313](https://github.com/OpenRA/OpenRA/pull/9313), [#9262](https://github.com/OpenRA/OpenRA/pull/9262), [#9400](https://github.com/OpenRA/OpenRA/pull/9400), [#9445](https://github.com/OpenRA/OpenRA/pull/9445), [#9635](https://github.com/OpenRA/OpenRA/pull/9635), [#9636](https://github.com/OpenRA/OpenRA/pull/9636), [#9753](https://github.com/OpenRA/OpenRA/pull/9753)]
 * Improved support for custom player palettes remap ranges. [[#9654](https://github.com/OpenRA/OpenRA/pull/9654)]
