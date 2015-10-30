@@ -116,6 +116,7 @@ Next release cycle
 * Added support for defining music tracks in `map.yaml`. [[#9488](https://github.com/OpenRA/OpenRA/pull/9488)]
 * Added a function to check for prerequisites to the Lua API. [[#9471](https://github.com/openra/openra/pull/9471)]
 * Added a function for changing background audio to the Lua API. [[#9494](https://github.com/OpenRA/OpenRA/pull/9494)]
+* Added `Height` property to `BlocksProjectiles` for limiting blockage. [[#9706](https://github.com/OpenRA/OpenRA/pull/9706)]
 * Added support for actor-producing support powers. [[#9521](https://github.com/openra/openra/pull/9521)]
 * Added cursor and stances definitions to the Armament trait. [[#8768](https://github.com/openra/openra/pull/8768)]
 * Added support for configuring the cruise altitude, delayed homing activation, and airbursts to missiles. [[#8717](https://github.com/openra/openra/pull/8717), [#9646](https://github.com/openra/openra/pull/9646), [#9746](https://github.com/openra/openra/pull/9746)]
