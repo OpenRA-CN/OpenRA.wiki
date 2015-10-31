@@ -69,7 +69,7 @@ Playtest-20151031
    * Sandbags and chain link barriers no longer block projectiles. [[#9339](https://github.com/OpenRA/OpenRA/pull/9339)]
    * Destroyed planes crash at a steeper angle. [[#9469](https://github.com/OpenRA/OpenRA/pull/9469)]
    * MCVs can only be found in crates if the player has lost their last one. [[#9649](https://github.com/OpenRA/OpenRA/pull/9649)]
-   * Hijackers now cloak when stationary, and are less likely to be crushed. [[#9668](https://github.com/openra/openra/pull/9668)]
+   * Hijackers now cloak when stationary, are faster and less likely to be crushed. [[#9668](https://github.com/openra/openra/pull/9668), [#9821](https://github.com/openra/openra/pull/9821)]
    * Reduced chinook sight range from 12 to 10 cells. [[#9668](https://github.com/openra/openra/pull/9668)]
    * Reduced flak truck weapon range from 8 to 6 cells. [[#9668](https://github.com/openra/openra/pull/9668)]
    * Reduced veterancy bonuses. [[#9017](https://github.com/OpenRA/OpenRA/pull/9017)]
