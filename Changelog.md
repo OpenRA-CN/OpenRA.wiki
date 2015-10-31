@@ -1,5 +1,12 @@
 This is the changelog for the _upcoming stable release_. The [changelog for the development branch](Changelog (bleed)) can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+Next Release
+--------------------
+
+**General Improvements**
+
+* Fixed rallypoints not being reset after capture. [[#9828](https://github.com/openra/openra/pull/9828)]
+
 Playtest-20151031
 --------------------
 
