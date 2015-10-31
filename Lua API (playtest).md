@@ -1,4 +1,4 @@
-This is an automatically generated listing of the new Lua map scripting API, generated for playtest-20150830 of OpenRA.
+This is an automatically generated listing of the new Lua map scripting API, generated for playtest-20151031 of OpenRA.
 
 OpenRA allows custom maps and missions to be scripted using Lua 5.1.
 These scripts run in a sandbox that prevents access to unsafe functions (e.g. OS or file access), and limits the memory and CPU usage of the scripts.
@@ -15,7 +15,7 @@ Map scripts can interact with the game engine in three ways:
 * Global tables provide functions for interacting with the global world state, or performing general helper tasks.
 They exist in the global namespace, and can be called directly using ```<table name>.<function name>```.
 * Individual actors expose a collection of properties and commands that query information or modify their state.
-  * Some commands, marked as <em>queued activity</em>, are asynchronous.  Activities are queued on the actor, and will run in sequence until the queue is empty or the Stop command is called.  Actors that are not performing an activity are Idle (actor.IsIdle will return true).  The properties and commands available on each actor depends on the traits that the actor specifies in its rule definitions.
+  * Some commands, marked as <em>queued activity</em>, are asynchronous. Activities are queued on the actor, and will run in sequence until the queue is empty or the Stop command is called. Actors that are not performing an activity are Idle (actor.IsIdle will return true). The properties and commands available on each actor depends on the traits that the actor specifies in its rule definitions.
 * Individual players expose a collection of properties and commands that query information or modify their state.
 The properties and commands available on each actor depends on the traits that the actor specifies in its rule definitions.
 
@@ -27,7 +27,7 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>int CruiseAltitude(string type)</strong></td><td>Returns the cruise altitude of the requested unit type (zero if it is ground-based).</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Beacon</th></tr>
-<tr><td align="right" width="50%"><strong>Beacon New(Player owner, WPos position, int duration = 750, bool showRadarPings = True, string palettePrefix = player)</strong></td><td>Creates a new beacon that stays for the specified time at the specified WPos.Does not remove player set beacons, nor gets removed by placing them.</td></tr>
+<tr><td align="right" width="50%"><strong>Beacon New(Player owner, WPos position, int duration = 750, bool showRadarPings = True, string palettePrefix = player)</strong></td><td>Creates a new beacon that stays for the specified time at the specified WPos. Does not remove player set beacons, nor gets removed by placing them.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Camera</th></tr>
 <tr><td align="right" width="50%"><strong>WPos Position { get; set; }</strong></td><td>The center of the visible viewport.</td></tr>
@@ -41,7 +41,7 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>CVec Zero { get; }</strong></td><td>The cell zero-vector.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">DateTime</th></tr>
-<tr><td align="right" width="50%"><strong>int GameTime { get; }</strong></td><td>Get the current game time (in ticks)</td></tr>
+<tr><td align="right" width="50%"><strong>int GameTime { get; }</strong></td><td>Get the current game time (in ticks).</td></tr>
 <tr><td align="right" width="50%"><strong>bool IsHalloween { get; }</strong></td><td>True on the 31st of October.</td></tr>
 <tr><td align="right" width="50%"><strong>int Minutes(int minutes)</strong></td><td>Converts the number of minutes into game time (ticks).</td></tr>
 <tr><td align="right" width="50%"><strong>int Seconds(int seconds)</strong></td><td>Converts the number of seconds into game time (ticks).</td></tr>
@@ -91,10 +91,11 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>void FloatingText(string text, WPos position, int duration = 30, Nullable`1 color = nil)</strong></td><td>Display a text message at the specified location.</td></tr>
 <tr><td align="right" width="50%"><strong>void PlayMovieFullscreen(string movie, LuaFunction func = nil)</strong></td><td>Play a VQA video fullscreen. File name has to include the file extension.</td></tr>
 <tr><td align="right" width="50%"><strong>bool PlayMovieInRadar(string movie, LuaFunction playComplete = nil)</strong></td><td>Play a VQA video in the radar window. File name has to include the file extension. Returns true on success, if the movie wasn't found the function returns false and the callback is executed.</td></tr>
-<tr><td align="right" width="50%"><strong>void PlayMusic(string track = nil, LuaFunction func = nil)</strong></td><td>Play track defined in music.yaml or keep it empty for a random song.</td></tr>
+<tr><td align="right" width="50%"><strong>void PlayMusic(string track = nil, LuaFunction func = nil)</strong></td><td>Play track defined in music.yaml or map.yaml, or keep track empty for playing a random song.</td></tr>
 <tr><td align="right" width="50%"><strong>void PlaySound(string file)</strong></td><td>Play a sound file</td></tr>
 <tr><td align="right" width="50%"><strong>void PlaySoundNotification(Player player, string notification)</strong></td><td>Play a sound listed in notifications.yaml</td></tr>
 <tr><td align="right" width="50%"><strong>void PlaySpeechNotification(Player player, string notification)</strong></td><td>Play an announcer voice listed in notifications.yaml</td></tr>
+<tr><td align="right" width="50%"><strong>void SetBackgroundMusic(string track = nil)</strong></td><td>Play track defined in music.yaml or map.yaml as background music. If music is already playing use Media.StopMusic() to stop it and the background music will start automatically. Keep the track empty to disable background music.</td></tr>
 <tr><td align="right" width="50%"><strong>void StopMusic()</strong></td><td>Stop the current song.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Player</th></tr>
@@ -102,13 +103,13 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>Player[] GetPlayers(LuaFunction filter)</strong></td><td>Returns a table of players filtered by the specified function.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Reinforcements</th></tr>
-<tr><td align="right" width="50%"><strong>Actor[] Reinforce(Player owner, String[] actorTypes, CPos[] entryPath, int interval = 25, LuaFunction actionFunc = nil)</strong></td><td>Send reinforcements consisting of multiple units. Supports ground-based, naval and air units. The first member of the entryPath array will be the units' spawnpoint, while the last one will be their destination.  If actionFunc is given, it will be executed once a unit has reached its destination. actionFunc will be called as actionFunc(Actor actor)</td></tr>
+<tr><td align="right" width="50%"><strong>Actor[] Reinforce(Player owner, String[] actorTypes, CPos[] entryPath, int interval = 25, LuaFunction actionFunc = nil)</strong></td><td>Send reinforcements consisting of multiple units. Supports ground-based, naval and air units. The first member of the entryPath array will be the units' spawnpoint, while the last one will be their destination. If actionFunc is given, it will be executed once a unit has reached its destination. actionFunc will be called as actionFunc(Actor actor)</td></tr>
 <tr><td align="right" width="50%"><strong>LuaTable ReinforceWithTransport(Player owner, string actorType, String[] cargoTypes, CPos[] entryPath, CPos[] exitPath = nil, LuaFunction actionFunc = nil, LuaFunction exitFunc = nil)</strong></td><td>Send reinforcements in a transport. A transport can be a ground unit (APC etc.), ships and aircraft. The first member of the entryPath array will be the spawnpoint for the transport, while the last one will be its destination. The last member of the exitPath array is be the place where the transport will be removed from the game. When the transport has reached the destination, it will unload its cargo unless a custom actionFunc has been supplied. Afterwards, the transport will follow the exitPath and leave the map, unless a custom exitFunc has been supplied. actionFunc will be called as actionFunc(Actor transport, Actor[] cargo). exitFunc will be called as exitFunc(Actor transport).</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Trigger</th></tr>
 <tr><td align="right" width="50%"><strong>void AfterDelay(int delay, LuaFunction func)</strong></td><td>Call a function after a specified delay. The callback function will be called as func().</td></tr>
-<tr><td align="right" width="50%"><strong>void Clear(Actor a, string triggerName)</strong></td><td>Removes the specified trigger from this actor.Note that the removal will only take effect at the end of a tick, so you must not add new triggers at the same time that you are calling this function.</td></tr>
-<tr><td align="right" width="50%"><strong>void ClearAll(Actor a)</strong></td><td>Removes all triggers from this actor.Note that the removal will only take effect at the end of a tick, so you must not add new triggers at the same time that you are calling this function.</td></tr>
+<tr><td align="right" width="50%"><strong>void Clear(Actor a, string triggerName)</strong></td><td>Removes the specified trigger from this actor. Note that the removal will only take effect at the end of a tick, so you must not add new triggers at the same time that you are calling this function.</td></tr>
+<tr><td align="right" width="50%"><strong>void ClearAll(Actor a)</strong></td><td>Removes all triggers from this actor. Note that the removal will only take effect at the end of a tick, so you must not add new triggers at the same time that you are calling this function.</td></tr>
 <tr><td align="right" width="50%"><strong>void OnAddedToWorld(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is added to the world. The callback function will be called as func(Actor self).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnAllKilled(Actor[] actors, LuaFunction func)</strong></td><td>Call a function when all of the actors in a group are killed. The callback function will be called as func().</td></tr>
 <tr><td align="right" width="50%"><strong>void OnAllKilledOrCaptured(Actor[] actors, LuaFunction func)</strong></td><td>Call a function when all of the actors in a group have been killed or captured. The callback function will be called as func().</td></tr>
@@ -116,11 +117,11 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>void OnAnyKilled(Actor[] actors, LuaFunction func)</strong></td><td>Call a function when one of the actors in a group is killed. The callback function will be called as func(Actor killed).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnCapture(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is captured. The callback function will be called as func(Actor self, Actor captor, Player oldOwner, Player newOwner).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnDamaged(Actor a, LuaFunction func)</strong></td><td>Call a function when the actor is damaged. The callback function will be called as func(Actor self, Actor attacker).</td></tr>
-<tr><td align="right" width="50%"><strong>void OnDiscovered(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is discovered by an enemy or a player with a Neutral stance. The callback function will be called as func(Actor discovered, Player discoverer)</td></tr>
-<tr><td align="right" width="50%"><strong>int OnEnteredFootprint(CPos[] cells, LuaFunction func)</strong></td><td>Call a function when a ground-based actor enters this cell footprint.Returns the trigger id for later removal using RemoveFootprintTrigger(int id).The callback function will be called as func(Actor a, int id).</td></tr>
-<tr><td align="right" width="50%"><strong>int OnEnteredProximityTrigger(WPos pos, WDist range, LuaFunction func)</strong></td><td>Call a function when an actor enters this range.Returns the trigger id for later removal using RemoveProximityTrigger(int id).The callback function will be called as func(Actor a, int id).</td></tr>
-<tr><td align="right" width="50%"><strong>int OnExitedFootprint(CPos[] cells, LuaFunction func)</strong></td><td>Call a function when a ground-based actor leaves this cell footprint.Returns the trigger id for later removal using RemoveFootprintTrigger(int id).The callback function will be called as func(Actor a, int id).</td></tr>
-<tr><td align="right" width="50%"><strong>int OnExitedProximityTrigger(WPos pos, WDist range, LuaFunction func)</strong></td><td>Call a function when an actor leaves this range.Returns the trigger id for later removal using RemoveProximityTrigger(int id).The callback function will be called as func(Actor a, int id).</td></tr>
+<tr><td align="right" width="50%"><strong>void OnDiscovered(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is discovered by an enemy or a player with a Neutral stance. The callback function will be called as func(Actor discovered, Player discoverer).</td></tr>
+<tr><td align="right" width="50%"><strong>int OnEnteredFootprint(CPos[] cells, LuaFunction func)</strong></td><td>Call a function when a ground-based actor enters this cell footprint. Returns the trigger id for later removal using RemoveFootprintTrigger(int id). The callback function will be called as func(Actor a, int id).</td></tr>
+<tr><td align="right" width="50%"><strong>int OnEnteredProximityTrigger(WPos pos, WDist range, LuaFunction func)</strong></td><td>Call a function when an actor enters this range. Returns the trigger id for later removal using RemoveProximityTrigger(int id). The callback function will be called as func(Actor a, int id).</td></tr>
+<tr><td align="right" width="50%"><strong>int OnExitedFootprint(CPos[] cells, LuaFunction func)</strong></td><td>Call a function when a ground-based actor leaves this cell footprint. Returns the trigger id for later removal using RemoveFootprintTrigger(int id). The callback function will be called as func(Actor a, int id).</td></tr>
+<tr><td align="right" width="50%"><strong>int OnExitedProximityTrigger(WPos pos, WDist range, LuaFunction func)</strong></td><td>Call a function when an actor leaves this range. Returns the trigger id for later removal using RemoveProximityTrigger(int id). The callback function will be called as func(Actor a, int id).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnIdle(Actor a, LuaFunction func)</strong></td><td>Call a function each tick that the actor is idle. The callback function will be called as func(Actor self).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnInfiltrated(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is infiltrated. The callback function will be called as func(Actor self, Actor infiltrator).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnKilled(Actor a, LuaFunction func)</strong></td><td>Call a function when the actor is killed. The callback function will be called as func(Actor self, Actor killer).</td></tr>
@@ -128,13 +129,13 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>void OnObjectiveAdded(Player player, LuaFunction func)</strong></td><td>Call a function when this player is assigned a new objective. The callback function will be called as func(Player player, int objectiveID).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnObjectiveCompleted(Player player, LuaFunction func)</strong></td><td>Call a function when this player completes an objective. The callback function will be called as func(Player player, int objectiveID).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnObjectiveFailed(Player player, LuaFunction func)</strong></td><td>Call a function when this player fails an objective. The callback function will be called as func(Player player, int objectiveID).</td></tr>
-<tr><td align="right" width="50%"><strong>void OnPlayerDiscovered(Player discovered, LuaFunction func)</strong></td><td>Call a function when this player is discovered by an enemy or neutral player. The callback function will be called as func(Player discovered, Player discoverer, Actor discoveredActor)</td></tr>
+<tr><td align="right" width="50%"><strong>void OnPlayerDiscovered(Player discovered, LuaFunction func)</strong></td><td>Call a function when this player is discovered by an enemy or neutral player. The callback function will be called as func(Player discovered, Player discoverer, Actor discoveredActor).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnPlayerLost(Player player, LuaFunction func)</strong></td><td>Call a function when this player fails any primary objective. The callback function will be called as func(Player player).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnPlayerWon(Player player, LuaFunction func)</strong></td><td>Call a function when this player completes all primary objectives. The callback function will be called as func(Player player).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnProduction(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor produces another actor. The callback function will be called as func(Actor producer, Actor produced).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnRemovedFromWorld(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is removed from the world. The callback function will be called as func(Actor self).</td></tr>
 <tr><td align="right" width="50%"><strong>void RemoveFootprintTrigger(int id)</strong></td><td>Removes a previously created footprint trigger.</td></tr>
-<tr><td align="right" width="50%"><strong>void RemoveProximityTrigger(int id)</strong></td><td>Removes a previously created proximitry trigger.</td></tr>
+<tr><td align="right" width="50%"><strong>void RemoveProximityTrigger(int id)</strong></td><td>Removes a previously created proximity trigger.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">UserInterface</th></tr>
 <tr><td align="right" width="50%"><strong>void SetMissionText(string text, Nullable`1 color = nil)</strong></td><td>Displays a text message at the top center of the screen.</td></tr>
@@ -151,7 +152,7 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>LuaValue[] Take(int n, LuaValue[] source)</strong></td><td>Returns the first n values from a collection.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">WDist</th></tr>
-<tr><td align="right" width="50%"><strong>WDist FromCells(int numCells)</strong></td><td>Create a new WDist by cell distance</td></tr>
+<tr><td align="right" width="50%"><strong>WDist FromCells(int numCells)</strong></td><td>Create a new WDist by cell distance.</td></tr>
 <tr><td align="right" width="50%"><strong>WDist New(int r)</strong></td><td>Create a new WDist.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">WPos</th></tr>
@@ -190,46 +191,53 @@ Infiltrate the target actor.
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Combat</th></tr>
-<tr><td width="50%" align="right"><strong>void Attack(Actor targetActor, bool allowMove = True)</strong>
+<tr><td width="50%" align="right"><strong>void Attack(Actor targetActor, bool allowMove = True, bool forceAttack = False)</strong>
 </td><td>
 Attack the target actor. The target actor needs to be visible.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void AttackMove(CPos cell, int closeEnough = 0)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Move to a cell, but stop and attack anything within range on the way. closeEnough defines an optional range (in cells) that will be considered close enough to complete the activity.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Demolish(Actor target)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Demolish the target actor.
 <br />
-<b>Requires Traits:</b> IMove, C4Demolition
+<b>Requires Traits:</b> C4Demolition, IMove
+</td></tr>
+<tr><td width="50%" align="right"><strong>void Guard(Actor targetActor)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Guard the target actor.
+<br />
+<b>Requires Traits:</b> IMove, Guard
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Hunt()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Seek out and attack nearby targets.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Patrol(CPos[] waypoints, bool loop = True, int wait = 0)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
-Patrol along a set of given waypoints.  The action is repeated by default, and the actor will wait for `wait` ticks at each waypoint.
+Patrol along a set of given waypoints. The action is repeated by default, and the actor will wait for `wait` ticks at each waypoint.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void PatrolUntil(CPos[] waypoints, LuaFunction func, int wait = 0)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Patrol along a set of given waypoints until a condition becomes true. The actor will wait for `wait` ticks at each waypoint.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Traits:</b> AttackBase, IMove
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">General</th></tr>
@@ -247,6 +255,13 @@ Run an arbitrary Lua function.
 <tr><td width="50%" align="right"><strong>WPos CenterPosition { get; }</strong>
 </td><td>
 The actor position in world coordinates.
+</td></tr>
+<tr><td width="50%" align="right"><strong>void Deploy()</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Queue a new transformation.
+<br />
+<b>Requires Trait:</b> Transforms
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Destroy()</strong>
 <br /><em>Queued Activity</em>
@@ -352,24 +367,6 @@ The type of the actor (e.g. "e1").
 Wait for a specified number of game ticks (25 ticks = 1 second).
 </td></tr>
 </table>
-<table align="center" width="1024"><tr><th colspan="2" width="1024">Guard</th></tr>
-<tr><td width="50%" align="right"><strong>void Guard(Actor targetActor)</strong>
-<br /><em>Queued Activity</em>
-</td><td>
-Guard the target actor.
-<br />
-<b>Requires Traits:</b> IMove, Guard
-</td></tr>
-</table>
-<table align="center" width="1024"><tr><th colspan="2" width="1024">Harvester</th></tr>
-<tr><td width="50%" align="right"><strong>void FindResources()</strong>
-<br /><em>Queued Activity</em>
-</td><td>
-Search for nearby resources and begin harvesting.
-<br />
-<b>Requires Trait:</b> Harvester
-</td></tr>
-</table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Movement</th></tr>
 <tr><td width="50%" align="right"><strong>void EnterTransport(Actor transport)</strong>
 <br /><em>Queued Activity</em>
@@ -378,12 +375,19 @@ Move to and enter the transport.
 <br />
 <b>Requires Trait:</b> Mobile
 </td></tr>
+<tr><td width="50%" align="right"><strong>void FindResources()</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Search for nearby resources and begin harvesting.
+<br />
+<b>Requires Trait:</b> Harvester
+</td></tr>
 <tr><td width="50%" align="right"><strong>void Move(CPos cell)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Fly within the cell grid.
 <br />
-<b>Requires Trait:</b> Helicopter
+<b>Requires Trait:</b> Aircraft
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Move(CPos cell, int closeEnough = 0)</strong>
 <br /><em>Queued Activity</em>
@@ -392,17 +396,10 @@ Moves within the cell grid. closeEnough defines an optional range (in cells) tha
 <br />
 <b>Requires Trait:</b> Mobile
 </td></tr>
-<tr><td width="50%" align="right"><strong>void Move(CPos cell)</strong>
-<br /><em>Queued Activity</em>
-</td><td>
-Fly within the cell grid.
-<br />
-<b>Requires Trait:</b> Plane
-</td></tr>
 <tr><td width="50%" align="right"><strong>void MoveIntoWorld(CPos cell)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
-Moves from outside the world into the cell grid
+Moves from outside the world into the cell grid.
 <br />
 <b>Requires Trait:</b> Mobile
 </td></tr>
@@ -411,7 +408,7 @@ Moves from outside the world into the cell grid
 </td><td>
 Return to the base, which is either the airfield given, or an auto-selected one otherwise.
 <br />
-<b>Requires Trait:</b> Plane
+<b>Requires Trait:</b> Aircraft
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Scatter()</strong>
 <br /><em>Queued Activity</em>
@@ -428,23 +425,6 @@ Moves within the cell grid, ignoring lane biases.
 <b>Requires Trait:</b> Mobile
 </td></tr>
 </table>
-<table align="center" width="1024"><tr><th colspan="2" width="1024">Paradrop</th></tr>
-<tr><td width="50%" align="right"><strong>void Paradrop(CPos cell)</strong>
-<br /><em>Queued Activity</em>
-</td><td>
-Command transport to paradrop passengers near the target cell.
-<br />
-<b>Requires Traits:</b> Cargo, ParaDrop
-</td></tr>
-</table>
-<table align="center" width="1024"><tr><th colspan="2" width="1024">Paratroopers</th></tr>
-<tr><td width="50%" align="right"><strong>Actor[] SendParatroopers(WPos target, bool randomize = True, int facing = 0)</strong>
-</td><td>
-Activate the actor's Paratroopers Power. Returns the dropped units.
-<br />
-<b>Requires Trait:</b> ParatroopersPower
-</td></tr>
-</table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Power</th></tr>
 <tr><td width="50%" align="right"><strong>int Power { get; }</strong>
 </td><td>
@@ -458,21 +438,21 @@ Returns the power drained/provided by this actor.
 </td><td>
 Build the specified set of actors using a TD-style (per building) production queue. The function will return true if production could be started, false otherwise. If an actionFunc is given, it will be called as actionFunc(Actor[] actors) once production of all actors has been completed.  The actors array is guaranteed to only contain alive actors.
 <br />
-<b>Requires Traits:</b> ScriptTriggers, ProductionQueue
+<b>Requires Traits:</b> ProductionQueue, ScriptTriggers
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsPrimaryBuilding { get; set; }</strong>
 </td><td>
-Query or set the factory's primary building status
+Query or set the factory's primary building status.
 <br />
 <b>Requires Trait:</b> PrimaryBuilding
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsProducing(string actorType)</strong>
 </td><td>
-Check whether the factory's production queue that builds this type of actor is currently busy.Note: it does not check whether this particular type of actor is being produced.
+Check whether the factory's production queue that builds this type of actor is currently busy. Note: it does not check whether this particular type of actor is being produced.
 <br />
-<b>Requires Traits:</b> ScriptTriggers, ProductionQueue
+<b>Requires Traits:</b> ProductionQueue, ScriptTriggers
 </td></tr>
-<tr><td width="50%" align="right"><strong>void Produce(string actorType, string raceVariant = nil)</strong>
+<tr><td width="50%" align="right"><strong>void Produce(string actorType, string factionVariant = nil)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Build a unit, ignoring the production queue. The activity will wait if the exit is blocked.
@@ -481,7 +461,7 @@ Build a unit, ignoring the production queue. The activity will wait if the exit 
 </td></tr>
 <tr><td width="50%" align="right"><strong>CPos RallyPoint { get; set; }</strong>
 </td><td>
-Query or set a factory's rally point
+Query or set a factory's rally point.
 <br />
 <b>Requires Trait:</b> RallyPoint
 </td></tr>
@@ -493,14 +473,17 @@ Chronoshift a group of actors. A duration of 0 will teleport the actors permanen
 <br />
 <b>Requires Trait:</b> ChronoshiftPower
 </td></tr>
-</table>
-<table align="center" width="1024"><tr><th colspan="2" width="1024">Transform</th></tr>
-<tr><td width="50%" align="right"><strong>void Deploy()</strong>
-<br /><em>Queued Activity</em>
+<tr><td width="50%" align="right"><strong>void SendAirstrike(WPos target, bool randomize = True, int facing = 0)</strong>
 </td><td>
-Queue a new transformation.
+Activate the actor's Airstrike Power.
 <br />
-<b>Requires Trait:</b> Transforms
+<b>Requires Trait:</b> AirstrikePower
+</td></tr>
+<tr><td width="50%" align="right"><strong>Actor[] SendParatroopers(WPos target, bool randomize = True, int facing = 0)</strong>
+</td><td>
+Activate the actor's Paratroopers Power. Returns the dropped units.
+<br />
+<b>Requires Trait:</b> ParatroopersPower
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Transports</th></tr>
@@ -516,6 +499,13 @@ Teleport an existing actor inside this transport.
 <br />
 <b>Requires Trait:</b> Cargo
 </td></tr>
+<tr><td width="50%" align="right"><strong>void Paradrop(CPos cell)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Command transport to paradrop passengers near the target cell.
+<br />
+<b>Requires Traits:</b> Cargo, ParaDrop
+</td></tr>
 <tr><td width="50%" align="right"><strong>Actor UnloadPassenger()</strong>
 </td><td>
 Remove the first actor from the transport.  This actor is not added to the world.
@@ -528,14 +518,6 @@ Remove the first actor from the transport.  This actor is not added to the world
 Command transport to unload passengers.
 <br />
 <b>Requires Trait:</b> Cargo
-</td></tr>
-</table>
-<table align="center" width="1024"><tr><th colspan="2" width="1024">Unsorted</th></tr>
-<tr><td width="50%" align="right"><strong>void SendAirstrike(WPos target, bool randomize = True, int facing = 0)</strong>
-</td><td>
-Activate the actor's Airstrike Power.
-<br />
-<b>Requires Trait:</b> AirstrikePower
 </td></tr>
 </table>
 <h3>Player Properties / Commands</h3>
@@ -573,7 +555,7 @@ Returns the type of an objective.
 <tr><td width="50%" align="right"><strong>bool HasNoRequiredUnits()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
-Returns true if this player has lost all units/actors that havethe MustBeDestroyed trait (according to the short game option).
+Returns true if this player has lost all units/actors that have the MustBeDestroyed trait (according to the short game option).
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsObjectiveCompleted(int id)</strong>
 <br /><em>Queued Activity</em>
@@ -607,11 +589,15 @@ The player's faction.
 </td></tr>
 <tr><td width="50%" align="right"><strong>Actor[] GetActorsByType(string type)</strong>
 </td><td>
-Returns all living actors of the specified type of this player
+Returns all living actors of the specified type of this player.
 </td></tr>
 <tr><td width="50%" align="right"><strong>Actor[] GetGroundAttackers()</strong>
 </td><td>
 Returns an array of actors representing all ground attack units of this player.
+</td></tr>
+<tr><td width="50%" align="right"><strong>bool HasPrerequisites(String[] type)</strong>
+</td><td>
+Check if the player has these prerequisites available.
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsBot { get; }</strong>
 </td><td>
@@ -663,13 +649,13 @@ Triggers low power for the chosen amount of ticks.
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Production</th></tr>
 <tr><td width="50%" align="right"><strong>bool Build(String[] actorTypes, LuaFunction actionFunc = nil)</strong>
 </td><td>
-Build the specified set of actors using classic (RA-style) production queues. The function will return true if production could be started, false otherwise. If an actionFunc is given, it will be called as actionFunc(Actor[] actors) once production of all actors has been completed.  The actors array is guaranteed to only contain alive actors. Note: This function will fail to work when called during the first tick
+Build the specified set of actors using classic (RA-style) production queues. The function will return true if production could be started, false otherwise. If an actionFunc is given, it will be called as actionFunc(Actor[] actors) once production of all actors has been completed. The actors array is guaranteed to only contain alive actors. Note: This function will fail to work when called during the first tick.
 <br />
 <b>Requires Traits:</b> ScriptTriggers, ClassicProductionQueue
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsProducing(string actorType)</strong>
 </td><td>
-Check whether the production queue that builds this type of actor is currently busy.Note: it does not check whether this particular type of actor is being produced.
+Check whether the production queue that builds this type of actor is currently busy. Note: it does not check whether this particular type of actor is being produced.
 <br />
 <b>Requires Traits:</b> ScriptTriggers, ClassicProductionQueue
 </td></tr>
