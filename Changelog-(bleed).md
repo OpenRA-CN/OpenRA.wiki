@@ -2,3 +2,6 @@ This is the changelog for the development branch. The changelog for the _upcomin
 
 Next + 1
 -----------------
+
+**General Improvements**
+ * Improved in-game performance and memory usage. [[#9627](https://github.com/OpenRA/OpenRA/pull/9627)]
