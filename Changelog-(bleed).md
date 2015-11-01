@@ -4,4 +4,9 @@ Next + 1
 -----------------
 
 **General Improvements**
- * Improved in-game performance and memory usage. [[#9627](https://github.com/OpenRA/OpenRA/pull/9627)]
+
+* Improved in-game performance and memory usage. [[#9627](https://github.com/OpenRA/OpenRA/pull/9627)]
+
+**Engine / Modding**
+
+* Added an `ActorInit` called `TurretFacings` to set the facing of multiple turrets on actors. [[#9414](https://github.com/openra/openra/pull/9414)]
