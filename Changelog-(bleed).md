@@ -10,3 +10,4 @@ Next + 1
 **Engine / Modding**
 
 * Added an `ActorInit` called `TurretFacings` to set the facing of multiple turrets on actors. [[#9414](https://github.com/openra/openra/pull/9414)]
+* Added support for inter-mod dependencies. [[#9463](https://github.com/OpenRA/OpenRA/pull/9463)]
