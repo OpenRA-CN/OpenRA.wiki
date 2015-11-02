@@ -8,5 +8,5 @@ There are a couple of simple things being controlled:
 **Defend** enables scanning and retaliation, but prevents the unit from chasing a target<br />
 **AttackAnything** scans, retaliates, and chases things<br />
 
-* Ground units in most cases by default are to set AttackAnything
+* Ground units in most cases by default are to set Defend (from 20151031 onwards) or AttackAnything
 * Submarines are set to HoldFire
