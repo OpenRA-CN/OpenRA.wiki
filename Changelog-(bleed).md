@@ -7,6 +7,10 @@ Next + 1
 
 * Improved in-game performance and memory usage. [[#9627](https://github.com/OpenRA/OpenRA/pull/9627), [#9763](https://github.com/OpenRA/OpenRA/pull/9763)]
 
+**Red Alert**
+
+* Fixed Giant Ants and Zombies not being able to attack diagonally. [[#9809](https://github.com/OpenRA/OpenRA/pull/9809)]
+
 **Engine / Modding**
 
 * Added an `ActorInit` called `TurretFacings` to set the facing of multiple turrets on actors. [[#9414](https://github.com/openra/openra/pull/9414)]
