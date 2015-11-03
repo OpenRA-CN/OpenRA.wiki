@@ -7,11 +7,14 @@ Next + 1
 
 * Improved in-game performance and memory usage. [[#9627](https://github.com/OpenRA/OpenRA/pull/9627), [#9763](https://github.com/OpenRA/OpenRA/pull/9763)]
 
-
 **Red Alert**
 
 * Fixed Giant Ants and Zombies not being able to attack diagonally. [[#9809](https://github.com/OpenRA/OpenRA/pull/9809)]
 * Changed a couple of dirt patch tiles to allow constructing buildings on them to match the original game. [[#9868](https://github.com/openra/openra/pull/9868)
+
+**Dune 2000**
+
+* Removed dependency on UI artwork from the Red Alert mod. [[#9743](https://github.com/openra/openra/pull/9743)]
 
 **Engine / Modding**
 
