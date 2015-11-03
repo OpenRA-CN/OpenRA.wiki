@@ -7,8 +7,6 @@ Next + 1
 
 * Improved in-game performance and memory usage. [[#9627](https://github.com/OpenRA/OpenRA/pull/9627), [#9763](https://github.com/OpenRA/OpenRA/pull/9763)]
 
-**Tiberian Dawn**
-* Fixed viceroids being spawned by crushed infantry. [[#9870](https://github.com/OpenRA/OpenRA/pull/9870)]
 
 **Red Alert**
 
