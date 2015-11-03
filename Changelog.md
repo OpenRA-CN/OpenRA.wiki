@@ -7,6 +7,11 @@ Next Release
 
 * Fixed rallypoints not being reset after capture. [[#9828](https://github.com/openra/openra/pull/9828)]
 
+**Tiberian Dawn**
+
+* Fixed viceroids being spawned by crushed infantry. [[#9870](https://github.com/OpenRA/OpenRA/pull/9870)]
+
+
 Playtest-20151031
 --------------------
 
