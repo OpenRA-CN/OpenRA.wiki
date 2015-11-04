@@ -7,6 +7,10 @@ Next Release
 
 * Fixed rallypoints not being reset after capture. [[#9828](https://github.com/openra/openra/pull/9828)]
 
+**Red Alert**
+
+* Fixed MAD tanks destroying trees. [[#9842](https://github.com/openra/openra/pull/9842)]
+
 **Tiberian Dawn**
 
 * Fixed viceroids being spawned by crushed infantry. [[#9870](https://github.com/OpenRA/OpenRA/pull/9870)]
