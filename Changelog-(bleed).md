@@ -5,7 +5,7 @@ Next + 1
 
 **General Improvements**
 
-* Improved in-game performance and memory usage. [[#9627](https://github.com/OpenRA/OpenRA/pull/9627), [#9763](https://github.com/OpenRA/OpenRA/pull/9763)]
+* Improved in-game performance and memory usage. [[#9627](https://github.com/OpenRA/OpenRA/pull/9627), [#9763](https://github.com/OpenRA/OpenRA/pull/9763), [#9759](https://github.com/openra/openra/pull/9759)]
 
 **Red Alert**
 
