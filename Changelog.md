@@ -11,6 +11,9 @@ Next Release
 
 * Fixed viceroids being spawned by crushed infantry. [[#9870](https://github.com/OpenRA/OpenRA/pull/9870)]
 
+**Dune 2000**
+
+* Fixed width of filter dropdown in the server browser. [[#9884](https://github.com/openra/openra/pull/9884)]
 
 Playtest-20151031
 --------------------
