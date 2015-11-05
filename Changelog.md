@@ -15,6 +15,7 @@ Next Release
 **Tiberian Dawn**
 
 * Fixed viceroids being spawned by crushed infantry. [[#9870](https://github.com/OpenRA/OpenRA/pull/9870)]
+* Fix the C17 delivery plane doing a steep dive when trying to land. [[#9886](https://github.com/OpenRA/OpenRA/pull/9886)]
 
 **Dune 2000**
 
