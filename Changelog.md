@@ -20,9 +20,9 @@ Next Release
 
 **Dune 2000**
 
-* Added more infantry crates. [[#9898](https://github.com/openra/openra/pull/9898)
+* Added more infantry crates. [[#9898](https://github.com/openra/openra/pull/9898)]
 * Fixed width of filter dropdown in the server browser. [[#9884](https://github.com/openra/openra/pull/9884)]
-* Fixed crate prerequisites. [[#9898](https://github.com/openra/openra/pull/9898)
+* Fixed crate prerequisites. [[#9898](https://github.com/openra/openra/pull/9898)]
 
 Playtest-20151031
 --------------------
