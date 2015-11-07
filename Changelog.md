@@ -27,6 +27,10 @@ Next Release
 * Fixed width of filter dropdown in the server browser. [[#9884](https://github.com/openra/openra/pull/9884)]
 * Fixed crate prerequisites. [[#9898](https://github.com/openra/openra/pull/9898)]
 
+**Engine / Modding / Scripting**
+
+* Fixed an issue with some upgrade rules not being run when upgrading a mod or a map from an older engine version. [[#9909](https://github.com/OpenRA/OpenRA/pull/9909)]
+
 Playtest-20151031
 --------------------
 
