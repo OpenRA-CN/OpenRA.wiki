@@ -8,6 +8,7 @@ Next Release
 * Fixed rallypoints not being reset after capture. [[#9828](https://github.com/openra/openra/pull/9828)]
 * Fixed a hang when exiting the game on Windows. [[#9855](https://github.com/openra/openra/pull/9855)]
 * Fixed a memory leak. [[#9852](https://github.com/openra/openra/pull/9852)]
+* Added unread messages count to the lobby chat tabs. [[#9877](https://github.com/openra/openra/pull/9877)]
 
 **Red Alert**
 
