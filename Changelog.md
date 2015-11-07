@@ -27,6 +27,9 @@ Next Release
 * Fixed width of filter dropdown in the server browser. [[#9884](https://github.com/openra/openra/pull/9884)]
 * Fixed crate prerequisites. [[#9898](https://github.com/openra/openra/pull/9898)]
 * Fixed the repair pad and increased repair speed. [[#9917](https://github.com/OpenRA/OpenRA/pull/9917)]
+* Added a slower and more random spice bloom growth rate. [[#9888](https://github.com/OpenRA/OpenRA/pull/9888)]
+* Made spice debris no longer fly to the same cell and adjusted angles. [[#9888](https://github.com/OpenRA/OpenRA/pull/9888)]
+* Fixed spice crushing actors not being damaged properly. [[#9888](https://github.com/OpenRA/OpenRA/pull/9888)]
 
 **Engine / Modding / Scripting**
 
