@@ -10,6 +10,7 @@ Next Release
 * Fixed a memory leak. [[#9852](https://github.com/openra/openra/pull/9852)]
 * Fixed global chat line margins. [[#9915](https://github.com/openra/openra/pull/9915)]
 * Added unread messages count to the lobby chat tabs. [[#9877](https://github.com/openra/openra/pull/9877)]
+* Improved battlefield news updating. [[#9916](https://github.com/OpenRA/OpenRA/pull/9916)]
 
 **Red Alert**
 
