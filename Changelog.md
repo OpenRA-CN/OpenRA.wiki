@@ -20,8 +20,9 @@ Next Release
 
 **Tiberian Dawn**
 
-* Fixed viceroids being spawned by crushed infantry. [[#9870](https://github.com/OpenRA/OpenRA/pull/9870)]
-* Fix the C17 delivery plane doing a steep dive when trying to land. [[#9886](https://github.com/OpenRA/OpenRA/pull/9886)]
+* Fixed viceroids being spawned when infantry are crushed. [[#9870](https://github.com/OpenRA/OpenRA/pull/9870)]
+* Fixed tiberium blossom tree positions in C&C64 - GDI01 mission. [[#9887](https://github.com/OpenRA/OpenRA/pull/9887)]
+* Improved the C17 delivery plane landing path. [[#9886](https://github.com/OpenRA/OpenRA/pull/9886)]
 
 **Dune 2000**
 
