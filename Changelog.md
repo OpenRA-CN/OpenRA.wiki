@@ -34,6 +34,7 @@ Next Release
 **Engine / Modding / Scripting**
 
 * Fixed an issue with some upgrade rules not being run when upgrading a mod or a map from an older engine version. [[#9909](https://github.com/OpenRA/OpenRA/pull/9909)]
+* Added the Lua player API properties `InternalName`, `IsNonCombantant` and `IsLocalPlayer`. [[#9924](https://github.com/OpenRA/OpenRA/pull/9924)]
 
 Playtest-20151031
 --------------------
