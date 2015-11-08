@@ -59,7 +59,7 @@ Playtest-20151031
 * Added building placement awareness to units.  They will move out of the way if they occupy the location at which a player wants to place a building. [[#9239](https://github.com/OpenRA/OpenRA/pull/9239)]
 * Added support for more hotkeys for spectators, and for scrolling the map. [[#9307](https://github.com/OpenRA/OpenRA/pull/9307), [#9520](https://github.com/OpenRA/OpenRA/pull/9520), [#9540](https://github.com/OpenRA/OpenRA/pull/9540)]
 * Added support for "joystick" scrolling using the right mouse button as in Tiberian Sun and Red Alert 2. [[#9518](https://github.com/OpenRA/OpenRA/pull/9518), [#9638](https://github.com/OpenRA/OpenRA/pull/9638)]
-* Added support for weather particle effects for maps and missions. [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
+* Added support for weather particle effects for maps and missions. [[#8766](https://github.com/OpenRA/OpenRA/pull/8766), [#9921](https://github.com/OpenRA/OpenRA/pull/9921)]
 * Changed mod asset installation to use the shared mod chooser. [[#8773](https://github.com/OpenRA/OpenRA/pull/8773), [#9263](https://github.com/OpenRA/OpenRA/pull/9263), [#9537](https://github.com/OpenRA/OpenRA/pull/9537)]
 * Changed radar notifications to be visible to allies and spectators. [[#9307](https://github.com/OpenRA/OpenRA/pull/9307)]
 * Changed the default unit stance to `Defend` for human players. [[#9611](https://github.com/OpenRA/OpenRA/pull/9611)]
