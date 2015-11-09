@@ -32,6 +32,7 @@ Next Release
 * Fixed spice crushing actors not being damaged properly. [[#9888](https://github.com/OpenRA/OpenRA/pull/9888)]
 * Added a slower and more random spice bloom growth rate. [[#9888](https://github.com/OpenRA/OpenRA/pull/9888)]
 * Added more infantry crates. [[#9898](https://github.com/openra/openra/pull/9898)]
+* Changed Ornithopter bombs to do more damage. [[#9941](https://github.com/openra/openra/pull/9941)]
 * Improved spice blooms. [[#9888](https://github.com/OpenRA/OpenRA/pull/9888)]
 
 **Engine / Modding / Scripting**
