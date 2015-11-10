@@ -31,6 +31,7 @@ Next Release
 * Fixed crate prerequisites. [[#9898](https://github.com/openra/openra/pull/9898)]
 * Fixed the repair pad and increased repair speed. [[#9917](https://github.com/OpenRA/OpenRA/pull/9917)]
 * Fixed spice crushing actors not being damaged properly. [[#9888](https://github.com/OpenRA/OpenRA/pull/9888)]
+* Fixed some typos in the YAML rules. [[#9947](https://github.com/openra/openra/pull/9947)]
 * Added a slower and more random spice bloom growth rate. [[#9888](https://github.com/OpenRA/OpenRA/pull/9888)]
 * Added more infantry crates. [[#9898](https://github.com/openra/openra/pull/9898)]
 * Changed Ornithopter bombs to do more damage. [[#9941](https://github.com/openra/openra/pull/9941)]
