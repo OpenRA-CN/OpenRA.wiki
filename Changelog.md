@@ -9,7 +9,7 @@ Next Release
 * Fixed a hang when exiting the game on Windows. [[#9855](https://github.com/openra/openra/pull/9855)]
 * Fixed a memory leak. [[#9852](https://github.com/openra/openra/pull/9852)]
 * Fixed global chat line margins. [[#9915](https://github.com/openra/openra/pull/9915)]
-* Fixed long strings overlapping other elements in the UI. [[#9920](https://github.com/OpenRA/OpenRA/pull/9920)]
+* Fixed long strings overlapping other elements in the UI. [[#9920](https://github.com/OpenRA/OpenRA/pull/9920), [#9949](https://github.com/openra/openra/pull/9949)]
 * Fixed observer statistics window showing disabled support powers. [[#9950](https://github.com/openra/openra/pull/9950)]
 * Added unread messages count to the lobby chat tabs. [[#9877](https://github.com/openra/openra/pull/9877)]
 * Improved battlefield news updating. [[#9916](https://github.com/OpenRA/OpenRA/pull/9916)]
