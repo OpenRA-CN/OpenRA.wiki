@@ -37,6 +37,7 @@ Next Release
 * Added more infantry crates. [[#9898](https://github.com/openra/openra/pull/9898)]
 * Changed Ornithopter bombs to do more damage. [[#9941](https://github.com/openra/openra/pull/9941)]
 * Improved spice blooms. [[#9888](https://github.com/OpenRA/OpenRA/pull/9888)]
+* Improved the way thumpers interact with worms. [[#9948](https://github.com/OpenRA/OpenRA/pull/9948)]
 
 **Engine / Modding / Scripting**
 
