@@ -26,6 +26,7 @@ Next Release
 
 * Fixed viceroids being spawned when infantry are crushed. [[#9870](https://github.com/OpenRA/OpenRA/pull/9870)]
 * Fixed tiberium blossom tree positions in C&C64 - GDI01 mission. [[#9887](https://github.com/OpenRA/OpenRA/pull/9887)]
+* Fixed a crash in nod05 and polished the mission. [[#9928](https://github.com/OpenRA/OpenRA/pull/9928)]
 * Improved the C17 delivery plane landing path. [[#9886](https://github.com/OpenRA/OpenRA/pull/9886)]
 
 **Dune 2000**
