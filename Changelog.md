@@ -49,7 +49,7 @@ Next Release
 **Map Editor**
 
 * Fixed joystick scrolling in the map editor. [[#9873](https://github.com/OpenRA/OpenRA/pull/9873)]
-* Added more information to actor tooltips. [[#9925](https://github.com/openra/openra/pull/9925)]
+* Added more information to actor tooltips. [[#9925](https://github.com/openra/openra/pull/9925), [#9971](https://github.com/OpenRA/OpenRA/pull/9971)]
 * Added a copy & paste function. [[#9885](https://github.com/OpenRA/OpenRA/pull/9885)]
 * Changed the default save directory from the game directory to the support one. [[#9929](https://github.com/OpenRA/OpenRA/pull/9929)]
 
