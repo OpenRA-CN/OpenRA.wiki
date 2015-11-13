@@ -27,6 +27,7 @@ Next + 1
 * Fixed `WithVoxelWalkerBody` not animating during turns. [[#9882](https://github.com/OpenRA/OpenRA/pull/9882)]
 * Added an `ActorInit` called `TurretFacings` to set the facing of multiple turrets on actors. [[#9414](https://github.com/openra/openra/pull/9414)]
 * Added support for inter-mod dependencies. [[#9463](https://github.com/OpenRA/OpenRA/pull/9463)]
+* Added support for flipping (mirroring) sprite sequences. [[#9770](https://github.com/OpenRA/OpenRA/pull/9770)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Renamed the `DeathType` property of the `Explodes` trait to `DeathTypes`. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Replaced RGBA and HSL colour definitions in YAML files with HTML-style hex notation. [[#9324](https://github.com/openra/openra/pull/9324)]
