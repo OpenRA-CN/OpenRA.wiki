@@ -20,6 +20,7 @@ Next Release
 
 * Fixed MAD tanks destroying trees. [[#9842](https://github.com/openra/openra/pull/9842)]
 * Fixed high tier buildings being available in Soviet 06 after capture. [[#9846](https://github.com/OpenRA/OpenRA/pull/9846)]
+* Fixed AI producing buildings without a construction yard in some missions. [[#9972](https://github.com/OpenRA/OpenRA/pull/9972)]
 * Fixed actors hidden under the shroud but being revealed by the spy satellite not being auto-targeted. [[#9958](https://github.com/openra/openra/pull/9958)]
 
 **Tiberian Dawn**
