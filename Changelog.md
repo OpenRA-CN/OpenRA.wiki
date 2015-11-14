@@ -39,6 +39,7 @@ Next Release
 * Fixed spice crushing actors not being damaged properly. [[#9888](https://github.com/OpenRA/OpenRA/pull/9888)]
 * Fixed some typos in the YAML rules. [[#9947](https://github.com/openra/openra/pull/9947)]
 * Fixed spice blooms not appearing in the map editor. [[#9974](https://github.com/openra/openra/pull/9974)]
+* Fixed support powers charging too quickly. [[#9934](https://github.com/OpenRA/OpenRA/pull/9934)]
 * Added a slower and more random spice bloom growth rate. [[#9888](https://github.com/OpenRA/OpenRA/pull/9888)]
 * Added more infantry crates. [[#9898](https://github.com/openra/openra/pull/9898)]
 * Changed Ornithopter bombs to do more damage. [[#9941](https://github.com/openra/openra/pull/9941)]
