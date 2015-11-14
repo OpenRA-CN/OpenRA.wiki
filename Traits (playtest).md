@@ -1,4 +1,4 @@
-This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20151031 of OpenRA.
+This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20151114 of OpenRA.
 
 * [OpenRA.Mods.Cnc.Traits](#openramodscnctraits)
  * [AttackPopupTurreted](#attackpopupturreted)
@@ -281,6 +281,7 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [DomainIndex](#domainindex)
  * [EditorActorLayer](#editoractorlayer)
  * [EditorResourceLayer](#editorresourcelayer)
+ * [EditorSelectionLayer](#editorselectionlayer)
  * [LoadWidgetAtGameStart](#loadwidgetatgamestart)
  * [MPStartLocations](#mpstartlocations)
  * [MPStartUnits](#mpstartunits)
@@ -3446,6 +3447,16 @@ Required for the map editor to work. Attach this to the world actor.
 
 Requires trait: [`ResourceType`](#resourcetype).
 
+### EditorSelectionLayer
+Required for the map editor to work. Attach this to the world actor.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Palette</td><td>terrain</td><td>String</td><td>Palette to use for rendering the placement sprite. </td></tr>
+<tr><td>Image</td><td>editor-overlay</td><td>String</td><td>Sequence image where the selection overlay types are defined. </td></tr>
+<tr><td>CopySequence</td><td>copy</td><td>String</td><td>Sequence to use for the copy overlay. </td></tr>
+<tr><td>PasteSequence</td><td>paste</td><td>String</td><td>Sequence to use for the paste overlay. </td></tr>
+</table>
+
 ### LoadWidgetAtGameStart
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
@@ -3650,15 +3661,15 @@ Adds a particle-based overlay.
 <tr><td>WindLevels</td><td>-5, -3, -2, 0, 2, 3, 5</td><td>Multiple Integer</td><td>The levels of wind intensity (particles x-axis movement in px/tick). </td></tr>
 <tr><td>WindTick</td><td>150, 750</td><td>Multiple Integer</td><td>Works only if ChangingWindLevel is enabled. Min. and max. ticks needed to change the WindLevel. </td></tr>
 <tr><td>InstantWindChanges</td><td>False</td><td>Boolean</td><td>Hard or soft fading between the WindLevels. </td></tr>
-<tr><td>UseSquares</td><td>True</td><td>Boolean</td><td>Particles are drawn in squares when enabled, else with lines. </td></tr>
-<tr><td>PaticleSize</td><td>1, 3</td><td>Multiple Integer</td><td>Works only with squares enabled. Size min. and max. value in pixels. </td></tr>
+<tr><td>UseSquares</td><td>True</td><td>Boolean</td><td>Particles are drawn in squares when enabled, otherwise with lines. </td></tr>
+<tr><td>ParticleSize</td><td>1, 3</td><td>Multiple Integer</td><td>Works only with squares enabled. Size min. and max. value in pixels. </td></tr>
 <tr><td>ScatterDirection</td><td>-1, 1</td><td>Multiple Integer</td><td>Scatters falling direction on the x-axis. Scatter min. and max. value in px/tick. </td></tr>
 <tr><td>Gravity</td><td>1, 2</td><td>Multiple Real Number</td><td>Min. and max. speed at which particles fall in px/tick. </td></tr>
 <tr><td>SwingOffset</td><td>1, 1.5</td><td>Multiple Real Number</td><td>The current offset value for the swing movement. SwingOffset min. and max. value in px/tick. </td></tr>
 <tr><td>SwingSpeed</td><td>0.001, 0.025</td><td>Multiple Real Number</td><td>The value that particles swing to the side each update. SwingSpeed min. and max. value in px/tick. </td></tr>
 <tr><td>SwingAmplitude</td><td>1, 1.5</td><td>Multiple Real Number</td><td>The value range that can be swung to the left or right. SwingAmplitude min. and max. value in px/tick. </td></tr>
 <tr><td>ParticleColors</td><td>255,236,236,236, 255,228,228,228, 255,208,208,208, 255,188,188,188</td><td>Multiple Color</td><td>The randomly selected ArgbColors for the particles. Use this order: a,r,g,b,  a,r,g,b, a,... </td></tr>
-<tr><td>LineTailAlphaValue</td><td>200</td><td>Byte</td><td>Works only with line enabled and can get used to fade out the tail of the line like a contrail. </td></tr>
+<tr><td>LineTailAlphaValue</td><td>200</td><td>Byte</td><td>Works only with line enabled and can be used to fade out the tail of the line like a contrail. </td></tr>
 </table>
 
 ## OpenRA.Mods.Common.Traits.Render
@@ -3858,10 +3869,10 @@ Requires trait: [`RenderSprites`](#rendersprites).
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>GrowthSequences</td><td>grow1, grow2, grow3</td><td>Multiple String</td><td></td></tr>
 <tr><td>RespawnDelay</td><td>1500, 2500</td><td>Multiple Integer</td><td>The range of time (in ticks) that the spicebloom will take to respawn. </td></tr>
-<tr><td>GrowthDelay</td><td>1000, 1500</td><td>Multiple Integer</td><td>The range of time (in ticks) that the spicebloom will take to grow. </td></tr>
+<tr><td>GrowthDelay</td><td>1000, 3000</td><td>Multiple Integer</td><td>The range of time (in ticks) that the spicebloom will take to grow. </td></tr>
 <tr><td>ResourceType</td><td>Spice</td><td>String</td><td></td></tr>
 <tr><td>Weapon</td><td>SpiceExplosion</td><td>String</td><td>The weapon to use for spice creation. </td></tr>
-<tr><td>Pieces</td><td>3, 10</td><td>Multiple Integer</td><td>The amount of spice to expel. </td></tr>
+<tr><td>Pieces</td><td>2, 12</td><td>Multiple Integer</td><td>The amount of spice to expel. </td></tr>
 <tr><td>Range</td><td>5</td><td>Integer</td><td>The maximum distance in cells that spice may be expelled. </td></tr>
 </table>
 
@@ -4053,7 +4064,7 @@ Steal and reset the owner's exploration.
 ### InfiltrateForPowerOutage
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Duration</td><td>750</td><td>Integer</td><td></td></tr>
+<tr><td>Duration</td><td>500</td><td>Integer</td><td></td></tr>
 </table>
 
 ### InfiltrateForSupportPower

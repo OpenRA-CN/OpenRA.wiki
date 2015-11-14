@@ -1,4 +1,4 @@
-This is an automatically generated listing of the new Lua map scripting API, generated for playtest-20151031 of OpenRA.
+This is an automatically generated listing of the new Lua map scripting API, generated for playtest-20151114 of OpenRA.
 
 OpenRA allows custom maps and missions to be scripted using Lua 5.1.
 These scripts run in a sandbox that prevents access to unsafe functions (e.g. OS or file access), and limits the memory and CPU usage of the scripts.
@@ -504,7 +504,7 @@ Teleport an existing actor inside this transport.
 </td><td>
 Command transport to paradrop passengers near the target cell.
 <br />
-<b>Requires Traits:</b> ParaDrop, Cargo
+<b>Requires Traits:</b> Cargo, ParaDrop
 </td></tr>
 <tr><td width="50%" align="right"><strong>Actor UnloadPassenger()</strong>
 </td><td>
@@ -599,9 +599,21 @@ Returns an array of actors representing all ground attack units of this player.
 </td><td>
 Check if the player has these prerequisites available.
 </td></tr>
+<tr><td width="50%" align="right"><strong>string InternalName { get; }</strong>
+</td><td>
+The player's internal name.
+</td></tr>
 <tr><td width="50%" align="right"><strong>bool IsBot { get; }</strong>
 </td><td>
 Returns true if the player is a bot.
+</td></tr>
+<tr><td width="50%" align="right"><strong>bool IsLocalPlayer { get; }</strong>
+</td><td>
+Returns true if the player is the local player.
+</td></tr>
+<tr><td width="50%" align="right"><strong>bool IsNonCombatant { get; }</strong>
+</td><td>
+Returns true if the player is non combatant.
 </td></tr>
 <tr><td width="50%" align="right"><strong>string Name { get; }</strong>
 </td><td>
