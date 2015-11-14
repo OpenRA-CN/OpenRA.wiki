@@ -26,12 +26,12 @@ Playtest-20151114
 * Fixed actors hidden under the shroud but being revealed by the spy satellite not being auto-targeted. [[#9958](https://github.com/openra/openra/pull/9958)]
 * Changed balance:
    * Changed Spy power plant infiltration power down to 20 seconds, down from 30. [[#9984](https://github.com/OpenRA/OpenRA/pull/9984)]
-   * Reverted Mobile Flak's attack range back to 8 cells for air units, but reduced to 6 for land targets. [[#9992](https://github.com/OpenRA/OpenRA/pull/9668)]
-   * Chrono Tank teleport charge delay reduced from 20 seconds to 12. [[#9992](https://github.com/OpenRA/OpenRA/pull/9668)]
-   * Tesla Tank no longer needs to turn towards the enemy to shoot at targets. [[#9992](https://github.com/OpenRA/OpenRA/pull/9668)]
-   * Phase Transport passenger count increased from 3 to 4. [[#9992](https://github.com/OpenRA/OpenRA/pull/9668)]
-   * Phase Transport movement speed increased to match APC. [[#9992](https://github.com/OpenRA/OpenRA/pull/9668)]
-   * Phase Transport line of sight increased from 6 cells to 7 cells. [[#9992](https://github.com/OpenRA/OpenRA/pull/9668)]
+   * Reverted Mobile Flak's attack range back to 8 cells for air units, but reduced to 6 for land targets. [[#9992](https://github.com/OpenRA/OpenRA/pull/9992)]
+   * Chrono Tank teleport charge delay reduced from 20 seconds to 12. [[#9992](https://github.com/OpenRA/OpenRA/pull/9992)]
+   * Tesla Tank no longer needs to turn towards the enemy to shoot at targets. [[#9992](https://github.com/OpenRA/OpenRA/pull/9992)]
+   * Phase Transport passenger count increased from 3 to 4. [[#9992](https://github.com/OpenRA/OpenRA/pull/9992)]
+   * Phase Transport movement speed increased to match APC. [[#9992](https://github.com/OpenRA/OpenRA/pull/9992)]
+   * Phase Transport line of sight increased from 6 cells to 7 cells. [[#9992](https://github.com/OpenRA/OpenRA/pull/9992)]
 
 **Tiberian Dawn**
 
