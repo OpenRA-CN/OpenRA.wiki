@@ -15,6 +15,7 @@ Next + 1
 * Fixed units attacking buildings in progress of being captured by allied units. [[#9854](https://github.com/openra/openra/pull/9854)]
 * Added difficulty levels to the missions Soviet 6a and 6b. [[#9745](https://github.com/openra/openra/pull/9745)]
 * Changed a couple of dirt patch tiles to allow constructing buildings on them to match the original game. [[#9868](https://github.com/openra/openra/pull/9868)]
+* Changed some husk tooltips to be match the names of their corresponding units. [[#9985](https://github.com/OpenRA/OpenRA/pull/9985)]
 
 **Dune 2000**
 
