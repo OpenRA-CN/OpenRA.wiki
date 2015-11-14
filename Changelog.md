@@ -24,6 +24,7 @@ Next Release
 * Fixed AI producing buildings without a construction yard in some missions. [[#9972](https://github.com/OpenRA/OpenRA/pull/9972)]
 * Fixed reinforcements appearing in Soviet 04a/b even after killing the radar dome. [[#9969](https://github.com/OpenRA/OpenRA/pull/9969)]
 * Fixed actors hidden under the shroud but being revealed by the spy satellite not being auto-targeted. [[#9958](https://github.com/openra/openra/pull/9958)]
+* Changed Spy power plant infiltration power down to 20 seconds, down from 30. [[#9984](https://github.com/OpenRA/OpenRA/pull/9984)]
 
 **Tiberian Dawn**
 
