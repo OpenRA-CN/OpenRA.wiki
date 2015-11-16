@@ -14,6 +14,7 @@ Playtest-20151114
 * Fixed a crash related to capturing enemy production structures in missions. [[#9919](https://github.com/OpenRA/OpenRA/pull/9919)]
 * Fixed an exploit that allowed the color validator to be bypassed. [[#9922](https://github.com/OpenRA/OpenRA/pull/9922)]
 * Fixed queued deployment cheat. [[#9987](https://github.com/OpenRA/OpenRA/pull/9987)]
+* Fixed a crash when trying to grant an upgrade without the `WithSpriteBody` trait. [[#10009](https://github.com/OpenRA/OpenRA/pull/10009)]
 * Added unread messages count to the lobby chat tabs. [[#9877](https://github.com/openra/openra/pull/9877)]
 * Improved battlefield news updating. [[#9916](https://github.com/OpenRA/OpenRA/pull/9916)]
 
