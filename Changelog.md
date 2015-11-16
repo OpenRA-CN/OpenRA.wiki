@@ -1,5 +1,17 @@
 This is the changelog for the _upcoming stable release_. The [changelog for the development branch](Changelog (bleed)) can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+Next release
+--------------------
+
+**General Improvements**
+
+* Fixed a crash when trying to grant an upgrade without the `WithSpriteBody` trait. [[#10009](https://github.com/OpenRA/OpenRA/pull/10009)]
+
+**Dune 2000**
+
+* Fixed shroud being semi-transparent when using high gamma values. [[#10001](https://github.com/OpenRA/OpenRA/pull/10001)]
+
+
 Playtest-20151114
 --------------------
 
@@ -14,7 +26,6 @@ Playtest-20151114
 * Fixed a crash related to capturing enemy production structures in missions. [[#9919](https://github.com/OpenRA/OpenRA/pull/9919)]
 * Fixed an exploit that allowed the color validator to be bypassed. [[#9922](https://github.com/OpenRA/OpenRA/pull/9922)]
 * Fixed queued deployment cheat. [[#9987](https://github.com/OpenRA/OpenRA/pull/9987)]
-* Fixed a crash when trying to grant an upgrade without the `WithSpriteBody` trait. [[#10009](https://github.com/OpenRA/OpenRA/pull/10009)]
 * Added unread messages count to the lobby chat tabs. [[#9877](https://github.com/openra/openra/pull/9877)]
 * Improved battlefield news updating. [[#9916](https://github.com/OpenRA/OpenRA/pull/9916)]
 
@@ -50,7 +61,6 @@ Playtest-20151114
 * Fixed some typos in the YAML rules. [[#9947](https://github.com/openra/openra/pull/9947)]
 * Fixed spice blooms not appearing in the map editor. [[#9974](https://github.com/openra/openra/pull/9974)]
 * Fixed support powers charging too quickly. [[#9934](https://github.com/OpenRA/OpenRA/pull/9934)]
-* Fixed shroud being semi-transparent when using high gamma values. [[#10001](https://github.com/OpenRA/OpenRA/pull/10001)]
 * Added a slower and more random spice bloom growth rate. [[#9888](https://github.com/OpenRA/OpenRA/pull/9888)]
 * Added more infantry crates. [[#9898](https://github.com/openra/openra/pull/9898)]
 * Changed Ornithopter bombs to do more damage. [[#9941](https://github.com/openra/openra/pull/9941)]
