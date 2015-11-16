@@ -12,7 +12,7 @@ Next release
 * Fixed shroud being semi-transparent when using high gamma values. [[#10001](https://github.com/OpenRA/OpenRA/pull/10001)]
 
 **Red Alert**
-* Fixed crash when trying to load "Bomber John" minigame. [[#10009](https://github.com/OpenRA/OpenRA/pull/10009)]
+* Fixed crash when trying to load "Bomber John" minigame. [[#10009](https://github.com/OpenRA/OpenRA/pull/10009), [#10013](https://github.com/OpenRA/OpenRA/pull/10013)]
 
 Playtest-20151114
 --------------------
