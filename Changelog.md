@@ -5,12 +5,14 @@ Next release
 
 **General Improvements**
 
-* Fixed a crash when trying to grant an upgrade without the `WithSpriteBody` trait. [[#10009](https://github.com/OpenRA/OpenRA/pull/10009)]
+* Fixed a crash when refreshing the multiplayer server list. [[#10008](https://github.com/OpenRA/OpenRA/pull/10008)]
 
 **Dune 2000**
 
 * Fixed shroud being semi-transparent when using high gamma values. [[#10001](https://github.com/OpenRA/OpenRA/pull/10001)]
 
+**Red Alert**
+* Fixed crash when trying to load "Bomber John" minigame. [[#10009](https://github.com/OpenRA/OpenRA/pull/10009)]
 
 Playtest-20151114
 --------------------
