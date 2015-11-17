@@ -9,6 +9,7 @@ Next release
 
 **Dune 2000**
 
+* Added production speedup from multiple factories. [[#9997](https://github.com/OpenRA/OpenRA/pull/9997)]
 * Fixed shroud being semi-transparent when using high gamma values. [[#10001](https://github.com/OpenRA/OpenRA/pull/10001)]
 
 **Red Alert**
