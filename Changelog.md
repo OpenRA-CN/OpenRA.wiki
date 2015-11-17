@@ -13,6 +13,7 @@ Next release
 
 **Red Alert**
 * Fixed crash when trying to load "Bomber John" minigame. [[#10009](https://github.com/OpenRA/OpenRA/pull/10009), [#10013](https://github.com/OpenRA/OpenRA/pull/10013)]
+* Increased Supply & Demo Truck vision from 3 to 4 cells. [[#10020](https://github.com/OpenRA/OpenRA/pull/10020)]
 
 Playtest-20151114
 --------------------
