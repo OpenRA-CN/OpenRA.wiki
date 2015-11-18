@@ -6,6 +6,7 @@ Next + 1
 **General Improvements**
 
 * Added the ability to display debug messages to map Lua scripts. [[#9599](https://github.com/OpenRA/OpenRA/pull/9599)]
+* Added more hotkeys for the chat input. [[#9582](https://github.com/OpenRA/OpenRA/pull/9582)]
 * Improved in-game performance and memory usage. [[#9627](https://github.com/OpenRA/OpenRA/pull/9627), [#9763](https://github.com/OpenRA/OpenRA/pull/9763), [#9759](https://github.com/openra/openra/pull/9759)]
 
 **Red Alert**
