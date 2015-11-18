@@ -10,7 +10,7 @@ Next release
 **Dune 2000**
 
 * Added production speedup from multiple factories. [[#9997](https://github.com/OpenRA/OpenRA/pull/9997)]
-* Fixed shroud being semi-transparent when using high gamma values. [[#10001](https://github.com/OpenRA/OpenRA/pull/10001)]
+* Fixed semi-transparent shroud overlay. [[#10001](https://github.com/OpenRA/OpenRA/pull/10001)]
 
 **Red Alert**
 * Fixed crash when trying to load "Bomber John" minigame. [[#10009](https://github.com/OpenRA/OpenRA/pull/10009), [#10013](https://github.com/OpenRA/OpenRA/pull/10013)]
