@@ -21,6 +21,10 @@ Next release
 
 * Fixed a potential crash due to a race condition in `UpgradeActorsNear`. [[#10010](https://github.com/OpenRA/OpenRA/pull/10010)]
 
+**Map Editor**
+
+* Fixed spawn point, camera, waypoint and warmspawner symbols not being shown in the player's colour. [[#10022](https://github.com/OpenRA/OpenRA/pull/10022)]
+
 Playtest-20151114
 --------------------
 
