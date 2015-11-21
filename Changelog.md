@@ -17,6 +17,7 @@ Next release
 
 * Fixed the harvester in the GDI05 missions stopping under certain circumstances when you discover the base. [[#10058](https://github.com/OpenRA/OpenRA/pull/10058)]
 * Fixed a crash in the GDI06 mission when you kill units in a certain order. [[#10060](https://github.com/OpenRA/OpenRA/pull/10060)]
+* Fixed being able to make reinforcements re-enter the landing craft they came in. [[#10059](https://github.com/OpenRA/OpenRA/pull/10059)]
 
 **Red Alert**
 
