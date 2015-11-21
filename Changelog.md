@@ -16,6 +16,7 @@ Next release
 **Tiberian Dawn**
 
 * Fixed the harvester in the GDI05 missions stopping under certain circumstances when you discover the base. [[#10058](https://github.com/OpenRA/OpenRA/pull/10058)]
+* Fixed a crash in the GDI06 mission when you kill units in a certain order. [[#10060](https://github.com/OpenRA/OpenRA/pull/10060)]
 
 **Red Alert**
 
