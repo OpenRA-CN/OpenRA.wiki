@@ -24,6 +24,7 @@ Next release
 **Engine / Modding / Scripting**
 
 * Fixed a potential crash due to a race condition in `UpgradeActorsNear`. [[#10010](https://github.com/OpenRA/OpenRA/pull/10010)]
+* Improved missile minimum and maximum launch angles. [[#10035](https://github.com/OpenRA/OpenRA/pull/10035)]
 
 **Map Editor**
 
