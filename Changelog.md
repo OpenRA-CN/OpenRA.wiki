@@ -6,6 +6,7 @@ Next release
 **General Improvements**
 
 * Fixed a crash when refreshing the multiplayer server list. [[#10008](https://github.com/OpenRA/OpenRA/pull/10008)]
+* Fixed units shooting at targets within their range, but hidden beneath the shroud. [[#10007](https://github.com/OpenRA/OpenRA/pull/10007)]
 
 **Dune 2000**
 
