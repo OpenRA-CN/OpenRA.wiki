@@ -9,9 +9,12 @@ Next + 1
 * Added standard hotkeys for manipulating text in input fields. [[#9582](https://github.com/OpenRA/OpenRA/pull/9582)]
 * Improved in-game performance and memory usage. [[#9627](https://github.com/OpenRA/OpenRA/pull/9627), [#9763](https://github.com/OpenRA/OpenRA/pull/9763), [#9759](https://github.com/openra/openra/pull/9759)]
 
-**Red Alert**
+**Tiberian Dawn**
 
 * Fixed crash when destroying SAM Sites in GDI06. [[#10061](https://github.com/OpenRA/OpenRA/pull/10061)]
+
+**Red Alert**
+
 * Fixed Giant Ants and Zombies not being able to attack diagonally. [[#9809](https://github.com/OpenRA/OpenRA/pull/9809)]
 * Fixed vehicle husks not chronoshifting back to their original location. [[#9415](https://github.com/OpenRA/OpenRA/pull/9415)]
 * Fixed location of second exit on both allied and soviet barracks. [[#9967](https://github.com/OpenRA/OpenRA/pull/9967)]
