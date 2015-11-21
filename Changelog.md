@@ -13,6 +13,10 @@ Next release
 * Added production speedup from multiple factories. [[#9997](https://github.com/OpenRA/OpenRA/pull/9997)]
 * Fixed semi-transparent shroud overlay. [[#10001](https://github.com/OpenRA/OpenRA/pull/10001)]
 
+**Tiberian Dawn**
+
+* Fixed the harvester in the GDI05 missions stopping under certain circumstances when you discover the base. [[#10058](https://github.com/OpenRA/OpenRA/pull/10058)]
+
 **Red Alert**
 
 * Fixed crash when trying to load "Bomber John" minigame. [[#10009](https://github.com/OpenRA/OpenRA/pull/10009), [#10013](https://github.com/OpenRA/OpenRA/pull/10013)]
