@@ -15,7 +15,8 @@ Next release
 **Red Alert**
 
 * Fixed crash when trying to load "Bomber John" minigame. [[#10009](https://github.com/OpenRA/OpenRA/pull/10009), [#10013](https://github.com/OpenRA/OpenRA/pull/10013)]
-* Increased Supply & Demo Truck vision from 3 to 4 cells. [[#10020](https://github.com/OpenRA/OpenRA/pull/10020)]
+* Added two new skirmish maps: ["Tabula Rasa"](http://resource.openra.net/maps/5470/) and ["Sidestep"](http://resource.openra.net/maps/6421/). [[#10019](https://github.com/OpenRA/OpenRA/pull/10019)]
+* Changed Supply & Demo Truck vision from 3 to 4 cells. [[#10020](https://github.com/OpenRA/OpenRA/pull/10020)]
 
 **Engine / Modding / Scripting**
 
