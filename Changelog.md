@@ -16,6 +16,7 @@ Next release
 **Red Alert**
 
 * Fixed crash when trying to load "Bomber John" minigame. [[#10009](https://github.com/OpenRA/OpenRA/pull/10009), [#10013](https://github.com/OpenRA/OpenRA/pull/10013)]
+* Fixed units shooting at shrouded targets when the Spy satellite was active. [[#10023](https://github.com/OpenRA/OpenRA/pull/10023)]
 * Added two new skirmish maps: ["Tabula Rasa"](http://resource.openra.net/maps/5470/) and ["Sidestep"](http://resource.openra.net/maps/6421/). [[#10019](https://github.com/OpenRA/OpenRA/pull/10019)]
 * Changed Supply & Demo Truck vision from 3 to 4 cells. [[#10020](https://github.com/OpenRA/OpenRA/pull/10020)]
 * Changed ammo box map prop to not be selectable. [[#10038](https://github.com/OpenRA/OpenRA/pull/10038)]
