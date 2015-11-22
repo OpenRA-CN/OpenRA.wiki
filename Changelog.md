@@ -7,6 +7,7 @@ Next release
 
 * Fixed a crash when refreshing the multiplayer server list. [[#10008](https://github.com/OpenRA/OpenRA/pull/10008)]
 * Fixed units shooting at targets within their range, but hidden beneath the shroud. [[#10007](https://github.com/OpenRA/OpenRA/pull/10007)]
+* Fixed the "Filter Games" dropdown so clicking the scrollbar doesn't toggle a filter option. [[#10063](https://github.com/OpenRA/OpenRA/pull/10063)]
 
 **Dune 2000**
 
