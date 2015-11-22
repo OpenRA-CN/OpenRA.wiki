@@ -10,12 +10,6 @@ Next release
 * Fixed the "Filter Games" dropdown so clicking the scrollbar doesn't toggle a filter option. [[#10063](https://github.com/OpenRA/OpenRA/pull/10063)]
 * Fixed a crash when spawning resources outside the map borders. [[#10062](https://github.com/OpenRA/OpenRA/pull/10062)]
 
-**Dune 2000**
-
-* Added production speedup from multiple factories. [[#9997](https://github.com/OpenRA/OpenRA/pull/9997)]
-* Fixed semi-transparent shroud overlay. [[#10001](https://github.com/OpenRA/OpenRA/pull/10001)]
-* Fixed a crash while using the thumper. [[#10014](https://github.com/OpenRA/OpenRA/pull/10014)]
-
 **Tiberian Dawn**
 
 * Fixed the harvester in the GDI05 missions stopping under certain circumstances when you discover the base. [[#10058](https://github.com/OpenRA/OpenRA/pull/10058)]
@@ -31,6 +25,13 @@ Next release
 * Added two new skirmish maps: ["Tabula Rasa"](http://resource.openra.net/maps/5470/) and ["Sidestep"](http://resource.openra.net/maps/6421/). [[#10019](https://github.com/OpenRA/OpenRA/pull/10019)]
 * Changed Supply & Demo Truck vision from 3 to 4 cells. [[#10020](https://github.com/OpenRA/OpenRA/pull/10020)]
 * Changed ammo box map prop to not be selectable. [[#10038](https://github.com/OpenRA/OpenRA/pull/10038)]
+
+**Dune 2000**
+
+* Fixed semi-transparent shroud overlay. [[#10001](https://github.com/OpenRA/OpenRA/pull/10001)]
+* Fixed a crash while using the thumper. [[#10014](https://github.com/OpenRA/OpenRA/pull/10014)]
+* Added production speedup from multiple factories. [[#9997](https://github.com/OpenRA/OpenRA/pull/9997)]
+* Improved spice blooms to better match the original game's behaviour. [[#9926](https://github.com/OpenRA/OpenRA/pull/9926)]
 
 **Engine / Modding / Scripting**
 
