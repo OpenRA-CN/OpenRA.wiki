@@ -38,6 +38,7 @@ Next + 1
 * Added support for inter-mod dependencies. [[#9463](https://github.com/OpenRA/OpenRA/pull/9463)]
 * Added support for flipping (mirroring) sprite sequences. [[#9770](https://github.com/OpenRA/OpenRA/pull/9770)]
 * Added a Tiberian Sun style radar update line option with configurable color to `RenderDetectionCircle`. [[#9956](https://github.com/OpenRA/OpenRA/pull/9956)]
+* Added target type support for `CreateEffectWarhead` as well as `TargetTerrain` and `TargetHit` impact types. [[#9890](https://github.com/OpenRA/OpenRA/pull/9890)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Renamed the `DeathType` property of the `Explodes` trait to `DeathTypes`. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Replaced RGBA and HSL colour definitions in YAML files with HTML-style hex notation. [[#9324](https://github.com/openra/openra/pull/9961), [#9324](https://github.com/openra/openra/pull/9961)]
