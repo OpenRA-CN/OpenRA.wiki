@@ -12,6 +12,7 @@ Next release
 
 * Added production speedup from multiple factories. [[#9997](https://github.com/OpenRA/OpenRA/pull/9997)]
 * Fixed semi-transparent shroud overlay. [[#10001](https://github.com/OpenRA/OpenRA/pull/10001)]
+* Fixed a crash while using the thumper. [[#10014](https://github.com/OpenRA/OpenRA/pull/10014)]
 
 **Tiberian Dawn**
 
@@ -33,6 +34,7 @@ Next release
 
 * Fixed a potential crash due to a race condition in `UpgradeActorsNear`. [[#10010](https://github.com/OpenRA/OpenRA/pull/10010)]
 * Improved missile minimum and maximum launch angles. [[#10035](https://github.com/OpenRA/OpenRA/pull/10035)]
+* Improved behaviour of the DeployToUpgrade trait. [[#10014](https://github.com/OpenRA/OpenRA/pull/10014)]
 
 **Map Editor**
 
