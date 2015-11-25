@@ -33,6 +33,7 @@ Next release
 * Fixed spice growing on unsuitable terrain. [[#10037](https://github.com/OpenRA/OpenRA/pull/10037), [#10074](https://github.com/OpenRA/OpenRA/pull/10074)]
 * Fixed Outpost artwork offsets. [[#10105](https://github.com/OpenRA/OpenRA/pull/10105)]
 * Added production speedup from multiple factories. [[#9997](https://github.com/OpenRA/OpenRA/pull/9997)]
+* Added upgrade indicator to production structures. [[#10104](https://github.com/OpenRA/OpenRA/pull/10104)]
 * Improved spice blooms to better match the original game's behaviour. [[#9926](https://github.com/OpenRA/OpenRA/pull/9926)]
 
 **Engine / Modding / Scripting**
