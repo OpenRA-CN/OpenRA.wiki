@@ -33,6 +33,7 @@ Next release
 * Fixed a crash while using the thumper. [[#10014](https://github.com/OpenRA/OpenRA/pull/10014)]
 * Fixed spice growing on unsuitable terrain. [[#10037](https://github.com/OpenRA/OpenRA/pull/10037), [#10074](https://github.com/OpenRA/OpenRA/pull/10074)]
 * Fixed Outpost artwork offsets. [[#10105](https://github.com/OpenRA/OpenRA/pull/10105)]
+* Fixed some missiles flying indefinitely. [[#10085](https://github.com/OpenRA/OpenRA/pull/10085)]
 * Added production speedup from multiple factories. [[#9997](https://github.com/OpenRA/OpenRA/pull/9997)]
 * Added upgrade indicator to production structures. [[#10104](https://github.com/OpenRA/OpenRA/pull/10104)]
 * Improved spice blooms to better match the original game's behaviour. [[#9926](https://github.com/OpenRA/OpenRA/pull/9926)]
