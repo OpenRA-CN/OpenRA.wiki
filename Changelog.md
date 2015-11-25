@@ -23,6 +23,7 @@ Next release
 * Fixed not showing the targeting cursor over disguised enemy spies. [[#10018](https://github.com/OpenRA/OpenRA/pull/10018)]
 * Fixed the "RushAI" building naval structures despite never producing naval units. [[#10056](https://github.com/OpenRA/OpenRA/pull/10056)]
 * Added two new skirmish maps: ["Tabula Rasa"](http://resource.openra.net/maps/5470/) and ["Sidestep"](http://resource.openra.net/maps/6421/). [[#10019](https://github.com/OpenRA/OpenRA/pull/10019)]
+* Added a secondary exit to the Kennel to reduce chances of unintentional production blocking. [[#10095](https://github.com/OpenRA/OpenRA/pull/10095)]
 * Changed Supply & Demo Truck vision from 3 to 4 cells. [[#10020](https://github.com/OpenRA/OpenRA/pull/10020)]
 * Changed ammo box map prop to not be selectable. [[#10038](https://github.com/OpenRA/OpenRA/pull/10038)]
 
