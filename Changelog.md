@@ -38,6 +38,7 @@ Next release
 * Added production speedup from multiple factories. [[#9997](https://github.com/OpenRA/OpenRA/pull/9997)]
 * Added upgrade indicator to production structures. [[#10104](https://github.com/OpenRA/OpenRA/pull/10104)]
 * Improved spice blooms to better match the original game's behaviour. [[#9926](https://github.com/OpenRA/OpenRA/pull/9926)]
+* Changed Deviator tank damage and inaccuracy. [[#10082](https://github.com/OpenRA/OpenRA/pull/10082)]
 
 **Engine / Modding / Scripting**
 
