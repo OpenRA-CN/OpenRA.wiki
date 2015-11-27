@@ -39,6 +39,7 @@ Next release
 * Added upgrade indicator to production structures. [[#10104](https://github.com/OpenRA/OpenRA/pull/10104)]
 * Improved spice blooms to better match the original game's behaviour. [[#9926](https://github.com/OpenRA/OpenRA/pull/9926)]
 * Changed Deviator tank damage and inaccuracy. [[#10082](https://github.com/OpenRA/OpenRA/pull/10082)]
+* Implemented suicide bomb for the Saboteur. [[#10092](https://github.com/OpenRA/OpenRA/pull/10092)]
 
 **Engine / Modding / Scripting**
 
