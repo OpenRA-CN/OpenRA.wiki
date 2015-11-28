@@ -11,6 +11,7 @@ Next release
 * Fixed a crash when spawning resources outside the map borders. [[#10062](https://github.com/OpenRA/OpenRA/pull/10062)]
 * Fixed cursors not working correctly on bridges. [[#10130](https://github.com/OpenRA/OpenRA/pull/10130)]
 * Improved the Windows installer options. [[#10106](https://github.com/OpenRA/OpenRA/pull/10106)]
+* Added logging of players joining servers to the server.log file. [[#10131](https://github.com/OpenRA/OpenRA/pull/10131)]
 
 **Tiberian Dawn**
 
