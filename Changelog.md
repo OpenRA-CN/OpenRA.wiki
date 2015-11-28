@@ -26,7 +26,7 @@ Next release
 * Fixed not showing the targeting cursor over disguised enemy spies. [[#10018](https://github.com/OpenRA/OpenRA/pull/10018)]
 * Fixed the "RushAI" building naval structures despite never producing naval units. [[#10056](https://github.com/OpenRA/OpenRA/pull/10056)]
 * Added two new skirmish maps: ["Tabula Rasa"](http://resource.openra.net/maps/5470/) and ["Sidestep"](http://resource.openra.net/maps/6421/). [[#10019](https://github.com/OpenRA/OpenRA/pull/10019)]
-* Added a secondary exit to the Kennel to reduce chances of unintentional production blocking. [[#10095](https://github.com/OpenRA/OpenRA/pull/10095)]
+* Added a secondary exit to the Kennel to reduce chances of unintentionally blocking production. [[#10095](https://github.com/OpenRA/OpenRA/pull/10095)]
 * Changed Supply & Demo Truck vision from 3 to 4 cells. [[#10020](https://github.com/OpenRA/OpenRA/pull/10020)]
 * Changed ammo box map prop to not be selectable. [[#10038](https://github.com/OpenRA/OpenRA/pull/10038)]
 
@@ -39,9 +39,9 @@ Next release
 * Fixed some missiles flying indefinitely. [[#10085](https://github.com/OpenRA/OpenRA/pull/10085)]
 * Added production speedup from multiple factories. [[#9997](https://github.com/OpenRA/OpenRA/pull/9997)]
 * Added upgrade indicator to production structures. [[#10104](https://github.com/OpenRA/OpenRA/pull/10104)]
+* Added suicide bombing behaviour to the Saboteur. [[#10092](https://github.com/OpenRA/OpenRA/pull/10092)]
 * Improved spice blooms to better match the original game's behaviour. [[#9926](https://github.com/OpenRA/OpenRA/pull/9926)]
 * Changed Deviator tank damage and inaccuracy. [[#10082](https://github.com/OpenRA/OpenRA/pull/10082)]
-* Implemented suicide bomb for the Saboteur. [[#10092](https://github.com/OpenRA/OpenRA/pull/10092)]
 
 **Engine / Modding / Scripting**
 
@@ -51,7 +51,7 @@ Next release
 
 **Map Editor**
 
-* Fixed spawn point, camera, waypoint and warmspawner symbols not being shown in the player's colour. [[#10022](https://github.com/OpenRA/OpenRA/pull/10022)]
+* Fixed spawn point, camera, waypoint and wormspawner symbols not being shown in the player's colour. [[#10022](https://github.com/OpenRA/OpenRA/pull/10022)]
 
 Playtest-20151114
 --------------------
