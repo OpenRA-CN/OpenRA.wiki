@@ -53,6 +53,7 @@ Next release
 **Map Editor**
 
 * Fixed spawn point, camera, waypoint and wormspawner symbols not being shown in the player's colour. [[#10022](https://github.com/OpenRA/OpenRA/pull/10022)]
+* Fixed player Creeps having no enemies defined. [[#10145](https://github.com/OpenRA/OpenRA/pull/10145)]
 
 Playtest-20151114
 --------------------
