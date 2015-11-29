@@ -10,6 +10,7 @@ Next release
 * Fixed the "Filter Games" dropdown so clicking the scrollbar doesn't toggle a filter option. [[#10063](https://github.com/OpenRA/OpenRA/pull/10063)]
 * Fixed a crash when spawning resources outside the map borders. [[#10062](https://github.com/OpenRA/OpenRA/pull/10062)]
 * Fixed cursors not working correctly on bridges. [[#10130](https://github.com/OpenRA/OpenRA/pull/10130)]
+* Fixed an unintended buff to missiles. [[#10114](https://github.com/OpenRA/OpenRA/pull/10144)]
 * Improved the Windows installer options. [[#10106](https://github.com/OpenRA/OpenRA/pull/10106)]
 * Added logging of players joining servers to the server.log file. [[#10131](https://github.com/OpenRA/OpenRA/pull/10131)]
 
