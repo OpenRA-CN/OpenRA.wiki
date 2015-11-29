@@ -19,6 +19,7 @@ h3. Community Resources
 * IRC: "#openra":irc://chat.freenode.net/openra on freenode ("webchat":http://kiwiirc.com/client/irc.freenode.org/openra/, "logs":http://logs.openra.net/)
 * "Forums":http://www.sleipnirstuff.com/forum/viewforum.php?f=80 -- Bulletin Board
 * "Game Replays":http://www.gamereplays.org/openra/
+* "PC Gaming Wiki":http://pcgamingwiki.com/wiki/OpenRA
 
 h3. Status
 * "Ohloh Code Metrics":http://www.ohloh.net/p/openra
