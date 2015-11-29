@@ -1,4 +1,4 @@
-This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20151114 of OpenRA.
+This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20151129 of OpenRA.
 
 * [OpenRA.Mods.Cnc.Traits](#openramodscnctraits)
  * [AttackPopupTurreted](#attackpopupturreted)
@@ -1169,10 +1169,11 @@ Requires trait: [`RenderSprites`](#rendersprites).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>C4Delay</td><td>45</td><td>Integer</td><td>Delay to demolish the target once the C4 is planted. Measured in game ticks. Default is 1.8 seconds. </td></tr>
-<tr><td>Flashes</td><td>3</td><td>Integer</td><td>Number of times to flash the target </td></tr>
-<tr><td>FlashesDelay</td><td>4</td><td>Integer</td><td>Delay before the flashing starts </td></tr>
-<tr><td>FlashInterval</td><td>4</td><td>Integer</td><td>Interval between each flash </td></tr>
-<tr><td>FlashDuration</td><td>3</td><td>Integer</td><td>Duration of each flash </td></tr>
+<tr><td>Flashes</td><td>3</td><td>Integer</td><td>Number of times to flash the target. </td></tr>
+<tr><td>FlashesDelay</td><td>4</td><td>Integer</td><td>Delay before the flashing starts. </td></tr>
+<tr><td>FlashInterval</td><td>4</td><td>Integer</td><td>Interval between each flash. </td></tr>
+<tr><td>FlashDuration</td><td>3</td><td>Integer</td><td>Duration of each flash. </td></tr>
+<tr><td>EnterBehaviour</td><td>Exit</td><td>EnterBehaviour</td><td>Behaviour when entering the structure. Possible values are Exit, Suicide, Dispose. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td>Voice string when planting explosive charges. </td></tr>
 </table>
 
@@ -2510,6 +2511,7 @@ Displays a custom animation if conditions are satisfied.
 <tr><td>Scale</td><td>1</td><td>Real Number</td><td>Visual scale of the image. </td></tr>
 <tr><td>ShowToAllies</td><td>True</td><td>Boolean</td><td>Should this be visible to allied players? </td></tr>
 <tr><td>ShowToEnemies</td><td>False</td><td>Boolean</td><td>Should this be visible to enemy players? </td></tr>
+<tr><td>SelectionDecoration</td><td>False</td><td>Boolean</td><td>Should this be visible only when selected? </td></tr>
 <tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
@@ -3073,7 +3075,7 @@ Donate money to actors with the `AcceptSupplies` trait.
 <tr><td>Duration</td><td>0</td><td>Integer</td><td>Duration of the upgrade (in ticks). Set to 0 for a permanent upgrade. </td></tr>
 <tr><td>Range</td><td>1</td><td>Integer</td><td>Cells - affects whole cells only </td></tr>
 <tr><td>GrantUpgradeSound</td><td>ironcur9.aud</td><td>String</td><td></td></tr>
-<tr><td>GrantUpgradeSequence</td><td>active</td><td>String</td><td>Sequence to play for granting actor when activated. </td></tr>
+<tr><td>GrantUpgradeSequence</td><td>active</td><td>String</td><td>Sequence to play for granting actor when activated. This requires the actor to have the WithSpriteBody trait or one of its derivatives. </td></tr>
 <tr><td>ChargeTime</td><td>0</td><td>Integer</td><td>Measured in seconds. </td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
@@ -3328,7 +3330,8 @@ Requires trait: [`BodyOrientation`](#bodyorientation).
 Requires trait: [`UpgradeManager`](#upgrademanager).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Upgrades</td><td><em>(required)</em></td><td>Multiple String</td><td>The upgrades to grant when deploying and revoke when undeploying. </td></tr>
+<tr><td>UndeployedUpgrades</td><td></td><td>Multiple String</td><td>The upgrades to grant while the actor is undeployed. </td></tr>
+<tr><td>DeployedUpgrades</td><td><em>(required)</em></td><td>Multiple String</td><td>The upgrades to grant after deploying and revoke before undeploying. </td></tr>
 <tr><td>AllowedTerrainTypes</td><td></td><td>Set of String</td><td>The terrain types that this actor can deploy on to receive these upgrades. Leave empty to allow any. </td></tr>
 <tr><td>CanDeployOnRamps</td><td>False</td><td>Boolean</td><td>Can this actor deploy on slopes? </td></tr>
 <tr><td>DeployCursor</td><td>deploy</td><td>String</td><td>Cursor to display when able to (un)deploy the actor. </td></tr>
@@ -3686,6 +3689,7 @@ Adds a particle-based overlay.
 <tr><td>Scale</td><td>1</td><td>Real Number</td><td>Visual scale of the image. </td></tr>
 <tr><td>ShowToAllies</td><td>True</td><td>Boolean</td><td>Should this be visible to allied players? </td></tr>
 <tr><td>ShowToEnemies</td><td>False</td><td>Boolean</td><td>Should this be visible to enemy players? </td></tr>
+<tr><td>SelectionDecoration</td><td>False</td><td>Boolean</td><td>Should this be visible only when selected? </td></tr>
 <tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
@@ -3825,6 +3829,7 @@ Requires trait: [`Carryable`](#carryable).
 <tr><td>Scale</td><td>1</td><td>Real Number</td><td>Visual scale of the image. </td></tr>
 <tr><td>ShowToAllies</td><td>True</td><td>Boolean</td><td>Should this be visible to allied players? </td></tr>
 <tr><td>ShowToEnemies</td><td>False</td><td>Boolean</td><td>Should this be visible to enemy players? </td></tr>
+<tr><td>SelectionDecoration</td><td>False</td><td>Boolean</td><td>Should this be visible only when selected? </td></tr>
 <tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
@@ -3867,11 +3872,13 @@ Seeds resources by explosive eruptions after accumulation times.
 Requires trait: [`RenderSprites`](#rendersprites).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>SpawnActor</td><td>spicebloom.spawnpoint</td><td>String</td><td></td></tr>
 <tr><td>GrowthSequences</td><td>grow1, grow2, grow3</td><td>Multiple String</td><td></td></tr>
 <tr><td>RespawnDelay</td><td>1500, 2500</td><td>Multiple Integer</td><td>The range of time (in ticks) that the spicebloom will take to respawn. </td></tr>
 <tr><td>GrowthDelay</td><td>1000, 3000</td><td>Multiple Integer</td><td>The range of time (in ticks) that the spicebloom will take to grow. </td></tr>
 <tr><td>ResourceType</td><td>Spice</td><td>String</td><td></td></tr>
-<tr><td>Weapon</td><td>SpiceExplosion</td><td>String</td><td>The weapon to use for spice creation. </td></tr>
+<tr><td>GrowthTerrainTypes</td><td></td><td>Set of String</td><td>Spice blooms only grow on these terrain types. </td></tr>
+<tr><td>Weapon</td><td></td><td>String</td><td>The weapon to use for spice creation. </td></tr>
 <tr><td>Pieces</td><td>2, 12</td><td>Multiple Integer</td><td>The amount of spice to expel. </td></tr>
 <tr><td>Range</td><td>5</td><td>Integer</td><td>The maximum distance in cells that spice may be expelled. </td></tr>
 </table>
