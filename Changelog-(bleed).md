@@ -38,6 +38,7 @@ Next + 1
 
 * Fixed `WithVoxelWalkerBody` not animating during turns. [[#9882](https://github.com/OpenRA/OpenRA/pull/9882)]
 * Fixed a potential integer overflow in `StoresResources`. [[#9862](https://github.com/OpenRA/OpenRA/pull/9862)]
+* Fixed 'FallToEarth` not being heightmap-aware. [[#10151](https://github.com/OpenRA/OpenRA/pull/10151)]
 * Added an `ActorInit` called `TurretFacings` to set the facing of multiple turrets on actors. [[#9414](https://github.com/openra/openra/pull/9414)]
 * Added support for inter-mod dependencies. [[#9463](https://github.com/OpenRA/OpenRA/pull/9463)]
 * Added support for flipping (mirroring) sprite sequences. [[#9770](https://github.com/OpenRA/OpenRA/pull/9770)]
