@@ -12,6 +12,7 @@ Next + 1
 * Added the ability to display debug messages to map Lua scripts. [[#9599](https://github.com/OpenRA/OpenRA/pull/9599)]
 * Added standard hotkeys for manipulating text in input fields. [[#9582](https://github.com/OpenRA/OpenRA/pull/9582)]
 * Added optional target lines for rally points visible to team mates. [[#9994](https://github.com/OpenRA/OpenRA/pull/9994)]
+* Added team chat for spectators. [[#9639](https://github.com/OpenRA/OpenRA/pull/9639)]
 * Improved in-game performance and memory usage. [[#9627](https://github.com/OpenRA/OpenRA/pull/9627), [#9763](https://github.com/OpenRA/OpenRA/pull/9763), [#9759](https://github.com/openra/openra/pull/9759)]
 * Improved Lua scripting API performance. [[#9978](https://github.com/OpenRA/OpenRA/pull/9978)]
 
