@@ -29,6 +29,7 @@ Next + 1
 * Fixed the tooltip of scientists. [[#10045](https://github.com/OpenRA/OpenRA/pull/10045)]
 * Added difficulty levels to the missions Soviet 6a and 6b. [[#9745](https://github.com/openra/openra/pull/9745)]
 * Added more variation to building explosions. [[#9943](https://github.com/OpenRA/OpenRA/pull/9943)]
+* Added the scientist to the list of units emerging from certain high-tech structures when they are sold. [[#10048](https://github.com/OpenRA/OpenRA/pull/10048)]
 * Changed a couple of dirt patch tiles to allow constructing buildings on them to match the original game. [[#9868](https://github.com/openra/openra/pull/9868)]
 * Changed some husk tooltips to be match the names of their corresponding units. [[#9985](https://github.com/OpenRA/OpenRA/pull/9985)]
 
