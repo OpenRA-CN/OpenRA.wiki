@@ -12,6 +12,7 @@ Next + 1
 * Improved Lua scripting API performance. [[#9978](https://github.com/OpenRA/OpenRA/pull/9978)]
 * Fixed the "select all units" hotkey not working properly. [[#9585](https://github.com/OpenRA/OpenRA/pull/9585)]
 * Fixed minimap orders not adhering to the left click control scheme option. [[#9970](https://github.com/OpenRA/OpenRA/pull/9970)]
+* Fixed crashes when hovering over the player latency indicator. [[#10068](https://github.com/OpenRA/OpenRA/pull/10068)]
 
 **Tiberian Dawn**
 
