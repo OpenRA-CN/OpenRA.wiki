@@ -1,5 +1,12 @@
 This is the changelog for the _upcoming stable release_. The [changelog for the development branch](Changelog (bleed)) can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+Next release
+------------
+
+**Engine / Modding / Scripting**
+
+* Fixed a crash when producing an actor without any `IOccupySpace` traits in conjunction with `UpgradeActorsNear`. [[#10170](https://github.com/OpenRA/OpenRA/pull/10170)]
+
 Playtest-20151129
 --------------------
 
