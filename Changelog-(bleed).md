@@ -56,6 +56,7 @@ Next + 1
 * Added a `DeployStateInit` for pre-deployment. [[#9501](https://github.com/OpenRA/OpenRA/pull/9501)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Renamed the `DeathType` property of the `Explodes` trait to `DeathTypes`. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
+* Renamed `WithTurret`, `WithBarrel` and `WithReloadingTurret` to include `Sprite` in the trait name. [[#9541](https://github.com/OpenRA/OpenRA/pull/9541)]
 * Replaced RGBA and HSL colour definitions in YAML files with HTML-style hex notation. [[#9324](https://github.com/openra/openra/pull/9961), [#9324](https://github.com/openra/openra/pull/9961)]
 
 **Packaging**
