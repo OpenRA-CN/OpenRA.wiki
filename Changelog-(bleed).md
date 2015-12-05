@@ -9,6 +9,7 @@ Next + 1
 * Fixed minimap orders not adhering to the left click control scheme option. [[#9970](https://github.com/OpenRA/OpenRA/pull/9970)]
 * Fixed crashes when hovering over the player latency indicator. [[#10068](https://github.com/OpenRA/OpenRA/pull/10068)]
 * Fixed a crash in the aircraft reservation code. [[#9786](https://github.com/OpenRA/OpenRA/pull/9786)]
+* Fixed aircraft repulsing even when not being repulsable. [[#9619](https://github.com/OpenRA/OpenRA/pull/9619)]
 * Added the ability to display debug messages to map Lua scripts. [[#9599](https://github.com/OpenRA/OpenRA/pull/9599)]
 * Added standard hotkeys for manipulating text in input fields. [[#9582](https://github.com/OpenRA/OpenRA/pull/9582)]
 * Added optional target lines for rally points visible to team mates. [[#9994](https://github.com/OpenRA/OpenRA/pull/9994)]
