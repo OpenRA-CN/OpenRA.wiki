@@ -40,6 +40,7 @@ Next + 1
 * Added the 7000 credits starting cash to the lobby options. [[#9913](https://github.com/OpenRA/OpenRA/pull/9913)]
 * Added new single-player mission Atreides 03a. [[#9659](https://github.com/openra/openra/pull/9659), [#10047](https://github.com/OpenRA/OpenRA/pull/10047)]
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
+* Added line damage to the sonic tank beam. [[#9357](https://github.com/OpenRA/OpenRA/issues/9357)]
 * Removed dependency on UI artwork from the Red Alert mod. [[#9743](https://github.com/openra/openra/pull/9743)]
 
 **Engine / Modding**
@@ -56,6 +57,7 @@ Next + 1
 * Added a setting to make the return to origin behavior optional in `Chronoshiftable`. [[#9982](https://github.com/OpenRA/OpenRA/pull/9982)]
 * Added support for YAML defined properties in chrome logic modules. [[#9980](https://github.com/OpenRA/OpenRA/pull/9980)]
 * Added a `DeployStateInit` for pre-deployment. [[#9501](https://github.com/OpenRA/OpenRA/pull/9501)]
+* Added `LineImpactProjectile`. [[#9357](https://github.com/OpenRA/OpenRA/issues/9357)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Renamed the `DeathType` property of the `Explodes` trait to `DeathTypes`. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Renamed `WithTurret`, `WithBarrel` and `WithReloadingTurret` to include `Sprite` in the trait name. [[#9541](https://github.com/OpenRA/OpenRA/pull/9541)]
