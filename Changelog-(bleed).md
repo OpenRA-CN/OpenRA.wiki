@@ -19,6 +19,7 @@ Next + 1
 * Added support for canceling the entire queue with `ctrl` + `cancel`. [[#9595](https://github.com/OpenRA/OpenRA/pull/9595)]
 * Added a `Show on Damage` option for health bars. [[#9650](https://github.com/OpenRA/OpenRA/pull/9650)]
 * Added an actor name overlay debug option. [[#10078](https://github.com/OpenRA/OpenRA/pull/10078)]
+* Improved UI behaviour when issuing orders to units. [[#10118](https://github.com/OpenRA/OpenRA/pull/10118)]
 * Improved in-game performance and memory usage. [[#9627](https://github.com/OpenRA/OpenRA/pull/9627), [#9763](https://github.com/OpenRA/OpenRA/pull/9763), [#9759](https://github.com/openra/openra/pull/9759), [#10126](https://github.com/OpenRA/OpenRA/pull/10126)]
 * Improved Lua scripting API performance. [[#9978](https://github.com/OpenRA/OpenRA/pull/9978)]
 
