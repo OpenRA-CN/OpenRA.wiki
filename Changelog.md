@@ -3,6 +3,10 @@ This is the changelog for the _upcoming stable release_. The [changelog for the 
 Next release
 ------------
 
+**Red Alert**
+
+* Changed the initial behavior for Soviet reinforcements in the mission Survival 02 to Attack-move. [[#10206](https://github.com/OpenRA/OpenRA/pull/10206)]
+
 **Engine / Modding / Scripting**
 
 * Fixed a crash when producing an actor without any `IOccupySpace` traits in conjunction with `UpgradeActorsNear`. [[#10170](https://github.com/OpenRA/OpenRA/pull/10170)]
