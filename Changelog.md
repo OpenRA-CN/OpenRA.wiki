@@ -3,6 +3,10 @@ This is the changelog for the _upcoming stable release_. The [changelog for the 
 Next release
 ------------
 
+**General Improvements**
+
+* Fixed a crash when placing custom terrain outside the map. [[#10214](https://github.com/OpenRA/OpenRA/pull/10214)]
+
 **Red Alert**
 
 * Changed the initial behavior for Soviet reinforcements in the mission Survival 02 to Attack-move. [[#10206](https://github.com/OpenRA/OpenRA/pull/10206)]
