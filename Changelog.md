@@ -10,7 +10,7 @@ Next release
 **Engine / Modding / Scripting**
 
 * Fixed a crash when producing an actor without any `IOccupySpace` traits in conjunction with `UpgradeActorsNear`. [[#10170](https://github.com/OpenRA/OpenRA/pull/10170)]
-* Improved logging and fallback behavior when hardware cursors fail. [#10196](https://github.com/OpenRA/OpenRA/pull/10196)]
+* Improved logging and fallback behavior when hardware cursors fail. [[#10196](https://github.com/OpenRA/OpenRA/pull/10196)]
 
 Playtest-20151129
 --------------------
