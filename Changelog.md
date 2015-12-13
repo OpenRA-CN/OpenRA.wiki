@@ -10,6 +10,7 @@ Next release
 **Engine / Modding / Scripting**
 
 * Fixed a crash when producing an actor without any `IOccupySpace` traits in conjunction with `UpgradeActorsNear`. [[#10170](https://github.com/OpenRA/OpenRA/pull/10170)]
+* Fixed a crash and other silliness caused by the GPS in conjunction with frozen actors. [[#10120](https://github.com/OpenRA/OpenRA/pull/10120)]
 * Improved logging and fallback behavior when hardware cursors fail. [[#10196](https://github.com/OpenRA/OpenRA/pull/10196)]
 
 Playtest-20151129
