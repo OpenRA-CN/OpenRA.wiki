@@ -70,6 +70,7 @@ Next + 1
 * Added per-warhead WarheadDebugOverlay colors. [[#9838](https://github.com/OpenRA/OpenRA/issues/9838)]
 * Added the property `Shape` to `AreaBeam` and `LaserZap` which can be `Cylindrical` or `Flat`. [[#10148](https://github.com/OpenRA/OpenRA/pull/10148)]
 * Added a configurable beam `Width` to `LaserZap`. [[#10148](https://github.com/OpenRA/OpenRA/pull/10148)]
+* Added a `Voice` field to `RepairableNear`. [[10153](https://github.com/OpenRA/OpenRA/pull/10153)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Renamed the `DeathType` property of the `Explodes` trait to `DeathTypes`. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Renamed `WithTurret`, `WithBarrel` and `WithReloadingTurret` to include `Sprite` in the trait name. [[#9541](https://github.com/OpenRA/OpenRA/pull/9541)]
