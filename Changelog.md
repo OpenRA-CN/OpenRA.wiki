@@ -8,7 +8,6 @@ Next release
 * Fixed a crash when checking the player IP in the lobby. [[#9215](https://github.com/OpenRA/OpenRA/pull/9215)]
 * Fixed a crash in the map browser caused by maps with missing Author. [[#9425](https://github.com/OpenRA/OpenRA/pull/9425)]
 * Fixed a long-standing memory-corruption issue that caused sporadic crashes on Windows systems. [[#9437](https://github.com/openra/openra/pull/9437)]
-* Fixed bridge rendering glitches. [[#9327](https://github.com/OpenRA/OpenRA/pull/9327), [#10130](https://github.com/OpenRA/OpenRA/pull/10130)]
 * Fixed a crash when using the "Select units by type" hotkey just when a selected unit died. [[#9545](https://github.com/openra/openra/pull/9545)]
 * Fixed missing turret recoil. [[#9588](https://github.com/OpenRA/OpenRA/pull/9588)]
 * Fixed attack move not working properly in certain situations. [[#9581](https://github.com/OpenRA/OpenRA/pull/9581), [#10213](https://github.com/OpenRA/OpenRA/pull/10213)]
