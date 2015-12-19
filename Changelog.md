@@ -7,6 +7,7 @@ Playtest-20151213
 
 * Fixed a crash when placing custom terrain outside the map. [[#10214](https://github.com/OpenRA/OpenRA/pull/10214)]
 * Fixed AttackMove not working properly under certain conditions. [[#10213](https://github.com/OpenRA/OpenRA/pull/10213)]
+* Fixed initial crate spawning delay on the "Drop Zone" maps. [[#10229](https://github.com/OpenRA/OpenRA/pull/10229)]
 
 **Red Alert**
 
