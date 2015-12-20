@@ -134,6 +134,7 @@ Next release
 * Fixed an issue with some upgrade rules not being run when upgrading a mod or a map from an older engine version. [[#9909](https://github.com/OpenRA/OpenRA/pull/9909)]
 * Fixed a potential crash due to a race condition in `UpgradeActorsNear`. [[#10010](https://github.com/OpenRA/OpenRA/pull/10010)]
 * Fixed a crash when producing an actor without any `IOccupySpace` traits in conjunction with `UpgradeActorsNear`. [[#10170](https://github.com/OpenRA/OpenRA/pull/10170)]
+* Fixed `DamagedWithoutFoundation` causing more initial damage than it should. [[#10238](https://github.com/OpenRA/OpenRA/pull/10238)]
 * Added support for weather particle effects for maps and missions. [[#8766](https://github.com/OpenRA/OpenRA/pull/8766), [#9921](https://github.com/OpenRA/OpenRA/pull/9921)]
 * Added support for sequences that combine art from multiple sprites. [[#9547](https://github.com/OpenRA/OpenRA/pull/9547)]
 * Added new lint checks for validating mod and map rules. [[#8749](https://github.com/OpenRA/OpenRA/pull/8749), [#9701](https://github.com/OpenRA/OpenRA/pull/9701), [#9384](https://github.com/OpenRA/OpenRA/pull/9384), [#9748](https://github.com/openra/openra/pull/9748), [#9720](https://github.com/OpenRA/OpenRA/pull/9720)]
