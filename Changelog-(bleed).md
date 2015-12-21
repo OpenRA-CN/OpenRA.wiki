@@ -58,6 +58,7 @@ Next + 1
 * Fixed `FallToEarth` not being heightmap-aware. [[#10151](https://github.com/OpenRA/OpenRA/pull/10151)]
 * Fixed `DeathSounds` not working without `DeathTypes` defined. [[#10156](https://github.com/OpenRA/OpenRA/pull/10156)]
 * Fixed trait removal from inherited MiniYAML rules. [[#9710](https://github.com/OpenRA/OpenRA/pull/9710)]
+* Fixed voxel shadow geometry position. [[#10203](https://github.com/OpenRA/OpenRA/pull/10203)]
 * Added an `ActorInit` called `TurretFacings` to set the facing of multiple turrets on actors. [[#9414](https://github.com/openra/openra/pull/9414)]
 * Added support for inter-mod dependencies. [[#9463](https://github.com/OpenRA/OpenRA/pull/9463), [#9853](https://github.com/OpenRA/OpenRA/pull/9853)]
 * Added support for flipping (mirroring) sprite sequences. [[#9770](https://github.com/OpenRA/OpenRA/pull/9770)]
