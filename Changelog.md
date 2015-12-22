@@ -60,7 +60,6 @@ Next release
 
 * Fixed smudges being displayed on interior clear tiles. [[#9133](https://github.com/OpenRA/OpenRA/pull/9133)]
 * Fixed buildings remaining visible under fog after being destroyed if the player has a GPS. [[#8797](https://github.com/OpenRA/OpenRA/pull/8797)]
-* Fixed harvesters teleporting through War Factory doors. [[#9760](https://github.com/OpenRA/OpenRA/pull/9760)]
 * Fixed a couple of issues related to the identity of spies. [[#8699](https://github.com/OpenRA/OpenRA/pull/8699), [#10018](https://github.com/OpenRA/OpenRA/pull/10018)]
 * Fixed water palette rotation effects in the DESERT tileset. [[#9103](https://github.com/OpenRA/OpenRA/pull/9103)]
 * Fixed units automatically attacking oil derricks in `Arctic Triangle Affair`. [[#9563](https://github.com/OpenRA/OpenRA/pull/9563)]
@@ -131,7 +130,7 @@ Next release
 * Fixed actors with large health radii not receiving damage from some warhead impacts. [[#9174](https://github.com/OpenRA/OpenRA/pull/9174)]
 * Fixed map `StartingMusic` overriding `BackgroundMusic`. [[#9666](https://github.com/OpenRA/OpenRA/pull/9666)]
 * Fixed a crash when spawning resources near the edges on maps with bogus cordons. [[#9528](https://github.com/OpenRA/OpenRA/pull/9528)]
-* Fixed an issue with some upgrade rules not being run when upgrading a mod or a map from an older engine version. [[#9909](https://github.com/OpenRA/OpenRA/pull/9909)]
+* Fixed a bug with newly produced units teleporting outside their factory. [[#9760](https://github.com/OpenRA/OpenRA/pull/9760)]* Fixed an issue with some upgrade rules not being run when upgrading a mod or a map from an older engine version. [[#9909](https://github.com/OpenRA/OpenRA/pull/9909)]
 * Fixed a potential crash due to a race condition in `UpgradeActorsNear`. [[#10010](https://github.com/OpenRA/OpenRA/pull/10010)]
 * Fixed a crash when producing an actor without any `IOccupySpace` traits in conjunction with `UpgradeActorsNear`. [[#10170](https://github.com/OpenRA/OpenRA/pull/10170)]
 * Fixed `DamagedWithoutFoundation` causing more initial damage than it should. [[#10238](https://github.com/OpenRA/OpenRA/pull/10238)]
