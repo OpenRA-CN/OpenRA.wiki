@@ -33,3 +33,5 @@ This is an experiment in getting reasonable play out of the absolute minimum amo
 * Have designer-defined squads of units, and pick a random squad to build, rather than building random individual units.
 
 * (Optionally) adhere to a strict build order for improved efficiency on say money maps
+
+* Use iron curtain and crono shift in some easy way. (defensive iron curtain, crono shift enemy harvesters into base defenses)  
