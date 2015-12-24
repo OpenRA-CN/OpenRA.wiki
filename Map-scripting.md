@@ -30,7 +30,6 @@ Examples
 
 #### See also
  - [[Mapping]]
- - [[Creating a single player map]]
  - [[Custom Paradrops on a Map]]
  - [[Triggers]]
  - [[Setting a patrol]]
