@@ -1,4 +1,4 @@
-This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version release-20150919 of OpenRA.
+This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version release-20151224 of OpenRA.
 
 * [OpenRA.Mods.Cnc.Traits](#openramodscnctraits)
  * [AttackPopupTurreted](#attackpopupturreted)
@@ -9,7 +9,6 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [WithGunboatBody](#withgunboatbody)
  * [WithReloadingTurret](#withreloadingturret)
  * [WithRoof](#withroof)
- * [SpawnViceroid](#spawnviceroid)
  * [IonCannonPower](#ioncannonpower)
 * [OpenRA.Mods.Common](#openramodscommon)
  * [PowerMultiplier](#powermultiplier)
@@ -34,10 +33,7 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [AttackPlane](#attackplane)
  * [FallsToEarth](#fallstoearth)
  * [FlyAwayOnIdle](#flyawayonidle)
- * [Helicopter](#helicopter)
- * [Plane](#plane)
  * [ReturnOnIdle](#returnonidle)
- * [TargetableAircraft](#targetableaircraft)
  * [AmmoPool](#ammopool)
  * [AppearsOnRadar](#appearsonradar)
  * [Armament](#armament)
@@ -46,15 +42,14 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [AttackFollow](#attackfollow)
  * [AttackFrontal](#attackfrontal)
  * [AttackGarrisoned](#attackgarrisoned)
- * [AttackMedic](#attackmedic)
  * [AttackOmni](#attackomni)
  * [AttackTurreted](#attackturreted)
  * [AttackWander](#attackwander)
  * [AttackMove](#attackmove)
- * [AutoHeal](#autoheal)
  * [AutoTarget](#autotarget)
  * [AutoTargetIgnore](#autotargetignore)
  * [BlocksProjectiles](#blocksprojectiles)
+ * [BodyOrientation](#bodyorientation)
  * [Buildable](#buildable)
  * [BaseBuilding](#basebuilding)
  * [BaseProvider](#baseprovider)
@@ -74,7 +69,6 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [RepairableBuilding](#repairablebuilding)
  * [RepairsUnits](#repairsunits)
  * [Reservable](#reservable)
- * [TargetableBuilding](#targetablebuilding)
  * [Burns](#burns)
  * [C4Demolition](#c4demolition)
  * [Capturable](#capturable)
@@ -119,6 +113,7 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [Guard](#guard)
  * [Guardable](#guardable)
  * [Harvester](#harvester)
+ * [Health](#health)
  * [Huntable](#huntable)
  * [Husk](#husk)
  * [IgnoresCloak](#ignorescloak)
@@ -139,6 +134,7 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [DamageMultiplier](#damagemultiplier)
  * [FirepowerMultiplier](#firepowermultiplier)
  * [InaccuracyMultiplier](#inaccuracymultiplier)
+ * [RangeMultiplier](#rangemultiplier)
  * [ReloadDelayMultiplier](#reloaddelaymultiplier)
  * [SpeedMultiplier](#speedmultiplier)
  * [MustBeDestroyed](#mustbedestroyed)
@@ -146,7 +142,7 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [FlashPaletteEffect](#flashpaletteeffect)
  * [GlobalLightingPaletteEffect](#globallightingpaletteeffect)
  * [MenuPaletteEffect](#menupaletteeffect)
- * [WaterPaletteRotation](#waterpaletterotation)
+ * [RotationPaletteEffect](#rotationpaletteeffect)
  * [ParaDrop](#paradrop)
  * [Parachutable](#parachutable)
  * [Passenger](#passenger)
@@ -185,20 +181,15 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [JamsRadar](#jamsradar)
  * [ProximityCaptor](#proximitycaptor)
  * [ProximityCapturable](#proximitycapturable)
+ * [QuantizeFacingsFromSequence](#quantizefacingsfromsequence)
  * [RadarColorFromTerrain](#radarcolorfromterrain)
  * [AutoSelectionSize](#autoselectionsize)
  * [Hovers](#hovers)
  * [LeavesTrails](#leavestrails)
  * [ProductionBar](#productionbar)
- * [RenderBuilding](#renderbuilding)
- * [RenderBuildingCharge](#renderbuildingcharge)
- * [RenderBuildingSilo](#renderbuildingsilo)
- * [RenderBuildingTurreted](#renderbuildingturreted)
- * [RenderBuildingWall](#renderbuildingwall)
  * [RenderDetectionCircle](#renderdetectioncircle)
  * [RenderNameTag](#rendernametag)
  * [RenderRangeCircle](#renderrangecircle)
- * [RenderSimple](#rendersimple)
  * [RenderSprites](#rendersprites)
  * [RenderSpritesEditorOnly](#renderspriteseditoronly)
  * [RenderVoxels](#rendervoxels)
@@ -211,6 +202,7 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [WithBuildingExplosion](#withbuildingexplosion)
  * [WithBuildingPlacedAnimation](#withbuildingplacedanimation)
  * [WithBuildingPlacedOverlay](#withbuildingplacedoverlay)
+ * [WithChargeAnimation](#withchargeanimation)
  * [WithChargeOverlay](#withchargeoverlay)
  * [WithCrateBody](#withcratebody)
  * [WithDeathAnimation](#withdeathanimation)
@@ -224,7 +216,7 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [WithInfantryBody](#withinfantrybody)
  * [WithMakeAnimation](#withmakeanimation)
  * [WithMoveAnimation](#withmoveanimation)
- * [WithMuzzleFlash](#withmuzzleflash)
+ * [WithMuzzleOverlay](#withmuzzleoverlay)
  * [WithParachute](#withparachute)
  * [WithProductionDoorOverlay](#withproductiondooroverlay)
  * [WithProductionOverlay](#withproductionoverlay)
@@ -232,14 +224,17 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [WithRepairAnimation](#withrepairanimation)
  * [WithRepairOverlay](#withrepairoverlay)
  * [WithResources](#withresources)
- * [WithRotor](#withrotor)
  * [WithShadow](#withshadow)
+ * [WithSiloAnimation](#withsiloanimation)
  * [WithSmoke](#withsmoke)
  * [WithSpriteBody](#withspritebody)
+ * [WithSpriteRotorOverlay](#withspriterotoroverlay)
  * [WithTurret](#withturret)
+ * [WithTurretedSpriteBody](#withturretedspritebody)
  * [WithVoxelBarrel](#withvoxelbarrel)
  * [WithVoxelBody](#withvoxelbody)
  * [WithVoxelTurret](#withvoxelturret)
+ * [WithWallSpriteBody](#withwallspritebody)
  * [Repairable](#repairable)
  * [RepairableNear](#repairablenear)
  * [RepairsBridges](#repairsbridges)
@@ -261,9 +256,10 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [AirstrikePower](#airstrikepower)
  * [GrantUpgradePower](#grantupgradepower)
  * [NukePower](#nukepower)
+ * [ProduceActorPower](#produceactorpower)
  * [SpawnActorPower](#spawnactorpower)
  * [SupportPowerManager](#supportpowermanager)
- * [TargetableUnit](#targetableunit)
+ * [Targetable](#targetable)
  * [ThrowsParticle](#throwsparticle)
  * [ThrowsShrapnel](#throwsshrapnel)
  * [Tooltip](#tooltip)
@@ -272,7 +268,8 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [Transforms](#transforms)
  * [Turreted](#turreted)
  * [DeployToUpgrade](#deploytoupgrade)
- * [DisableUpgrade](#disableupgrade)
+ * [DisableMovement](#disablemovement)
+ * [DisableOnUpgrade](#disableonupgrade)
  * [UpgradeActorsNear](#upgradeactorsnear)
  * [UpgradeManager](#upgrademanager)
  * [Valued](#valued)
@@ -284,6 +281,7 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [DomainIndex](#domainindex)
  * [EditorActorLayer](#editoractorlayer)
  * [EditorResourceLayer](#editorresourcelayer)
+ * [EditorSelectionLayer](#editorselectionlayer)
  * [LoadWidgetAtGameStart](#loadwidgetatgamestart)
  * [MPStartLocations](#mpstartlocations)
  * [MPStartUnits](#mpstartunits)
@@ -307,6 +305,8 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [StartGameNotification](#startgamenotification)
  * [TerrainGeometryOverlay](#terraingeometryoverlay)
  * [VoxelNormalsPalette](#voxelnormalspalette)
+ * [WarheadDebugOverlay](#warheaddebugoverlay)
+ * [WeatherOverlay](#weatheroverlay)
 * [OpenRA.Mods.Common.Traits.Render](#openramodscommontraitsrender)
  * [WithRankDecoration](#withrankdecoration)
 * [OpenRA.Mods.D2k.Traits](#openramodsd2ktraits)
@@ -324,6 +324,7 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [WithDecorationCarryable](#withdecorationcarryable)
  * [WithDeliveryOverlay](#withdeliveryoverlay)
  * [Sandworm](#sandworm)
+ * [SpiceBloom](#spicebloom)
  * [TemporaryOwnerManager](#temporaryownermanager)
  * [BuildableTerrainLayer](#buildableterrainlayer)
  * [D2kEditorResourceLayer](#d2keditorresourcelayer)
@@ -344,13 +345,13 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [DemoTruck](#demotruck)
  * [DisguiseToolTip](#disguisetooltip)
  * [Disguise](#disguise)
+ * [GpsRemoveFrozenActor](#gpsremovefrozenactor)
  * [HarvesterHuskModifier](#harvesterhuskmodifier)
  * [InfiltrateForCash](#infiltrateforcash)
  * [InfiltrateForExploration](#infiltrateforexploration)
  * [InfiltrateForPowerOutage](#infiltrateforpoweroutage)
  * [InfiltrateForSupportPower](#infiltrateforsupportpower)
  * [Infiltrates](#infiltrates)
- * [LeavesHusk](#leaveshusk)
  * [MadTank](#madtank)
  * [Mine](#mine)
  * [MineImmune](#mineimmune)
@@ -362,11 +363,11 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [RenderShroudCircle](#rendershroudcircle)
  * [WithDisguisingInfantryBody](#withdisguisinginfantrybody)
  * [WithLandingCraftAnimation](#withlandingcraftanimation)
+ * [SpawnActorOnDeath](#spawnactorondeath)
  * [ChronoshiftPower](#chronoshiftpower)
  * [GpsWatcher](#gpswatcher)
  * [GpsPower](#gpspower)
  * [ParatroopersPower](#paratrooperspower)
- * [TargetableSubmarine](#targetablesubmarine)
 * [OpenRA.Mods.TS.Traits](#openramodststraits)
  * [TiberianSunRefinery](#tiberiansunrefinery)
  * [WithPermanentInjury](#withpermanentinjury)
@@ -375,11 +376,9 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [WithVoxelWaterBody](#withvoxelwaterbody)
  * [TSShroudPalette](#tsshroudpalette)
 * [OpenRA.Traits](#openratraits)
- * [BodyOrientation](#bodyorientation)
  * [DebugPauseState](#debugpausestate)
  * [DrawLineToTarget](#drawlinetotarget)
  * [EditorTilesetFilter](#editortilesetfilter)
- * [Health](#health)
  * [DeveloperMode](#developermode)
  * [FixedColorPalette](#fixedcolorpalette)
  * [FrozenActorLayer](#frozenactorlayer)
@@ -401,19 +400,22 @@ This documentation is aimed at modders. It displays all traits with default valu
 ### AttackPopupTurreted
 Actor's turret rises from the ground before attacking.
 
-Requires traits: [`Building`](#building), [`RenderBuilding`](#renderbuilding), [`Turreted`](#turreted).
+Requires traits: [`Building`](#building), [`Turreted`](#turreted), [`WithTurretedSpriteBody`](#withturretedspritebody).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>CloseDelay</td><td>125</td><td>Integer</td><td>How many game ticks should pass before closing the actor's turret. </td></tr>
 <tr><td>DefaultFacing</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>ClosedDamageMultiplier</td><td>50</td><td>Integer</td><td>The percentage of damage that is received while this actor is closed. </td></tr>
+<tr><td>OpeningSequence</td><td>opening</td><td>String</td><td>Sequence to play when opening. </td></tr>
+<tr><td>ClosingSequence</td><td>closing</td><td>String</td><td>Sequence to play when closing. </td></tr>
+<tr><td>ClosedIdleSequence</td><td>closed-idle</td><td>String</td><td>Idle sequence to play when closed. </td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
-<tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
-<tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
+<tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
+<tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -432,8 +434,8 @@ Deliver the unit in production via skylift.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Weapon</td><td>Tiberium</td><td>String</td><td></td></tr>
-<tr><td>Resources</td><td>Tiberium, BlueTiberium</td><td>Multiple String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>Resources</td><td>Tiberium, BlueTiberium</td><td>Set of String</td><td></td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -442,17 +444,17 @@ Deliver the unit in production via skylift.
 ### WithCargo
 Renders the cargo loaded into the unit.
 
-Requires trait: [`Cargo`](#cargo).
+Requires traits: [`BodyOrientation`](#bodyorientation), [`Cargo`](#cargo).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>LocalOffset</td><td>0,0,0</td><td>Multiple 3D World Vector</td><td>Cargo position relative to turret or body in (forward, right, up) triples. The default offset should be in the middle of the list. </td></tr>
-<tr><td>DisplayTypes</td><td></td><td>Multiple String</td><td>Passenger CargoType to display. </td></tr>
+<tr><td>DisplayTypes</td><td></td><td>Set of String</td><td>Passenger CargoType to display. </td></tr>
 </table>
 
 ### WithDeliveryAnimation
 Building animation to play when ProductionAirdrop is used to deliver units.
 
-Requires trait: [`RenderBuilding`](#renderbuilding).
+Requires trait: [`WithSpriteBody`](#withspritebody).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ActiveSequence</td><td>active</td><td>String</td><td></td></tr>
@@ -461,7 +463,7 @@ Requires trait: [`RenderBuilding`](#renderbuilding).
 
 ### WithGunboatBody
 
-Requires traits: [`RenderSprites`](#rendersprites), [`Turreted`](#turreted).
+Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites), [`Turreted`](#turreted).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Turret</td><td>primary</td><td>String</td><td>Turreted 'Turret' key to display </td></tr>
@@ -471,7 +473,8 @@ Requires traits: [`RenderSprites`](#rendersprites), [`Turreted`](#turreted).
 <tr><td>WakeRightSequence</td><td>wake-right</td><td>String</td><td></td></tr>
 <tr><td>StartSequence</td><td></td><td>String</td><td>Animation to play when the actor is created. </td></tr>
 <tr><td>Sequence</td><td>idle</td><td>String</td><td>Animation to play when the actor is idle. </td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>PauseAnimationWhenDisabled</td><td>False</td><td>Boolean</td><td>Pause animation when actor is disabled. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -480,7 +483,7 @@ Requires traits: [`RenderSprites`](#rendersprites), [`Turreted`](#turreted).
 ### WithReloadingTurret
 Renders ammo-dependent turret graphics for units with the Turreted trait.
 
-Requires traits: [`AmmoPool`](#ammopool), [`Armament`](#armament), [`RenderSprites`](#rendersprites), [`Turreted`](#turreted).
+Requires traits: [`AmmoPool`](#ammopool), [`Armament`](#armament), [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites), [`Turreted`](#turreted).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>AmmoPoolName</td><td></td><td>String</td><td>AmmoPool to use for ammo-dependent sequences. </td></tr>
@@ -489,7 +492,7 @@ Requires traits: [`AmmoPool`](#ammopool), [`Armament`](#armament), [`RenderSprit
 <tr><td>AimSequence</td><td></td><td>String</td><td>Sequence name to use when prepared to fire </td></tr>
 <tr><td>Turret</td><td>primary</td><td>String</td><td>Turreted 'Turret' key to display </td></tr>
 <tr><td>Recoils</td><td>True</td><td>Boolean</td><td>Render recoil </td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -502,15 +505,6 @@ Requires trait: [`RenderSprites`](#rendersprites).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>roof</td><td>String</td><td></td></tr>
-</table>
-
-### SpawnViceroid
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>ViceroidActor</td><td>vice</td><td>String</td><td></td></tr>
-<tr><td>Probability</td><td>10</td><td>Integer</td><td></td></tr>
-<tr><td>Owner</td><td>Creeps</td><td>String</td><td></td></tr>
-<tr><td>DeathType</td><td>TiberiumDeath</td><td>String</td><td></td></tr>
 </table>
 
 ### IonCannonPower
@@ -546,7 +540,7 @@ Requires trait: [`RenderSprites`](#rendersprites).
 <tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>OrderName</td><td>IonCannonPowerInfoOrder</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -571,19 +565,20 @@ The power usage/output of this actor is multiplied based on upgrade level if spe
 <tr><td>Name</td><td>Unnamed Bot</td><td>String</td><td>Ingame name this bot uses. </td></tr>
 <tr><td>SquadSize</td><td>8</td><td>Integer</td><td>Minimum number of units AI must have before attacking. </td></tr>
 <tr><td>SquadSizeRandomBonus</td><td>30</td><td>Integer</td><td>Random number of up to this many units is added to squad size when creating an attack squad. </td></tr>
-<tr><td>BuildingQueues</td><td>Building</td><td>Multiple String</td><td>Production queues AI uses for buildings. </td></tr>
-<tr><td>DefenseQueues</td><td>Defense</td><td>Multiple String</td><td>Production queues AI uses for defenses. </td></tr>
+<tr><td>BuildingQueues</td><td>Building</td><td>Set of String</td><td>Production queues AI uses for buildings. </td></tr>
+<tr><td>DefenseQueues</td><td>Defense</td><td>Set of String</td><td>Production queues AI uses for defenses. </td></tr>
 <tr><td>AssignRolesInterval</td><td>20</td><td>Integer</td><td>Delay (in ticks) between giving out orders to units. </td></tr>
 <tr><td>RushInterval</td><td>600</td><td>Integer</td><td>Delay (in ticks) between attempting rush attacks. </td></tr>
 <tr><td>AttackForceInterval</td><td>30</td><td>Integer</td><td>Delay (in ticks) between updating squads. </td></tr>
 <tr><td>MinimumAttackForceDelay</td><td>0</td><td>Integer</td><td>Minimum delay (in ticks) between creating squads. </td></tr>
 <tr><td>MinOrderQuotientPerTick</td><td>5</td><td>Integer</td><td>Minimum portion of pending orders to issue each tick (e.g. 5 issues at least 1/5th of all pending orders). Excess orders remain queued for subsequent ticks. </td></tr>
 <tr><td>MinimumExcessPower</td><td>0</td><td>Integer</td><td>Minimum excess power the AI should try to maintain. </td></tr>
-<tr><td>StructureProductionInactiveDelay</td><td>125</td><td>Integer</td><td>Delay (in ticks) between structure production checks when there is no active production. A StructureProductionRandomBonusDelay is added to this. </td></tr>
-<tr><td>StructureProductionActiveDelay</td><td>10</td><td>Integer</td><td>Delay (in ticks) between structure production checks when actively building things. A StructureProductionRandomBonusDelay is added to this. </td></tr>
+<tr><td>StructureProductionInactiveDelay</td><td>125</td><td>Integer</td><td>Additional delay (in ticks) between structure production checks when there is no active production. StructureProductionRandomBonusDelay is added to this. </td></tr>
+<tr><td>StructureProductionActiveDelay</td><td>0</td><td>Integer</td><td>Additional delay (in ticks) added between structure production checks when actively building things. Note: The total delay is gamespeed OrderLatency x 4 + this + StructureProductionRandomBonusDelay. </td></tr>
 <tr><td>StructureProductionRandomBonusDelay</td><td>10</td><td>Integer</td><td>A random delay (in ticks) of up to this is added to active/inactive production delays. </td></tr>
 <tr><td>StructureProductionResumeDelay</td><td>1500</td><td>Integer</td><td>Delay (in ticks) until retrying to build structure after the last 3 consecutive attempts failed. </td></tr>
 <tr><td>MaximumFailedPlacementAttempts</td><td>3</td><td>Integer</td><td>After how many failed attempts to place a structure should AI give up and wait for StructureProductionResumeDelay before retrying. </td></tr>
+<tr><td>MaxResourceCellsToCheck</td><td>3</td><td>Integer</td><td>How many randomly chosen cells with resources to check when deciding refinery placement. </td></tr>
 <tr><td>CheckForNewBasesDelay</td><td>1500</td><td>Integer</td><td>Delay (in ticks) until rechecking for new BaseProviders. </td></tr>
 <tr><td>MinimumDefenseRadius</td><td>5</td><td>Integer</td><td>Minimum range at which to build defensive structures near a combat hotspot. </td></tr>
 <tr><td>MaximumDefenseRadius</td><td>20</td><td>Integer</td><td>Maximum range at which to build defensive structures near a combat hotspot. </td></tr>
@@ -592,15 +587,18 @@ The power usage/output of this actor is multiplied based on upgrade level if spe
 <tr><td>RushAttackScanRadius</td><td>15</td><td>Integer</td><td>Radius in cells around enemy BaseBuilder (Construction Yard) where AI scans for targets to rush. </td></tr>
 <tr><td>ProtectUnitScanRadius</td><td>15</td><td>Integer</td><td>Radius in cells around the base that should be scanned for units to be protected. </td></tr>
 <tr><td>RallyPointScanRadius</td><td>8</td><td>Integer</td><td>Radius in cells around a factory scanned for rally points by the AI. </td></tr>
+<tr><td>MinBaseRadius</td><td>2</td><td>Integer</td><td>Minimum distance in cells from center of the base when checking for building placement. </td></tr>
 <tr><td>MaxBaseRadius</td><td>20</td><td>Integer</td><td>Radius in cells around the center of the base to expand. </td></tr>
 <tr><td>CheckForWaterRadius</td><td>8</td><td>Integer</td><td>Radius in cells around each building with ProvideBuildableArea to check for a 3x3 area of water where naval structures can be built. Should match maximum adjacency of naval structures. </td></tr>
-<tr><td>UnitQueues</td><td>Vehicle, Infantry, Plane, Ship, Aircraft</td><td>Multiple String</td><td>Production queues AI uses for producing units. </td></tr>
+<tr><td>HarvesterEnemyAvoidanceRadius</td><td>8192</td><td>1D World Distance</td><td>Avoid enemy actors nearby when searching for a new resource patch. Should be somewhere near the max weapon range. </td></tr>
+<tr><td>UnitQueues</td><td>Vehicle, Infantry, Plane, Ship, Aircraft</td><td>Set of String</td><td>Production queues AI uses for producing units. </td></tr>
 <tr><td>ShouldRepairBuildings</td><td>True</td><td>Boolean</td><td>Should the AI repair its buildings if damaged? </td></tr>
 <tr><td>UnitsToBuild</td><td></td><td>Dictionary<String,Real Number></td><td>What units to the AI should build. What % of the total army must be this type of unit. </td></tr>
+<tr><td>UnitLimits</td><td></td><td>Dictionary<String,Integer></td><td>What units should the AI have a maximum limit to train. </td></tr>
 <tr><td>BuildingFractions</td><td></td><td>Dictionary<String,Real Number></td><td>What buildings to the AI should build. What % of the total base must be this type of building. </td></tr>
-<tr><td>UnitsCommonNames</td><td></td><td>Dictionary<String,Multiple String></td><td>Tells the AI what unit types fall under the same common name. Only supported entry is Mcv. </td></tr>
-<tr><td>BuildingCommonNames</td><td></td><td>Dictionary<String,Multiple String></td><td>Tells the AI what building types fall under the same common name. Possible keys are ConstructionYard, Power, Refinery, Silo , Barracks, Production, VehiclesFactory, NavalProduction. </td></tr>
-<tr><td>BuildingLimits</td><td></td><td>Dictionary<String,Integer></td><td>What buildings should the AI have max limits n. What is the limit of the building. </td></tr>
+<tr><td>UnitsCommonNames</td><td></td><td>Dictionary<String,Set of String></td><td>Tells the AI what unit types fall under the same common name. Only supported entry is Mcv. </td></tr>
+<tr><td>BuildingCommonNames</td><td></td><td>Dictionary<String,Set of String></td><td>Tells the AI what building types fall under the same common name. Possible keys are ConstructionYard, Power, Refinery, Silo , Barracks, Production, VehiclesFactory, NavalProduction. </td></tr>
+<tr><td>BuildingLimits</td><td></td><td>Dictionary<String,Integer></td><td>What buildings should the AI have a maximum limit to build. </td></tr>
 <tr><td>PowerDecisions</td><td>(Collection)</td><td>List`1</td><td>Tells the AI how to use its support powers. </td></tr>
 </table>
 
@@ -622,6 +620,8 @@ Allows the player to pause or surrender the game via the chatbox. Attach this to
 
 ### Contrail
 Draw a colored contrail behind this actor when they move.
+
+Requires trait: [`BodyOrientation`](#bodyorientation).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
@@ -638,7 +638,7 @@ Part of the new Lua API.
 Requires trait: [`SpawnMapActors`](#spawnmapactors).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Scripts</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>Scripts</td><td></td><td>Set of String</td><td></td></tr>
 </table>
 
 ### ScriptTriggers
@@ -648,7 +648,7 @@ Allows map scripts to attach triggers to this actor via the Triggers global.
 Allows granting upgrades to actors from Lua scripts.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Upgrades</td><td></td><td>Multiple String</td><td>Upgrades that can be granted from the scripts. </td></tr>
+<tr><td>Upgrades</td><td></td><td>Set of String</td><td>Upgrades that can be granted from the scripts. </td></tr>
 </table>
 
 ## OpenRA.Mods.Common.Traits
@@ -663,14 +663,24 @@ Tag trait for `SupplyTruck` actors.
 <tr><td>IdealSeparation</td><td>1706</td><td>1D World Distance</td><td></td></tr>
 <tr><td>Repulsable</td><td>True</td><td>Boolean</td><td>Whether the aircraft can be repulsed. </td></tr>
 <tr><td>RepulsionSpeed</td><td>-1</td><td>Integer</td><td>The speed at which the aircraft is repulsed from other aircraft. Specify -1 for normal movement speed. </td></tr>
-<tr><td>RepairBuildings</td><td>fix</td><td>Multiple String</td><td></td></tr>
-<tr><td>RearmBuildings</td><td>hpad, afld</td><td>Multiple String</td><td></td></tr>
+<tr><td>RepairBuildings</td><td>fix</td><td>Set of String</td><td></td></tr>
+<tr><td>RearmBuildings</td><td>hpad, afld</td><td>Set of String</td><td></td></tr>
 <tr><td>InitialFacing</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>ROT</td><td>255</td><td>Integer</td><td></td></tr>
 <tr><td>Speed</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>LandableTerrainTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>MinAirborneAltitude</td><td>1</td><td>Integer</td><td>Minimum altitude where this aircraft is considered airborne </td></tr>
+<tr><td>LandableTerrainTypes</td><td></td><td>Set of String</td><td></td></tr>
 <tr><td>MoveIntoShroud</td><td>True</td><td>Boolean</td><td>Can the actor be ordered to move in to shroud? </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>AirborneUpgrades</td><td></td><td>Multiple String</td><td>The upgrades to grant to self while airborne. </td></tr>
+<tr><td>CanHover</td><td>False</td><td>Boolean</td><td>Can the actor hover in place mid-air? If not, then the actor will have to remain in motion (circle around). </td></tr>
+<tr><td>LandWhenIdle</td><td>True</td><td>Boolean</td><td>Will this actor try to land after it has no more commands? </td></tr>
+<tr><td>TurnToLand</td><td>False</td><td>Boolean</td><td>Does this actor need to turn before landing? </td></tr>
+<tr><td>LandAltitude</td><td>0</td><td>1D World Distance</td><td></td></tr>
+<tr><td>MaximumPitch</td><td>28</td><td>1D World Angle</td><td>How fast this actor ascends or descends when using horizontal take off/landing. </td></tr>
+<tr><td>AltitudeVelocity</td><td>43</td><td>1D World Distance</td><td>How fast this actor ascends or descends when using vertical take off/landing. </td></tr>
+<tr><td>TakeoffSound</td><td></td><td>String</td><td>Sound to play when the actor is taking off. </td></tr>
+<tr><td>LandingSound</td><td></td><td>String</td><td>Sound to play when the actor is landing. </td></tr>
 </table>
 
 ### AttackBomber
@@ -680,12 +690,12 @@ Tag trait for `SupplyTruck` actors.
 <tr><td>Guns</td><td>secondary</td><td>String</td><td>Armament name </td></tr>
 <tr><td>FacingTolerance</td><td>2</td><td>Integer</td><td></td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
-<tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
-<tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
+<tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
+<tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -696,12 +706,12 @@ Tag trait for `SupplyTruck` actors.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
-<tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
-<tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
+<tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
+<tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -713,12 +723,12 @@ Tag trait for `SupplyTruck` actors.
 <tr><td>AttackTurnDelay</td><td>50</td><td>Integer</td><td>Delay, in game ticks, before turning to attack. </td></tr>
 <tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
-<tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
-<tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
+<tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
+<tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -737,61 +747,8 @@ Causes aircraft husks that are spawned in the air to crash to the ground.
 ### FlyAwayOnIdle
 Leave the map when idle.
 
-### Helicopter
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>LandWhenIdle</td><td>True</td><td>Boolean</td><td>Allow the helicopter land after it has no more commands. </td></tr>
-<tr><td>TurnToLand</td><td>False</td><td>Boolean</td><td>Allow the helicopter turn before landing. </td></tr>
-<tr><td>LandAltitude</td><td>0</td><td>1D World Distance</td><td></td></tr>
-<tr><td>AltitudeVelocity</td><td>43</td><td>1D World Distance</td><td>How fast the helicopter ascends or descends. </td></tr>
-<tr><td>TakeoffSound</td><td></td><td>String</td><td></td></tr>
-<tr><td>LandingSound</td><td></td><td>String</td><td></td></tr>
-<tr><td>CruiseAltitude</td><td>1280</td><td>1D World Distance</td><td></td></tr>
-<tr><td>IdealSeparation</td><td>1706</td><td>1D World Distance</td><td></td></tr>
-<tr><td>Repulsable</td><td>True</td><td>Boolean</td><td>Whether the aircraft can be repulsed. </td></tr>
-<tr><td>RepulsionSpeed</td><td>-1</td><td>Integer</td><td>The speed at which the aircraft is repulsed from other aircraft. Specify -1 for normal movement speed. </td></tr>
-<tr><td>RepairBuildings</td><td>fix</td><td>Multiple String</td><td></td></tr>
-<tr><td>RearmBuildings</td><td>hpad, afld</td><td>Multiple String</td><td></td></tr>
-<tr><td>InitialFacing</td><td>0</td><td>Integer</td><td></td></tr>
-<tr><td>ROT</td><td>255</td><td>Integer</td><td></td></tr>
-<tr><td>Speed</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>LandableTerrainTypes</td><td></td><td>Multiple String</td><td></td></tr>
-<tr><td>MoveIntoShroud</td><td>True</td><td>Boolean</td><td>Can the actor be ordered to move in to shroud? </td></tr>
-<tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
-</table>
-
-### Plane
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>MaximumPitch</td><td>28</td><td>1D World Angle</td><td></td></tr>
-<tr><td>CruiseAltitude</td><td>1280</td><td>1D World Distance</td><td></td></tr>
-<tr><td>IdealSeparation</td><td>1706</td><td>1D World Distance</td><td></td></tr>
-<tr><td>Repulsable</td><td>True</td><td>Boolean</td><td>Whether the aircraft can be repulsed. </td></tr>
-<tr><td>RepulsionSpeed</td><td>-1</td><td>Integer</td><td>The speed at which the aircraft is repulsed from other aircraft. Specify -1 for normal movement speed. </td></tr>
-<tr><td>RepairBuildings</td><td>fix</td><td>Multiple String</td><td></td></tr>
-<tr><td>RearmBuildings</td><td>hpad, afld</td><td>Multiple String</td><td></td></tr>
-<tr><td>InitialFacing</td><td>0</td><td>Integer</td><td></td></tr>
-<tr><td>ROT</td><td>255</td><td>Integer</td><td></td></tr>
-<tr><td>Speed</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>LandableTerrainTypes</td><td></td><td>Multiple String</td><td></td></tr>
-<tr><td>MoveIntoShroud</td><td>True</td><td>Boolean</td><td>Can the actor be ordered to move in to shroud? </td></tr>
-<tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
-</table>
-
 ### ReturnOnIdle
 Return to a player owned RearmBuildings. If none available, head back to base and circle over it.
-
-### TargetableAircraft
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>GroundedTargetTypes</td><td></td><td>Multiple String</td><td></td></tr>
-<tr><td>TargetTypes</td><td></td><td>Multiple String</td><td>Target type. Used for filtering (in)valid targets. </td></tr>
-<tr><td>RequiresForceFire</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
-<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
-<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
-<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
-</table>
 
 ### AmmoPool
 Actor has a limited amount of ammo, after using it all the actor must reload in some way.
@@ -835,7 +792,11 @@ Requires trait: [`AttackBase`](#attackbase).
 <tr><td>MuzzleSequence</td><td></td><td>String</td><td>Muzzle flash sequence to render </td></tr>
 <tr><td>MuzzlePalette</td><td>effect</td><td>String</td><td>Palette to render Muzzle flash sequence in </td></tr>
 <tr><td>MuzzleSplitFacings</td><td>0</td><td>Integer</td><td>Use multiple muzzle images if non-zero </td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>TargetStances</td><td>Enemy</td><td>Stance</td><td></td></tr>
+<tr><td>ForceTargetStances</td><td>Enemy, Neutral, Ally</td><td>Stance</td><td></td></tr>
+<tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
+<tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -846,6 +807,10 @@ Used to define weapon efficiency modifiers with different percentages per Type.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Type</td><td></td><td>String</td><td></td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### AttackCharge
@@ -858,12 +823,12 @@ Charges up before being able to attack.
 <tr><td>ChargeDelay</td><td>3</td><td>Integer</td><td>Delay between charge attacks (in ticks). </td></tr>
 <tr><td>ChargeAudio</td><td></td><td>String</td><td>Sound to play when actor charges. </td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
-<tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
-<tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
+<tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
+<tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -874,12 +839,12 @@ Actor will follow units until in range to attack them.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
-<tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
-<tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
+<tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
+<tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -891,12 +856,12 @@ Unit got to face the target
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
-<tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
-<tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
+<tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
+<tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -913,31 +878,12 @@ Requires trait: [`Cargo`](#cargo).
 <tr><td>PortCones</td><td><em>(required)</em></td><td>Multiple 1D World Angle</td><td>Fire port yaw cone angle. </td></tr>
 <tr><td>MuzzlePalette</td><td>effect</td><td>String</td><td></td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
-<tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
-<tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
+<tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
+<tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
-<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
-<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
-<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
-</table>
-
-### AttackMedic
-Give the unit a "heal-weapon" that attacks friendly targets if they are damaged.
-It conflicts with any other weapon or Attack*: trait because it will hurt friendlies during the
-heal process then. It also won't work with buildings (use RepairsUnits: for them)
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
-<tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
-<tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
-<tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
-<tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
-<tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -947,12 +893,12 @@ heal process then. It also won't work with buildings (use RepairsUnits: for them
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
-<tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
-<tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
+<tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
+<tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -965,12 +911,12 @@ Requires trait: [`Turreted`](#turreted).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
-<tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
-<tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
+<tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
+<tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -996,11 +942,6 @@ Provides access to the attack-move command, which will make the actor automatica
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
 </table>
 
-### AutoHeal
-Used together with AttackMedic: to make the healer do it's job automatically to nearby units.
-
-Requires trait: [`AttackBase`](#attackbase).
-
 ### AutoTarget
 The actor will automatically engage the enemy when it is in range.
 
@@ -1009,7 +950,8 @@ Requires trait: [`AttackBase`](#attackbase).
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>AllowMovement</td><td>True</td><td>Boolean</td><td>It will try to hunt down the enemy if it is not set to defend. </td></tr>
 <tr><td>ScanRadius</td><td>-1</td><td>Integer</td><td>Set to a value >1 to override weapons maximum range for this. </td></tr>
-<tr><td>InitialStance</td><td>AttackAnything</td><td>UnitStance</td><td>Possible values are HoldFire, ReturnFire, Defend and AttackAnything. </td></tr>
+<tr><td>InitialStanceAI</td><td>AttackAnything</td><td>UnitStance</td><td>Possible values are HoldFire, ReturnFire, Defend and AttackAnything. Used for computer-controlled players, both Lua-scripted and regular Skirmish AI alike. </td></tr>
+<tr><td>InitialStance</td><td>Defend</td><td>UnitStance</td><td>Possible values are HoldFire, ReturnFire, Defend and AttackAnything. Used for human players. </td></tr>
 <tr><td>EnableStances</td><td>True</td><td>Boolean</td><td>Allow the player to change the unit stance. </td></tr>
 <tr><td>MinimumScanTimeInterval</td><td>3</td><td>Integer</td><td>Ticks to wait until next AutoTarget: attempt. </td></tr>
 <tr><td>MaximumScanTimeInterval</td><td>8</td><td>Integer</td><td>Ticks to wait until next AutoTarget: attempt. </td></tr>
@@ -1022,12 +964,28 @@ Will not get automatically targeted by enemy (like walls)
 
 ### BlocksProjectiles
 This actor blocks bullets and missiles with 'Blockable' property.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Height</td><td>1024</td><td>1D World Distance</td><td></td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
+</table>
+
+### BodyOrientation
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>QuantizedFacings</td><td>-1</td><td>Integer</td><td>Number of facings for gameplay calculations. -1 indicates auto-detection from another trait </td></tr>
+<tr><td>CameraPitch</td><td>113</td><td>1D World Angle</td><td>Camera pitch for rotation calculations </td></tr>
+<tr><td>UseClassicPerspectiveFudge</td><td>True</td><td>Boolean</td><td>Fudge the coordinate system angles like the early games. </td></tr>
+</table>
 
 ### Buildable
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Prerequisites</td><td></td><td>Multiple String</td><td>The prerequisite names that must be available before this can be built. This can be prefixed with ! to invert the prerequisite (disabling production if the prerequisite is available) and/or ~ to hide the actor from the production palette if the prerequisite is not available. Prerequisites are granted by actors with the ProvidesPrerequisite trait. </td></tr>
-<tr><td>Queue</td><td></td><td>Multiple String</td><td>Production queue(s) that can produce this. </td></tr>
+<tr><td>Queue</td><td></td><td>Set of String</td><td>Production queue(s) that can produce this. </td></tr>
 <tr><td>BuildAtProductionType</td><td></td><td>String</td><td>Override the production structure type (from the Production Produces list) that this unit should be built at. </td></tr>
 <tr><td>BuildLimit</td><td>0</td><td>Integer</td><td>Disable production when there are more than this many of this actor on the battlefield. Set to 0 to disable. </td></tr>
 <tr><td>ForceFaction</td><td></td><td>String</td><td>Force a specific faction variant, overriding the faction of the producing actor. </td></tr>
@@ -1042,7 +1000,7 @@ Tag trait for construction yard and MCVs. Used by the cycle bases hotkey to iden
 Limits the zone where buildings can be constructed to a radius around this actor.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Range</td><td>10</td><td>Integer</td><td></td></tr>
+<tr><td>Range</td><td>10240</td><td>1D World Distance</td><td></td></tr>
 <tr><td>Cooldown</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>InitialDelay</td><td>0</td><td>Integer</td><td></td></tr>
 </table>
@@ -1083,7 +1041,7 @@ Remove this trait to limit base-walking by cheap or defensive buildings.
 ### Building
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>TerrainTypes</td><td></td><td>Multiple String</td><td>Where you are allowed to place the building (Water, Clear, ...) </td></tr>
+<tr><td>TerrainTypes</td><td></td><td>Set of String</td><td>Where you are allowed to place the building (Water, Clear, ...) </td></tr>
 <tr><td>Adjacent</td><td>2</td><td>Integer</td><td>The range to the next building it can be constructed. Set it higher for walls. </td></tr>
 <tr><td>Footprint</td><td>x</td><td>String</td><td>x means space it blocks, _ is a part that is passable by actors. </td></tr>
 <tr><td>Dimensions</td><td>1,1</td><td>2D Cell Vector</td><td></td></tr>
@@ -1122,14 +1080,14 @@ Place the second actor in line to build more of the same at once (used for walls
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Range</td><td>5</td><td>Integer</td><td>The maximum allowed length of the line. </td></tr>
-<tr><td>NodeTypes</td><td>wall</td><td>Multiple String</td><td>LineBuildNode 'Types' to attach to. </td></tr>
+<tr><td>NodeTypes</td><td>wall</td><td>Set of String</td><td>LineBuildNode 'Types' to attach to. </td></tr>
 </table>
 
 ### LineBuildNode
 LineBuild actors attach to LineBuildNodes.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Types</td><td>wall</td><td>Multiple String</td><td>This actor is of LineBuild 'NodeType'... </td></tr>
+<tr><td>Types</td><td>wall</td><td>Set of String</td><td>This actor is of LineBuild 'NodeType'... </td></tr>
 </table>
 
 ### PrimaryBuilding
@@ -1139,11 +1097,16 @@ Used together with ClassicProductionQueue.
 Used to waypoint units after production or repair is finished.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>RallyPoint</td><td>1,3</td><td>2D Cell Vector</td><td></td></tr>
-<tr><td>IndicatorPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
+<tr><td>Image</td><td>rallypoint</td><td>String</td><td></td></tr>
+<tr><td>FlagSequence</td><td>flag</td><td>String</td><td></td></tr>
+<tr><td>CirclesSequence</td><td>circles</td><td>String</td><td></td></tr>
+<tr><td>Palette</td><td>player</td><td>String</td><td>Custom indicator palette name </td></tr>
+<tr><td>IsPlayerPalette</td><td>True</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
+<tr><td>Offset</td><td>1,3</td><td>2D Cell Vector</td><td></td></tr>
 </table>
 
 ### Refinery
+Requires trait: [`WithSpriteBody`](#withspritebody).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>DockAngle</td><td>0</td><td>Integer</td><td>Actual harvester facing when docking, 0-255 counter-clock-wise. </td></tr>
@@ -1172,7 +1135,7 @@ Requires trait: [`Health`](#health).
 <tr><td>IndicatorSequence</td><td>repair</td><td>String</td><td></td></tr>
 <tr><td>IndicatorPalette</td><td></td><td>String</td><td>Overrides the IndicatorPalettePrefix. </td></tr>
 <tr><td>IndicatorPalettePrefix</td><td>player</td><td>String</td><td>Suffixed by the interal repairing player name. </td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -1191,14 +1154,6 @@ Requires trait: [`Health`](#health).
 ### Reservable
 Reserve landing places for aircraft.
 
-### TargetableBuilding
-Requires trait: [`Building`](#building).
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>TargetTypes</td><td><em>(required)</em></td><td>Multiple String</td><td></td></tr>
-<tr><td>RequiresForceFire</td><td>False</td><td>Boolean</td><td></td></tr>
-</table>
-
 ### Burns
 This actor will play a fire animation over its body and take damage over time.
 
@@ -1213,11 +1168,12 @@ Requires trait: [`RenderSprites`](#rendersprites).
 ### C4Demolition
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>C4Delay</td><td>45</td><td>Integer</td><td>Delay to demolish the target once the C4 is planted.Measured in game ticks. Default is 1.8 seconds. </td></tr>
-<tr><td>Flashes</td><td>3</td><td>Integer</td><td>Number of times to flash the target </td></tr>
-<tr><td>FlashesDelay</td><td>4</td><td>Integer</td><td>Delay before the flashing starts </td></tr>
-<tr><td>FlashInterval</td><td>4</td><td>Integer</td><td>Interval between each flash </td></tr>
-<tr><td>FlashDuration</td><td>3</td><td>Integer</td><td>Duration of each flash </td></tr>
+<tr><td>C4Delay</td><td>45</td><td>Integer</td><td>Delay to demolish the target once the C4 is planted. Measured in game ticks. Default is 1.8 seconds. </td></tr>
+<tr><td>Flashes</td><td>3</td><td>Integer</td><td>Number of times to flash the target. </td></tr>
+<tr><td>FlashesDelay</td><td>4</td><td>Integer</td><td>Delay before the flashing starts. </td></tr>
+<tr><td>FlashInterval</td><td>4</td><td>Integer</td><td>Interval between each flash. </td></tr>
+<tr><td>FlashDuration</td><td>3</td><td>Integer</td><td>Duration of each flash. </td></tr>
+<tr><td>EnterBehaviour</td><td>Exit</td><td>EnterBehaviour</td><td>Behaviour when entering the structure. Possible values are Exit, Suicide, Dispose. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td>Voice string when planting explosive charges. </td></tr>
 </table>
 
@@ -1244,7 +1200,7 @@ This actor can be captured by a unit with Captures: trait.
 This actor can capture other actors which have the Capturable: trait.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>CaptureTypes</td><td>building</td><td>Multiple String</td><td>Types of actors that it can capture, as long as the type also exists in the Capturable Type: trait. </td></tr>
+<tr><td>CaptureTypes</td><td>building</td><td>Set of String</td><td>Types of actors that it can capture, as long as the type also exists in the Capturable Type: trait. </td></tr>
 <tr><td>Sabotage</td><td>True</td><td>Boolean</td><td>Unit will do damage to the actor instead of capturing it. Unit is destroyed when sabotaging. </td></tr>
 <tr><td>SabotageHPRemoval</td><td>0.5</td><td>Real Number</td><td>Only used if Sabotage=true. Sabotage damage expressed as a percentage of enemy health removed. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
@@ -1256,10 +1212,10 @@ This actor can transport Passenger actors.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>MaxWeight</td><td>0</td><td>Integer</td><td>The maximum sum of Passenger.Weight that this actor can support. </td></tr>
 <tr><td>PipCount</td><td>0</td><td>Integer</td><td>Number of pips to display when this actor is selected. </td></tr>
-<tr><td>Types</td><td></td><td>Multiple String</td><td>`Passenger.CargoType`s that can be loaded into this actor. </td></tr>
+<tr><td>Types</td><td></td><td>Set of String</td><td>`Passenger.CargoType`s that can be loaded into this actor. </td></tr>
 <tr><td>InitialUnits</td><td></td><td>Multiple String</td><td>A list of actor types that are initially spawned into this actor. </td></tr>
 <tr><td>EjectOnSell</td><td>True</td><td>Boolean</td><td>When this actor is sold should all of its passengers be unloaded? </td></tr>
-<tr><td>UnloadTerrainTypes</td><td></td><td>Multiple String</td><td>Terrain types that this actor is allowed to eject actors onto. Leave empty for all terrain types. </td></tr>
+<tr><td>UnloadTerrainTypes</td><td></td><td>Set of String</td><td>Terrain types that this actor is allowed to eject actors onto. Leave empty for all terrain types. </td></tr>
 <tr><td>UnloadVoice</td><td>Action</td><td>String</td><td>Voice to play when ordered to unload the passengers. </td></tr>
 <tr><td>PassengerFacing</td><td>128</td><td>Integer</td><td>Which direction the passenger will face (relative to the transport) when unloading. </td></tr>
 <tr><td>UnloadCursor</td><td>deploy</td><td>String</td><td>Cursor to display when able to unload the passengers. </td></tr>
@@ -1290,8 +1246,10 @@ This unit can cloak and uncloak in specific situations.
 <tr><td>CloakSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>UncloakSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>Palette</td><td>cloak</td><td>String</td><td></td></tr>
-<tr><td>CloakTypes</td><td>Cloak</td><td>Multiple String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>CloakTypes</td><td>Cloak</td><td>Set of String</td><td></td></tr>
+<tr><td>WhileCloakedUpgrades</td><td></td><td>Multiple String</td><td>The upgrades to grant to self while cloaked. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -1305,7 +1263,7 @@ Requires trait: [`RenderSprites`](#rendersprites).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Lifetime</td><td>0</td><td>Integer</td><td>Length of time (in seconds) until the crate gets removed automatically. A value of zero disables auto-removal. </td></tr>
-<tr><td>TerrainTypes</td><td></td><td>Multiple String</td><td>Allowed to land on. </td></tr>
+<tr><td>TerrainTypes</td><td></td><td>Set of String</td><td>Allowed to land on. </td></tr>
 <tr><td>CrushClass</td><td>crate</td><td>String</td><td>Define actors that can collect crates by setting this into the Crushes field from the Mobile trait. </td></tr>
 </table>
 
@@ -1329,8 +1287,8 @@ Creates duplicates of the actor that collects the crate.
 <tr><td>MinAmount</td><td>1</td><td>Integer</td><td>The minimum number of duplicates to make. Overrules MaxDuplicatesWorth. </td></tr>
 <tr><td>MaxDuplicateValue</td><td>-1</td><td>Integer</td><td>The maximum total value allowed for the duplicates. Duplication stops if the total worth will exceed this number. -1 = no limit </td></tr>
 <tr><td>MaxRadius</td><td>4</td><td>Integer</td><td>The maximum radius (in cells) that duplicates can be spawned. </td></tr>
-<tr><td>ValidTargets</td><td>Ground, Water</td><td>Multiple String</td><td>The list of unit target types we are allowed to duplicate. </td></tr>
-<tr><td>ValidRaces</td><td></td><td>Multiple String</td><td>Which races this crate action can occur for. </td></tr>
+<tr><td>ValidTargets</td><td>Ground, Water</td><td>Set of String</td><td>The list of unit target types we are allowed to duplicate. </td></tr>
+<tr><td>ValidFactions</td><td></td><td>Set of String</td><td>Which factions this crate action can occur for. </td></tr>
 <tr><td>Owner</td><td></td><td>String</td><td>Is the new duplicates given to a specific owner, regardless of whom collected it? </td></tr>
 <tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
 <tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
@@ -1377,7 +1335,7 @@ Adjust selection shares when player has no base.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>NoBaseSelectionShares</td><td>1000</td><td>Integer</td><td>The selection shares to use if the collector has no base. </td></tr>
 <tr><td>Units</td><td><em>(required)</em></td><td>Multiple String</td><td>The list of units to spawn. </td></tr>
-<tr><td>ValidRaces</td><td></td><td>Multiple String</td><td>Races that are allowed to trigger this action </td></tr>
+<tr><td>ValidFactions</td><td></td><td>Set of String</td><td>Factions that are allowed to trigger this action. </td></tr>
 <tr><td>Owner</td><td></td><td>String</td><td>Override the owner of the newly spawned unit: e.g. Creeps or Neutral </td></tr>
 <tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
 <tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
@@ -1393,7 +1351,7 @@ Spawns units when collected.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Units</td><td><em>(required)</em></td><td>Multiple String</td><td>The list of units to spawn. </td></tr>
-<tr><td>ValidRaces</td><td></td><td>Multiple String</td><td>Races that are allowed to trigger this action </td></tr>
+<tr><td>ValidFactions</td><td></td><td>Set of String</td><td>Factions that are allowed to trigger this action. </td></tr>
 <tr><td>Owner</td><td></td><td>String</td><td>Override the owner of the newly spawned unit: e.g. Creeps or Neutral </td></tr>
 <tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
 <tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
@@ -1438,6 +1396,7 @@ Heals all actors that belong to the owner of the collector.
 Hides the entire map in shroud.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>IncludeAllies</td><td>False</td><td>Boolean</td><td>Should the map also be hidden for the allies of the collector's owner? </td></tr>
 <tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
 <tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
 <tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
@@ -1467,7 +1426,7 @@ Gives experience levels to the collector.
 Reveals the entire map.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>IncludeAllies</td><td>False</td><td>Boolean</td><td>Should the map also be revealed for the allies of the collector's owner. </td></tr>
+<tr><td>IncludeAllies</td><td>False</td><td>Boolean</td><td>Should the map also be revealed for the allies of the collector's owner? </td></tr>
 <tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
 <tr><td>Effect</td><td></td><td>String</td><td>An animation defined in sequence yaml(s) to draw. </td></tr>
 <tr><td>Palette</td><td>effect</td><td>String</td><td>Palette to draw the animation in. </td></tr>
@@ -1503,7 +1462,7 @@ This actor is crushable.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>CrushSound</td><td></td><td>String</td><td>Sound to play when being crushed. </td></tr>
-<tr><td>CrushClasses</td><td>infantry</td><td>Multiple String</td><td>Which crush classes does this actor belong to. </td></tr>
+<tr><td>CrushClasses</td><td>infantry</td><td>Set of String</td><td>Which crush classes does this actor belong to. </td></tr>
 <tr><td>WarnProbability</td><td>75</td><td>Integer</td><td>Probability of mobile actors noticing and evading a crush attempt. </td></tr>
 <tr><td>CrushedByFriendlies</td><td>False</td><td>Boolean</td><td>Will friendly units just crush me instead of pathing around. </td></tr>
 </table>
@@ -1516,9 +1475,7 @@ Overrides the build time calculated by actor value.
 </table>
 
 ### CustomSelectionSize
-Special case trait for unselectable actors that need to define targetable area bounds
-for special cases like C4, engineer repair and tooltips.
-Examples: bridge huts and crates.
+Special case trait for actors that need to define targetable area and screen map bounds manually.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>CustomBounds</td><td><em>(required)</em></td><td>Multiple Integer</td><td></td></tr>
@@ -1542,9 +1499,9 @@ Handle demolitions from C4 explosives.
 Actor can reveal Cloak actors in a specified range.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>CloakTypes</td><td>Cloak</td><td>Multiple String</td><td>Specific cloak classifications I can reveal. </td></tr>
-<tr><td>Range</td><td>5</td><td>Integer</td><td>Measured in cells. </td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>CloakTypes</td><td>Cloak</td><td>Set of String</td><td>Specific cloak classifications I can reveal. </td></tr>
+<tr><td>Range</td><td>5120</td><td>1D World Distance</td><td></td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -1569,7 +1526,7 @@ Spawn new actors when sold.
 <tr><td>ValuePercent</td><td>40</td><td>Real Number</td><td></td></tr>
 <tr><td>MinHpPercent</td><td>30</td><td>Real Number</td><td></td></tr>
 <tr><td>ActorTypes</td><td>e1</td><td>Multiple String</td><td>Be sure to use lowercase. Default value is "e1". </td></tr>
-<tr><td>Races</td><td></td><td>Multiple String</td><td>Spawns actors only if the selling player's race is in this list.Leave empty to allow all races by default. </td></tr>
+<tr><td>Factions</td><td></td><td>Set of String</td><td>Spawns actors only if the selling player's faction is in this list. Leave empty to allow all factions by default. </td></tr>
 </table>
 
 ### EngineerRepair
@@ -1584,13 +1541,16 @@ Eligible for instant repair.
 
 ### Explodes
 This actor explodes when killed.
+
+Requires trait: [`Health`](#health).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Weapon</td><td>UnitExplode</td><td>String</td><td>Weapon to use for explosion if ammo/payload is loaded. </td></tr>
+<tr><td>Weapon</td><td><em>(required)</em></td><td>String</td><td>Weapon to use for explosion if ammo/payload is loaded. </td></tr>
 <tr><td>EmptyWeapon</td><td>UnitExplode</td><td>String</td><td>Weapon to use for explosion if no ammo/payload is loaded. </td></tr>
 <tr><td>LoadedChance</td><td>100</td><td>Integer</td><td>Chance that the explosion will use Weapon if the actor has ammo/payload. </td></tr>
 <tr><td>Chance</td><td>100</td><td>Integer</td><td>Chance that this actor will explode at all. </td></tr>
-<tr><td>DeathType</td><td></td><td>Multiple String</td><td>DeathType(s) to apply upon explosion. </td></tr>
+<tr><td>DamageThreshold</td><td>0</td><td>Integer</td><td>Health level at which actor will explode. </td></tr>
+<tr><td>DeathType</td><td></td><td>Set of String</td><td>DeathType(s) to apply upon explosion. </td></tr>
 </table>
 
 ### ExternalCapturable
@@ -1613,7 +1573,7 @@ Requires trait: [`ExternalCapturable`](#externalcapturable).
 This actor can capture other actors which have the ExternalCapturable: trait.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>CaptureTypes</td><td>building</td><td>Multiple String</td><td>Types of actors that it can capture, as long as the type also exists in the ExternalCapturable Type: trait. </td></tr>
+<tr><td>CaptureTypes</td><td>building</td><td>Set of String</td><td>Types of actors that it can capture, as long as the type also exists in the ExternalCapturable Type: trait. </td></tr>
 <tr><td>ConsumeActor</td><td>False</td><td>Boolean</td><td>Destroy the unit after capturing. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
 </table>
@@ -1667,14 +1627,14 @@ The player can give this unit the order to follow and protect friendly units wit
 This unit can be guarded (followed and protected) by a Guard unit.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Range</td><td>2</td><td>Integer</td><td>Maximum range that guarding actors will maintain. Measured in cells. </td></tr>
+<tr><td>Range</td><td>2048</td><td>1D World Distance</td><td>Maximum range that guarding actors will maintain. </td></tr>
 </table>
 
 ### Harvester
 Requires trait: [`Mobile`](#mobile).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>DeliveryBuildings</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>DeliveryBuildings</td><td></td><td>Set of String</td><td></td></tr>
 <tr><td>SearchForDeliveryBuildingDelay</td><td>125</td><td>Integer</td><td>How long (in ticks) to wait until (re-)checking for a nearby available DeliveryBuilding if not yet linked to one. </td></tr>
 <tr><td>UnblockCell</td><td>0,4</td><td>2D Cell Vector</td><td>Cell to move to when automatically unblocking DeliveryBuilding. </td></tr>
 <tr><td>Capacity</td><td>28</td><td>Integer</td><td>How much resources it can carry. </td></tr>
@@ -1682,13 +1642,21 @@ Requires trait: [`Mobile`](#mobile).
 <tr><td>UnloadTicksPerBale</td><td>4</td><td>Integer</td><td>How fast it can dump it's carryage. </td></tr>
 <tr><td>PipCount</td><td>7</td><td>Integer</td><td>How many squares to show the fill level. </td></tr>
 <tr><td>HarvestFacings</td><td>0</td><td>Integer</td><td></td></tr>
-<tr><td>Resources</td><td></td><td>Multiple String</td><td>Which resources it can harvest. </td></tr>
+<tr><td>Resources</td><td></td><td>Set of String</td><td>Which resources it can harvest. </td></tr>
 <tr><td>FullyLoadedSpeed</td><td>85</td><td>Integer</td><td>Percentage of maximum speed when fully loaded. </td></tr>
 <tr><td>SearchOnCreation</td><td>True</td><td>Boolean</td><td>Automatically scan for resources when created. </td></tr>
 <tr><td>SearchFromProcRadius</td><td>24</td><td>Integer</td><td>Initial search radius (in cells) from the refinery that created us. </td></tr>
 <tr><td>SearchFromOrderRadius</td><td>12</td><td>Integer</td><td>Search radius (in cells) from the last harvest order location to find more resources. </td></tr>
 <tr><td>HarvestVoice</td><td>Action</td><td>String</td><td></td></tr>
 <tr><td>DeliverVoice</td><td>Action</td><td>String</td><td></td></tr>
+</table>
+
+### Health
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>HP</td><td>0</td><td>Integer</td><td>HitPoints </td></tr>
+<tr><td>Radius</td><td>426</td><td>1D World Distance</td><td>Physical size of the unit used for damage calculations. Impacts within this radius apply full damage. </td></tr>
+<tr><td>NotifyAppliedDamage</td><td>True</td><td>Boolean</td><td>Trigger interfaces such as AnnounceOnKill? </td></tr>
 </table>
 
 ### Huntable
@@ -1698,7 +1666,7 @@ This actor can be targeted by the Hunt activity.
 Spawns remains of a husk actor with the correct facing.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>AllowedTerrain</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>AllowedTerrain</td><td></td><td>Set of String</td><td></td></tr>
 </table>
 
 ### IgnoresCloak
@@ -1727,12 +1695,14 @@ Requires trait: [`Mobile`](#mobile).
 
 ### TakeCover
 Make the unit go prone when under attack, in an attempt to reduce damage.
+
+Requires trait: [`BodyOrientation`](#bodyorientation).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ProneTime</td><td>100</td><td>Integer</td><td>How long (in ticks) the actor remains prone. </td></tr>
 <tr><td>SpeedModifier</td><td>50</td><td>Integer</td><td>Prone movement speed as a percentage of the normal speed. </td></tr>
-<tr><td>DamageTriggers</td><td><em>(required)</em></td><td>Multiple String</td><td>Damage types that trigger prone state. Defined on the warheads. </td></tr>
-<tr><td>DamageModifiers</td><td>(Collection)</td><td>Dictionary<String,Integer></td><td>Damage modifiers for each damage type (defined on the warheads) while the unit is prone. </td></tr>
+<tr><td>DamageTriggers</td><td><em>(required)</em></td><td>Set of String</td><td>Damage types that trigger prone state. Defined on the warheads. </td></tr>
+<tr><td>DamageModifiers</td><td></td><td>Dictionary<String,Integer></td><td>Damage modifiers for each damage type (defined on the warheads) while the unit is prone. </td></tr>
 <tr><td>ProneOffset</td><td>85,0,-171</td><td>3D World Vector</td><td></td></tr>
 <tr><td>ProneSequencePrefix</td><td>prone-</td><td>String</td><td></td></tr>
 <tr><td>Turret</td><td>primary</td><td>String</td><td></td></tr>
@@ -1752,7 +1722,7 @@ Make the unit go prone when under attack, in an attempt to reduce damage.
 ### JamsMissiles
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Range</td><td>0</td><td>Integer</td><td></td></tr>
+<tr><td>Range</td><td>0</td><td>1D World Distance</td><td></td></tr>
 <tr><td>AlliedMissiles</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>Chance</td><td>100</td><td>Integer</td><td></td></tr>
 </table>
@@ -1761,7 +1731,7 @@ Make the unit go prone when under attack, in an attempt to reduce damage.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>RemoveInstead</td><td>False</td><td>Boolean</td><td>Remove the actor from the world (and destroy it) instead of killing it. </td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -1772,7 +1742,7 @@ Unit is able to move.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>TerrainSpeeds</td><td><em>(required)</em></td><td>Dictionary<String,TerrainInfo></td><td>Set Water: 0 for ground units and lower the value on rough terrain. </td></tr>
-<tr><td>Crushes</td><td></td><td>Multiple String</td><td>e.g. crate, wall, infantry </td></tr>
+<tr><td>Crushes</td><td></td><td>Set of String</td><td>e.g. crate, wall, infantry </td></tr>
 <tr><td>WaitAverage</td><td>5</td><td>Integer</td><td></td></tr>
 <tr><td>WaitSpread</td><td>2</td><td>Integer</td><td></td></tr>
 <tr><td>InitialFacing</td><td>0</td><td>Integer</td><td></td></tr>
@@ -1825,7 +1795,7 @@ Display a colored overlay when a timed upgrade is active.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Palette</td><td>invuln</td><td>String</td><td>Palette to use when rendering the overlay </td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -1853,6 +1823,15 @@ The firepower of this actor is multiplied based on upgrade level if specified.
 
 ### InaccuracyMultiplier
 The inaccuracy of this actor is multipled based on upgrade level if specified.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>Accepted upgrade types. </td></tr>
+<tr><td>BaseLevel</td><td>1</td><td>Integer</td><td>The lowest upgrade level using the scale. </td></tr>
+<tr><td>Modifier</td><td><em>(required)</em></td><td>Multiple Integer</td><td>Percentages to apply with the first being applied at the base level. Repeat last entry to accept time extensions. If no upgrade types are specified, then the first/only modifier is always applied. </td></tr>
+</table>
+
+### RangeMultiplier
+Range of this actor is multiplied based on upgrade level.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>Accepted upgrade types. </td></tr>
@@ -1891,7 +1870,7 @@ Actors with this trait must be destroyed for a game to end.
 Used for bursted one-colored whole screen effects. Add this to the world actor.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>ExcludePalettes</td><td>cursor, chrome, colorpicker, fog, shroud</td><td>Multiple String</td><td></td></tr>
+<tr><td>ExcludePalettes</td><td>cursor, chrome, colorpicker, fog, shroud</td><td>Set of String</td><td></td></tr>
 <tr><td>Length</td><td>20</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>Color</td><td>255,255,255,255</td><td>Color</td><td></td></tr>
 <tr><td>Type</td><td></td><td>String</td><td>Set this when using multiple independent flash effects. </td></tr>
@@ -1901,8 +1880,8 @@ Used for bursted one-colored whole screen effects. Add this to the world actor.
 Used for day/night effects.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>ExcludePalettes</td><td>cursor, chrome, colorpicker, fog, shroud, alpha</td><td>Multiple String</td><td>Do not modify graphics that use any palette in this list. </td></tr>
-<tr><td>ExcludePalettePrefixes</td><td></td><td>Multiple String</td><td>Do not modify graphics that start with these letters. </td></tr>
+<tr><td>ExcludePalettes</td><td>cursor, chrome, colorpicker, fog, shroud, alpha</td><td>Set of String</td><td>Do not modify graphics that use any palette in this list. </td></tr>
+<tr><td>ExcludePalettePrefixes</td><td></td><td>Set of String</td><td>Do not modify graphics that start with these letters. </td></tr>
 <tr><td>Red</td><td>1</td><td>Real Number</td><td></td></tr>
 <tr><td>Green</td><td>1</td><td>Real Number</td><td></td></tr>
 <tr><td>Blue</td><td>1</td><td>Real Number</td><td></td></tr>
@@ -1918,11 +1897,17 @@ Fades the world from/to black at the start/end of the game, and can (optionally)
 <tr><td>MenuEffect</td><td>None</td><td>EffectType</td><td>Effect style to fade to when opening the in-game menu. Accepts values of None, Black or Desaturated. </td></tr>
 </table>
 
-### WaterPaletteRotation
-Palette effect used for sprinkle "animations" on terrain tiles.
+### RotationPaletteEffect
+Palette effect used for sprinkle "animations".
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>ExcludePalettes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>Palettes</td><td></td><td>Set of String</td><td>Defines to which palettes this effect should be applied to. If none specified, it applies to all palettes not explicitly excluded. </td></tr>
+<tr><td>Tilesets</td><td></td><td>Set of String</td><td>Defines for which tileset IDs this effect should be loaded. If none specified, it applies to all tileset IDs not explicitly excluded. </td></tr>
+<tr><td>ExcludePalettes</td><td></td><td>Set of String</td><td>Defines which palettes should be excluded from this effect. </td></tr>
+<tr><td>ExcludeTilesets</td><td></td><td>Set of String</td><td>Don't apply the effect for these tileset IDs. </td></tr>
+<tr><td>RotationBase</td><td>96</td><td>Integer</td><td>Palette index of first RotationRange color. </td></tr>
+<tr><td>RotationRange</td><td>7</td><td>Integer</td><td>Range of colors to rotate. </td></tr>
+<tr><td>RotationStep</td><td>0.25</td><td>Real Number</td><td>Step towards next color index per tick. </td></tr>
 </table>
 
 ### ParaDrop
@@ -1994,7 +1979,7 @@ Requires traits: [`PlayerResources`](#playerresources), [`PowerManager`](#powerm
 <tr><td>BuildTimeSpeedReduction</td><td>100, 85, 75, 65, 60, 55, 50</td><td>Multiple Integer</td><td>Every time another production building of the same queue is contructed, the build times of all actors in the queue decreased by a percentage of the original time. </td></tr>
 <tr><td>Type</td><td><em>(required)</em></td><td>String</td><td>What kind of production will be added (e.g. Building, Infantry, Vehicle, ...) </td></tr>
 <tr><td>Group</td><td></td><td>String</td><td>Group queues from separate buildings together into the same tab. </td></tr>
-<tr><td>Race</td><td></td><td>Multiple String</td><td>Only enable this queue for certain factions </td></tr>
+<tr><td>Factions</td><td></td><td>Set of String</td><td>Only enable this queue for certain factions. </td></tr>
 <tr><td>Sticky</td><td>True</td><td>Boolean</td><td>Should the prerequisite remain enabled if the owner changes? </td></tr>
 <tr><td>BuildSpeed</td><td>0.4</td><td>Real Number</td><td>This value is used to translate the unit cost into build time. </td></tr>
 <tr><td>LowPowerSlowdown</td><td>3</td><td>Integer</td><td>The build time is multiplied with this value on low power. </td></tr>
@@ -2089,7 +2074,7 @@ at the same time. Will only work together with the Production: trait.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Type</td><td><em>(required)</em></td><td>String</td><td>What kind of production will be added (e.g. Building, Infantry, Vehicle, ...) </td></tr>
 <tr><td>Group</td><td></td><td>String</td><td>Group queues from separate buildings together into the same tab. </td></tr>
-<tr><td>Race</td><td></td><td>Multiple String</td><td>Only enable this queue for certain factions </td></tr>
+<tr><td>Factions</td><td></td><td>Set of String</td><td>Only enable this queue for certain factions. </td></tr>
 <tr><td>Sticky</td><td>True</td><td>Boolean</td><td>Should the prerequisite remain enabled if the owner changes? </td></tr>
 <tr><td>BuildSpeed</td><td>0.4</td><td>Real Number</td><td>This value is used to translate the unit cost into build time. </td></tr>
 <tr><td>LowPowerSlowdown</td><td>3</td><td>Integer</td><td>The build time is multiplied with this value on low power. </td></tr>
@@ -2105,7 +2090,7 @@ at the same time. Will only work together with the Production: trait.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Prerequisite</td><td></td><td>String</td><td>The prerequisite type that this provides. If left empty it defaults to the actor's name. </td></tr>
 <tr><td>RequiresPrerequisites</td><td></td><td>Multiple String</td><td>Only grant this prerequisite when you have these prerequisites. </td></tr>
-<tr><td>Factions</td><td></td><td>Multiple String</td><td>Only grant this prerequisite for certain factions. </td></tr>
+<tr><td>Factions</td><td></td><td>Set of String</td><td>Only grant this prerequisite for certain factions. </td></tr>
 <tr><td>ResetOnOwnerChange</td><td>False</td><td>Boolean</td><td>Should it recheck everything when it is captured? </td></tr>
 </table>
 
@@ -2163,7 +2148,7 @@ Requires trait: [`Power`](#power).
 <tr><td>IndicatorImage</td><td>poweroff</td><td>String</td><td></td></tr>
 <tr><td>IndicatorSequence</td><td>offline</td><td>String</td><td></td></tr>
 <tr><td>IndicatorPalette</td><td>chrome</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -2181,7 +2166,7 @@ Requires trait: [`DeveloperMode`](#developermode).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Amount</td><td>0</td><td>Integer</td><td>If negative, it will drain power. If positive, it will provide power. </td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -2189,6 +2174,13 @@ Requires trait: [`DeveloperMode`](#developermode).
 
 ### RequiresPower
 Needs power to operate.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
+</table>
 
 ### ScalePowerWithHealth
 Scale power amount with the current health.
@@ -2229,14 +2221,14 @@ This actor enables the radar minimap.
 When an actor with this trait is in range of an actor with ProvidesRadar, it will temporarily disable the radar minimap for the enemy player.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Range</td><td>0</td><td>Integer</td><td>Range for jamming. </td></tr>
+<tr><td>Range</td><td>0</td><td>1D World Distance</td><td>Range for jamming. </td></tr>
 </table>
 
 ### ProximityCaptor
 Actor can capture ProximityCapturable actors.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Types</td><td><em>(required)</em></td><td>Multiple String</td><td></td></tr>
+<tr><td>Types</td><td><em>(required)</em></td><td>Set of String</td><td></td></tr>
 </table>
 
 ### ProximityCapturable
@@ -2244,9 +2236,22 @@ Actor can be captured by units in a specified proximity.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Permanent</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>Range</td><td>5</td><td>Integer</td><td></td></tr>
+<tr><td>Range</td><td>5120</td><td>1D World Distance</td><td></td></tr>
 <tr><td>MustBeClear</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>CaptorTypes</td><td>Vehicle, Tank, Infantry</td><td>Multiple String</td><td></td></tr>
+<tr><td>CaptorTypes</td><td>Vehicle, Tank, Infantry</td><td>Set of String</td><td></td></tr>
+</table>
+
+### QuantizeFacingsFromSequence
+Derive facings from sprite body sequence.
+
+Requires trait: [`RenderSprites`](#rendersprites).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>idle</td><td>String</td><td>Defines sequence to derive facings from. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### RadarColorFromTerrain
@@ -2256,6 +2261,8 @@ Actor can be captured by units in a specified proximity.
 </table>
 
 ### AutoSelectionSize
+Automatically calculates the targetable area and screen map boundaries from the sprite size.
+
 Requires trait: [`RenderSprites`](#rendersprites).
 
 ### Hovers
@@ -2263,6 +2270,10 @@ Changes the visual Z position periodically.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>OffsetModifier</td><td>-43</td><td>Integer</td><td>Amount of Z axis changes in world units. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### LeavesTrails
@@ -2271,91 +2282,17 @@ Renders a sprite effect when leaving a cell.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Image</td><td></td><td>String</td><td></td></tr>
 <tr><td>Palette</td><td>effect</td><td>String</td><td></td></tr>
-<tr><td>TerrainTypes</td><td></td><td>Multiple String</td><td>Only do so when the terrain types match with the previous cell. </td></tr>
+<tr><td>TerrainTypes</td><td></td><td>Set of String</td><td>Only do so when the terrain types match with the previous cell. </td></tr>
 </table>
 
 ### ProductionBar
 Visualizes the remaining build time of actor produced here.
+
+Requires trait: [`Production`](#production).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ProductionType</td><td></td><td>String</td><td>Production queue type, for actors with multiple queues. </td></tr>
 <tr><td>Color</td><td>255,135,206,235</td><td>Color</td><td></td></tr>
-</table>
-
-### RenderBuilding
-Render trait for stationary objects that can be placed from the build palette.
-
-Requires trait: [`Building`](#building).
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>Sequence</td><td>idle</td><td>String</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>The sequence name that defines the actor sprites. Defaults to the actor name. </td></tr>
-<tr><td>RaceImages</td><td></td><td>Dictionary<String,String></td><td>A dictionary of race-specific image overrides. </td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
-</table>
-
-### RenderBuildingCharge
-Used for tesla coil and obelisk.
-
-Requires trait: [`Building`](#building).
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>ChargeSequence</td><td>active</td><td>String</td><td>Sequence to use for building charge animation. </td></tr>
-<tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>Sequence</td><td>idle</td><td>String</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>The sequence name that defines the actor sprites. Defaults to the actor name. </td></tr>
-<tr><td>RaceImages</td><td></td><td>Dictionary<String,String></td><td>A dictionary of race-specific image overrides. </td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
-</table>
-
-### RenderBuildingSilo
-Render trait for buildings that change the sprite according to the remaining resource storage capacity across all depots.
-
-Requires trait: [`Building`](#building).
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>Sequence</td><td>idle</td><td>String</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>The sequence name that defines the actor sprites. Defaults to the actor name. </td></tr>
-<tr><td>RaceImages</td><td></td><td>Dictionary<String,String></td><td>A dictionary of race-specific image overrides. </td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
-</table>
-
-### RenderBuildingTurreted
-
-Requires traits: [`Building`](#building), [`Turreted`](#turreted).
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>Sequence</td><td>idle</td><td>String</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>The sequence name that defines the actor sprites. Defaults to the actor name. </td></tr>
-<tr><td>RaceImages</td><td></td><td>Dictionary<String,String></td><td>A dictionary of race-specific image overrides. </td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
-</table>
-
-### RenderBuildingWall
-Render trait for actors that change sprites if neighbors with the same trait are present.
-
-Requires trait: [`Building`](#building).
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Type</td><td>wall</td><td>String</td><td></td></tr>
-<tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>Sequence</td><td>idle</td><td>String</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>The sequence name that defines the actor sprites. Defaults to the actor name. </td></tr>
-<tr><td>RaceImages</td><td></td><td>Dictionary<String,String></td><td>A dictionary of race-specific image overrides. </td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### RenderDetectionCircle
@@ -2379,24 +2316,12 @@ Requires trait: [`AttackBase`](#attackbase).
 <tr><td>FallbackRange</td><td>0</td><td>1D World Distance</td><td>Range to draw if no armaments are available </td></tr>
 </table>
 
-### RenderSimple
-Basic render trait for immobile actors. Deprecated, use RenderSprites + WithSpriteBody instead.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>idle</td><td>String</td><td></td></tr>
-<tr><td>Image</td><td></td><td>String</td><td>The sequence name that defines the actor sprites. Defaults to the actor name. </td></tr>
-<tr><td>RaceImages</td><td></td><td>Dictionary<String,String></td><td>A dictionary of race-specific image overrides. </td></tr>
-<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
-<tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
-<tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
-</table>
-
 ### RenderSprites
 Render trait fundament that won't work without additional With* render traits.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Image</td><td></td><td>String</td><td>The sequence name that defines the actor sprites. Defaults to the actor name. </td></tr>
-<tr><td>RaceImages</td><td></td><td>Dictionary<String,String></td><td>A dictionary of race-specific image overrides. </td></tr>
+<tr><td>FactionImages</td><td></td><td>Dictionary<String,String></td><td>A dictionary of faction-specific image overrides. </td></tr>
 <tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
 <tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
 <tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
@@ -2407,13 +2332,14 @@ Invisible during games.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Image</td><td></td><td>String</td><td>The sequence name that defines the actor sprites. Defaults to the actor name. </td></tr>
-<tr><td>RaceImages</td><td></td><td>Dictionary<String,String></td><td>A dictionary of race-specific image overrides. </td></tr>
+<tr><td>FactionImages</td><td></td><td>Dictionary<String,String></td><td>A dictionary of faction-specific image overrides. </td></tr>
 <tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
 <tr><td>PlayerPalette</td><td>player</td><td>String</td><td>Custom PlayerColorPalette: BaseName </td></tr>
 <tr><td>Scale</td><td>1</td><td>Real Number</td><td>Change the sprite image size. </td></tr>
 </table>
 
 ### RenderVoxels
+Requires trait: [`BodyOrientation`](#bodyorientation).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Image</td><td></td><td>String</td><td>Defaults to the actor name. </td></tr>
@@ -2458,7 +2384,7 @@ Requires trait: [`UpgradeManager`](#upgrademanager).
 ### WithActiveAnimation
 Replaces the idle animation of a building.
 
-Requires trait: [`RenderBuilding`](#renderbuilding).
+Requires trait: [`WithSpriteBody`](#withspritebody).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2479,13 +2405,16 @@ Requires traits: [`Armament`](#armament), [`AttackBase`](#attackbase), [`WithSpr
 ### WithBarrel
 Renders barrels for units with the Turreted trait.
 
-Requires trait: [`RenderSprites`](#rendersprites).
+Requires traits: [`Armament`](#armament), [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites), [`Turreted`](#turreted).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>barrel</td><td>String</td><td>Sequence name to use </td></tr>
-<tr><td>Armament</td><td>primary</td><td>String</td><td>Armament to use for recoil </td></tr>
-<tr><td>Barrel</td><td>first</td><td>String</td><td>Turreted 'Barrel' key to display </td></tr>
-<tr><td>LocalOffset</td><td>0,0,0</td><td>3D World Vector</td><td>Visual offset </td></tr>
+<tr><td>Sequence</td><td>barrel</td><td>String</td><td>Sequence name to use. </td></tr>
+<tr><td>Armament</td><td>primary</td><td>String</td><td>Armament to use for recoil. </td></tr>
+<tr><td>LocalOffset</td><td>0,0,0</td><td>3D World Vector</td><td>Visual offset. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### WithBuildingExplosion
@@ -2503,7 +2432,7 @@ Requires trait: [`Building`](#building).
 ### WithBuildingPlacedAnimation
 Changes the animation when the actor constructed a building.
 
-Requires trait: [`RenderSimple`](#rendersimple).
+Requires trait: [`WithSpriteBody`](#withspritebody).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>build</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2512,13 +2441,22 @@ Requires trait: [`RenderSimple`](#rendersimple).
 ### WithBuildingPlacedOverlay
 Rendered when the actor constructed a building.
 
-Requires trait: [`RenderSprites`](#rendersprites).
+Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>crane-overlay</td><td>String</td><td>Sequence name to use </td></tr>
 <tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
 <tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
 <tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
+</table>
+
+### WithChargeAnimation
+This actor displays a charge-up animation before firing.
+
+Requires traits: [`RenderSprites`](#rendersprites), [`WithSpriteBody`](#withspritebody).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>ChargeSequence</td><td>active</td><td>String</td><td>Sequence to use for charge animation. </td></tr>
 </table>
 
 ### WithChargeOverlay
@@ -2557,7 +2495,7 @@ Requires trait: [`RenderSprites`](#rendersprites).
 <tr><td>CrushedSequence</td><td></td><td>String</td><td>Sequence to play when this actor is crushed. </td></tr>
 <tr><td>CrushedSequencePalette</td><td>effect</td><td>String</td><td>The palette used for `CrushedSequence`. </td></tr>
 <tr><td>CrushedPaletteIsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom crushed animation palette is a player palette BaseName </td></tr>
-<tr><td>DeathTypes</td><td>(Collection)</td><td>Dictionary<String,Integer></td><td>Death animation to use for each damage type (defined on the warheads). Is only used if UseDeathTypeSuffix is `True`. </td></tr>
+<tr><td>DeathTypes</td><td></td><td>Dictionary<String,Integer></td><td>Death animation to use for each damage type (defined on the warheads). Is only used if UseDeathTypeSuffix is `True`. </td></tr>
 </table>
 
 ### WithDecoration
@@ -2567,13 +2505,14 @@ Displays a custom animation if conditions are satisfied.
 <tr><td>Image</td><td></td><td>String</td><td>Image used for this decoration. Defaults to the actor's type. </td></tr>
 <tr><td>Sequence</td><td></td><td>String</td><td>Sequence used for this decoration (can be animated). </td></tr>
 <tr><td>Palette</td><td>chrome</td><td>String</td><td>Palette to render the sprite in. Reference the world actor's PaletteFrom* traits. </td></tr>
-<tr><td>ReferencePoint</td><td>Top</td><td>ReferencePoints</td><td>Point in the actor's bounding box used as reference for offsetting the decoration image.Possible values are any combination of Top, VCenter, Bottom and Left, HCenter, Right separated by a comma. </td></tr>
+<tr><td>ReferencePoint</td><td>Top</td><td>ReferencePoints</td><td>Point in the actor's bounding box used as reference for offsetting the decoration image. Possible values are any combination of Top, VCenter, Bottom and Left, HCenter, Right separated by a comma. </td></tr>
 <tr><td>Offset</td><td>0,0</td><td>2D Integer</td><td>Pixel offset relative to the actor's bounding box' reference point. </td></tr>
 <tr><td>ZOffset</td><td>1</td><td>Integer</td><td>The Z offset to apply when rendering this decoration. </td></tr>
 <tr><td>Scale</td><td>1</td><td>Real Number</td><td>Visual scale of the image. </td></tr>
 <tr><td>ShowToAllies</td><td>True</td><td>Boolean</td><td>Should this be visible to allied players? </td></tr>
 <tr><td>ShowToEnemies</td><td>False</td><td>Boolean</td><td>Should this be visible to enemy players? </td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>SelectionDecoration</td><td>False</td><td>Boolean</td><td>Should this be visible only when selected? </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -2590,7 +2529,7 @@ Requires traits: [`Harvester`](#harvester), [`WithSpriteBody`](#withspritebody).
 ### WithDockingOverlay
 Rendered when a harvester is docked.
 
-Requires trait: [`RenderSprites`](#rendersprites).
+Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>docking-overlay</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2601,12 +2540,13 @@ Requires trait: [`RenderSprites`](#rendersprites).
 
 ### WithFacingSpriteBody
 
-Requires trait: [`RenderSprites`](#rendersprites).
+Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>StartSequence</td><td></td><td>String</td><td>Animation to play when the actor is created. </td></tr>
 <tr><td>Sequence</td><td>idle</td><td>String</td><td>Animation to play when the actor is idle. </td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>PauseAnimationWhenDisabled</td><td>False</td><td>Boolean</td><td>Pause animation when actor is disabled. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -2623,7 +2563,7 @@ Requires traits: [`Harvester`](#harvester), [`WithSpriteBody`](#withspritebody).
 ### WithHarvestOverlay
 Displays an overlay whenever resources are harvested by the actor.
 
-Requires trait: [`RenderSprites`](#rendersprites).
+Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>harvest</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2634,7 +2574,7 @@ Requires trait: [`RenderSprites`](#rendersprites).
 ### WithIdleOverlay
 Renders a decorative animation on units and buildings.
 
-Requires trait: [`RenderSprites`](#rendersprites).
+Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>StartSequence</td><td></td><td>String</td><td>Animation to play when the actor is created. </td></tr>
@@ -2643,7 +2583,7 @@ Requires trait: [`RenderSprites`](#rendersprites).
 <tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
 <tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 <tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -2659,7 +2599,7 @@ Requires trait: [`RenderSprites`](#rendersprites).
 <tr><td>AttackSequence</td><td></td><td>String</td><td></td></tr>
 <tr><td>IdleSequences</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>StandSequences</td><td>stand</td><td>Multiple String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -2668,7 +2608,7 @@ Requires trait: [`RenderSprites`](#rendersprites).
 ### WithMakeAnimation
 Replaces the sprite during construction.
 
-Requires traits: [`Building`](#building), [`RenderBuilding`](#renderbuilding).
+Requires trait: [`WithSpriteBody`](#withspritebody).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>make</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2681,14 +2621,14 @@ Requires trait: [`WithSpriteBody`](#withspritebody).
 <tr><td>MoveSequence</td><td>move</td><td>String</td><td>Displayed while moving. </td></tr>
 </table>
 
-### WithMuzzleFlash
+### WithMuzzleOverlay
 Renders the MuzzleSequence from the Armament trait.
 
 Requires traits: [`Armament`](#armament), [`AttackBase`](#attackbase), [`RenderSprites`](#rendersprites).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>IgnoreOffset</td><td>False</td><td>Boolean</td><td>Ignore the weapon position, and always draw relative to the center of the actor </td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -2697,7 +2637,7 @@ Requires traits: [`Armament`](#armament), [`AttackBase`](#attackbase), [`RenderS
 ### WithParachute
 Renders a parachute on units.
 
-Requires trait: [`RenderSprites`](#rendersprites).
+Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Image</td><td></td><td>String</td><td>The image that contains the parachute sequences. </td></tr>
@@ -2711,7 +2651,7 @@ Requires trait: [`RenderSprites`](#rendersprites).
 <tr><td>ShadowPalette</td><td>shadow</td><td>String</td><td>Palette used to render the paradropped unit's shadow. </td></tr>
 <tr><td>ShadowOffset</td><td>0,128,0</td><td>3D World Vector</td><td>Shadow position relative to the paradropped unit's intended landing position. </td></tr>
 <tr><td>ShadowZOffset</td><td>0</td><td>Integer</td><td>Z-offset to apply on the shadow sequence. </td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -2720,7 +2660,7 @@ Requires trait: [`RenderSprites`](#rendersprites).
 ### WithProductionDoorOverlay
 Play an animation when a unit exits or blocks the exit after production finished.
 
-Requires traits: [`Building`](#building), [`RenderSprites`](#rendersprites).
+Requires traits: [`BodyOrientation`](#bodyorientation), [`Building`](#building), [`RenderSprites`](#rendersprites).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>build-door</td><td>String</td><td></td></tr>
@@ -2730,7 +2670,7 @@ Requires traits: [`Building`](#building), [`RenderSprites`](#rendersprites).
 Renders an animation when the Production trait of the actor is activated.
 Works both with per player ClassicProductionQueue and per building ProductionQueue, but needs any of these.
 
-Requires trait: [`RenderSprites`](#rendersprites).
+Requires traits: [`BodyOrientation`](#bodyorientation), [`Production`](#production), [`RenderSprites`](#rendersprites).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>production-overlay</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2751,7 +2691,7 @@ Renders an arbitrary circle when selected or placing a structure
 ### WithRepairAnimation
 Replaces the building animation when it repairs a unit.
 
-Requires trait: [`RenderBuilding`](#renderbuilding).
+Requires trait: [`WithSpriteBody`](#withspritebody).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2761,7 +2701,7 @@ Requires trait: [`RenderBuilding`](#renderbuilding).
 ### WithRepairOverlay
 Displays an overlay when the building is being repaired by the player.
 
-Requires trait: [`RenderSprites`](#rendersprites).
+Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
@@ -2774,21 +2714,10 @@ Requires trait: [`RenderSprites`](#rendersprites).
 ### WithResources
 Displays the fill status of PlayerResources with an extra sprite overlay on the actor.
 
-Requires trait: [`RenderSimple`](#rendersimple).
+Requires traits: [`RenderSprites`](#rendersprites), [`WithSpriteBody`](#withspritebody).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>resources</td><td>String</td><td>Sequence name to use </td></tr>
-</table>
-
-### WithRotor
-Displays a helicopter rotor overlay.
-
-Requires trait: [`RenderSprites`](#rendersprites).
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>rotor</td><td>String</td><td>Sequence name to use when flying </td></tr>
-<tr><td>GroundSequence</td><td>slow-rotor</td><td>String</td><td>Sequence name to use when landed </td></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
 </table>
 
 ### WithShadow
@@ -2796,6 +2725,16 @@ Clones the aircraft sprite with another palette below it.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Palette</td><td>shadow</td><td>String</td><td></td></tr>
+</table>
+
+### WithSiloAnimation
+Render trait for buildings that change the sprite according to the remaining resource storage capacity across all depots.
+
+Requires traits: [`RenderSprites`](#rendersprites), [`WithSpriteBody`](#withspritebody).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>stages</td><td>String</td><td>Sequence to use for resources-dependent 'stages'. </td></tr>
+<tr><td>Stages</td><td>10</td><td>Integer</td><td>Internal resource stages. Does not have to match number of sequence frames. </td></tr>
 </table>
 
 ### WithSmoke
@@ -2818,23 +2757,50 @@ Requires trait: [`RenderSprites`](#rendersprites).
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>StartSequence</td><td></td><td>String</td><td>Animation to play when the actor is created. </td></tr>
 <tr><td>Sequence</td><td>idle</td><td>String</td><td>Animation to play when the actor is idle. </td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>PauseAnimationWhenDisabled</td><td>False</td><td>Boolean</td><td>Pause animation when actor is disabled. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
+### WithSpriteRotorOverlay
+Displays a helicopter rotor overlay.
+
+Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>rotor</td><td>String</td><td>Sequence name to use when flying </td></tr>
+<tr><td>GroundSequence</td><td>slow-rotor</td><td>String</td><td>Sequence name to use when landed </td></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
+</table>
+
 ### WithTurret
 Renders turrets for units with the Turreted trait.
 
-Requires traits: [`RenderSprites`](#rendersprites), [`Turreted`](#turreted).
+Requires traits: [`Armament`](#armament), [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites), [`Turreted`](#turreted).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>turret</td><td>String</td><td>Sequence name to use </td></tr>
 <tr><td>AimSequence</td><td></td><td>String</td><td>Sequence name to use when prepared to fire </td></tr>
 <tr><td>Turret</td><td>primary</td><td>String</td><td>Turreted 'Turret' key to display </td></tr>
 <tr><td>Recoils</td><td>True</td><td>Boolean</td><td>Render recoil </td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
+</table>
+
+### WithTurretedSpriteBody
+This actor has turret art with facings baked into the sprite.
+
+Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites), [`Turreted`](#turreted).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>StartSequence</td><td></td><td>String</td><td>Animation to play when the actor is created. </td></tr>
+<tr><td>Sequence</td><td>idle</td><td>String</td><td>Animation to play when the actor is idle. </td></tr>
+<tr><td>PauseAnimationWhenDisabled</td><td>False</td><td>Boolean</td><td>Pause animation when actor is disabled. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -2847,6 +2813,10 @@ Requires traits: [`Armament`](#armament), [`RenderVoxels`](#rendervoxels), [`Tur
 <tr><td>Sequence</td><td>barrel</td><td>String</td><td>Voxel sequence name to use </td></tr>
 <tr><td>Armament</td><td>primary</td><td>String</td><td>Armament to use for recoil </td></tr>
 <tr><td>LocalOffset</td><td>0,0,0</td><td>3D World Vector</td><td>Visual offset </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### WithVoxelBody
@@ -2856,6 +2826,10 @@ Requires trait: [`RenderVoxels`](#rendervoxels).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>idle</td><td>String</td><td></td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### WithVoxelTurret
@@ -2864,6 +2838,26 @@ Requires traits: [`RenderVoxels`](#rendervoxels), [`Turreted`](#turreted).
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>turret</td><td>String</td><td>Voxel sequence name to use </td></tr>
 <tr><td>Turret</td><td>primary</td><td>String</td><td>Turreted 'Turret' key to display </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
+</table>
+
+### WithWallSpriteBody
+Render trait for actors that change sprites if neighbors with the same trait are present.
+
+Requires traits: [`Building`](#building), [`RenderSprites`](#rendersprites).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Type</td><td>wall</td><td>String</td><td></td></tr>
+<tr><td>StartSequence</td><td></td><td>String</td><td>Animation to play when the actor is created. </td></tr>
+<tr><td>Sequence</td><td>idle</td><td>String</td><td>Animation to play when the actor is idle. </td></tr>
+<tr><td>PauseAnimationWhenDisabled</td><td>False</td><td>Boolean</td><td>Pause animation when actor is disabled. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### Repairable
@@ -2872,7 +2866,7 @@ This actor can be sent to a structure for repairs.
 Requires trait: [`Health`](#health).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>RepairBuildings</td><td>fix</td><td>Multiple String</td><td></td></tr>
+<tr><td>RepairBuildings</td><td>fix</td><td>Set of String</td><td></td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
 </table>
 
@@ -2880,7 +2874,7 @@ Requires trait: [`Health`](#health).
 Requires trait: [`Health`](#health).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Buildings</td><td>spen, syrd</td><td>Multiple String</td><td></td></tr>
+<tr><td>Buildings</td><td>spen, syrd</td><td>Set of String</td><td></td></tr>
 <tr><td>CloseEnough</td><td>4</td><td>Integer</td><td></td></tr>
 </table>
 
@@ -2905,6 +2899,10 @@ Lets the actor spread resources around it in a circle.
 <tr><td>Interval</td><td>75</td><td>Integer</td><td></td></tr>
 <tr><td>ResourceType</td><td>Ore</td><td>String</td><td></td></tr>
 <tr><td>MaxRange</td><td>100</td><td>Integer</td><td></td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### SelfHealing
@@ -2917,7 +2915,7 @@ Requires trait: [`Health`](#health).
 <tr><td>Ticks</td><td>5</td><td>Integer</td><td></td></tr>
 <tr><td>HealIfBelow</td><td>0.5</td><td>Real Number</td><td></td></tr>
 <tr><td>DamageCooldown</td><td>0</td><td>Integer</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -2929,7 +2927,7 @@ Actor can be sold
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>RefundPercent</td><td>50</td><td>Integer</td><td></td></tr>
 <tr><td>SellSounds</td><td></td><td>Multiple String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -2942,6 +2940,7 @@ Actor can be sold
 </table>
 
 ### SmokeTrailWhenDamaged
+Requires trait: [`BodyOrientation`](#bodyorientation).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
@@ -2964,6 +2963,11 @@ Plays a looping audio file at the actor position. Attach this to the `World` act
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>SoundFile</td><td><em>(required)</em></td><td>String</td><td></td></tr>
+<tr><td>Interval</td><td>0</td><td>Integer</td><td>Interval between playing the sound (in ticks). </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### AnnounceOnBuild
@@ -2996,7 +3000,7 @@ Sounds to play when killed.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Voice</td><td>Die</td><td>String</td><td>Death notification voice. </td></tr>
 <tr><td>VolumeMultiplier</td><td>1</td><td>Real Number</td><td>Multiply volume with this factor. </td></tr>
-<tr><td>DeathTypes</td><td></td><td>Multiple String</td><td>Damage types that this should be used for (defined on the warheads). If empty, this will be used as the default sound for all death types. </td></tr>
+<tr><td>DeathTypes</td><td></td><td>Set of String</td><td>Damage types that this should be used for (defined on the warheads). If empty, this will be used as the default sound for all death types. </td></tr>
 </table>
 
 ### SoundOnDamageTransition
@@ -3058,7 +3062,7 @@ Donate money to actors with the `AcceptSupplies` trait.
 <tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>OrderName</td><td>AirstrikePowerInfoOrder</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -3069,8 +3073,9 @@ Donate money to actors with the `AcceptSupplies` trait.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Upgrades</td><td><em>(required)</em></td><td>Multiple String</td><td>The upgrades to apply. </td></tr>
 <tr><td>Duration</td><td>0</td><td>Integer</td><td>Duration of the upgrade (in ticks). Set to 0 for a permanent upgrade. </td></tr>
-<tr><td>Range</td><td>1</td><td>Integer</td><td>Cells </td></tr>
+<tr><td>Range</td><td>1</td><td>Integer</td><td>Cells - affects whole cells only </td></tr>
 <tr><td>GrantUpgradeSound</td><td>ironcur9.aud</td><td>String</td><td></td></tr>
+<tr><td>GrantUpgradeSequence</td><td>active</td><td>String</td><td>Sequence to play for granting actor when activated. This requires the actor to have the WithSpriteBody trait or one of its derivatives. </td></tr>
 <tr><td>ChargeTime</td><td>0</td><td>Integer</td><td>Measured in seconds. </td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
@@ -3095,13 +3100,14 @@ Donate money to actors with the `AcceptSupplies` trait.
 <tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>OrderName</td><td>GrantUpgradePowerInfoOrder</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### NukePower
+Requires trait: [`BodyOrientation`](#bodyorientation).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>MissileWeapon</td><td></td><td>String</td><td></td></tr>
@@ -3114,6 +3120,7 @@ Donate money to actors with the `AcceptSupplies` trait.
 <tr><td>CameraSpawnAdvance</td><td>25</td><td>Integer</td><td>Amount of time before detonation to spawn the camera </td></tr>
 <tr><td>CameraRemoveDelay</td><td>25</td><td>Integer</td><td>Amount of time after detonation to remove the camera </td></tr>
 <tr><td>FlashType</td><td></td><td>String</td><td></td></tr>
+<tr><td>ActivationSequence</td><td>active</td><td>String</td><td>Sequence the launching actor should play when activating this power. </td></tr>
 <tr><td>ChargeTime</td><td>0</td><td>Integer</td><td>Measured in seconds. </td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
@@ -3138,7 +3145,45 @@ Donate money to actors with the `AcceptSupplies` trait.
 <tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>OrderName</td><td>NukePowerInfoOrder</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
+</table>
+
+### ProduceActorPower
+Produces an actor without using the standard production queue.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Actors</td><td><em>(required)</em></td><td>Multiple String</td><td>Actors to produce. </td></tr>
+<tr><td>Type</td><td><em>(required)</em></td><td>String</td><td>Production queue type to use </td></tr>
+<tr><td>ReadyAudio</td><td></td><td>String</td><td>Notification played when production is activated. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
+<tr><td>BlockedAudio</td><td></td><td>String</td><td>Notification played when the exit is jammed. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
+<tr><td>ChargeTime</td><td>0</td><td>Integer</td><td>Measured in seconds. </td></tr>
+<tr><td>Icon</td><td></td><td>String</td><td></td></tr>
+<tr><td>Description</td><td></td><td>String</td><td></td></tr>
+<tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
+<tr><td>AllowMultiple</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>OneShot</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>Cursor</td><td>ability</td><td>String</td><td>Cursor to display for using this support power. </td></tr>
+<tr><td>StartFullyCharged</td><td>False</td><td>Boolean</td><td>If set to true, the support power will be fully charged when it becomes available. Normal rules apply for subsequent charges. </td></tr>
+<tr><td>Prerequisites</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>BeginChargeSound</td><td></td><td>String</td><td></td></tr>
+<tr><td>EndChargeSound</td><td></td><td>String</td><td></td></tr>
+<tr><td>SelectTargetSound</td><td></td><td>String</td><td></td></tr>
+<tr><td>InsufficientPowerSound</td><td></td><td>String</td><td></td></tr>
+<tr><td>LaunchSound</td><td></td><td>String</td><td></td></tr>
+<tr><td>IncomingSound</td><td></td><td>String</td><td></td></tr>
+<tr><td>DisplayTimer</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>IconPalette</td><td>chrome</td><td>String</td><td>Palette used for the icon. </td></tr>
+<tr><td>DisplayBeacon</td><td>False</td><td>Boolean</td><td>Beacons are only supported on the Airstrike and Nuke powers </td></tr>
+<tr><td>BeaconPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
+<tr><td>BeaconPoster</td><td></td><td>String</td><td></td></tr>
+<tr><td>BeaconPosterPalette</td><td>chrome</td><td>String</td><td></td></tr>
+<tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td>Measured in ticks. </td></tr>
+<tr><td>OrderName</td><td>ProduceActorPowerInfoOrder</td><td>String</td><td></td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -3177,7 +3222,7 @@ Spawns an actor that stays for a limited amount of time.
 <tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>OrderName</td><td>SpawnActorPowerInfoOrder</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -3188,20 +3233,20 @@ Attach this to the player actor.
 
 Requires traits: [`DeveloperMode`](#developermode), [`TechTree`](#techtree).
 
-### TargetableUnit
+### Targetable
 Actor can be targeted.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>TargetTypes</td><td></td><td>Multiple String</td><td>Target type. Used for filtering (in)valid targets. </td></tr>
+<tr><td>TargetTypes</td><td></td><td>Set of String</td><td>Target type. Used for filtering (in)valid targets. </td></tr>
 <tr><td>RequiresForceFire</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### ThrowsParticle
-Requires trait: [`WithSpriteBody`](#withspritebody).
+Requires traits: [`BodyOrientation`](#bodyorientation), [`WithSpriteBody`](#withspritebody).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Anim</td><td><em>(required)</em></td><td>String</td><td></td></tr>
@@ -3218,9 +3263,9 @@ Requires trait: [`WithSpriteBody`](#withspritebody).
 Throws particles when the actor is destroyed that do damage on impact.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Weapons</td><td><em>(required)</em></td><td>Multiple String</td><td></td></tr>
-<tr><td>Pieces</td><td>3, 10</td><td>Multiple Integer</td><td></td></tr>
-<tr><td>Range</td><td>2048, 5120</td><td>Multiple 1D World Distance</td><td></td></tr>
+<tr><td>Weapons</td><td><em>(required)</em></td><td>Multiple String</td><td>The weapons used for shrapnel. </td></tr>
+<tr><td>Pieces</td><td>3, 10</td><td>Multiple Integer</td><td>The amount of pieces of shrapnel to expel. Two values indicate a range. </td></tr>
+<tr><td>Range</td><td>2048, 5120</td><td>Multiple 1D World Distance</td><td>The minimum and maximum distances the shrapnel may travel. </td></tr>
 </table>
 
 ### Tooltip
@@ -3247,7 +3292,7 @@ Shown in the build palette widget.
 ### TransformOnPassenger
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>PassengerTypes</td><td><em>(required)</em></td><td>Multiple String</td><td></td></tr>
+<tr><td>PassengerTypes</td><td><em>(required)</em></td><td>Set of String</td><td></td></tr>
 <tr><td>OnEnter</td><td></td><td>String</td><td></td></tr>
 <tr><td>OnExit</td><td></td><td>String</td><td></td></tr>
 <tr><td>SkipMakeAnims</td><td>False</td><td>Boolean</td><td></td></tr>
@@ -3271,6 +3316,7 @@ Actor becomes a specified actor type when this trait is triggered.
 </table>
 
 ### Turreted
+Requires trait: [`BodyOrientation`](#bodyorientation).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Turret</td><td>primary</td><td>String</td><td></td></tr>
@@ -3284,16 +3330,33 @@ Actor becomes a specified actor type when this trait is triggered.
 Requires trait: [`UpgradeManager`](#upgrademanager).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Upgrades</td><td><em>(required)</em></td><td>Multiple String</td><td>The upgrades to grant when deploying and revoke when undeploying. </td></tr>
-<tr><td>AllowedTerrainTypes</td><td></td><td>Multiple String</td><td>The terrain types that this actor can deploy on to receive these upgrades.Leave empty to allow any. </td></tr>
+<tr><td>UndeployedUpgrades</td><td></td><td>Multiple String</td><td>The upgrades to grant while the actor is undeployed. </td></tr>
+<tr><td>DeployedUpgrades</td><td><em>(required)</em></td><td>Multiple String</td><td>The upgrades to grant after deploying and revoke before undeploying. </td></tr>
+<tr><td>AllowedTerrainTypes</td><td></td><td>Set of String</td><td>The terrain types that this actor can deploy on to receive these upgrades. Leave empty to allow any. </td></tr>
+<tr><td>CanDeployOnRamps</td><td>False</td><td>Boolean</td><td>Can this actor deploy on slopes? </td></tr>
 <tr><td>DeployCursor</td><td>deploy</td><td>String</td><td>Cursor to display when able to (un)deploy the actor. </td></tr>
 <tr><td>DeployBlockedCursor</td><td>deploy-blocked</td><td>String</td><td>Cursor to display when unable to (un)deploy the actor. </td></tr>
+<tr><td>DeployAnimation</td><td></td><td>String</td><td>Animation to play for deploying/undeploying. </td></tr>
+<tr><td>Facing</td><td>-1</td><td>Integer</td><td>Facing that the actor must face before deploying. Set to -1 to deploy regardless of facing. </td></tr>
+<tr><td>DeploySound</td><td></td><td>String</td><td>Sound to play when deploying. </td></tr>
+<tr><td>UndeploySound</td><td></td><td>String</td><td>Sound to play when undeploying. </td></tr>
 </table>
 
-### DisableUpgrade
+### DisableMovement
+Disable the ability to move and turn of the actor when this trait is enabled by an upgrade.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
+</table>
+
+### DisableOnUpgrade
+Disable the actor when this trait is enabled by an upgrade.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -3354,12 +3417,13 @@ This actor has a voice.
 ### CrateSpawner
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Minimum</td><td>1</td><td>Integer</td><td>Minimum number of crates </td></tr>
-<tr><td>Maximum</td><td>255</td><td>Integer</td><td>Maximum number of crates </td></tr>
-<tr><td>SpawnInterval</td><td>180</td><td>Integer</td><td>Average time (seconds) between crate spawn </td></tr>
-<tr><td>ValidGround</td><td>Clear, Rough, Road, Ore, Beach</td><td>Multiple String</td><td>Which terrain types can we drop on? </td></tr>
-<tr><td>ValidWater</td><td>Water</td><td>Multiple String</td><td>Which terrain types count as water? </td></tr>
-<tr><td>WaterChance</td><td>0.2</td><td>Real Number</td><td>Chance of generating a water crate instead of a land crate </td></tr>
+<tr><td>Minimum</td><td>1</td><td>Integer</td><td>Minimum number of crates. </td></tr>
+<tr><td>Maximum</td><td>255</td><td>Integer</td><td>Maximum number of crates. </td></tr>
+<tr><td>SpawnInterval</td><td>4500</td><td>Integer</td><td>Average time (ticks) between crate spawn. </td></tr>
+<tr><td>InitialSpawnDelay</td><td>0</td><td>Integer</td><td>Delay (in ticks) before the first crate spawns. </td></tr>
+<tr><td>ValidGround</td><td>Clear, Rough, Road, Ore, Beach</td><td>Set of String</td><td>Which terrain types can we drop on? </td></tr>
+<tr><td>ValidWater</td><td>Water</td><td>Set of String</td><td>Which terrain types count as water? </td></tr>
+<tr><td>WaterChance</td><td>20</td><td>Integer</td><td>Chance of generating a water crate instead of a land crate. </td></tr>
 <tr><td>CrateActors</td><td>crate</td><td>Multiple String</td><td>Crate actors to drop </td></tr>
 <tr><td>CrateActorShares</td><td>10</td><td>Multiple Integer</td><td>Chance of each crate actor spawning </td></tr>
 <tr><td>DeliveryAircraft</td><td></td><td>String</td><td>If a DeliveryAircraft: is specified, then this actor will deliver crates </td></tr>
@@ -3386,6 +3450,16 @@ Required for the map editor to work. Attach this to the world actor.
 
 Requires trait: [`ResourceType`](#resourcetype).
 
+### EditorSelectionLayer
+Required for the map editor to work. Attach this to the world actor.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Palette</td><td>terrain</td><td>String</td><td>Palette to use for rendering the placement sprite. </td></tr>
+<tr><td>Image</td><td>editor-overlay</td><td>String</td><td>Sequence image where the selection overlay types are defined. </td></tr>
+<tr><td>CopySequence</td><td>copy</td><td>String</td><td>Sequence to use for the copy overlay. </td></tr>
+<tr><td>PasteSequence</td><td>paste</td><td>String</td><td>Sequence to use for the paste overlay. </td></tr>
+</table>
+
 ### LoadWidgetAtGameStart
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
@@ -3407,7 +3481,7 @@ Used by SpawnMPUnits. Attach these to the world actor. You can have multiple var
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Class</td><td>none</td><td>String</td><td>Internal class ID. </td></tr>
 <tr><td>ClassName</td><td>Unlabeled</td><td>String</td><td>Exposed via the UI to the player. </td></tr>
-<tr><td>Races</td><td></td><td>Multiple String</td><td>Only available when selecting this faction. Leave empty for no restrictions. </td></tr>
+<tr><td>Factions</td><td></td><td>Set of String</td><td>Only available when selecting one of these factions. Leave empty for no restrictions. </td></tr>
 <tr><td>BaseActor</td><td></td><td>String</td><td>The mobile construction vehicle. </td></tr>
 <tr><td>SupportActors</td><td></td><td>Multiple String</td><td>A group of units ready to defend or scout. </td></tr>
 <tr><td>InnerSupportRadius</td><td>2</td><td>Integer</td><td>Inner radius for spawning support actors </td></tr>
@@ -3515,7 +3589,7 @@ Requires traits: [`BuildingInfluence`](#buildinginfluence), [`ResourceType`](#re
 Adds the hard-coded shroud palette to the game
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Name</td><td>shroud</td><td>String</td><td>Internal palette name </td></tr>
+<tr><td>Name</td><td><em>(required)</em></td><td>String</td><td>Internal palette name </td></tr>
 <tr><td>Fog</td><td>False</td><td>Boolean</td><td>Palette type </td></tr>
 </table>
 
@@ -3574,6 +3648,33 @@ Renders a debug overlay showing the terrain cells. Attach this to the world acto
 <tr><td>Type</td><td>TiberianSun</td><td>NormalType</td><td>Can be TiberianSun or RedAlert2 </td></tr>
 </table>
 
+### WarheadDebugOverlay
+Part of the combat overlay from DeveloperMode. Attach this to the world actor.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>DisplayDuration</td><td>25</td><td>Integer</td><td></td></tr>
+</table>
+
+### WeatherOverlay
+Adds a particle-based overlay.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>ParticleDensityFactor</td><td>0.0007625</td><td>Real Number</td><td>Factor for particle density. As higher as more particles will get spawned. </td></tr>
+<tr><td>ChangingWindLevel</td><td>True</td><td>Boolean</td><td>Should the level of the wind change over time, or just stick to the first value of WindLevels? </td></tr>
+<tr><td>WindLevels</td><td>-5, -3, -2, 0, 2, 3, 5</td><td>Multiple Integer</td><td>The levels of wind intensity (particles x-axis movement in px/tick). </td></tr>
+<tr><td>WindTick</td><td>150, 750</td><td>Multiple Integer</td><td>Works only if ChangingWindLevel is enabled. Min. and max. ticks needed to change the WindLevel. </td></tr>
+<tr><td>InstantWindChanges</td><td>False</td><td>Boolean</td><td>Hard or soft fading between the WindLevels. </td></tr>
+<tr><td>UseSquares</td><td>True</td><td>Boolean</td><td>Particles are drawn in squares when enabled, otherwise with lines. </td></tr>
+<tr><td>ParticleSize</td><td>1, 3</td><td>Multiple Integer</td><td>Works only with squares enabled. Size min. and max. value in pixels. </td></tr>
+<tr><td>ScatterDirection</td><td>-1, 1</td><td>Multiple Integer</td><td>Scatters falling direction on the x-axis. Scatter min. and max. value in px/tick. </td></tr>
+<tr><td>Gravity</td><td>1, 2</td><td>Multiple Real Number</td><td>Min. and max. speed at which particles fall in px/tick. </td></tr>
+<tr><td>SwingOffset</td><td>1, 1.5</td><td>Multiple Real Number</td><td>The current offset value for the swing movement. SwingOffset min. and max. value in px/tick. </td></tr>
+<tr><td>SwingSpeed</td><td>0.001, 0.025</td><td>Multiple Real Number</td><td>The value that particles swing to the side each update. SwingSpeed min. and max. value in px/tick. </td></tr>
+<tr><td>SwingAmplitude</td><td>1, 1.5</td><td>Multiple Real Number</td><td>The value range that can be swung to the left or right. SwingAmplitude min. and max. value in px/tick. </td></tr>
+<tr><td>ParticleColors</td><td>255,236,236,236, 255,228,228,228, 255,208,208,208, 255,188,188,188</td><td>Multiple Color</td><td>The randomly selected ArgbColors for the particles. Use this order: a,r,g,b,  a,r,g,b, a,... </td></tr>
+<tr><td>LineTailAlphaValue</td><td>200</td><td>Byte</td><td>Works only with line enabled and can be used to fade out the tail of the line like a contrail. </td></tr>
+</table>
+
 ## OpenRA.Mods.Common.Traits.Render
 
 ### WithRankDecoration
@@ -3582,13 +3683,14 @@ Renders a debug overlay showing the terrain cells. Attach this to the world acto
 <tr><td>Image</td><td></td><td>String</td><td>Image used for this decoration. Defaults to the actor's type. </td></tr>
 <tr><td>Sequence</td><td></td><td>String</td><td>Sequence used for this decoration (can be animated). </td></tr>
 <tr><td>Palette</td><td>chrome</td><td>String</td><td>Palette to render the sprite in. Reference the world actor's PaletteFrom* traits. </td></tr>
-<tr><td>ReferencePoint</td><td>Top</td><td>ReferencePoints</td><td>Point in the actor's bounding box used as reference for offsetting the decoration image.Possible values are any combination of Top, VCenter, Bottom and Left, HCenter, Right separated by a comma. </td></tr>
+<tr><td>ReferencePoint</td><td>Top</td><td>ReferencePoints</td><td>Point in the actor's bounding box used as reference for offsetting the decoration image. Possible values are any combination of Top, VCenter, Bottom and Left, HCenter, Right separated by a comma. </td></tr>
 <tr><td>Offset</td><td>0,0</td><td>2D Integer</td><td>Pixel offset relative to the actor's bounding box' reference point. </td></tr>
 <tr><td>ZOffset</td><td>1</td><td>Integer</td><td>The Z offset to apply when rendering this decoration. </td></tr>
 <tr><td>Scale</td><td>1</td><td>Real Number</td><td>Visual scale of the image. </td></tr>
 <tr><td>ShowToAllies</td><td>True</td><td>Boolean</td><td>Should this be visible to allied players? </td></tr>
 <tr><td>ShowToEnemies</td><td>False</td><td>Boolean</td><td>Should this be visible to enemy players? </td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>SelectionDecoration</td><td>False</td><td>Boolean</td><td>Should this be visible only when selected? </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -3606,12 +3708,12 @@ Sandworms use this attack model.
 <tr><td>WormAttackNotification</td><td>WormAttack</td><td>String</td><td></td></tr>
 <tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
-<tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
-<tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
+<tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
+<tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -3625,7 +3727,7 @@ This actor makes noise, which causes them to be targeted by actors with the Sand
 <tr><td>Falloff</td><td>100, 100, 25, 11, 6, 4, 3, 2, 1, 0</td><td>Multiple Integer</td><td>Noise percentage at Range step away from the actor. </td></tr>
 <tr><td>Spread</td><td>3072</td><td>1D World Distance</td><td>Range between falloff steps. </td></tr>
 <tr><td>Range</td><td></td><td>Multiple 1D World Distance</td><td>Ranges at which each Falloff step is defined. Overrides Spread. </td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -3637,9 +3739,9 @@ Reduces health points over time when the actor is placed on unsafe terrain.
 Requires trait: [`Health`](#health).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Weapon</td><td>weathering</td><td>String</td><td></td></tr>
-<tr><td>SafeTerrain</td><td>Concrete</td><td>Multiple String</td><td></td></tr>
-<tr><td>DamageThreshold</td><td>50</td><td>Integer</td><td></td></tr>
+<tr><td>Weapon</td><td>weathering</td><td>String</td><td>The weapon to use for causing damage. </td></tr>
+<tr><td>SafeTerrain</td><td>Concrete</td><td>Set of String</td><td>Terrain types on which no damage is caused. </td></tr>
+<tr><td>DamageThreshold</td><td>50</td><td>Integer</td><td>The percentage of health the actor should keep. </td></tr>
 </table>
 
 ### FreeActorWithDelivery
@@ -3660,7 +3762,7 @@ Requires trait: [`Building`](#building).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Template</td><td>0</td><td>UInt16</td><td>The terrain template to place. If the template is PickAny, then the actor footprint will be filled with this tile. </td></tr>
-<tr><td>TerrainTypes</td><td><em>(required)</em></td><td>Multiple String</td><td>The terrain types that this template will be placed on </td></tr>
+<tr><td>TerrainTypes</td><td><em>(required)</em></td><td>Set of String</td><td>The terrain types that this template will be placed on </td></tr>
 <tr><td>Offset</td><td>0,0</td><td>2D Cell Vector</td><td>Offset relative to the actor TopLeft. Not used if the template is PickAny </td></tr>
 </table>
 
@@ -3680,6 +3782,8 @@ Can be carried by units with the trait `Carryall`.
 
 ### Carryall
 Automatically transports harvesters with the Carryable trait between resource fields and refineries.
+
+Requires trait: [`BodyOrientation`](#bodyorientation).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Automatic</td><td>True</td><td>Boolean</td><td>Set to false when the carryall should not automatically get new jobs. </td></tr>
@@ -3719,13 +3823,14 @@ Requires trait: [`Carryable`](#carryable).
 <tr><td>Image</td><td></td><td>String</td><td>Image used for this decoration. Defaults to the actor's type. </td></tr>
 <tr><td>Sequence</td><td></td><td>String</td><td>Sequence used for this decoration (can be animated). </td></tr>
 <tr><td>Palette</td><td>chrome</td><td>String</td><td>Palette to render the sprite in. Reference the world actor's PaletteFrom* traits. </td></tr>
-<tr><td>ReferencePoint</td><td>Top</td><td>ReferencePoints</td><td>Point in the actor's bounding box used as reference for offsetting the decoration image.Possible values are any combination of Top, VCenter, Bottom and Left, HCenter, Right separated by a comma. </td></tr>
+<tr><td>ReferencePoint</td><td>Top</td><td>ReferencePoints</td><td>Point in the actor's bounding box used as reference for offsetting the decoration image. Possible values are any combination of Top, VCenter, Bottom and Left, HCenter, Right separated by a comma. </td></tr>
 <tr><td>Offset</td><td>0,0</td><td>2D Integer</td><td>Pixel offset relative to the actor's bounding box' reference point. </td></tr>
 <tr><td>ZOffset</td><td>1</td><td>Integer</td><td>The Z offset to apply when rendering this decoration. </td></tr>
 <tr><td>Scale</td><td>1</td><td>Real Number</td><td>Visual scale of the image. </td></tr>
 <tr><td>ShowToAllies</td><td>True</td><td>Boolean</td><td>Should this be visible to allied players? </td></tr>
 <tr><td>ShowToEnemies</td><td>False</td><td>Boolean</td><td>Should this be visible to enemy players? </td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>SelectionDecoration</td><td>False</td><td>Boolean</td><td>Should this be visible only when selected? </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -3734,7 +3839,7 @@ Requires trait: [`Carryable`](#carryable).
 ### WithDeliveryOverlay
 Rendered when ProductionAirdrop is in progress.
 
-Requires trait: [`RenderSprites`](#rendersprites).
+Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
@@ -3748,10 +3853,10 @@ Requires trait: [`RenderSprites`](#rendersprites).
 Requires traits: [`AttackBase`](#attackbase), [`Mobile`](#mobile), [`WithSpriteBody`](#withspritebody).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>TargetRescanInterval</td><td>32</td><td>Integer</td><td>Time between rescanning for targets (in ticks). </td></tr>
-<tr><td>MaxSearchRadius</td><td>27648</td><td>1D World Distance</td><td>The radius in which the worm "searches" for targets. </td></tr>
+<tr><td>TargetRescanInterval</td><td>125</td><td>Integer</td><td>Time between rescanning for targets (in ticks). </td></tr>
+<tr><td>MaxSearchRadius</td><td>20480</td><td>1D World Distance</td><td>The radius in which the worm "searches" for targets. </td></tr>
 <tr><td>IgnoreNoiseAttackRange</td><td>3072</td><td>1D World Distance</td><td>The range at which the worm launches an attack regardless of noise levels. </td></tr>
-<tr><td>ChanceToDisappear</td><td>80</td><td>Integer</td><td>The chance this actor has of disappearing after it attacks (in %). </td></tr>
+<tr><td>ChanceToDisappear</td><td>100</td><td>Integer</td><td>The chance this actor has of disappearing after it attacks (in %). </td></tr>
 <tr><td>IdleSequence</td><td>idle</td><td>String</td><td>Name of the sequence that is used when the actor is idle or moving (not attacking). </td></tr>
 <tr><td>MouthSequence</td><td>mouth</td><td>String</td><td>Name of the sequence that is used when the actor is attacking. </td></tr>
 <tr><td>BurrowedSequence</td><td>burrowed</td><td>String</td><td>Name of the sequence that is used when the actor is burrowed. </td></tr>
@@ -3759,6 +3864,23 @@ Requires traits: [`AttackBase`](#attackbase), [`Mobile`](#mobile), [`WithSpriteB
 <tr><td>TicksToWaitBeforeReducingMoveRadius</td><td>5</td><td>Integer</td><td>Number of ticks to wait before decreasing the effective move radius. </td></tr>
 <tr><td>MinMoveDelayInTicks</td><td>0</td><td>Integer</td><td>Mimimum ammount of ticks the actor will sit idly before starting to wander. </td></tr>
 <tr><td>MaxMoveDelayInTicks</td><td>0</td><td>Integer</td><td>Maximum ammount of ticks the actor will sit idly before starting to wander. </td></tr>
+</table>
+
+### SpiceBloom
+Seeds resources by explosive eruptions after accumulation times.
+
+Requires trait: [`RenderSprites`](#rendersprites).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>SpawnActor</td><td>spicebloom.spawnpoint</td><td>String</td><td></td></tr>
+<tr><td>GrowthSequences</td><td>grow1, grow2, grow3</td><td>Multiple String</td><td></td></tr>
+<tr><td>RespawnDelay</td><td>1500, 2500</td><td>Multiple Integer</td><td>The range of time (in ticks) that the spicebloom will take to respawn. </td></tr>
+<tr><td>GrowthDelay</td><td>1000, 3000</td><td>Multiple Integer</td><td>The range of time (in ticks) that the spicebloom will take to grow. </td></tr>
+<tr><td>ResourceType</td><td>Spice</td><td>String</td><td></td></tr>
+<tr><td>GrowthTerrainTypes</td><td></td><td>Set of String</td><td>Spice blooms only grow on these terrain types. </td></tr>
+<tr><td>Weapon</td><td></td><td>String</td><td>The weapon to use for spice creation. </td></tr>
+<tr><td>Pieces</td><td>2, 12</td><td>Multiple Integer</td><td>The amount of spice to expel. </td></tr>
+<tr><td>Range</td><td>5</td><td>Integer</td><td>The maximum distance in cells that spice may be expelled. </td></tr>
 </table>
 
 ### TemporaryOwnerManager
@@ -3821,9 +3943,9 @@ Create a palette by applying a scale and offset to the colors in another palette
 Controls the spawning of sandworms. Attach this to the world actor.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Minimum</td><td>2</td><td>Integer</td><td>Minimum number of worms </td></tr>
+<tr><td>Minimum</td><td>0</td><td>Integer</td><td>Minimum number of worms </td></tr>
 <tr><td>Maximum</td><td>4</td><td>Integer</td><td>Maximum number of worms </td></tr>
-<tr><td>SpawnInterval</td><td>3000</td><td>Integer</td><td>Time (in ticks) between worm spawn. </td></tr>
+<tr><td>SpawnInterval</td><td>6000</td><td>Integer</td><td>Time (in ticks) between worm spawn. </td></tr>
 <tr><td>WormSignature</td><td>sandworm</td><td>String</td><td>Name of the actor that will be spawned. </td></tr>
 <tr><td>WormSignNotification</td><td>WormSign</td><td>String</td><td></td></tr>
 <tr><td>WormOwnerPlayer</td><td>Creeps</td><td>String</td><td></td></tr>
@@ -3851,12 +3973,12 @@ Dogs use this attack model.
 <tr><td>Angle</td><td>56</td><td>1D World Angle</td><td></td></tr>
 <tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Multiple String</td><td>Armament names </td></tr>
-<tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
-<tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
+<tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
+<tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -3868,7 +3990,7 @@ Creates a free duplicate of produced units.
 Requires traits: [`Exit`](#exit), [`Production`](#production).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>CloneableTypes</td><td><em>(required)</em></td><td>Multiple String</td><td>Uses the "Cloneable" trait to determine whether or not we should clone a produced unit. </td></tr>
+<tr><td>CloneableTypes</td><td><em>(required)</em></td><td>Set of String</td><td>Uses the "Cloneable" trait to determine whether or not we should clone a produced unit. </td></tr>
 </table>
 
 ### Fake
@@ -3886,7 +4008,7 @@ Can be teleported via Chronoshift power.
 Actors with the "ClonesProducedUnits" trait will produce a free duplicate of me.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Types</td><td><em>(required)</em></td><td>Multiple String</td><td>This unit's cloneable type is: </td></tr>
+<tr><td>Types</td><td><em>(required)</em></td><td>Set of String</td><td>This unit's cloneable type is: </td></tr>
 </table>
 
 ### DemoTruck
@@ -3919,6 +4041,13 @@ Provides access to the disguise command, which makes the actor appear to be anot
 <tr><td>Upgrades</td><td>disguise</td><td>Multiple String</td><td>Upgrades to grant when disguised. </td></tr>
 </table>
 
+### GpsRemoveFrozenActor
+Removes frozen actors of actors that are dead or sold, when having an active GPS power.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>GrantAllies</td><td>True</td><td>Boolean</td><td>Should this trait also affect allied players? </td></tr>
+</table>
+
 ### HarvesterHuskModifier
 Requires trait: [`Harvester`](#harvester).
 <table>
@@ -3942,7 +4071,7 @@ Steal and reset the owner's exploration.
 ### InfiltrateForPowerOutage
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Duration</td><td>750</td><td>Integer</td><td></td></tr>
+<tr><td>Duration</td><td>500</td><td>Integer</td><td></td></tr>
 </table>
 
 ### InfiltrateForSupportPower
@@ -3954,16 +4083,9 @@ Steal and reset the owner's exploration.
 ### Infiltrates
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Types</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>Types</td><td></td><td>Set of String</td><td></td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
 <tr><td>ValidStances</td><td>Enemy, Neutral</td><td>Stance</td><td>What diplomatic stances can be infiltrated by this actor. </td></tr>
-</table>
-
-### LeavesHusk
-Spawn another actor immediately upon death.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>HuskActor</td><td><em>(required)</em></td><td>String</td><td></td></tr>
 </table>
 
 ### MadTank
@@ -3988,9 +4110,9 @@ Requires traits: [`Explodes`](#explodes), [`WithFacingSpriteBody`](#withfacingsp
 ### Mine
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>CrushClasses</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>CrushClasses</td><td></td><td>Set of String</td><td></td></tr>
 <tr><td>AvoidFriendly</td><td>True</td><td>Boolean</td><td></td></tr>
-<tr><td>DetonateClasses</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>DetonateClasses</td><td></td><td>Set of String</td><td></td></tr>
 </table>
 
 ### MineImmune
@@ -4000,7 +4122,7 @@ Tag trait for stuff that should not trigger mines.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Mine</td><td>minv</td><td>String</td><td></td></tr>
-<tr><td>RearmBuildings</td><td>fix</td><td>Multiple String</td><td></td></tr>
+<tr><td>RearmBuildings</td><td>fix</td><td>Set of String</td><td></td></tr>
 <tr><td>AmmoPoolName</td><td>primary</td><td>String</td><td></td></tr>
 <tr><td>MinefieldDepth</td><td>1.5</td><td>Real Number</td><td></td></tr>
 </table>
@@ -4016,17 +4138,16 @@ Apply palette full screen rotations during chronoshifts. Add this to the world a
 Palette effect used for blinking "animations" on actors.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>ExcludePalettes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>ExcludePalettes</td><td></td><td>Set of String</td><td></td></tr>
 </table>
 
 ### PortableChrono
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>ChargeTime</td><td>20</td><td>Integer</td><td>Cooldown in seconds until the unit can teleport. </td></tr>
+<tr><td>ChargeDelay</td><td>500</td><td>Integer</td><td>Cooldown in ticks until the unit can teleport. </td></tr>
 <tr><td>HasDistanceLimit</td><td>True</td><td>Boolean</td><td>Can the unit teleport only a certain distance? </td></tr>
 <tr><td>MaxDistance</td><td>12</td><td>Integer</td><td>The maximum distance in cells this unit can teleport (only used if HasDistanceLimit = true). </td></tr>
 <tr><td>ChronoshiftSound</td><td>chrotnk1.aud</td><td>String</td><td>Sound to play when teleporting. </td></tr>
-<tr><td>Pips</td><td>2</td><td>Integer</td><td>Display rectangles indicating the current charge status </td></tr>
 <tr><td>DeployCursor</td><td>deploy</td><td>String</td><td>Cursor to display when able to deploy the actor. </td></tr>
 <tr><td>DeployBlockedCursor</td><td>deploy-blocked</td><td>String</td><td>Cursor to display when unable to deploy the actor. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
@@ -4046,7 +4167,7 @@ Requires traits: [`Disguise`](#disguise), [`RenderSprites`](#rendersprites).
 <tr><td>AttackSequence</td><td></td><td>String</td><td></td></tr>
 <tr><td>IdleSequences</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>StandSequences</td><td>stand</td><td>Multiple String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -4056,10 +4177,23 @@ Requires traits: [`Disguise`](#disguise), [`RenderSprites`](#rendersprites).
 Requires traits: [`Cargo`](#cargo), [`WithSpriteBody`](#withspritebody).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>OpenTerrainTypes</td><td>Clear</td><td>Multiple String</td><td></td></tr>
+<tr><td>OpenTerrainTypes</td><td>Clear</td><td>Set of String</td><td></td></tr>
 <tr><td>OpenSequence</td><td>open</td><td>String</td><td></td></tr>
 <tr><td>CloseSequence</td><td>close</td><td>String</td><td></td></tr>
 <tr><td>UnloadSequence</td><td>unload</td><td>String</td><td></td></tr>
+</table>
+
+### SpawnActorOnDeath
+Spawn another actor immediately upon death.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Actor</td><td><em>(required)</em></td><td>String</td><td>Actor to spawn on death. </td></tr>
+<tr><td>Probability</td><td>100</td><td>Integer</td><td>Probability the actor spawns. </td></tr>
+<tr><td>OwnerType</td><td>Victim</td><td>OwnerType</td><td>Owner of the spawned actor. Allowed keywords:'Victim', 'Killer' and 'InternalName'. </td></tr>
+<tr><td>InternalOwner</td><td></td><td>String</td><td>Map player to use when 'InternalName' is defined on 'OwnerType'. </td></tr>
+<tr><td>DeathType</td><td></td><td>String</td><td>DeathType that triggers the actor spawn. Leave empty to spawn an actor ignoring the DeathTypes. </td></tr>
+<tr><td>SkipMakeAnimations</td><td>True</td><td>Boolean</td><td>Skips the spawned actor's make animations if true. </td></tr>
+<tr><td>RequiresLobbyCreeps</td><td>False</td><td>Boolean</td><td>Should an actor only be spawned when the 'Creeps' setting is true? </td></tr>
 </table>
 
 ### ChronoshiftPower
@@ -4092,7 +4226,7 @@ Requires traits: [`Cargo`](#cargo), [`WithSpriteBody`](#withspritebody).
 <tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>OrderName</td><td>ChronoshiftPowerInfoOrder</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -4129,7 +4263,7 @@ Required for GpsPower. Attach this to the player actor.
 <tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>OrderName</td><td>GpsPowerInfoOrder</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -4172,21 +4306,7 @@ Required for GpsPower. Attach this to the player actor.
 <tr><td>DisplayRadarPing</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>125</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>OrderName</td><td>ParatroopersPowerInfoOrder</td><td>String</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
-<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
-<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
-<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
-</table>
-
-### TargetableSubmarine
-
-Requires trait: [`Cloak`](#cloak).
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>CloakedTargetTypes</td><td></td><td>Multiple String</td><td></td></tr>
-<tr><td>TargetTypes</td><td></td><td>Multiple String</td><td>Target type. Used for filtering (in)valid targets. </td></tr>
-<tr><td>RequiresForceFire</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>UpgradeTypes</td><td></td><td>Multiple String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
 <tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
 <tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
@@ -4195,6 +4315,7 @@ Requires trait: [`Cloak`](#cloak).
 ## OpenRA.Mods.TS.Traits
 
 ### TiberianSunRefinery
+Requires trait: [`WithSpriteBody`](#withspritebody).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>DockAngle</td><td>0</td><td>Integer</td><td>Actual harvester facing when docking, 0-255 counter-clock-wise. </td></tr>
@@ -4243,18 +4364,10 @@ Requires trait: [`RenderVoxels`](#rendervoxels).
 Adds the hard-coded shroud palette to the game
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Name</td><td>shroud</td><td>String</td><td>Internal palette name </td></tr>
+<tr><td>Name</td><td><em>(required)</em></td><td>String</td><td>Internal palette name </td></tr>
 </table>
 
 ## OpenRA.Traits
-
-### BodyOrientation
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>QuantizedFacings</td><td>-1</td><td>Integer</td><td>Number of facings for gameplay calculations. -1 indicates auto-detection from another trait </td></tr>
-<tr><td>CameraPitch</td><td>113</td><td>1D World Angle</td><td>Camera pitch for rotation calculations </td></tr>
-<tr><td>UseClassicPerspectiveFudge</td><td>True</td><td>Boolean</td><td>Fudge the coordinate system angles like the early games. </td></tr>
-</table>
 
 ### DebugPauseState
 Checks for pause related desyncs. Attach this to the world actor.
@@ -4268,16 +4381,8 @@ Checks for pause related desyncs. Attach this to the world actor.
 ### EditorTilesetFilter
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>RequireTilesets</td><td></td><td>Multiple String</td><td></td></tr>
-<tr><td>ExcludeTilesets</td><td></td><td>Multiple String</td><td></td></tr>
-</table>
-
-### Health
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>HP</td><td>0</td><td>Integer</td><td>HitPoints </td></tr>
-<tr><td>Radius</td><td>426</td><td>1D World Distance</td><td>Physical size of the unit used for damage calculations. Impacts within this radius apply full damage. </td></tr>
-<tr><td>NotifyAppliedDamage</td><td>True</td><td>Boolean</td><td>Trigger interfaces such as AnnounceOnKill? </td></tr>
+<tr><td>RequireTilesets</td><td></td><td>Set of String</td><td></td></tr>
+<tr><td>ExcludeTilesets</td><td></td><td>Set of String</td><td></td></tr>
 </table>
 
 ### DeveloperMode
@@ -4294,6 +4399,7 @@ Attach this to the player actor.
 <tr><td>BuildAnywhere</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>ShowCombatGeometry</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>ShowDebugGeometry</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>ShowDepthPreview</td><td>False</td><td>Boolean</td><td></td></tr>
 </table>
 
 ### FixedColorPalette
@@ -4341,7 +4447,7 @@ Add this to the Player actor definition.
 Can be used to make a unit partly uncontrollable by the player.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Except</td><td></td><td>Multiple String</td><td>Possible values include Attack, AttackMove, Guard, Move. </td></tr>
+<tr><td>Except</td><td></td><td>Set of String</td><td>Possible values include Attack, AttackMove, Guard, Move. </td></tr>
 </table>
 
 ### Selectable
@@ -4369,7 +4475,7 @@ Attach this to the `World` actor.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Name</td><td></td><td>String</td><td>This is the name exposed to the players. </td></tr>
 <tr><td>InternalName</td><td></td><td>String</td><td>This is the internal name for owner checks. </td></tr>
-<tr><td>RandomFactionMembers</td><td></td><td>Multiple String</td><td>Pick a random faction as the player's facton out of this list. </td></tr>
+<tr><td>RandomFactionMembers</td><td></td><td>Set of String</td><td>Pick a random faction as the player's facton out of this list. </td></tr>
 <tr><td>Side</td><td></td><td>String</td><td>The side that the faction belongs to. For example, England belongs to the 'Allies' side. </td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>Selectable</td><td>True</td><td>Boolean</td><td></td></tr>
@@ -4378,15 +4484,15 @@ Attach this to the `World` actor.
 ### ResourceType
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>resources</td><td>String</td><td></td></tr>
 <tr><td>Variants</td><td></td><td>Multiple String</td><td></td></tr>
 <tr><td>Palette</td><td>terrain</td><td>String</td><td></td></tr>
-<tr><td>Sequence</td><td>resources</td><td>String</td><td></td></tr>
 <tr><td>ResourceType</td><td>1</td><td>Integer</td><td></td></tr>
 <tr><td>ValuePerUnit</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>MaxDensity</td><td>10</td><td>Integer</td><td></td></tr>
 <tr><td>Name</td><td></td><td>String</td><td></td></tr>
 <tr><td>TerrainType</td><td>Ore</td><td>String</td><td></td></tr>
-<tr><td>AllowedTerrainTypes</td><td></td><td>Multiple String</td><td></td></tr>
+<tr><td>AllowedTerrainTypes</td><td></td><td>Set of String</td><td></td></tr>
 <tr><td>AllowUnderActors</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>AllowUnderBuildings</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>AllowOnRamps</td><td>False</td><td>Boolean</td><td></td></tr>
