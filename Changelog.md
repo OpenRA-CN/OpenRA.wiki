@@ -71,6 +71,7 @@ Release 20151224
 * Fixed crash when trying to load "Bomber John" minigame. [[#10009](https://github.com/OpenRA/OpenRA/pull/10009), [#10013](https://github.com/OpenRA/OpenRA/pull/10013)]
 * Fixed the "RushAI" building naval structures despite never producing naval units. [[#10056](https://github.com/OpenRA/OpenRA/pull/10056)]
 * Added new single-player missions: Soviet 02b, 03, 06a, 06b and 07. [[#9515](https://github.com/OpenRA/OpenRA/pull/9515), [#9034](https://github.com/OpenRA/OpenRA/pull/9034), [#9562](https://github.com/openra/openra/pull/9562), [#9655](https://github.com/openra/openra/pull/9655), [#9656](https://github.com/OpenRA/OpenRA/pull/9656), [#9657](https://github.com/OpenRA/OpenRA/pull/9657), [#9846](https://github.com/OpenRA/OpenRA/pull/9846), [#10247](https://github.com/OpenRA/OpenRA/pull/10247)]
+* Added a hint to allies05a to disguise the spy. [[#10267](https://github.com/OpenRA/OpenRA/pull/10267)]
 * Added GPS icons to badger planes. [[#9218](https://github.com/OpenRA/OpenRA/pull/9218)]
 * Added weather effects to Fort Lonestar & Snow Town. [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
 * Added two new skirmish maps: ["Tabula Rasa"](http://resource.openra.net/maps/5470/) and ["Sidestep"](http://resource.openra.net/maps/6421/). [[#10019](https://github.com/OpenRA/OpenRA/pull/10019)]
