@@ -74,7 +74,7 @@ Release 20151224
 * Added GPS icons to badger planes. [[#9218](https://github.com/OpenRA/OpenRA/pull/9218)]
 * Added weather effects to Fort Lonestar & Snow Town. [[#8766](https://github.com/OpenRA/OpenRA/pull/8766)]
 * Added two new skirmish maps: ["Tabula Rasa"](http://resource.openra.net/maps/5470/) and ["Sidestep"](http://resource.openra.net/maps/6421/). [[#10019](https://github.com/OpenRA/OpenRA/pull/10019)]
-* Added difficulty levels to the Fort Lonestar mini-game. [[10244](https://github.com/OpenRA/OpenRA/pull/10244)]
+* Added difficulty levels to the Fort Lonestar mini-game. [[#10244](https://github.com/OpenRA/OpenRA/pull/10244)]
 * Changed balance:
    * Gap generators remain functional when shroud is disabled in the lobby. [[#8792](https://github.com/OpenRA/OpenRA/pull/8792)]
    * Shock trooper health reduced from `100` to `60`. [[#9248](https://github.com/OpenRA/OpenRA/pull/9248)]
