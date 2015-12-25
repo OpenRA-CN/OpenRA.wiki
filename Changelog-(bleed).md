@@ -79,12 +79,12 @@ Next release
 * Added a configurable beam `Width` to `LaserZap`. [[#10148](https://github.com/OpenRA/OpenRA/pull/10148)]
 * Added a `Voice` field to `RepairableNear`. [[10153](https://github.com/OpenRA/OpenRA/pull/10153)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
+* Changed the `:` in mod.yaml to `@` to indicate extra info. [#10239](https://github.com/OpenRA/OpenRA/pull/10239)
 * Renamed the `DeathType` property of the `Explodes` trait to `DeathTypes`. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Renamed `WithTurret`, `WithBarrel` and `WithReloadingTurret` to include `Sprite` in the trait name. [[#9541](https://github.com/OpenRA/OpenRA/pull/9541)]
 * Replaced RGBA and HSL colour definitions in YAML files with HTML-style hex notation. [[#9324](https://github.com/openra/openra/pull/9961), [#9324](https://github.com/openra/openra/pull/9961)]
 * Removed `DisableMovementOnUpgrade`. Disable `Mobile` instead. [[#9438](https://github.com/OpenRA/OpenRA/pull/9438)]
 * Removed the default values of the `RepairBuildings` and `RearmBuildings` properties of the `Airplane` trait. If your mod depends on the previous defaults, be sure to update your YAML rules manually since there is no upgrade rule for this change. [[#10233](https://github.com/OpenRA/OpenRA/pull/10233)]
-* Changed the `:` in mod.yaml to `@` to indicate extra info. [#10239](https://github.com/OpenRA/OpenRA/pull/10239)
 
 **Map Editor**
 
