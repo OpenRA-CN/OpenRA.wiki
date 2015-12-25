@@ -1,6 +1,6 @@
-This is the changelog for the development branch. The changelog for the _upcoming_ stable release is [here](Changelog). Archived changelogs from previous releases can be found on the [historical changelogs](Historical-Changelogs) page
+This is the changelog for the development branch. The changelog for the stable release is [here](Changelog). Archived changelogs from previous releases can be found on the [historical changelogs](Historical-Changelogs) page
 
-Next + 1
+Next release
 -----------------
 
 **General Improvements**
@@ -28,6 +28,7 @@ Next + 1
 **Tiberian Dawn**
 
 * Fixed crash when destroying SAM Sites in GDI06. [[#10061](https://github.com/OpenRA/OpenRA/pull/10061)]
+* Fixed inconsistencies in the naming of music tracks. [[#10161](https://github.com/OpenRA/OpenRA/pull/10161)]
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
 
 **Red Alert**
@@ -36,6 +37,7 @@ Next + 1
 * Fixed vehicle husks not chronoshifting back to their original location. [[#9415](https://github.com/OpenRA/OpenRA/pull/9415)]
 * Fixed location of second exit on both allied and soviet barracks. [[#9967](https://github.com/OpenRA/OpenRA/pull/9967)]
 * Fixed the tooltip of scientists. [[#10045](https://github.com/OpenRA/OpenRA/pull/10045)]
+* Fixed inconsistencies in the naming of music tracks. [[#10161](https://github.com/OpenRA/OpenRA/pull/10161)]
 * Added difficulty levels to the missions Soviet 6a and 6b. [[#9745](https://github.com/openra/openra/pull/9745)]
 * Added more variation to building explosions. [[#9943](https://github.com/OpenRA/OpenRA/pull/9943)]
 * Added the scientist to the list of units emerging from certain high-tech structures when they are sold. [[#10048](https://github.com/OpenRA/OpenRA/pull/10048)]
@@ -45,6 +47,7 @@ Next + 1
 
 **Dune 2000**
 
+* Fixed inconsistencies in the naming of music tracks. [[#10161](https://github.com/OpenRA/OpenRA/pull/10161)]
 * Added the 7000 credits starting cash to the lobby options. [[#9913](https://github.com/OpenRA/OpenRA/pull/9913)]
 * Added new single-player mission Atreides 03a. [[#9659](https://github.com/openra/openra/pull/9659), [#10047](https://github.com/OpenRA/OpenRA/pull/10047)]
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
