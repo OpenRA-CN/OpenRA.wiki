@@ -30,6 +30,7 @@ Next release
 
 * Fixed crash when destroying SAM Sites in GDI06. [[#10061](https://github.com/OpenRA/OpenRA/pull/10061)]
 * Fixed inconsistencies in the naming of music tracks. [[#10161](https://github.com/OpenRA/OpenRA/pull/10161)]
+* Fixed Nod units in campaign missions having the wrong colour. [[#10255](https://github.com/OpenRA/OpenRA/pull/10255)]
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
 
 **Red Alert**
