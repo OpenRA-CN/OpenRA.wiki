@@ -101,13 +101,11 @@ You are right. This is, in fact, intended. OpenRA is not a clone. We have introd
 
 * Careful rebalance of the factions and units
 * [Modular MiniYAML game logic parser](https://github.com/OpenRA/OpenRA/wiki/Traits) instead of simple INI rules
-* New units: such as sniper or flak truck
-* Right-click orders to avoid miss-clicks
+* Modern right-click mouse controls, with classic mouse as an option
 * Fog of War hides enemy units
 * Spectator mode and replays for e-Sport events
 * Support for mods and mini-games
 * Tabbed build palette which allows queuing
-* Bounties for kills and unit ranks
 * New effects: e.g. tank husks and aircraft trails
 * [Lua scripting](https://github.com/OpenRA/OpenRA/wiki/Lua-API) instead of hard-coded mission triggers
 * A non-cheating AI that is still challenging
