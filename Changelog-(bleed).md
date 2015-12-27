@@ -25,6 +25,7 @@ Next release
 * Improved UI behaviour when issuing orders to units. [[#10118](https://github.com/OpenRA/OpenRA/pull/10118)]
 * Improved in-game performance and memory usage. [[#9627](https://github.com/OpenRA/OpenRA/pull/9627), [#9734](https://github.com/OpenRA/OpenRA/pull/9734), [#9759](https://github.com/openra/openra/pull/9759), [#9763](https://github.com/OpenRA/OpenRA/pull/9763), [#9977](https://github.com/OpenRA/OpenRA/pull/9977), [#10126](https://github.com/OpenRA/OpenRA/pull/10126), [#10189](https://github.com/OpenRA/OpenRA/pull/10189)]
 * Improved Lua scripting API performance. [[#9978](https://github.com/OpenRA/OpenRA/pull/9978)]
+* Changed the order of options in the observer shroud selector drop down. [[#10297](https://github.com/OpenRA/OpenRA/pull/10297)]
 * Removed some unneeded performance sampling. [[#10270](https://github.com/OpenRA/OpenRA/pull/10270)]
 
 **Tiberian Dawn**
