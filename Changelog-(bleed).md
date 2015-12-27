@@ -91,7 +91,7 @@ Next release
 * Removed `DisableMovementOnUpgrade`. Disable `Mobile` instead. [[#9438](https://github.com/OpenRA/OpenRA/pull/9438)]
 * Removed the default values of the `RepairBuildings` and `RearmBuildings` properties of the `Airplane` trait. If your mod depends on the previous defaults, be sure to update your YAML rules manually since there is no upgrade rule for this change. [[#10233](https://github.com/OpenRA/OpenRA/pull/10233)]
 * Removed deprecated OpenGL rendering features. [[#10249](https://github.com/OpenRA/OpenRA/pull/10249)]
-* Changed low-level OpenGL bindings. [[#10288](https://github.com/OpenRA/OpenRA/pull/10288)]
+* Changed low-level OpenGL bindings. [[#10288](https://github.com/OpenRA/OpenRA/pull/10288), (#10299)[https://github.com/OpenRA/OpenRA/pull/10299]]
 
 **Map Editor**
 
