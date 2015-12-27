@@ -41,3 +41,32 @@ Same goes for Command & Conquer Tiberian Dawn:
 * [Command & Conquer Gold: Project 1.06](http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/)
 * [Command & Conquer Gold: Media Packs](http://nyerguds.arsaneus-design.com/fullcnc/media/)
 * [Command & Conquer Gold - Patched Installer for Windows 7, 8](http://digiex.net/downloads/download-center-2-0/games-downloads/2929-command-conquer-gold-full-hard-disk-install.html)
+
+Installing the full-motion videos
+----
+
+The FMVs take up most of the space on the original game media (~500MB each), so they are not included in the downloaded game assets. They can easily be added if you have the original media, though.
+
+**Tiberian Dawn**
+
+The installation of the movie files is quite straight-forward here. You need both the GDI and Nod disc for the installation, as each contains a different set of movies.
+
+1. Insert the GDI disc.
+2. Copy the `MOVIES.MIX` file from the CD to the cnc game content directory and rename it to `movies-gdi.mix`.
+3. Insert the Nod disc.
+4. Copy the `MOVIES.MIX` file from the CD to the cnc game content directory and rename it to `movies-nod.mix`.
+
+**Red Alert**
+
+The steps here are a bit more involved, as the .MIX files we are interested in are actually contained in yet other .MIX files. So we have to extract them first. Here, too, you need both the Soviet and Allied disc.
+
+1. Insert the Allied disc.
+2. Copy the `MAIN.MIX` file from the CD to your ra game content directory.
+3. Open a terminal/console window, change to the directory where you installed OpenRA.
+4. Run the following command: "`./OpenRA.Utility.exe ra --extract movies1.mix`"
+5. Move `movies1.mix` from the OpenRA installation directory to your ra game content directory.
+6. Insert the Allied disc.
+7. Copy the `MAIN.MIX` file from the CD to your ra game content directory (you can overwrite the existing one).
+8. Open a terminal/console window, change to the directory where you installed OpenRA.
+9. Run the following command: "`./OpenRA.Utility.exe ra --extract movies2.mix`"
+10. Move `movies2.mix` from the OpenRA installation directory to your ra game content directory.
