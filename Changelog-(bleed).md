@@ -74,6 +74,7 @@ Next release
 * Added support for mod-defined sound loaders. [[#10069](https://github.com/OpenRA/OpenRA/pull/10069)]
 * Added support for flipping (mirroring) sprite sequences. [[#9770](https://github.com/OpenRA/OpenRA/pull/9770)]
 * Added a Tiberian Sun style radar update line option with configurable color to `RenderDetectionCircle`. [[#9956](https://github.com/OpenRA/OpenRA/pull/9956)]
+* Added support for speech variants to CanPowerDown. [[#9605](https://github.com/OpenRA/OpenRA/pull/9605)]
 * Added target type support for `CreateEffectWarhead` as well as `TargetTerrain` and `TargetHit` impact types. [[#9890](https://github.com/OpenRA/OpenRA/pull/9890)]
 * Added a setting to make the return to origin behavior optional in `Chronoshiftable`. [[#9982](https://github.com/OpenRA/OpenRA/pull/9982)]
 * Added support for YAML defined properties in chrome logic modules. [[#9980](https://github.com/OpenRA/OpenRA/pull/9980)]
