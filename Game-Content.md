@@ -70,3 +70,13 @@ The steps here are a bit more involved, as the .MIX files we are interested in a
 8. Open a terminal/console window, change to the directory where you installed OpenRA.
 9. Run the following command: "`./OpenRA.Utility.exe ra --extract movies2.mix`"
 10. Move `movies2.mix` from the OpenRA installation directory to your ra game content directory.
+
+**Dune 2000**
+
+This one is easier again. In fact, the `Copy from CD` option in-game during the asset installation will already copy the movies, in contrast to the other two mods.
+
+If you have the need to install them manually, it's still easy since it just involves copying files from the CD to your hard drive. This will only work correctly for the assets from the English version of the game, as the files are named differently for other languages.
+
+1. Insert the Dune 2000 disc.
+2. Move the contents of the `movies` directory on the CD into the `Movies` (note: upper-case!) subdirectory of the d2k game content directory.
+3. Optionally: if you have a non-English version of the game, you have to rename the movie files to match their English counterparts, so for example from `a_br01_g.vqa` ('g' for German) to `a_br01_e.vqa` ('e' for English).
