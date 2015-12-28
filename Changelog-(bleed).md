@@ -70,6 +70,7 @@ Next release
 * Fixed `DeathSounds` not working without `DeathTypes` defined. [[#10156](https://github.com/OpenRA/OpenRA/pull/10156)]
 * Fixed trait removal from inherited MiniYAML rules. [[#9710](https://github.com/OpenRA/OpenRA/pull/9710)]
 * Fixed voxel shadow geometry position. [[#10203](https://github.com/OpenRA/OpenRA/pull/10203)]
+* Fixed off-by-one error that prevented the last frame in a resource sprite from being used. [[#10066](https://github.com/OpenRA/OpenRA/pull/10066)]
 * Added an `ActorInit` called `TurretFacings` to set the facing of multiple turrets on actors. [[#9414](https://github.com/openra/openra/pull/9414)]
 * Added support for inter-mod dependencies. [[#9463](https://github.com/OpenRA/OpenRA/pull/9463), [#9853](https://github.com/OpenRA/OpenRA/pull/9853)]
 * Added support for mod-defined sound loaders. [[#10069](https://github.com/OpenRA/OpenRA/pull/10069)]
