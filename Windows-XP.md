@@ -10,7 +10,7 @@ You need to [install .NET 4 on Windows XP](http://blogs.msdn.com/b/dotnet/p/dotn
 
 [.NET 4.5 and later versions are not supported on Windows XP](http://blogs.msdn.com/b/dotnet/p/dotnet45xp.aspx). You will need to make use of Mono >= 3.4.0 for OpenRA to work.
 
-1. Download :package: [Mono-3.10.0.zip](http://www.dynamicdevices.co.uk/downloads/Mono-3.10.0.zip)
+1. Download :package: [Mono-3.10.0.zip](http://www.dynamicdevices.co.uk/downloads/Mono-3.10.0.zip) (warning: this file is hosted by a third party, so we cannot verify its safety)
 2. Extract the .ZIP file (We assume you do so to drive `C:\`)
 3. Press the Windows key, then execute and type in `cmd.exe` and hit Enter.
 4. Type `cd %ProgramFiles\OpenRA` then `C:\Mono-3.10.0\bin\mono.exe OpenRA.Game.exe`
