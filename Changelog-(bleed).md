@@ -113,3 +113,4 @@ Next release
 **Packaging**
 
 * Added `make nunit` to the Unix Makefile to run unit tests on the command line. [[#8861](https://github.com/OpenRA/OpenRA/pull/8861), [#10110](https://github.com/OpenRA/OpenRA/pull/10110)]
+* Changed the used NUnit version to 3.0.1 (from 2.6.4). [[#10309](https://github.com/OpenRA/OpenRA/pull/10309)]
