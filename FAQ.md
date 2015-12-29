@@ -12,14 +12,6 @@ Before you post this information on the forum or IRC, please **read the first li
 
 If the exception mentions an **out of sync** error, please also post `syncreport.log`, which you will find in the same directory and get everyone else who was playing the game to post it, too. The sync log is only useful if we have multiple players submit their log. You can use, for example, [diffchecker.com](http://www.diffchecker.com/) to find and post the trait that caused the desync exception.
 
-## My Logs files and Replays are suddenly missing!
-Recently, updates to cleaning tools, such as "CCleaner", have additions 
-which can cleanup your OpenRA Support folders. **They may delete your replays and log files!** 
-If you have one of these tools, look for "OpenRA*" in your cleaning tool's settings and uncheck it!
-
-In CCleaner you can find it under:
-- Cleaner -> Applications -> Games -> OpenRA*
-
 ## No suitable renderers were found.
 ## No Valid Techniques.
 ## Unsupported GPU.
@@ -36,7 +28,12 @@ If you are sure that none of the above issues apply, create a forum thread or se
 Download the [external dependencies](Requirements) and extract them into the main OpenRA folder.
 
 ## DllNotFoundException: Unable to load DLL 'freetype6.dll'
-This one is a bit confusing and misleading. You need to have the [Visual C++ 2010 redistributable](http://www.microsoft.com/en-us/download/details.aspx?id=5555) installed.
+You need to have the [Visual C++ 2010 redistributable](http://www.microsoft.com/en-us/download/details.aspx?id=5555) installed.
+
+## Unable to find a version of the runtime to run this application.
+## Fatal error: OpenRA.exe is not a valid Win32 application.
+
+You will need to install the .NET Framework on Windows. See our [Windows XP guide](https://github.com/OpenRA/OpenRA/wiki/Windows-XP) if you are still running it.
 
 # Nobody can join my online game!
 For others to join your game, you must forward a port in your router for them to connect to. By default, OpenRA uses TCP port 1234. You can test this on sites like [canyouseeme.org](http://canyouseeme.org/) yourself.
@@ -77,6 +74,14 @@ Please report yours to [issue tracker](https://github.com/OpenRA/OpenRA/issues) 
 * What you expected to happen?
 * What actually happened?
 * If it's a crash, the contents of `exception.log`.
+
+## My Logs files and Replays are suddenly missing!
+Recently, updates to cleaning tools, such as "CCleaner", have additions 
+which can cleanup your OpenRA Support folders. **They may delete your replays and log files!** 
+If you have one of these tools, look for "OpenRA*" in your cleaning tool's settings and uncheck it!
+
+In CCleaner you can find it under:
+- Cleaner -> Applications -> Games -> OpenRA*
 
 # When will you release the next version?
 See [[Branches and Releases]] for more information about the release process. Also, check the bug tracker for [milestones](https://github.com/OpenRA/OpenRA/milestones) that block the next release.
