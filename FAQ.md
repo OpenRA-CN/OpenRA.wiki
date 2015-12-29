@@ -75,7 +75,7 @@ Please report yours to [issue tracker](https://github.com/OpenRA/OpenRA/issues) 
 * What actually happened?
 * If it's a crash, the contents of `exception.log`.
 
-## My Logs files and Replays are suddenly missing!
+# My Logs files and Replays are suddenly missing!
 Recently, updates to cleaning tools, such as "CCleaner", have additions 
 which can cleanup your OpenRA Support folders. **They may delete your replays and log files!** 
 If you have one of these tools, look for "OpenRA*" in your cleaning tool's settings and uncheck it!
