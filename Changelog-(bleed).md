@@ -13,6 +13,7 @@ Next release
 * Fixed units sometimes not being able to properly move out of minimum weapon range when attacking targets. [[#9802](https://github.com/OpenRA/OpenRA/pull/9802)]
 * Fixed some actors not entering the idle mode visually. [[#10141](https://github.com/OpenRA/OpenRA/pull/10141), [#10211](https://github.com/OpenRA/OpenRA/pull/10211), [#10234](https://github.com/OpenRA/OpenRA/pull/10234)]
 * Fixed shaders not loading when starting the game with a different working directory. [[#10269](https://github.com/OpenRA/OpenRA/pull/10269)]
+* Fixed sprite turrets showing up before the buildanimation finished. [[#10225](https://github.com/OpenRA/OpenRA/pull/10225)]
 * Fixed selection priorities for overlapping actors. [[#10011](https://github.com/OpenRA/OpenRA/pull/10011)]
 * Added the ability to display debug messages to map Lua scripts. [[#9599](https://github.com/OpenRA/OpenRA/pull/9599)]
 * Added standard hotkeys for manipulating text in input fields. [[#9582](https://github.com/OpenRA/OpenRA/pull/9582)]
