@@ -8,6 +8,7 @@ Next release
 * Fixed the "select all units" hotkey not working properly. [[#9585](https://github.com/OpenRA/OpenRA/pull/9585)]
 * Fixed minimap orders not adhering to the left click control scheme option. [[#9970](https://github.com/OpenRA/OpenRA/pull/9970)]
 * Fixed crashes when hovering over the player latency indicator. [[#10068](https://github.com/OpenRA/OpenRA/pull/10068)]
+* Fixed collision detection for Missiles and Bullets. [[#10243](https://github.com/OpenRA/OpenRA/pull/10243)]
 * Fixed a crash in the aircraft reservation code. [[#9786](https://github.com/OpenRA/OpenRA/pull/9786)]
 * Fixed aircraft repulsing even when not being repulsable. [[#9619](https://github.com/OpenRA/OpenRA/pull/9619)]
 * Fixed units sometimes not being able to properly move out of minimum weapon range when attacking targets. [[#9802](https://github.com/OpenRA/OpenRA/pull/9802)]
