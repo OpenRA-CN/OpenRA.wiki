@@ -58,6 +58,7 @@ Next release
 **Dune 2000**
 
 * Fixed inconsistencies in the naming of music tracks. [[#10161](https://github.com/OpenRA/OpenRA/pull/10161)]
+* Fixed the power-up and power-down sounds being reversed. [[#10316](https://github.com/OpenRA/OpenRA/pull/10316)]
 * Added the 7000 credits starting cash to the lobby options. [[#9913](https://github.com/OpenRA/OpenRA/pull/9913)]
 * Added new single-player mission Atreides 03a. [[#9659](https://github.com/openra/openra/pull/9659), [#10047](https://github.com/OpenRA/OpenRA/pull/10047)]
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
