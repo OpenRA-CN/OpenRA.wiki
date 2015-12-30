@@ -97,7 +97,8 @@ Next release
 * Added `CruisingUpgrades` to the `Aircraft` trait, which are granted when the cruising altitude is reached. [[#10163](https://github.com/OpenRA/OpenRA/pull/10163)]
 * Added tooltips in the map editor for helper actors. [[#10015](https://github.com/OpenRA/OpenRA/pull/10015)]
 * Added a benchmark mode. [[#10133](https://github.com/OpenRA/OpenRA/pull/10133)]
-* Added support for rectangular hitboxes. [[#9800](https://github.com/OpenRA/OpenRA/pull/9800)] 
+* Added support for rectangular hitboxes. [[#9800](https://github.com/OpenRA/OpenRA/pull/9800)]
+* Added support for discarding resources when the silo capacity is reached. [[#10201](https://github.com/OpenRA/OpenRA/pull/10201)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Changed the `:` in mod.yaml to `@` to indicate extra info. [#10239](https://github.com/OpenRA/OpenRA/pull/10239)
 * Changed low-level OpenGL bindings. [[#10288](https://github.com/OpenRA/OpenRA/pull/10288), [#10299](https://github.com/OpenRA/OpenRA/pull/10299), [#10310](https://github.com/OpenRA/OpenRA/pull/10310)]
