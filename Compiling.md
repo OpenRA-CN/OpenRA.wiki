@@ -67,9 +67,9 @@ In order to build and package OpenRA you will need to install the following depe
 * [Mono framework](http://www.mono-project.com/download/)
 * [SDL 2](http://www.libsdl.org/download-2.0.php)
 * [Lua 5.1](http://www.lua.org/)
-* [Nuget](http://www.nuget.org/)
+* [NuGet](http://www.nuget.org/)
 
-The "nuget" program is a relatively recent addition to the Linux world, so some distributions may lack a package for it. In particular, the current (as of January 2015) releases of Debian and Ubuntu do not include it. The upcoming Debian 8 (Jessy) and 15.04 (Vivid) will include it, however.
+The "NuGet" program is a relatively recent addition to the Linux world, so some distributions may lack a package for it. In particular, the current (as of January 2015) releases of Debian and Ubuntu do not include it. The upcoming Debian 8 (Jessy) and 15.04 (Vivid) will include it, however.
 
 To compile OpenRA on those "older" releases, you have to use the mono packages from Xamarin's mono repository instead of the ones provided by your distro. Use the steps below as a guide. Note that if you follow them to the letter, all mono-related packages will be removed from your system without further confirmation. You have been warned!
 
