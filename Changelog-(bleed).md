@@ -102,7 +102,6 @@ Next release
 * Added a new dedicated `ResourceStorageWarning` trait for the 'Silos needed' notifications, which was removed from `PlayerResources`. [[#10260](https://github.com/OpenRA/OpenRA/pull/10260)]
 * Added lint checking for required traits on actors referenced in trait infos. [[#10302](https://github.com/OpenRA/OpenRA/pull/10302)]
 * Added `CruisingUpgrades` to the `Aircraft` trait, which are granted when the cruising altitude is reached. [[#10163](https://github.com/OpenRA/OpenRA/pull/10163)]
-* Added tooltips in the map editor for helper actors. [[#10015](https://github.com/OpenRA/OpenRA/pull/10015)]
 * Added a benchmark mode. [[#10133](https://github.com/OpenRA/OpenRA/pull/10133)]
 * Added support for rectangular hitboxes. [[#9800](https://github.com/OpenRA/OpenRA/pull/9800)]
 * Added support for discarding resources when the silo capacity is reached. [[#10201](https://github.com/OpenRA/OpenRA/pull/10201)]
@@ -121,6 +120,7 @@ Next release
 
 **Map Editor**
 
+* Added tooltips for helper actors. [[#10015](https://github.com/OpenRA/OpenRA/pull/10015)]
 * Fixed not being able to select actors hiding behind larger actors. [[#9927](https://github.com/OpenRA/OpenRA/pull/9927)]
 
 **Packaging**
