@@ -9,6 +9,8 @@ On Unix (Linux and Mac) take the [launch-dedicated.sh](https://github.com/OpenRA
 
 You can also run OpenRA as a [docker container](http://www.docker.com/) using the [OpenRA docker files](https://github.com/rmoriz/openra-dockerfile) provided by the community.
 
+You can also run OpenRA [on a RaspberryPi](https://github.com/OpenRA/OpenRA-Resources/wiki/openra-raspi).
+
 If you want to setup multiple auto-updating release, playtest or bleed game servers which run in separate screen sessions, have a look at [ihptru's script](https://github.com/ihptru/OpenRA-Servers-AutoUpdating).
 
 ### Options
