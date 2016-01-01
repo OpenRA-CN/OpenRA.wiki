@@ -7,7 +7,7 @@
 * [[Strategies|Playing the game]] :checkered_flag:
 * [[Settings]] :wrench: 
 * [[Dedicated]] :black_medium_small_square: 
- - [[RaspberryPi]] :strawberry: 
+ - [RaspberryPi](https://github.com/OpenRA/OpenRA/wiki/OpenRA-on-RaspberryPi) :strawberry: 
 * [[Changelog]] :notebook:
 
 **Modders** :pencil2: 
