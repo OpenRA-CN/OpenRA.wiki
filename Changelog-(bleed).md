@@ -74,7 +74,7 @@ Next release
 
 **Engine / Modding**
 
-* Allow AUD files with sample rates other than 22050 Hz. [[#10289](https://github.com/OpenRA/OpenRA/pull/10289)]
+* Fixed AUD files with sample rates other than 22050 Hz being rejected. [[#10289](https://github.com/OpenRA/OpenRA/pull/10289)]
 * Fixed `WithVoxelWalkerBody` not animating during turns. [[#9882](https://github.com/OpenRA/OpenRA/pull/9882)]
 * Fixed a potential integer overflow in `StoresResources`. [[#9862](https://github.com/OpenRA/OpenRA/pull/9862)]
 * Fixed units attacking buildings in progress of being captured by allied units. [[#9854](https://github.com/openra/openra/pull/9854)]
