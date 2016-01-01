@@ -1,11 +1,9 @@
-There are many linux distributions ready for raspberrypi. The following list provides package dependencies required for running OpenRa as dedicated server.
-
-This is a community initiative, be prepared to get your hands dirty.
-
 ## First Step
 1. Keep sure you have "RASPBIAN JESSIE" as OS on your Pi
 2. You need a established connection via network-cable to get the server working at the end
 
+The following list provides package dependencies required for running OpenRa as dedicated server.
+This is a community initiative, be prepared to get your hands dirty.
 
 ## Running on Raspbian
     sudo apt-get install mono-runtime libmono2.0-cil libsdl2-2.0 \ 
