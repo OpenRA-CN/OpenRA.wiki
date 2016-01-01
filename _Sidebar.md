@@ -7,6 +7,7 @@
 * [[Strategies|Playing the game]] :checkered_flag:
 * [[Settings]] :wrench: 
 * [[Dedicated]] :black_medium_small_square: 
+ - [[RaspberryPi]] :strawberry: 
 * [[Changelog]] :notebook:
 
 **Modders** :pencil2: 
