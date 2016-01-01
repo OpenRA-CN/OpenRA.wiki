@@ -60,7 +60,7 @@ Next release
 * Changed some husk tooltips to be match the names of their corresponding units. [[#9985](https://github.com/OpenRA/OpenRA/pull/9985)]
 * Changed balancing:
  * Increased vision and rate of turn (from 4 to 5 and 5 to 7, respectively) of the light tank. [[#10328](https://github.com/OpenRA/OpenRA/pull/10328)]
-* Changed the 'Singles' multi-player map to be more balanced. [[#10301](https://github.com/OpenRA/OpenRA/pull/10301)]
+* Changed the 'Singles' and 'Man to man' multi-player maps to be more balanced. [[#10301](https://github.com/OpenRA/OpenRA/pull/10301), [#10312](https://github.com/OpenRA/OpenRA/pull/10312)]
 * Removed unnecessary `ProximityCaptor` definitions from some actor types. [[#10178](https://github.com/OpenRA/OpenRA/pull/10178)]
 
 **Dune 2000**
