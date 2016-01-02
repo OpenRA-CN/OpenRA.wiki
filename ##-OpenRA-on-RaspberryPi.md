@@ -1,11 +1,11 @@
-## First Step
+### First Step
 1. Keep sure you have "RASPBIAN JESSIE" as OS on your Pi
 2. You need a established connection via network-cable to get the server working at the end
 
 The following list provides package dependencies required for running OpenRa as dedicated server.
 This is a community initiative, be prepared to get your hands dirty.
 
-## Running on Raspbian
+### Running on Raspbian
     sudo apt-get install mono-runtime libmono2.0-cil libsdl2-2.0 \ 
                          libmono-system-core4.0-cil libmono-system-drawing4.0-cil libmono-system-data4.0-cil \ 
                          libmono-system-numerics4.0-cil libmono-system-runtime-serialization4.0-cil \
@@ -18,12 +18,12 @@ This is a community initiative, be prepared to get your hands dirty.
 
 Now edit `/usr/lib/openra/my-dedicated.sh` server's settings as explained at [installation steps](https://github.com/OpenRA/OpenRA/wiki/Dedicated).
 
-## Port Forwarding
+### Port Forwarding
 Keep sure to Port Forward the necessary Ports you want for your OpenRA-Server in your Router-Settings.
 
 You can look up your own RaspberryPi-Ip-Adresse with the command "ifconfig" ... find "eth0" and then - "inet adress"
 
-### Run openra dedicated on system startup
+#### Run openra dedicated on system startup
     sudo su
     useradd -d /home/openra -m -s /sbin/nologin openra
     
