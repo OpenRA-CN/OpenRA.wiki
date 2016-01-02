@@ -20,6 +20,7 @@ Next release
 * Fixed CPU utilisation when the shellmap is disabled. [[#10089](https://github.com/OpenRA/OpenRA/pull/10089)]
 * Fixed corpses being drawn on top of crushing actors. [[#10119](https://github.com/OpenRA/OpenRA/pull/10119)]
 * Fixed content download failing on some locales. [[#10375](https://github.com/OpenRA/OpenRA/pull/10375)]
+* Fixed missiles not triggering splashes reliably when hitting water. [[#10365](https://github.com/OpenRA/OpenRA/pull/10365)]
 * Added the ability to display debug messages to map Lua scripts. [[#9599](https://github.com/OpenRA/OpenRA/pull/9599)]
 * Added standard hotkeys for manipulating text in input fields. [[#9582](https://github.com/OpenRA/OpenRA/pull/9582)]
 * Added optional target lines for rally points visible to team mates. [[#9994](https://github.com/OpenRA/OpenRA/pull/9994)]
@@ -108,6 +109,7 @@ Next release
 * Added support for rectangular hitboxes. [[#9800](https://github.com/OpenRA/OpenRA/pull/9800)]
 * Added support for discarding resources when the silo capacity is reached. [[#10201](https://github.com/OpenRA/OpenRA/pull/10201)]
 * Added configurable enter behavior (Exit, Suicide, Dispose) to `Infiltrates`, `EngineerRepair` and `RepairsBridges`. [[#10210](https://github.com/OpenRA/OpenRA/pull/10210)]
+* Added a configurable free fall gravity to `Missile`. [[#10365](https://github.com/OpenRA/OpenRA/pull/10365)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Changed the `:` in mod.yaml to `@` to indicate extra info. [#10239](https://github.com/OpenRA/OpenRA/pull/10239)
 * Changed low-level OpenGL bindings. [[#10288](https://github.com/OpenRA/OpenRA/pull/10288), [#10299](https://github.com/OpenRA/OpenRA/pull/10299), [#10310](https://github.com/OpenRA/OpenRA/pull/10310)]
