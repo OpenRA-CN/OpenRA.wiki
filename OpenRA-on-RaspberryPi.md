@@ -46,5 +46,6 @@ Now edit `/usr/lib/openra/my-dedicated.sh` server's settings as explained at [in
     service openra status
 
 ## Port Forwarding
-Keep sure to Port Forward the necessary Ports you want for your OpenRA-Server in your Router-Settings
+Keep sure to Port Forward the necessary Ports you want for your OpenRA-Server in your Router-Settings.
+
 You can look up your own RaspberryPi-Ip-Adresse with the command "ifconfig" ... find "eth0" and then - "inet adress"
