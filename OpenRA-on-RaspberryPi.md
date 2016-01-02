@@ -23,7 +23,7 @@ Keep sure to Port Forward the necessary Ports you want for your OpenRA-Server in
 
 You can look up your own RaspberryPi-Ip-Adresse with the command "ifconfig" ... find "eth0" and then - "inet adress"
 
-# Run openra dedicated on system startup
+### Run openra dedicated on system startup
     sudo su
     useradd -d /home/openra -m -s /sbin/nologin openra
     
