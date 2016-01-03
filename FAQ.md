@@ -12,6 +12,10 @@ Before you post this information on the forum or IRC, please **read the first li
 
 If the exception mentions an **out of sync** error, please also post `syncreport.log`, which you will find in the same directory and get everyone else who was playing the game to post it, too. The sync log is only useful if we have multiple players submit their log. You can use, for example, [diffchecker.com](http://www.diffchecker.com/) to find and post the trait that caused the desync exception.
 
+## Pinwheel of death when starting on OS X for the first time
+
+This is caused by mono insisting on reindexing all the fonts on your system. Let it run for as long as it needs **(it usually takes between 1 and 5 minutes)**, and OpenRA will then start. Just give it a bit of time.
+
 ## No suitable renderers were found.
 ## No Valid Techniques.
 ## Unsupported GPU.
