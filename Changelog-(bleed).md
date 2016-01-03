@@ -73,6 +73,7 @@ Next release
 * Added new single-player mission Atreides 03a. [[#9659](https://github.com/openra/openra/pull/9659), [#10047](https://github.com/OpenRA/OpenRA/pull/10047)]
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
 * Added line damage to the sonic tank beam. [[#9357](https://github.com/OpenRA/OpenRA/issues/9357)]
+* Added sound effects and movement animations to the Sandworm. [[#10385](https://github.com/OpenRA/OpenRA/pull/10385)]
 * Removed dependency on UI artwork from the Red Alert mod. [[#9743](https://github.com/openra/openra/pull/9743)]
 
 **Engine / Modding**
