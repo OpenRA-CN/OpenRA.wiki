@@ -1,5 +1,4 @@
-### Download
-https://github.com/cjshmyr/OpenRAServerManager
+### [Download](https://github.com/cjshmyr/OpenRAServerManager)
 
 ### About
 OpenRAServerManager was built to easily manage multiple OpenRA dedicated server instances. Dedicated servers are defined in a `settings.json` file and started with a `start` command.
