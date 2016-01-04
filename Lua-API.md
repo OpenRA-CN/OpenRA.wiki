@@ -19,6 +19,7 @@ They exist in the global namespace, and can be called directly using ```<table n
 * Individual players expose a collection of properties and commands that query information or modify their state.
 The properties and commands available on each actor depends on the traits that the actor specifies in its rule definitions.
 
+For a basic guide about map scripts see the [`Map Scripting` wiki page](https://github.com/OpenRA/OpenRA/wiki/Map-scripting).
 
 <h3>Global Tables</h3>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Actor</th></tr>
