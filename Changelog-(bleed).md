@@ -117,6 +117,7 @@ Next release
 * Added a configurable free fall gravity to `Missile`. [[#10365](https://github.com/OpenRA/OpenRA/pull/10365)]
 * Added support for the Dune II .VOC sound file format. [[#10032](https://github.com/OpenRA/OpenRA/pull/10032)]
 * Added `PowerTooltip` to display energy consumption. [[#10112](https://github.com/OpenRA/OpenRA/pull/10112)]
+* Added `EjectOnDeath` to `Cargo`. [[#10041](https://github.com/OpenRA/OpenRA/pull/10041)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Improved customization for `LeavesTrails`. [[#10380](https://github.com/OpenRA/OpenRA/pull/10380)]
 * Changed the `:` in mod.yaml to `@` to indicate extra info. [#10239](https://github.com/OpenRA/OpenRA/pull/10239)
