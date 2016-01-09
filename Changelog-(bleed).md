@@ -56,7 +56,7 @@ Next release
 * Fixed location of second exit on both allied and soviet barracks. [[#9967](https://github.com/OpenRA/OpenRA/pull/9967)]
 * Fixed the tooltip of scientists. [[#10045](https://github.com/OpenRA/OpenRA/pull/10045)]
 * Fixed inconsistencies in the naming of music tracks. [[#10161](https://github.com/OpenRA/OpenRA/pull/10161)]
-* Fixed a collection of mission issues. [[#10072](https://github.com/OpenRA/OpenRA/pull/10072), [#10439](https://github.com/OpenRA/OpenRA/pull/10439), [#10442](https://github.com/OpenRA/OpenRA/pull/10442)]
+* Fixed a collection of mission issues. [[#10072](https://github.com/OpenRA/OpenRA/pull/10072), [#10439](https://github.com/OpenRA/OpenRA/pull/10439), [#10440](https://github.com/OpenRA/OpenRA/pull/10440), [#10442](https://github.com/OpenRA/OpenRA/pull/10442)]
 * Fixed the ore patch locations for map `Keep of the Grass 2` to balance for competitive play. [[#10347](https://github.com/OpenRA/OpenRA/pull/10347)]
 * Added difficulty levels to the missions Soviet 6a and 6b. [[#9745](https://github.com/openra/openra/pull/9745)]
 * Added more variation to building explosions. [[#9943](https://github.com/OpenRA/OpenRA/pull/9943)]
