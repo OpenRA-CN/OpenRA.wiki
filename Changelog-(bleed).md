@@ -77,6 +77,7 @@ Next release
 * Fixed AI bots not building any Carryalls [[#10392](https://github.com/OpenRA/OpenRA/pull/10392)]
 * Fixed the power-up and power-down sounds being reversed. [[#10316](https://github.com/OpenRA/OpenRA/pull/10316)]
 * Fixed the map importer not importing some actors properly. [[#10471](https://github.com/OpenRA/OpenRA/pull/10471)]
+* Fixed the move order acknowledgement flash being affected by global lighting changes. [[#10479](https://github.com/OpenRA/OpenRA/pull/10479)]
 * Added the 7000 credits starting cash to the lobby options. [[#9913](https://github.com/OpenRA/OpenRA/pull/9913)]
 * Added new single-player mission Atreides 03a. [[#9659](https://github.com/openra/openra/pull/9659), [#10047](https://github.com/OpenRA/OpenRA/pull/10047)]
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
