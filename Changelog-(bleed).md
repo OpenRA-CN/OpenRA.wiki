@@ -67,7 +67,7 @@ Next release
 * Changed balancing:
  * Increased vision and rate of turn (from 4 to 5 and 5 to 7, respectively) of the light tank. [[#10328](https://github.com/OpenRA/OpenRA/pull/10328)]
  * Increased minelayer hit points from 100 to 150. [[#10412](https://github.com/OpenRA/OpenRA/pull/10412)]
-* Changed the 'Singles' and 'Man to man' multi-player maps to be more balanced. [[#10301](https://github.com/OpenRA/OpenRA/pull/10301), [#10312](https://github.com/OpenRA/OpenRA/pull/10312)]
+* Changed the 'Singles', 'Doubles' and 'Man to man' multi-player maps to be more balanced. [[#10301](https://github.com/OpenRA/OpenRA/pull/10301), [#10303](https://github.com/OpenRA/OpenRA/pull/10303), [#10312](https://github.com/OpenRA/OpenRA/pull/10312)]
 * Removed unnecessary `ProximityCaptor` definitions from some actor types. [[#10178](https://github.com/OpenRA/OpenRA/pull/10178)]
 
 **Dune 2000**
