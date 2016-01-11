@@ -25,6 +25,7 @@ Next release
 * Fixed logging not being thread safe. [[#10417](https://github.com/OpenRA/OpenRA/pull/10417)]
 * Fixed a rare crash when entering the multiplayer lobby. [[#10457](https://github.com/OpenRA/OpenRA/pull/10457)]
 * Fixed range circles being drawn off-center when placing defense buildings. [[#10447](https://github.com/OpenRA/OpenRA/pull/10477)]
+* Fixed rank chevrons being cloaked along with cloaked units. [[#10480](https://github.com/OpenRA/OpenRA/pull/10480)]
 * Added the ability to display debug messages to map Lua scripts. [[#9599](https://github.com/OpenRA/OpenRA/pull/9599)]
 * Added standard hotkeys for manipulating text in input fields. [[#9582](https://github.com/OpenRA/OpenRA/pull/9582)]
 * Added optional target lines for rally points visible to team mates. [[#9994](https://github.com/OpenRA/OpenRA/pull/9994)]
