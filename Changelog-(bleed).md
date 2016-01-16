@@ -147,6 +147,7 @@ Next release
 * Changed the ordering of the singleplay missions to automatically reflect their order in `missions.yaml`. [[#10492](https://github.com/OpenRA/OpenRA/pull/10492)]
 * Renamed the `DeathType` property of the `Explodes` trait to `DeathTypes`. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Renamed `WithTurret`, `WithBarrel` and `WithReloadingTurret` to include `Sprite` in the trait name. [[#9541](https://github.com/OpenRA/OpenRA/pull/9541)]
+* Renamed `WithDockingOverlay` to `WithDockedOverlay`. [[#10364](https://github.com/OpenRA/OpenRA/pull/10364)]
 * Replaced RGBA and HSL colour definitions in YAML files with HTML-style hex notation. [[#9324](https://github.com/openra/openra/pull/9324), [#9961](https://github.com/openra/openra/pull/9961), [#10337](https://github.com/OpenRA/OpenRA/pull/10337)]
 * Replaced the tags from the `Fake` and `PrimaryBuilding` traits with `WithDecoration`. [[#10216](https://github.com/OpenRA/OpenRA/pull/10216)]
 * Refactored the `Cloak` trait to use `UncloakType`s. [[#9808](https://github.com/OpenRA/OpenRA/pull/9808)]
