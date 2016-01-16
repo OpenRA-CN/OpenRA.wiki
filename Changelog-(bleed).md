@@ -29,6 +29,7 @@ Next release
 * Fixed showing an empty slot dropdown in a lobby without any players. [[#10511](https://github.com/OpenRA/OpenRA/pull/10511)]
 * Fixed showing the building placement cursor when the menu is open. [[#10509](https://github.com/OpenRA/OpenRA/pull/10509)]
 * Fixed some overflowing labels in the UI. [[#10476](https://github.com/OpenRA/OpenRA/pull/10476), [#10491](https://github.com/OpenRA/OpenRA/pull/10491)]
+* Fixed a crash when trying to give special orders after the game ended. [[#10523](https://github.com/OpenRA/OpenRA/pull/10523)]
 * Added the ability to display debug messages to map Lua scripts. [[#9599](https://github.com/OpenRA/OpenRA/pull/9599)]
 * Added standard hotkeys for manipulating text in input fields. [[#9582](https://github.com/OpenRA/OpenRA/pull/9582)]
 * Added optional target lines for rally points visible to team mates. [[#9994](https://github.com/OpenRA/OpenRA/pull/9994)]
