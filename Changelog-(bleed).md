@@ -59,6 +59,7 @@ Next release
 * Fixed Nod units in campaign missions having the wrong colour. [[#10255](https://github.com/OpenRA/OpenRA/pull/10255)]
 * Fixed the build palette ordering to match tech tree requirements. [[#10443](https://github.com/OpenRA/OpenRA/pull/10443)]
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
+* Decreased the selection priority of engineers for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
 
 **Red Alert**
 
@@ -81,6 +82,7 @@ Next release
  * Increased minelayer hit points from 100 to 150. [[#10412](https://github.com/OpenRA/OpenRA/pull/10412)]
 * Changed the 'Singles', 'Doubles' and 'Man to man' multi-player maps to be more balanced. [[#10301](https://github.com/OpenRA/OpenRA/pull/10301), [#10303](https://github.com/OpenRA/OpenRA/pull/10303), [#10312](https://github.com/OpenRA/OpenRA/pull/10312)]
 * Removed unnecessary `ProximityCaptor` definitions from some actor types. [[#10178](https://github.com/OpenRA/OpenRA/pull/10178)]
+* Decreased the selection priority of engineers, medics and mechanics for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
 
 **Dune 2000**
 
@@ -95,6 +97,7 @@ Next release
 * Added line damage to the sonic tank beam. [[#9357](https://github.com/OpenRA/OpenRA/issues/9357)]
 * Added sound effects and movement animations to the Sandworm. [[#10385](https://github.com/OpenRA/OpenRA/pull/10385)]
 * Removed dependency on UI artwork from the Red Alert mod. [[#9743](https://github.com/openra/openra/pull/9743)]
+* Decreased the selection priority of engineers for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
 
 **Engine / Modding**
 
