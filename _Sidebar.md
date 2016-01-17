@@ -1,5 +1,5 @@
 **Players** :game_die: 
-* **[[FAQ]]** :warning: 
+* **[[FAQ]]** :question: 
 * [[Installation]] :package: 
  - [[Game Content]] :cd:
  - [[User Created Content]]
