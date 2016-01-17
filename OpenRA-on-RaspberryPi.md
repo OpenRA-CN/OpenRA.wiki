@@ -1,5 +1,5 @@
 ### First Step
-1. Make sure you have "RASPBIAN JESSIE" as OS on your Pi
+1. Make sure you have **[Raspbian Jessie](https://www.raspberrypi.org/downloads/raspbian/)** installed on your Pi
 2. You need a established connection via network-cable to get the server working at the end
 
 The following list provides package dependencies required for running OpenRA as dedicated server.
