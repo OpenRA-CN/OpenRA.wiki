@@ -113,6 +113,7 @@ Next release
 * Fixed off-by-one error that prevented the last frame in a resource sprite from being used. [[#10066](https://github.com/OpenRA/OpenRA/pull/10066)]
 * Fixed `AttackPlane` and `ReturnOnIdle` ignoring terrain height. [[#10168](https://github.com/OpenRA/OpenRA/pull/10168)]
 * Fixed `Guard` not explicitly requiring a movement trait. [[#10472](https://github.com/OpenRA/OpenRA/pull/10472)]
+* Fixed AI bots not deploying air-based construction vehicles. [[#10506](https://github.com/OpenRA/OpenRA/pull/10506)]
 * Added an `ActorInit` called `TurretFacings` to set the facing of multiple turrets on actors. [[#9414](https://github.com/openra/openra/pull/9414)]
 * Added support for inter-mod dependencies. [[#9463](https://github.com/OpenRA/OpenRA/pull/9463), [#9853](https://github.com/OpenRA/OpenRA/pull/9853)]
 * Added support for mod-defined sound loaders. [[#10069](https://github.com/OpenRA/OpenRA/pull/10069), [#10482](https://github.com/OpenRA/OpenRA/pull/10482)]
