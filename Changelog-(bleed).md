@@ -74,6 +74,7 @@ Next release
 * Fixed the ore patch locations for map `Keep of the Grass 2` to balance for competitive play. [[#10347](https://github.com/OpenRA/OpenRA/pull/10347)]
 * Fixed enemy Tanya not reacting to the spawning flame turrets in Soviet 07. [[#10441](https://github.com/OpenRA/OpenRA/pull/10441)]
 * Fixed captured frozen actors not showing the correct owner when GPS is available. [[#10324](https://github.com/OpenRA/OpenRA/pull/10324)]
+* Fixed target type of Mad Tanks. [[#10546](https://github.com/OpenRA/OpenRA/pull/10546)]
 * Added difficulty levels to the missions Soviet 6a and 6b. [[#9745](https://github.com/openra/openra/pull/9745)]
 * Added more variation to building explosions. [[#9943](https://github.com/OpenRA/OpenRA/pull/9943)]
 * Added the scientist to the list of units emerging from certain high-tech structures when they are sold. [[#10048](https://github.com/OpenRA/OpenRA/pull/10048)]
