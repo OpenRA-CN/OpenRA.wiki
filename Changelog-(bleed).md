@@ -84,6 +84,17 @@ Next release
 * Changed balancing:
  * Increased vision and rate of turn (from 4 to 5 and 5 to 7, respectively) of the light tank. [[#10328](https://github.com/OpenRA/OpenRA/pull/10328)]
  * Increased minelayer hit points from 100 to 150. [[#10412](https://github.com/OpenRA/OpenRA/pull/10412)]
+ * Increase power of AGT to 50 from 40. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * MSAM faster reload to 45 from 100. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * Increase APC damage vs light target to 105 from 100. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * MLRS attack speed increase to 100 from 140. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * Rocket infantry damage increase to 35 from 30. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * MCV price increase to 4000 from 2000. Build time increase from 0:48 to
+1:36. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * MCV unit HP increase to 950 from 750. armor type Heavy from Light. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * MCV now requires both Command Center and Repair Pad to produce. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * Construction yard HP increase to 2000 from 1400. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * Repair pad HP increase to 600 from 400. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
 * Changed the 'Singles', 'Doubles' and 'Man to man' multi-player maps to be more balanced. [[#10301](https://github.com/OpenRA/OpenRA/pull/10301), [#10303](https://github.com/OpenRA/OpenRA/pull/10303), [#10312](https://github.com/OpenRA/OpenRA/pull/10312)]
 * Removed unnecessary `ProximityCaptor` definitions from some actor types. [[#10178](https://github.com/OpenRA/OpenRA/pull/10178)]
 * Decreased the selection priority of engineers, medics and mechanics for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
