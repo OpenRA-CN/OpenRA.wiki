@@ -96,6 +96,7 @@ Next release
  * Construction yard HP increase to 2000 from 1400. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
  * Repair pad HP increase to 600 from 400. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
  * Decreased MSAM Trajectory from 341 to 300. [[#10553](https://github.com/OpenRA/OpenRA/pull/10553)]
+ * The British Spy now refunds only a minimum of 250 credits. [[#10488](https://github.com/OpenRA/OpenRA/pull/10488)]
 * Changed the 'Singles', 'Doubles' and 'Man to man' multi-player maps to be more balanced. [[#10301](https://github.com/OpenRA/OpenRA/pull/10301), [#10303](https://github.com/OpenRA/OpenRA/pull/10303), [#10312](https://github.com/OpenRA/OpenRA/pull/10312)]
 * Removed unnecessary `ProximityCaptor` definitions from some actor types. [[#10178](https://github.com/OpenRA/OpenRA/pull/10178)]
 * Decreased the selection priority of engineers, medics and mechanics for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
@@ -162,6 +163,7 @@ Next release
 * Added an `IsPlayerPalette` trait property to `WithParachute` to allow for player-remapped parachutes. [[#10505](https://github.com/OpenRA/OpenRA/pull/10505)]
 * Added support for changing the palettes, sequences and cursors used by `ChronoshiftPower`. [[#10541](https://github.com/OpenRA/OpenRA/pull/10541), [#10558](https://github.com/OpenRA/OpenRA/pull/10558)]
 * Added support for customizing `ProximityCapturable`. [[#10526](https://github.com/OpenRA/OpenRA/pull/10526)]
+* Added support for customizing `InfiltrateForCash` even more. [[#10488](https://github.com/OpenRA/OpenRA/pull/10488)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Improved customization for `LeavesTrails`. [[#10380](https://github.com/OpenRA/OpenRA/pull/10380)]
 * Changed the `:` in mod.yaml to `@` to indicate extra info. [#10239](https://github.com/OpenRA/OpenRA/pull/10239)
