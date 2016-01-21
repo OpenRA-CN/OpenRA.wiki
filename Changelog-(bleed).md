@@ -33,6 +33,7 @@ Next release
 * Fixed button mouse-over when switching main menus. [[#10493](https://github.com/OpenRA/OpenRA/pull/10493)]
 * Fixed shroud not being updated properly when the visibility debug option was in effect. [[#10468](https://github.com/OpenRA/OpenRA/pull/10468)]
 * Fixed in-game tooltip staying when switching to the pause menu. [[#10508](https://github.com/OpenRA/OpenRA/pull/10508)]
+* Fixed installation from original CDs if the content folder wasn't already existing. [[#10555](https://github.com/OpenRA/OpenRA/pull/10555)]
 * Added the ability to display debug messages to map Lua scripts. [[#9599](https://github.com/OpenRA/OpenRA/pull/9599)]
 * Added standard hotkeys for manipulating text in input fields. [[#9582](https://github.com/OpenRA/OpenRA/pull/9582)]
 * Added optional target lines for rally points visible to team mates. [[#9994](https://github.com/OpenRA/OpenRA/pull/9994)]
