@@ -95,6 +95,7 @@ Next release
  * MCV now requires both Command Center and Repair Pad to produce. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
  * Construction yard HP increase to 2000 from 1400. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
  * Repair pad HP increase to 600 from 400. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * Decreased MSAM Trajectory from 341 to 300. [[#10553](https://github.com/OpenRA/OpenRA/pull/10553)]
 * Changed the 'Singles', 'Doubles' and 'Man to man' multi-player maps to be more balanced. [[#10301](https://github.com/OpenRA/OpenRA/pull/10301), [#10303](https://github.com/OpenRA/OpenRA/pull/10303), [#10312](https://github.com/OpenRA/OpenRA/pull/10312)]
 * Removed unnecessary `ProximityCaptor` definitions from some actor types. [[#10178](https://github.com/OpenRA/OpenRA/pull/10178)]
 * Decreased the selection priority of engineers, medics and mechanics for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
