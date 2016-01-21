@@ -147,7 +147,7 @@ Next release
 * Added support for loading mods from the support directory. [[#10232](https://github.com/OpenRA/OpenRA/pull/10232), [#10486](https://github.com/OpenRA/OpenRA/pull/10486)]
 * Added support for per-template palettes in tileset definitions. [[#10246](https://github.com/OpenRA/OpenRA/pull/10246)]
 * Added an `IsPlayerPalette` trait property to `WithParachute` to allow for player-remapped parachutes. [[#10505](https://github.com/OpenRA/OpenRA/pull/10505)]
-* Added support for changing the palettes and sequences of the `ChronoShiftPower`. [[#10541](https://github.com/OpenRA/OpenRA/pull/10541)]
+* Added support for changing the palettes and sequences of the `ChronoshiftPower`. [[#10541](https://github.com/OpenRA/OpenRA/pull/10541)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Improved customization for `LeavesTrails`. [[#10380](https://github.com/OpenRA/OpenRA/pull/10380)]
 * Changed the `:` in mod.yaml to `@` to indicate extra info. [#10239](https://github.com/OpenRA/OpenRA/pull/10239)
