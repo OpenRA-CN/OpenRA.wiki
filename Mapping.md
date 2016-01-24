@@ -62,7 +62,6 @@ Singleplayer missions should include a custom map preview by including a 360 x 2
 
 #### See also
 * [[Map scripting]]
- - [[Creating a single player map]]
  - [[Custom Paradrops on a Map]]
  - [[Triggers]]
  - [[Setting a patrol]]
