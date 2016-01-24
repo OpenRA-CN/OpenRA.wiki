@@ -102,6 +102,7 @@ Next release
  * Decreased MSAM Trajectory from 341 to 300. [[#10553](https://github.com/OpenRA/OpenRA/pull/10553)]
  * The British Spy now refunds only a minimum of 250 credits. [[#10488](https://github.com/OpenRA/OpenRA/pull/10488)]
 * Changed the 'Singles', 'Doubles' and 'Man to man' multi-player maps to be more balanced. [[#10301](https://github.com/OpenRA/OpenRA/pull/10301), [#10303](https://github.com/OpenRA/OpenRA/pull/10303), [#10312](https://github.com/OpenRA/OpenRA/pull/10312)]
+* Changed position of the kennel in the build palette. [[#10577](https://github.com/OpenRA/OpenRA/pull/10577)]
 * Removed unnecessary `ProximityCaptor` definitions from some actor types. [[#10178](https://github.com/OpenRA/OpenRA/pull/10178)]
 * Decreased the selection priority of engineers, medics and mechanics for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
 
