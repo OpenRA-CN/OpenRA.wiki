@@ -147,7 +147,7 @@ upgrade.lasertanks:
 		Cost: 1000
 	RenderSprites:
 		Image: ltnk
-	ProvidesCustomPrerequisite:
+	ProvidesPrerequisite:
 		Prerequisite: ltnklaser
 ```
 
