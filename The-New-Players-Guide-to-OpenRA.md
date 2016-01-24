@@ -12,7 +12,7 @@ OpenRA is a clone of the old-school popular RTS Command & Conquer Red Alert. If 
 Yes, If you have played old-school Red Alert or Aftermath and have come to OpenRA to play, you will notice MANY things are different. 
 Don't Fret! 
 OpenRA was set to balance the Online gaming universe of Command&Conquer. Basically, Allies have certain Units/Infantry/Building/SuperWeapons that the Soviets don't have and vice-versa. 
-You will also notice different units that were not included in the Original RA such as the Flak Truck, Sniper and Supply Truck. Game-play is also a bit tricky and difficult to understand if you haven't played OpenRA at least a couple times, which I recommend if you haven't already. 
+You will also notice different units that were not included in the Original RA such as the Flak Truck and Supply Truck. Game-play is also a bit tricky and difficult to understand if you haven't played OpenRA at least a couple times, which I recommend if you haven't already. 
 Well, Lets get cracking on how to make you an overall better player and team player in OpenRA. 
 
 # Chapter one: Game Theory 
