@@ -182,7 +182,7 @@ Armament@laser:
 	LocalOffset: 720,0,90
 ```
 
-The `GlobalUpgradable` trait acts to bridge the (global) prerequisite provided by the `ProvidesCustomPrerequisite` trait to a (local) upgrade on the actor.
+The `GlobalUpgradable` trait acts to bridge the (global) prerequisite provided by the `ProvidesPrerequisite` trait to a (local) upgrade on the actor.
 
 Because we are now specifying multiple `Armament`s we must distinguish them by adding different suffixes after the `@`.  These have the sole purpose of making the definitions unique (like the ModuleTag strings in the C&C Generals rules), but the game attributes no other meaning to them.
 
