@@ -49,6 +49,7 @@ Next release
 * Added Z-sorting for effects. [[#10119](https://github.com/OpenRA/OpenRA/pull/10119)]
 * Added support for disabling line-building of walls by holding shift while placing the structure. [[#10512](https://github.com/OpenRA/OpenRA/pull/10512)]
 * Added a notification (blinking button) when the map is not installed. [[#10514](https://github.com/OpenRA/OpenRA/pull/10514)]
+* Added a warning when bots have been disabled. [[#10536](https://github.com/OpenRA/OpenRA/pull/10536)]
 * Added a restart button for missions and replays. [[#10264](https://github.com/OpenRA/OpenRA/pull/10264)]
 * Improved UI behaviour when issuing orders to units. [[#10118](https://github.com/OpenRA/OpenRA/pull/10118)]
 * Improved in-game performance and memory usage. [[#9627](https://github.com/OpenRA/OpenRA/pull/9627), [#9734](https://github.com/OpenRA/OpenRA/pull/9734), [#9759](https://github.com/openra/openra/pull/9759), [#9763](https://github.com/OpenRA/OpenRA/pull/9763), [#9977](https://github.com/OpenRA/OpenRA/pull/9977), [#10126](https://github.com/OpenRA/OpenRA/pull/10126), [#10189](https://github.com/OpenRA/OpenRA/pull/10189), [#10271](https://github.com/OpenRA/OpenRA/pull/10271), [#10256](https://github.com/OpenRA/OpenRA/pull/10256), [#10272](https://github.com/OpenRA/OpenRA/pull/10272), [#10376](https://github.com/OpenRA/OpenRA/pull/10376), [#10388](https://github.com/OpenRA/OpenRA/pull/10388), [#10462](https://github.com/OpenRA/OpenRA/pull/10462), [#10557](https://github.com/OpenRA/OpenRA/pull/10557), [#10461](https://github.com/OpenRA/OpenRA/pull/10461)]
