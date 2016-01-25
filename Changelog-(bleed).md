@@ -171,6 +171,7 @@ Next release
 * Added support for changing the palettes, sequences and cursors used by `ChronoshiftPower`. [[#10541](https://github.com/OpenRA/OpenRA/pull/10541), [#10558](https://github.com/OpenRA/OpenRA/pull/10558)]
 * Added support for customizing `ProximityCapturable`. [[#10526](https://github.com/OpenRA/OpenRA/pull/10526)]
 * Added support for customizing `InfiltrateForCash` even more. [[#10488](https://github.com/OpenRA/OpenRA/pull/10488)]
+* Added `Gate` and `WithGateSpriteBody`. [[#9981](https://github.com/OpenRA/OpenRA/pull/9981)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Improved customization for `LeavesTrails`. [[#10380](https://github.com/OpenRA/OpenRA/pull/10380)]
 * Changed the `:` in mod.yaml to `@` to indicate extra info. [#10239](https://github.com/OpenRA/OpenRA/pull/10239)
