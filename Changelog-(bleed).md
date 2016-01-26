@@ -121,8 +121,9 @@ Next release
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
 * Added line damage to the sonic tank beam. [[#9357](https://github.com/OpenRA/OpenRA/issues/9357)]
 * Added sound effects and movement animations to the Sandworm. [[#10385](https://github.com/OpenRA/OpenRA/pull/10385)]
+* Added missing speech notifications. [[#10596](https://github.com/OpenRA/OpenRA/pull/10596)]
+* Changed the selection priority of engineers for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
 * Removed dependency on UI artwork from the Red Alert mod. [[#9743](https://github.com/openra/openra/pull/9743)]
-* Decreased the selection priority of engineers for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
 
 **Engine / Modding**
 
