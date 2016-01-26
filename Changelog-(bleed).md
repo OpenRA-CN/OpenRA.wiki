@@ -64,8 +64,9 @@ Next release
 * Fixed inconsistencies in the naming of music tracks. [[#10161](https://github.com/OpenRA/OpenRA/pull/10161)]
 * Fixed Nod units in campaign missions having the wrong colour. [[#10255](https://github.com/OpenRA/OpenRA/pull/10255)]
 * Fixed the build palette ordering to match tech tree requirements. [[#10443](https://github.com/OpenRA/OpenRA/pull/10443)]
+* Fixed aircraft being visible beneath the fog of war. [[#10602](https://github.com/OpenRA/OpenRA/pull/10602)]
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
-* Decreased the selection priority of engineers for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
+* Changed the selection priority of engineers for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
 
 **Red Alert**
 
