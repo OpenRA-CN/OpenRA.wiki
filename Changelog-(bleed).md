@@ -68,6 +68,7 @@ Next release
 * Fixed the build palette ordering to match tech tree requirements. [[#10443](https://github.com/OpenRA/OpenRA/pull/10443)]
 * Fixed aircraft being visible beneath the fog of war. [[#10602](https://github.com/OpenRA/OpenRA/pull/10602)]
 * Fixed inconsistent `[X]` symbols in the lobby when kicking spectators. [[#10600](https://github.com/OpenRA/OpenRA/pull/10600)]
+* Fixed inconsistent button positions in the connection failed dialog. [[#10601](https://github.com/OpenRA/OpenRA/pull/10601)]
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
 * Changed the selection priority of engineers for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
 
