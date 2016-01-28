@@ -70,6 +70,7 @@ Next release
 * Fixed inconsistent `[X]` symbols in the lobby when kicking spectators. [[#10600](https://github.com/OpenRA/OpenRA/pull/10600)]
 * Fixed inconsistent button positions in the connection failed dialog. [[#10601](https://github.com/OpenRA/OpenRA/pull/10601)]
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
+* Enabled classic facing fudge for actors with 32 facings. [[#10562](https://github.com/OpenRA/OpenRA/pull/10562)]
 * Changed the selection priority of engineers for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
 
 **Red Alert**
@@ -85,6 +86,7 @@ Next release
 * Fixed captured frozen actors not showing the correct owner when GPS is available. [[#10324](https://github.com/OpenRA/OpenRA/pull/10324)]
 * Fixed target type of Mad Tanks. [[#10546](https://github.com/OpenRA/OpenRA/pull/10546)]
 * Fixed enemy spy not entering the church in Soviet 03. [[#10561](https://github.com/OpenRA/OpenRA/pull/10561)]
+* Enabled classic facing fudge for actors with 32 facings. [[#10562](https://github.com/OpenRA/OpenRA/pull/10562)]
 * Added a "no superweapons" tech level to RA. [[#10580](https://github.com/openra/openra/pull/10580)]
 * Added difficulty levels to the missions Soviet 6a and 6b. [[#9745](https://github.com/openra/openra/pull/9745)]
 * Added more variation to building explosions. [[#9943](https://github.com/OpenRA/OpenRA/pull/9943)]
@@ -148,6 +150,7 @@ Next release
 * Fixed the AI using armed harvesters for combat. [[#10584](https://github.com/OpenRA/OpenRA/pull/10584)]
 * Fixed missing `UpgradeGrantedReference` lint tag on the `GrantUpgrades` property of the `Passenger` trait. [[#10567](https://github.com/OpenRA/OpenRA/pull/10567)]
 * Fixed units warping from an exit subcell to cellcenter when produced. [[#10620](https://github.com/OpenRA/OpenRA/pull/10620)]
+* Added support for classic facing fudge for actors with 32 facings. [[#10562](https://github.com/OpenRA/OpenRA/pull/10562)]
 * Added an `ActorInit` called `TurretFacings` to set the facing of multiple turrets on actors. [[#9414](https://github.com/openra/openra/pull/9414)]
 * Added support for inter-mod dependencies. [[#9463](https://github.com/OpenRA/OpenRA/pull/9463), [#9853](https://github.com/OpenRA/OpenRA/pull/9853)]
 * Added support for mod-defined sound loaders. [[#10069](https://github.com/OpenRA/OpenRA/pull/10069), [#10482](https://github.com/OpenRA/OpenRA/pull/10482)]
