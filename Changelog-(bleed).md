@@ -182,6 +182,7 @@ Next release
 * Added support for customizing `InfiltrateForCash` even more. [[#10488](https://github.com/OpenRA/OpenRA/pull/10488)]
 * Added `Gate` and `WithGateSpriteBody`. [[#9981](https://github.com/OpenRA/OpenRA/pull/9981)]
 * Added support for playing a notification when an ally's base is being attacked. [[#10564](https://github.com/OpenRA/OpenRA/pull/10564)]
+* Added support for playing a `BridgeRepaired` notification. [[#10576](https://github.com/OpenRA/OpenRA/pull/10576)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Improved customization for `LeavesTrails`. [[#10380](https://github.com/OpenRA/OpenRA/pull/10380)]
 * Changed the `:` in mod.yaml to `@` to indicate extra info. [#10239](https://github.com/OpenRA/OpenRA/pull/10239)
