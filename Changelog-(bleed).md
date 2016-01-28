@@ -145,6 +145,7 @@ Next release
 * Fixed the color validator altering colors of lobby slots with `LockColor` enabled. [[#10507](https://github.com/OpenRA/OpenRA/pull/10507)]
 * Fixed the AI using armed harvesters for combat. [[#10584](https://github.com/OpenRA/OpenRA/pull/10584)]
 * Fixed missing `UpgradeGrantedReference` lint tag on the `GrantUpgrades` property of the `Passenger` trait. [[#10567](https://github.com/OpenRA/OpenRA/pull/10567)]
+* Fixed units warping from an exit subcell to cellcenter when produced. [[#10620](https://github.com/OpenRA/OpenRA/pull/10620)]
 * Added an `ActorInit` called `TurretFacings` to set the facing of multiple turrets on actors. [[#9414](https://github.com/openra/openra/pull/9414)]
 * Added support for inter-mod dependencies. [[#9463](https://github.com/OpenRA/OpenRA/pull/9463), [#9853](https://github.com/OpenRA/OpenRA/pull/9853)]
 * Added support for mod-defined sound loaders. [[#10069](https://github.com/OpenRA/OpenRA/pull/10069), [#10482](https://github.com/OpenRA/OpenRA/pull/10482)]
