@@ -72,6 +72,7 @@ Next release
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
 * Enabled classic facing fudge for actors with 32 facings. [[#10562](https://github.com/OpenRA/OpenRA/pull/10562)]
 * Changed the selection priority of engineers for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
+* Removed bogus reveal ranges from `The Hot Box` minigame map. [[#10460](https://github.com/OpenRA/OpenRA/pull/10640)]
 
 **Red Alert**
 
@@ -114,6 +115,7 @@ Next release
 * Changed position of the kennel in the build palette. [[#10577](https://github.com/OpenRA/OpenRA/pull/10577)]
 * Changed GPS icons to be more visible. [[#10623](https://github.com/OpenRA/OpenRA/pull/10623)]
 * Removed unnecessary `ProximityCaptor` definitions from some actor types. [[#10178](https://github.com/OpenRA/OpenRA/pull/10178)]
+* Removed bogus reveal ranges from minigame maps. [[#10460](https://github.com/OpenRA/OpenRA/pull/10640)]
 * Decreased the selection priority of engineers, medics and mechanics for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
 
 **Dune 2000**
