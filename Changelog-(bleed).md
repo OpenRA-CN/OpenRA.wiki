@@ -219,6 +219,7 @@ Next release
 **Map Editor**
 
 * Added tooltips for helper actors. [[#10015](https://github.com/OpenRA/OpenRA/pull/10015)]
+* Added `SHIFT` click flood fill for terrain tiles. [[#10642](https://github.com/OpenRA/OpenRA/pull/10642)]
 * Fixed not being able to select actors hiding behind larger actors. [[#9927](https://github.com/OpenRA/OpenRA/pull/9927)]
 * Fixed crash when saving into a folder containing a `.` char. [[#10344](https://github.com/OpenRA/OpenRA/pull/10344), [#10362](https://github.com/OpenRA/OpenRA/pull/10362)]
 
