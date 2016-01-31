@@ -60,6 +60,7 @@ Next release
 * Improved Lua scripting API performance. [[#9978](https://github.com/OpenRA/OpenRA/pull/9978)]
 * Improved the `GlobalLightingPaletteEffect` performance. [[#10352](https://github.com/OpenRA/OpenRA/pull/10352)]
 * Changed the order of options in the observer shroud selector drop down. [[#10297](https://github.com/OpenRA/OpenRA/pull/10297)]
+* Changed the title of the "Connection Failed" dialog when a wrong password was entered. [[#10551](https://github.com/OpenRA/OpenRA/pull/10551)]
 * Removed some unneeded performance sampling. [[#10270](https://github.com/OpenRA/OpenRA/pull/10270)]
 
 **Tiberian Dawn**
