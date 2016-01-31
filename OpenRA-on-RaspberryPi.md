@@ -1,3 +1,5 @@
+![OpenRABerry](http://i.imgur.com/NqncNp3.png)
+
 ### First Step
 1. Make sure you have **[Raspbian Jessie](https://www.raspberrypi.org/downloads/raspbian/)** installed on your Pi
 2. You need a established connection via network-cable to get the server working at the end
