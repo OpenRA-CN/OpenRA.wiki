@@ -225,4 +225,5 @@ Next release
 * Added `make nunit` to the Unix Makefile to run unit tests on the command line. [[#8861](https://github.com/OpenRA/OpenRA/pull/8861), [#10110](https://github.com/OpenRA/OpenRA/pull/10110), [#10326](https://github.com/OpenRA/OpenRA/pull/10326)]
 * Added a utility command to check for explicit interface implementation violations. [[#10143](https://github.com/OpenRA/OpenRA/pull/10143)]
 * Changed the preferred NUnit version to 3.0.1 (from 2.6.4). [[#10309](https://github.com/OpenRA/OpenRA/pull/10309), [#10333](https://github.com/OpenRA/OpenRA/pull/10333)]
+* Changed map import commands to include the name of the mod. [[#10404](https://github.com/OpenRA/OpenRA/pull/10404)]
 * Recompressed a number of SHP files. [[#10516](https://github.com/OpenRA/OpenRA/pull/10516)]
