@@ -91,7 +91,7 @@ Next release
 * Fixed target type of Mad Tanks. [[#10546](https://github.com/OpenRA/OpenRA/pull/10546)]
 * Fixed enemy spy not entering the church in Soviet 03. [[#10561](https://github.com/OpenRA/OpenRA/pull/10561)]
 * Enabled classic facing fudge for actors with 32 facings. [[#10562](https://github.com/OpenRA/OpenRA/pull/10562)]
-* Added a "no superweapons" tech level to RA. [[#10580](https://github.com/openra/openra/pull/10580)]
+* Added a "no superweapons" tech level to RA. [[#10580](https://github.com/openra/openra/pull/10580), [#10608](https://github.com/OpenRA/OpenRA/pull/10608)]
 * Added difficulty levels to the missions Soviet 6a and 6b. [[#9745](https://github.com/openra/openra/pull/9745)]
 * Added more variation to building explosions. [[#9943](https://github.com/OpenRA/OpenRA/pull/9943)]
 * Added the scientist to the list of units emerging from certain high-tech structures when they are sold. [[#10048](https://github.com/OpenRA/OpenRA/pull/10048)]
