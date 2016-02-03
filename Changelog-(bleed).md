@@ -73,6 +73,7 @@ Next release
 * Fixed inconsistent `[X]` symbols in the lobby when kicking spectators. [[#10600](https://github.com/OpenRA/OpenRA/pull/10600)]
 * Fixed inconsistent button positions in the connection failed dialog. [[#10601](https://github.com/OpenRA/OpenRA/pull/10601)]
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
+* Added giving Tiberium immunity to infantry when the Biolab tech building is captured. [[#10616](https://github.com/OpenRA/OpenRA/pull/10616)]
 * Enabled classic facing fudge for actors with 32 facings. [[#10562](https://github.com/OpenRA/OpenRA/pull/10562)]
 * Changed the selection priority of engineers for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
 * Removed bogus reveal ranges from `The Hot Box` minigame map. [[#10460](https://github.com/OpenRA/OpenRA/pull/10640)]
