@@ -197,6 +197,7 @@ Next release
 * Added `Gate` and `WithGateSpriteBody`. [[#9981](https://github.com/OpenRA/OpenRA/pull/9981)]
 * Added support for playing a notification when an ally's base is being attacked. [[#10564](https://github.com/OpenRA/OpenRA/pull/10564)]
 * Added support for playing a `BridgeRepaired` notification. [[#10576](https://github.com/OpenRA/OpenRA/pull/10576)]
+* Added support for playing a random sound and explosion effects to `CreateEffectWarhead`. [[#10381](https://github.com/OpenRA/OpenRA/pull/10381)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Improved customization for `LeavesTrails`. [[#10380](https://github.com/OpenRA/OpenRA/pull/10380)]
 * Changed low-level OpenGL bindings. [[#10288](https://github.com/OpenRA/OpenRA/pull/10288), [#10299](https://github.com/OpenRA/OpenRA/pull/10299), [#10310](https://github.com/OpenRA/OpenRA/pull/10310)]
