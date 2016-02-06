@@ -63,6 +63,7 @@ Next release
 * Changed the title of the "Connection Failed" dialog when a wrong password was entered. [[#10551](https://github.com/OpenRA/OpenRA/pull/10551)]
 * Replaced the `Server.AllowBots` flag with `Server.DisableSinglePlayer`, which allows bots on servers, but prevents people from hogging dedicated servers by themselves. [[#10670](https://github.com/OpenRA/OpenRA/pull/10670)]
 * Removed some unneeded performance sampling. [[#10270](https://github.com/OpenRA/OpenRA/pull/10270)]
+* Removed fragile diplomacy. [[#10650](https://github.com/OpenRA/OpenRA/pull/10650)]
 
 **Tiberian Dawn**
 
@@ -219,6 +220,7 @@ Next release
 * Removed `TransformOnPassenger`. Use [actor upgrades](https://github.com/OpenRA/OpenRA/wiki/Actor-Upgrades) instead. [[#10252](https://github.com/OpenRA/OpenRA/pull/10252), [#10386](https://github.com/OpenRA/OpenRA/pull/10386)]
 * Removed the `Folders` node in `mod.yaml`. List directory paths in `Packages` instead. [[#10554](https://github.com/OpenRA/OpenRA/pull/10554/)]
 * Removed package contents being prioritized over files in folders. Resort the `Packages` list to compensate. [[#10554](https://github.com/OpenRA/OpenRA/pull/10554/)]
+* Removed the `Player.SetStance` function from the Lua API. Use a standby player and owner assignment instead. [[#10650](https://github.com/OpenRA/OpenRA/pull/10650)]
 
 **Map Editor**
 
