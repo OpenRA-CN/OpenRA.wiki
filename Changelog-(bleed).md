@@ -122,6 +122,7 @@ Next release
 * Changed GPS icons to be more visible. [[#10623](https://github.com/OpenRA/OpenRA/pull/10623)]
 * Removed unnecessary `ProximityCaptor` definitions from some actor types. [[#10178](https://github.com/OpenRA/OpenRA/pull/10178)]
 * Removed bogus reveal ranges from minigame maps. [[#10460](https://github.com/OpenRA/OpenRA/pull/10640)]
+* Removed the maps `Caffeinated` and `Snowy Ridge` from the official map pool. [[#10712](https://github.com/OpenRA/OpenRA/pull/10712)]
 * Decreased the selection priority of engineers, medics and mechanics for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
 
 **Dune 2000**
