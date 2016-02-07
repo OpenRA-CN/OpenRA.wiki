@@ -204,7 +204,7 @@ Next release
 * Added support for playing a random sound and explosion effect to `CreateEffectWarhead`. [[#10381](https://github.com/OpenRA/OpenRA/pull/10381)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Improved customization for `LeavesTrails`. [[#10380](https://github.com/OpenRA/OpenRA/pull/10380)]
-* Improved low-level filesystem code. [[#10239](https://github.com/OpenRA/OpenRA/pull/10239), [#10530](https://github.com/OpenRA/OpenRA/pull/10530), [#10525](https://github.com/OpenRA/OpenRA/pull/10525), [#10538](https://github.com/OpenRA/OpenRA/pull/10538), [#10555](https://github.com/OpenRA/OpenRA/pull/10555), [#10687](https://github.com/OpenRA/OpenRA/pull/10687)]
+* Improved low-level filesystem code. [[#10239](https://github.com/OpenRA/OpenRA/pull/10239), [#10530](https://github.com/OpenRA/OpenRA/pull/10530), [#10525](https://github.com/OpenRA/OpenRA/pull/10525), [#10538](https://github.com/OpenRA/OpenRA/pull/10538), [#10555](https://github.com/OpenRA/OpenRA/pull/10555), [#10687](https://github.com/OpenRA/OpenRA/pull/10687), [#10697](https://github.com/OpenRA/OpenRA/pull/10697)]
 * Changed low-level OpenGL bindings. [[#10288](https://github.com/OpenRA/OpenRA/pull/10288), [#10299](https://github.com/OpenRA/OpenRA/pull/10299), [#10310](https://github.com/OpenRA/OpenRA/pull/10310)]
 * Changed voxel turrets to hide while an actor is deploying or undeploying. [#10222](https://github.com/OpenRA/OpenRA/pull/10222)]
 * Changed the ordering of the singleplay missions to automatically reflect their order in `missions.yaml`. [[#10492](https://github.com/OpenRA/OpenRA/pull/10492)]
