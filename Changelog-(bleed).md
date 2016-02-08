@@ -225,7 +225,7 @@ Next release
 * Removed the `Folders` node in `mod.yaml`. List directory paths in `Packages` instead. [[#10554](https://github.com/OpenRA/OpenRA/pull/10554/)]
 * Removed package contents being prioritized over files in folders. Resort the `Packages` list to compensate. [[#10554](https://github.com/OpenRA/OpenRA/pull/10554/)]
 * Removed the `Player.SetStance` function from the Lua API. Use a standby player and owner assignment instead. [[#10650](https://github.com/OpenRA/OpenRA/pull/10650)]
-Remove automatic map format upgrades. Use `OpenRA.Utility.exe --upgrade-map` instead. [[#10701](https://github.com/OpenRA/OpenRA/pull/10701)]
+* Removed automatic map format upgrades. Use `OpenRA.Utility.exe --upgrade-map` instead. [[#10701](https://github.com/OpenRA/OpenRA/pull/10701)]
 
 **Map Editor**
 
