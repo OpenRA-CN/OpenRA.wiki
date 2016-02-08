@@ -203,6 +203,7 @@ Next release
 * Added support for playing a notification when an ally's base is being attacked. [[#10564](https://github.com/OpenRA/OpenRA/pull/10564)]
 * Added support for playing a `BridgeRepaired` notification. [[#10576](https://github.com/OpenRA/OpenRA/pull/10576)]
 * Added support for playing a random sound and explosion effect to `CreateEffectWarhead`. [[#10381](https://github.com/OpenRA/OpenRA/pull/10381)]
+* Added versioned user map folders to avoid clashes. [[#10701](https://github.com/OpenRA/OpenRA/pull/10701)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Improved customization for `LeavesTrails`. [[#10380](https://github.com/OpenRA/OpenRA/pull/10380)]
 * Improved low-level filesystem code. [[#10239](https://github.com/OpenRA/OpenRA/pull/10239), [#10530](https://github.com/OpenRA/OpenRA/pull/10530), [#10525](https://github.com/OpenRA/OpenRA/pull/10525), [#10538](https://github.com/OpenRA/OpenRA/pull/10538), [#10555](https://github.com/OpenRA/OpenRA/pull/10555), [#10687](https://github.com/OpenRA/OpenRA/pull/10687), [#10697](https://github.com/OpenRA/OpenRA/pull/10697), [#10704](https://github.com/OpenRA/OpenRA/pull/10704), [#10705](https://github.com/OpenRA/OpenRA/pull/10705), [#10706](https://github.com/OpenRA/OpenRA/pull/10706), [#10713](https://github.com/OpenRA/OpenRA/pull/10713), [#10719](https://github.com/OpenRA/OpenRA/pull/10719), [#10721](https://github.com/OpenRA/OpenRA/pull/10721)]
@@ -224,6 +225,7 @@ Next release
 * Removed the `Folders` node in `mod.yaml`. List directory paths in `Packages` instead. [[#10554](https://github.com/OpenRA/OpenRA/pull/10554/)]
 * Removed package contents being prioritized over files in folders. Resort the `Packages` list to compensate. [[#10554](https://github.com/OpenRA/OpenRA/pull/10554/)]
 * Removed the `Player.SetStance` function from the Lua API. Use a standby player and owner assignment instead. [[#10650](https://github.com/OpenRA/OpenRA/pull/10650)]
+Remove automatic map format upgrades. Use `OpenRA.Utility.exe --upgrade-map` instead. [[#10701](https://github.com/OpenRA/OpenRA/pull/10701)]
 
 **Map Editor**
 
