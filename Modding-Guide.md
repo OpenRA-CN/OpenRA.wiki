@@ -4,7 +4,7 @@ Read the [Trait Documentation](Traits) to see what game rules are available and 
 
 ## Running the game with a mod
 
-By default, the game runs the mods listed in [settings.yaml](Settings), under `Game: Mod:`. If this doesn't exist, the default is Red Alert. You can override the settings and run with specific mods by listing them on the command line, or by changing the arguments in the launcher shortcuts.
+By default, the game runs the mods listed in [settings.yaml](Settings), under `Game: Mod:`. If this doesn't exist, the default is "modchooser"(which lets you choose which mod to play and install assets for it). You can override the settings and run with specific mods by listing them on the command line, or by changing the arguments in the launcher shortcuts.
 
 Under Windows, you can do this by creating a new shortcut to `C:\Program Files\OpenRA\OpenRA.Game.exe`.
 Right click on the shortcut, select properties and go to the Shortcut tab.
