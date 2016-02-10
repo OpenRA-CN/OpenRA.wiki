@@ -49,7 +49,7 @@ in their map.yaml.
 
 Custom (third party) missions in standard mods are currently included in the unsorted catch-all "Missions" group. Support for custom campaigns will be added in a future release.
 
-Singleplayer missions should include a custom map preview by including a 360 x 200px map.png file in the map package.  Generic Allied and Soviet mission previews are included in the `artsrc/ra/campaign` directory.
+Singleplayer missions should include a custom map preview by including a 360 x 200px map.png file in the map package.  Generic Allied and Soviet mission previews are included in the the `mods/ra/maps/allies-*` and `mods/ra/maps/soviet-*` directories, respectively.
 
 #### Creating previews from the TD campaign maps
 
