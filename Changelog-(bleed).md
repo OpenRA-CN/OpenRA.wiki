@@ -206,6 +206,7 @@ Next release
 * Added support for playing a `BridgeRepaired` notification. [[#10576](https://github.com/OpenRA/OpenRA/pull/10576)]
 * Added support for playing a random sound and explosion effect to `CreateEffectWarhead`. [[#10381](https://github.com/OpenRA/OpenRA/pull/10381)]
 * Added versioned user map folders to avoid clashes. [[#10701](https://github.com/OpenRA/OpenRA/pull/10701)]
+* Added a more descriptive crash message when an non-existent weapon name was encountered in the YAML rules. [[#10746](https://github.com/OpenRA/OpenRA/pull/10746)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Improved customization for `LeavesTrails`. [[#10380](https://github.com/OpenRA/OpenRA/pull/10380)]
 * Improved low-level filesystem code. [[#10239](https://github.com/OpenRA/OpenRA/pull/10239), [#10530](https://github.com/OpenRA/OpenRA/pull/10530), [#10525](https://github.com/OpenRA/OpenRA/pull/10525), [#10538](https://github.com/OpenRA/OpenRA/pull/10538), [#10555](https://github.com/OpenRA/OpenRA/pull/10555), [#10687](https://github.com/OpenRA/OpenRA/pull/10687), [#10697](https://github.com/OpenRA/OpenRA/pull/10697), [#10704](https://github.com/OpenRA/OpenRA/pull/10704), [#10705](https://github.com/OpenRA/OpenRA/pull/10705), [#10706](https://github.com/OpenRA/OpenRA/pull/10706), [#10713](https://github.com/OpenRA/OpenRA/pull/10713), [#10719](https://github.com/OpenRA/OpenRA/pull/10719), [#10721](https://github.com/OpenRA/OpenRA/pull/10721)]
