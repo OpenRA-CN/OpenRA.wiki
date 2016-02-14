@@ -248,5 +248,7 @@ Next release
 * Added a utility command to check for explicit interface implementation violations. [[#10143](https://github.com/OpenRA/OpenRA/pull/10143)]
 * Changed the preferred NUnit version to 3.0.1 (from 2.6.4). [[#10309](https://github.com/OpenRA/OpenRA/pull/10309), [#10333](https://github.com/OpenRA/OpenRA/pull/10333)]
 * Changed map import commands to include the name of the mod. [[#10404](https://github.com/OpenRA/OpenRA/pull/10404)]
-* Updated Eluant library to version 20160124. [[#10588](https://github.com/OpenRA/OpenRA/pull/10588)]
+* Updated the Eluant library to version 20160124. [[#10588](https://github.com/OpenRA/OpenRA/pull/10588)]
+* Updated the SharpFont library to version 3.1.0. [[#10666](https://github.com/OpenRA/OpenRA/pull/10666)]
+* Updated the Mono.NAT library to version 1.2.24. [[#10666](https://github.com/OpenRA/OpenRA/pull/10666)]
 * Recompressed a number of SHP files. [[#10516](https://github.com/OpenRA/OpenRA/pull/10516)]
