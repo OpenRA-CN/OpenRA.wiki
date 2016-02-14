@@ -171,6 +171,7 @@ Next release
 * Fixed `OpenRA.exe` ignoring quotes in arguments. [[#10639](https://github.com/OpenRA/OpenRA/pull/10639)]
 * Fixed missing dependency on the `Aircraft` trait for `FallsToEarth`, potentially causing crashes in third-party mods. [[#10744](https://github.com/OpenRA/OpenRA/pull/10744)]
 * Fixed a crash when missiles does not have a image. [[#10740](https://github.com/OpenRA/OpenRA/pull/10740)]
+* Fixed an off-by-one error in `Map.FindTilesInAnnulus`. [[#10742](https://github.com/OpenRA/OpenRA/pull/10742)]
 * Added support for classic facing fudge for actors with 32 facings. [[#10562](https://github.com/OpenRA/OpenRA/pull/10562)]
 * Added an `ActorInit` called `TurretFacings` to set the facing of multiple turrets on actors. [[#9414](https://github.com/openra/openra/pull/9414)]
 * Added support for inter-mod dependencies. [[#9463](https://github.com/OpenRA/OpenRA/pull/9463), [#9853](https://github.com/OpenRA/OpenRA/pull/9853)]
