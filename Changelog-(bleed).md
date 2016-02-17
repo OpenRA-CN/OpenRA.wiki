@@ -40,6 +40,7 @@ Next release
 * Fixed crates not showing water animations when spawn directly. [[#10568](https://github.com/OpenRA/OpenRA/pull/10568)]
 * Fixed global chat nickname defaults not acknowledging player settings. [[#10610](https://github.com/OpenRA/OpenRA/pull/10610)]
 * Fixed upgrades being granted and immediately revoked to newly built units while the upgrade source is disabled. [[#10628](https://github.com/OpenRA/OpenRA/pull/10628)]
+* Fixed a bug that could cause units to get stuck on bridges. [[#10728](https://github.com/OpenRA/OpenRA/pull/10728)]
 * Added the ability to display debug messages to map Lua scripts. [[#9599](https://github.com/OpenRA/OpenRA/pull/9599)]
 * Added standard hotkeys for manipulating text in input fields. [[#9582](https://github.com/OpenRA/OpenRA/pull/9582)]
 * Added optional target lines for rally points visible to team mates. [[#9994](https://github.com/OpenRA/OpenRA/pull/9994)]
