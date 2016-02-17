@@ -5,7 +5,7 @@ OpenRA has a fake dedicated server mode which
 * spawns a new instance  once previous game is finished (counting that you are using `Server.DedicatedLoop=True`).
 
 ### Setup
-On Unix (Linux and Mac) take the [launch-dedicated.sh](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.sh) shell script and on Windows take the [launch-dedicated.cmd](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.cmd) batch script as an example and adapt it to your needs. It enables the dedicated server mode by changing settings via command-line parameters. On Linux you can click run [launch-game.sh](https://github.com/OpenRA/OpenRA/blob/bleed/launch-game.sh) to quickly set it back to behave like a normal client with sound and graphical output.
+On Unix (Linux and Mac) take the [launch-dedicated.sh](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.sh) shell script and on Windows take the [launch-dedicated.cmd](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.cmd) batch script as an example and adapt it to your needs. It enables the dedicated server mode by changing settings via command-line parameters. On Linux you can click run [launch-game.sh](https://github.com/OpenRA/OpenRA/blob/bleed/launch-game.sh) to quickly set it back to behave like a normal client with sound and graphical output. Please note that launch-dedicated.sh must be run from the same directory as OpenRA.Game.exe.
 
 You can also run OpenRA as a [docker container](http://www.docker.com/) using the [OpenRA docker files](https://github.com/rmoriz/openra-dockerfile) provided by the community.
 
