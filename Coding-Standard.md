@@ -42,7 +42,7 @@ For your convenience this repository supports [EditorConfig](http://editorconfig
   * If there is one function you're talking about, it is reasonable to call it `f`. If there are two or three, `g` and `h` are perfectly good too. If you need four, you're trying to do too much in one function. 
   * `s` is a reasonable name for a string, if there is exactly one; 
   * `i`, `j`, `k` are perfectly good induction variables; 
-  * If you have one value of generic type `T`, call it `t`. If you have a sequence [`IEnumerable<T>`], call it `ts`. If you have an `Actor` or an `Action` or an `Activity`, you can use often use `a` with no loss of readability.
+  * If you have one value of generic type `T`, call it `t`. If you have a sequence [`IEnumerable<T>`], call it `ts`. If you have an `Actor` or an `Action` or an `Activity`, you can often use `a` with no loss of readability.
   * `int2` or `float2` values are often `u` or `v`.
   * An exception object should be named `e` or `ex`. If you don't actually want the object, don't give it a name at all [`catch(FooException) {}` or `catch {}`]. In most cases you *do* want the object, at least to log.
 
