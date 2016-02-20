@@ -42,6 +42,7 @@ Next release
 * Fixed upgrades being granted and immediately revoked to newly built units while the upgrade source is disabled. [[#10628](https://github.com/OpenRA/OpenRA/pull/10628)]
 * Fixed a bug that could cause units to get stuck on bridges. [[#10728](https://github.com/OpenRA/OpenRA/pull/10728)]
 * Fixed not dropping targets that are out of range if the attacker cannot move. [[#10750](https://github.com/OpenRA/OpenRA/pull/10750)]
+* Fixed planes doing an unnecessary loop when return to their base. [[#10695](https://github.com/OpenRA/OpenRA/pull/10695)]
 * Added the ability to display debug messages to map Lua scripts. [[#9599](https://github.com/OpenRA/OpenRA/pull/9599)]
 * Added standard hotkeys for manipulating text in input fields. [[#9582](https://github.com/OpenRA/OpenRA/pull/9582)]
 * Added optional target lines for rally points visible to team mates. [[#9994](https://github.com/OpenRA/OpenRA/pull/9994)]
