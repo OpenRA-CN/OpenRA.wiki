@@ -170,7 +170,7 @@ Next release
 * Fixed missing `UpgradeGrantedReference` lint tag on the `GrantUpgrades` property of the `Passenger` trait. [[#10567](https://github.com/OpenRA/OpenRA/pull/10567)]
 * Fixed units warping from an exit subcell to cellcenter when produced. [[#10620](https://github.com/OpenRA/OpenRA/pull/10620)]
 * Fixed wrong check for altitude in the `Mobile` trait. [[#10641](https://github.com/OpenRA/OpenRA/pull/10641)]
-* Fixed YAML merging and trait removals. [[#10648](https://github.com/OpenRA/OpenRA/pull/10648)]
+* Fixed YAML merging and trait removals. [[#10648](https://github.com/OpenRA/OpenRA/pull/10648), [#10804](https://github.com/OpenRA/OpenRA/pull/10804)]
 * Fixed FlipX/FlipY sequence flags not changing offsets as well. [[#10611](https://github.com/OpenRA/OpenRA/pull/10611)]
 * Fixed a crash where the AI could place buildings outside the boundaries of isometric maps. [[#10702](https://github.com/OpenRA/OpenRA/pull/10702)]
 * Fixed `OpenRA.exe` ignoring quotes in arguments. [[#10639](https://github.com/OpenRA/OpenRA/pull/10639)]
