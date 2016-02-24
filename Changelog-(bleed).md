@@ -129,6 +129,7 @@ Next release
 * Changed position of the kennel in the build palette. [[#10577](https://github.com/OpenRA/OpenRA/pull/10577)]
 * Changed GPS icons to be more visible. [[#10623](https://github.com/OpenRA/OpenRA/pull/10623)]
 * Changed the balancing of the Fort Lonestar mini-game some more. [[#10205](https://github.com/OpenRA/OpenRA/pull/10205)]
+* Changed the (visual) selection bounds of the Windmill and the Lighthouse. [[#10819](https://github.com/OpenRA/OpenRA/pull/10819)]
 * Removed unnecessary `ProximityCaptor` definitions from some actor types. [[#10178](https://github.com/OpenRA/OpenRA/pull/10178)]
 * Removed bogus reveal ranges from minigame maps. [[#10460](https://github.com/OpenRA/OpenRA/pull/10640)]
 * Removed the maps `Caffeinated` and `Snowy Ridge` from the official map pool. [[#10712](https://github.com/OpenRA/OpenRA/pull/10712)]
