@@ -82,6 +82,7 @@ Next release
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
 * Added giving Tiberium immunity to infantry when the Biolab tech building is captured. [[#10616](https://github.com/OpenRA/OpenRA/pull/10616)]
 * Added tooltips for civilian buildings. [[#10372](https://github.com/OpenRA/OpenRA/pull/10372)]
+* Added artwork for the hospital healing power-up. [[#10680](https://github.com/OpenRA/OpenRA/pull/10680)]
 * Enabled classic facing fudge for actors with 32 facings. [[#10562](https://github.com/OpenRA/OpenRA/pull/10562)]
 * Changed the selection priority of engineers for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
 * Removed bogus reveal ranges from `The Hot Box` minigame map. [[#10460](https://github.com/OpenRA/OpenRA/pull/10640)]
