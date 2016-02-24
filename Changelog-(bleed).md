@@ -262,4 +262,5 @@ Next release
 * Updated the Eluant library to version 20160124. [[#10588](https://github.com/OpenRA/OpenRA/pull/10588)]
 * Updated the SharpFont library to version 3.1.0. [[#10666](https://github.com/OpenRA/OpenRA/pull/10666)]
 * Updated the Mono.NAT library to version 1.2.24. [[#10666](https://github.com/OpenRA/OpenRA/pull/10666)]
+* Updated the SDL library to version 2.0.4 on Windows. [[#10599](https://github.com/OpenRA/OpenRA/pull/10599)]
 * Recompressed a number of SHP files. [[#10516](https://github.com/OpenRA/OpenRA/pull/10516)]
