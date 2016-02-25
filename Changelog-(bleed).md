@@ -70,6 +70,7 @@ Next release
 * Replaced the `Server.AllowBots` flag with `Server.DisableSinglePlayer`, which allows bots on servers, but prevents people from hogging dedicated servers by themselves. [[#10670](https://github.com/OpenRA/OpenRA/pull/10670)]
 * Removed some unneeded performance sampling. [[#10270](https://github.com/OpenRA/OpenRA/pull/10270)]
 * Removed fragile diplomacy. [[#10650](https://github.com/OpenRA/OpenRA/pull/10650)]
+* Removed legacy mod upgrade rules. Use release 20151224 to upgrade if your mod is older. [[#10797](https://github.com/OpenRA/OpenRA/pull/10797)]
 
 **Tiberian Dawn**
 
