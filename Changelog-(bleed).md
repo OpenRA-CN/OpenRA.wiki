@@ -109,6 +109,7 @@ Next release
 * Added more variation to building explosions. [[#9943](https://github.com/OpenRA/OpenRA/pull/9943)]
 * Added the scientist to the list of units emerging from certain high-tech structures when they are sold. [[#10048](https://github.com/OpenRA/OpenRA/pull/10048)]
 * Added three new maps: `Tabula Rasa`, `Behind The Veil` and `Sidestep`. [[#10320](https://github.com/OpenRA/OpenRA/pull/10320)]
+* Added the 'Insufficient funds' warning when running out of money during production. [[#10570](https://github.com/OpenRA/OpenRA/pull/10570)]
 * Changed a couple of dirt patch tiles to allow constructing buildings on them to match the original game. [[#9868](https://github.com/openra/openra/pull/9868)]
 * Changed some husk tooltips to be match the names of their corresponding units. [[#9985](https://github.com/OpenRA/OpenRA/pull/9985)]
 * Changed balancing:
@@ -152,6 +153,7 @@ Next release
 * Added sound effects and movement animations to the Sandworm. [[#10385](https://github.com/OpenRA/OpenRA/pull/10385)]
 * Added missing speech notifications. [[#10596](https://github.com/OpenRA/OpenRA/pull/10596)]
 * Added the Smuggler and Mercenary factions. [[#10517](https://github.com/OpenRA/OpenRA/pull/10517)]
+* Added the 'Insufficient funds' warning when running out of money during production. [[#10570](https://github.com/OpenRA/OpenRA/pull/10570)]
 * Changed the selection priority of engineers for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
 * Removed dependency on UI artwork from the Red Alert mod. [[#9743](https://github.com/openra/openra/pull/9743)]
 
