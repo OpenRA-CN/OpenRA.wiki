@@ -89,6 +89,14 @@ Next release
 * Enabled classic facing fudge for actors with 32 facings. [[#10562](https://github.com/OpenRA/OpenRA/pull/10562)]
 * Changed the selection priority of engineers for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
 * Removed bogus reveal ranges from `The Hot Box` minigame map. [[#10460](https://github.com/OpenRA/OpenRA/pull/10640)]
+* Increased Grenadier damage versus light armor from 75 to 80. [[#10770](https://github.com/OpenRA/OpenRA/pull/10770)]
+* Increased APC HP from 200 to 210. [[#10770](https://github.com/OpenRA/OpenRA/pull/10770)]
+* Increased SAM damage from 30 to 35. [[#10770](https://github.com/OpenRA/OpenRA/pull/10770)]
+* Increased Light Tank cost from 600 to 700 (Build time increase from 15 to 17 seconds). [[#10770](https://github.com/OpenRA/OpenRA/pull/10770)]
+* Decreased Guard Tower damage versus heavy armor from 35 to 30. [[#10770](https://github.com/OpenRA/OpenRA/pull/10770)]
+* Decreased Light Tank movement speed reduced to 110 from 113. [[#10770](https://github.com/OpenRA/OpenRA/pull/10770)]
+* Decreased Light Tank HP from 350 to 340. [[#10770](https://github.com/OpenRA/OpenRA/pull/10770)]
+* Decreased Rocket Infantry damage versus no armor from 50 to 30. [[#10770](https://github.com/OpenRA/OpenRA/pull/10770)]
 
 **Red Alert**
 
