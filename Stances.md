@@ -1,3 +1,5 @@
+Ingame you can cycle through stances by using the `Ctrl + Z` [hotkey](../Hotkeys).
+
 There are a couple of simple things being controlled:
 * whether the unit retaliates when it takes damage
 * whether the unit scans for targets and engages them automatically
