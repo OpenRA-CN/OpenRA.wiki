@@ -67,6 +67,7 @@ Next release
 * Improved game load and startup speed. [[#10765](https://github.com/OpenRA/OpenRA/pull/10765), [#10768](https://github.com/OpenRA/OpenRA/pull/10768)]
 * Changed the order of options in the observer shroud selector drop down. [[#10297](https://github.com/OpenRA/OpenRA/pull/10297)]
 * Changed the title of the "Connection Failed" dialog when a wrong password was entered. [[#10551](https://github.com/OpenRA/OpenRA/pull/10551)]
+* Changed the title of the game lobby's chat tab button from "Lobby" to "Game". [[#10873](https://github.com/OpenRA/OpenRA/pull/10873)]
 * Replaced the `Server.AllowBots` flag with `Server.DisableSinglePlayer`, which allows bots on servers, but prevents people from hogging dedicated servers by themselves. [[#10670](https://github.com/OpenRA/OpenRA/pull/10670)]
 * Removed some unneeded performance sampling. [[#10270](https://github.com/OpenRA/OpenRA/pull/10270)]
 * Removed fragile diplomacy. [[#10650](https://github.com/OpenRA/OpenRA/pull/10650)]
