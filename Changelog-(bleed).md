@@ -236,6 +236,7 @@ Next release
 * Added support for a `FallbackSequence` in `WithDeathAnimation`. [[#10191](https://github.com/OpenRA/OpenRA/pull/10191)]
 * Added support for multiple `Attack*` traits per actor. [[#9509](https://github.com/OpenRA/OpenRA/pull/9509)]
 * Added support for loading mods from ".oramod" packages. [[#10841](https://github.com/OpenRA/OpenRA/pull/10841)]
+* Add ability to collect system information from users' systems. [[#10803](https://github.com/OpenRA/OpenRA/pull/10803)]
 * Improved validation of server configuration commands. [[#10800](https://github.com/OpenRA/OpenRA/pull/10800)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Improved customization for `LeavesTrails`. [[#10380](https://github.com/OpenRA/OpenRA/pull/10380)]
