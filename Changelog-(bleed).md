@@ -233,7 +233,7 @@ Next release
 * Added support for playing a random sound and explosion effect to `CreateEffectWarhead`. [[#10381](https://github.com/OpenRA/OpenRA/pull/10381)]
 * Added versioned user map folders to avoid clashes. [[#10701](https://github.com/OpenRA/OpenRA/pull/10701)]
 * Added a more descriptive crash message when an non-existent weapon name was encountered in the YAML rules. [[#10746](https://github.com/OpenRA/OpenRA/pull/10746)]
-* Added missing documentation to the `NukePower` trait and made the palette used for the nuke missile configurable. [[#10723](https://github.com/OpenRA/OpenRA/pull/10723)]
+* Added missing documentation to the `NukePower` trait and made the sequence and palette used for the nuke missile configurable. [[#10723](https://github.com/OpenRA/OpenRA/pull/10723), [#10778](https://github.com/OpenRA/OpenRA/pull/10778)]
 * Added support for a `FallbackSequence` in `WithDeathAnimation`. [[#10191](https://github.com/OpenRA/OpenRA/pull/10191)]
 * Added support for multiple `Attack*` traits per actor. [[#9509](https://github.com/OpenRA/OpenRA/pull/9509)]
 * Added support for loading mods from ".oramod" packages. [[#10841](https://github.com/OpenRA/OpenRA/pull/10841)]
