@@ -284,3 +284,4 @@ Next release
 * Updated the Mono.NAT library to version 1.2.24. [[#10666](https://github.com/OpenRA/OpenRA/pull/10666)]
 * Updated the SDL library to version 2.0.4 on Windows. [[#10599](https://github.com/OpenRA/OpenRA/pull/10599), [#10847](https://github.com/OpenRA/OpenRA/pull/10847)]
 * Recompressed a number of SHP files. [[#10516](https://github.com/OpenRA/OpenRA/pull/10516)]
+* Fixed `OpenRA.Utility.exe --shp` complaining about the next PNG file when errors in the previous image occurred. [[#10877](https://github.com/OpenRA/OpenRA/pull/10877)]
