@@ -193,6 +193,7 @@ Next release
 * Fixed missing dependency on the `Aircraft` trait for `FallsToEarth`, potentially causing crashes in third-party mods. [[#10744](https://github.com/OpenRA/OpenRA/pull/10744)]
 * Fixed a crash when missiles does not have a image. [[#10740](https://github.com/OpenRA/OpenRA/pull/10740)]
 * Fixed an off-by-one error in `Map.FindTilesInAnnulus`. [[#10742](https://github.com/OpenRA/OpenRA/pull/10742)]
+* Fixed locked spawns being selectable by other players. [[#10885](https://github.com/OpenRA/OpenRA/pull/10885)]
 * Added terrain height support to `WithShadow`. [[#10785](https://github.com/OpenRA/OpenRA/pull/10785)]
 * Added support for classic facing fudge for actors with 32 facings. [[#10562](https://github.com/OpenRA/OpenRA/pull/10562)]
 * Added an `ActorInit` called `TurretFacings` to set the facing of multiple turrets on actors. [[#9414](https://github.com/openra/openra/pull/9414)]
