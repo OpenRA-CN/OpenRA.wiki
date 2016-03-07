@@ -1,17 +1,18 @@
-The veterancy system is built out of two key [traits](Traits) -- *GainsExperience*, which implements the actual level system for an Actor, and *GivesExperience*, which is attached to Actors which may be killed to gain experience. 
+The veterancy system is built out of two key [traits](Traits): *GainsExperience*, which implements the actual level system for an Actor, and *GivesExperience*, which is attached to Actors which may be killed to gain experience. 
 
-Note that XP requirements are expressed in terms of our cost. So if we're a $300 Rocket Soldier, to gain our first level, we need 600XP (which by default is equivalent to killing $600 worth of enemies). The next level is at 1200XP / $1200, 2400XP / $2400 etc.
+## Gains Experience
 
-The FirepowerModifier, ArmorModifier, SpeedModifier values are applied directly by GainsExperience, via the I*Modifier interfaces.
+XP requirements are expressed in terms of the units cost. A $300 Rocket Soldier requires 600XP -- which by default is equivalent to killing $600 worth of enemies -- in order to gain its first level. The next level is at 1200XP/$1200, 2400XP/$2400, etc.
 
-The sequence-set 'rank' (defined in sequences.yaml) is used to show overlays for each level.
-The sequence-set 'crate-effects' (its animation 'levelup') is used to show the "+1 RANK" text.
+Once a unit meets the prerequisites defined by the GlobalUpgradeable trait, all upgrades corresponding to their new rank will be applied by the GlobalUpgradeManager. The default upgrades affect firepower, damage, speed, reload, inaccuracy, rank, self-healing and the ability to switch weapons. The default values for all upgrades can be found in the defaults.yaml file for each game. 
+
+The sequence-set 'rank' (defined in default.yaml) is used to show overlays for each level.
+The sequence-set 'crate-effects' is used to show the ranking up animation.
 
 *LevelUpCrateAction* implements a crate action to give one level to the collecting unit. It should be attached to the Crate actor, and has the standard crate action properties: The crate gives the remaining XP to the next level threshold. Its "value" is therefore dependent on how close the unit otherwise is to this threshold, and the cost of the unit.
 
-## Future directions:
+## Gives Experience
 
-* Allow switching of weapons based on level. This is used in the later C&C and RA games.
-* Allow switching self-healing based on level.
-* Allow actors to specify a custom set of rank art.
-* Possibly use a CashTick-like method instead of baked-in "+1 RANK" art.
+If an actor with the GainsExperience trait delivers the killing blow to a character with the GivesExperience trait, the killing actor gains experience equal to the 'Experience' property of GivesExperience. By default, the experience value is set to -1, which means it will grant experience equal to its cost upon dying.
+
+The FriendlyFire property ensures actors killed by actors on the same team will not grant any experience so long as it is set to 'False'.
