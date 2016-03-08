@@ -258,6 +258,7 @@ Next release
 * Replaced RGBA and HSL colour definitions in YAML files with HTML-style hex notation. [[#9324](https://github.com/openra/openra/pull/9324), [#9961](https://github.com/openra/openra/pull/9961), [#10337](https://github.com/OpenRA/OpenRA/pull/10337)]
 * Replaced the tags from the `Fake` and `PrimaryBuilding` traits with `WithDecoration`. [[#10216](https://github.com/OpenRA/OpenRA/pull/10216)]
 * Refactored the `Cloak` trait to use `UncloakType`s. [[#9808](https://github.com/OpenRA/OpenRA/pull/9808)]
+* Refactored the hardcoded map options and videos into different traits. [[#10857](https://github.com/OpenRA/OpenRA/pull/10857)]
 * Removed the `Fake` trait. [[#10216](https://github.com/OpenRA/OpenRA/pull/10216)]
 * Removed `DisableMovementOnUpgrade`. Disable `Mobile` instead. [[#9438](https://github.com/OpenRA/OpenRA/pull/9438)]
 * Removed the default values of the `RepairBuildings` and `RearmBuildings` properties of the `Airplane` trait. If your mod depends on the previous defaults, be sure to update your YAML rules manually since there is no upgrade rule for this change. [[#10233](https://github.com/OpenRA/OpenRA/pull/10233)]
