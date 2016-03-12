@@ -44,6 +44,7 @@ Next release
 * Fixed not dropping targets that are out of range if the attacker cannot move. [[#10750](https://github.com/OpenRA/OpenRA/pull/10750)]
 * Fixed planes doing an unnecessary loop when return to their base. [[#10695](https://github.com/OpenRA/OpenRA/pull/10695)]
 * Fixed issues with using the repair cursor on other player's vehicles. [[#10891](https://github.com/OpenRA/OpenRA/pull/10891)]
+* Fixed an exploit that allowed players to repair at enemy service depots. [[#10893](https://github.com/OpenRA/OpenRA/pull/10893)]
 * Added the ability to display debug messages to map Lua scripts. [[#9599](https://github.com/OpenRA/OpenRA/pull/9599)]
 * Added standard hotkeys for manipulating text in input fields. [[#9582](https://github.com/OpenRA/OpenRA/pull/9582)]
 * Added optional target lines for rally points visible to team mates. [[#9994](https://github.com/OpenRA/OpenRA/pull/9994)]
