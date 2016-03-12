@@ -253,7 +253,7 @@ Next release
 * Improved the shuffle mechanism. [[#10751](https://github.com/OpenRA/OpenRA/pull/10751)]
 * Changed low-level OpenGL bindings. [[#10288](https://github.com/OpenRA/OpenRA/pull/10288), [#10299](https://github.com/OpenRA/OpenRA/pull/10299), [#10310](https://github.com/OpenRA/OpenRA/pull/10310)]
 * Changed voxel turrets to hide while an actor is deploying or undeploying. [#10222](https://github.com/OpenRA/OpenRA/pull/10222)]
-* Changed the ordering of the singleplay missions to automatically reflect their order in `missions.yaml`. [[#10492](https://github.com/OpenRA/OpenRA/pull/10492)]
+* Changed the ordering of the singleplayer missions to automatically reflect their order in `missions.yaml`. [[#10492](https://github.com/OpenRA/OpenRA/pull/10492)]
 * Changed the default values of `MinimumLaunchSpeed` and `MaximumLaunchSpeed` of missiles. [[#10636](https://github.com/OpenRA/OpenRA/pull/10636)]* Renamed the `DeathType` property of the `Explodes` trait to `DeathTypes`. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Changed the map format to support splitting out rules, weapons, sequences, sounds and music into separate YAML files. [[#10839](https://github.com/OpenRA/OpenRA/pull/10839), [#10902](https://github.com/OpenRA/OpenRA/pull/10902)]
 * Renamed `WithTurret`, `WithBarrel` and `WithReloadingTurret` to include `Sprite` in the trait name. [[#9541](https://github.com/OpenRA/OpenRA/pull/9541)]
@@ -277,14 +277,14 @@ Next release
 
 **Map Editor**
 
+* Fixed crash when saving into a folder containing a `.` char. [[#10344](https://github.com/OpenRA/OpenRA/pull/10344), [#10362](https://github.com/OpenRA/OpenRA/pull/10362)]
 * Added tooltips for helper actors. [[#10015](https://github.com/OpenRA/OpenRA/pull/10015)]
 * Added `SHIFT` click flood fill for terrain tiles. [[#10642](https://github.com/OpenRA/OpenRA/pull/10642)]
 * Fixed not being able to select actors hiding behind larger actors. [[#9927](https://github.com/OpenRA/OpenRA/pull/9927)]
-* Fixed crash when saving into a folder containing a `.` char. [[#10344](https://github.com/OpenRA/OpenRA/pull/10344), [#10362](https://github.com/OpenRA/OpenRA/pull/10362)]
 
 **Packaging & Utility**
 
-* Added `make nunit` to the Unix Makefile to run unit tests on the command line. [[#8861](https://github.com/OpenRA/OpenRA/pull/8861), [#10110](https://github.com/OpenRA/OpenRA/pull/10110), [#10326](https://github.com/OpenRA/OpenRA/pull/10326)]
+* Fixed `OpenRA.Utility.exe --shp` complaining about the next PNG file when errors in the previous image occurred. [[#10877](https://github.com/OpenRA/OpenRA/pull/10877)]* Added `make nunit` to the Unix Makefile to run unit tests on the command line. [[#8861](https://github.com/OpenRA/OpenRA/pull/8861), [#10110](https://github.com/OpenRA/OpenRA/pull/10110), [#10326](https://github.com/OpenRA/OpenRA/pull/10326)]
 * Added a utility command to check for explicit interface implementation violations. [[#10143](https://github.com/OpenRA/OpenRA/pull/10143)]
 * Added a utility command to resize existing maps. [[#10353](https://github.com/OpenRA/OpenRA/pull/10353)]
 * Changed the preferred NUnit version to 3.0.1 (from 2.6.4). [[#10309](https://github.com/OpenRA/OpenRA/pull/10309), [#10333](https://github.com/OpenRA/OpenRA/pull/10333)]
@@ -294,4 +294,3 @@ Next release
 * Updated the Mono.NAT library to version 1.2.24. [[#10666](https://github.com/OpenRA/OpenRA/pull/10666)]
 * Updated the SDL library to version 2.0.4 on Windows. [[#10599](https://github.com/OpenRA/OpenRA/pull/10599), [#10847](https://github.com/OpenRA/OpenRA/pull/10847)]
 * Recompressed a number of SHP files. [[#10516](https://github.com/OpenRA/OpenRA/pull/10516)]
-* Fixed `OpenRA.Utility.exe --shp` complaining about the next PNG file when errors in the previous image occurred. [[#10877](https://github.com/OpenRA/OpenRA/pull/10877)]
