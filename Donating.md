@@ -1,7 +1,7 @@
 OpenRA is free and created by [various people](https://github.com/OpenRA/OpenRA/blob/bleed/AUTHORS) in their free time.
 
 ### Bountysource
-If you want to donate some money towards their effort, you can always post "bounties" on certain issues. The developer fixing the issue can claim the bounty then. You can browse for issues to post bounties on on [this Bountysource site](https://www.bountysource.com/teams/openra/issues?tracker_ids=36085).
+If you want to donate some money towards their effort, you can always post "bounties" on certain issues. The developer fixing the issue can claim the bounty then. You can browse for issues to post bounties on [this Bountysource site](https://www.bountysource.com/teams/openra/issues?tracker_ids=36085).
 
 ### Public Servers by Baxxster
 You can also donate some money to Baxxster who is hosting various servers for OpenRA.<br>
