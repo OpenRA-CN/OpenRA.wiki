@@ -141,6 +141,7 @@ Next release
  * Decreased MSAM Trajectory from 341 to 300. [[#10553](https://github.com/OpenRA/OpenRA/pull/10553)]
  * The British Spy now refunds only a minimum of 250 credits. [[#10488](https://github.com/OpenRA/OpenRA/pull/10488)]
  * Mammoth tanks gained the ability to crush concrete walls. [[#10895](https://github.com/OpenRA/OpenRA/pull/10895)]
+ * Nukes now damage submerged submarines. [[#10920](https://github.com/OpenRA/OpenRA/pull/10920)]
 * Changed the 'Singles', 'Doubles' and 'Man to man' multi-player maps to be more balanced. [[#10301](https://github.com/OpenRA/OpenRA/pull/10301), [#10303](https://github.com/OpenRA/OpenRA/pull/10303), [#10312](https://github.com/OpenRA/OpenRA/pull/10312)]
 * Changed position of the kennel in the build palette. [[#10577](https://github.com/OpenRA/OpenRA/pull/10577)]
 * Changed GPS icons to be more visible. [[#10623](https://github.com/OpenRA/OpenRA/pull/10623)]
