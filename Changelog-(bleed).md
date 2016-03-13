@@ -67,6 +67,7 @@ Next release
 * Improved Lua scripting API performance. [[#9978](https://github.com/OpenRA/OpenRA/pull/9978)]
 * Improved the `GlobalLightingPaletteEffect` performance. [[#10352](https://github.com/OpenRA/OpenRA/pull/10352)]
 * Improved game load and startup speed. [[#10765](https://github.com/OpenRA/OpenRA/pull/10765), [#10768](https://github.com/OpenRA/OpenRA/pull/10768)]
+* Improved the load time of the mission browser. [[#10901](https://github.com/OpenRA/OpenRA/pull/10901)]
 * Changed the order of options in the observer shroud selector drop down. [[#10297](https://github.com/OpenRA/OpenRA/pull/10297)]
 * Changed the title of the "Connection Failed" dialog when a wrong password was entered. [[#10551](https://github.com/OpenRA/OpenRA/pull/10551)]
 * Changed the title of the game lobby's chat tab button from "Lobby" to "Game". [[#10873](https://github.com/OpenRA/OpenRA/pull/10873)]
