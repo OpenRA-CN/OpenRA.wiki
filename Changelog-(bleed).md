@@ -291,6 +291,7 @@ Next release
 **Packaging & Utility**
 
 * Fixed `OpenRA.Utility.exe --shp` complaining about the next PNG file when errors in the previous image occurred. [[#10877](https://github.com/OpenRA/OpenRA/pull/10877)]
+* Fixed issues with the Linux appdata metadata file. [[#10931](https://github.com/OpenRA/OpenRA/pull/10931)]
 * Added `make nunit` to the Unix Makefile to run unit tests on the command line. [[#8861](https://github.com/OpenRA/OpenRA/pull/8861), [#10110](https://github.com/OpenRA/OpenRA/pull/10110), [#10326](https://github.com/OpenRA/OpenRA/pull/10326)]
 * Added a utility command to check for explicit interface implementation violations. [[#10143](https://github.com/OpenRA/OpenRA/pull/10143)]
 * Added a utility command to resize existing maps. [[#10353](https://github.com/OpenRA/OpenRA/pull/10353)]
