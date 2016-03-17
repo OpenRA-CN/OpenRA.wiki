@@ -101,6 +101,19 @@ Next release
 * Decreased Light Tank movement speed reduced to 110 from 113. [[#10770](https://github.com/OpenRA/OpenRA/pull/10770)]
 * Decreased Light Tank HP from 350 to 340. [[#10770](https://github.com/OpenRA/OpenRA/pull/10770)]
 * Decreased Rocket Infantry damage versus no armor from 50 to 30. [[#10770](https://github.com/OpenRA/OpenRA/pull/10770)]
+* Changed balancing:
+ * Increase power of AGT to 50 from 40. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * MSAM faster reload to 45 from 100. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * Increase APC damage vs light target to 105 from 100. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * MLRS attack speed increase to 100 from 140. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * Rocket infantry damage increase to 35 from 30. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * MCV price increase to 4000 from 2000. Build time increase from 0:48 to
+1:36. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * MCV unit HP increase to 950 from 750. armor type Heavy from Light. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * MCV now requires both Command Center and Repair Pad to produce. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * Construction yard HP increase to 2000 from 1400. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * Repair pad HP increase to 600 from 400. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
+ * Decreased MSAM Trajectory from 341 to 300. [[#10553](https://github.com/OpenRA/OpenRA/pull/10553)]
 
 **Red Alert**
 
@@ -127,18 +140,6 @@ Next release
 * Changed balancing:
  * Increased vision and rate of turn (from 4 to 5 and 5 to 7, respectively) of the light tank. [[#10328](https://github.com/OpenRA/OpenRA/pull/10328)]
  * Increased minelayer hit points from 100 to 150. [[#10412](https://github.com/OpenRA/OpenRA/pull/10412)]
- * Increase power of AGT to 50 from 40. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
- * MSAM faster reload to 45 from 100. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
- * Increase APC damage vs light target to 105 from 100. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
- * MLRS attack speed increase to 100 from 140. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
- * Rocket infantry damage increase to 35 from 30. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
- * MCV price increase to 4000 from 2000. Build time increase from 0:48 to
-1:36. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
- * MCV unit HP increase to 950 from 750. armor type Heavy from Light. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
- * MCV now requires both Command Center and Repair Pad to produce. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
- * Construction yard HP increase to 2000 from 1400. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
- * Repair pad HP increase to 600 from 400. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
- * Decreased MSAM Trajectory from 341 to 300. [[#10553](https://github.com/OpenRA/OpenRA/pull/10553)]
  * The British Spy now refunds only a minimum of 250 credits. [[#10488](https://github.com/OpenRA/OpenRA/pull/10488)]
  * Mammoth tanks gained the ability to crush concrete walls. [[#10895](https://github.com/OpenRA/OpenRA/pull/10895)]
  * Nukes now damage submerged submarines. [[#10920](https://github.com/OpenRA/OpenRA/pull/10920)]
