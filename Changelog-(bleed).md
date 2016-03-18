@@ -249,6 +249,7 @@ Next release
 * Added facings and custom sequences support to smoke trails. [[#10856](https://github.com/OpenRA/OpenRA/pull/10856), [#10911](https://github.com/OpenRA/OpenRA/pull/10911)]
 * Added the ability to collect system information from users' systems. [[#10803](https://github.com/OpenRA/OpenRA/pull/10803)]
 * Added support for defining a custom `ShadowPalette` on `GravityBomb`. [[#10886](https://github.com/OpenRA/OpenRA/pull/10886)]
+* Added support for map-defined bot types. [[#10916](https://github.com/OpenRA/OpenRA/pull/10916)]
 * Improved validation of server configuration commands. [[#10800](https://github.com/OpenRA/OpenRA/pull/10800)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Improved customization for `LeavesTrails`. [[#10380](https://github.com/OpenRA/OpenRA/pull/10380)]
