@@ -287,6 +287,7 @@ Next release
 * Fixed tooltip margins in the map editor. [[#10913](https://github.com/OpenRA/OpenRA/pull/10913)]
 * Added tooltips for helper actors. [[#10015](https://github.com/OpenRA/OpenRA/pull/10015)]
 * Added `SHIFT` click flood fill for terrain tiles. [[#10642](https://github.com/OpenRA/OpenRA/pull/10642)]
+* Changed the grid color to darker red. [[#10929](https://github.com/OpenRA/OpenRA/pull/10929)]
 
 **Packaging & Utility**
 
