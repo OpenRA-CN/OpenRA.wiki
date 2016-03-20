@@ -161,6 +161,7 @@ Next release
 * Fixed the map importer not importing some actors properly. [[#10471](https://github.com/OpenRA/OpenRA/pull/10471)]
 * Fixed the move order acknowledgement flash being affected by global lighting changes. [[#10479](https://github.com/OpenRA/OpenRA/pull/10479)]
 * Fixed worm trails being visible beneath the fog of war. [[#10759](https://github.com/OpenRA/OpenRA/pull/10759)]
+* Fixed Deviator missiles not taking effect. [[#10957](https://github.com/OpenRA/OpenRA/pull/10957)]
 * Added the 7000 credits starting cash to the lobby options. [[#9913](https://github.com/OpenRA/OpenRA/pull/9913)]
 * Added new single-player mission Atreides 03a. [[#9659](https://github.com/openra/openra/pull/9659), [#10047](https://github.com/OpenRA/OpenRA/pull/10047)]
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
