@@ -252,6 +252,7 @@ Next release
 * Added the ability to collect system information from users' systems. [[#10803](https://github.com/OpenRA/OpenRA/pull/10803)]
 * Added support for defining a custom `ShadowPalette` on `GravityBomb`. [[#10886](https://github.com/OpenRA/OpenRA/pull/10886)]
 * Added support for map-defined bot types. [[#10916](https://github.com/OpenRA/OpenRA/pull/10916)]
+* Added the previously hard-coded `MaximumTileSearchRange` (default: 50) to the `MapGrid` configuration in `mod.yaml`. [[#10943](https://github.com/OpenRA/OpenRA/pull/10943)]
 * Improved validation of server configuration commands. [[#10800](https://github.com/OpenRA/OpenRA/pull/10800)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Improved customization for `LeavesTrails`. [[#10380](https://github.com/OpenRA/OpenRA/pull/10380)]
