@@ -15,6 +15,6 @@ Follow these steps to add a new audio file to a mod:
     Listen to AUD files to test them:
     * http://www.videolan.org/vlc/
     * http://xhp.xwis.net/utilities/XCC_Mixer.html
-2. Place the converted files to `<OpenRA root>/mods/<mod>/bits/` directory
+2. Place the converted files to `<OpenRA root>/mods/<mod>/bits/` directory. On GNU/Linux and OS X the OpenRA root directory can be found with ``cat `which openra` | head -n2 | tail -n1 | awk '{print $2}' -``.
 3. Add entries for the files in _music.yaml_, _notifications.yaml_ or _voices.yaml_.
 Definitions can be found in _music.yaml_, _notifications.yaml_ and _voices.yaml_ as well as scattered around in other files like _weapons.yaml_ (`REPORT:` with .aud extension) and various traits in the `rules` folder.
