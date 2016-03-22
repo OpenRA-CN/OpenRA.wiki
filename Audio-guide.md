@@ -6,7 +6,7 @@ Follow these steps to add a new audio file to a mod:
     * http://kwave.sourceforge.net/
     * http://audacityteam.org/
 
-    For the conversion to WAV to AUD(not obligatory) you can use:
+    For the conversion of WAV to AUD(not obligatory) you can use:
     * http://www.winamp.com/plugin/xcc-aud-writer/24475
     * http://xhp.xwis.net/utilities/XCC_Mixer.html
     * http://vladan.bato.net/cnc/
