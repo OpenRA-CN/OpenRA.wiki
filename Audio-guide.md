@@ -2,7 +2,7 @@ OpenRA supports WAV and AUD formats for audio files.
 
 Follow these steps to add a new audio file to a mod:
 
-1. You need to convert to your audio files to 16-bit 22050 Hz WAV with a program of your choice:
+1. You need to convert your audio files to 16-bit 22050 Hz WAV with a program of your choice:
     * http://kwave.sourceforge.net/
     * http://audacityteam.org/
 
