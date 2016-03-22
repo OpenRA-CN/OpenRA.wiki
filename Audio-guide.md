@@ -1,15 +1,20 @@
-You need to convert to your audio files to 16-bit 22050 hz WAV with a program of your choice:
-* http://kwave.sourceforge.net/
-* http://audacityteam.org/
+OpenRA supports WAV and AUD formats for audio files.
 
-For the conversion to WAV to AUD you can use:
-* http://www.winamp.com/plugin/xcc-aud-writer/24475
-* http://xhp.xwis.net/utilities/XCC_Mixer.html
-* http://vladan.bato.net/cnc/
-* http://d2kplus.com/audioconverter.php
+Follow these steps to add a new audio file to a mod:
 
-Listen to AUD files to test them:
-* http://www.videolan.org/vlc/
-* http://xhp.xwis.net/utilities/XCC_Mixer.html
+1. You need to convert to your audio files to 16-bit 22050 Hz WAV with a program of your choice:
+    * http://kwave.sourceforge.net/
+    * http://audacityteam.org/
 
-Place them in the `mods/*/bits` folder. Definitions can be found in _music.yaml_, _notifications.yaml_ and _voices.yaml_ as well as scattered around in other files like _weapons.yaml_ (`REPORT:` with .aud extension) and various traits in the `rules` folder.
+    For the conversion to WAV to AUD(not obligatory) you can use:
+    * http://www.winamp.com/plugin/xcc-aud-writer/24475
+    * http://xhp.xwis.net/utilities/XCC_Mixer.html
+    * http://vladan.bato.net/cnc/
+    * http://d2kplus.com/audioconverter.php
+
+    Listen to AUD files to test them:
+    * http://www.videolan.org/vlc/
+    * http://xhp.xwis.net/utilities/XCC_Mixer.html
+2. Place the converted files to `<OpenRA root>/mods/<mod>/bits/` directory
+3. Add entries for the files in _music.yaml_, _notifications.yaml_ or _voices.yaml_.
+Definitions can be found in _music.yaml_, _notifications.yaml_ and _voices.yaml_ as well as scattered around in other files like _weapons.yaml_ (`REPORT:` with .aud extension) and various traits in the `rules` folder.
