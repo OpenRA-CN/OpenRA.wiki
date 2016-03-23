@@ -275,6 +275,7 @@ Next release
 * Renamed `DemoTruck` to `AttackSuicides`, moved it to the `Common` namespace and changed it to work with aircraft. [[#10371](https://github.com/OpenRA/OpenRA/pull/10371)]
 * Renamed `MaximumSpeed` to `Speed` on missiles. [[#10636](https://github.com/OpenRA/OpenRA/pull/10636)]
 * Renamed `ROT` to `TurnSpeed`. [[#10863](https://github.com/OpenRA/OpenRA/pull/10863)]
+* Renamed a few trait properties that measure ticks to use either `Delay` or `Duration` in their name, for consistency. [[#10711](https://github.com/OpenRA/OpenRA/pull/10711)]
 * Replaced RGBA and HSL colour definitions in YAML files with HTML-style hex notation. [[#9324](https://github.com/openra/openra/pull/9324), [#9961](https://github.com/openra/openra/pull/9961), [#10337](https://github.com/OpenRA/OpenRA/pull/10337)]
 * Replaced the tags from the `Fake` and `PrimaryBuilding` traits with `WithDecoration`. [[#10216](https://github.com/OpenRA/OpenRA/pull/10216)]
 * Refactored the `Cloak` trait to use `UncloakType`s. [[#9808](https://github.com/OpenRA/OpenRA/pull/9808)]
