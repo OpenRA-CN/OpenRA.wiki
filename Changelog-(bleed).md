@@ -83,6 +83,7 @@ Next release
 
 **Tiberian Dawn**
 
+* Fixed bad bridge art for TD snow template. [[#10971](https://github.com/OpenRA/OpenRA/pull/10971)]
 * Fixed crash when destroying SAM Sites in GDI06. [[#10061](https://github.com/OpenRA/OpenRA/pull/10061)]
 * Fixed inconsistencies in the naming of music tracks. [[#10161](https://github.com/OpenRA/OpenRA/pull/10161)]
 * Fixed Nod units in campaign missions having the wrong colour. [[#10255](https://github.com/OpenRA/OpenRA/pull/10255)]
