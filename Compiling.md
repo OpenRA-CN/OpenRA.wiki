@@ -58,6 +58,8 @@ Now test that it still works. If so publish your changes:
 
 * Before compiling, run **make.cmd** in the main OpenRA directory, and then type `dependencies` at the prompt.  This will copy the windows-specific dlls from the thirdparty directory into the game root.
 
+* Also set the version using **make.cmd** by typing `version` at the prompt.
+
 * Open **OpenRA.sln** with Visual Studio 2013/2012 (Community/Express). Then Build → Build Solution (F6). Alternatively, run `make all` using the PowerShell script.
 * Right click on OpenRA project in Solution Explorer → Properties. Change Single startup project into "OpenRA.Game".
 * And finally you can Debug → Start Without Debugging /  Start Debugging. (F5)
@@ -79,6 +81,7 @@ From a terminal in the OpenRA source directory:
 * `make dependencies` will download and copy necessary thirdparty DLLs to the working directory and configure the paths to the system Lua library.
 * Build the source:
 `make all`
+* Set the version: `make version`
 * Run the game with:
 `launch-game.sh` or `mono --debug OpenRA.Game.exe`
 
