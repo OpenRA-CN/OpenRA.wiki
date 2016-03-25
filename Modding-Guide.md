@@ -23,7 +23,6 @@ Each mod has a directory inside the `mods` directory in the game root. It is the
 
 The only file which is _absolutely required_ for a mod is `mod.yaml`. This contains the manifest for the mod, which the engine will use to load all the other pieces you need. By convention, other things are placed in subdirectories of the mod directory:
 
-* `packages` contains MIX archives required by the mod
 * `rules` contains MiniYaml files describing how to assemble actors (units/buildings/etc)
 * `maps` contains maps.
 * `tilesets` contains MiniYaml files describing the various tilesets -- temperate, snow, etc.
