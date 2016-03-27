@@ -92,6 +92,8 @@ Next release
 * Fixed inconsistent `[X]` symbols in the lobby when kicking spectators. [[#10600](https://github.com/OpenRA/OpenRA/pull/10600)]
 * Fixed inconsistent button positions in the connection failed dialog. [[#10601](https://github.com/OpenRA/OpenRA/pull/10601)]
 * Fixed health bar height for GDI guard tower, radar and advanced radar, temple of Nod, GDI weapons factory and hand of Nod. [[#10820](https://github.com/OpenRA/OpenRA/pull/10820)]
+* Fixed the starting music on gdi05b. [[#10947](https://github.com/OpenRA/OpenRA/pull/10947)]
+* Fixed the spelling of the civilian player on gdi04c. [[#10947](https://github.com/OpenRA/OpenRA/pull/10947)]
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
 * Added giving Tiberium immunity to infantry when the Biolab tech building is captured. [[#10616](https://github.com/OpenRA/OpenRA/pull/10616)]
 * Added tooltips for civilian buildings. [[#10372](https://github.com/OpenRA/OpenRA/pull/10372)]
