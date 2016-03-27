@@ -274,7 +274,7 @@ Next release
 * Changed the ordering of the singleplayer missions to automatically reflect their order in `missions.yaml`. [[#10492](https://github.com/OpenRA/OpenRA/pull/10492)]
 * Changed the default values of `MinimumLaunchSpeed` and `MaximumLaunchSpeed` of missiles. [[#10636](https://github.com/OpenRA/OpenRA/pull/10636)]
 * Renamed the `DeathType` property of the `Explodes` trait to `DeathTypes`. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
-* Changed the map format to support splitting out rules, weapons, sequences, sounds and music into separate YAML files. [[#10839](https://github.com/OpenRA/OpenRA/pull/10839), [#10902](https://github.com/OpenRA/OpenRA/pull/10902)]
+* Changed the map format to support splitting out rules, weapons, sequences, sounds and music into separate YAML files and added support for different map categories on the same map. [[#10839](https://github.com/OpenRA/OpenRA/pull/10839), [#10902](https://github.com/OpenRA/OpenRA/pull/10902), [#10898](https://github.com/OpenRA/OpenRA/pull/10898)]
 * Changed `SubCellDefaultIndex` on the `MapGrid` entry in `mod.yaml` to `DefaultSubCell`. [[#10915](https://github.com/OpenRA/OpenRA/pull/10915)]
 * Renamed `WithTurret`, `WithBarrel` and `WithReloadingTurret` to include `Sprite` in the trait name. [[#9541](https://github.com/OpenRA/OpenRA/pull/9541)]
 * Renamed `WithDockingOverlay` to `WithDockedOverlay`. [[#10364](https://github.com/OpenRA/OpenRA/pull/10364)]
