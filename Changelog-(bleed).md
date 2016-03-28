@@ -148,7 +148,7 @@ Next release
  * The British Spy now refunds only a minimum of 250 credits. [[#10488](https://github.com/OpenRA/OpenRA/pull/10488)]
  * Mammoth tanks gained the ability to crush concrete walls. [[#10895](https://github.com/OpenRA/OpenRA/pull/10895)]
  * Nukes now damage submerged submarines. [[#10920](https://github.com/OpenRA/OpenRA/pull/10920)]
-* Changed the 'Singles', 'Doubles' and 'Man to man' multi-player maps to be more balanced. [[#10301](https://github.com/OpenRA/OpenRA/pull/10301), [#10303](https://github.com/OpenRA/OpenRA/pull/10303), [#10312](https://github.com/OpenRA/OpenRA/pull/10312)]
+* Changed the 'Asymetric Battle', 'Chokepoint',  'Doubles', 'East vs West', 'Encounter', 'Forest Path', 'High and Low', 'Keep off the Grass 2', 'Man to man', 'Mass Confliction', 'North by Northwest', 'Sidestep', 'Singles', 'Snowy Ridge' and 'Temperal' multi-player maps to be more balanced. [[#10301](https://github.com/OpenRA/OpenRA/pull/10301), [#10303](https://github.com/OpenRA/OpenRA/pull/10303), [#10312](https://github.com/OpenRA/OpenRA/pull/10312), [#10986](https://github.com/OpenRA/OpenRA/pull/10986)]
 * Changed position of the kennel in the build palette. [[#10577](https://github.com/OpenRA/OpenRA/pull/10577)]
 * Changed GPS icons to be more visible. [[#10623](https://github.com/OpenRA/OpenRA/pull/10623)]
 * Changed the balancing of the Fort Lonestar mini-game some more. [[#10205](https://github.com/OpenRA/OpenRA/pull/10205)]
