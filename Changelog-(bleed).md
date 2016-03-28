@@ -47,6 +47,7 @@ Next release
 * Fixed servers kicking players who just downloaded a new map. [[#10939](https://github.com/OpenRA/OpenRA/pull/10939)]
 * Fixed units not moving their turrets in advance before being able to fire again. [[#10910](https://github.com/OpenRA/OpenRA/pull/10910)]
 * Fixed the in-game menu score screen not being visible for observers. [[#10934](https://github.com/OpenRA/OpenRA/pull/10934)]
+* Fixed potential floating point math induced desyncs. [[#10972](https://github.com/OpenRA/OpenRA/pull/10972), [#10973](https://github.com/OpenRA/OpenRA/pull/10973)]
 * Added the ability to display debug messages to map Lua scripts. [[#9599](https://github.com/OpenRA/OpenRA/pull/9599)]
 * Added standard hotkeys for manipulating text in input fields. [[#9582](https://github.com/OpenRA/OpenRA/pull/9582)]
 * Added optional target lines for rally points visible to team mates. [[#9994](https://github.com/OpenRA/OpenRA/pull/9994)]
