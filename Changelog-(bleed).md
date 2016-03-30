@@ -262,6 +262,7 @@ Next release
 * Added the previously hard-coded `MaximumTileSearchRange` (default: 50) to the `MapGrid` configuration in `mod.yaml`. [[#10943](https://github.com/OpenRA/OpenRA/pull/10943)]
 * Added support for customizing the name of the image used for explosion effects (previously hard-coded to `explosion`). [[#10938](https://github.com/OpenRA/OpenRA/pull/10938)]
 * Added support for uncloaking harvesters while docking. [[#11001](https://github.com/OpenRA/OpenRA/pull/11001)]
+* Added `Trigger.OnPassengerExited/Entered` functions to the Lua API. [[#10959](https://github.com/OpenRA/OpenRA/pull/10959)]
 * Improved validation of server configuration commands. [[#10800](https://github.com/OpenRA/OpenRA/pull/10800)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Improved customization for `LeavesTrails`. [[#10380](https://github.com/OpenRA/OpenRA/pull/10380)]
