@@ -62,6 +62,8 @@ Now test that it still works. If so publish your changes:
 * Right click on OpenRA project in Solution Explorer → Properties. Change Single startup project into "OpenRA.Game".
 * And finally you can Debug → Start Without Debugging /  Start Debugging. (F5)
 
+* If you want to actually play with this self-compiled version, run `make version` from the PowerShell script.
+
 ### Linux/Mac
 In order to build and package OpenRA you will need to install the following dependencies. Most Linux distributions will include packages for these - Mac users should install these manually (or via [Homebrew](https://github.com/Homebrew/homebrew)).
 * [Mono framework](http://www.mono-project.com/download/)
@@ -81,6 +83,8 @@ From a terminal in the OpenRA source directory:
 `make all`
 * Run the game with:
 `launch-game.sh` or `mono --debug OpenRA.Game.exe`
+
+* If you want to actually play with this self-compiled version, run `make version`.
 
 *Note:* You can also change [settings](Settings) via command-line parameters like `Game.Mod=ra`.
 
