@@ -141,6 +141,7 @@ Next release
 * Fixed the ore patch locations for map `Keep of the Grass 2` to balance for competitive play. [[#10347](https://github.com/OpenRA/OpenRA/pull/10347)]
 * Fixed captured frozen actors not showing the correct owner when GPS is available. [[#10324](https://github.com/OpenRA/OpenRA/pull/10324)]
 * Fixed target type of Mad Tanks. [[#10546](https://github.com/OpenRA/OpenRA/pull/10546)]
+* Fixed `Pillbox` and `Camo Pillbox` having a blind spot. [[#11002](https://github.com/OpenRA/OpenRA/pull/11002)]
 * Enabled classic facing fudge for actors with 32 facings. [[#10562](https://github.com/OpenRA/OpenRA/pull/10562)]
 * Added a "no superweapons" tech level to RA. [[#10580](https://github.com/openra/openra/pull/10580), [#10608](https://github.com/OpenRA/OpenRA/pull/10608)]
 * Added difficulty levels to the missions Soviet 6a and 6b. [[#9745](https://github.com/openra/openra/pull/9745)]
