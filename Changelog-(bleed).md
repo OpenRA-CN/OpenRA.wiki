@@ -49,6 +49,7 @@ Next release
 * Fixed the in-game menu score screen not being visible for observers. [[#10934](https://github.com/OpenRA/OpenRA/pull/10934)]
 * Fixed potential floating point math induced desyncs. [[#10972](https://github.com/OpenRA/OpenRA/pull/10972), [#10973](https://github.com/OpenRA/OpenRA/pull/10973)]
 * Fixed the filter options selected in the multiplayer server browser not being remembered. [[#11006](https://github.com/OpenRA/OpenRA/pull/11006)]
+* Fixed guard mode in combination with left-click orders. [[#11008](https://github.com/OpenRA/OpenRA/pull/11008)]
 * Added the ability to display debug messages to map Lua scripts. [[#9599](https://github.com/OpenRA/OpenRA/pull/9599)]
 * Added standard hotkeys for manipulating text in input fields. [[#9582](https://github.com/OpenRA/OpenRA/pull/9582)]
 * Added optional target lines for rally points visible to team mates. [[#9994](https://github.com/OpenRA/OpenRA/pull/9994)]
