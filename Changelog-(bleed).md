@@ -78,10 +78,15 @@ Next release
 * Changed the title of the "Connection Failed" dialog when a wrong password was entered. [[#10551](https://github.com/OpenRA/OpenRA/pull/10551)]
 * Changed the title of the game lobby's chat tab button from "Lobby" to "Game". [[#10873](https://github.com/OpenRA/OpenRA/pull/10873)]
 * Changed started games to be shown before empty games in the multiplayer server browser. [[#11006](https://github.com/OpenRA/OpenRA/pull/11006)]
-* Replaced the `Server.AllowBots` flag with `Server.DisableSinglePlayer`, which allows bots on servers, but prevents people from hogging dedicated servers by themselves. [[#10670](https://github.com/OpenRA/OpenRA/pull/10670)]
 * Removed some unneeded performance sampling. [[#10270](https://github.com/OpenRA/OpenRA/pull/10270)]
 * Removed fragile diplomacy. [[#10650](https://github.com/OpenRA/OpenRA/pull/10650)]
 * Removed legacy mod upgrade rules. Use release 20151224 to upgrade if your mod is older. [[#10797](https://github.com/OpenRA/OpenRA/pull/10797)]
+
+**Dedicated Server**
+* Added `OpenRA.Server.exe` while removing `Server.Dedicated=True` and `Server.DedicatedLoop=True` from `OpenRA.Game.exe`. [[#11005](https://github.com/OpenRA/OpenRA/pull/11005)]
+* Fixed maps not reloading when hosting a new game. [[#11005](https://github.com/OpenRA/OpenRA/pull/11005)]
+* Fixed `settings.yaml` conflicting when running multiple instances. [[#11005](https://github.com/OpenRA/OpenRA/pull/11005)]
+* Replaced the `Server.AllowBots` flag with `Server.DisableSinglePlayer`, which allows bots on servers, but prevents people from hogging dedicated servers by themselves. [[#10670](https://github.com/OpenRA/OpenRA/pull/10670)]
 
 **Tiberian Dawn**
 
