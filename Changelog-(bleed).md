@@ -62,7 +62,7 @@ Next release
 * Added support for disabling line-building of walls by holding the Shift key while placing the structure. [[#10512](https://github.com/OpenRA/OpenRA/pull/10512)]
 * Added a notification (blinking button) in the lobby when the selected map is not installed. [[#10514](https://github.com/OpenRA/OpenRA/pull/10514)]
 * Added a warning when bots have been disabled. [[#10536](https://github.com/OpenRA/OpenRA/pull/10536)]
-* Added a restart button for missions, single-player skirmishes and replays. [[#10264](https://github.com/OpenRA/OpenRA/pull/10264), [#10543](https://github.com/OpenRA/OpenRA/pull/10543), [#10733](https://github.com/OpenRA/OpenRA/pull/10733)]
+* Added a restart button for missions, single-player skirmishes and replays. [[#10264](https://github.com/OpenRA/OpenRA/pull/10264), [#10543](https://github.com/OpenRA/OpenRA/pull/10543), [#10733](https://github.com/OpenRA/OpenRA/pull/10733), [#11013](https://github.com/OpenRA/OpenRA/pull/11013)]
 * Added an option to show team colors on radar map. [[#10649](https://github.com/OpenRA/OpenRA/pull/10649)]
 * Added an "All Packages" selection to the drop down in the asset viewer. [[#10716](https://github.com/OpenRA/OpenRA/pull/10716)].
 * Added mousewheel zooming using a customizable modifier key (CTRL by default). [[#10559](https://github.com/OpenRA/OpenRA/pull/10559), [#10821](https://github.com/OpenRA/OpenRA/pull/10821)]
