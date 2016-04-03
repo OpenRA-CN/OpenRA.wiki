@@ -103,6 +103,7 @@ Next release
 * Fixed inconsistent `[X]` symbols in the lobby when kicking spectators. [[#10600](https://github.com/OpenRA/OpenRA/pull/10600)]
 * Fixed inconsistent button positions in the connection failed dialog. [[#10601](https://github.com/OpenRA/OpenRA/pull/10601)]
 * Fixed selection box height for a number of structures. [[#10820](https://github.com/OpenRA/OpenRA/pull/10820)]
+* Fixed most score screen music not being played when CD content was used for installation. [[#11012](https://github.com/OpenRA/OpenRA/pull/11012)]
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
 * Added giving Tiberium immunity to infantry when the Biolab tech building is captured. [[#10616](https://github.com/OpenRA/OpenRA/pull/10616)]
 * Added tooltips for civilian buildings. [[#10372](https://github.com/OpenRA/OpenRA/pull/10372)]
