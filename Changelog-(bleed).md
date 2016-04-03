@@ -50,7 +50,6 @@ Next release
 * Fixed potential floating point math induced desyncs. [[#10972](https://github.com/OpenRA/OpenRA/pull/10972), [#10973](https://github.com/OpenRA/OpenRA/pull/10973)]
 * Fixed the filter options selected in the multiplayer server browser not being remembered. [[#11006](https://github.com/OpenRA/OpenRA/pull/11006)]
 * Fixed guard mode in combination with left-click orders. [[#11008](https://github.com/OpenRA/OpenRA/pull/11008)]
-* Fixed some console output of dedicated servers not having timestamps. [[#11025](https://github.com/OpenRA/OpenRA/pull/11025)]
 * Added the ability to display debug messages to map Lua scripts. [[#9599](https://github.com/OpenRA/OpenRA/pull/9599)]
 * Added standard hotkeys for manipulating text in input fields. [[#9582](https://github.com/OpenRA/OpenRA/pull/9582)]
 * Added optional target lines for rally points visible to team mates. [[#9994](https://github.com/OpenRA/OpenRA/pull/9994)]
@@ -88,6 +87,7 @@ Next release
 * Added `OpenRA.Server.exe` while removing `Server.Dedicated=True` and `Server.DedicatedLoop=True` from `OpenRA.Game.exe`. [[#11005](https://github.com/OpenRA/OpenRA/pull/11005)]
 * Fixed maps not reloading when hosting a new game. [[#11005](https://github.com/OpenRA/OpenRA/pull/11005)]
 * Fixed `settings.yaml` conflicting when running multiple instances. [[#11005](https://github.com/OpenRA/OpenRA/pull/11005)]
+* Fixed some console output of dedicated servers not having timestamps. [[#11025](https://github.com/OpenRA/OpenRA/pull/11025)]
 * Replaced the `Server.AllowBots` flag with `Server.DisableSinglePlayer`, which allows bots on servers, but prevents people from hogging dedicated servers by themselves. [[#10670](https://github.com/OpenRA/OpenRA/pull/10670)]
 
 **Tiberian Dawn**
