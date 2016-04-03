@@ -226,6 +226,7 @@ Next release
 * Fixed searching for a sprite in an empty collection causing spam in `debug.log`. [[#10989](https://github.com/OpenRA/OpenRA/pull/10989)]
 * Fixed paratroopers on heightmapped terrain. [[#11015](https://github.com/OpenRA/OpenRA/pull/11015)]
 * Fixed `WithSpriteBody` being rendered even if it is disabled. [[#11016](https://github.com/OpenRA/OpenRA/pull/11016)]
+* Fixed not all required trait dependencies being loaded. [[#10965](https://github.com/OpenRA/OpenRA/pull/10965)]
 * Added terrain height support to `WithShadow`. [[#10785](https://github.com/OpenRA/OpenRA/pull/10785)]
 * Added support for classic facing fudge for actors with 32 facings. [[#10562](https://github.com/OpenRA/OpenRA/pull/10562)]
 * Added an `ActorInit` called `TurretFacings` to set the facing of multiple turrets on actors. [[#9414](https://github.com/openra/openra/pull/9414)]
