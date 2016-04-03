@@ -1,4 +1,4 @@
-This is an automatically generated listing of the new Lua map scripting API, generated for playtest-20151213 of OpenRA.
+This is an automatically generated listing of the new Lua map scripting API, generated for playtest-20160403 of OpenRA.
 
 OpenRA allows custom maps and missions to be scripted using Lua 5.1.
 These scripts run in a sandbox that prevents access to unsafe functions (e.g. OS or file access), and limits the memory and CPU usage of the scripts.
@@ -19,6 +19,8 @@ They exist in the global namespace, and can be called directly using ```<table n
 * Individual players expose a collection of properties and commands that query information or modify their state.
 The properties and commands available on each actor depends on the traits that the actor specifies in its rule definitions.
 
+
+For a basic guide about map scripts see the [`Map Scripting` wiki page](https://github.com/OpenRA/OpenRA/wiki/Map-scripting).
 
 <h3>Global Tables</h3>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Actor</th></tr>
@@ -57,11 +59,43 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>int West { get; }</strong></td><td></td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">HSLColor</th></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Aqua { get; }</strong></td><td></td></tr>
 <tr><td align="right" width="50%"><strong>HSLColor Black { get; }</strong></td><td></td></tr>
 <tr><td align="right" width="50%"><strong>HSLColor Blue { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Brown { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Cyan { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor DarkBlue { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor DarkCyan { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor DarkGray { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor DarkGreen { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor DarkOrange { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor DarkRed { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor FromHex(string value)</strong></td><td>Create a new HSL color with the specified red/green/blue/[alpha] hex string (rrggbb[aa]).</td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor FromRGB(int red, int green, int blue, int alpha = 255)</strong></td><td>Create a new HSL color with the specified red/green/blue/[alpha] values.</td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Fuchsia { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Gold { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Gray { get; }</strong></td><td></td></tr>
 <tr><td align="right" width="50%"><strong>HSLColor Green { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor LawnGreen { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor LightBlue { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor LightCyan { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor LightGray { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor LightGreen { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor LightYellow { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Lime { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor LimeGreen { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Magenta { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Maroon { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Navy { get; }</strong></td><td></td></tr>
 <tr><td align="right" width="50%"><strong>HSLColor New(int hue, int saturation, int luminosity)</strong></td><td>Create a new HSL color with the specified hue/saturation/luminosity.</td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Olive { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Orange { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor OrangeRed { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Purple { get; }</strong></td><td></td></tr>
 <tr><td align="right" width="50%"><strong>HSLColor Red { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Salmon { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor SkyBlue { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>HSLColor Teal { get; }</strong></td><td></td></tr>
 <tr><td align="right" width="50%"><strong>HSLColor White { get; }</strong></td><td></td></tr>
 <tr><td align="right" width="50%"><strong>HSLColor Yellow { get; }</strong></td><td></td></tr>
 </table>
@@ -75,8 +109,12 @@ The properties and commands available on each actor depends on the traits that t
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Map</th></tr>
 <tr><td align="right" width="50%"><strong>Actor[] ActorsInBox(WPos topLeft, WPos bottomRight, LuaFunction filter = nil)</strong></td><td>Returns a table of all actors within the requested rectangle, filtered using the specified function.</td></tr>
 <tr><td align="right" width="50%"><strong>Actor[] ActorsInCircle(WPos location, WDist radius, LuaFunction filter = nil)</strong></td><td>Returns a table of all actors within the requested region, filtered using the specified function.</td></tr>
+<tr><td align="right" width="50%"><strong>Actor[] ActorsWithTag(string tag)</strong></td><td>Returns a table of all actors tagged with the given string.</td></tr>
 <tr><td align="right" width="50%"><strong>WPos BottomRight { get; }</strong></td><td>Returns the location of the bottom-right corner of the map (assuming zero terrain height).</td></tr>
 <tr><td align="right" width="50%"><strong>WPos CenterOfCell(CPos cell)</strong></td><td>Returns the center of a cell in world coordinates.</td></tr>
+<tr><td align="right" width="50%"><strong>CPos ClosestEdgeCell(CPos givenCell)</strong></td><td>Returns the closest cell on the visible border of the map from the given cell.</td></tr>
+<tr><td align="right" width="50%"><strong>CPos ClosestMatchingEdgeCell(CPos givenCell, LuaFunction filter)</strong></td><td>Returns the first cell on the visible border of the map from the given cell,
+matching the filter function called as function(CPos cell).</td></tr>
 <tr><td align="right" width="50%"><strong>string Difficulty { get; }</strong></td><td>Returns the difficulty selected by the player before starting the mission.</td></tr>
 <tr><td align="right" width="50%"><strong>bool IsNamedActor(Actor actor)</strong></td><td>Returns true if actor was originally specified in the map file.</td></tr>
 <tr><td align="right" width="50%"><strong>bool IsSinglePlayer { get; }</strong></td><td>Returns true if there is only one human player.</td></tr>
@@ -87,6 +125,7 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>WPos TopLeft { get; }</strong></td><td>Returns the location of the top-left corner of the map (assuming zero terrain height).</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Media</th></tr>
+<tr><td align="right" width="50%"><strong>void Debug(string text)</strong></td><td>Displays a debug message to the player, if "Show Map Debug Messages" is checked in the settings.</td></tr>
 <tr><td align="right" width="50%"><strong>void DisplayMessage(string text, string prefix = Mission, Nullable`1 color = nil)</strong></td><td>Display a text message to the player.</td></tr>
 <tr><td align="right" width="50%"><strong>void FloatingText(string text, WPos position, int duration = 30, Nullable`1 color = nil)</strong></td><td>Display a text message at the specified location.</td></tr>
 <tr><td align="right" width="50%"><strong>void PlayMovieFullscreen(string movie, LuaFunction func = nil)</strong></td><td>Play a VQA video fullscreen. File name has to include the file extension.</td></tr>
@@ -129,6 +168,8 @@ The properties and commands available on each actor depends on the traits that t
 <tr><td align="right" width="50%"><strong>void OnObjectiveAdded(Player player, LuaFunction func)</strong></td><td>Call a function when this player is assigned a new objective. The callback function will be called as func(Player player, int objectiveID).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnObjectiveCompleted(Player player, LuaFunction func)</strong></td><td>Call a function when this player completes an objective. The callback function will be called as func(Player player, int objectiveID).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnObjectiveFailed(Player player, LuaFunction func)</strong></td><td>Call a function when this player fails an objective. The callback function will be called as func(Player player, int objectiveID).</td></tr>
+<tr><td align="right" width="50%"><strong>void OnPassengerEntered(Actor a, LuaFunction func)</strong></td><td>Call a function for each passenger when it enters a transport. The callback function will be called as func(Actor transport, Actor passenger).</td></tr>
+<tr><td align="right" width="50%"><strong>void OnPassengerExited(Actor a, LuaFunction func)</strong></td><td>Call a function for each passenger when it exits a transport. The callback function will be called as func(Actor transport, Actor passenger).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnPlayerDiscovered(Player discovered, LuaFunction func)</strong></td><td>Call a function when this player is discovered by an enemy or neutral player. The callback function will be called as func(Player discovered, Player discoverer, Actor discoveredActor).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnPlayerLost(Player player, LuaFunction func)</strong></td><td>Call a function when this player fails any primary objective. The callback function will be called as func(Player player).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnPlayerWon(Player player, LuaFunction func)</strong></td><td>Call a function when this player completes all primary objectives. The callback function will be called as func(Player player).</td></tr>
@@ -188,6 +229,8 @@ Disguises as the target type with the specified owner.
 <tr><td width="50%" align="right"><strong>void Infiltrate(Actor target)</strong>
 </td><td>
 Infiltrate the target actor.
+<br />
+<b>Requires Trait:</b> Infiltrates
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Combat</th></tr>
@@ -195,14 +238,14 @@ Infiltrate the target actor.
 </td><td>
 Attack the target actor. The target actor needs to be visible.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 <tr><td width="50%" align="right"><strong>void AttackMove(CPos cell, int closeEnough = 0)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Move to a cell, but stop and attack anything within range on the way. closeEnough defines an optional range (in cells) that will be considered close enough to complete the activity.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Demolish(Actor target)</strong>
 <br /><em>Queued Activity</em>
@@ -216,28 +259,28 @@ Demolish the target actor.
 </td><td>
 Guard the target actor.
 <br />
-<b>Requires Traits:</b> Guard, IMove
+<b>Requires Traits:</b> IMove, Guard
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Hunt()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Seek out and attack nearby targets.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Patrol(CPos[] waypoints, bool loop = True, int wait = 0)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Patrol along a set of given waypoints. The action is repeated by default, and the actor will wait for `wait` ticks at each waypoint.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 <tr><td width="50%" align="right"><strong>void PatrolUntil(CPos[] waypoints, LuaFunction func, int wait = 0)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Patrol along a set of given waypoints until a condition becomes true. The actor will wait for `wait` ticks at each waypoint.
 <br />
-<b>Requires Traits:</b> AttackBase, IMove
+<b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">General</th></tr>
@@ -246,6 +289,10 @@ Patrol along a set of given waypoints until a condition becomes true. The actor 
 Check whether this actor accepts a specific upgrade.
 <br />
 <b>Requires Trait:</b> UpgradeManager
+</td></tr>
+<tr><td width="50%" align="right"><strong>bool AddTag(string tag)</strong>
+</td><td>
+Add a tag to the actor. Returns true on success, false otherwise (for example the actor may already have the given tag).
 </td></tr>
 <tr><td width="50%" align="right"><strong>void CallFunc(LuaFunction func)</strong>
 <br /><em>Queued Activity</em>
@@ -288,6 +335,10 @@ Grant an upgrade to this actor.
 </td><td>
 Test whether an actor has a specific property.
 </td></tr>
+<tr><td width="50%" align="right"><strong>bool HasTag(string tag)</strong>
+</td><td>
+Specifies whether or not the actor has a particular tag.
+</td></tr>
 <tr><td width="50%" align="right"><strong>int Health { get; set; }</strong>
 </td><td>
 Current health of the actor.
@@ -305,6 +356,10 @@ Specifies whether the actor is idle (not performing any activities).
 <tr><td width="50%" align="right"><strong>bool IsInWorld { get; set; }</strong>
 </td><td>
 Specifies whether the actor is in the world.
+</td></tr>
+<tr><td width="50%" align="right"><strong>bool IsTaggable { get; }</strong>
+</td><td>
+Specifies whether or not the actor supports 'tags'.
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Kill()</strong>
 </td><td>
@@ -325,6 +380,10 @@ Maximum health of the actor.
 <tr><td width="50%" align="right"><strong>Player Owner { get; set; }</strong>
 </td><td>
 The player that owns the actor.
+</td></tr>
+<tr><td width="50%" align="right"><strong>bool RemoveTag(string tag)</strong>
+</td><td>
+Remove a tag from the actor. Returns true on success, false otherwise (tag was not present).
 </td></tr>
 <tr><td width="50%" align="right"><strong>void RevokeUpgrade(string upgrade)</strong>
 </td><td>
@@ -382,6 +441,12 @@ Search for nearby resources and begin harvesting.
 <br />
 <b>Requires Trait:</b> Harvester
 </td></tr>
+<tr><td width="50%" align="right"><strong>bool IsMobile { get; }</strong>
+</td><td>
+Whether the actor can move (false if immobilized).
+<br />
+<b>Requires Trait:</b> Mobile
+</td></tr>
 <tr><td width="50%" align="right"><strong>void Move(CPos cell)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
@@ -438,7 +503,7 @@ Returns the power drained/provided by this actor.
 </td><td>
 Build the specified set of actors using a TD-style (per building) production queue. The function will return true if production could be started, false otherwise. If an actionFunc is given, it will be called as actionFunc(Actor[] actors) once production of all actors has been completed.  The actors array is guaranteed to only contain alive actors.
 <br />
-<b>Requires Traits:</b> ProductionQueue, ScriptTriggers
+<b>Requires Traits:</b> ScriptTriggers, ProductionQueue
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsPrimaryBuilding { get; set; }</strong>
 </td><td>
@@ -450,7 +515,7 @@ Query or set the factory's primary building status.
 </td><td>
 Check whether the factory's production queue that builds this type of actor is currently busy. Note: it does not check whether this particular type of actor is being produced.
 <br />
-<b>Requires Traits:</b> ProductionQueue, ScriptTriggers
+<b>Requires Traits:</b> ScriptTriggers, ProductionQueue
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Produce(string actorType, string factionVariant = nil)</strong>
 <br /><em>Queued Activity</em>
@@ -504,7 +569,7 @@ Teleport an existing actor inside this transport.
 </td><td>
 Command transport to paradrop passengers near the target cell.
 <br />
-<b>Requires Traits:</b> Cargo, ParaDrop
+<b>Requires Traits:</b> ParaDrop, Cargo
 </td></tr>
 <tr><td width="50%" align="right"><strong>Actor UnloadPassenger()</strong>
 </td><td>
@@ -525,10 +590,6 @@ Command transport to unload passengers.
 <tr><td width="50%" align="right"><strong>bool IsAlliedWith(Player targetPlayer)</strong>
 </td><td>
 Returns true if the player is allied with the other player.
-</td></tr>
-<tr><td width="50%" align="right"><strong>void SetStance(Player targetPlayer, string newStance)</strong>
-</td><td>
-Changes the current stance of the player against the target player. Allowed keywords for new stance: Ally, Neutral, Enemy.
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">MissionObjectives</th></tr>
