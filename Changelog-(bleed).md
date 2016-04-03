@@ -85,9 +85,11 @@ Next release
 
 **Dedicated Server**
 * Added `OpenRA.Server.exe` while removing `Server.Dedicated=True` and `Server.DedicatedLoop=True` from `OpenRA.Game.exe`. [[#11005](https://github.com/OpenRA/OpenRA/pull/11005)]
-* Fixed maps not reloading when hosting a new game. [[#11005](https://github.com/OpenRA/OpenRA/pull/11005)]
+* Added dedicated servers being able to query map info from the [Resource Center](http://resource.openra.net) and downloading maps as needed if clients request them. [[#10992](https://github.com/OpenRA/OpenRA/pull/10992)]
+* Fixed maps not reloading when hosting a new game. [[#11005](https://github.com/OpenRA/OpenRA/pull/11005), [#10992](https://github.com/OpenRA/OpenRA/pull/10992)]
 * Fixed `settings.yaml` conflicting when running multiple instances. [[#11005](https://github.com/OpenRA/OpenRA/pull/11005)]
 * Fixed some console output of dedicated servers not having timestamps. [[#11025](https://github.com/OpenRA/OpenRA/pull/11025)]
+* Fixed maps not available on the dedicated server being selectable. [[#10992](https://github.com/OpenRA/OpenRA/pull/10992)]
 * Replaced the `Server.AllowBots` flag with `Server.DisableSinglePlayer`, which allows bots on servers, but prevents people from hogging dedicated servers by themselves. [[#10670](https://github.com/OpenRA/OpenRA/pull/10670)]
 
 **Tiberian Dawn**
