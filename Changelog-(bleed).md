@@ -39,7 +39,7 @@ Next release
 * Fixed crates not showing water animations when spawn directly. [[#10568](https://github.com/OpenRA/OpenRA/pull/10568)]
 * Fixed global chat nickname defaults not acknowledging player settings. [[#10610](https://github.com/OpenRA/OpenRA/pull/10610)]
 * Fixed a bug that could cause units to get stuck on bridges. [[#10728](https://github.com/OpenRA/OpenRA/pull/10728)]
-* Fixed not dropping targets that are out of range if the attacker cannot move. [[#10750](https://github.com/OpenRA/OpenRA/pull/10750)]
+* Fixed not dropping targets that are out of range if the attacker cannot move. [[#10750](https://github.com/OpenRA/OpenRA/pull/10750), [#11029](https://github.com/OpenRA/OpenRA/pull/11029)]
 * Fixed planes doing an unnecessary loop when return to their base. [[#10695](https://github.com/OpenRA/OpenRA/pull/10695)]
 * Fixed issues with using the repair cursor on other player's vehicles. [[#10891](https://github.com/OpenRA/OpenRA/pull/10891)]
 * Fixed an exploit that allowed players to repair at enemy service depots. [[#10893](https://github.com/OpenRA/OpenRA/pull/10893)]
