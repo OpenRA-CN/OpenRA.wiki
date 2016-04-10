@@ -10,3 +10,4 @@ Next + 1
 ## Lua API
 * Added `Map.ActorsInWorld`. Use it instead of `Map.ActorsInBox(Map.TopLeft, Map.BottomRight)`. [[#11065](https://github.com/OpenRA/OpenRA/pull/11065)]
 * Added `Utils.Where` to filter collections. [[#11065](https://github.com/OpenRA/OpenRA/pull/11065)]
+* Added `Player.GetActors ` to query all actors of a specific player. [[#11095](https://github.com/OpenRA/OpenRA/pull/11095)]
