@@ -6,6 +6,7 @@ Next Release
 **General Improvements**
 
 * Fixed spawning too many infantry units when selling buildings. [[#11053](https://github.com/OpenRA/OpenRA/pull/11053)]
+* Fixed several crashes related to client tooltips. [[#11079](https://github.com/OpenRA/OpenRA/pull/11079)]
 
 Playtest 20160403
 ------------
