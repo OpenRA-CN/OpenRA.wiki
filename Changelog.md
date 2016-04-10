@@ -8,6 +8,7 @@ Next Release
 * Fixed spawning too many infantry units when selling buildings. [[#11053](https://github.com/OpenRA/OpenRA/pull/11053)]
 * Fixed several crashes related to client tooltips. [[#11079](https://github.com/OpenRA/OpenRA/pull/11079)]
 * Fixed erroneously warning about custom rules on maps that don't have any. [[#11082](https://github.com/OpenRA/OpenRA/pull/11082)]
+* Fixed unit actions with left-click orders. [[#11081](https://github.com/OpenRA/OpenRA/pull/11081)]
 
 Playtest 20160403
 ------------
