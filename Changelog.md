@@ -11,6 +11,7 @@ Next Release
 * Fixed unit actions with left-click orders. [[#11081](https://github.com/OpenRA/OpenRA/pull/11081)]
 
 **Red Alert**
+
 * Fixed submarines not being attackable when surfaced. [[#11105](https://github.com/OpenRA/OpenRA/pull/11105)]
 
 Playtest 20160403
