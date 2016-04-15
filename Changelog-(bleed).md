@@ -5,7 +5,7 @@ Next + 1
 
 * Fixed Tiberian Dawn AI not building repair pads and therefore not being able to replace lost construction yards with new MCVs. [[#11059](https://github.com/OpenRA/OpenRA/pull/11059)]
 
-* Began adding support for proper Z sorting. [[#11058](https://github.com/OpenRA/OpenRA/pull/11058)]
+* Began adding support for proper Z sorting. [[#11058](https://github.com/OpenRA/OpenRA/pull/11058)], [[#11091](https://github.com/OpenRA/OpenRA/pull/11091)]
 
 ## Lua API
 * Added `Map.ActorsInWorld`. Use it instead of `Map.ActorsInBox(Map.TopLeft, Map.BottomRight)`. [[#11065](https://github.com/OpenRA/OpenRA/pull/11065)]
