@@ -16,6 +16,7 @@ Next Release
 **Red Alert**
 
 * Fixed submarines not being attackable when surfaced. [[#11105](https://github.com/OpenRA/OpenRA/pull/11105)]
+* Fixed tooltips for the spy plane. [[#11131](https://github.com/OpenRA/OpenRA/pull/11131)
 
 Playtest 20160403
 ------------
