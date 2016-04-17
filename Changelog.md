@@ -15,8 +15,11 @@ Next Release
 
 **Red Alert**
 
+* Added `Dual Cold Front`, `Northwest Passage`, `Warwind`, `Winter Storm`, `Sunstroke`, `Sudden Death` and `Pool Party` to the map pool. [[#11119](https://github.com/OpenRA/OpenRA/pull/11119)]
+* Changed the `Keep off the Grass 2` and `Behind the Veil` multi-player maps to be more balanced. [[#11119](https://github.com/OpenRA/OpenRA/pull/11119)]
 * Fixed submarines not being attackable when surfaced. [[#11105](https://github.com/OpenRA/OpenRA/pull/11105)]
 * Fixed tooltips for the spy plane. [[#11131](https://github.com/OpenRA/OpenRA/pull/11131)
+* Removed `Burlesca`, `Styrian Mountains`, `Contact`, `Island Hoppers`, `Pearly Wastelands`, `Breaking Point`, `Central Conflict`, `Raraku`, `Ring of Fire` and `High & Low Extended` from the map pool. [[#11119](https://github.com/OpenRA/OpenRA/pull/11119)]
 
 Playtest 20160403
 ------------
