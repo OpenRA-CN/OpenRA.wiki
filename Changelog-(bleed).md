@@ -4,6 +4,7 @@ Next + 1
 --------
 
 * Fixed Tiberian Dawn AI not building repair pads and therefore not being able to replace lost construction yards with new MCVs. [[#11059](https://github.com/OpenRA/OpenRA/pull/11059)]
+* Fixed barrel recoil being set immediately, not when actually firing. [[#11120](https://github.com/OpenRA/OpenRA/pull/11120)]
 
 * Began adding support for proper Z sorting. [[#11058](https://github.com/OpenRA/OpenRA/pull/11058), [#11091](https://github.com/OpenRA/OpenRA/pull/11091)]
 
