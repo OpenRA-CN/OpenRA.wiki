@@ -12,6 +12,7 @@ Next Release
 * Fixed the lobby "ready" checkbox being unselectable after installing a map. [[#11104](https://github.com/OpenRA/OpenRA/pull/11104)]
 * Changed the "building" audio feedback to its original behaviour. [[#11076](https://github.com/OpenRA/OpenRA/pull/11076)]
 * Added "Insufficient Funds" audio feedback when repairing. [[#11076](https://github.com/OpenRA/OpenRA/pull/11076)]
+* Moved [Spectators] & [Team] chat labels before player nickname. [[#11084](https://github.com/OpenRA/OpenRA/pull/11084)]
 
 **Red Alert**
 
