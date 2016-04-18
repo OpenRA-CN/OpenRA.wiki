@@ -24,12 +24,17 @@ Next Release
 * Increased ambient light level in Fort Lonestar. [[#11145](https://github.com/OpenRA/OpenRA/pull/11145)]
 
 **Tiberian Dawn**
+
 * Removed custom engineer selection priority again. [[#11111](https://github.com/OpenRA/OpenRA/pull/11111)]
 * Increased ambient light level in GDI mission 6. [[#11145](https://github.com/OpenRA/OpenRA/pull/11145)]
 
 **Dune 200**
+
 * Removed custom engineer selection priority again. [[#11111](https://github.com/OpenRA/OpenRA/pull/11111)]
 
+**Map Editor**
+
+* Fixed randomly re-ordering the actors with every save of a map. [[#11146](https://github.com/OpenRA/OpenRA/pull/11146)]
 
 Playtest 20160403
 ------------
