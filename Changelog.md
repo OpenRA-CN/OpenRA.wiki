@@ -22,6 +22,13 @@ Next Release
 * Fixed tooltips for the spy plane. [[#11131](https://github.com/OpenRA/OpenRA/pull/11131)
 * Removed `Burlesca`, `Styrian Mountains`, `Contact`, `Island Hoppers`, `Pearly Wastelands`, `Breaking Point`, `Central Conflict`, `Raraku`, `Ring of Fire` and `High & Low Extended` from the map pool. [[#11119](https://github.com/OpenRA/OpenRA/pull/11119)]
 
+**Tiberian Dawn**
+* Removed custom engineer selection priority again. [[#11111](https://github.com/OpenRA/OpenRA/pull/11111)]
+
+**Dune 200**
+* Removed custom engineer selection priority again. [[#11111](https://github.com/OpenRA/OpenRA/pull/11111)]
+
+
 Playtest 20160403
 ------------
 
