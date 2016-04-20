@@ -12,22 +12,22 @@ Next Release
 * Fixed the lobby "ready" checkbox being unselectable after installing a map. [[#11104](https://github.com/OpenRA/OpenRA/pull/11104)]
 * Changed the "building" audio feedback to its original behaviour. [[#11076](https://github.com/OpenRA/OpenRA/pull/11076)]
 * Added "Insufficient Funds" audio feedback when repairing. [[#11076](https://github.com/OpenRA/OpenRA/pull/11076)]
-* Moved [Spectators] & [Team] chat labels before player nickname. [[#11084](https://github.com/OpenRA/OpenRA/pull/11084)]
+* Changed spectator and team chat labels to be better distinguishable. [[#11084](https://github.com/OpenRA/OpenRA/pull/11084)]
 
 **Red Alert**
 
-* Added `Dual Cold Front`, `Northwest Passage`, `Warwind`, `Winter Storm`, `Sunstroke`, `Sudden Death` and `Pool Party` to the map pool. [[#11119](https://github.com/OpenRA/OpenRA/pull/11119)]
-* Changed the `Keep off the Grass 2` and `Behind the Veil` multi-player maps to be more balanced. [[#11119](https://github.com/OpenRA/OpenRA/pull/11119)]
 * Fixed submarines not being attackable when surfaced. [[#11105](https://github.com/OpenRA/OpenRA/pull/11105)]
 * Fixed tooltips for the spy plane. [[#11131](https://github.com/OpenRA/OpenRA/pull/11131)
 * Fixed Tanya's idle sequence being a frame too long. [[#11151](https://github.com/OpenRA/OpenRA/pull/11151)]
+* Added `Dual Cold Front`, `Northwest Passage`, `Warwind`, `Winter Storm`, `Sunstroke`, `Sudden Death` and `Pool Party` to the map pool. [[#11119](https://github.com/OpenRA/OpenRA/pull/11119)]
+* Changed ambient light level in Fort Lonestar. [[#11145](https://github.com/OpenRA/OpenRA/pull/11145)]
+* Changed the `Keep off the Grass 2` and `Behind the Veil` multi-player maps to be more balanced. [[#11119](https://github.com/OpenRA/OpenRA/pull/11119)]
 * Removed `Burlesca`, `Styrian Mountains`, `Contact`, `Island Hoppers`, `Pearly Wastelands`, `Breaking Point`, `Central Conflict`, `Raraku`, `Ring of Fire` and `High & Low Extended` from the map pool. [[#11119](https://github.com/OpenRA/OpenRA/pull/11119)]
-* Increased ambient light level in Fort Lonestar. [[#11145](https://github.com/OpenRA/OpenRA/pull/11145)]
 
 **Tiberian Dawn**
 
+* Changed ambient light level in GDI mission 6. [[#11145](https://github.com/OpenRA/OpenRA/pull/11145)]
 * Removed custom engineer selection priority again. [[#11111](https://github.com/OpenRA/OpenRA/pull/11111)]
-* Increased ambient light level in GDI mission 6. [[#11145](https://github.com/OpenRA/OpenRA/pull/11145)]
 
 **Dune 200**
 
