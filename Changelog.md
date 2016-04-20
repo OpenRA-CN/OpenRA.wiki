@@ -10,8 +10,8 @@ Next Release
 * Fixed erroneously warning about custom rules on maps that don't have any. [[#11082](https://github.com/OpenRA/OpenRA/pull/11082)]
 * Fixed unit actions with left-click orders. [[#11081](https://github.com/OpenRA/OpenRA/pull/11081)]
 * Fixed the lobby "ready" checkbox being unselectable after installing a map. [[#11104](https://github.com/OpenRA/OpenRA/pull/11104)]
-* Changed the "building" audio feedback to its original behaviour. [[#11076](https://github.com/OpenRA/OpenRA/pull/11076)]
 * Added "Insufficient Funds" audio feedback when repairing. [[#11076](https://github.com/OpenRA/OpenRA/pull/11076)]
+* Changed the "building" audio feedback to its original behaviour. [[#11076](https://github.com/OpenRA/OpenRA/pull/11076)]
 * Changed spectator and team chat labels to be better distinguishable. [[#11084](https://github.com/OpenRA/OpenRA/pull/11084)]
 
 **Red Alert**
