@@ -20,6 +20,7 @@ Next Release
 * Changed the `Keep off the Grass 2` and `Behind the Veil` multi-player maps to be more balanced. [[#11119](https://github.com/OpenRA/OpenRA/pull/11119)]
 * Fixed submarines not being attackable when surfaced. [[#11105](https://github.com/OpenRA/OpenRA/pull/11105)]
 * Fixed tooltips for the spy plane. [[#11131](https://github.com/OpenRA/OpenRA/pull/11131)
+* Fixed Tanya's idle sequence being a frame too long. [[#11151](https://github.com/OpenRA/OpenRA/pull/11151)]
 * Removed `Burlesca`, `Styrian Mountains`, `Contact`, `Island Hoppers`, `Pearly Wastelands`, `Breaking Point`, `Central Conflict`, `Raraku`, `Ring of Fire` and `High & Low Extended` from the map pool. [[#11119](https://github.com/OpenRA/OpenRA/pull/11119)]
 * Increased ambient light level in Fort Lonestar. [[#11145](https://github.com/OpenRA/OpenRA/pull/11145)]
 
