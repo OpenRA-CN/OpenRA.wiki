@@ -5,7 +5,7 @@ Next + 1
 
 **General Improvements**
 
-* Fixed coding issues discovered by Coverity. [[#11138](https://github.com/OpenRA/OpenRA/pull/11138), [#11139](https://github.com/OpenRA/OpenRA/pull/11139), [#11140](https://github.com/OpenRA/OpenRA/pull/11140)]
+* Fixed coding issues discovered by Coverity. [[#11137](https://github.com/OpenRA/OpenRA/pull/11137), [#11138](https://github.com/OpenRA/OpenRA/pull/11138), [#11139](https://github.com/OpenRA/OpenRA/pull/11139), [#11140](https://github.com/OpenRA/OpenRA/pull/11140), [#11141](https://github.com/OpenRA/OpenRA/pull/11141)]
 * Fixed showing a lobby notification when re-selecting the currently chosen value of a dropdown dialog box. [[#11152](https://github.com/OpenRA/OpenRA/pull/11152)]
 
 **Tiberian Dawn**
