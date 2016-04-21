@@ -5,6 +5,7 @@ Next Release
 
 **General Improvements**
 
+* Fixed units somtimes targeting stealthed units. [[#11055](https://github.com/OpenRA/OpenRA/pull/11055)]
 * Fixed spawning too many infantry units when selling buildings. [[#11053](https://github.com/OpenRA/OpenRA/pull/11053)]
 * Fixed several crashes related to client tooltips. [[#11079](https://github.com/OpenRA/OpenRA/pull/11079)]
 * Fixed erroneously warning about custom rules on maps that don't have any. [[#11082](https://github.com/OpenRA/OpenRA/pull/11082)]
@@ -29,7 +30,7 @@ Next Release
 * Changed ambient light level in GDI mission 6. [[#11145](https://github.com/OpenRA/OpenRA/pull/11145)]
 * Removed custom engineer selection priority again. [[#11111](https://github.com/OpenRA/OpenRA/pull/11111)]
 
-**Dune 200**
+**Dune 2000**
 
 * Removed custom engineer selection priority again. [[#11111](https://github.com/OpenRA/OpenRA/pull/11111)]
 
