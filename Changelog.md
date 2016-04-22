@@ -36,6 +36,10 @@ Next Release
 * Fixed walls spawning too many pieces of debris when being destroyed. [[#11157](https://github.com/OpenRA/OpenRA/pull/11157)]
 * Removed custom engineer selection priority again. [[#11111](https://github.com/OpenRA/OpenRA/pull/11111)]
 
+**Engine / Modding**
+
+* Added support for actors with multiple `Cloak` traits to `Targetable`. [[#11162](https://github.com/OpenRA/OpenRA/pull/11162)]
+
 **Map Editor**
 
 * Fixed randomly re-ordering the actors with every save of a map. [[#11146](https://github.com/OpenRA/OpenRA/pull/11146)]
