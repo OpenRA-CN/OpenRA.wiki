@@ -14,6 +14,7 @@ Next Release
 * Fixed the lobby "ready" checkbox being unselectable after installing a map. [[#11104](https://github.com/OpenRA/OpenRA/pull/11104)]
 * Fixed game time counter not scaling with the selected replay speed. [[#11161](https://github.com/OpenRA/OpenRA/pull/11161)]
 * Fixed PixelDoubling not working properly after zooming with the mousewheel. [[#11135](https://github.com/OpenRA/OpenRA/pull/11135)]
+* Fixed walls not being visible when _Explored Map_ was enabled. [[#11144](https://github.com/OpenRA/OpenRA/pull/11144)]
 * Added "Insufficient Funds" audio feedback when repairing. [[#11076](https://github.com/OpenRA/OpenRA/pull/11076)]
 * Changed the "building" audio feedback to its original behaviour. [[#11076](https://github.com/OpenRA/OpenRA/pull/11076)]
 * Changed spectator and team chat labels to be better distinguishable. [[#11084](https://github.com/OpenRA/OpenRA/pull/11084)]
@@ -43,6 +44,8 @@ Next Release
 
 * Fixed missiles not moving to their cruise altitude if launched above it. [[#10777](https://github.com/OpenRA/OpenRA/pull/10777)]
 * Added support for actors with multiple `Cloak` traits to `Targetable`. [[#11162](https://github.com/OpenRA/OpenRA/pull/11162)]
+* Removed `FrozenUnderFog` `StartsRevealed`. [[#11144](https://github.com/OpenRA/OpenRA/pull/11144)]
+* Added `HiddenUnderFogInit`. [[#11144](https://github.com/OpenRA/OpenRA/pull/11144)]
 
 **Map Editor**
 
