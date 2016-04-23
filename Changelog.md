@@ -12,6 +12,7 @@ Next Release
 * Fixed unit actions with left-click orders. [[#11081](https://github.com/OpenRA/OpenRA/pull/11081)]
 * Fixed the lobby "ready" checkbox being unselectable after installing a map. [[#11104](https://github.com/OpenRA/OpenRA/pull/11104)]
 * Fixed game time counter not scaling with the selected replay speed. [[#11161](https://github.com/OpenRA/OpenRA/pull/11161)]
+* Fixed PixelDoubling not working properly after zooming with the mousewheel. [[#11135](https://github.com/OpenRA/OpenRA/pull/11135)]
 * Added "Insufficient Funds" audio feedback when repairing. [[#11076](https://github.com/OpenRA/OpenRA/pull/11076)]
 * Changed the "building" audio feedback to its original behaviour. [[#11076](https://github.com/OpenRA/OpenRA/pull/11076)]
 * Changed spectator and team chat labels to be better distinguishable. [[#11084](https://github.com/OpenRA/OpenRA/pull/11084)]
