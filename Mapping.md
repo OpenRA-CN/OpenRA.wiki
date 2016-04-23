@@ -29,9 +29,9 @@ The map boundaries have to stay divisible by 8 and require an outer boundary tha
 http://resource.openra.net/ is the central repository to upload and showcase custom maps. It is tied to the client and allows everyone who joins the game to download maps that have been shared there. Every time you make changes to a map, the numerical [hash](http://en.wikipedia.org/wiki/Hash_function) to uniquely identify it, will also be different to prevent desyncs.
 
 ## Location
-Custom maps are stored in the user directories with sub-directories per mod.
+Custom maps are stored in the user directories with sub-directories per mod. From playtest-20160403 onwards, another sub-directory per mod version is used to store the maps (e.g. `My Documents\OpenRA\maps\ra\playtest-20160403`).
 
-* Windows: `My Documents\OpenRA\maps`
+* Windows: `My Documents\OpenRA\maps\`
 * Mac OSX: `~/Library/Application Support/OpenRA/maps`
 * Linux: `~/.openra/maps`
 
