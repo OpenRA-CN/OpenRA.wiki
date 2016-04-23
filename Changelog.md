@@ -39,6 +39,7 @@ Next Release
 
 **Engine / Modding**
 
+* Fixed missiles not moving to their cruise altitude if launched above it. [[#10777](https://github.com/OpenRA/OpenRA/pull/10777)]
 * Added support for actors with multiple `Cloak` traits to `Targetable`. [[#11162](https://github.com/OpenRA/OpenRA/pull/11162)]
 
 **Map Editor**
