@@ -1,11 +1,13 @@
-OpenRA has a fake dedicated server mode which
-* uses a null (empty) graphics renderer and a null (silent) sound engine.
-* ignores development versions to join.
+[This page pertains to versions of OpenRA released in 2016 or later. <br/> For releases up to release-20151224, please have a look at [an older version of this page](
+https://github.com/OpenRA/OpenRA/wiki/Dedicated/f06b31865cc358b4f8602916023c4c837386a068)]
+
+OpenRA has a separate dedicated server which
+* is a console program (ie. does not use a GUI).
 * sets the first client that joins as admin; if the admin leaves, admin rights are assigned to a client who joined the server earlier then any other client.
-* spawns a new instance  once previous game is finished (counting that you are using `Server.DedicatedLoop=True`).
+* spawns a new instance once a game has finished.
 
 ### Setup
-On Unix (Linux and Mac) take the [launch-dedicated.sh](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.sh) shell script and on Windows take the [launch-dedicated.cmd](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.cmd) batch script as an example and adapt it to your needs. It enables the dedicated server mode by changing settings via command-line parameters. On Linux you can click run [launch-game.sh](https://github.com/OpenRA/OpenRA/blob/bleed/launch-game.sh) to quickly set it back to behave like a normal client with sound and graphical output. Please note that launch-dedicated.sh must be run from the same directory as OpenRA.Game.exe.
+On Unix (Linux and Mac) take the [launch-dedicated.sh](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.sh) shell script and on Windows take the [launch-dedicated.cmd](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.cmd) batch script as an example and adapt it to your needs. It enables the dedicated server mode by changing settings via command-line parameters. Please note that launch-dedicated.sh must be run from the same directory as OpenRA.Server.exe.
 
 You can also run OpenRA as a [docker container](http://www.docker.com/) using the [OpenRA docker files](https://github.com/rmoriz/openra-dockerfile) provided by the community.
 
@@ -13,14 +15,20 @@ You can also run OpenRA on a [RaspberryPi](https://github.com/OpenRA/OpenRA/wiki
 
 If you want to setup multiple auto-updating release, playtest or bleed game servers which run in separate screen sessions, have a look at [ihptru's script](https://github.com/ihptru/OpenRA-Servers-AutoUpdating).
 
+### Forwarding ports
+
+To enable players to connect to your server over the internet, you have to make sure to configure your firewall appropriately. With regular home routers, this usually means enabling port-forwarding. The server uses TCP port 1234 by default. For the necessary steps to enable port-forwarding on your equipment, consult the user manual of your router. Unfortunately there are far too many different router models out there, so we cannot give you any more help than that.
+
 ### Options
 
 You can
+* use `Server.DisableSinglePlayer=true` to keep people from playing just by themselves against bots on your map.
+* specify a password for your server with `Server.Password=PASSWORD`
+* create a blacklist containing IP addresses which are forbidden to join server by using `Server.Ban=IP1,IP2,IP3,...,IPn`
 * configure a timeout after which started game have to be self-eliminated. by stating `Server.TimeOut=value`
 where `value` is a digit in milliseconds (1000 milliseconds = 1 second)
-* create a blacklist containing IP addresses which are forbidden to join server by using `Server.Ban=IP1,IP2,IP3,...,IPn`
-* use `Server.LockBots=True` to forbid bots on your server.
-* specify a password for your server with `Server.Password=PASSWORD`
+
+On Linux, you can find a complete list of server options in the `openra.6` man-page.
 
 ### Message of the Day
 You can add a MotD on your server.
@@ -30,7 +38,7 @@ Create the file `motd.txt` in the OpenRA Support Directory:
 * Linux: `~/.openra/motd.txt`
 
 ### Synchronizing maps
-To synchronize maps from [http://resource.openra.net](http://resource.openra.net) use [this guide](https://github.com/OpenRA/OpenRA-Resources/wiki/Sync-maps-over-RSYNC-(for-dedicated-servers)).
+In contrast with older releases, it is no longer necessary to have maps locally installed on your server for people to play them. Just install OpenRA and start a server. People will be able to play all maps that are available on the [Resource Center](http://resource.openra.net).
 
 ### Problems
 Search for dedicated server related [bug reports](https://github.com/OpenRA/OpenRA/labels/Dedicated)
