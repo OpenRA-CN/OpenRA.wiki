@@ -1,4 +1,4 @@
-This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20160403 of OpenRA.
+This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20160424 of OpenRA.
 
 * [OpenRA.Mods.Cnc.Traits](#openramodscnctraits)
  * [AttackPopupTurreted](#attackpopupturreted)
@@ -155,7 +155,6 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [EnemyWatcher](#enemywatcher)
  * [GlobalUpgradeManager](#globalupgrademanager)
  * [HarvesterAttackNotifier](#harvesterattacknotifier)
- * [InsufficientFundsWarning](#insufficientfundswarning)
  * [MissionObjectives](#missionobjectives)
  * [ObjectivesPanel](#objectivespanel)
  * [PlaceBeacon](#placebeacon)
@@ -1823,7 +1822,6 @@ This actor will remain visible (but not updated visually) under fog, once discov
 Requires trait: [`Building`](#building).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>StartsRevealed</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>AlwaysVisibleStances</td><td>Ally</td><td>Stance</td><td>Players with these stances can always see the actor. </td></tr>
 </table>
 
@@ -2084,15 +2082,6 @@ Attach this to the player actor.
 <tr><td>RadarPingColor</td><td>FF0000</td><td>Color</td><td></td></tr>
 <tr><td>RadarPingDuration</td><td>250</td><td>Integer</td><td>Length of time (in ticks) to display a location ping in the minimap. </td></tr>
 <tr><td>Notification</td><td>HarvesterAttack</td><td>String</td><td>The audio notification type to play. </td></tr>
-</table>
-
-### InsufficientFundsWarning
-Provides the player with an audible warning when they run out of money while producing.
-
-Requires trait: [`PlayerResources`](#playerresources).
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Notification</td><td>InsufficientFunds</td><td>String</td><td>The speech to play for the warning. </td></tr>
 </table>
 
 ### MissionObjectives
@@ -4438,10 +4427,12 @@ Requires `GpsWatcher` on the player actor.
 <tr><td>RevealDelay</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>DoorImage</td><td>atek</td><td>String</td><td></td></tr>
 <tr><td>DoorSequence</td><td>active</td><td>String</td><td></td></tr>
-<tr><td>DoorPalette</td><td>effect</td><td>String</td><td></td></tr>
+<tr><td>DoorPalette</td><td>player</td><td>String</td><td>Palette to use for rendering the launch animation </td></tr>
+<tr><td>DoorPaletteIsPlayerPalette</td><td>True</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 <tr><td>SatelliteImage</td><td>sputnik</td><td>String</td><td></td></tr>
 <tr><td>SatelliteSequence</td><td>idle</td><td>String</td><td></td></tr>
-<tr><td>SatellitePalette</td><td>effect</td><td>String</td><td></td></tr>
+<tr><td>SatellitePalette</td><td>player</td><td>String</td><td>Palette to use for rendering the satellite projectile </td></tr>
+<tr><td>SatellitePaletteIsPlayerPalette</td><td>True</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 <tr><td>ChargeTime</td><td>0</td><td>Integer</td><td>Measured in seconds. </td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
@@ -4677,6 +4668,8 @@ Add this to the Player actor definition.
 <tr><td>SelectableCash</td><td>2500, 5000, 10000, 20000</td><td>Multiple Integer</td><td>Starting cash options that are available in the lobby options. </td></tr>
 <tr><td>DefaultCash</td><td>5000</td><td>Integer</td><td>Default starting cash option: should be one of the SelectableCash options. </td></tr>
 <tr><td>DefaultCashLocked</td><td>False</td><td>Boolean</td><td>Force the DefaultCash option by disabling changes in the lobby. </td></tr>
+<tr><td>InsufficientFundsNotification</td><td></td><td>String</td><td>Speech notification to play when the player does not have any funds. </td></tr>
+<tr><td>InsufficientFundsNotificationDelay</td><td>750</td><td>Integer</td><td>Delay (in ticks) during which warnings will be muted. </td></tr>
 </table>
 
 ### RejectsOrders
