@@ -48,8 +48,8 @@ Next Release
 
 * Fixed missiles not moving to their cruise altitude if launched above it. [[#10777](https://github.com/OpenRA/OpenRA/pull/10777)]
 * Added support for actors with multiple `Cloak` traits to `Targetable`. [[#11162](https://github.com/OpenRA/OpenRA/pull/11162)]
-* Removed `FrozenUnderFog` `StartsRevealed`. [[#11144](https://github.com/OpenRA/OpenRA/pull/11144)]
 * Added `HiddenUnderFogInit`. [[#11144](https://github.com/OpenRA/OpenRA/pull/11144)]
+* Removed the `StartsRevealed` property from the `FrozenUnderFog` trait. [[#11144](https://github.com/OpenRA/OpenRA/pull/11144)]
 
 **Map Editor**
 
