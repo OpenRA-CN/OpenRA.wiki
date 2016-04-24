@@ -26,6 +26,7 @@ Next Release
 * Fixed Tanya's idle sequence being a frame too long. [[#11151](https://github.com/OpenRA/OpenRA/pull/11151)]
 * Fixed GPS tooltips revealing type of enemy structure. [[#11166](https://github.com/OpenRA/OpenRA/pull/11166)]
 * Fixed tooltips of map props showing an owner row. [[#11174](https://github.com/OpenRA/OpenRA/pull/11174)]
+* Fixed GPS satellite rocket not using the player's color. [[#11167](https://github.com/OpenRA/OpenRA/pull/11167)]
 * Added `Dual Cold Front`, `Northwest Passage`, `Warwind`, `Winter Storm`, `Sunstroke`, `Sudden Death` and `Pool Party` to the map pool. [[#11119](https://github.com/OpenRA/OpenRA/pull/11119)]
 * Changed ambient light level in Fort Lonestar. [[#11145](https://github.com/OpenRA/OpenRA/pull/11145)]
 * Changed the `Keep off the Grass 2` and `Behind the Veil` multi-player maps to be more balanced. [[#11119](https://github.com/OpenRA/OpenRA/pull/11119)]
