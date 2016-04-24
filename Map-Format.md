@@ -43,7 +43,7 @@ The size of the internal data arrays.  __Do not edit by hand__.  The `--resize-m
 
 ###### Bounds
 
-The visible area of the map, specified as `top-left, top-right, width, height` in map-cell coordinates.  A 1-cell cordon is required on each side between the visible area and the edge of the map.  Mods that specify a non-zero terrain-height must specify a top-cordon of `<maximum terrain heigh> + 1`.
+The visible area of the map, specified as `left, top, width, height` in map-cell coordinates relative to the top-left cell.  A 1-cell cordon is required on each side between the visible area and the edge of the map.  Mods that specify a non-zero terrain-height must specify a top-cordon of `<maximum terrain heigh> + 1`.
 
 ###### Visibility
 
