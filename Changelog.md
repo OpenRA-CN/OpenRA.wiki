@@ -32,6 +32,7 @@ Next Release
 
 **Tiberian Dawn**
 
+* Fixed Visceroids not being aggressive in certain maps. [[#11163](https://github.com/OpenRA/OpenRA/pull/11163)]
 * Changed ambient light level in GDI mission 6. [[#11145](https://github.com/OpenRA/OpenRA/pull/11145)]
 * Removed custom engineer selection priority again. [[#11111](https://github.com/OpenRA/OpenRA/pull/11111)]
 
