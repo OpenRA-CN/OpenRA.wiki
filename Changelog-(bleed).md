@@ -6,6 +6,7 @@ Next + 1
 **General Improvements**
 
 * Fixed showing a lobby notification when re-selecting the currently chosen value of a dropdown dialog box. [[#11152](https://github.com/OpenRA/OpenRA/pull/11152)]
+* Fixed attempting to play non-existant notifications in the mod chooser. [[#11182](https://github.com/OpenRA/OpenRA/pull/11182)]
 
 **Tiberian Dawn**
 
