@@ -1,5 +1,13 @@
 This is the changelog for the _upcoming stable release_. The [changelog for the development branch](Changelog (bleed)) can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+Next
+-------------
+
+**Red Alert**
+
+* Fixed destroyer missiles often exploding too early. [[#11196](https://github.com/OpenRA/OpenRA/pull/11196)]
+
+
 Playtest 20160424
 -------------
 
