@@ -7,6 +7,9 @@ Next
 
 * Fixed destroyer missiles often exploding too early. [[#11196](https://github.com/OpenRA/OpenRA/pull/11196)]
 
+**Engine / Modding**
+
+* Fixed a potential NRE in `Parachutable`. [[#11199](https://github.com/OpenRA/OpenRA/pull/11199)]
 
 Playtest 20160424
 -------------
