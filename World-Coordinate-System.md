@@ -1,5 +1,6 @@
 ## World
 World coordinates are independent from screen coordinates, allowing the player to scroll and zoom the playfield. They represent actors, special effects and anything not related to the GUI.
+Each cell has `1024` measurable units within it. They are specified behind the `c` in yaml. For example `1c0` is the same as `0c1024` and `5c5` means `5.5` cells.
 
 ### WPos ( X, Y )
 Location in the game world.
