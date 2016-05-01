@@ -2,13 +2,13 @@
 World coordinates are independent from screen coordinates, allowing the player to scroll and zoom the playfield. They represent actors, special effects and anything not related to the GUI.
 Each cell has `1024` measurable units within it. They are specified behind the `c` in yaml. For example `1c0` is the same as `0c1024` and `5c512` means `5.5` cells.
 
-### WPos ( X, Y )
+### WPos ( X, Y, Z )
 Location in the game world.
 
 ### WRange ( Range )
 Distance from a WPos origin.
 
-### WVec ( X, Y )
+### WVec ( X, Y, Z )
 Offset from a WPos origin.
 
 ### WRot ( Roll, Pitch, Yaw )
