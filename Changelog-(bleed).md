@@ -21,10 +21,11 @@ Next + 1
 **Engine / Modding**
 
 * Fixed coding issues discovered by Coverity. [[#11137](https://github.com/OpenRA/OpenRA/pull/11137), [#11138](https://github.com/OpenRA/OpenRA/pull/11138), [#11139](https://github.com/OpenRA/OpenRA/pull/11139), [#11140](https://github.com/OpenRA/OpenRA/pull/11140), [#11141](https://github.com/OpenRA/OpenRA/pull/11141)]
+* Fixed barrel recoil being set immediately, not when actually firing. [[#11120](https://github.com/OpenRA/OpenRA/pull/11120)]
 * Added support for proper Z sorting. [[#11058](https://github.com/OpenRA/OpenRA/pull/11058), [#11091](https://github.com/OpenRA/OpenRA/pull/11091), [#11124](https://github.com/OpenRA/OpenRA/pull/11124)]
 * Added `CanUndeploy` property to `DeployToUpgrade`. [[#11014](https://github.com/OpenRA/OpenRA/pull/11014)]
 * Added `Map.ActorsInWorld` to the Lua API. Use it instead of `Map.ActorsInBox(Map.TopLeft, Map.BottomRight)`. [[#11065](https://github.com/OpenRA/OpenRA/pull/11065)]
 * Added `Utils.Where` for filtering collections to the Lua API. [[#11065](https://github.com/OpenRA/OpenRA/pull/11065)]
 * Added `Player.GetActors` to query all actors of a specific player to the Lua API. [[#11095](https://github.com/OpenRA/OpenRA/pull/11095)]
 * Added a `DummyAI` for Lua scripted skirmish bots. [[#10946](https://github.com/OpenRA/OpenRA/pull/10946/)]
-* Fixed barrel recoil being set immediately, not when actually firing. [[#11120](https://github.com/OpenRA/OpenRA/pull/11120)]
+* Added documentation and lint checks to `PlaceBeacon`. [[#10918](https://github.com/OpenRA/OpenRA/pull/10918)]
