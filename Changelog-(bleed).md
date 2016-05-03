@@ -30,3 +30,4 @@ Next + 1
 * Added `Player.GetActors` to query all actors of a specific player to the Lua API. [[#11095](https://github.com/OpenRA/OpenRA/pull/11095)]
 * Added a `DummyAI` for Lua scripted skirmish bots. [[#10946](https://github.com/OpenRA/OpenRA/pull/10946/)]
 * Added documentation and lint checks to `PlaceBeacon`. [[#10918](https://github.com/OpenRA/OpenRA/pull/10918)]
+* Added support for custom vertical HitShape offsets. [[#11168](https://github.com/OpenRA/OpenRA/pull/11168)]
