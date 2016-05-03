@@ -5,7 +5,7 @@ Next
 
 **Red Alert**
 
-* Fixed destroyer missiles often exploding too early. [[#11196](https://github.com/OpenRA/OpenRA/pull/11196)]
+* Fixed destroyer missiles not doing any damage at maximum range. [[#11196](https://github.com/OpenRA/OpenRA/pull/11196)]
 
 **Engine / Modding**
 
