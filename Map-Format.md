@@ -144,7 +144,10 @@ Previous OpenRA releases (up to release-20151224) used to upgrade maps on the fi
 
 To upgrade your map using the utility, run the following command:
 
-`./OpenRA.Utility.exe MOD --upgrade-map /path/to/your/map <version of OpenRA the map was made for>`, e.g.
+`./OpenRA.Utility.exe MOD --upgrade-map /path/to/your/map <version of OpenRA the map was made for>`,
+
+e.g.
+
 `./OpenRA.Utility.exe ra --upgrade-map mods/ra/maps/forest-path.oramap 20151224`.
 
 Upgrading the map will also automatically run the upgrade rules.
