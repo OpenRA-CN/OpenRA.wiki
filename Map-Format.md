@@ -122,3 +122,29 @@ Rules: cnc|rules/campaign-palettes.yaml, rules.yaml
 Filenames listed after the `:` are treated as external rule includes.  They may either refer to mod-defined files (such as `cnc|rules/campaign-palettes.yaml`), or to yaml files that are included inside the map package (e.g. `rules.yaml`).
 
 Inline rule overrides may also be included as child nodes, as demonstrated with the `LuaScript` world override.
+
+Previous map formats also included the Videos and Options sections. These have been removed and their settings moved to the appropriate traits:
+
+* [`MissionData`](Traits#missiondata) (Description and videos)
+* [`MapOptions`](Traits#mapoptions) (Tech level, difficulties, short game)
+* [`Shroud`](Traits#shroud) (Fog, Shroud, Explored Map)
+* [`CrateSpawner`](Traits#cratespawner) (Crates)
+* [`MapBuildRadius`](Traits#mapbuildradius) (Build off Allies' Conyards)
+* [`PlayerResources`](Traits#playerresources) (Starting cash)
+* [`SpawnMPUnits`](Traits#spawnmpunits) (Starting units)
+* [`MapCreeps`](Traits#mapcreeps) (Viceroids, Worms)
+* [`DeveloperMode`](Traits#developermode) (Cheats)
+
+### Upgrading the map format
+
+Previous OpenRA releases (up to release-20151224) used to upgrade maps on the first launch. Starting with playtest-20160403, this is no longer the case. To upgrade your map now, you have two options:
+
+1. Manually update it using the OpenRA utility, or
+2. Upload it to the [OpenRA Resource Center](http://resource.openra.net) and use its map upgrade capability.
+
+To upgrade your map using the utility, run the following command:
+
+`./OpenRA.Utility.exe MOD --upgrade-map /path/to/your/map <version of OpenRA the map was made for>`, e.g.
+`./OpenRA.Utility.exe ra --upgrade-map mods/ra/maps/forest-path.oramap 20151224`.
+
+Upgrading the map will also automatically run the upgrade rules.
