@@ -3,6 +3,10 @@ This is the changelog for the _upcoming stable release_. The [changelog for the 
 Next
 -------------
 
+**General Improvements**
+
+* Fixed infantry not self-healing when being veteran or when the player has a hospital captured. [[#11217](https://github.com/OpenRA/OpenRA/pull/11217)]
+
 **Red Alert**
 
 * Fixed destroyer missiles not doing any damage at maximum range. [[#11196](https://github.com/OpenRA/OpenRA/pull/11196)]
