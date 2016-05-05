@@ -15,6 +15,7 @@ Next
 **Engine / Modding**
 
 * Fixed a potential NRE in `Parachutable`. [[#11199](https://github.com/OpenRA/OpenRA/pull/11199)]
+* Fixed crash when a unit with more than one turret leaves a transport. [[#11172](https://github.com/OpenRA/OpenRA/pull/11172)]
 
 Playtest 20160424
 -------------
