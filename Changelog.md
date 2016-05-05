@@ -6,6 +6,7 @@ Next
 **Red Alert**
 
 * Fixed destroyer missiles not doing any damage at maximum range. [[#11196](https://github.com/OpenRA/OpenRA/pull/11196)]
+* Added gems to the list of terrain types on which Chinooks can land. [[#11222](https://github.com/OpenRA/OpenRA/pull/11222)]
 
 **Engine / Modding**
 
