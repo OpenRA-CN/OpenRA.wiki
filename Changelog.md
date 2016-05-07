@@ -6,22 +6,22 @@ Next
 **General Improvements**
 
 * Fixed infantry not self-healing when being veteran or when the player has a hospital captured. [[#11217](https://github.com/OpenRA/OpenRA/pull/11217)]
-* Fixed actors being imported with wrong angles under certain circumstances. [[#11227](https://github.com/OpenRA/OpenRA/pull/11227)]
 * Fixed a potential exploit related to unit repairs [[#11232](https://github.com/OpenRA/OpenRA/pull/11232)]
 
 **Red Alert**
 
 * Fixed the supply truck in allies03b not being targetable by tanya. [[#11226](https://github.com/OpenRA/OpenRA/pull/11226)]
 * Fixed destroyer missiles not doing any damage at maximum range. [[#11196](https://github.com/OpenRA/OpenRA/pull/11196)]
-* Added gems to the list of terrain types on which Chinooks can land. [[#11222](https://github.com/OpenRA/OpenRA/pull/11222)]
+* Fixed Chinooks not being able to land on gems. [[#11222](https://github.com/OpenRA/OpenRA/pull/11222)]
 
 **Tiberian Dawn**
 * Fixed tech building tooltips not showing their current owner [[#11225](https://github.com/OpenRA/OpenRA/pull/11225)]
 
 **Engine / Modding**
 
-* Fixed a potential crash in `Parachutable`. [[#11199](https://github.com/OpenRA/OpenRA/pull/11199)]
-* Fixed crash when a unit with more than one turret leaves a transport. [[#11172](https://github.com/OpenRA/OpenRA/pull/11172)]
+* Fixed a potential crash in the `Parachutable` trait. [[#11199](https://github.com/OpenRA/OpenRA/pull/11199)]
+* Fixed a crash when a unit with more than one turret leaves a transport. [[#11172](https://github.com/OpenRA/OpenRA/pull/11172)]
+* Fixed actors being imported from legacy maps with the wrong facing. [[#11227](https://github.com/OpenRA/OpenRA/pull/11227)]
 
 Playtest 20160424
 -------------
