@@ -7,6 +7,7 @@ Next
 
 * Fixed infantry not self-healing when being veteran or when the player has a hospital captured. [[#11217](https://github.com/OpenRA/OpenRA/pull/11217)]
 * Fixed a potential exploit related to unit repairs [[#11232](https://github.com/OpenRA/OpenRA/pull/11232)]
+* Added the [about page](http://www.openra.net/about/) wording to the Linux AppStream metadata. [[#11228](https://github.com/OpenRA/OpenRA/pull/11228)]
 
 **Red Alert**
 
