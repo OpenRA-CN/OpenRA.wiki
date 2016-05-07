@@ -17,6 +17,7 @@ Next + 1
 **Red Alert**
 
 * Added a "Lonestar AI" to Fort Lonestar. [[#10946](https://github.com/OpenRA/OpenRA/pull/10946/)]
+* Fixed the prerequisite of the supply truck being displayed. [[#11231](https://github.com/OpenRA/OpenRA/pull/11231/)]
 
 **Engine / Modding**
 
