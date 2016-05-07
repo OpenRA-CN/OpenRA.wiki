@@ -14,6 +14,7 @@ Next
 * Fixed the supply truck in allies03b not being targetable by tanya. [[#11226](https://github.com/OpenRA/OpenRA/pull/11226)]
 * Fixed destroyer missiles not doing any damage at maximum range. [[#11196](https://github.com/OpenRA/OpenRA/pull/11196)]
 * Fixed Chinooks not being able to land on gems. [[#11222](https://github.com/OpenRA/OpenRA/pull/11222)]
+* Fixed a crash when a supply truck is killed as it enters an allied structure. [[#11234](https://github.com/OpenRA/OpenRA/pull/11234)]
 
 **Tiberian Dawn**
 * Fixed tech building tooltips not showing their current owner [[#11225](https://github.com/OpenRA/OpenRA/pull/11225)]
