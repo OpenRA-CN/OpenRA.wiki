@@ -10,6 +10,7 @@ Next
 
 **Red Alert**
 
+* Fixed the supply truck in allies03b not being targetable by tanya. [[#11226](https://github.com/OpenRA/OpenRA/pull/11226)]
 * Fixed destroyer missiles not doing any damage at maximum range. [[#11196](https://github.com/OpenRA/OpenRA/pull/11196)]
 * Added gems to the list of terrain types on which Chinooks can land. [[#11222](https://github.com/OpenRA/OpenRA/pull/11222)]
 
