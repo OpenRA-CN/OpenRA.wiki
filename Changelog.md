@@ -7,6 +7,7 @@ Next
 
 * Fixed infantry not self-healing when being veteran or when the player has a hospital captured. [[#11217](https://github.com/OpenRA/OpenRA/pull/11217)]
 * Fixed actors being imported with wrong angles under certain circumstances. [[#11227](https://github.com/OpenRA/OpenRA/pull/11227)]
+* Fixed a potential exploit related to unit repairs [[#11232](https://github.com/OpenRA/OpenRA/pull/11232)]
 
 **Red Alert**
 
