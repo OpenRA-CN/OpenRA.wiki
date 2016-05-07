@@ -49,7 +49,7 @@ This article aims to explain the different entries, as well as the special synta
 
 ##### Metadata
 
-The `Metadata` block just defines some basic properties like the name, version and authors of the mod.
+The `Metadata` block defines some basic properties that are shown in the mod chooser.
 
 | Property    | Type   | Purpose |
 |-------------|--------|---------|
