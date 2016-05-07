@@ -24,8 +24,8 @@ To enable players to connect to your server over the internet, you have to make 
 You can
 * use `Server.DisableSinglePlayer=true` to keep people from playing just by themselves against bots on your map.
 * specify a password for your server with `Server.Password=PASSWORD`
-* create a blacklist containing IP addresses which are forbidden to join server by using `Server.Ban=IP1,IP2,IP3,...,IPn`
-* configure a timeout after which started game have to be self-eliminated. by stating `Server.TimeOut=value`
+* create a blacklist containing IP addresses which are forbidden to join the server by using `Server.Ban=IP1,IP2,IP3,...,IPn`
+* configure a timeout after which started games have to be self-eliminated. by stating `Server.TimeOut=value`
 where `value` is a digit in milliseconds (1000 milliseconds = 1 second)
 
 On Linux, you can find a complete list of server options in the `openra.6` man-page.
@@ -41,4 +41,4 @@ Create the file `motd.txt` in the OpenRA Support Directory:
 In contrast with older releases, it is no longer necessary to have maps locally installed on your server for people to play them. Just install OpenRA and start a server. People will be able to play all maps that are available on the [Resource Center](http://resource.openra.net).
 
 ### Problems
-Search for dedicated server related [bug reports](https://github.com/OpenRA/OpenRA/labels/Dedicated)
+Search for dedicated server related [bug reports](https://github.com/OpenRA/OpenRA/labels/Dedicated).
