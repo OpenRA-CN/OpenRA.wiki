@@ -2,7 +2,7 @@
 
 The mod manifest is contained in a single file called `mod.yaml` in the mod's top-level directory. It contains metadata about the mod, as well as a list of files that make up the rest of the mod definitions, such as the UI chrome, actor rules and sequence definitions, to name only a few.
 
-The game will look for the `mod.yaml` files in all sub-directories of the system mod directory (wherever the game was installed) or the user support directory:
+The game will look for the `mod.yaml` files in all sub-directories or `oramod` packages found in the the system mod directory (wherever the game was installed) or the user support directory:
 
 | OS      | Path to the support directory |
 |---------|------|
