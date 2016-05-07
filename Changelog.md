@@ -15,6 +15,9 @@ Next
 * Fixed destroyer missiles not doing any damage at maximum range. [[#11196](https://github.com/OpenRA/OpenRA/pull/11196)]
 * Added gems to the list of terrain types on which Chinooks can land. [[#11222](https://github.com/OpenRA/OpenRA/pull/11222)]
 
+**Tiberian Dawn**
+* Fixed tech building tooltips not showing their current owner [[#11225](https://github.com/OpenRA/OpenRA/pull/11225)]
+
 **Engine / Modding**
 
 * Fixed a potential crash in `Parachutable`. [[#11199](https://github.com/OpenRA/OpenRA/pull/11199)]
