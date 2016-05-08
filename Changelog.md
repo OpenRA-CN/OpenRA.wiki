@@ -271,7 +271,7 @@ Release 20160508
 * Added support for multiple `Attack*` traits per actor. [[#9509](https://github.com/OpenRA/OpenRA/pull/9509)]
 * Added support for loading mods from ".oramod" packages. [[#10841](https://github.com/OpenRA/OpenRA/pull/10841)]
 * Added facings and custom sequences support to smoke trails. [[#10856](https://github.com/OpenRA/OpenRA/pull/10856), [#10911](https://github.com/OpenRA/OpenRA/pull/10911)]
-* Added the ability to collect system information from users' systems. [[#10803](https://github.com/OpenRA/OpenRA/pull/10803), [#11197](https://github.com/OpenRA/OpenRA/pull/11197)]
+* Added an optional and anonymous system profiling mechanism. [[#10803](https://github.com/OpenRA/OpenRA/pull/10803), [#11197](https://github.com/OpenRA/OpenRA/pull/11197)]
 * Added support for defining a custom `ShadowPalette` on `GravityBomb`. [[#10886](https://github.com/OpenRA/OpenRA/pull/10886)]
 * Added support for map-defined bot types. [[#10916](https://github.com/OpenRA/OpenRA/pull/10916)]
 * Added the previously hard-coded `MaximumTileSearchRange` (default: 50) to the `MapGrid` configuration in `mod.yaml`. [[#10943](https://github.com/OpenRA/OpenRA/pull/10943)]
