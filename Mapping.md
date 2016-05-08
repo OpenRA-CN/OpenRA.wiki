@@ -43,7 +43,7 @@ Singleplayer missions will appear in the missions menu if they are specified in 
 ```yaml
 Visibility: MissionSelector
 
-Type: Campaign
+Categories: Campaign
 ```
 in their map.yaml.
 
