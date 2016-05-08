@@ -50,6 +50,7 @@ Release 20160508
 * Fixed some console output of dedicated servers not having timestamps. [[#11025](https://github.com/OpenRA/OpenRA/pull/11025)]
 * Fixed missiles sometimes crashing for no reason when flying straight north. [[#11165](https://github.com/OpenRA/OpenRA/pull/11165), [#11170](https://github.com/OpenRA/OpenRA/pull/11170)]
 * Fixed walls not being visible when _Explored Map_ was enabled. [[#11144](https://github.com/OpenRA/OpenRA/pull/11144)]
+* Fixed a seldom crash when joining the global IRC chat. [[#11238](https://github.com/OpenRA/OpenRA/pull/11238)]
 * Added standard hotkeys for manipulating text in input fields. [[#9582](https://github.com/OpenRA/OpenRA/pull/9582)]
 * Added optional target lines for rally points visible to team mates. [[#9994](https://github.com/OpenRA/OpenRA/pull/9994)]
 * Added team chat for spectators. [[#9639](https://github.com/OpenRA/OpenRA/pull/9639), [#11084](https://github.com/OpenRA/OpenRA/pull/11084)]
