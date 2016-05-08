@@ -293,6 +293,7 @@ Playtest 20160403
 * Fixed paratroopers on heightmapped terrain. [[#11015](https://github.com/OpenRA/OpenRA/pull/11015)]
 * Fixed `WithSpriteBody` being rendered even if it is disabled. [[#11016](https://github.com/OpenRA/OpenRA/pull/11016)]
 * Fixed not all required trait dependencies being loaded. [[#10965](https://github.com/OpenRA/OpenRA/pull/10965)]
+* Fixed a crash when `Valued` is not set on a `Buildable` unit. It defaults to a cost of 0 then. [[#10557](https://github.com/OpenRA/OpenRA/pull/10557)]
 * Added the ability to display debug messages to map Lua scripts. [[#9599](https://github.com/OpenRA/OpenRA/pull/9599)]
 * Added terrain height support to `WithShadow`. [[#10785](https://github.com/OpenRA/OpenRA/pull/10785)]
 * Added support for classic facing fudge for actors with 32 facings. [[#10562](https://github.com/OpenRA/OpenRA/pull/10562)]
