@@ -1,87 +1,7 @@
-This is the changelog for the _upcoming stable release_. The [changelog for the development branch](Changelog (bleed)) can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
+This is the changelog for the _current stable release_. The [changelog for the development branch](Changelog (bleed)) can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
-Next
--------------
-
-**General Improvements**
-
-* Fixed infantry not self-healing when being veteran or when the player has a hospital captured. [[#11217](https://github.com/OpenRA/OpenRA/pull/11217)]
-* Fixed a potential exploit related to unit repairs [[#11232](https://github.com/OpenRA/OpenRA/pull/11232)]
-* Added the [about page](http://www.openra.net/about/) wording to the Linux AppStream metadata. [[#11228](https://github.com/OpenRA/OpenRA/pull/11228)]
-
-**Red Alert**
-
-* Fixed the supply truck in allies03b not being targetable by tanya. [[#11226](https://github.com/OpenRA/OpenRA/pull/11226)]
-* Fixed destroyer missiles not doing any damage at maximum range. [[#11196](https://github.com/OpenRA/OpenRA/pull/11196)]
-* Fixed Chinooks not being able to land on gems. [[#11222](https://github.com/OpenRA/OpenRA/pull/11222)]
-* Fixed a crash when a supply truck is killed as it enters an allied structure. [[#11234](https://github.com/OpenRA/OpenRA/pull/11234)]
-
-**Tiberian Dawn**
-* Fixed tech building tooltips not showing their current owner [[#11225](https://github.com/OpenRA/OpenRA/pull/11225)]
-
-**Engine / Modding**
-
-* Fixed a potential crash in the `Parachutable` trait. [[#11199](https://github.com/OpenRA/OpenRA/pull/11199)]
-* Fixed a crash when a unit with more than one turret leaves a transport. [[#11172](https://github.com/OpenRA/OpenRA/pull/11172)]
-* Fixed actors being imported from legacy maps with the wrong facing. [[#11227](https://github.com/OpenRA/OpenRA/pull/11227)]
-
-Playtest 20160424
--------------
-
-**General Improvements**
-
-* Fixed missiles sometimes crashing for no reason when flying straight north. [[#11165](https://github.com/OpenRA/OpenRA/pull/11165), [#11170](https://github.com/OpenRA/OpenRA/pull/11170)]
-* Fixed units somtimes targeting stealthed units. [[#11154](https://github.com/OpenRA/OpenRA/pull/11154)]
-* Fixed spawning too many infantry units when selling buildings. [[#11053](https://github.com/OpenRA/OpenRA/pull/11053)]
-* Fixed several crashes related to client tooltips. [[#11079](https://github.com/OpenRA/OpenRA/pull/11079)]
-* Fixed erroneously warning about custom rules on maps that don't have any. [[#11082](https://github.com/OpenRA/OpenRA/pull/11082)]
-* Fixed unit actions with left-click orders. [[#11081](https://github.com/OpenRA/OpenRA/pull/11081)]
-* Fixed the lobby "ready" checkbox being unselectable after installing a map. [[#11104](https://github.com/OpenRA/OpenRA/pull/11104)]
-* Fixed game time counter not scaling with the selected replay speed. [[#11161](https://github.com/OpenRA/OpenRA/pull/11161)]
-* Fixed PixelDoubling not working properly after zooming with the mousewheel. [[#11135](https://github.com/OpenRA/OpenRA/pull/11135)]
-* Fixed walls not being visible when _Explored Map_ was enabled. [[#11144](https://github.com/OpenRA/OpenRA/pull/11144)]
-* Added "Insufficient Funds" audio feedback when repairing. [[#11076](https://github.com/OpenRA/OpenRA/pull/11076)]
-* Changed the "building" audio feedback to its original behaviour. [[#11076](https://github.com/OpenRA/OpenRA/pull/11076)]
-* Changed spectator and team chat labels to be better distinguishable. [[#11084](https://github.com/OpenRA/OpenRA/pull/11084)]
-
-**Red Alert**
-
-* Fixed submarines not being attackable when surfaced. [[#11105](https://github.com/OpenRA/OpenRA/pull/11105)]
-* Fixed tooltips for the spy plane. [[#11131](https://github.com/OpenRA/OpenRA/pull/11131)]
-* Fixed Tanya's idle sequence being a frame too long. [[#11151](https://github.com/OpenRA/OpenRA/pull/11151)]
-* Fixed GPS tooltips revealing type of enemy structure. [[#11166](https://github.com/OpenRA/OpenRA/pull/11166)]
-* Fixed tooltips of map props showing an owner row. [[#11174](https://github.com/OpenRA/OpenRA/pull/11174)]
-* Fixed GPS satellite rocket not using the player's color. [[#11167](https://github.com/OpenRA/OpenRA/pull/11167)]
-* Added `Dual Cold Front`, `Northwest Passage`, `Warwind`, `Winter Storm`, `Sunstroke`, `Sudden Death` and `Pool Party` to the map pool. [[#11119](https://github.com/OpenRA/OpenRA/pull/11119)]
-* Changed ambient light level in Fort Lonestar. [[#11145](https://github.com/OpenRA/OpenRA/pull/11145)]
-* Changed the `Keep off the Grass 2` and `Behind the Veil` multi-player maps to be more balanced. [[#11119](https://github.com/OpenRA/OpenRA/pull/11119)]
-* Removed `Burlesca`, `Styrian Mountains`, `Contact`, `Island Hoppers`, `Pearly Wastelands`, `Breaking Point`, `Central Conflict`, `Raraku`, `Ring of Fire` and `High & Low Extended` from the map pool. [[#11119](https://github.com/OpenRA/OpenRA/pull/11119)]
-
-**Tiberian Dawn**
-
-* Fixed Visceroids not being aggressive in certain maps. [[#11163](https://github.com/OpenRA/OpenRA/pull/11163)]
-* Fixed tooltips of map props showing an owner row. [[#11174](https://github.com/OpenRA/OpenRA/pull/11174)]
-* Changed ambient light level in GDI mission 6. [[#11145](https://github.com/OpenRA/OpenRA/pull/11145)]
-* Removed custom engineer selection priority again. [[#11111](https://github.com/OpenRA/OpenRA/pull/11111)]
-
-**Dune 2000**
-
-* Fixed walls spawning too many pieces of debris when being destroyed. [[#11157](https://github.com/OpenRA/OpenRA/pull/11157)]
-* Removed custom engineer selection priority again. [[#11111](https://github.com/OpenRA/OpenRA/pull/11111)]
-
-**Engine / Modding**
-
-* Fixed missiles not moving to their cruise altitude if launched above it. [[#10777](https://github.com/OpenRA/OpenRA/pull/10777)]
-* Added support for actors with multiple `Cloak` traits to `Targetable`. [[#11162](https://github.com/OpenRA/OpenRA/pull/11162)]
-* Added `HiddenUnderFogInit`. [[#11144](https://github.com/OpenRA/OpenRA/pull/11144)]
-* Removed the `StartsRevealed` property from the `FrozenUnderFog` trait. [[#11144](https://github.com/OpenRA/OpenRA/pull/11144)]
-
-**Map Editor**
-
-* Fixed randomly re-ordering the actors with every save of a map. [[#11146](https://github.com/OpenRA/OpenRA/pull/11146)]
-
-Playtest 20160403
-------------
+Release 20160508
+----------------
 
 **General Improvements**
 
@@ -99,7 +19,6 @@ Playtest 20160403
 * Fixed sprite turrets showing up before the build animation finished. [[#10225](https://github.com/OpenRA/OpenRA/pull/10225)]
 * Fixed selection priorities for overlapping actors. [[#10011](https://github.com/OpenRA/OpenRA/pull/10011)]
 * Fixed counting IRC notifications as unread messages [[#10334](https://github.com/OpenRA/OpenRA/pull/10334)]
-* Fixed CPU utilisation when the shellmap is disabled. [[#10089](https://github.com/OpenRA/OpenRA/pull/10089)]
 * Fixed corpses being drawn on top of crushing actors. [[#10119](https://github.com/OpenRA/OpenRA/pull/10119)]
 * Fixed content download failing on some locales. [[#10375](https://github.com/OpenRA/OpenRA/pull/10375)]
 * Fixed missiles not triggering splashes reliably when hitting water. [[#10365](https://github.com/OpenRA/OpenRA/pull/10365)]
@@ -115,28 +34,29 @@ Playtest 20160403
 * Fixed shroud not being updated properly when the visibility debug option was in effect. [[#10468](https://github.com/OpenRA/OpenRA/pull/10468)]
 * Fixed in-game tooltip staying on screen when opening the menu. [[#10508](https://github.com/OpenRA/OpenRA/pull/10508)]
 * Fixed installation from original CDs if the content folder wasn't already existing. [[#10555](https://github.com/OpenRA/OpenRA/pull/10555)]
-* Fixed support power timers showing the wrong time when using the replay speed controls. [[#10478](https://github.com/OpenRA/OpenRA/pull/10478)]
+* Fixed timer displays showing the wrong time when using the replay speed controls. [[#10478](https://github.com/OpenRA/OpenRA/pull/10478), [#11161](https://github.com/OpenRA/OpenRA/pull/11161)]
 * Fixed turreted units being unable to target buildings under the fog of war. [[#10420](https://github.com/OpenRA/OpenRA/pull/10420)]
 * Fixed pre-placed crates not showing water animations. [[#10568](https://github.com/OpenRA/OpenRA/pull/10568)]
 * Fixed global chat nickname defaults not acknowledging player settings. [[#10610](https://github.com/OpenRA/OpenRA/pull/10610)]
 * Fixed a bug that could cause units to get stuck on bridges. [[#10728](https://github.com/OpenRA/OpenRA/pull/10728)]
 * Fixed not dropping targets that are out of range if the attacker cannot move. [[#10750](https://github.com/OpenRA/OpenRA/pull/10750), [#11029](https://github.com/OpenRA/OpenRA/pull/11029)]
 * Fixed planes doing an unnecessary loop when returning to their base. [[#10695](https://github.com/OpenRA/OpenRA/pull/10695)]
-* Fixed issues with using the repair cursor on other players' vehicles. [[#10891](https://github.com/OpenRA/OpenRA/pull/10891)]
-* Fixed an exploit that allowed players to repair at enemy service depots. [[#10893](https://github.com/OpenRA/OpenRA/pull/10893)]
+* Fixed issues related to repairing units. [[#10891](https://github.com/OpenRA/OpenRA/pull/10891), [#10893](https://github.com/OpenRA/OpenRA/pull/10893), [#11232](https://github.com/OpenRA/OpenRA/pull/11232)]
 * Fixed AI stopping production after losing its last refinery and construction yard. [[#10940](https://github.com/OpenRA/OpenRA/pull/10940)]
 * Fixed servers kicking players who just downloaded a new map. [[#10939](https://github.com/OpenRA/OpenRA/pull/10939)]
 * Fixed units not moving their turrets in advance before being able to fire again. [[#10910](https://github.com/OpenRA/OpenRA/pull/10910), [#11033](https://github.com/OpenRA/OpenRA/pull/11033)]
-* Fixed potential floating point math induced desyncs. [[#10972](https://github.com/OpenRA/OpenRA/pull/10972), [#10973](https://github.com/OpenRA/OpenRA/pull/10973)]
-* Fixed guard mode in combination with left-click orders. [[#11008](https://github.com/OpenRA/OpenRA/pull/11008)]
+* Fixed potential floating point math induced desyncs. [[#10972](https://github.com/OpenRA/OpenRA/pull/10972), [#10973](https://github.com/OpenRA/OpenRA/pull/10973), [#11053](https://github.com/OpenRA/OpenRA/pull/11053)]
+* Fixed issues with left-click orders. [[#11008](https://github.com/OpenRA/OpenRA/pull/11008), [#11081](https://github.com/OpenRA/OpenRA/pull/11081)]
 * Fixed some console output of dedicated servers not having timestamps. [[#11025](https://github.com/OpenRA/OpenRA/pull/11025)]
+* Fixed missiles sometimes crashing for no reason when flying straight north. [[#11165](https://github.com/OpenRA/OpenRA/pull/11165), [#11170](https://github.com/OpenRA/OpenRA/pull/11170)]
+* Fixed walls not being visible when _Explored Map_ was enabled. [[#11144](https://github.com/OpenRA/OpenRA/pull/11144)]
 * Added standard hotkeys for manipulating text in input fields. [[#9582](https://github.com/OpenRA/OpenRA/pull/9582)]
 * Added optional target lines for rally points visible to team mates. [[#9994](https://github.com/OpenRA/OpenRA/pull/9994)]
-* Added team chat for spectators. [[#9639](https://github.com/OpenRA/OpenRA/pull/9639)]
+* Added team chat for spectators. [[#9639](https://github.com/OpenRA/OpenRA/pull/9639), [#11084](https://github.com/OpenRA/OpenRA/pull/11084)]
 * Added support for canceling the entire queue with `ctrl` + `cancel`. [[#9595](https://github.com/OpenRA/OpenRA/pull/9595)]
 * Added a `Show on Damage` option for health bars. [[#9650](https://github.com/OpenRA/OpenRA/pull/9650)]
 * Added an actor name overlay debug option. [[#10078](https://github.com/OpenRA/OpenRA/pull/10078)]
-* Added tooltips to the player names in the score screen, showing their location and IP addresses. [[10067](https://github.com/OpenRA/OpenRA/pull/10067)]
+* Added tooltips to the player names in the score screen, showing their location and IP addresses. [[10067](https://github.com/OpenRA/OpenRA/pull/10067), [#11079](https://github.com/OpenRA/OpenRA/pull/11079)]
 * Added a `Mute Audio` checkbox to the audio settings and a corresponding hotkey (`m` by default) for in-game use. [[#10003](https://github.com/OpenRA/OpenRA/pull/10003)]
 * Added support for disabling line-building of walls by holding the Shift key while placing the structure. [[#10512](https://github.com/OpenRA/OpenRA/pull/10512)]
 * Added a notification (blinking button) in the lobby when the selected map is not installed. [[#10514](https://github.com/OpenRA/OpenRA/pull/10514)]
@@ -144,13 +64,13 @@ Playtest 20160403
 * Added a restart button for missions, single-player skirmishes and replays. [[#10264](https://github.com/OpenRA/OpenRA/pull/10264), [#10543](https://github.com/OpenRA/OpenRA/pull/10543), [#10733](https://github.com/OpenRA/OpenRA/pull/10733), [#11013](https://github.com/OpenRA/OpenRA/pull/11013)]
 * Added an option to show team colors on radar map. [[#10649](https://github.com/OpenRA/OpenRA/pull/10649)]
 * Added an "All Packages" selection to the drop down in the asset viewer. [[#10716](https://github.com/OpenRA/OpenRA/pull/10716)].
-* Added mousewheel zooming using a customizable modifier key (CTRL by default). [[#10559](https://github.com/OpenRA/OpenRA/pull/10559), [#10821](https://github.com/OpenRA/OpenRA/pull/10821)]
+* Added mousewheel zooming using a customizable modifier key (CTRL by default). [[#10559](https://github.com/OpenRA/OpenRA/pull/10559), [#10821](https://github.com/OpenRA/OpenRA/pull/10821), [#11135](https://github.com/OpenRA/OpenRA/pull/11135)]
 * Added hotkeys for the replay speed selection as well as pausing the replay (bound to F5-F8 and the Pause key by default). [[#10933](https://github.com/OpenRA/OpenRA/pull/10933)]
 * Added the in-game menu score screen to observer views and replays. [[#10934](https://github.com/OpenRA/OpenRA/pull/10934)]
 * Added ability to order empty harvesters to refineries. [[#10995](https://github.com/OpenRA/OpenRA/pull/10995)]
 * Added persistent filter options in the multiplayer server browser. [[#11006](https://github.com/OpenRA/OpenRA/pull/11006)]
 * Improved UI behaviour when issuing orders to units. [[#10118](https://github.com/OpenRA/OpenRA/pull/10118)]
-* Improved in-game performance and memory usage. [[#9627](https://github.com/OpenRA/OpenRA/pull/9627), [#9734](https://github.com/OpenRA/OpenRA/pull/9734), [#9759](https://github.com/openra/openra/pull/9759), [#9763](https://github.com/OpenRA/OpenRA/pull/9763), [#9977](https://github.com/OpenRA/OpenRA/pull/9977), [#10126](https://github.com/OpenRA/OpenRA/pull/10126), [#10189](https://github.com/OpenRA/OpenRA/pull/10189), [#10271](https://github.com/OpenRA/OpenRA/pull/10271), [#10256](https://github.com/OpenRA/OpenRA/pull/10256), [#10272](https://github.com/OpenRA/OpenRA/pull/10272), [#10352](https://github.com/OpenRA/OpenRA/pull/10352), [#10376](https://github.com/OpenRA/OpenRA/pull/10376), [#10388](https://github.com/OpenRA/OpenRA/pull/10388), [#10462](https://github.com/OpenRA/OpenRA/pull/10462), [#10557](https://github.com/OpenRA/OpenRA/pull/10557), [#10461](https://github.com/OpenRA/OpenRA/pull/10461), [#10594](https://github.com/OpenRA/OpenRA/pull/10594), [#10657](https://github.com/OpenRA/OpenRA/pull/10657), [#10731](https://github.com/OpenRA/OpenRA/pull/10731), [#10795](https://github.com/OpenRA/OpenRA/pull/10795), [#10836](https://github.com/OpenRA/OpenRA/pull/10836)]
+* Improved in-game performance and memory usage. [[#9627](https://github.com/OpenRA/OpenRA/pull/9627), [#9734](https://github.com/OpenRA/OpenRA/pull/9734), [#9759](https://github.com/openra/openra/pull/9759), [#9763](https://github.com/OpenRA/OpenRA/pull/9763), [#9977](https://github.com/OpenRA/OpenRA/pull/9977), [#10089](https://github.com/OpenRA/OpenRA/pull/10089), [#10126](https://github.com/OpenRA/OpenRA/pull/10126), [#10189](https://github.com/OpenRA/OpenRA/pull/10189), [#10271](https://github.com/OpenRA/OpenRA/pull/10271), [#10256](https://github.com/OpenRA/OpenRA/pull/10256), [#10272](https://github.com/OpenRA/OpenRA/pull/10272), [#10352](https://github.com/OpenRA/OpenRA/pull/10352), [#10376](https://github.com/OpenRA/OpenRA/pull/10376), [#10388](https://github.com/OpenRA/OpenRA/pull/10388), [#10462](https://github.com/OpenRA/OpenRA/pull/10462), [#10557](https://github.com/OpenRA/OpenRA/pull/10557), [#10461](https://github.com/OpenRA/OpenRA/pull/10461), [#10594](https://github.com/OpenRA/OpenRA/pull/10594), [#10657](https://github.com/OpenRA/OpenRA/pull/10657), [#10731](https://github.com/OpenRA/OpenRA/pull/10731), [#10751](https://github.com/OpenRA/OpenRA/pull/10751), [#10795](https://github.com/OpenRA/OpenRA/pull/10795), [#10836](https://github.com/OpenRA/OpenRA/pull/10836)]
 * Improved Lua scripting API performance. [[#9978](https://github.com/OpenRA/OpenRA/pull/9978)]
 * Improved game load and startup speed. [[#10765](https://github.com/OpenRA/OpenRA/pull/10765), [#10768](https://github.com/OpenRA/OpenRA/pull/10768)]
 * Improved the load time of the mission browser. [[#10901](https://github.com/OpenRA/OpenRA/pull/10901)]
@@ -165,7 +85,7 @@ Playtest 20160403
 **Tiberian Dawn**
 
 * Fixed bad bridge art for TD snow template. [[#10971](https://github.com/OpenRA/OpenRA/pull/10971)]
-* Fixed a number of mission issues. [[#10061](https://github.com/OpenRA/OpenRA/pull/10061), [#10947](https://github.com/OpenRA/OpenRA/pull/10947)]
+* Fixed a number of mission issues. [[#10061](https://github.com/OpenRA/OpenRA/pull/10061), [#10947](https://github.com/OpenRA/OpenRA/pull/10947), [#11145](https://github.com/OpenRA/OpenRA/pull/11145)]
 * Fixed inconsistencies in the naming of music tracks. [[#10161](https://github.com/OpenRA/OpenRA/pull/10161)]
 * Fixed Nod units in campaign missions having the wrong color. [[#10255](https://github.com/OpenRA/OpenRA/pull/10255)]
 * Fixed the build palette ordering to match tech tree requirements. [[#10443](https://github.com/OpenRA/OpenRA/pull/10443)]
@@ -174,12 +94,14 @@ Playtest 20160403
 * Fixed inconsistent button positions in the connection failed dialog. [[#10601](https://github.com/OpenRA/OpenRA/pull/10601)]
 * Fixed selection box height for a number of structures. [[#10820](https://github.com/OpenRA/OpenRA/pull/10820)]
 * Fixed cosmetic issues with flares. [[#11036](https://github.com/OpenRA/OpenRA/pull/11036), [#11038](https://github.com/OpenRA/OpenRA/pull/11038)]
+* Fixed Visceroids not being aggressive in certain maps. [[#11163](https://github.com/OpenRA/OpenRA/pull/11163)]
+* Fixed tooltips of map props showing an owner row. [[#11174](https://github.com/OpenRA/OpenRA/pull/11174), [#11225](https://github.com/OpenRA/OpenRA/pull/11225)]
+* Fixed infantry not self-healing when being veteran or when the player has a hospital captured. [[#11217](https://github.com/OpenRA/OpenRA/pull/11217)]
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
 * Added giving Tiberium immunity to infantry when the Biolab tech building is captured. [[#10616](https://github.com/OpenRA/OpenRA/pull/10616)]
 * Added tooltips for civilian buildings. [[#10372](https://github.com/OpenRA/OpenRA/pull/10372)]
 * Added artwork for the hospital healing power-up. [[#10680](https://github.com/OpenRA/OpenRA/pull/10680)]
 * Enabled classic facing fudge for actors with 32 facings. [[#10562](https://github.com/OpenRA/OpenRA/pull/10562)]
-* Changed the selection priority of engineers for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
 * Changed balancing:
  * Increased reload speed of MSAM from 100 to 45. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
  * Increased APC damage vs light targets from 100 to 105. [[#10552](https://github.com/OpenRA/OpenRA/pull/10552)]
@@ -209,21 +131,28 @@ Playtest 20160403
 * Fixed Giant Ants and Zombies not being able to attack diagonally. [[#9809](https://github.com/OpenRA/OpenRA/pull/9809)]
 * Fixed vehicle husks not chronoshifting back to their original location. [[#9415](https://github.com/OpenRA/OpenRA/pull/9415)]
 * Fixed location of second exit on both allied and soviet barracks. [[#9967](https://github.com/OpenRA/OpenRA/pull/9967)]
-* Fixed the tooltip of scientists. [[#10045](https://github.com/OpenRA/OpenRA/pull/10045)]
+* Fixed the tooltips of some actor types. [[#10045](https://github.com/OpenRA/OpenRA/pull/10045), [#11131](https://github.com/OpenRA/OpenRA/pull/11131), [#9985](https://github.com/OpenRA/OpenRA/pull/9985)]
 * Fixed inconsistencies in the naming of music tracks. [[#10161](https://github.com/OpenRA/OpenRA/pull/10161)]
-* Fixed a collection of mission issues. [[#10072](https://github.com/OpenRA/OpenRA/pull/10072), [#10439](https://github.com/OpenRA/OpenRA/pull/10439), [#10440](https://github.com/OpenRA/OpenRA/pull/10440), [#10441](https://github.com/OpenRA/OpenRA/pull/10441), [#10442](https://github.com/OpenRA/OpenRA/pull/10442), [#10561](https://github.com/OpenRA/OpenRA/pull/10561), [#11035](https://github.com/OpenRA/OpenRA/pull/11035)]
+* Fixed a collection of mission issues. [[#10072](https://github.com/OpenRA/OpenRA/pull/10072), [#10439](https://github.com/OpenRA/OpenRA/pull/10439), [#10440](https://github.com/OpenRA/OpenRA/pull/10440), [#10441](https://github.com/OpenRA/OpenRA/pull/10441), [#10442](https://github.com/OpenRA/OpenRA/pull/10442), [#10561](https://github.com/OpenRA/OpenRA/pull/10561), [#11035](https://github.com/OpenRA/OpenRA/pull/11035), [#11226](https://github.com/OpenRA/OpenRA/pull/11226)]
 * Fixed captured frozen actors not showing the correct owner when GPS is available. [[#10324](https://github.com/OpenRA/OpenRA/pull/10324)]
 * Fixed target type of Mad Tanks. [[#10546](https://github.com/OpenRA/OpenRA/pull/10546)]
 * Fixed `Pillbox` and `Camo Pillbox` having a blind spot. [[#11002](https://github.com/OpenRA/OpenRA/pull/11002)]
+* Fixed Tanya's idle sequence being a frame too long. [[#11151](https://github.com/OpenRA/OpenRA/pull/11151)]
+* Fixed GPS tooltips revealing type of enemy structure. [[#11166](https://github.com/OpenRA/OpenRA/pull/11166)]
+* Fixed tooltips of map props showing an owner row. [[#11174](https://github.com/OpenRA/OpenRA/pull/11174)]
+* Fixed GPS satellite rocket not using the player's color. [[#11167](https://github.com/OpenRA/OpenRA/pull/11167)]
+* Fixed infantry not self-healing when being veteran or when the player has a hospital captured. [[#11217](https://github.com/OpenRA/OpenRA/pull/11217)]
+* Fixed destroyer missiles not doing any damage at maximum range. [[#11196](https://github.com/OpenRA/OpenRA/pull/11196)]
+* Fixed Chinooks not being able to land on gems. [[#11222](https://github.com/OpenRA/OpenRA/pull/11222)]
+* Fixed a crash when a supply truck is killed as it enters an allied structure. [[#11234](https://github.com/OpenRA/OpenRA/pull/11234)]
 * Enabled classic facing fudge for actors with 32 facings. [[#10562](https://github.com/OpenRA/OpenRA/pull/10562)]
-* Added a "no superweapons" tech level to RA. [[#10580](https://github.com/openra/openra/pull/10580), [#10608](https://github.com/OpenRA/OpenRA/pull/10608)]
+* Added a "no superweapons" tech level. [[#10580](https://github.com/openra/openra/pull/10580), [#10608](https://github.com/OpenRA/OpenRA/pull/10608)]
 * Added difficulty levels to the missions Soviet 6a and 6b. [[#9745](https://github.com/openra/openra/pull/9745)]
 * Added more variation to building explosions. [[#9943](https://github.com/OpenRA/OpenRA/pull/9943)]
 * Added the scientist to the list of units emerging from certain high-tech structures when they are sold. [[#10048](https://github.com/OpenRA/OpenRA/pull/10048)]
-* Added three new maps: `Tabula Rasa`, `Behind The Veil` and `Sidestep`. [[#10320](https://github.com/OpenRA/OpenRA/pull/10320)]
-* Added the 'Insufficient funds' warning when running out of money during production. [[#10570](https://github.com/OpenRA/OpenRA/pull/10570)]
+* Added `Tabula Rasa`, `Behind The Veil`, `Sidestep`, `Dual Cold Front`, `Northwest Passage`, `Warwind`, `Winter Storm`, `Sunstroke`, `Sudden Death` and `Pool Party` to the map pool. [[#11119](https://github.com/OpenRA/OpenRA/pull/11119), [#10320](https://github.com/OpenRA/OpenRA/pull/10320)]
+* Added the 'Insufficient funds' warning when running out of money. [[#10570](https://github.com/OpenRA/OpenRA/pull/10570), [#11076](https://github.com/OpenRA/OpenRA/pull/11076)]
 * Changed a couple of dirt patch tiles to allow constructing buildings on them to match the original game. [[#9868](https://github.com/openra/openra/pull/9868)]
-* Changed some husk tooltips to be match the names of their corresponding units. [[#9985](https://github.com/OpenRA/OpenRA/pull/9985)]
 * Changed the selection priority of engineers for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519), [#10767](https://github.com/OpenRA/OpenRA/pull/10767)]
 * Changed balancing:
  * Increased vision and rate of turn (from 4 to 5 and 5 to 7, respectively) of the light tank. [[#10328](https://github.com/OpenRA/OpenRA/pull/10328)]
@@ -232,13 +161,14 @@ Playtest 20160403
  * Mammoth tanks gained the ability to crush concrete walls. [[#10895](https://github.com/OpenRA/OpenRA/pull/10895)]
  * Nukes now damage submerged submarines. [[#10920](https://github.com/OpenRA/OpenRA/pull/10920)]
  * Added fake power plants to the French faction. [[#10968](https://github.com/OpenRA/OpenRA/pull/10968)]
-* Changed the 'Asymetric Battle', 'Chokepoint',  'Doubles', 'East vs West', 'Encounter', 'Forest Path', 'High and Low', 'Keep off the Grass 2', 'Man to man', 'Mass Confliction', 'North by Northwest', 'Sidestep', 'Singles', 'Snowy Ridge' 'Temperal' and 'Fort Lonestar' multi-player maps to be more balanced. [[#10205](https://github.com/OpenRA/OpenRA/pull/10205), [#10301](https://github.com/OpenRA/OpenRA/pull/10301), [#10303](https://github.com/OpenRA/OpenRA/pull/10303), [#10312](https://github.com/OpenRA/OpenRA/pull/10312), [#10347](https://github.com/OpenRA/OpenRA/pull/10347), [#10986](https://github.com/OpenRA/OpenRA/pull/10986)]
+* Changed the `Asymetric Battle`, `Chokepoint`,  `Doubles`, `East vs West`, `Encounter`, `Forest Path`, `High and Low`, `Keep off the Grass 2`, `Man to man`, `Mass Confliction`, `North by Northwest`, `Singles`, `Snowy Ridge` `Temperal` and `Fort Lonestar` multi-player maps to be more balanced. [[#10205](https://github.com/OpenRA/OpenRA/pull/10205), [#10301](https://github.com/OpenRA/OpenRA/pull/10301), [#10303](https://github.com/OpenRA/OpenRA/pull/10303), [#10312](https://github.com/OpenRA/OpenRA/pull/10312), [#10347](https://github.com/OpenRA/OpenRA/pull/10347), [#10986](https://github.com/OpenRA/OpenRA/pull/10986), [#11119](https://github.com/OpenRA/OpenRA/pull/11119)]
 * Changed position of the kennel in the build palette. [[#10577](https://github.com/OpenRA/OpenRA/pull/10577)]
 * Changed GPS icons to be more visible. [[#10623](https://github.com/OpenRA/OpenRA/pull/10623)]
 * Changed the (visual) selection bounds of the Windmill and the Lighthouse. [[#10819](https://github.com/OpenRA/OpenRA/pull/10819)]
+* Changed ambient light level in Fort Lonestar. [[#11145](https://github.com/OpenRA/OpenRA/pull/11145)]
 * Removed unnecessary `ProximityCaptor` definitions from some actor types. [[#10178](https://github.com/OpenRA/OpenRA/pull/10178)]
 * Removed bogus reveal ranges from minigame maps. [[#10460](https://github.com/OpenRA/OpenRA/pull/10640)]
-* Remove the map `Caffeinated` from the official map pool. [[#10712](https://github.com/OpenRA/OpenRA/pull/10712)]
+* Removed `Caffeinated`, `Burlesca`, `Styrian Mountains`, `Contact`, `Island Hoppers`, `Pearly Wastelands`, `Breaking Point`, `Central Conflict`, `Raraku`, `Ring of Fire` and `High & Low Extended` from the map pool. [[#10712](https://github.com/OpenRA/OpenRA/pull/10712), [#11119](https://github.com/OpenRA/OpenRA/pull/11119)]
 
 **Dune 2000**
 
@@ -249,7 +179,9 @@ Playtest 20160403
 * Fixed the move order acknowledgement flash being affected by global lighting changes. [[#10479](https://github.com/OpenRA/OpenRA/pull/10479)]
 * Fixed worm trails being visible beneath the fog of war. [[#10759](https://github.com/OpenRA/OpenRA/pull/10759)]
 * Fixed Deviator missiles not taking effect. [[#10957](https://github.com/OpenRA/OpenRA/pull/10957)]
-* Added the 7000 credits starting cash to the lobby options. [[#9913](https://github.com/OpenRA/OpenRA/pull/9913)]
+* Fixed walls spawning too many pieces of debris when being destroyed. [[#11157](https://github.com/OpenRA/OpenRA/pull/11157)]
+* Fixed infantry not self-healing when being veteran or when the player has a hospital captured. [[#11217](https://github.com/OpenRA/OpenRA/pull/11217)]
+* Added the 7000 credits starting cash option to the lobby options. [[#9913](https://github.com/OpenRA/OpenRA/pull/9913)]
 * Added new single-player mission Atreides 03a. [[#9659](https://github.com/openra/openra/pull/9659), [#10047](https://github.com/OpenRA/OpenRA/pull/10047)]
 * Added more variation to building explosions. [[#10099](https://github.com/OpenRA/OpenRA/pull/10099)]
 * Added line damage to the sonic tank beam. [[#9357](https://github.com/OpenRA/OpenRA/issues/9357)]
@@ -257,20 +189,15 @@ Playtest 20160403
 * Added missing speech notifications. [[#10596](https://github.com/OpenRA/OpenRA/pull/10596)]
 * Added the Smuggler and Mercenary factions. [[#10517](https://github.com/OpenRA/OpenRA/pull/10517)]
 * Added the 'Insufficient funds' warning when running out of money during production. [[#10570](https://github.com/OpenRA/OpenRA/pull/10570)]
-* Changed the selection priority of engineers for easier handling of infantry groups. [[#10519](https://github.com/OpenRA/OpenRA/pull/10519)]
 * Removed dependency on UI artwork from the Red Alert mod. [[#9743](https://github.com/openra/openra/pull/9743)]
 
 **Engine / Modding**
 
 * Fixed AUD files with sample rates other than 22050 Hz being rejected. [[#10289](https://github.com/OpenRA/OpenRA/pull/10289)]
-* Use height offset when rendering voxels. [[#10520](https://github.com/OpenRA/OpenRA/pull/10520)]
-* Fixed `WithVoxelWalkerBody` not animating during turns. [[#9882](https://github.com/OpenRA/OpenRA/pull/9882)]
+* Fixed issues with rendering of voxel units. [[#9882](https://github.com/OpenRA/OpenRA/pull/9882), [#10203](https://github.com/OpenRA/OpenRA/pull/10203), [#10520](https://github.com/OpenRA/OpenRA/pull/10520)]
 * Fixed a potential integer overflow in `StoresResources`. [[#9862](https://github.com/OpenRA/OpenRA/pull/9862)]
-* Fixed `FallToEarth` not being heightmap-aware. [[#10151](https://github.com/OpenRA/OpenRA/pull/10151)]
 * Fixed `DeathSounds` not working without `DeathTypes` defined. [[#10156](https://github.com/OpenRA/OpenRA/pull/10156)]
-* Fixed voxel shadow geometry position. [[#10203](https://github.com/OpenRA/OpenRA/pull/10203)]
 * Fixed off-by-one error that prevented the last frame in a resource sprite from being used. [[#10066](https://github.com/OpenRA/OpenRA/pull/10066)]
-* Fixed `AttackPlane` and `ReturnOnIdle` ignoring terrain height. [[#10168](https://github.com/OpenRA/OpenRA/pull/10168)]
 * Fixed logging not being thread safe. [[#10417](https://github.com/OpenRA/OpenRA/pull/10417)]
 * Fixed `Guard` not explicitly requiring a movement trait. [[#10472](https://github.com/OpenRA/OpenRA/pull/10472)]
 * Fixed AI bots not deploying air-based construction vehicles. [[#10506](https://github.com/OpenRA/OpenRA/pull/10506)]
@@ -279,23 +206,25 @@ Playtest 20160403
 * Fixed units warping from an exit subcell to cellcenter when produced. [[#10620](https://github.com/OpenRA/OpenRA/pull/10620)]
 * Fixed upgrades being granted and immediately revoked to newly built units while the upgrade source is disabled. [[#10628](https://github.com/OpenRA/OpenRA/pull/10628)]
 * Fixed wrong check for altitude in the `Mobile` trait. [[#10641](https://github.com/OpenRA/OpenRA/pull/10641)]
-* Fixed YAML merging and trait removals. [[#9710](https://github.com/OpenRA/OpenRA/pull/9710), [#10648](https://github.com/OpenRA/OpenRA/pull/10648), [#10804](https://github.com/OpenRA/OpenRA/pull/10804)]
+* Fixed YAML merging and trait removals. [[#9710](https://github.com/OpenRA/OpenRA/pull/9710), [#10648](https://github.com/OpenRA/OpenRA/pull/10648), [#10804](https://github.com/OpenRA/OpenRA/pull/10804), [#11154](https://github.com/OpenRA/OpenRA/pull/11154)]
 * Fixed FlipX/FlipY sequence flags not changing offsets as well. [[#10611](https://github.com/OpenRA/OpenRA/pull/10611)]
 * Fixed a crash where the AI could place buildings outside the boundaries of isometric maps. [[#10702](https://github.com/OpenRA/OpenRA/pull/10702)]
 * Fixed `OpenRA.exe` ignoring quotes in arguments. [[#10639](https://github.com/OpenRA/OpenRA/pull/10639)]
-* Fixed missing dependency on the `Aircraft` trait for `FallsToEarth`, potentially causing crashes in third-party mods. [[#10744](https://github.com/OpenRA/OpenRA/pull/10744)]
+* Fixed a potential crash in `FallsToEarth` when the `Aircraft` trait is missing. [[#10744](https://github.com/OpenRA/OpenRA/pull/10744)]
 * Fixed a crash when missiles do not have an image. [[#10740](https://github.com/OpenRA/OpenRA/pull/10740)]
 * Fixed an off-by-one error in `Map.FindTilesInAnnulus`. [[#10742](https://github.com/OpenRA/OpenRA/pull/10742)]
 * Fixed locked spawns being selectable by other players. [[#10885](https://github.com/OpenRA/OpenRA/pull/10885)]
 * Fixed `GravityBomb` crashing when `Image` is `null`. [[#10886](https://github.com/OpenRA/OpenRA/pull/10886)]
 * Fixed `ProductionFromMapEdge` to work properly with ground units. [[#10851](https://github.com/OpenRA/OpenRA/pull/10851)]
 * Fixed searching for a sprite in an empty collection causing spam in `debug.log`. [[#10989](https://github.com/OpenRA/OpenRA/pull/10989)]
-* Fixed paratroopers on heightmapped terrain. [[#11015](https://github.com/OpenRA/OpenRA/pull/11015)]
 * Fixed `WithSpriteBody` being rendered even if it is disabled. [[#11016](https://github.com/OpenRA/OpenRA/pull/11016)]
 * Fixed not all required trait dependencies being loaded. [[#10965](https://github.com/OpenRA/OpenRA/pull/10965)]
-* Fixed a crash when `Valued` is not set on a `Buildable` unit. It defaults to a cost of 0 then. [[#10557](https://github.com/OpenRA/OpenRA/pull/10557)]
+* Fixed missiles not moving to their cruise altitude if launched above it. [[#10777](https://github.com/OpenRA/OpenRA/pull/10777)]
+* Fixed a potential crash in the `Parachutable` trait. [[#11199](https://github.com/OpenRA/OpenRA/pull/11199)]
+* Fixed a crash when a unit with more than one turret leaves a transport. [[#11172](https://github.com/OpenRA/OpenRA/pull/11172)]
+* Fixed actors being imported from legacy maps with the wrong facing. [[#11227](https://github.com/OpenRA/OpenRA/pull/11227)]
 * Added the ability to display debug messages to map Lua scripts. [[#9599](https://github.com/OpenRA/OpenRA/pull/9599)]
-* Added terrain height support to `WithShadow`. [[#10785](https://github.com/OpenRA/OpenRA/pull/10785)]
+* Added terrain height support to `WithShadow`, `FallToEarth`, `Parachute`, `AttackPlane` and `ReturnOnIdle`. [[#10151](https://github.com/OpenRA/OpenRA/pull/10151), [#10168](https://github.com/OpenRA/OpenRA/pull/10168), [#10785](https://github.com/OpenRA/OpenRA/pull/10785), [#11015](https://github.com/OpenRA/OpenRA/pull/11015)]
 * Added support for classic facing fudge for actors with 32 facings. [[#10562](https://github.com/OpenRA/OpenRA/pull/10562)]
 * Added an `ActorInit` called `TurretFacings` to set the facing of multiple turrets on actors. [[#9414](https://github.com/openra/openra/pull/9414)]
 * Added support for inter-mod dependencies. [[#9463](https://github.com/OpenRA/OpenRA/pull/9463), [#9853](https://github.com/OpenRA/OpenRA/pull/9853)]
@@ -341,7 +270,7 @@ Playtest 20160403
 * Added support for multiple `Attack*` traits per actor. [[#9509](https://github.com/OpenRA/OpenRA/pull/9509)]
 * Added support for loading mods from ".oramod" packages. [[#10841](https://github.com/OpenRA/OpenRA/pull/10841)]
 * Added facings and custom sequences support to smoke trails. [[#10856](https://github.com/OpenRA/OpenRA/pull/10856), [#10911](https://github.com/OpenRA/OpenRA/pull/10911)]
-* Added the ability to collect system information from users' systems. [[#10803](https://github.com/OpenRA/OpenRA/pull/10803)]
+* Added the ability to collect system information from users' systems. [[#10803](https://github.com/OpenRA/OpenRA/pull/10803), [#11197](https://github.com/OpenRA/OpenRA/pull/11197)]
 * Added support for defining a custom `ShadowPalette` on `GravityBomb`. [[#10886](https://github.com/OpenRA/OpenRA/pull/10886)]
 * Added support for map-defined bot types. [[#10916](https://github.com/OpenRA/OpenRA/pull/10916)]
 * Added the previously hard-coded `MaximumTileSearchRange` (default: 50) to the `MapGrid` configuration in `mod.yaml`. [[#10943](https://github.com/OpenRA/OpenRA/pull/10943)]
@@ -352,11 +281,12 @@ Playtest 20160403
 * Added support for `ScriptTags`. [[#10975](https://github.com/OpenRA/OpenRA/pull/10975)]
 * Added support for "Paradrop Production". [[#11004](https://github.com/OpenRA/OpenRA/pull/11004)]
 * Added support for a custom `EffectSequence` on `SpawnActorPower`. [[#11019](https://github.com/OpenRA/OpenRA/pull/11019)]
+* Added support for actors with multiple `Cloak` traits to `Targetable`. [[#11162](https://github.com/OpenRA/OpenRA/pull/11162)]
+* Added `HiddenUnderFogInit`. [[#11144](https://github.com/OpenRA/OpenRA/pull/11144)]
 * Improved validation of server configuration commands. [[#10800](https://github.com/OpenRA/OpenRA/pull/10800)]
 * Improved documentation of the `Explodes` trait. [[#9942](https://github.com/OpenRA/OpenRA/pull/9942)]
 * Improved customization for `LeavesTrails`. [[#10380](https://github.com/OpenRA/OpenRA/pull/10380)]
-* Improved low-level filesystem, map, and initialization code. [[#10239](https://github.com/OpenRA/OpenRA/pull/10239), [#10530](https://github.com/OpenRA/OpenRA/pull/10530), [#10525](https://github.com/OpenRA/OpenRA/pull/10525), [#10538](https://github.com/OpenRA/OpenRA/pull/10538), [#10555](https://github.com/OpenRA/OpenRA/pull/10555), [#10687](https://github.com/OpenRA/OpenRA/pull/10687), [#10697](https://github.com/OpenRA/OpenRA/pull/10697), [#10704](https://github.com/OpenRA/OpenRA/pull/10704), [#10705](https://github.com/OpenRA/OpenRA/pull/10705), [#10706](https://github.com/OpenRA/OpenRA/pull/10706), [#10713](https://github.com/OpenRA/OpenRA/pull/10713), [#10719](https://github.com/OpenRA/OpenRA/pull/10719), [#10721](https://github.com/OpenRA/OpenRA/pull/10721), [#10703](https://github.com/OpenRA/OpenRA/pull/10703), [#10774](https://github.com/OpenRA/OpenRA/pull/10774), [#10786](https://github.com/OpenRA/OpenRA/pull/10786), [#10788](https://github.com/OpenRA/OpenRA/pull/10788), [#10838](https://github.com/OpenRA/OpenRA/pull/10838), [#10839](https://github.com/OpenRA/OpenRA/pull/10839), [#10875](https://github.com/OpenRA/OpenRA/pull/10875), [#10897](https://github.com/OpenRA/OpenRA/pull/10897), [#10902](https://github.com/OpenRA/OpenRA/pull/10902), [#10909](https://github.com/OpenRA/OpenRA/pull/10909), [#10901](https://github.com/OpenRA/OpenRA/pull/10901) [#10922](https://github.com/OpenRA/OpenRA/pull/10922), [#10963](https://github.com/OpenRA/OpenRA/pull/10963)]
-* Improved the shuffle mechanism. [[#10751](https://github.com/OpenRA/OpenRA/pull/10751)]
+* Improved low-level filesystem, map, and initialization code. [[#10239](https://github.com/OpenRA/OpenRA/pull/10239), [#10530](https://github.com/OpenRA/OpenRA/pull/10530), [#10525](https://github.com/OpenRA/OpenRA/pull/10525), [#10538](https://github.com/OpenRA/OpenRA/pull/10538), [#10555](https://github.com/OpenRA/OpenRA/pull/10555), [#10687](https://github.com/OpenRA/OpenRA/pull/10687), [#10697](https://github.com/OpenRA/OpenRA/pull/10697), [#10704](https://github.com/OpenRA/OpenRA/pull/10704), [#10705](https://github.com/OpenRA/OpenRA/pull/10705), [#10706](https://github.com/OpenRA/OpenRA/pull/10706), [#10713](https://github.com/OpenRA/OpenRA/pull/10713), [#10719](https://github.com/OpenRA/OpenRA/pull/10719), [#10721](https://github.com/OpenRA/OpenRA/pull/10721), [#10703](https://github.com/OpenRA/OpenRA/pull/10703), [#10774](https://github.com/OpenRA/OpenRA/pull/10774), [#10786](https://github.com/OpenRA/OpenRA/pull/10786), [#10788](https://github.com/OpenRA/OpenRA/pull/10788), [#10838](https://github.com/OpenRA/OpenRA/pull/10838), [#10839](https://github.com/OpenRA/OpenRA/pull/10839), [#10875](https://github.com/OpenRA/OpenRA/pull/10875), [#10897](https://github.com/OpenRA/OpenRA/pull/10897), [#10902](https://github.com/OpenRA/OpenRA/pull/10902), [#10909](https://github.com/OpenRA/OpenRA/pull/10909), [#10901](https://github.com/OpenRA/OpenRA/pull/10901) [#10922](https://github.com/OpenRA/OpenRA/pull/10922), [#10963](https://github.com/OpenRA/OpenRA/pull/10963), [#11082](https://github.com/OpenRA/OpenRA/pull/11082), [#11104](https://github.com/OpenRA/OpenRA/pull/11104)]
 * Improved the parsing of sound files. [[#10912](https://github.com/OpenRA/OpenRA/pull/10912)]
 * Improved error message when calling SendParatroopers with an invalid unit. [[#10960](https://github.com/OpenRA/OpenRA/pull/10960)]
 * Changed low-level OpenGL bindings. [[#10288](https://github.com/OpenRA/OpenRA/pull/10288), [#10299](https://github.com/OpenRA/OpenRA/pull/10299), [#10310](https://github.com/OpenRA/OpenRA/pull/10310)]
@@ -375,7 +305,7 @@ Playtest 20160403
 * Renamed `EffectSequence` to `EffectImage` on `SpawnActorPower`. [[#11019](https://github.com/OpenRA/OpenRA/pull/11019)]
 * Replaced RGBA and HSL colour definitions in YAML files with HTML-style hex notation. [[#9324](https://github.com/openra/openra/pull/9324), [#9961](https://github.com/openra/openra/pull/9961), [#10337](https://github.com/OpenRA/OpenRA/pull/10337)]
 * Replaced the tags from the `Fake` and `PrimaryBuilding` traits with `WithDecoration`. [[#10216](https://github.com/OpenRA/OpenRA/pull/10216)]
-* Refactored the `Cloak` trait to use `UncloakType`s. [[#9808](https://github.com/OpenRA/OpenRA/pull/9808)]
+* Refactored the `Cloak` trait to use `UncloakType`s. [[#9808](https://github.com/OpenRA/OpenRA/pull/9808), [#11105](https://github.com/OpenRA/OpenRA/pull/11105)]
 * Refactored the hardcoded map options and videos into different traits. [[#10857](https://github.com/OpenRA/OpenRA/pull/10857)]
 * Removed the `Fake` trait. [[#10216](https://github.com/OpenRA/OpenRA/pull/10216)]
 * Removed `DisableMovementOnUpgrade`. Disable `Mobile` instead. [[#9438](https://github.com/OpenRA/OpenRA/pull/9438)]
@@ -387,12 +317,14 @@ Playtest 20160403
 * Removed the `Player.SetStance` function from the Lua API. Use a standby player and owner assignment instead. [[#10650](https://github.com/OpenRA/OpenRA/pull/10650)]
 * Removed automatic map format upgrades. Use `OpenRA.Utility.exe --upgrade-map` instead. [[#10701](https://github.com/OpenRA/OpenRA/pull/10701)]
 * Removed legacy mod upgrade rules. Use release 20151224 to upgrade if your mod is older. [[#10797](https://github.com/OpenRA/OpenRA/pull/10797)]
+* Removed the `StartsRevealed` property from the `FrozenUnderFog` trait. [[#11144](https://github.com/OpenRA/OpenRA/pull/11144)]
 
 **Map Editor**
 
 * Fixed crash when saving into a folder containing a `.` char. [[#10344](https://github.com/OpenRA/OpenRA/pull/10344), [#10362](https://github.com/OpenRA/OpenRA/pull/10362)]
 * Fixed not being able to select actors hiding behind larger actors. [[#9927](https://github.com/OpenRA/OpenRA/pull/9927)]
 * Fixed tooltip margins in the map editor. [[#10913](https://github.com/OpenRA/OpenRA/pull/10913)]
+* Fixed randomly re-ordering the actors with every save of a map. [[#11146](https://github.com/OpenRA/OpenRA/pull/11146)]
 * Added tooltips for helper actors. [[#10015](https://github.com/OpenRA/OpenRA/pull/10015)]
 * Added Shift + click flood fill for terrain tiles. [[#10642](https://github.com/OpenRA/OpenRA/pull/10642)]
 * Changed the grid color to darker red. [[#10929](https://github.com/OpenRA/OpenRA/pull/10929)]
@@ -407,13 +339,13 @@ Playtest 20160403
 **Packaging & Utility**
 
 * Fixed `OpenRA.Utility.exe --shp` complaining about the next PNG file when errors in the previous image occurred. [[#10877](https://github.com/OpenRA/OpenRA/pull/10877)]
-* Fixed issues with the Linux appdata metadata file. [[#10931](https://github.com/OpenRA/OpenRA/pull/10931)]
+* Fixed issues with the Linux appdata metadata file. [[#10931](https://github.com/OpenRA/OpenRA/pull/10931), [#11228](https://github.com/OpenRA/OpenRA/pull/11228)]
 * Added `make nunit` to the Unix Makefile to run unit tests on the command line. [[#8861](https://github.com/OpenRA/OpenRA/pull/8861), [#10110](https://github.com/OpenRA/OpenRA/pull/10110), [#10326](https://github.com/OpenRA/OpenRA/pull/10326)]
 * Added a utility command to check for explicit interface implementation violations. [[#10143](https://github.com/OpenRA/OpenRA/pull/10143)]
 * Added a utility command to resize existing maps. [[#10353](https://github.com/OpenRA/OpenRA/pull/10353)]
 * Added a utility command to print all custom rules of a specified map. [[#10948](https://github.com/OpenRA/OpenRA/pull/10948)]
-* Changed the preferred NUnit version to 3.0.1 (from 2.6.4). [[#10309](https://github.com/OpenRA/OpenRA/pull/10309), [#10333](https://github.com/OpenRA/OpenRA/pull/10333)]
 * Changed map import commands to include the name of the mod. [[#10404](https://github.com/OpenRA/OpenRA/pull/10404)]
+* Changed the preferred NUnit version to 3.0.1 (from 2.6.4). [[#10309](https://github.com/OpenRA/OpenRA/pull/10309), [#10333](https://github.com/OpenRA/OpenRA/pull/10333)]
 * Updated the Eluant library to version 20160124. [[#10588](https://github.com/OpenRA/OpenRA/pull/10588)]
 * Updated the SharpFont library to version 3.1.0. [[#10666](https://github.com/OpenRA/OpenRA/pull/10666)]
 * Updated the Mono.NAT library to version 1.2.24. [[#10666](https://github.com/OpenRA/OpenRA/pull/10666)]
