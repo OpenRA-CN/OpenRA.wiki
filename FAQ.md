@@ -52,9 +52,6 @@ The OpenRA Master Server might be down. Check the [master.open-ra.org uptime mon
 # Can the server and clients be running different versions?
 No. While there are currently no checks in place for this except comparing version strings, it is advised that you only run identical versions of the game when playing multi-player games. While the network protocol may not change, differences in unit behavior between versions can cause desynchronization between clients.
 
-# My old replays crash the game!
-This is intentional. The replay is a raw order stream that is fed to the engine. Every change makes it incompatible so you can't watch replays from older versions.
-
 # My FPS is way too low!
 OpenRA is a work in progress, and we are doing our best to improve performance.
 
