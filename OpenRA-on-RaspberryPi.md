@@ -1,7 +1,7 @@
 ![OpenRABerry](http://i.imgur.com/NqncNp3.png)
 ### Playing OpenRA on a RaspberryPi
 
-According to a Irc-converstation with Paul Chote (RaspberryPi2) :
+According to a Irc-converstation with Paul Chote (RaspberryPi2)
 1. add xamarin's mono repository
 2. install sdl dependency plus all the mono crap
 3. clone and compile openra
