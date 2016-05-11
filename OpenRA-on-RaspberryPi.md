@@ -7,7 +7,7 @@
 The following list provides package dependencies required for running OpenRA as dedicated server.
 This is a community initiative, be prepared to get your hands dirty.
 
-## Running on Raspbian
+#### Running on Raspbian
     sudo apt-get install mono-runtime libmono2.0-cil libsdl2-2.0 \ 
                          libmono-system-core4.0-cil libmono-system-drawing4.0-cil libmono-system-data4.0-cil \ 
                          libmono-system-numerics4.0-cil libmono-system-runtime-serialization4.0-cil \
@@ -20,14 +20,14 @@ This is a community initiative, be prepared to get your hands dirty.
 
 Now edit `/usr/lib/openra/my-dedicated.sh` server settings as explained at [installation steps](https://github.com/OpenRA/OpenRA/wiki/Dedicated).
 
-## Port Forwarding
+#### Port Forwarding
 Make sure you have forwarded the necessary ports for your OpenRA server in your router.
 
 You can look up the address of your Raspberry PI with this command (substitute `eth0` as necessary):
 
 `ifconfig eth0 | grep 'inet addr:' | cut -d: -f2 | awk '{ print $1}'`
 
-## Run OpenRA dedicated on system startup
+#### Run OpenRA dedicated on system startup
     sudo su
     useradd -d /home/openra -m -s /sbin/nologin openra
     
