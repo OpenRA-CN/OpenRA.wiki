@@ -36,7 +36,9 @@ Make sure you have forwarded the necessary ports for your OpenRA server in your 
 
 You can look up the address of your Raspberry PI with this command (substitute `eth0` as necessary):
 
-`ifconfig eth0 | grep 'inet addr:' | cut -d: -f2 | awk '{ print $1}'`
+```bash
+ifconfig eth0 | grep 'inet addr:' | cut -d: -f2 | awk '{ print $1}'
+```
 
 #### Run OpenRA dedicated on system startup
 ```bash
