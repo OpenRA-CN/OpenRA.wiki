@@ -1,6 +1,6 @@
 ![OpenRABerry](http://i.imgur.com/NqncNp3.png)
 ### Playing OpenRA on a RaspberryPi
-### First Steps for a Dedicated Server
+### How to Set up a Dedicated Server
 1. Make sure you have **[Raspbian Jessie](https://www.raspberrypi.org/downloads/raspbian/)** installed on your Pi
 2. You need a established connection via network-cable to get the server working at the end
 
