@@ -2,10 +2,10 @@
 ### Playing OpenRA on a RaspberryPi
 
 According to a Irc-converstation with Paul Chote (RaspberryPi2) :
-1) add xamarin's mono repository
-2) install sdl dependency plus all the mono crap
-3) clone and compile openra
-4) cry when you see it only runs at 1.5fps  
+1. add xamarin's mono repository
+2. install sdl dependency plus all the mono crap
+3. clone and compile openra
+4. cry when you see it only runs at 1.5fps  
 
 ### How to Set up a Dedicated Server
 1. Make sure you have **[Raspbian Jessie](https://www.raspberrypi.org/downloads/raspbian/)** installed on your Pi
