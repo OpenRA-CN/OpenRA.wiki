@@ -9,6 +9,7 @@ Next
 * Fixed attempting to play non-existant notifications in the mod chooser. [[#11182](https://github.com/OpenRA/OpenRA/pull/11182)]
 * Improved in-game performance and memory usage. [[#11179](https://github.com/OpenRA/OpenRA/pull/11179)]
 * Added configurable hotkeys for the music player. [[#11136](https://github.com/OpenRA/OpenRA/pull/11136)]
+* Separated middle and right mouse scroll configuration. [[#11148](https://github.com/OpenRA/OpenRA/pull/11148)]
 
 **Tiberian Dawn**
 
