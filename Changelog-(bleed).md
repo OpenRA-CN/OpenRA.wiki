@@ -19,6 +19,7 @@ Next
 **Red Alert**
 
 * Added a "Lonestar AI" to Fort Lonestar. [[#10946](https://github.com/OpenRA/OpenRA/pull/10946/)]
+* Added slow selfealing to the harvester. [[#11254](https://github.com/OpenRA/OpenRA/pull/11254)]
 * Fixed the prerequisite of the supply truck being displayed. [[#11231](https://github.com/OpenRA/OpenRA/pull/11231/)]
 * Changed balancing: Reduced the range of the Artillery from 14 to 12 cells. [[#11249](https://github.com/OpenRA/OpenRA/pull/11249)]
 
