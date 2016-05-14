@@ -42,6 +42,6 @@ Next
 * Added support for custom vertical HitShape offsets. [[#11168](https://github.com/OpenRA/OpenRA/pull/11168)]
 * Changed `Missile.RangeLimit` from duration (ticks) to distance (`WDist`). Use the [--upgrade-mod](https://github.com/OpenRA/OpenRA/wiki/Upgrading-mods-to-a-new-release) command for automatic conversion. [[#11205](https://github.com/OpenRA/OpenRA/pull/11205)]
 
-** Packaging & Utility **
+**Packaging & Utility**
 
 * Made the legacy map import more robust. [[#11186](https://github.com/OpenRA/OpenRA/pull/11186)]
