@@ -44,6 +44,7 @@ Next
 * Added documentation and lint checks to `PlaceBeacon`. [[#10918](https://github.com/OpenRA/OpenRA/pull/10918)]
 * Added support for custom vertical HitShape offsets. [[#11168](https://github.com/OpenRA/OpenRA/pull/11168)]
 * Added support for sprites with negative height/width. [[#11206](https://github.com/OpenRA/OpenRA/pull/11206)]
+* Added basic RA2/TS mod rules importer. [[#10714](https://github.com/OpenRA/OpenRA/pull/10714)]
 * Changed `Missile.RangeLimit` from duration (ticks) to distance (`WDist`). Use the [--upgrade-mod](https://github.com/OpenRA/OpenRA/wiki/Upgrading-mods-to-a-new-release) command for automatic conversion. [[#11205](https://github.com/OpenRA/OpenRA/pull/11205)]
 
 **Packaging & Utility**
