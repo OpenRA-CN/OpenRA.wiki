@@ -22,6 +22,7 @@ Next
 **Red Alert**
 
 * Added a "Lonestar AI" to Fort Lonestar. [[#10946](https://github.com/OpenRA/OpenRA/pull/10946/)]
+* Fixed erroneous sporadic ore cell placement and a tiling error on Cold Front. [[#11272](https://github.com/OpenRA/OpenRA/pull/11272/)]
 * Fixed the prerequisite of the supply truck being displayed. [[#11231](https://github.com/OpenRA/OpenRA/pull/11231/)]
 * Fixed GPS power not taking tech center disablement into account. [[#11018](https://github.com/OpenRA/OpenRA/pull/11018/)]
 * Fixed minelayer reloading sound being heard by everyone. [[#11236](https://github.com/OpenRA/OpenRA/issues/11236)]
