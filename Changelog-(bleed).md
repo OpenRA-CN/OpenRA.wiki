@@ -11,6 +11,7 @@ Next
 * Fixed a crash in `FrozenUnderFog` in conjunction with buildings only consisting of pathable `_` tiles. [[#11270](https://github.com/OpenRA/OpenRA/pull/11270)]
 * Improved in-game performance and memory usage. [[#11179](https://github.com/OpenRA/OpenRA/pull/11179)]
 * Added configurable hotkeys for the music player. [[#11136](https://github.com/OpenRA/OpenRA/pull/11136)]
+* Added configurable hotkeys for bookmarking up to four map positions. [[#11130](https://github.com/OpenRA/OpenRA/pull/11130)]
 * Separated middle and right mouse scroll configuration. [[#11148](https://github.com/OpenRA/OpenRA/pull/11148)]
 
 **Tiberian Dawn**
