@@ -17,7 +17,7 @@ Next
 **Tiberian Dawn**
 
 * Added Nod mission 7a, 7b. [[#11094](https://github.com/OpenRA/OpenRA/pull/11094), [#11235](https://github.com/OpenRA/OpenRA/pull/11235), [#11281](https://github.com/OpenRA/OpenRA/pull/11281)]
-* Added Nod mission 8a. [[#11280](https://github.com/OpenRA/OpenRA/pull/11280)]
+* Added Nod mission 8a, 8b. [[#11280](https://github.com/OpenRA/OpenRA/pull/11280), [#11283](https://github.com/OpenRA/OpenRA/pull/11283)]
 * Added explosions on destruction to Gunboat and Landing Craft. [[#11302](https://github.com/OpenRA/OpenRA/pull/11302)]
 * Fixed Tiberian Dawn AI not building repair pads and therefore not being able to replace lost construction yards with new MCVs. [[#11059](https://github.com/OpenRA/OpenRA/pull/11059)]
 * Fixed guard towers buildup animation not adhering to player colors in two frames. [[#11245](https://github.com/OpenRA/OpenRA/pull/11245)]
