@@ -65,3 +65,4 @@ Next
 **Packaging & Utility**
 
 * Made the legacy map import more robust. [[#11186](https://github.com/OpenRA/OpenRA/pull/11186)]
+* Added libmono-i18n4.0-all to the list of Debian package dependencies. [[#11275](https://github.com/OpenRA/OpenRA/pull/11275)]
