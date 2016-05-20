@@ -67,3 +67,4 @@ Next
 
 * Made the legacy map import more robust. [[#11186](https://github.com/OpenRA/OpenRA/pull/11186)]
 * Added libmono-i18n4.0-all to the list of Debian package dependencies. [[#11275](https://github.com/OpenRA/OpenRA/pull/11275)]
+* Updated OpenRA to require .NET version 4.5. [[#11284](https://github.com/OpenRA/OpenRA/pull/11284)]
