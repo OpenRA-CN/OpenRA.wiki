@@ -14,25 +14,24 @@ Next
 * Added hotkeys for bookmarking up to four map positions. Ctrl + Q/W/E/R for saving, Alt + Q/W/E/R for jumping. [[#11130](https://github.com/OpenRA/OpenRA/pull/11130)]
 * Added configurable hotkeys for moving viewport to map edge. [[#11118](https://github.com/OpenRA/OpenRA/pull/11118)]
 * Added ability to queue production of five units at once using Shift+\<slot hotkey\>. [[#11298](https://github.com/OpenRA/OpenRA/pull/11298)]
-* Separated middle and right mouse scroll configuration. [[#11148](https://github.com/OpenRA/OpenRA/pull/11148)]
+* Added more configuration options for middle- and right-button mouse scrolling. [[#11148](https://github.com/OpenRA/OpenRA/pull/11148)]
 
 **Tiberian Dawn**
 
-* Added Nod mission 7a, 7b. [[#11094](https://github.com/OpenRA/OpenRA/pull/11094), [#11235](https://github.com/OpenRA/OpenRA/pull/11235), [#11281](https://github.com/OpenRA/OpenRA/pull/11281)]
-* Added Nod mission 8a, 8b. [[#11280](https://github.com/OpenRA/OpenRA/pull/11280), [#11283](https://github.com/OpenRA/OpenRA/pull/11283)]
-* Added explosions on destruction to Gunboat and Landing Craft. [[#11302](https://github.com/OpenRA/OpenRA/pull/11302)]
-* Added generic 'Ship' tooltip for Gunboat and Landing Craft. [[#11303](https://github.com/OpenRA/OpenRA/pull/11303)]
 * Fixed Tiberian Dawn AI not building repair pads and therefore not being able to replace lost construction yards with new MCVs. [[#11059](https://github.com/OpenRA/OpenRA/pull/11059)]
 * Fixed guard towers buildup animation not adhering to player colors in two frames. [[#11245](https://github.com/OpenRA/OpenRA/pull/11245)]
+* Added missions Nod 7a, 7b, 8a and 8b. [[#11094](https://github.com/OpenRA/OpenRA/pull/11094), [#11235](https://github.com/OpenRA/OpenRA/pull/11235), [#11281](https://github.com/OpenRA/OpenRA/pull/11281), [#11280](https://github.com/OpenRA/OpenRA/pull/11280), [#11283](https://github.com/OpenRA/OpenRA/pull/11283)]
+* Added explosions on destruction to Gunboat and Landing Craft. [[#11302](https://github.com/OpenRA/OpenRA/pull/11302)]
+* Added generic 'Ship' tooltip for Gunboat and Landing Craft. [[#11303](https://github.com/OpenRA/OpenRA/pull/11303)]
 
 **Red Alert**
 
-* Added a "Lonestar AI" to Fort Lonestar. [[#10946](https://github.com/OpenRA/OpenRA/pull/10946/)]
 * Fixed erroneous sporadic ore cell placement and a tiling error on Cold Front. [[#11272](https://github.com/OpenRA/OpenRA/pull/11272/)]
 * Fixed the prerequisite of the supply truck being displayed. [[#11231](https://github.com/OpenRA/OpenRA/pull/11231/)]
 * Fixed GPS power not taking tech center disablement into account. [[#11018](https://github.com/OpenRA/OpenRA/pull/11018/)]
 * Fixed minelayer reloading sound being heard by everyone. [[#11236](https://github.com/OpenRA/OpenRA/issues/11236)]
 * Fixed sound of exploding V2 rocket launchers. [[#11292](https://github.com/OpenRA/OpenRA/pull/11292)]
+* Added a "Lonestar AI" to Fort Lonestar. [[#10946](https://github.com/OpenRA/OpenRA/pull/10946/)]
 * Changed balancing:
   * Reduced the range of the Artillery from 14 to 12 cells. [[#11249](https://github.com/OpenRA/OpenRA/pull/11249)]
   * Added slow self-healing to the harvester. [[#11254](https://github.com/OpenRA/OpenRA/pull/11254)]
@@ -40,8 +39,8 @@ Next
 
 **Dune 2000**
 
-* Changed the trajectory of large missiles to be more ballistic. [[#11293](https://github.com/OpenRA/OpenRA/pull/11293/)]
 * Fixed grenadier facings while standing. [[#11293](https://github.com/OpenRA/OpenRA/pull/11293/)]
+* Changed the trajectory of large missiles to be more ballistic. [[#11293](https://github.com/OpenRA/OpenRA/pull/11293/)]
 
 **Engine / Modding**
 
@@ -67,6 +66,6 @@ Next
 
 **Packaging & Utility**
 
-* Made the legacy map import more robust. [[#11186](https://github.com/OpenRA/OpenRA/pull/11186)]
+* Fixed issues with the legacy map importer. [[#11186](https://github.com/OpenRA/OpenRA/pull/11186)]
 * Added libmono-i18n4.0-all to the list of Debian package dependencies. [[#11275](https://github.com/OpenRA/OpenRA/pull/11275)]
 * Updated OpenRA to require .NET version 4.5. [[#11284](https://github.com/OpenRA/OpenRA/pull/11284)]
