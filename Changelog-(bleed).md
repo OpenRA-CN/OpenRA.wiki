@@ -70,4 +70,5 @@ Next
 
 * Fixed issues with the legacy map importer. [[#11186](https://github.com/OpenRA/OpenRA/pull/11186)]
 * Added libmono-i18n4.0-all to the list of Debian package dependencies. [[#11275](https://github.com/OpenRA/OpenRA/pull/11275)]
+* Added a check for `mpspawn` ownership. [[#11336](https://github.com/OpenRA/OpenRA/pull/11336)]
 * Updated OpenRA to require .NET version 4.5. [[#11284](https://github.com/OpenRA/OpenRA/pull/11284)]
