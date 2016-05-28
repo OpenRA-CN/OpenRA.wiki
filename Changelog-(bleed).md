@@ -70,6 +70,7 @@ Next
 * Added facing support to `LeavesTrails`. [[#11112](https://github.com/OpenRA/OpenRA/pull/11112)]
 * Added support for multiple/upgradeable Attack* traits using `AutoTarget`. [[#11276](https://github.com/OpenRA/OpenRA/pull/11276)]
 * Added support for playing a `LoseNotification` to old or new owner through `CaptureNotification` [[#11142](https://github.com/OpenRA/OpenRA/pull/11142)]
+* Added support for customizable vertical range in `UpgradeActorsNear`. [[#10630](https://github.com/OpenRA/OpenRA/pull/10630)]
 * Renamed C4Demolition to Demolition and made the cursor configurable. [[#11294](https://github.com/OpenRA/OpenRA/pull/11294)]
 * Changed lobby options code in support for future changes. [[#11176](https://github.com/OpenRA/OpenRA/pull/11176)]
 * Changed `Missile.RangeLimit` from duration (ticks) to distance (`WDist`). Use the [--upgrade-mod](https://github.com/OpenRA/OpenRA/wiki/Upgrading-mods-to-a-new-release) command for automatic conversion. [[#11205](https://github.com/OpenRA/OpenRA/pull/11205)]
