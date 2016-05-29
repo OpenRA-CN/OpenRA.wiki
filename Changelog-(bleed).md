@@ -11,6 +11,7 @@ Next
 * Fixed a crash in `FrozenUnderFog` in conjunction with buildings only consisting of pathable `_` tiles. [[#11270](https://github.com/OpenRA/OpenRA/pull/11270)]
 * Fixed a crash when loading an invalid map file, which hid the real error message. [[#11354](https://github.com/OpenRA/OpenRA/pull/11354)]
 * Fixed a crash when querying sound cards. [[#11183](https://github.com/OpenRA/OpenRA/pull/11183)]
+* Fixed a crash in the replay browser when it encounters a replay from another mod due to user error. [[#11241](https://github.com/OpenRA/OpenRA/pull/11241)]
 * Improved in-game performance and memory usage. [[#11179](https://github.com/OpenRA/OpenRA/pull/11179)]
 * Added configurable hotkeys for the music player. [[#11136](https://github.com/OpenRA/OpenRA/pull/11136)]
 * Added hotkeys for bookmarking up to four map positions. Ctrl + Q/W/E/R for saving, Alt + Q/W/E/R for jumping. [[#11130](https://github.com/OpenRA/OpenRA/pull/11130)]
