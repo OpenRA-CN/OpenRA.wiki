@@ -26,6 +26,7 @@ Next
 * Added missions Nod 7a, 7b, 8a, 8b and 9 [[#11094](https://github.com/OpenRA/OpenRA/pull/11094), [#11235](https://github.com/OpenRA/OpenRA/pull/11235), [#11281](https://github.com/OpenRA/OpenRA/pull/11281), [#11280](https://github.com/OpenRA/OpenRA/pull/11280), [#11283](https://github.com/OpenRA/OpenRA/pull/11283), [#11306](https://github.com/OpenRA/OpenRA/pull/11306)]
 * Added explosions on destruction to Gunboat and Landing Craft. [[#11302](https://github.com/OpenRA/OpenRA/pull/11302)]
 * Added generic 'Ship' tooltip for Gunboat and Landing Craft. [[#11303](https://github.com/OpenRA/OpenRA/pull/11303)]
+* Added burning trees. [[#11180](https://github.com/OpenRA/OpenRA/pull/11180)]
 * Improved gunboat behaviour in GDI01 mission. [[#11328](https://github.com/OpenRA/OpenRA/pull/11328)]
 * Changed infantry death animations to match the original game. [[#11328](https://github.com/OpenRA/OpenRA/pull/11328)]
 
