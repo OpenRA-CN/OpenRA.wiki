@@ -67,7 +67,7 @@ Lets head on to the next step, shall we.
 			Speed: 3
 		RevealsShroud:
 			Range: 6
-		RenderUnit:
+		RenderSprites:
 ```
 
 * Health / HP = How much health do I have?
@@ -157,7 +157,7 @@ That's it for our code. The final code should look like this:
 			Speed: 3
 		RevealsShroud:
 			Range: 6
-		RenderUnit:
+		RenderSprites:
 			Image: MSUB
 		-TargetableUnit:
 		TargetableSubmarine:
@@ -187,7 +187,7 @@ That's it for our code. The final code should look like this:
 Do note, that I've added this line in the above code:
 
 ```yaml
-		RenderUnit:
+		RenderSprites:
 			Image: MSUB
 ```
 
@@ -240,7 +240,7 @@ Either way your done. Save the file and close it down, test your new unit! :)
 The not so simple way to do it. If you want to do this use the above example code of the Ohio Ballistic Sub. But do not add this code:
 
 ```yaml
-		RenderUnit:
+		RenderSprites:
 			Image: MSUB
 ```
 
