@@ -42,8 +42,10 @@ Next
 * Fixed sound of exploding V2 rocket launchers. [[#11292](https://github.com/OpenRA/OpenRA/pull/11292)]
 * Added a "Lonestar AI" to Fort Lonestar. [[#10946](https://github.com/OpenRA/OpenRA/pull/10946/)]
 * Added gate actors for mappers. [[#10613](https://github.com/OpenRA/OpenRA/pull/10613), [#11369](https://github.com/OpenRA/OpenRA/pull/11369)]
-* Added co-op mission "Evacutation" (ported to Lua). [[#11316](https://github.com/OpenRA/OpenRA/pull/11316)]
+* Added co-op mission "Evacuation" (ported to Lua). [[#11316](https://github.com/OpenRA/OpenRA/pull/11316)]
 * Added 4 player map [Operation: Goldmine](http://resource.openra.net/maps/14344/) by Madness. [[#11372](https://github.com/OpenRA/OpenRA/pull/11372)]
+* Added a fake service depot to France. [[#11379](https://github.com/OpenRA/OpenRA/pull/11379)]
+* Changed the order of fake buildings in the build palette to match their real counterparts. [[#11379](https://github.com/OpenRA/OpenRA/pull/11379)]
 * Changed RA grenadier UI ordering. [[#11330](https://github.com/OpenRA/OpenRA/pull/11330/)]
 * Changed balancing:
   * Reduced the range of the Artillery from 14 to 12 cells. [[#11249](https://github.com/OpenRA/OpenRA/pull/11249)]
