@@ -36,8 +36,10 @@ _with units selected_
 | -------------: | :-----------: |
 | Move units or attack targets | Right-click |
 | Attack move | **A** + right-click |
+| Force fire | **Cntrl** + right-click |
 | Stop units | **S** |
 | Guard unit | **D** + right-click |
+| Hold position | **V** |
 | Deploy / Return to base | **F** |
 | Scatter units | **Ctrl** + **X** |
 | Change stance | **Ctrl** + **Z** |
