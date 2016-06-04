@@ -93,6 +93,7 @@ Next
 * Added a Lua API method to randomize a collection. [[#11316](https://github.com/OpenRA/OpenRA/pull/11316)]
 * Added methods to retrieve player stats to Lua API. [[#11316](https://github.com/OpenRA/OpenRA/pull/11316)]
 * Added support for random sequences to the `Missile` and `GravityBomb` projectiles. [[#11382](https://github.com/OpenRA/OpenRA/pull/11382)]
+* Added an `UpgradeOnTerrain` trait. [[#11380](https://github.com/OpenRA/OpenRA/pull/11380)]
 * Renamed `C4Demolition` to `Demolition` and made the cursor configurable. [[#11294](https://github.com/OpenRA/OpenRA/pull/11294)]
 * Renamed `WithSmoke` to `WithDamageOverlay` and made the sequence not play in reverse. [[#11180](https://github.com/OpenRA/OpenRA/pull/11180)]
 * Changed lobby options code in support for future changes. [[#11176](https://github.com/OpenRA/OpenRA/pull/11176)]
