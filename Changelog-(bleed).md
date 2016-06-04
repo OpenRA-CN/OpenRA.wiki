@@ -57,6 +57,7 @@ Next
 * Fixed the creeps base on the Dune 2000 shellmap being in low power mode. [[#11342](https://github.com/OpenRA/OpenRA/pull/11342/)]
 * Fixed grenadier facings while standing. [[#11293](https://github.com/OpenRA/OpenRA/pull/11293/)]
 * Fixed a crash when loading the shellmap in the map editor. [[#11290](https://github.com/OpenRA/OpenRA/pull/11290)]
+* Added "Lynch Pass" map. [[#11390](https://github.com/OpenRA/OpenRA/pull/11390)]
 * Changed the trajectory of large missiles to be more ballistic. [[#11293](https://github.com/OpenRA/OpenRA/pull/11293/)]
 
 **Engine / Modding**
