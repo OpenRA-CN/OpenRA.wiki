@@ -29,6 +29,7 @@ Next
 * Fixed guard towers buildup animation not adhering to player colors in two frames. [[#11245](https://github.com/OpenRA/OpenRA/pull/11245)]
 * Fixed mission issues. [[#11329](https://github.com/OpenRA/OpenRA/pull/11329)]
 * Added missions Nod 7a, 7b, 8a, 8b and 9 [[#11094](https://github.com/OpenRA/OpenRA/pull/11094), [#11235](https://github.com/OpenRA/OpenRA/pull/11235), [#11281](https://github.com/OpenRA/OpenRA/pull/11281), [#11280](https://github.com/OpenRA/OpenRA/pull/11280), [#11283](https://github.com/OpenRA/OpenRA/pull/11283), [#11306](https://github.com/OpenRA/OpenRA/pull/11306)]
+* Added GDI mission 7. [[#11090](https://github.com/OpenRA/OpenRA/pull/11090)]
 * Added explosions on destruction to Gunboat and Landing Craft. [[#11302](https://github.com/OpenRA/OpenRA/pull/11302)]
 * Added generic 'Ship' tooltip for Gunboat and Landing Craft. [[#11303](https://github.com/OpenRA/OpenRA/pull/11303)]
 * Added burning trees. [[#11180](https://github.com/OpenRA/OpenRA/pull/11180)]
