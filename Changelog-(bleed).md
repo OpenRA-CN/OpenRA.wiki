@@ -35,6 +35,7 @@ Next
 * Added burning trees. [[#11180](https://github.com/OpenRA/OpenRA/pull/11180)]
 * Improved gunboat behaviour in GDI01 mission. [[#11328](https://github.com/OpenRA/OpenRA/pull/11328)]
 * Changed infantry death animations to match the original game. [[#11328](https://github.com/OpenRA/OpenRA/pull/11328)]
+* Changed size of mission browser to avoid cut-off mission names. [[#11399](https://github.com/OpenRA/OpenRA/pull/11399)]
 
 **Red Alert**
 
