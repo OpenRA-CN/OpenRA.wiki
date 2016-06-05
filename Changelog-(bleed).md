@@ -44,7 +44,7 @@ Next
 * Fixed GPS power not taking tech center disablement into account. [[#11018](https://github.com/OpenRA/OpenRA/pull/11018/)]
 * Fixed minelayer reloading sound being heard by everyone. [[#11236](https://github.com/OpenRA/OpenRA/issues/11236)]
 * Fixed sound of exploding V2 rocket launchers. [[#11292](https://github.com/OpenRA/OpenRA/pull/11292)]
-* Added burning trees. [[#11377](https://github.com/OpenRA/OpenRA/pull/11377)]
+* Added burning trees. [[#11377](https://github.com/OpenRA/OpenRA/pull/11377), [#11408](https://github.com/OpenRA/OpenRA/pull/11408)]
 * Added a "Lonestar AI" to Fort Lonestar. [[#10946](https://github.com/OpenRA/OpenRA/pull/10946/)]
 * Added gate actors for mappers. [[#10613](https://github.com/OpenRA/OpenRA/pull/10613), [#11369](https://github.com/OpenRA/OpenRA/pull/11369)]
 * Added co-op mission "Evacuation" (ported to Lua). [[#11316](https://github.com/OpenRA/OpenRA/pull/11316)]
