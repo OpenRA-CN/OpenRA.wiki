@@ -29,7 +29,7 @@ RA - February 2014, Ripsn Big Team Tournament
 
 [RA - January16 2016, Spy North American 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19321)
 
-[TD - January 2016, Anjew 1v1 Tiberium Dawn 1v1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19374)
+[TD - January 2016, Anjew 1v1 Tiberium Dawn 1v1 League](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19374)
 
 [Mixed - March 2016 Ripsn 2v2 Tag Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19414)
 
