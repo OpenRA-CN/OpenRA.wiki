@@ -1,4 +1,4 @@
-ToDo : Add OpenRA-Version,Participants (playernames/teamnames),Brackets, Results, Stream/video-links , Replay-Source
+ToDo : Add OpenRA-version, participants(playernames/teamnames), brackets, results,stream/video-links, replay-source
 
 History/References :
 
