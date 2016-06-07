@@ -15,7 +15,7 @@ History/References :
 
 [RA - August 2014, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16650)
 
-[RA - November 2015, Ripsn Big Team Tournament 2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19058)
+[RA - November 2015, Ripsn Big Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19058)
 
 [RA - November21 2015, Spy North American 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19101)
 
