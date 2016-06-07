@@ -1,4 +1,6 @@
-History/References : 
+ToDo : Add OpenRA-Version,Participants (playernames/teamnames),Brackets, Results, Stream/video-links , Replay-Source
+
+History/References :
 
 [RA - Septemper 2012, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=15998)
 
