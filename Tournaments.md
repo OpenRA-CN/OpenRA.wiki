@@ -33,7 +33,7 @@ RA - February 2014, Ripsn Big Team Tournament
 
 [Mixed - March 2016 Ripsn 2v2 Tag Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19414)
 
-RA - April 2016 SoScared 1v1 Red Alert Global League Season 1[1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488)[2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512)[3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531)
+RA - April 2016 SoScared 1v1 Red Alert Global League SeasonOne [1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488),[2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512),[3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531)
 
 
 
