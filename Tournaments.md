@@ -1,19 +1,19 @@
 History/References : 
 
-[RA - Septemper 2012, Ripsn 2v2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=15998)
+[RA - Septemper 2012, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=15998)
 
-[RA - October 2012, Ripsn 1v1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16019)
+[RA - October 2012, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16019)
 
-[RA - June 2013, Ripsn 2v2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16291)
+[RA - June 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16291)
 
-[TD - October 2013, Ripsn 2v2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16340)
+[TD - October 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16340)
 
 RA - February 2014, Ripsn Big Team Tournament
 [1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16429),[2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16462),[3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16463)
 
 [RA - August 2014, Ripsn Team FFA Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=18182)
 
-[RA - August 2014, Ripsn 1v1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16650)
+[RA - August 2014, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16650)
 
 [RA - November 2015, Ripsn Big Team Tournament 2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19058)
 
