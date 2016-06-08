@@ -45,9 +45,7 @@ RA - August 2011, Ihptru/OraBot Summer Tournament
 
 * Version: release-20131223
 * Player: 32
-* [Rider Rockon coverage of several games](https://www.youtube.com/user/RiderRockon/search?query=Big+Team)
-* [Partial coverage by Hamb](https://www.twitch.tv/h4mb/profile/highlights)
-* SoScared's [Big Team Tournament Highlights](https://www.youtube.com/playlist?list=PLvZ-6oCr-OhsBwn0NYvbj_jc38yhQ_onM)
+* Cast: [Rider Rockon](https://www.youtube.com/user/RiderRockon/search?query=Big+Team), [Hamb](https://www.twitch.tv/h4mb/profile/highlights), [SoScared](https://www.youtube.com/playlist?list=PLvZ-6oCr-OhsBwn0NYvbj_jc38yhQ_onM)
 * :trophy: Chrisf, Clemb, dn, Donb, Fleringe, Jurryaany, Klaas, Nomad, Nukem, Smilex, SoScared, Stex, Temeez, TheTenthWave, Whoopz, Wood Ox (Nukem)
 
 [RA - August 2014, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16650)
