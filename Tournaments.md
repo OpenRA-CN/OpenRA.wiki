@@ -8,6 +8,8 @@ ToDo : Add OpenRA-version, officials, participants(playernames/teamnames), brack
 
 [RA - October 2012, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16019)
 
+* release-20121019 
+
 [RA - June 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16291)
 
 * release-20130514 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20130514)
