@@ -2,7 +2,7 @@ ToDo : Add OpenRA-version, officials, participants(playernames/teamnames), brack
 
 **History/References :**
 
-RA - Probably 2011, 1-2 Tournaments by Ripsn
+RA - probably 2011, 1-2 tournaments by Ripsn
 
 * No Information (Irc-logs do not exist)
 
