@@ -46,37 +46,43 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 * [Early rounds recap](https://www.youtube.com/watch?v=mEfb9cjgOa8) by SoScared & FiveAces + [Finals Livestream](https://www.youtube.com/watch?v=lNxbmSDeqOw)
 
 [RA - November 2015, Ripsn Big Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19058)
+* FiveAces' [Mission Briefing](https://www.youtube.com/watch?v=WwWphjCEGjo)
 * SoScared's [Big Team Tournament Highlights](https://www.youtube.com/user/SoScared101/search?query=BTT)
 * Hamb's [American timeslot coverage](https://www.twitch.tv/h4mb/profile/highlights)
 
+[RA - November 2015, SoScared Red Alert European League (RA:EL)](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19040&start=0&postdays=0&postorder=asc&highlight=)
+* $50 prizemoney for nr.1
+* SoScared's Twitch [Highlights](https://www.twitch.tv/soscared/profile/highlights) and SoScared's [Youtube RA:EL playlist](https://www.youtube.com/watch?v=PBbUsQYdM9g&list=PLvZ-6oCr-OhtoV890RuF0pq_wBnLjWPrI)
+
 [RA - November21 2015, Spy North American 1v1 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19101)
-* Playlist with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPWsjSDk-lF3XPnbHLtgLa4k)
+* Playlist 1 with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPWsjSDk-lF3XPnbHLtgLa4k)
 
 [RA - December5 2015, Spy North American 1v1 Tournament 2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19139)
-* Playlist with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPVk6gGiF9430kg8SrQ_AXrl)
+* Playlist 2 with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPVk6gGiF9430kg8SrQ_AXrl)
 
 [RA - December12 2015, Spy North American 1v1 Tournament 3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19192)
-* Playlist with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPU274jvEWH53SG-tXsxj2Bl)
+* Playlist 3 with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPU274jvEWH53SG-tXsxj2Bl)
 
 [RA - December19 2015, Spy North American 1v1 Tournament 4](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19204)
-* Playlist with [Full coverage by Matthew Nguyen](https://www.youtube.com/watch?v=ZuT8okrL8l0&list=PLMZem7zgfGPWJJNcmTo-bpj_yhmfaqaj4)
+* Playlist 4 with [Full coverage by Matthew Nguyen](https://www.youtube.com/watch?v=ZuT8okrL8l0&list=PLMZem7zgfGPWJJNcmTo-bpj_yhmfaqaj4)
 
 [RA - January2 2016, Spy North American 1v1 Tournament 5](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19286)
-* Playlist with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPXrl3_LLjF9_vQE6-o8wGVY)
+* Playlist 5 with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPXrl3_LLjF9_vQE6-o8wGVY)
 
 [RA - January16 2016, Spy North American 1v1 Tournament 6](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19321)
 
 [TD - January 2016, Anjew 1v1 Tiberium Dawn 1v1 League](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19374)
 
-[Mixed - March 2016 Ripsn 2v2 Tag Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19414)
+[Mixed - March 2016, Ripsn 2v2 Tag Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19414)
+* $200 Prize pool + Steam game, $120 for team nr.1 and $80 for team nr.2
+* FiveAces' [Announcement Video](https://www.youtube.com/watch?v=Y5IDhShbDNI) + [Youtube Tag Team playlist](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7)
 * Hecthor DoomHammer's [coverage on Youtube](https://www.youtube.com/user/MasterHammersman/search?query=Tag+Team)
-* FiveAces' [Youtube Tag Team playlist](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7)
 
-[RA - April 2016 SoScared 1v1 Red Alert Global League SeasonOne 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531)
-* SoScared's Twitch [Highlights](https://www.twitch.tv/soscared/profile/highlights) and SoScared's [Youtube RA:EL playlist](https://www.youtube.com/watch?v=PBbUsQYdM9g&list=PLvZ-6oCr-OhtoV890RuF0pq_wBnLjWPrI)
+[RA - April 2016, SoScared 1v1 Red Alert Global League SeasonOne 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531)
 
-
-
+[Map Competition - April 2016 - June 2016, NoobMapMaker's Map Design Contest](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&p=295486#295486)
+* $70 prize pool: $40 for nr.1, $20 for nr.2 and $10 for random category winner
+* The Thread with [all submissions](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19525)
 
 
 
