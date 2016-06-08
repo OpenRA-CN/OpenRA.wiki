@@ -1,29 +1,29 @@
 ToDo : Add OpenRA-version, officials, participants(playernames/teamnames), brackets, results,stream/video-links, replay-source
 
-History/References :
+**History/References :**
 
-**[RA - September 2012, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=15998)**
+[RA - September 2012, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=15998)**
 
 [RA - October 2012, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16019)
 
 [RA - June 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16291)
 
--release-20130514
+*release-20130514
 
 [TD - October 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16340)
 
--playtest-20131026-2
+*playtest-20131026-2
 
 [RA - February 2014, Ripsn Big Team Tournament
 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16429), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16462), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16463)
 
--release-20131223
+*release-20131223
 
 [RA - August 2014, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16650)
 
 [RA - August 2015, Ripsn Team FFA Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=18182)
 
--release-20150614
+*release-20150614
 
 [RA - November 2015, Ripsn Big Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19058)
 
