@@ -17,20 +17,20 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 
 * release-20120603 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20120603)
 * Map: Haos Ridges
-* Winner: Nukem, Overkill (Lone Star)
+* :trophy: Nukem, Overkill (Lone Star)
 
 [RA - October 2012, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16019)
 
 * release-20121019
 * Map : Forest Path 
-* Winner: Buddha
+* :trophy: Buddha
 
 [RA - June 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16291)
 
 * release-20130514 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20130514)
 * [Brackets](http://imgur.com/lDHRonD)
 * [Partial coverage by Hamb](https://www.twitch.tv/h4mb/profile/highlights)
-* Winner: Ripley, ScottNz (Iron Curtain)
+* :trophy: Ripley, ScottNz (Iron Curtain)
 
 [TD - October 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16340)
 
@@ -43,11 +43,11 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 * [Rider Rockon coverage of several games](https://www.youtube.com/user/RiderRockon/search?query=Big+Team)
 * [Partial coverage by Hamb](https://www.twitch.tv/h4mb/profile/highlights)
 * SoScared's [Big Team Tournament Highlights](https://www.youtube.com/playlist?list=PLvZ-6oCr-OhsBwn0NYvbj_jc38yhQ_onM)
-* Winner: Chrisf, Clemb, dn, Donb, Fleringe, Jurryaany, Klaas, Nomad, Nukem, Smilex, SoScared, Stex, Temeez, TheTenthWave, Whoopz, Wood Ox (Nukem)
+* :trophy: Chrisf, Clemb, dn, Donb, Fleringe, Jurryaany, Klaas, Nomad, Nukem, Smilex, SoScared, Stex, Temeez, TheTenthWave, Whoopz, Wood Ox (Nukem)
 
 [RA - August 2014, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16650)
 
-* Winner: Kriess
+* :trophy: Kriess
 
 [RA - August 2015, Ripsn Team FFA Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=18182)
 
@@ -58,13 +58,13 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 
 * FiveAces' [Mission Briefing](https://www.youtube.com/watch?v=WwWphjCEGjo)
 * Hamb's [American timeslot coverage](https://www.twitch.tv/h4mb/profile/highlights)
-* Winner: Amphy, Anjew, Barf, Chamberlain, Donald Trump, Gatekeeper, Norman, Seany, Kinch, Kyrylo (Kyrylo)
+* :trophy: Amphy, Anjew, Barf, Chamberlain, Donald Trump, Gatekeeper, Norman, Seany, Kinch, Kyrylo (Kyrylo)
 
 [RA - November 2015, SoScared Red Alert European 1v1 League (RA:EL)](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19040&start=0&postdays=0&postorder=asc&highlight=)
 * $50 prizemoney for nr.1
 * Maps: Warwind, Sidestep, Tabula Rasa, Interior Halls, Dual Vegetation, Interference, Behind The Veil 1v1, Cold Front 1v1 
 * SoScared's Twitch [Highlights](https://www.twitch.tv/soscared/profile/highlights) and SoScared's [Youtube RA:EL playlist](https://www.youtube.com/watch?v=PBbUsQYdM9g&list=PLvZ-6oCr-OhtoV890RuF0pq_wBnLjWPrI)
-* Winner: FiveAces
+* :trophy: FiveAces
 
 [RA - November21 2015, Spy North American 1v1 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19101)
 * Playlist 1 with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPWsjSDk-lF3XPnbHLtgLa4k)
@@ -89,7 +89,7 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 * $200 Prize pool + Steam game, $120 for team nr.1 and $80 for team nr.2
 * FiveAces' [Announcement Video](https://www.youtube.com/watch?v=Y5IDhShbDNI) + [Youtube Tag Team playlist](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7)
 * Hecthor DoomHammer's [coverage on Youtube](https://www.youtube.com/user/MasterHammersman/search?query=Tag+Team)
-* Winner: Barf & Frame Limiter (Amholes)
+* :trophy: Barf & Frame Limiter (Amholes)
 
 [RA - April 2016, SoScared 1v1 Red Alert Global League (RAGL)Season 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531)
 * $275 prize pool: $225 for the Master league (#1: $145, #2: $55, #3: $25), $40 for the Minion League (#1: $30, #2: $10) + $10 for the play of the season
