@@ -13,7 +13,7 @@ RA - August 2011, Ihptru/OraBot Summer Tournament
 * orabot-command to assign teams randomly
 
 
-[RA - September 2012, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=15998)
+**[RA - September 2012, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=15998)**
 
 * Version: release-20120603 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20120603)
 * Player: 23
