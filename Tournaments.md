@@ -47,6 +47,7 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 * [Early rounds recap](https://www.youtube.com/watch?v=mEfb9cjgOa8) by SoScared & FiveAces + [Finals Livestream](https://www.youtube.com/watch?v=lNxbmSDeqOw)
 
 [RA - November 2015, Ripsn Big Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19058)
+
 * FiveAces' [Mission Briefing](https://www.youtube.com/watch?v=WwWphjCEGjo)
 * Hamb's [American timeslot coverage](https://www.twitch.tv/h4mb/profile/highlights)
 * Team Kyrylo vs Team FiveAces, Winner: Team Kyrylo with 31 - 30 points
