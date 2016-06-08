@@ -75,24 +75,30 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 * :trophy: FiveAces
 
 [RA - November21 2015, Spy North American 1v1 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19101)
+* Player: 4
 * Playlist 1 with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPWsjSDk-lF3XPnbHLtgLa4k)
 
 [RA - December5 2015, Spy North American 1v1 Tournament 2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19139)
+* Player: 5
 * Playlist 2 with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPVk6gGiF9430kg8SrQ_AXrl)
 
 [RA - December12 2015, Spy North American 1v1 Tournament 3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19192)
+* Player: 4
 * Playlist 3 with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPU274jvEWH53SG-tXsxj2Bl)
 
 [RA - December19 2015, Spy North American 1v1 Tournament 4](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19204)
+* Player: 4
 * Playlist 4 with [Full coverage by Matthew Nguyen](https://www.youtube.com/watch?v=ZuT8okrL8l0&list=PLMZem7zgfGPWJJNcmTo-bpj_yhmfaqaj4)
 
 [RA - January2 2016, Spy North American 1v1 Tournament 5](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19286)
+* Player: 4
 * Playlist 5 with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPXrl3_LLjF9_vQE6-o8wGVY)
 
 [RA - January16 2016, Spy North American 1v1 Tournament 6](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19321)
+* Player: 4
 
 [TD - January 2016, Anjew 1v1 Tiberium Dawn 1v1 League](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19374)
-
+* Player: 17
 [Mixed - March 2016, Ripsn 2v2 Tag Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19414)
 * Player: 24
 * $200 Prize pool + Steam game, $120 for team nr.1 and $80 for team nr.2
