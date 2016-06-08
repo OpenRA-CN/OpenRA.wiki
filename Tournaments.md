@@ -31,6 +31,7 @@ ToDo : Add OpenRA-version, officials, participants(playernames/teamnames), resul
 
 * Version: playtest-20131026-2
 * Player: 12
+* :trophy: Norman, OsamaBinladen (Dogs)
 
 **[RA - February 2014, Ripsn Big Team Tournament
 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16429), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16462), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16463)**
