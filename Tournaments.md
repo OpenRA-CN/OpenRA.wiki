@@ -63,7 +63,7 @@ ToDo : Add OpenRA-version, officials, participants(playernames/teamnames), resul
 * Cast: [SoScared](https://www.twitch.tv/soscared/profile/highlights) and SoScared's [Youtube RA:EL playlist](https://www.youtube.com/watch?v=PBbUsQYdM9g&list=PLvZ-6oCr-OhtoV890RuF0pq_wBnLjWPrI)
 * :trophy: FiveAces
 
-**[RA - November-January 2015/2016, Spy North American 1v1 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19101), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19139)[3], (http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19192)[4], (http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19204)[5], (http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19286)[6], (http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19321)**
+**[RA - November-January 2015/2016, Spy North American 1v1 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19101), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19139), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19192), [4](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19204), [5](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19286), [6](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19321)**
 * Player: 4-5
 * Cast: [Matthew Nguyen](https://www.youtube.com/channel/UCVqheuBX5vVlVOhRDEaOt6A/playlists)
 
