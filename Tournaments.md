@@ -2,9 +2,9 @@ ToDo : Add OpenRA-version, officials, participants(playernames/teamnames), brack
 
 **History/References :**
 
-RA - Probably 2011 by Ripsn
+RA - Probably 2011, 1-2 Tournaments by Ripsn
 
-* No Information (no Irc-logging
+* No Information (Irc-logs do not exist)
 
 [RA - August 2011, Ihptru/OraBot Summer Tournament ??](http://logs.openra.net/?year=2011&month=08&day=13#01:38:08)
 
