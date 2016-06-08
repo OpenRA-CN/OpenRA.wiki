@@ -60,7 +60,7 @@ ToDo : Add OpenRA-version, officials, participants(playernames/teamnames), resul
 * Player: 6
 * Prices: $50
 * Maps: Warwind, Sidestep, Tabula Rasa, Interior Halls, Dual Vegetation, Interference, Behind The Veil 1v1, Cold Front 1v1 
-* Cast: [SoScared](https://www.twitch.tv/soscared/profile/highlights) and SoScared's [Youtube RA:EL playlist](https://www.youtube.com/watch?v=PBbUsQYdM9g&list=PLvZ-6oCr-OhtoV890RuF0pq_wBnLjWPrI)
+* Cast: [SoScared](https://www.twitch.tv/soscared/profile/highlights)
 * :trophy: FiveAces
 
 **[RA - November-January 2015/2016, Spy North American 1v1 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19101), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19139), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19192), [4](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19204), [5](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19286), [6](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19321)**
