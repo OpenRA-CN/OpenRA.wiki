@@ -39,6 +39,7 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 * [Partial coverage by Hamb](https://www.twitch.tv/h4mb/profile/highlights)
 * SoScared's [Big Team Tournament Highlights](https://www.youtube.com/playlist?list=PLvZ-6oCr-OhsBwn0NYvbj_jc38yhQ_onM)
 * Winner: Chrisf, Clemb, dn, Donb, Fleringe, Jurryaany, Klaas, Nomad, Nukem, Smilex, SoScared, Stex, Temeez, TheTenthWave, Whoopz, Wood Ox(Nukem)
+
 [RA - August 2014, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16650)
 
 [RA - August 2015, Ripsn Team FFA Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=18182)
