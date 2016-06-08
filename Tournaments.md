@@ -84,6 +84,7 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 
 [RA - April 2016, SoScared 1v1 Red Alert Global League (RAGL)Season 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531)
 * $275 prize pool: $225 for the Master league (#1: $145, #2: $55, #3: $25), $40 for the Minion League (#1: $30, #2: $10) + $10 for the play of the season
+* Map pool: Behind The Veil, Dual Cold Front, Dual Vegetation, Forest Path, Keep Off The Grass 2, Northwest Passage, Ore Lord, Sidestep, Singles, Tournament Island, Warwind, Winter Storm
 * SoScared's Youtube [RA:GL video's](https://www.youtube.com/user/SoScared101/search?query=global)
 
 [Map Competition - April 2016 - June 2016, NoobMapMaker's Map Design Contest](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&p=295486#295486)
