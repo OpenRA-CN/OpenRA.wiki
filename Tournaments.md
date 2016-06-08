@@ -28,7 +28,7 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 * release-20130514 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20130514)
 * [Brackets](http://imgur.com/lDHRonD)
 * [Partial coverage by Hamb](https://www.twitch.tv/h4mb/profile/highlights)
-* Winner: -needs to be verified (A-Team, Lone Star or Iron Curtain)
+* Winner: Ripley, ScottNz (Iron Curtain)
 
 [TD - October 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16340)
 
