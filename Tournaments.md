@@ -22,7 +22,7 @@ RA - August 2011, Ihptru/OraBot Summer Tournament
 
 [RA - October 2012, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16019)
 
-* Version: release-20121019
+* Version: release-20121019 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20121019)
 * Player: 12
 * Maps: Forest Path 
 * :trophy: Buddha
