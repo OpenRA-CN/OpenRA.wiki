@@ -54,7 +54,7 @@ ToDo : Add OpenRA-version, officials, participants(playernames/teamnames), resul
 
 * Player: 22
 * Cast: [FiveAces](https://www.youtube.com/watch?v=WwWphjCEGjo), [Hamb](https://www.twitch.tv/h4mb/profile/highlights)
-* :trophy: Amphy, Anjew, Barf, Chamberlain, Donald Trump, Gatekeeper, Norman, Seany, Kinch, Kyrylo (Kyrylo)
+* :trophy: Amphy, Anjew, Barf, Chamberlain, Donald Trump, Gatekeeper, Murto the Ray, Seany, Kinch, Kyrylo (Kyrylo)
 
 **[RA - November 2015, SoScared Red Alert European 1v1 League (RA:EL)](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19040&start=0&postdays=0&postorder=asc&highlight=)**
 * Player: 6
