@@ -42,6 +42,7 @@ ToDo : Add OpenRA-version, officials, participants(playernames/teamnames), resul
 
 **[RA - August 2014, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16650)**
 * Player: 15
+* Maps: Bloody Delta, Forest Path, Keep off the Grass 2, Man to Man, Singles, Styrian mountains, East vs West, Tournament Island, Bad neighbours, Puddles Reduxe
 * :trophy: Kriess
 
 **[RA - August 2015, Ripsn Team FFA Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=18182)**
