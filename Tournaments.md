@@ -52,7 +52,9 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 
 [RA - November 2015, SoScared Red Alert European League (RA:EL)](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19040&start=0&postdays=0&postorder=asc&highlight=)
 * $50 prizemoney for nr.1
+* Maps: Warwind, Sidestep, Tabula Rasa, Interior Halls, Dual Vegetation, Interference, Behind The Veil 1v1, Cold Front 1v1 
 * SoScared's Twitch [Highlights](https://www.twitch.tv/soscared/profile/highlights) and SoScared's [Youtube RA:EL playlist](https://www.youtube.com/watch?v=PBbUsQYdM9g&list=PLvZ-6oCr-OhtoV890RuF0pq_wBnLjWPrI)
+* Winner: FiveAces
 
 [RA - November21 2015, Spy North American 1v1 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19101)
 * Playlist 1 with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPWsjSDk-lF3XPnbHLtgLa4k)
@@ -77,13 +79,15 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 * $200 Prize pool + Steam game, $120 for team nr.1 and $80 for team nr.2
 * FiveAces' [Announcement Video](https://www.youtube.com/watch?v=Y5IDhShbDNI) + [Youtube Tag Team playlist](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7)
 * Hecthor DoomHammer's [coverage on Youtube](https://www.youtube.com/user/MasterHammersman/search?query=Tag+Team)
+* Final: Amholes (Barf & Frame Limiter) vs Prizefighters (Amphy & Anjew). Winner: Amholes
 
-[RA - April 2016, SoScared 1v1 Red Alert Global League SeasonOne 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531)
+[RA - April 2016, SoScared 1v1 Red Alert Global League (RAGL)Season 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531)
+* $275 prize pool: $225 for the Master league (#1: $145, #2: $55, #3: $25), $40 for the Minion League (#1: $30, #2: $10) + $10 for the play of the season
+* SoScared's Youtube [RA:GL video's](https://www.youtube.com/user/SoScared101/search?query=global)
 
 [Map Competition - April 2016 - June 2016, NoobMapMaker's Map Design Contest](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&p=295486#295486)
 * $70 prize pool: $40 for nr.1, $20 for nr.2 and $10 for random category winner
 * The Thread with [all submissions](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19525)
-
 
 
 
