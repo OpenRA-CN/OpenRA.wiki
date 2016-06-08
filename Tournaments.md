@@ -2,13 +2,8 @@ ToDo : Add OpenRA-version, officials, participants(playernames/teamnames), resul
 
 **RA - probably 2011, 1-2 tournaments by Ripsn**
 
-* No Information (Irc-logs do not exist)
-
 
 **RA - August 2011, Ihptru/OraBot Summer Tournament**
-
-* No Information other then from Irc-logs
-* orabot-command to assign teams randomly
 
 
 **[RA - September 2012, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=15998)**
