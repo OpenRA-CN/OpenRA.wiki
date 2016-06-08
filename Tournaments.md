@@ -78,7 +78,7 @@ ToDo : Add OpenRA-version, officials, participants(playernames/teamnames), resul
 * Cast: [FiveAces](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7), [Hecthor DoomHammer](https://www.youtube.com/user/MasterHammersman/search?query=Tag+Team)
 * :trophy: Barf & Frame Limiter (Amholes)
 
-**[RA - April 2016, SoScared 1v1 Red Alert Global League (RAGL)Season 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531)**
+**[RA - April 2016, SoScared 1v1 Red Alert Global League (RAGL)SeasonOne 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531)**
 * Version: release-20151224 / release-20160508
 * Player: 36
 * Prices: $275
