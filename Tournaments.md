@@ -16,18 +16,21 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 [RA - September 2012, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=15998)
 
 * release-20120603 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20120603)
+* Player: 23
 * Map: Haos Ridges
 * :trophy: Nukem, Overkill (Lone Star)
 
 [RA - October 2012, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16019)
 
 * release-20121019
+* Player: 12
 * Map : Forest Path 
 * :trophy: Buddha
 
 [RA - June 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16291)
 
 * release-20130514 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20130514)
+* Player: 16
 * [Brackets](http://imgur.com/lDHRonD)
 * [Partial coverage by Hamb](https://www.twitch.tv/h4mb/profile/highlights)
 * :trophy: Ripley, ScottNz (Iron Curtain)
@@ -35,18 +38,20 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 [TD - October 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16340)
 
 * playtest-20131026-2
+* Player: 12
 
 [RA - February 2014, Ripsn Big Team Tournament
 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16429), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16462), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16463)
 
 * release-20131223
+* Player: 32
 * [Rider Rockon coverage of several games](https://www.youtube.com/user/RiderRockon/search?query=Big+Team)
 * [Partial coverage by Hamb](https://www.twitch.tv/h4mb/profile/highlights)
 * SoScared's [Big Team Tournament Highlights](https://www.youtube.com/playlist?list=PLvZ-6oCr-OhsBwn0NYvbj_jc38yhQ_onM)
 * :trophy: Chrisf, Clemb, dn, Donb, Fleringe, Jurryaany, Klaas, Nomad, Nukem, Smilex, SoScared, Stex, Temeez, TheTenthWave, Whoopz, Wood Ox (Nukem)
 
 [RA - August 2014, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16650)
-
+* Player: 15
 * :trophy: Kriess
 
 [RA - August 2015, Ripsn Team FFA Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=18182)
@@ -57,6 +62,7 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 
 [RA - November 2015, Ripsn Big Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19058)
 
+* Player: 22
 * FiveAces' [Mission Briefing](https://www.youtube.com/watch?v=WwWphjCEGjo)
 * Hamb's [American timeslot coverage](https://www.twitch.tv/h4mb/profile/highlights)
 * :trophy: Amphy, Anjew, Barf, Chamberlain, Donald Trump, Gatekeeper, Norman, Seany, Kinch, Kyrylo (Kyrylo)
