@@ -7,7 +7,7 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 * No Information (Irc-logs do not exist)
 
 
-[RA - August 2011, Ihptru/OraBot Summer Tournament ??](http://logs.openra.net/?year=2011&month=08&day=13#01:38:08)
+RA - August 2011, Ihptru/OraBot Summer Tournament
 
 * No Information other then from Irc-logs
 * orabot-command to assign teams randomly
