@@ -45,6 +45,8 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 
 [RA - August 2014, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16650)
 
+* Winner: Kriess
+
 [RA - August 2015, Ripsn Team FFA Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=18182)
 
 * release-20150614
