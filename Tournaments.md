@@ -32,7 +32,7 @@ RA - August 2011, Ihptru/OraBot Summer Tournament
 * Version: release-20130514 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20130514)
 * Player: 16
 * [Brackets](http://imgur.com/lDHRonD)
-* Cast: Hamb ([twitch])(https://www.twitch.tv/h4mb/profile/highlights)
+* Cast: Hamb [twitch](https://www.twitch.tv/h4mb/profile/highlights)
 * :trophy: Ripley, ScottNz (Iron Curtain)
 
 [TD - October 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16340)
