@@ -88,9 +88,6 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 * Map pool: Behind The Veil, Dual Cold Front, Dual Vegetation, Forest Path, Keep Off The Grass 2, Northwest Passage, Ore Lord, Sidestep, Singles, Tournament Island, Warwind, Winter Storm
 * SoScared's Youtube [RA:GL video's](https://www.youtube.com/user/SoScared101/search?query=global)
 
-[Map Competition - April 2016 - June 2016, NoobMapMaker's Map Design Contest](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&p=295486#295486)
-* $70 prize pool: $40 for nr.1, $20 for nr.2 and $10 for random category winner
-* The Thread with [all submissions](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19525)
 
 
 
