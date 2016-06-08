@@ -14,18 +14,21 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 [RA - September 2012, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=15998)
 
 * release-20120603 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20120603)
-* Map : Haos Ridges
+* Map: Haos Ridges
+* Winner: Nukem, Overkill (Lone Star)
 
 [RA - October 2012, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16019)
 
 * release-20121019
 * Map : Forest Path 
+* Winner: Buddha
 
 [RA - June 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16291)
 
 * release-20130514 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20130514)
 * [Brackets](http://imgur.com/lDHRonD)
 * [Partial coverage by Hamb](https://www.twitch.tv/h4mb/profile/highlights)
+* Winner: -needs to be verified (A-Team, Lone Star or Iron Curtain)
 
 [TD - October 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16340)
 
