@@ -15,21 +15,21 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 
 [RA - September 2012, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=15998)
 
-* release-20120603 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20120603)
+* Version: release-20120603 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20120603)
 * Player: 23
 * Map: Haos Ridges
 * :trophy: Nukem, Overkill (Lone Star)
 
 [RA - October 2012, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16019)
 
-* release-20121019
+* Version: release-20121019
 * Player: 12
 * Map : Forest Path 
 * :trophy: Buddha
 
 [RA - June 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16291)
 
-* release-20130514 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20130514)
+* Version: release-20130514 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20130514)
 * Player: 16
 * [Brackets](http://imgur.com/lDHRonD)
 * [Partial coverage by Hamb](https://www.twitch.tv/h4mb/profile/highlights)
@@ -37,13 +37,13 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 
 [TD - October 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16340)
 
-* playtest-20131026-2
+* Version: playtest-20131026-2
 * Player: 12
 
 [RA - February 2014, Ripsn Big Team Tournament
 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16429), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16462), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16463)
 
-* release-20131223
+* Version: release-20131223
 * Player: 32
 * [Rider Rockon coverage of several games](https://www.youtube.com/user/RiderRockon/search?query=Big+Team)
 * [Partial coverage by Hamb](https://www.twitch.tv/h4mb/profile/highlights)
@@ -56,7 +56,7 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 
 [RA - August 2015, Ripsn Team FFA Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=18182)
 
-* release-20150614
+* Version: release-20150614
 * [Early rounds recap](https://www.youtube.com/watch?v=mEfb9cjgOa8) by SoScared & FiveAces + [Finals Livestream](https://www.youtube.com/watch?v=lNxbmSDeqOw)
 * :trophy: Amphy, Magic Hat (Amphy)
 
@@ -108,6 +108,7 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 * :trophy: Barf & Frame Limiter (Amholes)
 
 [RA - April 2016, SoScared 1v1 Red Alert Global League (RAGL)Season 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531)
+* Version: release-20151224 / release-20160508
 * Player: 36
 * $275 prize pool: $225 for the Master league (#1: $145, #2: $55, #3: $25), $40 for the Minion League (#1: $30, #2: $10) + $10 for the play of the season
 * Map pool: Behind The Veil, Dual Cold Front, Dual Vegetation, Forest Path, Keep Off The Grass 2, Northwest Passage, Ore Lord, Sidestep, Singles, Tournament Island, Warwind, Winter Storm
