@@ -53,6 +53,7 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 
 * release-20150614
 * [Early rounds recap](https://www.youtube.com/watch?v=mEfb9cjgOa8) by SoScared & FiveAces + [Finals Livestream](https://www.youtube.com/watch?v=lNxbmSDeqOw)
+* :trophy: Amphy, Magic Hat (Amphy)
 
 [RA - November 2015, Ripsn Big Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19058)
 
