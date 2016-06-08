@@ -68,6 +68,7 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 * :trophy: Amphy, Anjew, Barf, Chamberlain, Donald Trump, Gatekeeper, Norman, Seany, Kinch, Kyrylo (Kyrylo)
 
 [RA - November 2015, SoScared Red Alert European 1v1 League (RA:EL)](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19040&start=0&postdays=0&postorder=asc&highlight=)
+* Player: 6
 * $50 prizemoney for nr.1
 * Maps: Warwind, Sidestep, Tabula Rasa, Interior Halls, Dual Vegetation, Interference, Behind The Veil 1v1, Cold Front 1v1 
 * SoScared's Twitch [Highlights](https://www.twitch.tv/soscared/profile/highlights) and SoScared's [Youtube RA:EL playlist](https://www.youtube.com/watch?v=PBbUsQYdM9g&list=PLvZ-6oCr-OhtoV890RuF0pq_wBnLjWPrI)
@@ -93,12 +94,14 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 [TD - January 2016, Anjew 1v1 Tiberium Dawn 1v1 League](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19374)
 
 [Mixed - March 2016, Ripsn 2v2 Tag Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19414)
+* Player: 24
 * $200 Prize pool + Steam game, $120 for team nr.1 and $80 for team nr.2
 * FiveAces' [Announcement Video](https://www.youtube.com/watch?v=Y5IDhShbDNI) + [Youtube Tag Team playlist](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7)
 * Hecthor DoomHammer's [coverage on Youtube](https://www.youtube.com/user/MasterHammersman/search?query=Tag+Team)
 * :trophy: Barf & Frame Limiter (Amholes)
 
 [RA - April 2016, SoScared 1v1 Red Alert Global League (RAGL)Season 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531)
+* Player: 36
 * $275 prize pool: $225 for the Master league (#1: $145, #2: $55, #3: $25), $40 for the Minion League (#1: $30, #2: $10) + $10 for the play of the season
 * Map pool: Behind The Veil, Dual Cold Front, Dual Vegetation, Forest Path, Keep Off The Grass 2, Northwest Passage, Ore Lord, Sidestep, Singles, Tournament Island, Warwind, Winter Storm
 * SoScared's Youtube [RA:GL video's](https://www.youtube.com/user/SoScared101/search?query=global)
