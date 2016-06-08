@@ -36,6 +36,7 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 
 * release-20131223
 * [Rider Rockon coverage of several games](https://www.youtube.com/user/RiderRockon/search?query=Big+Team)
+* [Partial coverage by Hamb](https://www.twitch.tv/h4mb/profile/highlights)
 
 [RA - August 2014, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16650)
 
@@ -46,12 +47,13 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 
 [RA - November 2015, Ripsn Big Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19058)
 * SoScared's [Big Team Tournament Highlights](https://www.youtube.com/user/SoScared101/search?query=BTT)
+* Hamb's [American timeslot coverage](https://www.twitch.tv/h4mb/profile/highlights)
 
 [RA - November21 2015, Spy North American 1v1 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19101)
-* Playlist with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPVk6gGiF9430kg8SrQ_AXrl)
+* Playlist with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPWsjSDk-lF3XPnbHLtgLa4k)
 
 [RA - December5 2015, Spy North American 1v1 Tournament 2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19139)
-* Playlist with [Full coverage by Matthew Nguyen](https://www.youtube.com/watch?v=ZuT8okrL8l0&list=PLMZem7zgfGPWJJNcmTo-bpj_yhmfaqaj4)
+* Playlist with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPVk6gGiF9430kg8SrQ_AXrl)
 
 [RA - December12 2015, Spy North American 1v1 Tournament 3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19192)
 * Playlist with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPU274jvEWH53SG-tXsxj2Bl)
@@ -60,7 +62,7 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 * Playlist with [Full coverage by Matthew Nguyen](https://www.youtube.com/watch?v=ZuT8okrL8l0&list=PLMZem7zgfGPWJJNcmTo-bpj_yhmfaqaj4)
 
 [RA - January2 2016, Spy North American 1v1 Tournament 5](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19286)
-* Playlist with [Full coverage by Matthew Nguyen](https://www.youtube.com/watch?v=WrmJ7cUeKrk&list=PLMZem7zgfGPXrl3_LLjF9_vQE6-o8wGVY)
+* Playlist with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPXrl3_LLjF9_vQE6-o8wGVY)
 
 [RA - January16 2016, Spy North American 1v1 Tournament 6](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19321)
 
