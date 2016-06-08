@@ -25,6 +25,7 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 
 * release-20130514 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20130514)
 * [Brackets](http://imgur.com/lDHRonD)
+* [Partial coverage by Hamb](https://www.twitch.tv/h4mb/profile/highlights)
 
 [TD - October 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16340)
 
@@ -34,33 +35,43 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16429), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16462), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16463)
 
 * release-20131223
+* [Rider Rockon coverage of several games](https://www.youtube.com/user/RiderRockon/search?query=Big+Team)
 
 [RA - August 2014, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16650)
 
 [RA - August 2015, Ripsn Team FFA Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=18182)
 
 * release-20150614
+* [Early rounds recap](https://www.youtube.com/watch?v=mEfb9cjgOa8) by SoScared & FiveAces + [Finals Livestream](https://www.youtube.com/watch?v=lNxbmSDeqOw)
 
 [RA - November 2015, Ripsn Big Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19058)
+* SoScared's [Big Team Tournament Highlights](https://www.youtube.com/user/SoScared101/search?query=BTT)
 
-[RA - November21 2015, Spy North American 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19101)
+[RA - November21 2015, Spy North American 1v1 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19101)
+* Playlist with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPVk6gGiF9430kg8SrQ_AXrl)
 
-[RA - December5 2015, Spy North American 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19139)
+[RA - December5 2015, Spy North American 1v1 Tournament 2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19139)
+* Playlist with [Full coverage by Matthew Nguyen](https://www.youtube.com/watch?v=ZuT8okrL8l0&list=PLMZem7zgfGPWJJNcmTo-bpj_yhmfaqaj4)
 
-[RA - December12 2015, Spy North American 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19192)
+[RA - December12 2015, Spy North American 1v1 Tournament 3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19192)
+* Playlist with [Full coverage by Matthew Nguyen](https://www.youtube.com/playlist?list=PLMZem7zgfGPU274jvEWH53SG-tXsxj2Bl)
 
-[RA - December19 2015, Spy North American 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19204)
+[RA - December19 2015, Spy North American 1v1 Tournament 4](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19204)
+* Playlist with [Full coverage by Matthew Nguyen](https://www.youtube.com/watch?v=ZuT8okrL8l0&list=PLMZem7zgfGPWJJNcmTo-bpj_yhmfaqaj4)
 
-[RA - January2 2016, Spy North American 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19286)
+[RA - January2 2016, Spy North American 1v1 Tournament 5](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19286)
+* Playlist with [Full coverage by Matthew Nguyen](https://www.youtube.com/watch?v=WrmJ7cUeKrk&list=PLMZem7zgfGPXrl3_LLjF9_vQE6-o8wGVY)
 
-[RA - January16 2016, Spy North American 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19321)
+[RA - January16 2016, Spy North American 1v1 Tournament 6](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19321)
 
 [TD - January 2016, Anjew 1v1 Tiberium Dawn 1v1 League](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19374)
 
 [Mixed - March 2016 Ripsn 2v2 Tag Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19414)
+* Hecthor DoomHammer's [coverage on Youtube](https://www.youtube.com/user/MasterHammersman/search?query=Tag+Team)
+* FiveAces' [Youtube Tag Team playlist](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7)
 
 [RA - April 2016 SoScared 1v1 Red Alert Global League SeasonOne 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531)
-
+* SoScared's Twitch [Highlights](https://www.twitch.tv/soscared/profile/highlights) and SoScared's [Youtube RA:EL playlist](https://www.youtube.com/watch?v=PBbUsQYdM9g&list=PLvZ-6oCr-OhtoV890RuF0pq_wBnLjWPrI)
 
 
 
