@@ -17,14 +17,14 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 
 * Version: release-20120603 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20120603)
 * Player: 23
-* Map: Haos Ridges
+* Maps: Haos Ridges
 * :trophy: Nukem, Overkill (Lone Star)
 
 [RA - October 2012, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16019)
 
 * Version: release-20121019
 * Player: 12
-* Map : Forest Path 
+* Maps: Forest Path 
 * :trophy: Buddha
 
 [RA - June 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16291)
@@ -111,7 +111,7 @@ RA - probably 2011, 1-2 tournaments by Ripsn
 * Version: release-20151224 / release-20160508
 * Player: 36
 * $275 prize pool: $225 for the Master league (#1: $145, #2: $55, #3: $25), $40 for the Minion League (#1: $30, #2: $10) + $10 for the play of the season
-* Map pool: Behind The Veil, Dual Cold Front, Dual Vegetation, Forest Path, Keep Off The Grass 2, Northwest Passage, Ore Lord, Sidestep, Singles, Tournament Island, Warwind, Winter Storm
+* Maps: Behind The Veil, Dual Cold Front, Dual Vegetation, Forest Path, Keep Off The Grass 2, Northwest Passage, Ore Lord, Sidestep, Singles, Tournament Island, Warwind, Winter Storm
 * SoScared's Youtube [RA:GL video's](https://www.youtube.com/user/SoScared101/search?query=global)
 
 
