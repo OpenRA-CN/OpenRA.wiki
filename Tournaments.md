@@ -57,6 +57,7 @@ ToDo : Add OpenRA-version, officials, participants(playernames/teamnames), resul
 * :trophy: Amphy, Anjew, Barf, Chamberlain, Donald Trump, Gatekeeper, Murto the Ray, Norman(disqualified), Seany, Kinch, Kyrylo (Kyrylo)
 
 **[RA - November 2015, SoScared Red Alert European 1v1 League (RA:EL)](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19040&start=0&postdays=0&postorder=asc&highlight=)**
+* Version: latest_release at this time (edit)
 * Player: 6
 * Prices: $50
 * Maps: Warwind, Sidestep, Tabula Rasa, Interior Halls, Dual Vegetation, Interference, Behind The Veil 1v1, Cold Front 1v1 
@@ -73,6 +74,7 @@ ToDo : Add OpenRA-version, officials, participants(playernames/teamnames), resul
 * :trophy: ACM
 
 **[Mixed - March 2016, Ripsn 2v2 Tag Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19414)**
+* Version: release-20151224 
 * Player: 24
 * Prices: $200, Steam game
 * Cast: [FiveAces](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7), [Hecthor DoomHammer](https://www.youtube.com/user/MasterHammersman/search?query=Tag+Team)
