@@ -9,40 +9,40 @@ ToDo : Add OpenRA-version, officials, participants(playernames/teamnames), resul
 **[RA - September 2012, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=15998)**
 
 * Version: release-20120603 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20120603)
-* Player: 23
+* Players: 23
 * Maps: Haos Ridges
 * :trophy: Nukem, Overkill (Lone Star)
 
 **[RA - October 2012, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16019)**
 
 * Version: release-20121019 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20121019)
-* Player: 12
+* Players: 12
 * Maps: Forest Path 
 * :trophy: Buddha
 
 **[RA - June 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16291)**
 
 * Version: release-20130514 [changelog](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20130514)
-* Player: 16
+* Players: 16
 * Cast: [Hamb](https://www.twitch.tv/h4mb/profile/highlights)
 * :trophy: Ripley, ScottNz (Iron Curtain)
 
 **[TD - October 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16340)**
 
 * Version: playtest-20131026-2
-* Player: 12
+* Players: 12
 * :trophy: Norman, OsamaBinladen (Dogs)
 
 **[RA - February 2014, Ripsn Big Team Tournament
 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16429), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16462), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16463)**
 
 * Version: release-20131223
-* Player: 32
+* Players: 32
 * Cast: [Rider Rockon](https://www.youtube.com/user/RiderRockon/search?query=Big+Team), [Hamb](https://www.twitch.tv/h4mb/profile/highlights), [SoScared](https://www.youtube.com/playlist?list=PLvZ-6oCr-OhsBwn0NYvbj_jc38yhQ_onM)
 * :trophy: Chrisf, Clemb, dn, Donb, Fleringe, Jurryaany, Klaas, Nomad, Nukem, Smilex, SoScared, Stex, Temeez, TheTenthWave, Whoopz, Wood Ox (Nukem)
 
 **[RA - August 2014, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16650)**
-* Player: 15
+* Players: 15
 * Maps: Bloody Delta, Forest Path, Keep off the Grass 2, Man to Man, Singles, Styrian mountains, East vs West, Tournament Island, Bad neighbours, Puddles Reduxe
 * :trophy: Kriess
 
@@ -54,37 +54,37 @@ ToDo : Add OpenRA-version, officials, participants(playernames/teamnames), resul
 
 **[RA - November 2015, Ripsn Big Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19058)**
 
-* Player: 22
+* Players: 22
 * Cast: [FiveAces](https://www.youtube.com/watch?v=WwWphjCEGjo), [Hamb](https://www.twitch.tv/h4mb/profile/highlights)
 * :trophy: Amphy, Anjew, Barf, Chamberlain, Donald Trump, Gatekeeper, Murto the Ray, Norman(disqualified), Seany, Kinch, Kyrylo (Kyrylo)
 
 **[RA - November 2015, SoScared Red Alert European 1v1 League (RA:EL)](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19040&start=0&postdays=0&postorder=asc&highlight=)**
 * Version: latest_release at this time (edit)
-* Player: 6
+* Players: 6
 * Prices: $50
 * Maps: Warwind, Sidestep, Tabula Rasa, Interior Halls, Dual Vegetation, Interference, Behind The Veil 1v1, Cold Front 1v1 
 * Cast: [SoScared](https://www.twitch.tv/soscared/profile/highlights)
 * :trophy: FiveAces
 
 **[RA - November-January 2015/2016, Spy North American 1v1 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19101), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19139), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19192), [4](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19204), [5](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19286), [6](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19321)**
-* Player: 4-5
+* Players: 4-5
 * Cast: [Matthew Nguyen](https://www.youtube.com/channel/UCVqheuBX5vVlVOhRDEaOt6A/playlists)
 * :trophy: Counterspy, Frame Limiter, Hambarf, klaas, Weeman
 
 **[TD - January 2016, Anjew 1v1 Tiberium Dawn 1v1 League](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19374)**
-* Player: 17
+* Players: 17
 * :trophy: ACM
 
 **[Mixed - March 2016, Ripsn 2v2 Tag Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19414)**
 * Version: release-20151224 
-* Player: 24
+* Players: 24
 * Prices: $200, Steam game
 * Cast: [FiveAces](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7), [Hecthor DoomHammer](https://www.youtube.com/user/MasterHammersman/search?query=Tag+Team)
 * :trophy: Barf & Frame Limiter (Amholes)
 
 **[RA - April 2016, SoScared 1v1 Red Alert Global League (RAGL) Season One 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531)**
 * Version: release-20151224 / release-20160508
-* Player: 36
+* Players: 36
 * Prices: $275
 * Maps: Behind The Veil, Dual Cold Front, Dual Vegetation, Forest Path, Keep Off The Grass 2, Northwest Passage, Ore Lord, Sidestep, Singles, Tournament Island, Warwind, Winter Storm
 * Cast: [SoScared](https://www.youtube.com/user/SoScared101/search?query=global)
