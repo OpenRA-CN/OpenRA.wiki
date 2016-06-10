@@ -1,5 +1,3 @@
-ToDo : Add OpenRA-version, officials, participants(playernames/teamnames), results,stream/video-links, replay-source
-
 **RA - probably 2011, 1-2 tournaments by Ripsn**
 
 
@@ -61,7 +59,7 @@ ToDo : Add OpenRA-version, officials, participants(playernames/teamnames), resul
 **[RA - November 2015, SoScared Red Alert European 1v1 League (RA:EL)](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19040&start=0&postdays=0&postorder=asc&highlight=)**
 * Version: latest_release at this time (edit)
 * Players: 6
-* Prices: $50
+* Prizes: $50
 * Maps: Warwind, Sidestep, Tabula Rasa, Interior Halls, Dual Vegetation, Interference, Behind The Veil 1v1, Cold Front 1v1 
 * Cast: [SoScared](https://www.twitch.tv/soscared/profile/highlights)
 * :trophy: FiveAces
@@ -78,14 +76,14 @@ ToDo : Add OpenRA-version, officials, participants(playernames/teamnames), resul
 **[Mixed - March 2016, Ripsn 2v2 Tag Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19414)**
 * Version: release-20151224 
 * Players: 24
-* Prices: $200, Steam game
+* Prizes: $200, Steam game
 * Cast: [FiveAces](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7), [Hecthor DoomHammer](https://www.youtube.com/user/MasterHammersman/search?query=Tag+Team)
 * :trophy: Barf & Frame Limiter (Amholes)
 
 **[RA - April 2016, SoScared 1v1 Red Alert Global League (RAGL) Season One 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531)**
 * Version: release-20151224 / release-20160508
 * Players: 36
-* Prices: $275
+* Prizes: $275
 * Maps: Behind The Veil, Dual Cold Front, Dual Vegetation, Forest Path, Keep Off The Grass 2, Northwest Passage, Ore Lord, Sidestep, Singles, Tournament Island, Warwind, Winter Storm
 * Cast: [SoScared](https://www.youtube.com/user/SoScared101/search?query=global)
 
