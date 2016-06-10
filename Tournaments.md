@@ -45,6 +45,11 @@
 * Maps: Bloody Delta, Forest Path, Keep off the Grass 2, Man to Man, Singles, Styrian mountains, East vs West, Tournament Island, Bad neighbours, Puddles Reduxe
 * :trophy: Kriess
 
+**[RA - November 2014, Ripsn 2v2 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?t=16836&highlight=), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16928&postdays=0&postorder=asc&start=0)
+* Players: 20
+* Maps: Asymetric Battle, Doughnut, Tournament Island, Vegetation
+* Cast: SoScared
+
 **[RA - August 2015, Ripsn Team FFA Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=18182)**
 
 * Version: [release-20150614](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20150614)
