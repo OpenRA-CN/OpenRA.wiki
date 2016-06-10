@@ -48,6 +48,7 @@
 **[RA - August 2015, Ripsn Team FFA Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=18182)**
 
 * Version: [release-20150614](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20150614)
+* Players: 18
 * Cast: [SoScared & FiveAces](https://www.youtube.com/watch?v=mEfb9cjgOa8)
 * :trophy: Amphy, Magic Hat (Amphy)
 
