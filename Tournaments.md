@@ -46,6 +46,7 @@
 * :trophy: Kriess
 
 **[RA - November 2014, Ripsn 2v2 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?t=16836&highlight=), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16928&postdays=0&postorder=asc&start=0)**
+* Version: [release-20141029](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20141029)
 * Players: 20
 * Maps: Asymetric Battle, Doughnut, Tournament Island, Vegetation
 * Cast: SoScared
