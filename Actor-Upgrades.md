@@ -13,6 +13,7 @@ Existing upgrade sources include:
 * Upgrade consumers respond to these events and activate additional functionality or apply attribute modifiers.  Traits that define a `UpgradeTypes` property (see [full traits list](https://github.com/OpenRA/OpenRA/wiki/Traits)) can consume upgrade events. The `UpgradeMinEnabledLevel` defines the minimum aggregate upgrade level of the upgrades in the `UpgradeTypes` property for the trait to be enabled. The `UpgradeMaxEnabledLevel` defines the maximum aggregate upgrade level of the upgrades in the `UpgradeTypes` property that enables the trait with higher levels disabling it if they are accepted. The `UpgradeMaxAcceptedLevel` defines the maximum aggregate upgrade level of the upgrades in the `UpgradeTypes` property accepted by the trait with higher levels ignored.
 
 ### Examples
+> Note: These examples are outdated and do not work with release-20160508.
 
 #### Iron Curtain
 The Iron Curtain in the Red Alert mod is now implemented using upgrades.
