@@ -9,7 +9,7 @@
 * Version: [release-20120603](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20120603)
 * Players: 23
 * Maps: Haos Ridges
-* 
+* [trophy](http://i.imgur.com/PKHzK93.png)
 
 **[RA - October 2012, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16019)**
 
