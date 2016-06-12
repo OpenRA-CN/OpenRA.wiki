@@ -16,6 +16,7 @@ Next
 * Fixed a crash in the replay browser when it encounters a replay from another mod due to user error. [[#11241](https://github.com/OpenRA/OpenRA/pull/11241)]
 * Fixed a crash in `Beacon` when it runs during instead of between ticks. [[#11316](https://github.com/OpenRA/OpenRA/pull/11316)]
 * Fixed winstate logic for cooperative games. [[#11316](https://github.com/OpenRA/OpenRA/pull/11316)]
+* Fixed a crash when opening the in-game menu (hitting `ESC` very often). [[#11404](https://github.com/OpenRA/OpenRA/pull/11404)]
 * Improved in-game performance and memory usage. [[#11179](https://github.com/OpenRA/OpenRA/pull/11179), [#11376](https://github.com/OpenRA/OpenRA/pull/11376)]
 * Added configurable hotkeys for the music player. [[#11136](https://github.com/OpenRA/OpenRA/pull/11136)]
 * Added hotkeys for bookmarking up to four map positions. Ctrl + Q/W/E/R for saving, Alt + Q/W/E/R for jumping. [[#11130](https://github.com/OpenRA/OpenRA/pull/11130)]
