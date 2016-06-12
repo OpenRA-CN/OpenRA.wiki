@@ -10,6 +10,7 @@
 * Players: 23
 * Maps: Haos Ridges
 * ![trophy](http://i.imgur.com/PKHzK93.png)
+* ![test](http://i.imgur.com/ECwSSBc.png)Test, Test (Test)
 
 **[RA - October 2012, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16019)**
 
