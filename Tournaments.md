@@ -98,8 +98,8 @@
 * Maps: Behind The Veil, Dual Cold Front, Dual Vegetation, Forest Path, Keep Off The Grass 2, Northwest Passage, Ore Lord, Sidestep, Singles, Tournament Island, Warwind, Winter Storm
 * Cast: [SoScared](https://www.youtube.com/user/SoScared101/search?query=global)
 * ![master](http://i.imgur.com/P1sxEnN.png)
-  ![minion](http://i.imgur.com/jNZq5Hr.png)
-  ![recruit](http://i.imgur.com/7x0KpHd.png)
+- ![minion](http://i.imgur.com/jNZq5Hr.png)
+- ![recruit](http://i.imgur.com/7x0KpHd.png)
 
 
 
