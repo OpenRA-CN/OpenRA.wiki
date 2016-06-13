@@ -112,6 +112,7 @@ Next
 * Changed `Missile.RangeLimit` from duration (ticks) to distance (`WDist`). Use the [--upgrade-mod](https://github.com/OpenRA/OpenRA/wiki/Upgrading-mods-to-a-new-release) command for automatic conversion. [[#11205](https://github.com/OpenRA/OpenRA/pull/11205)]
 * Removed some redundant effects and moved some mod-level elements from `Game` to `Mods.Common`. [[#11348](https://github.com/OpenRA/OpenRA/pull/11348)]
 * Removed update rules for versions older than `release-20160508`. [[#11381](https://github.com/OpenRA/OpenRA/pull/11381)]
+* Removed the `WithSpriteRotorOverlay` trait. `WithSpriteIdleOverlay` in conjunction with upgrades can be used to do the same thing.  There is no full upgrade rule, please have a look at the PR to see the necessary changes. [[#11435](https://github.com/OpenRA/OpenRA/pull/11435)]
 
 **Packaging & Utility**
 
