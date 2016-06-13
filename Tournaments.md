@@ -100,7 +100,6 @@
 * ![master](http://i.imgur.com/P1sxEnN.png) Masters:
 * ![minion](http://i.imgur.com/jNZq5Hr.png) Minions:
 * ![recruit](http://i.imgur.com/BqySItD.png) Recruits:
-* ![medal](http://i.imgur.com/j8uAkFi.png) Test 
 
 
 
