@@ -99,7 +99,7 @@
 * Cast: [SoScared](https://www.youtube.com/user/SoScared101/search?query=global)
 * ![master](http://i.imgur.com/P1sxEnN.png) Masters:
 - ![minion](http://i.imgur.com/jNZq5Hr.png) Minions:
-- ![recruit](http://i.imgur.com/7x0KpHd.png) Recruits:
+- ![recruit](http://i.imgur.com/BqySItD.png) Recruits:
 
 
 
