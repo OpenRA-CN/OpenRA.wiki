@@ -9,7 +9,7 @@
 * Version: [release-20120603](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20120603)
 * Players: 23
 * Maps: Haos Ridges
-* ![gold](http://i.imgur.com/P1sxEnN.png) Nukem, Overkill (Lone Star)
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png)Nukem, ![us](http://i.imgur.com/9txp6f5.png)Overkill (Lone Star)
 
 **[RA - October 2012, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16019)**
 
