@@ -23,13 +23,13 @@
 * Version: [release-20130514](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20130514)
 * Players: 16
 * Cast: [Hamb](https://www.twitch.tv/h4mb/profile/highlights)
-* ![gold](http://i.imgur.com/P1sxEnN.png) Ripley, ScottNz (Iron Curtain)
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![nz](http://i.imgur.com/KuHNOFs.png) Ripley, ![nz](http://i.imgur.com/KuHNOFs.png) ScottNz (Iron Curtain)
 
 **[TD - October 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16340)**
 
 * Version: playtest-20131026-2
 * Players: 12
-* ![gold](http://i.imgur.com/P1sxEnN.png) Norman, OsamaBinladen (Dogs)
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Norman, OsamaBinladen (Dogs)
 
 **[RA - February 2014, Ripsn Big Team Tournament
 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16429), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16462), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16463)**
@@ -43,7 +43,7 @@
 * Version: [release-20140722](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20140722)
 * Players: 15
 * Maps: Bloody Delta, Forest Path, Keep off the Grass 2, Man to Man, Singles, Styrian mountains, East vs West, Tournament Island, Bad neighbours, Puddles Reduxe
-* ![gold](http://i.imgur.com/P1sxEnN.png) Kriess
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Kriess
 
 **[RA - November 2014, Ripsn 2v2 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?t=16836&highlight=), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16928&postdays=0&postorder=asc&start=0)**
 * Version: [release-20141029](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20141029)
@@ -71,7 +71,7 @@
 * Prizes: $50
 * Maps: Warwind, Sidestep, Tabula Rasa, Interior Halls, Dual Vegetation, Interference, Behind The Veil 1v1, Cold Front 1v1 
 * Cast: [SoScared](https://www.twitch.tv/soscared/profile/highlights)
-* ![gold](http://i.imgur.com/P1sxEnN.png) FiveAces
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![at](http://i.imgur.com/yV16mXi.png) FiveAces
 
 **[RA - November-January 2015/2016, Spy North American 1v1 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19101), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19139), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19192), [4](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19204), [5](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19286), [6](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19321)**
 * Version: [release-20150919](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20150919) / [release-20151224](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20151224)
