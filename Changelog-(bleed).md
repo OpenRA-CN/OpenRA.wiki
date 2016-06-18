@@ -35,7 +35,6 @@ Next
 * Fixed male/female civilian voices. [[#11397](https://github.com/OpenRA/OpenRA/pull/11397)]
 * Fixed minigunners being unable to damage veteran heavy armor. [[#11460](https://github.com/OpenRA/OpenRA/pull/11460)]
 * Added missions GDI 7 and Nod 7a, 7b, 7c, 8a, 8b and 9 [[#11090](https://github.com/OpenRA/OpenRA/pull/11090), [#11094](https://github.com/OpenRA/OpenRA/pull/11094), [#11235](https://github.com/OpenRA/OpenRA/pull/11235), [#11368](https://github.com/OpenRA/OpenRA/pull/11368) [#11281](https://github.com/OpenRA/OpenRA/pull/11281), [#11280](https://github.com/OpenRA/OpenRA/pull/11280), [#11283](https://github.com/OpenRA/OpenRA/pull/11283), [#11306](https://github.com/OpenRA/OpenRA/pull/11306), [#11347](https://github.com/OpenRA/OpenRA/pull/11347), [#11471](https://github.com/OpenRA/OpenRA/pull/11471)]
-* Added GDI mission 7. []
 * Added explosions on destruction to Gunboat and Landing Craft. [[#11302](https://github.com/OpenRA/OpenRA/pull/11302)]
 * Added generic 'Ship' tooltip for Gunboat and Landing Craft. [[#11303](https://github.com/OpenRA/OpenRA/pull/11303)]
 * Added burning trees. [[#11180](https://github.com/OpenRA/OpenRA/pull/11180)]
