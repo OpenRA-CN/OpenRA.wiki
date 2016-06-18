@@ -40,7 +40,6 @@ Next
 * Added generic 'Ship' tooltip for Gunboat and Landing Craft. [[#11303](https://github.com/OpenRA/OpenRA/pull/11303)]
 * Added burning trees. [[#11180](https://github.com/OpenRA/OpenRA/pull/11180)]
 * Added Moebius, Chan and Delphi. [[#11397](https://github.com/OpenRA/OpenRA/pull/11397)]
-* Added a prompt to install FMV files
 * Improved gunboat behaviour in GDI01 mission. [[#11328](https://github.com/OpenRA/OpenRA/pull/11328)]
 * Changed infantry death animations to match the original game. [[#11328](https://github.com/OpenRA/OpenRA/pull/11328)]
 * Changed size of mission browser to avoid cut-off mission names. [[#11399](https://github.com/OpenRA/OpenRA/pull/11399)]
