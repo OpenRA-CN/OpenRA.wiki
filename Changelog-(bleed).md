@@ -24,7 +24,7 @@ Next
 * Added configurable hotkeys for moving viewport to map edge. [[#11118](https://github.com/OpenRA/OpenRA/pull/11118)]
 * Added ability to queue production of five units at once using Shift+\<slot hotkey\>. [[#11298](https://github.com/OpenRA/OpenRA/pull/11298)]
 * Added more configuration options for middle- and right-button mouse scrolling. [[#11148](https://github.com/OpenRA/OpenRA/pull/11148)]
-* Replaced the old game content installer with a new more sophisticated one. [[#11375](https://github.com/OpenRA/OpenRA/pull/11375), [#11458](https://github.com/OpenRA/OpenRA/pull/11458)]
+* Replaced the old game content installer with a new more sophisticated one. [[#11375](https://github.com/OpenRA/OpenRA/pull/11375), [#11458](https://github.com/OpenRA/OpenRA/pull/11458), [#11467](https://github.com/OpenRA/OpenRA/pull/11467)]
 * Removed ability to install game content from TFD discs.  [[#11375](https://github.com/OpenRA/OpenRA/pull/11375)]
 
 **Tiberian Dawn**
