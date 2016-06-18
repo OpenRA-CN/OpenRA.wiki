@@ -16,7 +16,7 @@
 * Version: [release-20121019](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20121019)
 * Players: 12
 * Maps: Forest Path 
-* ![gold](http://i.imgur.com/P1sxEnN.png) Buddha
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Buddha
 
 **[RA - June 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16291)**
 
