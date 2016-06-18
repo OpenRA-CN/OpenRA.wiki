@@ -131,3 +131,4 @@ Next
 **Dedicated Server**
 
 * Fixed the Windows example launch script pointing to the wrong executable. [[#11450](https://github.com/OpenRA/OpenRA/pull/11450)]
+* Fixed initial server map randomization. [[#11469](https://github.com/OpenRA/OpenRA/pull/11469)]
