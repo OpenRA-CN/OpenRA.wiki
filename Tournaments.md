@@ -29,7 +29,7 @@
 
 * Version: playtest-20131026-2
 * Players: 12
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Norman, OsamaBinladen (Dogs)
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Norman, ![us](http://i.imgur.com/9txp6f5.png) OsamaBinladen (Dogs)
 
 **[RA - February 2014, Ripsn Big Team Tournament
 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16429), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16462), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16463)**
