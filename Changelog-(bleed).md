@@ -5,7 +5,7 @@ Next
 
 **General Improvements**
 
-* Fixed `ProximityCapturable` building captured notification being played to the wrong player. [[#11374](https://github.com/OpenRA/OpenRA/pull/11374)]
+
 * Fixed shellmap UI disappearing prematurely when starting a mission or replay. [[#11370](https://github.com/OpenRA/OpenRA/pull/11370)]
 * Fixed showing a lobby notification when re-selecting the currently chosen value of a dropdown dialog box. [[#11152](https://github.com/OpenRA/OpenRA/pull/11152)]
 * Fixed attempting to play non-existant notifications in the mod chooser. [[#11182](https://github.com/OpenRA/OpenRA/pull/11182)]
@@ -82,7 +82,7 @@ Next
 * Fixed circle and arrow sequences being mandatory in `Beacon`. [[#11216](https://github.com/OpenRA/OpenRA/pull/11216)]
 * Fixed incorrect direct hit checks in `CreateEffectWarhead`. [[#11192](https://github.com/OpenRA/OpenRA/pull/11192)]
 * Fixed `WithParachute` not being heightmap-aware. [[#11291](https://github.com/OpenRA/OpenRA/pull/11291), [#11356](https://github.com/OpenRA/OpenRA/pull/11356)]
-* Fixed `ProvidesPrerequisite` not refreshing the tech tree on owner change. [[#11194](https://github.com/OpenRA/OpenRA/pull/11194)]
+* Fixed `ProvidesPrerequisite` not refreshing the tech tree on owner change. [[#11194](https://github.com/OpenRA/OpenRA/pull/11194), [#11374](https://github.com/OpenRA/OpenRA/pull/11374)]
 * Fixed not reporting the offending yaml file name in exceptions caused by some yaml errors. [[#11395](https://github.com/OpenRA/OpenRA/pull/11395)]
 * Fixed not counting empty lines in yaml files, thus reporting wrong line numbers in error messages. [[#11464](https://github.com/OpenRA/OpenRA/pull/11464)]
 * Added a CustomTerrainDebugOverlay. [[#11211](https://github.com/OpenRA/OpenRA/pull/11211)]
