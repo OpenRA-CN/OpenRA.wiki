@@ -5,7 +5,6 @@ Next
 
 **General Improvements**
 
-
 * Fixed shellmap UI disappearing prematurely when starting a mission or replay. [[#11370](https://github.com/OpenRA/OpenRA/pull/11370)]
 * Fixed showing a lobby notification when re-selecting the currently chosen value of a dropdown dialog box. [[#11152](https://github.com/OpenRA/OpenRA/pull/11152)]
 * Fixed attempting to play non-existant notifications in the mod chooser. [[#11182](https://github.com/OpenRA/OpenRA/pull/11182)]
@@ -24,6 +23,7 @@ Next
 * Added configurable hotkeys for moving viewport to map edge. [[#11118](https://github.com/OpenRA/OpenRA/pull/11118)]
 * Added ability to queue production of five units at once using Shift+\<slot hotkey\>. [[#11298](https://github.com/OpenRA/OpenRA/pull/11298)]
 * Added more configuration options for middle- and right-button mouse scrolling. [[#11148](https://github.com/OpenRA/OpenRA/pull/11148)]
+* Added a prompt informing players how to install FMVs when trying to watch missing ones. [[#11461](https://github.com/OpenRA/OpenRA/pull/11461)]
 * Replaced the old game content installer with a new more sophisticated one. [[#11375](https://github.com/OpenRA/OpenRA/pull/11375), [#11458](https://github.com/OpenRA/OpenRA/pull/11458), [#11467](https://github.com/OpenRA/OpenRA/pull/11467)]
 * Removed ability to install game content from TFD discs.  [[#11375](https://github.com/OpenRA/OpenRA/pull/11375)]
 
@@ -40,6 +40,7 @@ Next
 * Added generic 'Ship' tooltip for Gunboat and Landing Craft. [[#11303](https://github.com/OpenRA/OpenRA/pull/11303)]
 * Added burning trees. [[#11180](https://github.com/OpenRA/OpenRA/pull/11180)]
 * Added Moebius, Chan and Delphi. [[#11397](https://github.com/OpenRA/OpenRA/pull/11397)]
+* Added a prompt to install FMV files
 * Improved gunboat behaviour in GDI01 mission. [[#11328](https://github.com/OpenRA/OpenRA/pull/11328)]
 * Changed infantry death animations to match the original game. [[#11328](https://github.com/OpenRA/OpenRA/pull/11328)]
 * Changed size of mission browser to avoid cut-off mission names. [[#11399](https://github.com/OpenRA/OpenRA/pull/11399)]
