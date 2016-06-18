@@ -56,7 +56,7 @@
 * Version: [release-20150614](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20150614)
 * Players: 18
 * Cast: [SoScared & FiveAces](https://www.youtube.com/watch?v=mEfb9cjgOa8)
-* ![gold](http://i.imgur.com/P1sxEnN.png) Amphy, Magic Hat (Amphy)
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Amphy, Magic Hat (Amphy)
 
 **[RA - November 2015, Ripsn Big Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19058)**
 
@@ -82,14 +82,14 @@
 **[TD - January 2016, Anjew 1v1 Tiberium Dawn 1v1 League](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19374)**
 * Version: [release-20151224](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20151224)
 * Players: 17
-* ![gold](http://i.imgur.com/P1sxEnN.png) ACM
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/Puzr2vd.png) ACM 
 
 **[Mixed - March 2016, Ripsn 2v2 Tag Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19414)**
 * Version: [release-20151224](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20151224)
 * Players: 24
 * Prizes: $200, Steam game
 * Cast: [FiveAces](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7), [Hecthor DoomHammer](https://www.youtube.com/user/MasterHammersman/search?query=Tag+Team)
-* ![gold](http://i.imgur.com/P1sxEnN.png) Barf & Frame Limiter (Amholes)
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Barf & ![us](http://i.imgur.com/9txp6f5.png) Frame Limiter (Amholes)
 
 **[RA - April 2016, SoScared 1v1 Red Alert Global League (RAGL) Season One 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531)**
 * Version: [release-20151224](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20151224) / [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508)
