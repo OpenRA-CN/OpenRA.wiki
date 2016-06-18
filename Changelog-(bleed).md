@@ -103,6 +103,7 @@ Next
 * Added basic RA2/TS mod rules importer. [[#10714](https://github.com/OpenRA/OpenRA/pull/10714)]
 * Added facing support to `LeavesTrails`. [[#11112](https://github.com/OpenRA/OpenRA/pull/11112)]
 * Added support for multiple/upgradeable Attack* traits using `AutoTarget`. [[#11276](https://github.com/OpenRA/OpenRA/pull/11276)]
+* Added `AttackOrderPower` support power. [[#11445](https://github.com/OpenRA/OpenRA/pull/11445)]
 * Added support for playing a `LoseNotification` to old or new owner through `CaptureNotification` [[#11142](https://github.com/OpenRA/OpenRA/pull/11142)]
 * Added support for customizable vertical range in `UpgradeActorsNear`. [[#10630](https://github.com/OpenRA/OpenRA/pull/10630)]
 * Added a lint check for invalid building footprint definitions. [[#11180](https://github.com/OpenRA/OpenRA/pull/11180)]
