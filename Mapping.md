@@ -10,8 +10,8 @@ You can middle mouse drag to move and use the mouse wheel to zoom in and out.
 The `OpenRA.Utility.exe` command can be used to convert TD, RA and D2k maps to the OpenRA .oramap format. The syntax is as follows:
 
 ```
-OpenRA.Utility.exe cnc --map-import filename.ini
-OpenRA.Utility.exe ra --map-import filename.ini
+OpenRA.Utility.exe cnc --import-td-map filename.ini
+OpenRA.Utility.exe ra --import-ra-map filename.ini
 OpenRA.Utility.exe d2k --import-d2k-map filename.map TILESET
 ```
 where TILESET is something like BLOXBASE.
