@@ -1,71 +1,70 @@
-Hotkeys
------------------
+# Hotkeys
 
 _Note: Many of these commands can be configured in the Input tab of the settings menu._
 
 ---
 
-**Selection commands**
+## Selection commands
 
 | Action | Keyboard / Mouse |
 | -------------: | :-----------: |
-| Select a unit | Click |
-| Add a unit to selection | **Shift** + click |
+| Select a unit | click |
+| Add a unit to selection | <kbd>Shift</kbd> + click |
 | Select a group of units | Click and drag a box around the desired units |
-| Select highest priority units on screen | **Q** |
-| Select highest priority units on map | Double-tap **Q** |
-| Select all on-screen units of a certain type | Click unit and tap **W** |
-| Select all units of a given type on the map | Click unit and double-tap **W** |
-| Define selected units as a group | **Ctrl** + **0 - 9** |
-| Add selected units to a group | **Ctrl** + **Shift** + **0 - 9** |
-| Select numbered group | **0 - 9** |
-| Jump to a numbered group | **Alt** + **0 - 9** |
-| Select and jump to numbered group | Double tap **0 - 9** |
-| Select and jump next production structure | **Tab** |
-| Jump to selected units | **Home** |
-| Jump to last mini-map event | **Spacebar** |
-| Jump to next base | **H** |
+| Select highest priority units on screen | <kbd>Q</kbd> |
+| Select highest priority units on map | Double-tap <kbd>Q</kbd> |
+| Select all on-screen units of a certain type | Click unit and tap <kbd>W</kbd> |
+| Select all units of a given type on the map | Click unit and double-tap <kbd>W</kbd> |
+| Define selected units as a group | <kbd>Ctrl</kbd> + <kbd>0</kbd> - <kbd>9</kbd> |
+| Add selected units to a group | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>0</kbd> - <kbd>9</kbd> |
+| Select numbered group | <kbd>0</kbd> - <kbd>9</kbd> |
+| Jump to a numbered group | <kbd>Alt</kbd> + <kbd>0</kbd> - <kbd>9</kbd> |
+| Select and jump to numbered group | Double tap <kbd>0</kbd> - <kbd>9</kbd> |
+| Select and jump next production structure | <kbd>Tab</kbd> |
+| Jump to selected units | <kbd>Home</kbd> |
+| Jump to last mini-map event | <kbd>Spacebar</kbd> |
+| Jump to next base | <kbd>H</kbd> |
 | Place rally point | Select building and right-click area |
-| Show all Health Bars | **,** |
-| Toggle pixel doubling | **.** |
+| Show all Health Bars | <kbd>,</kbd> |
+| Toggle pixel doubling | <kbd>.</kbd> |
 
-**Move and attack commands**
+## Move and attack commands
 _with units selected_
 
 | Action | Keyboard / Mouse |
 | -------------: | :-----------: |
 | Move units or attack targets | Right-click |
-| Attack move | **A** + right-click |
-| Force fire | **Cntrl** + right-click |
-| Stop units | **S** |
-| Guard unit | **D** + right-click |
-| Hold position | **V** |
-| Deploy / Return to base | **F** |
-| Scatter units | **Ctrl** + **X** |
-| Change stance | **Ctrl** + **Z** |
+| Attack move | <kbd>A</kbd> + right-click |
+| Force fire | <kbd>Ctrl</kbd> + right-click |
+| Stop units | <kbd>S</kbd> |
+| Guard unit | <kbd>D</kbd> + right-click |
+| Hold position | <kbd>V</kbd> |
+| Deploy / Return to base | <kbd>F</kbd> |
+| Scatter units | <kbd>Ctrl</kbd> + <kbd>X</kbd> |
+| Change stance | <kbd>Ctrl</kbd> + <kbd>Z</kbd> |
 
-**Production and sidebar commands**
+## Production and sidebar commands
 
 | Action | Keyboard / Mouse |
 | -------------: | :-----------: |
-| Pause menu | **Esc** |
-| Objectives menu | **O** |
-| Diplomacy menu | **P** |
-| Debug menu | **Shift** + **Esc** |
-| Pause game | **Pause** |
-| Sell mode | **Z** |
-| Power mode | **X** |
-| Repair mode | **C** |
-| Place beacon | **B** |
-| Structure tab |  **E** |
-| Defense tab |  **R** |
-| Infantry tab |  **T** |
-| Vehicle tab |  **Y** |
-| Aircraft tab |  **U** |
-| Naval tab (RA only) | **I** |
-| Sidebar slot 1 - 12 |  **F1 - F12** |
-| Sidebar slot 13 - 24 |  **Ctrl** + **F1 - F12** |
-| Next production tab (D2K only) | **Page down** |
-| Previous production tab (D2K only) | **Page up** |
-| Queue 5 units | **Shift** + left-click icon |
-| Cancel 5 units | **Shift** + right-click icon |
+| Pause menu | <kbd>Esc</kbd> |
+| Objectives menu | <kbd>O</kbd> |
+| Diplomacy menu | <kbd>P</kbd> |
+| Debug menu | <kbd>Shift</kbd> + <kbd>Esc</kbd> |
+| Pause game | <kbd>Pause</kbd> |
+| Sell mode | <kbd>Z</kbd> |
+| Power mode | <kbd>X</kbd> |
+| Repair mode | <kbd>C</kbd> |
+| Place beacon | <kbd>B</kbd> |
+| Structure tab |  <kbd>E</kbd> |
+| Defense tab |  <kbd>R</kbd> |
+| Infantry tab |  <kbd>T</kbd> |
+| Vehicle tab |  <kbd>Y</kbd> |
+| Aircraft tab |  <kbd>U</kbd> |
+| Naval tab (RA only) | <kbd>I</kbd> |
+| Sidebar slot 1 - 12 |  <kbd>F1</kbd> - <kbd>F12</kbd> |
+| Sidebar slot 13 - 24 |  <kbd>Ctrl</kbd> + <kbd>F1</kbd> - <kbd>F12</kbd> |
+| Next production tab (D2K only) | <kbd>Page down</kbd> |
+| Previous production tab (D2K only) | <kbd>Page up</kbd> |
+| Queue 5 units | <kbd>Shift</kbd> + left-click icon |
+| Cancel 5 units | <kbd>Shift</kbd> + right-click icon |
