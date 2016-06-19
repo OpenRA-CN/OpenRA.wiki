@@ -40,7 +40,6 @@
  - [[Converting-a-3D-infantry-model-to-sprites]]
  - [[Adding-your-own-effect]]
  - [[Adding-custom-UI-cameo]]
-* [[Assets]]
 * [[Game Balancing]]
  - [[Unit Specific Balance]]
 
