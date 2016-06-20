@@ -116,6 +116,7 @@ Next
 * Added support for random sequences to the `Missile` and `GravityBomb` projectiles. [[#11382](https://github.com/OpenRA/OpenRA/pull/11382)]
 * Added an `UpgradeOnTerrain` trait. [[#11380](https://github.com/OpenRA/OpenRA/pull/11380)]
 * Added `INotifyBurstComplete` interface for future use. [[#11398](https://github.com/OpenRA/OpenRA/pull/11398)]
+* Added support for dynamic ActorPreview facings and creating previews from live actors. [[#11426](https://github.com/OpenRA/OpenRA/pull/11426)]
 * Renamed `C4Demolition` to `Demolition` and made the cursor configurable. [[#11294](https://github.com/OpenRA/OpenRA/pull/11294)]
 * Renamed `WithSmoke` to `WithDamageOverlay` and made the sequence not play in reverse. [[#11180](https://github.com/OpenRA/OpenRA/pull/11180)]
 * Unhardcoded the lobby options. [[#11176](https://github.com/OpenRA/OpenRA/pull/11176), [#11364](https://github.com/OpenRA/OpenRA/pull/11364), [#11451](https://github.com/OpenRA/OpenRA/pull/11451)]
