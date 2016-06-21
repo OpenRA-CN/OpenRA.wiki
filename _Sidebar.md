@@ -5,7 +5,7 @@
  - [[User Created Content]]
 * [[Hotkeys]] and [[Stances]] :video_game: 
 * [[Strategies|Playing the game]] :checkered_flag:
- - [[Tournaments]] :trophy:
+ - [[Global Competition]] :trophy:
 * [[Settings]] :wrench: 
 * [[Dedicated]] :black_medium_small_square: 
  - [RaspberryPi](https://github.com/OpenRA/OpenRA/wiki/OpenRA-on-RaspberryPi) :strawberry: 
