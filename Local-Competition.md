@@ -6,7 +6,7 @@
 * Prizes: $50
 * Maps: Warwind, Sidestep, Tabula Rasa, Interior Halls, Dual Vegetation, Interference, Behind The Veil 1v1, Cold Front 1v1 
 * Cast: [SoScared](https://www.twitch.tv/soscared/profile/highlights)
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![at](http://i.imgur.com/yV16mXi.png) FiveAces
+* ![gold](http://i.imgur.com/P1sxEnN.png) FiveAces
 
 **[RA - November-January 2015/2016, Spy North American 1v1 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19101), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19139), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19192), [4](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19204), [5](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19286), [6](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19321)**
 * Version: [release-20150919](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20150919) / [release-20151224](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20151224)
