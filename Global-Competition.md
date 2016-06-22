@@ -7,7 +7,7 @@
 * Version: [release-20120603](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20120603)
 * Players: 23
 * Maps: Haos Ridges
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Nukem, ![us](http://i.imgur.com/9txp6f5.png) Overkill (Lone Star)
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Nukem, ![us](http://i.imgur.com/9txp6f5.png) Overkill
 
 **[RA - October 2012, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16019)**
 
@@ -21,13 +21,13 @@
 * Version: [release-20130514](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20130514)
 * Players: 16
 * Cast: [Hamb](https://www.twitch.tv/h4mb/profile/highlights)
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![nz](http://i.imgur.com/KuHNOFs.png) Ripley, ![nz](http://i.imgur.com/KuHNOFs.png) ScottNz (Iron Curtain)
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![nz](http://i.imgur.com/KuHNOFs.png) Ripley, ![nz](http://i.imgur.com/KuHNOFs.png) ScottNz
 
 **[TD - October 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16340)**
 
 * Version: playtest-20131026-2
 * Players: 12
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Norman, ![us](http://i.imgur.com/9txp6f5.png) OsamaBinladen (Dogs)
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Norman, ![us](http://i.imgur.com/9txp6f5.png) OsamaBinladen
 
 **[RA - February 2014, Ripsn Big Team Tournament
 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16429), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16462), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16463)**
@@ -73,7 +73,7 @@
 * Players: 24
 * Prizes: $200, Steam game
 * Cast: [FiveAces](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7), [Hecthor DoomHammer](https://www.youtube.com/user/MasterHammersman/search?query=Tag+Team)
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Barf & ![us](http://i.imgur.com/9txp6f5.png) Frame Limiter (Amholes)
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Barf & ![us](http://i.imgur.com/9txp6f5.png) Frame Limiter
 
 **[RA - April 2016, SoScared 1v1 Red Alert Global League (RAGL) Season One 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531)**
 * Version: [release-20151224](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20151224) / [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508)
