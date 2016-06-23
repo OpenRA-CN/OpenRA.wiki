@@ -1,7 +1,7 @@
 
 **[RA - November 2015, SoScared Red Alert European 1v1 League (RA:EL)](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19040&start=0&postdays=0&postorder=asc&highlight=)**
 * Version: [release-20150919](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20150919)
-* Region : ![eu](http://i.imgur.com/0cgsBLt.png) European Union
+* Region : ![eu](http://i.imgur.com/0cgsBLt.png) Europe
 * Players: 6
 * Prizes: $50
 * Maps: Warwind, Sidestep, Tabula Rasa, Interior Halls, Dual Vegetation, Interference, Behind The Veil 1v1, Cold Front 1v1 
