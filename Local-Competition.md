@@ -14,3 +14,22 @@
 * Players: 4-5
 * Cast: [Matthew Nguyen](https://www.youtube.com/channel/UCVqheuBX5vVlVOhRDEaOt6A/playlists)
 * ![gold](http://i.imgur.com/P1sxEnN.png) Counterspy, Frame Limiter, Hambarf, klaas, Weeman
+
+**[RA - January 2016, Kochevnik Red Alert 1v1 Tournament](http://goodgame.ru/cup/2276/)
+
+* Version: [release-20151224](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20151224)
+* Region: ![rus](http://i.imgur.com/U03Ja3D.png) Russia
+* Players: 14
+* Prizes:  1428 RUB
+* Cast: [Kochevnik](http://twitch.tv/stepnyak), [Babangida](http://goodgame.ru/channel/Babangida/)
+* ![gold](http://i.imgur.com/P1sxEnN.png) Lunar_Star
+
+**[TD - June 2016, Kochevnik Tiberian Dawn 1v1 Tournament](http://goodgame.ru/cup/3156/)
+
+* Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508)
+* Region: ![rus](http://i.imgur.com/U03Ja3D.png) Russia
+* Players: 4
+* Prizes:  1299 RUB
+* Maps: Avocado, Dead in Motion 2, Deterring Democracy, Rogue States, White Acres, the Sentinel, Sand Storm, Two Ponds, Lost Souls 
+* Cast: [Kochevnik](http://twitch.tv/stepnyak)
+* ![gold](http://i.imgur.com/P1sxEnN.png) Illblilbitbt 
