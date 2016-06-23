@@ -54,7 +54,7 @@
 * Version: [release-20150614](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20150614)
 * Players: 18
 * Cast: [SoScared & FiveAces](https://www.youtube.com/watch?v=mEfb9cjgOa8)
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Amphy, Magic Hat
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Amphy, ![us](http://i.imgur.com/9txp6f5.png) Magic Hat
 
 **[RA - November 2015, Ripsn Big Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19058)**
 
