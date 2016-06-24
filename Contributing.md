@@ -41,9 +41,7 @@ To get the source code on your machine and change to that directory, type these 
 git clone http://github.com/$YOU/OpenRA.git
 cd OpenRA
 ```
-> TIP: On Windows, the code lives in `C:\Users\$YOU\OpenRA\`
-
-> On Linux/Mac, the code will be in the current directory + `"/OpenRA/"`
+> TIP: the code will be in the current directory + `/OpenRA/`
 
 ### **Remotes** 
 Add a remote for the main OpenRA repository, named `upstream`. Type this command:
@@ -55,7 +53,7 @@ Another remote named `origin` was added when you performed the clone, which poin
 
 > TIP: To see a list of configured remotes run `git remote -v`.
 
-> TIP: `origin` and `upstream` are common conventions for remote names, referring to the origin of code, and your own code. You may add more remotes later with different names.
+> TIP: `origin` and `upstream` are common conventions for remote names, referring to the origin of code (where you cloned from), and the official OpenRA repository. You may add more remotes later with different names.
 
 ### **Fetching** 
 Ensure your copy of Git is up to date with all the various commits / branches / tags that exist in the OpenRA repository on GitHub by entering this command:
@@ -69,15 +67,9 @@ To make sure everything is good, type this command:
 ```
 git status
 ```
-You should see `On branch master` and `Your branch is up-to-date with origin/master`. 
-> TIP: Your `master` branch will be identical to the OpenRA repository's `bleed` branch at this time.
+You should see `On branch bleed` and `Your branch is up-to-date with origin/bleed`. 
+> TIP: Your `bleed` branch will be identical to the OpenRA repository's `bleed` branch at this time.
 
-### **Changing branches**
-It's recommended (but not necessary) to work against the `bleed` branch, so type this command to switch to this branch:
-```
-git checkout bleed
-```
-You should see the message `Switched bleed set up to track remote branch bleed from upstream.` and `Switched to a new branch 'bleed'`.
 > The OpenRA repository has three branches:
 - Master (contains code and tags for releases).
 - Next (contains code and tags for playtests).
@@ -90,7 +82,7 @@ If you're up to date, you'll see: `Your branch is up-to-date with 'upstream/blee
 
 If you're behind, you'll see: `Your branch is behind 'upstream/bleed' by # commits, and can be fast-forwarded`. 
 
-We recommend that you perform a Git rebase by executing these two commands:
+We recommend that you perform a [`git rebase`](https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase) by executing these two commands:
 ```
 git fetch upstream
 git rebase upstream/bleed
@@ -108,9 +100,9 @@ Work can be done entirely on your `bleed` branch, but it's advised to switch to 
 Here's a way to make sure you create a branch based off of the latest OpenRA repository `bleed`, and change to it:
 ```
 git fetch upstream
-git checkout -b upstream/myfeature
+git checkout -b myfeature upstream/bleed
 ```
-This creates the branch `myfeature` and moves you into it.
+This will create the branch `myfeature`, which will be based on `upstream/bleed`, and check it out.
 > TIP: This branch won't be visible on GitHub until you push it (mentioned later on).
 
 ### **Committing**
@@ -174,7 +166,7 @@ Ensure the base refers to OpenRA's bleed branch, while the head refers to your o
 > Example pull request by user `cjshmyr` for their `returntobase` branch
 > ![](http://i.imgur.com/vbst99q.png)
 
-**Once you've done either step 1 or 2 above**, you can fill in details about your pull request. The *title* should briefly describe what your fix is, and the *description* should give a detailed information about what your patches do.
+**Once you've done either 1 or 2 above**, you can fill in details about your pull request. The *title* should briefly describe what your fix is, and the *description* should give a detailed information about what your patches do.
 
 > Example pull request by user `cjshmyr` for their `returntobase` branch
 > ![](http://i.imgur.com/d9yWwZa.png)
@@ -193,17 +185,17 @@ You are still fine to create the pull request. This happens when your branch is 
 Here's a snapshot of the pull request queue, to give an example of what might be in there:
 > ![](http://i.imgur.com/w5YtzQc.png)
 
-**Tags**
+**Labels**
 
-Your pull request will have tags associated with it. These tags can only be added by members of the OpenRA repository. Tags are color coded.
-- Orange/Red require a change by the user who opened the pull requests.
-- Green tags require action by a reviewer.
+Your pull request will have tags associated with it. These tags can only be added by members of the OpenRA repository. Labels are color coded.
+- Orange/Red require a change by the user who opened the pull requests
+- Green labels require action by a reviewer
 
 **Reviewing**
 
 Your pull request also requires that it will be reviewed by at least 2 separate reviewers, who will:
-- Test your code to ensure it works.
-- Review your code to ensure it follows OpenRA's standards.
+- Test your code to ensure it works
+- Review your code to ensure it follows OpenRA's standards
 
 ## **Updating a Pull Request**
 You may be asked to update your pull request if:
@@ -237,7 +229,7 @@ git fetch upstream
 git rebase upstream/bleed
 git push origin +myfeature
 ```
-> TIP: `+myfeature` means to force a push to the `myfeature` branch, it will overwrite your branch history, be careful!
+> TIP: `+` means to force a push to the `myfeature` branch, it will overwrite your branch history, be careful!
 
 > TIP: A force push is only required if you are overriding an existing branch (usually done when squashing commits).
 
@@ -247,7 +239,3 @@ You should see Git pull down the latest changes, but then also add `Applying:` m
 
 Visit your pull request page again -- if you have rebased successfully, you will see: 
 > ![](http://i.imgur.com/iCU1LoM.png)
-
-***
-
-End of guide.
