@@ -18,6 +18,7 @@ Next
 * Fixed a crash when opening the in-game menu (hitting `ESC` very often). [[#11404](https://github.com/OpenRA/OpenRA/pull/11404)]
 * Fixed a crash when hovering over a players name in the score screen after a replay had ended. [[#11447](https://github.com/OpenRA/OpenRA/pull/11447)]
 * Fixed units being blocked by other units that are moving in the same direction. [[#11470](https://github.com/OpenRA/OpenRA/pull/11470)]
+* Fixed wandering units starting immediately during the first game tick. [[#11515](https://github.com/OpenRA/OpenRA/pull/11515)]
 * Improved in-game performance and memory usage. [[#11179](https://github.com/OpenRA/OpenRA/pull/11179), [#11376](https://github.com/OpenRA/OpenRA/pull/11376), [#11396](https://github.com/OpenRA/OpenRA/pull/11396)]
 * Added configurable hotkeys for the music player. [[#11136](https://github.com/OpenRA/OpenRA/pull/11136)]
 * Added hotkeys for bookmarking up to four map positions. Ctrl + Q/W/E/R for saving, Alt + Q/W/E/R for jumping. [[#11130](https://github.com/OpenRA/OpenRA/pull/11130)]
