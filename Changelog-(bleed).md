@@ -31,7 +31,7 @@ Next
 * Added content 
 * Added content installation support for the C&C The Ultimate Collection" (Origin version). [[#11522](https://github.com/OpenRA/OpenRA/pull/11522)]
 * Disabled hide map crate if explored map is enabled. [[#11473](https://github.com/OpenRA/OpenRA/pull/11473)]
-* Replaced the old game content installer with a new more sophisticated one. [[#11375](https://github.com/OpenRA/OpenRA/pull/11375), [#11458](https://github.com/OpenRA/OpenRA/pull/11458), [#11467](https://github.com/OpenRA/OpenRA/pull/11467), [#11462](https://github.com/OpenRA/OpenRA/pull/11462), [#11475](https://github.com/OpenRA/OpenRA/pull/11475)]
+* Replaced the old game content installer with a new more sophisticated one, which allows optional video and music installation. [[#11375](https://github.com/OpenRA/OpenRA/pull/11375), [#11458](https://github.com/OpenRA/OpenRA/pull/11458), [#11467](https://github.com/OpenRA/OpenRA/pull/11467), [#11462](https://github.com/OpenRA/OpenRA/pull/11462), [#11475](https://github.com/OpenRA/OpenRA/pull/11475)]
 * Removed ability to install game content from TFD discs. [[#11375](https://github.com/OpenRA/OpenRA/pull/11375)]
 
 **Tiberian Dawn**
