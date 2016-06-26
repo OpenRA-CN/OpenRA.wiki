@@ -138,7 +138,8 @@ Next
 * Added an `--actor-yaml` utility command that shows the merged yaml tree of a single actor. [[#11031](https://github.com/OpenRA/OpenRA/pull/11031)]
 * Updated OpenRA to require .NET version 4.5. [[#11284](https://github.com/OpenRA/OpenRA/pull/11284)]
 * Updated the MaxMind GeoIP2 library to 2.6.0 and its DB component to 2.0.0. [[#11285](https://github.com/OpenRA/OpenRA/pull/11285)]
-* Improved map import for singleplayer missions. [[#11402](https://github.com/OpenRA/OpenRA/pull/11402)].
+* Replaced Mono.NAT with Open.Nat 2.0.16. [[#11286](https://github.com/OpenRA/OpenRA/pull/11286)]
+* Improved map import for singleplayer missions. [[#11402](https://github.com/OpenRA/OpenRA/pull/11402)]
 
 **Dedicated Server**
 
