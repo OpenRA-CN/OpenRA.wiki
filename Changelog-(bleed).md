@@ -63,6 +63,7 @@ Next
 * Added co-op mission "Evacuation" (ported to Lua). [[#11316](https://github.com/OpenRA/OpenRA/pull/11316)]
 * Added 4 player map [Operation: Goldmine](http://resource.openra.net/maps/14344/) by Madness. [[#11372](https://github.com/OpenRA/OpenRA/pull/11372)]
 * Added a fake service depot to France. [[#11379](https://github.com/OpenRA/OpenRA/pull/11379)]
+* Added migration entry to delete the legacy scores.mix containing only Hell March at first mod launch. [[#11528](https://github.com/OpenRA/OpenRA/pull/11528/)]
 * Changed the order of fake buildings in the build palette to match their real counterparts. [[#11379](https://github.com/OpenRA/OpenRA/pull/11379)]
 * Changed RA grenadier UI ordering. [[#11330](https://github.com/OpenRA/OpenRA/pull/11330/)]
 * Changed balancing:
@@ -136,6 +137,7 @@ Next
 * Added libmono-i18n4.0-all to the list of Debian package dependencies. [[#11275](https://github.com/OpenRA/OpenRA/pull/11275)]
 * Added a check for `mpspawn` ownership. [[#11336](https://github.com/OpenRA/OpenRA/pull/11336)]
 * Added an `--actor-yaml` utility command that shows the merged yaml tree of a single actor. [[#11031](https://github.com/OpenRA/OpenRA/pull/11031)]
+* Added support for deleting specific files at first mod launch. [[#11528](https://github.com/OpenRA/OpenRA/pull/11528/)]
 * Updated OpenRA to require .NET version 4.5. [[#11284](https://github.com/OpenRA/OpenRA/pull/11284)]
 * Updated the MaxMind GeoIP2 library to 2.6.0 and its DB component to 2.0.0. [[#11285](https://github.com/OpenRA/OpenRA/pull/11285)]
 * Replaced Mono.NAT with Open.Nat 2.0.16. [[#11286](https://github.com/OpenRA/OpenRA/pull/11286)]
