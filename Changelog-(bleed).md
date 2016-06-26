@@ -28,6 +28,7 @@ Next
 * Added more configuration options for middle- and right-button mouse scrolling. [[#11148](https://github.com/OpenRA/OpenRA/pull/11148)]
 * Added a prompt informing players how to install FMVs when trying to watch missing ones. [[#11461](https://github.com/OpenRA/OpenRA/pull/11461)]
 * Added support for custom offsets in `WithShadow` and made the trait upgradeable. [[#11479](https://github.com/OpenRA/OpenRA/pull/11479)]
+* Added content installation support for the C&C The Ultimate Collection" (Origin version). [[#11522](https://github.com/OpenRA/OpenRA/pull/11522)]
 * Disabled hide map crate if explored map is enabled. [[#11473](https://github.com/OpenRA/OpenRA/pull/11473)]
 * Replaced the old game content installer with a new more sophisticated one. [[#11375](https://github.com/OpenRA/OpenRA/pull/11375), [#11458](https://github.com/OpenRA/OpenRA/pull/11458), [#11467](https://github.com/OpenRA/OpenRA/pull/11467), [#11462](https://github.com/OpenRA/OpenRA/pull/11462), [#11475](https://github.com/OpenRA/OpenRA/pull/11475)]
 * Removed ability to install game content from TFD discs. [[#11375](https://github.com/OpenRA/OpenRA/pull/11375)]
@@ -65,6 +66,7 @@ Next
 * Added 4 player map [Operation: Goldmine](http://resource.openra.net/maps/14344/) by Madness. [[#11372](https://github.com/OpenRA/OpenRA/pull/11372)]
 * Added a fake service depot to France. [[#11379](https://github.com/OpenRA/OpenRA/pull/11379)]
 * Added migration entry to delete the legacy scores.mix containing only Hell March at first mod launch. [[#11528](https://github.com/OpenRA/OpenRA/pull/11528/)]
+* Added content installation support the Aftermath expansion disc. [[#11522](https://github.com/OpenRA/OpenRA/pull/11522)]
 * Changed the order of fake buildings in the build palette to match their real counterparts. [[#11379](https://github.com/OpenRA/OpenRA/pull/11379)]
 * Changed RA grenadier UI ordering. [[#11330](https://github.com/OpenRA/OpenRA/pull/11330/)]
 * Changed balancing:
