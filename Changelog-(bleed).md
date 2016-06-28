@@ -60,6 +60,7 @@ Next
 * Fixed sound of exploding V2 rocket launchers. [[#11292](https://github.com/OpenRA/OpenRA/pull/11292)]
 * Fixed minigunners and jeeps being unable to damage veteran heavy armor. [[#11460](https://github.com/OpenRA/OpenRA/pull/11460)]
 * Fixed footprints of several tall structures. [[#11373](https://github.com/OpenRA/OpenRA/pull/11373)]
+* Fixed the generic tooltip of ants and made them uncrushable. [[#11542](https://github.com/OpenRA/OpenRA/pull/11542)]
 * Added burning trees. [[#11377](https://github.com/OpenRA/OpenRA/pull/11377), [#11408](https://github.com/OpenRA/OpenRA/pull/11408)]
 * Added a "Lonestar AI" to Fort Lonestar. [[#10946](https://github.com/OpenRA/OpenRA/pull/10946/)]
 * Added gate actors for mappers. [[#10613](https://github.com/OpenRA/OpenRA/pull/10613), [#11369](https://github.com/OpenRA/OpenRA/pull/11369)]
