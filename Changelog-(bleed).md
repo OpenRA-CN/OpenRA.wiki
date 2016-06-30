@@ -10,6 +10,7 @@ Next
 * Fixed attempting to play non-existant notifications in the mod chooser. [[#11182](https://github.com/OpenRA/OpenRA/pull/11182)]
 * Fixed building demolishing being avoidable by redeploying. [[#11257](https://github.com/OpenRA/OpenRA/pull/11257)]
 * Fixed a crash in `FrozenUnderFog` in conjunction with buildings only consisting of pathable `_` tiles. [[#11270](https://github.com/OpenRA/OpenRA/pull/11270)]
+* Fixed a crash when support powers were granted by actors which don't occupy space. [[#11514](https://github.com/OpenRA/OpenRA/pull/11514)]
 * Fixed a crash when loading an invalid map file, which hid the real error message. [[#11354](https://github.com/OpenRA/OpenRA/pull/11354)]
 * Fixed a crash when querying sound cards. [[#11183](https://github.com/OpenRA/OpenRA/pull/11183)]
 * Fixed a crash in the replay browser when it encounters a replay from another mod due to user error. [[#11241](https://github.com/OpenRA/OpenRA/pull/11241)]
