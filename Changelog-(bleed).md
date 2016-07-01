@@ -22,6 +22,7 @@ Next
 * Fixed wandering units starting immediately during the first game tick. [[#11515](https://github.com/OpenRA/OpenRA/pull/11515)]
 * Fixed that AI MCVs aimlessly drive around the map and almost never deploy. [[#11463](https://github.com/OpenRA/OpenRA/pull/11463)]
 * Fixed text input field of server password dialog being populated with the wrong password on retry and not being selected by default. [[#11533](https://github.com/OpenRA/OpenRA/pull/11533)]
+* Fixed weapon min/max range and validity checks. [[#11459](https://github.com/OpenRA/OpenRA/pull/11459)
 * Improved in-game performance and memory usage. [[#11179](https://github.com/OpenRA/OpenRA/pull/11179), [#11376](https://github.com/OpenRA/OpenRA/pull/11376), [#11396](https://github.com/OpenRA/OpenRA/pull/11396)]
 * Added configurable hotkeys for the music player. [[#11136](https://github.com/OpenRA/OpenRA/pull/11136)]
 * Added hotkeys for bookmarking up to four map positions. Ctrl + Q/W/E/R for saving, Alt + Q/W/E/R for jumping. [[#11130](https://github.com/OpenRA/OpenRA/pull/11130)]
