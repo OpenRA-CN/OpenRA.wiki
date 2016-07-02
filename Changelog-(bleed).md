@@ -137,6 +137,7 @@ Next
 * Added `DeathTypes` filter to `GivesBounty` and made showing bounty optional. [[#11497](https://github.com/OpenRA/OpenRA/pull/11497)]
 * Renamed `C4Demolition` to `Demolition` and made the cursor configurable. [[#11294](https://github.com/OpenRA/OpenRA/pull/11294)]
 * Renamed `WithSmoke` to `WithDamageOverlay` and made the sequence not play in reverse. [[#11180](https://github.com/OpenRA/OpenRA/pull/11180)]
+* Unhardcoded the target(blocked) cursor(s) in PortableChrono. [[#11558](https://github.com/OpenRA/OpenRA/pull/11558)]
 * Unhardcoded the lobby options. [[#11176](https://github.com/OpenRA/OpenRA/pull/11176), [#11364](https://github.com/OpenRA/OpenRA/pull/11364), [#11451](https://github.com/OpenRA/OpenRA/pull/11451)]
 * Changed `RejectsOrders` to be upgradable/disableable. [[#11497](https://github.com/OpenRA/OpenRA/pull/11497)]
 * Changed `Missile.RangeLimit` from duration (ticks) to distance (`WDist`). Use the [--upgrade-mod](https://github.com/OpenRA/OpenRA/wiki/Upgrading-mods-to-a-new-release) command for automatic conversion. [[#11205](https://github.com/OpenRA/OpenRA/pull/11205)]
