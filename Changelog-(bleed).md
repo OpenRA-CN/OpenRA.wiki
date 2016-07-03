@@ -137,6 +137,7 @@ Next
 * Added `INotifyBurstComplete` interface for future use. [[#11398](https://github.com/OpenRA/OpenRA/pull/11398)]
 * Added support for dynamic ActorPreview facings and creating previews from live actors. [[#11426](https://github.com/OpenRA/OpenRA/pull/11426)]
 * Added `DeathTypes` filter to `GivesBounty` and made showing bounty optional. [[#11497](https://github.com/OpenRA/OpenRA/pull/11497)]
+* Added support for allowing attack animations and overlays to start before the weapons fire. [[#11428](https://github.com/OpenRA/OpenRA/pull/11428)]
 * Renamed `C4Demolition` to `Demolition` and made the cursor configurable. [[#11294](https://github.com/OpenRA/OpenRA/pull/11294)]
 * Renamed `WithSmoke` to `WithDamageOverlay` and made the sequence not play in reverse. [[#11180](https://github.com/OpenRA/OpenRA/pull/11180)]
 * Renamed `FriendlyFire` on `GivesExperience` and `Stances` on `GivesBounty` to `ValidStances` [[#11561](https://github.com/OpenRA/OpenRA/pull/11561)]
