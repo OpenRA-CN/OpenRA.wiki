@@ -9,6 +9,7 @@ Next
 * Fixed shellmap UI disappearing prematurely when starting a mission or replay. [[#11370](https://github.com/OpenRA/OpenRA/pull/11370)]
 * Fixed showing a lobby notification when re-selecting the currently chosen value of a dropdown dialog box. [[#11152](https://github.com/OpenRA/OpenRA/pull/11152)]
 * Fixed attempting to play non-existant notifications in the mod chooser. [[#11182](https://github.com/OpenRA/OpenRA/pull/11182)]
+* Fixed that overriding previous chat commands wasn't possible. [[#11543](https://github.com/OpenRA/OpenRA/pull/11543)]
 * Fixed building demolishing being avoidable by redeploying. [[#11257](https://github.com/OpenRA/OpenRA/pull/11257)]
 * Fixed a crash in `FrozenUnderFog` in conjunction with buildings only consisting of pathable `_` tiles. [[#11270](https://github.com/OpenRA/OpenRA/pull/11270)]
 * Fixed a crash when support powers were granted by actors which don't occupy space. [[#11514](https://github.com/OpenRA/OpenRA/pull/11514)]
