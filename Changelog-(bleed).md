@@ -98,6 +98,7 @@ Next
 * Added the new maps "Lynch Pass" and "Cliffmaze". [[#11390](https://github.com/OpenRA/OpenRA/pull/11390), [#11511](https://github.com/OpenRA/OpenRA/pull/11511)]
 * Changed the trajectory of large missiles to be more ballistic. [[#11293](https://github.com/OpenRA/OpenRA/pull/11293/)]
 * Replaced Death Hand missile sounds with faction speech. [[#11483](https://github.com/OpenRA/OpenRA/pull/11483/)]
+* Replaced primary tag sprite with real text rendering. [[#11565](https://github.com/OpenRA/OpenRA/pull/11565/)]
 
 **Engine / Modding**
 
@@ -110,6 +111,7 @@ Next
 * Fixed not reporting the offending yaml file name in exceptions caused by some yaml errors. [[#11395](https://github.com/OpenRA/OpenRA/pull/11395)]
 * Fixed not counting empty lines in yaml files, thus reporting wrong line numbers in error messages. [[#11464](https://github.com/OpenRA/OpenRA/pull/11464)]
 * Fixed the `Wanders` trait to be usable on its own. [[#11520](https://github.com/OpenRA/OpenRA/pull/11520)]
+* Added `WithTextDecoration` trait. [[#11565](https://github.com/OpenRA/OpenRA/pull/11565)]
 * Added `RestrictMCVDeploymentFallbackToBase` property to `HackyAI` to give some control over where MCVs deploy. [[#11463](https://github.com/OpenRA/OpenRA/pull/11463)]
 * Added squad exclusion to `HackyAI`. [[#11512](https://github.com/OpenRA/OpenRA/pull/11512)]
 * Added support power speech notifications. [[#11483](https://github.com/OpenRA/OpenRA/pull/11483)]
