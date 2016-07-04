@@ -33,7 +33,6 @@ Next
 * Added more configuration options for middle- and right-button mouse scrolling. [[#11148](https://github.com/OpenRA/OpenRA/pull/11148)]
 * Added a prompt informing players how to install FMVs when trying to watch missing ones. [[#11461](https://github.com/OpenRA/OpenRA/pull/11461)]
 * Added support for custom offsets in `WithShadow` and made the trait upgradeable. [[#11479](https://github.com/OpenRA/OpenRA/pull/11479)]
-* Added content 
 * Added content installation support for the C&C The Ultimate Collection" (Origin version). [[#11522](https://github.com/OpenRA/OpenRA/pull/11522)]
 * Disabled hide map crate if explored map is enabled. [[#11473](https://github.com/OpenRA/OpenRA/pull/11473)]
 * Replaced the old game content installer with a new more sophisticated one, which allows optional video and music installation. [[#11375](https://github.com/OpenRA/OpenRA/pull/11375), [#11458](https://github.com/OpenRA/OpenRA/pull/11458), [#11467](https://github.com/OpenRA/OpenRA/pull/11467), [#11462](https://github.com/OpenRA/OpenRA/pull/11462), [#11475](https://github.com/OpenRA/OpenRA/pull/11475)]
@@ -57,6 +56,7 @@ Next
 * Improved gunboat behaviour in GDI01 mission. [[#11328](https://github.com/OpenRA/OpenRA/pull/11328)]
 * Changed infantry death animations to match the original game. [[#11328](https://github.com/OpenRA/OpenRA/pull/11328)]
 * Changed size of mission browser to avoid cut-off mission names. [[#11399](https://github.com/OpenRA/OpenRA/pull/11399)]
+* Changed civilians to slowly wander around the map. [[#11520](https://github.com/OpenRA/OpenRA/pull/11520)]
 
 **Red Alert**
 
@@ -87,6 +87,7 @@ Next
   * Increased range, range limit, effectiveness and salvo size of Longbow ground missiles. [[#11337](https://github.com/OpenRA/OpenRA/pull/11337)]
   * Increased range and range limit of Longbow air missiles. [[#11337](https://github.com/OpenRA/OpenRA/pull/11337)]
 * Changed the flak truck's weapon to use the flak explosion animation against ground targets. [[#11411](https://github.com/OpenRA/OpenRA/pull/11411)]
+* Changed civilians to slowly wander around the map. [[#11520](https://github.com/OpenRA/OpenRA/pull/11520)]
 
 **Dune 2000**
 
@@ -107,6 +108,7 @@ Next
 * Fixed `ProvidesPrerequisite` not refreshing the tech tree on owner change. [[#11194](https://github.com/OpenRA/OpenRA/pull/11194), [#11374](https://github.com/OpenRA/OpenRA/pull/11374)]
 * Fixed not reporting the offending yaml file name in exceptions caused by some yaml errors. [[#11395](https://github.com/OpenRA/OpenRA/pull/11395)]
 * Fixed not counting empty lines in yaml files, thus reporting wrong line numbers in error messages. [[#11464](https://github.com/OpenRA/OpenRA/pull/11464)]
+* Fixed the `Wanders` trait to be usable on its own. [[#11520](https://github.com/OpenRA/OpenRA/pull/11520)]
 * Added `RestrictMCVDeploymentFallbackToBase` property to `HackyAI` to give some control over where MCVs deploy. [[#11463](https://github.com/OpenRA/OpenRA/pull/11463)]
 * Added squad exclusion to `HackyAI`. [[#11512](https://github.com/OpenRA/OpenRA/pull/11512)]
 * Added support power speech notifications. [[#11483](https://github.com/OpenRA/OpenRA/pull/11483)]
