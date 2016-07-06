@@ -85,7 +85,9 @@
 * ![minion](http://i.imgur.com/jNZq5Hr.png) ![de](http://i.imgur.com/dyFFjKj.png) Kazu (Minions)
 * ![recruit](http://i.imgur.com/BqySItD.png) ![greek](http://i.imgur.com/ppX5tYk.png) OzzyOuzo (Recruits)
 
-
+<!-- Final -->
+| RD1-seed01=A2
+| RD1-seed02=C2
 
 
 
