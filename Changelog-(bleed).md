@@ -34,6 +34,7 @@ Next
 * Added a prompt informing players how to install FMVs when trying to watch missing ones. [[#11461](https://github.com/OpenRA/OpenRA/pull/11461)]
 * Added support for custom offsets in `WithShadow` and made the trait upgradeable. [[#11479](https://github.com/OpenRA/OpenRA/pull/11479)]
 * Added content installation support for the C&C The Ultimate Collection" (Origin version). [[#11522](https://github.com/OpenRA/OpenRA/pull/11522)]
+* Added a timestamp to crash messages. [[#11589](https://github.com/OpenRA/OpenRA/pull/11589)]
 * Changed smudges and craters to be removed when buildings are placed on top of them. [[#11207](https://github.com/OpenRA/OpenRA/pull/11207)]
 * Disabled hide map crate if explored map is enabled. [[#11473](https://github.com/OpenRA/OpenRA/pull/11473)]
 * Replaced the old game content installer with a new more sophisticated one, which allows optional video and music installation. [[#11375](https://github.com/OpenRA/OpenRA/pull/11375), [#11458](https://github.com/OpenRA/OpenRA/pull/11458), [#11467](https://github.com/OpenRA/OpenRA/pull/11467), [#11462](https://github.com/OpenRA/OpenRA/pull/11462), [#11475](https://github.com/OpenRA/OpenRA/pull/11475)]
