@@ -171,7 +171,7 @@ Next
 * Added support for deleting specific files at first mod launch. [[#11528](https://github.com/OpenRA/OpenRA/pull/11528/)]
 * Updated OpenRA to require .NET version 4.5. [[#11284](https://github.com/OpenRA/OpenRA/pull/11284)]
 * Updated the MaxMind GeoIP2 library to 2.6.0 and its DB component to 2.0.0. [[#11285](https://github.com/OpenRA/OpenRA/pull/11285)]
-* Replaced Mono.NAT with Open.Nat 2.0.16. [[#11286](https://github.com/OpenRA/OpenRA/pull/11286)]
+* Replaced Mono.NAT with Open.Nat 2.0.16. [[#11286](https://github.com/OpenRA/OpenRA/pull/11286), [#11580](https://github.com/OpenRA/OpenRA/pull/11580)]
 * Improved map import for singleplayer missions. [[#11402](https://github.com/OpenRA/OpenRA/pull/11402)]
 
 **Dedicated Server**
