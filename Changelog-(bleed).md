@@ -90,6 +90,7 @@ Next
   * Increased effectiveness of grenadiers against heavy armor from 5 to 25%. [[#11549](https://github.com/OpenRA/OpenRA/pull/11549)]
   * Increased range and range limit of Longbow air missiles. [[#11337](https://github.com/OpenRA/OpenRA/pull/11337)]
 * Changed the flak truck's weapon to use the flak explosion animation against ground targets. [[#11411](https://github.com/OpenRA/OpenRA/pull/11411)]
+* Changed LSTs to be able to travel on beach tiles for improved loading and unloading. [[#11594](https://github.com/OpenRA/OpenRA/pull/11594)]
 * Changed civilians to slowly wander around the map. [[#11520](https://github.com/OpenRA/OpenRA/pull/11520)]
 
 **Dune 2000**
