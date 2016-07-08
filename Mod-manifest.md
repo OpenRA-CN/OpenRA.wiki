@@ -22,8 +22,7 @@ This article aims to explain the different entries, as well as the special synta
 | ContentInstaller              | Used to enable installation of game data from CD or the internet.
 | [Packages](#packages)         | Lists paths and archives that contain the mod data and game files. Also sets up handy shortcuts.
 | MapFolders           | A list of the directories where maps can be found.
-| MapCompatibility     | A list of mods whose maps are compatible with this mod. Does not automatically load maps from those mods.
-| SupportMapsFrom      | DEPRECATED. An alias for `MapCompatibility`.
+| SupportMapsFrom      | A list of mods whose maps are compatible with this mod. Does not automatically load maps from those mods.
 | Missions             | Lists one or more yaml files that in turn list all of the maps that should show up in the single-player missions window.
 | MapGrid              | Defines the layout of the map coordinate system and the cells used by the game.
 | TileSets             | Lists one or more yaml files that define the available tilesets usable by maps, e.g. snow, temperate, interior and so on.
