@@ -24,6 +24,7 @@ Next
 * Fixed that AI MCVs aimlessly drive around the map and almost never deploy. [[#11463](https://github.com/OpenRA/OpenRA/pull/11463)]
 * Fixed text input field of server password dialog being populated with the wrong password on retry and not being selected by default. [[#11533](https://github.com/OpenRA/OpenRA/pull/11533)]
 * Fixed weapon min/max range and validity checks. [[#11459](https://github.com/OpenRA/OpenRA/pull/11459)
+* Fixed smudges spawning/growing on cells occupied by structures or vehicles. [[#11592](https://github.com/OpenRA/OpenRA/pull/11592)]
 * Improved keyboard scrolling smoothness. [[#11605](https://github.com/OpenRA/OpenRA/pull/11605)]
 * Improved in-game performance and memory usage. [[#11179](https://github.com/OpenRA/OpenRA/pull/11179), [#11376](https://github.com/OpenRA/OpenRA/pull/11376), [#11396](https://github.com/OpenRA/OpenRA/pull/11396)]
 * Added configurable hotkeys for the music player. [[#11136](https://github.com/OpenRA/OpenRA/pull/11136)]
@@ -49,6 +50,7 @@ Next
 * Fixed minigunners being unable to damage veteran heavy armor. [[#11460](https://github.com/OpenRA/OpenRA/pull/11460)]
 * Fixed footprints of several tall structures. [[#11373](https://github.com/OpenRA/OpenRA/pull/11373)]
 * Fixed an error in the jungle tileset definition. [[#11547](https://github.com/OpenRA/OpenRA/pull/11547)]
+* Fixed the artillery explosion sound. [[#11592](https://github.com/OpenRA/OpenRA/pull/11592)]
 * Added missions GDI 7 and Nod 7a, 7b, 7c, 8a, 8b and 9 [[#11090](https://github.com/OpenRA/OpenRA/pull/11090), [#11094](https://github.com/OpenRA/OpenRA/pull/11094), [#11235](https://github.com/OpenRA/OpenRA/pull/11235), [#11368](https://github.com/OpenRA/OpenRA/pull/11368) [#11281](https://github.com/OpenRA/OpenRA/pull/11281), [#11280](https://github.com/OpenRA/OpenRA/pull/11280), [#11283](https://github.com/OpenRA/OpenRA/pull/11283), [#11306](https://github.com/OpenRA/OpenRA/pull/11306), [#11347](https://github.com/OpenRA/OpenRA/pull/11347), [#11471](https://github.com/OpenRA/OpenRA/pull/11471)]
 * Added explosions on destruction to Gunboat and Landing Craft. [[#11302](https://github.com/OpenRA/OpenRA/pull/11302)]
 * Added generic 'Ship' tooltip for Gunboat and Landing Craft. [[#11303](https://github.com/OpenRA/OpenRA/pull/11303)]
@@ -149,6 +151,7 @@ Next
 * Added support for allowing attack animations and overlays to start before the weapons fire. [[#11428](https://github.com/OpenRA/OpenRA/pull/11428)]
 * Added an `ExitsDebugOverlay` and accompanying `ExitsDebugOverlayManager` trait to help visualize the exits used by structures. [[#11544](https://github.com/OpenRA/OpenRA/pull/11544)]
 * Added new Lua API functions for aircraft and ammo pools. [[#11361](https://github.com/OpenRA/OpenRA/pull/11361)]
+* Added support for `TargetTypes` and `InvalidTargets` to the `LeaveSmudge` warhead. [[#11592](https://github.com/OpenRA/OpenRA/pull/11592)]
 * Renamed `C4Demolition` to `Demolition` and made the cursor configurable. [[#11294](https://github.com/OpenRA/OpenRA/pull/11294)]
 * Renamed `WithSmoke` to `WithDamageOverlay` and made the sequence not play in reverse. [[#11180](https://github.com/OpenRA/OpenRA/pull/11180)]
 * Renamed `FriendlyFire` on `GivesExperience` and `Stances` on `GivesBounty` to `ValidStances` [[#11561](https://github.com/OpenRA/OpenRA/pull/11561)]
