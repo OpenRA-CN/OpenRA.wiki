@@ -25,6 +25,7 @@ Next
 * Fixed text input field of server password dialog being populated with the wrong password on retry and not being selected by default. [[#11533](https://github.com/OpenRA/OpenRA/pull/11533)]
 * Fixed weapon min/max range and validity checks. [[#11459](https://github.com/OpenRA/OpenRA/pull/11459)
 * Fixed smudges spawning/growing on cells occupied by structures or vehicles. [[#11592](https://github.com/OpenRA/OpenRA/pull/11592)]
+* Fixed repair pads not getting sold properly when a vehicle repair is in progress. [[#11619](https://github.com/OpenRA/OpenRA/pull/11619)]
 * Improved keyboard scrolling smoothness. [[#11605](https://github.com/OpenRA/OpenRA/pull/11605)]
 * Improved in-game performance and memory usage. [[#11179](https://github.com/OpenRA/OpenRA/pull/11179), [#11376](https://github.com/OpenRA/OpenRA/pull/11376), [#11396](https://github.com/OpenRA/OpenRA/pull/11396)]
 * Added configurable hotkeys for the music player. [[#11136](https://github.com/OpenRA/OpenRA/pull/11136)]
