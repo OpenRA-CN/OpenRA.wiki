@@ -44,8 +44,7 @@ Next
 
 * Fixed Tiberian Dawn AI not building repair pads and therefore not being able to replace lost construction yards with new MCVs. [[#11059](https://github.com/OpenRA/OpenRA/pull/11059)]
 * Fixed guard towers buildup animation not adhering to player colors in two frames. [[#11245](https://github.com/OpenRA/OpenRA/pull/11245)]
-* Fixed mission issues. [[#11329](https://github.com/OpenRA/OpenRA/pull/11329)]
-* Fixed crash in GDI N64 Special Op 1. [[#11514](https://github.com/OpenRA/OpenRA/pull/11514)]
+* Fixed mission issues. [[#11329](https://github.com/OpenRA/OpenRA/pull/11329), [#11514](https://github.com/OpenRA/OpenRA/pull/11514)]
 * Fixed male/female civilian voices. [[#11397](https://github.com/OpenRA/OpenRA/pull/11397)]
 * Fixed minigunners being unable to damage veteran heavy armor. [[#11460](https://github.com/OpenRA/OpenRA/pull/11460)]
 * Fixed footprints of several tall structures. [[#11373](https://github.com/OpenRA/OpenRA/pull/11373)]
