@@ -26,7 +26,7 @@ Next
 * Fixed weapon min/max range and validity checks. [[#11459](https://github.com/OpenRA/OpenRA/pull/11459)
 * Improved in-game performance and memory usage. [[#11179](https://github.com/OpenRA/OpenRA/pull/11179), [#11376](https://github.com/OpenRA/OpenRA/pull/11376), [#11396](https://github.com/OpenRA/OpenRA/pull/11396)]
 * Added configurable hotkeys for the music player. [[#11136](https://github.com/OpenRA/OpenRA/pull/11136)]
-* Added hotkeys for bookmarking up to four map positions. Ctrl + Q/W/E/R for saving, Alt + Q/W/E/R for jumping. [[#11130](https://github.com/OpenRA/OpenRA/pull/11130)]
+* Added hotkeys for bookmarking up to four map positions. Ctrl + Q/W/E/R for saving, Alt + Q/W/E/R for jumping. [[#11130](https://github.com/OpenRA/OpenRA/pull/11130), [#11604](https://github.com/OpenRA/OpenRA/pull/11604)]
 * Added configurable hotkeys for moving viewport to map edge. [[#11118](https://github.com/OpenRA/OpenRA/pull/11118)]
 * Added ability to queue production of five units at once using Shift+\<slot hotkey\>. [[#11298](https://github.com/OpenRA/OpenRA/pull/11298)]
 * Added more configuration options for middle- and right-button mouse scrolling. [[#11148](https://github.com/OpenRA/OpenRA/pull/11148)]
