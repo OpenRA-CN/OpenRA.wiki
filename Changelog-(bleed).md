@@ -72,6 +72,7 @@ Next
 * Fixed footprints of several tall structures. [[#11373](https://github.com/OpenRA/OpenRA/pull/11373)]
 * Fixed the generic tooltip of ants and made them uncrushable. [[#11542](https://github.com/OpenRA/OpenRA/pull/11542)]
 * Fixed air strikes in mission Allies 05a. [[#11361](https://github.com/OpenRA/OpenRA/pull/11361)]
+* Fixed a crash when loading/unloading pillboxes while they force fire. [[#11577](https://github.com/OpenRA/OpenRA/pull/11577)]
 * Added burning trees. [[#11377](https://github.com/OpenRA/OpenRA/pull/11377), [#11408](https://github.com/OpenRA/OpenRA/pull/11408)]
 * Added a "Lonestar AI" to Fort Lonestar. [[#10946](https://github.com/OpenRA/OpenRA/pull/10946/)]
 * Added gate actors for mappers. [[#10613](https://github.com/OpenRA/OpenRA/pull/10613), [#11369](https://github.com/OpenRA/OpenRA/pull/11369)]
