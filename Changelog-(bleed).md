@@ -60,6 +60,14 @@ Next
 * Changed infantry death animations to match the original game. [[#11328](https://github.com/OpenRA/OpenRA/pull/11328)]
 * Changed size of mission browser to avoid cut-off mission names. [[#11399](https://github.com/OpenRA/OpenRA/pull/11399)]
 * Changed civilians to slowly wander around the map. [[#11520](https://github.com/OpenRA/OpenRA/pull/11520)]
+* Changed balancing. [[#11550](https://github.com/OpenRA/OpenRA/pull/11550)]
+  * APC AA Gun projectile speed increase from 1c6 to 2c0.
+  * Flame Tank damage vs light increase from 67 to 100.
+  * Flame Tank explosion damage increase from 100 to 115.
+  * Flame Tank damage spread increase from 341 to 400.
+  * Repair Pad HP increase from 600 to 700.
+  * Artillery Turn Speed increased from 2 to 4.
+  * MCV HP increase from 950 to 1200.
 
 **Red Alert**
 
