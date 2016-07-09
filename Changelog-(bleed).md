@@ -133,7 +133,7 @@ Next
 * Added documentation and lint checks to `PlaceBeacon`. [[#10918](https://github.com/OpenRA/OpenRA/pull/10918)]
 * Added support for custom vertical HitShape offsets. [[#11168](https://github.com/OpenRA/OpenRA/pull/11168)]
 * Added support for sprites with negative height/width. [[#11206](https://github.com/OpenRA/OpenRA/pull/11206)]
-* Added facing support to `LeavesTrails`. [[#11112](https://github.com/OpenRA/OpenRA/pull/11112)]
+* Added facing support to `LeavesTrails`. [[#11112](https://github.com/OpenRA/OpenRA/pull/11112), [#11596](https://github.com/OpenRA/OpenRA/pull/11596)]
 * Added support for multiple/upgradeable Attack* traits using `AutoTarget`. [[#11276](https://github.com/OpenRA/OpenRA/pull/11276)]
 * Added `AttackOrderPower` support power. [[#11445](https://github.com/OpenRA/OpenRA/pull/11445)]
 * Added support for playing a `LoseNotification` to old or new owner through `CaptureNotification` [[#11142](https://github.com/OpenRA/OpenRA/pull/11142)]
