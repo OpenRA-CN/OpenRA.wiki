@@ -33,3 +33,13 @@
 * Maps: Avocado, Dead in Motion 2, Deterring Democracy, Rogue States, White Acres, the Sentinel, Sand Storm, Two Ponds, Lost Souls 
 * Cast: [Kochevnik](http://twitch.tv/stepnyak)
 * ![gold](http://i.imgur.com/P1sxEnN.png) Illblilbitbt 
+
+**[D2K - June 2016, Kochevnik Dune 2000 1v1 Tournament](http://goodgame.ru/cup/3540/)**
+
+* Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508)
+* Region: ![rus](http://i.imgur.com/U03Ja3D.png) Russia
+* Players: 7
+* Prizes: 4256 RUB
+* Maps: 1x1 Spiral, Cliffmaze, Lost Outpost, Spice Greed, Stupid Rage, Warm Worm War, Guardians, Pesty Mesa, Death Depths 
+* Cast: [Kochevnik](http://twitch.tv/stepnyak)
+* ![gold](http://i.imgur.com/P1sxEnN.png) Illblilbitbt
