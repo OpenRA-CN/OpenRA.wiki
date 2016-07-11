@@ -75,6 +75,7 @@ In order to build and package OpenRA you will need to install the following depe
 * xdg-utils
 * zenity
 * curl (included by default on Mac)
+* unzip
 
 Check INSTALL.md for the exact package names on a variety of distros.
 
