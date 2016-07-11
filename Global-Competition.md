@@ -91,7 +91,8 @@
 * Prizes: $120
 * Maps: Behind the Veil, Dual Cold Front, Keep Off The Grass 2, Man To Man, Ore Lord, Side Step, Singles, WarWind, Winterstorm
 * Cast: [Hecthor Doomhammer](https://www.twitch.tv/pauljongejans), [FiveAces](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7), [SoScared](https://www.youtube.com/user/SoScared101/search?query=global)
-* ![gold](http://i.imgur.com/P1sxEnN.png) Gatekeeper
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![netherland](http://i.imgur.com/qfjyKAh.png
+) Gatekeeper
 
 
 
