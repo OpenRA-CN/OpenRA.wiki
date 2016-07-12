@@ -2,7 +2,7 @@
 
 **RA - August 2011, Ihptru/OraBot Summer Tournament**
 
-h3.[RA - September 2012, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=15998)
+h3. [RA - September 2012, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=15998)
 
 * Version: [release-20120603](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20120603)
 * Players: 23
