@@ -189,6 +189,7 @@ Next
 * Fixed issues with zip file / map updating. [[#11482](https://github.com/OpenRA/OpenRA/pull/11482), [#11564](https://github.com/OpenRA/OpenRA/pull/11564), [#11603](https://github.com/OpenRA/OpenRA/pull/11603)]
 * Added libmono-i18n4.0-all to the list of Debian package dependencies. [[#11275](https://github.com/OpenRA/OpenRA/pull/11275)]
 * Added a check for `mpspawn` ownership. [[#11336](https://github.com/OpenRA/OpenRA/pull/11336)]
+* Added sequence reference checks to `WithDeliveryAnimation`, `WithRoof` and `IonCannonPower`. [[#11639](https://github.com/OpenRA/OpenRA/pull/11639)
 * Added an `--actor-yaml` utility command that shows the merged yaml tree of a single actor. [[#11031](https://github.com/OpenRA/OpenRA/pull/11031)]
 * Added support for deleting specific files at first mod launch. [[#11528](https://github.com/OpenRA/OpenRA/pull/11528/)]
 * Added `curl` to the build dependencies listed in the `INSTALL.md` file. [[#11631](https://github.com/OpenRA/OpenRA/pull/11631)]
