@@ -167,7 +167,7 @@ Next
 * Added new Lua API functions for aircraft and ammo pools. [[#11361](https://github.com/OpenRA/OpenRA/pull/11361)]
 * Added support for `TargetTypes` and `InvalidTargets` to the `LeaveSmudge` warhead. [[#11592](https://github.com/OpenRA/OpenRA/pull/11592)]
 * Added `ActorExperienceModifier` to `GivesExperience` (defaults to 100x the value of the victim). [[#11474](https://github.com/OpenRA/OpenRA/pull/11474)]
-* Added a `PlayerExperience` trait and player `Experience` Lua property that works in conjunction with `PlayerExperienceModifier` from `GivesExperience`. [[#11474](https://github.com/OpenRA/OpenRA/pull/11474)]
+* Added a `PlayerExperience` trait and player `Experience` Lua property that works in conjunction with `PlayerExperienceModifier` from `GivesExperience`. [[#11474](https://github.com/OpenRA/OpenRA/pull/11474), [#11629](https://github.com/OpenRA/OpenRA/pull/11629)]
 * Renamed `C4Demolition` to `Demolition` and made the cursor configurable. [[#11294](https://github.com/OpenRA/OpenRA/pull/11294)]
 * Renamed `WithSmoke` to `WithDamageOverlay` and made the sequence not play in reverse. [[#11180](https://github.com/OpenRA/OpenRA/pull/11180)]
 * Renamed `FriendlyFire` on `GivesExperience` and `Stances` on `GivesBounty` to `ValidStances` [[#11561](https://github.com/OpenRA/OpenRA/pull/11561)]
