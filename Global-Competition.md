@@ -35,7 +35,7 @@
 * Version: [release-20131223](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20131223)
 * Players: 32
 * Cast: [Rider Rockon](https://www.youtube.com/user/RiderRockon/search?query=Big+Team), [Hamb](https://www.twitch.tv/h4mb/profile/highlights), [SoScared](https://www.youtube.com/playlist?list=PLvZ-6oCr-OhsBwn0NYvbj_jc38yhQ_onM)
-* ![gold](http://i.imgur.com/P1sxEnN.png) Team Nukem
+* Winner: Team Nukem
 
 **[RA - August 2014, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16650)**
 * Version: [release-20140722](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20140722)
@@ -61,7 +61,7 @@
 * Version: [release-20150919](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20150919)
 * Players: 22
 * Cast: [FiveAces](https://www.youtube.com/watch?v=WwWphjCEGjo), [Hamb](https://www.twitch.tv/h4mb/profile/highlights)
-* ![gold](http://i.imgur.com/P1sxEnN.png) Team Kyrylo
+* Winner: Team Kyrylo
 
 **[TD - January 2016, Anjew 1v1 Tiberium Dawn 1v1 League](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19374)**
 * Version: [release-20151224](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20151224)
