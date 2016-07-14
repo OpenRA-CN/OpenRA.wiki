@@ -81,7 +81,7 @@
 * Prizes: $275
 * Maps: Behind The Veil, Dual Cold Front, Dual Vegetation, Forest Path, Keep Off The Grass 2, Northwest Passage, Ore Lord, Sidestep, Singles, Tournament Island, Warwind, Winter Storm
 * Cast: [SoScared](https://www.youtube.com/user/SoScared101/search?query=global)
-* ![master](http://i.imgur.com/P1sxEnN.png) ![at](http://i.imgur.com/yV16mXi.png) FiveAces ((Masters)
+* ![master](http://i.imgur.com/P1sxEnN.png) ![at](http://i.imgur.com/yV16mXi.png) FiveAces (Masters)
 * ![minion](http://i.imgur.com/jNZq5Hr.png) ![de](http://i.imgur.com/dyFFjKj.png) Kazu (Minions)
 * ![recruit](http://i.imgur.com/BqySItD.png) ![greek](http://i.imgur.com/ppX5tYk.png) OzzyOuzo (Recruits)
 
