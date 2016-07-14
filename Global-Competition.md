@@ -87,7 +87,7 @@
 * ![minion](http://i.imgur.com/jNZq5Hr.png) ![de](http://i.imgur.com/dyFFjKj.png) Kazu (Minions)
 * ![recruit](http://i.imgur.com/BqySItD.png) ![greek](http://i.imgur.com/ppX5tYk.png) OzzyOuzo (Recruits)
 
-**[RA - July 2016, Hecthor Doomhammer's Red Alert 1 vs 1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19653)**
+**[RA - July 2016, Hecthor Doomhammer's Red Alert 1 vs 1 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19653), [2](http://challonge.com/DoomyRAConcept1)**
 * Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508)
 * Players: 15
 * Games: 34
