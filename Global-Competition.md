@@ -60,6 +60,7 @@
 
 * Version: [release-20150919](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20150919)
 * Players: 22
+* Games: 61
 * Cast: [FiveAces](https://www.youtube.com/watch?v=WwWphjCEGjo), [Hamb](https://www.twitch.tv/h4mb/profile/highlights)
 * Winner: Team Kyrylo
 
@@ -89,6 +90,7 @@
 **[RA - July 2016, Hecthor Doomhammer's Red Alert 1 vs 1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19653)**
 * Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508)
 * Players: 15
+* Games: 34
 * Prizes: $120
 * Maps: Behind the Veil, Dual Cold Front, Keep Off The Grass 2, Man To Man, Ore Lord, Side Step, Singles, WarWind, Winterstorm
 * Cast: [Hecthor Doomhammer](https://www.twitch.tv/pauljongejans), [FiveAces](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7), [SoScared](https://www.youtube.com/user/SoScared101/search?query=global)
