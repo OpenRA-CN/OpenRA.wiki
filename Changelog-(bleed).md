@@ -41,6 +41,7 @@ Next
 * Added content installation support for the C&C The Ultimate Collection" (Origin version). [[#11522](https://github.com/OpenRA/OpenRA/pull/11522)]
 * Added a timestamp to crash messages. [[#11589](https://github.com/OpenRA/OpenRA/pull/11589)]
 * Added queued reloading of aircraft. [[#11393](https://github.com/OpenRA/OpenRA/pull/11393)]
+* Added a ready checkbox for spectating admins. [[#11559](https://github.com/OpenRA/OpenRA/pull/11559)]
 * Changed smudges and craters to be removed when buildings are placed on top of them. [[#11207](https://github.com/OpenRA/OpenRA/pull/11207)]
 * Changed the hide map crate to not be available when explored map is enabled. [[#11473](https://github.com/OpenRA/OpenRA/pull/11473)]
 * Replaced the old game content installer with a new more sophisticated one, which allows optional video and music installation. [[#11375](https://github.com/OpenRA/OpenRA/pull/11375), [#11458](https://github.com/OpenRA/OpenRA/pull/11458), [#11467](https://github.com/OpenRA/OpenRA/pull/11467), [#11462](https://github.com/OpenRA/OpenRA/pull/11462), [#11475](https://github.com/OpenRA/OpenRA/pull/11475), [#11623](https://github.com/OpenRA/OpenRA/pull/11623), [#11536](https://github.com/OpenRA/OpenRA/pull/11536), [#11654](https://github.com/OpenRA/OpenRA/pull/11654)]
