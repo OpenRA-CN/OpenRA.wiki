@@ -177,6 +177,7 @@ Next
 * Unhardcoded the lobby options. [[#11176](https://github.com/OpenRA/OpenRA/pull/11176), [#11364](https://github.com/OpenRA/OpenRA/pull/11364), [#11451](https://github.com/OpenRA/OpenRA/pull/11451), [#11556](https://github.com/OpenRA/OpenRA/pull/11556)]
 * Changed `RejectsOrders` to be upgradable/disableable. [[#11497](https://github.com/OpenRA/OpenRA/pull/11497)]
 * Changed `Missile.RangeLimit` from duration (ticks) to distance (`WDist`). Use the [--upgrade-mod](https://github.com/OpenRA/OpenRA/wiki/Upgrading-mods-to-a-new-release) command for automatic conversion. [[#11205](https://github.com/OpenRA/OpenRA/pull/11205)]
+* Changed the `ParticleDensityFactor` property of the `WeatherOverlay` trait from a floating-point number to an integer. [[#11641](https://github.com/OpenRA/OpenRA/pull/11641)]
 * Improved error message when mod loading failed. [[#11563](https://github.com/OpenRA/OpenRA/pull/11563)]
 * Moved the `Carryall`-related traits to the OpenRA.Mods.Common namespace. [[#11498](https://github.com/OpenRA/OpenRA/pull/11498)]
 * Moved audio loaders from engine to the OpenRA.Mods.Common namespace. [[#11510](https://github.com/OpenRA/OpenRA/pull/11510)]
