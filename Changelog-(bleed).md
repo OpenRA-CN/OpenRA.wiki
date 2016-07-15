@@ -42,7 +42,7 @@ Next
 * Added queued reloading of aircraft. [[#11393](https://github.com/OpenRA/OpenRA/pull/11393)]
 * Changed smudges and craters to be removed when buildings are placed on top of them. [[#11207](https://github.com/OpenRA/OpenRA/pull/11207)]
 * Changed the hide map crate to not be available when explored map is enabled. [[#11473](https://github.com/OpenRA/OpenRA/pull/11473)]
-* Replaced the old game content installer with a new more sophisticated one, which allows optional video and music installation. [[#11375](https://github.com/OpenRA/OpenRA/pull/11375), [#11458](https://github.com/OpenRA/OpenRA/pull/11458), [#11467](https://github.com/OpenRA/OpenRA/pull/11467), [#11462](https://github.com/OpenRA/OpenRA/pull/11462), [#11475](https://github.com/OpenRA/OpenRA/pull/11475), [#11623](https://github.com/OpenRA/OpenRA/pull/11623), [#11536](https://github.com/OpenRA/OpenRA/pull/11536)]
+* Replaced the old game content installer with a new more sophisticated one, which allows optional video and music installation. [[#11375](https://github.com/OpenRA/OpenRA/pull/11375), [#11458](https://github.com/OpenRA/OpenRA/pull/11458), [#11467](https://github.com/OpenRA/OpenRA/pull/11467), [#11462](https://github.com/OpenRA/OpenRA/pull/11462), [#11475](https://github.com/OpenRA/OpenRA/pull/11475), [#11623](https://github.com/OpenRA/OpenRA/pull/11623), [#11536](https://github.com/OpenRA/OpenRA/pull/11536), [#11654](https://github.com/OpenRA/OpenRA/pull/11654)]
 
 **Tiberian Dawn**
 
