@@ -41,7 +41,7 @@ Next
 * Added a timestamp to crash messages. [[#11589](https://github.com/OpenRA/OpenRA/pull/11589)]
 * Added queued reloading of aircraft. [[#11393](https://github.com/OpenRA/OpenRA/pull/11393)]
 * Changed smudges and craters to be removed when buildings are placed on top of them. [[#11207](https://github.com/OpenRA/OpenRA/pull/11207)]
-* Disabled hide map crate if explored map is enabled. [[#11473](https://github.com/OpenRA/OpenRA/pull/11473)]
+* Changed the hide map crate to not be available when explored map is enabled. [[#11473](https://github.com/OpenRA/OpenRA/pull/11473)]
 * Replaced the old game content installer with a new more sophisticated one, which allows optional video and music installation. [[#11375](https://github.com/OpenRA/OpenRA/pull/11375), [#11458](https://github.com/OpenRA/OpenRA/pull/11458), [#11467](https://github.com/OpenRA/OpenRA/pull/11467), [#11462](https://github.com/OpenRA/OpenRA/pull/11462), [#11475](https://github.com/OpenRA/OpenRA/pull/11475), [#11623](https://github.com/OpenRA/OpenRA/pull/11623), [#11536](https://github.com/OpenRA/OpenRA/pull/11536)]
 
 **Tiberian Dawn**
@@ -169,22 +169,22 @@ Next
 * Added `ActorExperienceModifier` to `GivesExperience` (defaults to 100x the value of the victim). [[#11474](https://github.com/OpenRA/OpenRA/pull/11474)]
 * Added a `PlayerExperience` trait and player `Experience` Lua property that works in conjunction with `PlayerExperienceModifier` from `GivesExperience`. [[#11474](https://github.com/OpenRA/OpenRA/pull/11474), [#11629](https://github.com/OpenRA/OpenRA/pull/11629)]
 * Added support for speech notifications to various support power traits. [[#11560](https://github.com/OpenRA/OpenRA/pull/11560)]
+* Added documentation and lint testing to control group sprites. [[#11567](https://github.com/OpenRA/OpenRA/pull/11567)]
+* Changed `RejectsOrders` to be upgradable/disableable. [[#11497](https://github.com/OpenRA/OpenRA/pull/11497)]
+* Changed `Missile.RangeLimit` from duration (ticks) to distance (`WDist`). Use the [--upgrade-mod](https://github.com/OpenRA/OpenRA/wiki/Upgrading-mods-to-a-new-release) command for automatic conversion. [[#11205](https://github.com/OpenRA/OpenRA/pull/11205)]
+* Changed the `ParticleDensityFactor` property of the `WeatherOverlay` trait from a floating-point number to an integer. [[#11641](https://github.com/OpenRA/OpenRA/pull/11641)]
+* Improved error message when mod loading failed. [[#11563](https://github.com/OpenRA/OpenRA/pull/11563)]
 * Renamed `C4Demolition` to `Demolition` and made the cursor configurable. [[#11294](https://github.com/OpenRA/OpenRA/pull/11294)]
 * Renamed `WithSmoke` to `WithDamageOverlay` and made the sequence not play in reverse. [[#11180](https://github.com/OpenRA/OpenRA/pull/11180)]
 * Renamed `FriendlyFire` on `GivesExperience` and `Stances` on `GivesBounty` to `ValidStances` [[#11561](https://github.com/OpenRA/OpenRA/pull/11561)]
 * Replaced `PoisonedByTiberium` and `DamagedWithoutFoundations` by `DamagedByTerrain`. [[#11499](https://github.com/OpenRA/OpenRA/pull/11499)]
 * Unhardcoded the target(blocked) cursor(s) in PortableChrono. [[#11558](https://github.com/OpenRA/OpenRA/pull/11558)]
 * Unhardcoded the lobby options. [[#11176](https://github.com/OpenRA/OpenRA/pull/11176), [#11364](https://github.com/OpenRA/OpenRA/pull/11364), [#11451](https://github.com/OpenRA/OpenRA/pull/11451), [#11556](https://github.com/OpenRA/OpenRA/pull/11556)]
-* Changed `RejectsOrders` to be upgradable/disableable. [[#11497](https://github.com/OpenRA/OpenRA/pull/11497)]
-* Changed `Missile.RangeLimit` from duration (ticks) to distance (`WDist`). Use the [--upgrade-mod](https://github.com/OpenRA/OpenRA/wiki/Upgrading-mods-to-a-new-release) command for automatic conversion. [[#11205](https://github.com/OpenRA/OpenRA/pull/11205)]
-* Changed the `ParticleDensityFactor` property of the `WeatherOverlay` trait from a floating-point number to an integer. [[#11641](https://github.com/OpenRA/OpenRA/pull/11641)]
-* Improved error message when mod loading failed. [[#11563](https://github.com/OpenRA/OpenRA/pull/11563)]
-* Moved the `Carryall`-related traits to the OpenRA.Mods.Common namespace. [[#11498](https://github.com/OpenRA/OpenRA/pull/11498)]
-* Moved audio loaders from engine to the OpenRA.Mods.Common namespace. [[#11510](https://github.com/OpenRA/OpenRA/pull/11510)]
+* Moved the `Carryall`-related traits to the `OpenRA.Mods.Common` namespace. [[#11498](https://github.com/OpenRA/OpenRA/pull/11498)]
+* Moved audio loaders from engine to the `OpenRA.Mods.Common` namespace. [[#11510](https://github.com/OpenRA/OpenRA/pull/11510)]
 * Removed some redundant effects and moved some mod-level elements from `Game` to `Mods.Common`. [[#11348](https://github.com/OpenRA/OpenRA/pull/11348)]
 * Removed update rules for versions older than `release-20160508`. [[#11381](https://github.com/OpenRA/OpenRA/pull/11381)]
 * Removed the `WithSpriteRotorOverlay` trait. `WithIdleOverlay` in conjunction with upgrades can be used to do the same thing.  There is no full upgrade rule, please have a look at the PR to see the necessary changes. [[#11435](https://github.com/OpenRA/OpenRA/pull/11435)]
-* Documented and exposed the control group sprites to lint testing. [[#11567](https://github.com/OpenRA/OpenRA/pull/11567)]
 
 **Packaging & Utility**
 
@@ -196,10 +196,10 @@ Next
 * Added an `--actor-yaml` utility command that shows the merged yaml tree of a single actor. [[#11031](https://github.com/OpenRA/OpenRA/pull/11031)]
 * Added support for deleting specific files at first mod launch. [[#11528](https://github.com/OpenRA/OpenRA/pull/11528/)]
 * Added `curl` to the build dependencies listed in the `INSTALL.md` file. [[#11631](https://github.com/OpenRA/OpenRA/pull/11631)]
+* Changed the legacy map importer to be smarter for single-player missions. [[#11402](https://github.com/OpenRA/OpenRA/pull/11402)]
 * Updated OpenRA to require .NET version 4.5. [[#11284](https://github.com/OpenRA/OpenRA/pull/11284)]
 * Updated the MaxMind GeoIP2 library to 2.6.0 and its DB component to 2.0.0. [[#11285](https://github.com/OpenRA/OpenRA/pull/11285)]
 * Replaced Mono.NAT with Open.Nat 2.0.16. [[#11286](https://github.com/OpenRA/OpenRA/pull/11286), [#11580](https://github.com/OpenRA/OpenRA/pull/11580), [#11602](https://github.com/OpenRA/OpenRA/pull/11602)]
-* Improved map import for singleplayer missions. [[#11402](https://github.com/OpenRA/OpenRA/pull/11402)]
 
 **Dedicated Server**
 
