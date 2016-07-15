@@ -1,81 +1,14 @@
-**RA - probably 2011, 1-2 tournaments by Ripsn**
 
-**RA - August 2011, Ihptru/OraBot Summer Tournament**
 
-**[RA - September 2012, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=15998)**
-
-* Version: [release-20120603](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20120603)
-* Players: 23
-* Maps: Haos Ridges
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Nukem, ![us](http://i.imgur.com/9txp6f5.png) Overkill
-
-**[RA - October 2012, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16019)**
-
-* Version: [release-20121019](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20121019)
-* Players: 12
-* Maps: Forest Path 
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Buddha
-
-**[RA - June 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16291)**
-
-* Version: [release-20130514](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20130514)
-* Players: 16
-* Cast: [Hamb](https://www.twitch.tv/h4mb/profile/highlights)
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![nz](http://i.imgur.com/KuHNOFs.png) Ripley, ![nz](http://i.imgur.com/KuHNOFs.png) ScottNz
-
-**[TD - October 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16340)**
-
-* Version: playtest-20131026-2
-* Players: 12
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Norman, ![us](http://i.imgur.com/9txp6f5.png) OsamaBinladen
-
-**[RA - February 2014, Ripsn Big Team Tournament
-1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16429), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16462), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16463)**
-
-* Version: [release-20131223](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20131223)
-* Players: 32
-* Cast: [Rider Rockon](https://www.youtube.com/user/RiderRockon/search?query=Big+Team), [Hamb](https://www.twitch.tv/h4mb/profile/highlights), [SoScared](https://www.youtube.com/playlist?list=PLvZ-6oCr-OhsBwn0NYvbj_jc38yhQ_onM)
-* Winner: Team Nukem
-
-**[RA - August 2014, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16650)**
-* Version: [release-20140722](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20140722)
+**[RA - July 2016, Hecthor Doomhammer's Red Alert 1 vs 1 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19653), [2](http://challonge.com/DoomyRAConcept1)**
+* Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508)
 * Players: 15
-* Maps: Bloody Delta, Forest Path, Keep off the Grass 2, Man to Man, Singles, Styrian mountains, East vs West, Tournament Island, Bad neighbours, Puddles Reduxe
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Kriess
-
-**[RA - November 2014, Ripsn 2v2 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?t=16836&highlight=), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16928&postdays=0&postorder=asc&start=0)**
-* Version: [release-20141029](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20141029)
-* Players: 20
-* Maps: Asymetric Battle, Doughnut, Tournament Island, Vegetation
-* Cast: SoScared
-
-**[RA - August 2015, Ripsn Team FFA Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=18182)**
-
-* Version: [release-20150614](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20150614)
-* Players: 18
-* Cast: [SoScared & FiveAces](https://www.youtube.com/watch?v=mEfb9cjgOa8)
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Amphy, ![us](http://i.imgur.com/9txp6f5.png) Magic Hat
-
-**[RA - November 2015, Ripsn Big Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19058)**
-
-* Version: [release-20150919](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20150919)
-* Players: 22
-* Games: 61
-* Cast: [FiveAces](https://www.youtube.com/watch?v=WwWphjCEGjo), [Hamb](https://www.twitch.tv/h4mb/profile/highlights)
-* Winner: Team Kyrylo
-
-**[TD - January 2016, Anjew 1v1 Tiberium Dawn 1v1 League](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19374)**
-* Version: [release-20151224](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20151224)
-* Players: 17
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/Puzr2vd.png) ACM 
-
-**[Mixed - March 2016, Ripsn 2v2 Tag Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19414)**
-* Version: [release-20151224](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20151224)
-* Players: 24
-* Games: 37
-* Prizes: $200, Steam game
-* Cast: [FiveAces](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7), [Hecthor DoomHammer](https://www.youtube.com/user/MasterHammersman/search?query=Tag+Team)
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Barf & ![us](http://i.imgur.com/9txp6f5.png) Frame Limiter
+* Games: 34
+* Prizes: $120
+* Maps: Behind the Veil, Dual Cold Front, Keep Off The Grass 2, Man To Man, Ore Lord, Side Step, Singles, WarWind, Winterstorm
+* Cast: [Hecthor Doomhammer](https://www.twitch.tv/pauljongejans), [FiveAces](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7), [SoScared](https://www.youtube.com/user/SoScared101/search?query=global)
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![netherland](http://i.imgur.com/qfjyKAh.png
+) Gatekeeper
 
 **[RA - April 2016, SoScared 1v1 Red Alert Global League (RAGL) Season One 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531), [4](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19709)**
 * Version: [release-20151224](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20151224) / [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508)
@@ -88,22 +21,80 @@
 * ![minion](http://i.imgur.com/jNZq5Hr.png) ![de](http://i.imgur.com/dyFFjKj.png) Kazu (Minions)
 * ![recruit](http://i.imgur.com/BqySItD.png) ![greek](http://i.imgur.com/ppX5tYk.png) OzzyOuzo (Recruits)
 
-**[RA - July 2016, Hecthor Doomhammer's Red Alert 1 vs 1 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19653), [2](http://challonge.com/DoomyRAConcept1)**
-* Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508)
+**[Mixed - March 2016, Ripsn 2v2 Tag Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19414)**
+* Version: [release-20151224](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20151224)
+* Players: 24
+* Games: 37
+* Prizes: $200, Steam game
+* Cast: [FiveAces](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7), [Hecthor DoomHammer](https://www.youtube.com/user/MasterHammersman/search?query=Tag+Team)
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Barf & ![us](http://i.imgur.com/9txp6f5.png) Frame Limiter
+
+**[TD - January 2016, Anjew 1v1 Tiberium Dawn 1v1 League](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19374)**
+* Version: [release-20151224](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20151224)
+* Players: 17
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/Puzr2vd.png) ACM 
+
+**[RA - November 2015, Ripsn Big Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19058)**
+
+* Version: [release-20150919](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20150919)
+* Players: 22
+* Games: 61
+* Cast: [FiveAces](https://www.youtube.com/watch?v=WwWphjCEGjo), [Hamb](https://www.twitch.tv/h4mb/profile/highlights)
+* Winner: Team Kyrylo
+
+**[RA - August 2015, Ripsn Team FFA Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=18182)**
+
+* Version: [release-20150614](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20150614)
+* Players: 18
+* Cast: [SoScared & FiveAces](https://www.youtube.com/watch?v=mEfb9cjgOa8)
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Amphy, ![us](http://i.imgur.com/9txp6f5.png) Magic Hat
+
+**[RA - November 2014, Ripsn 2v2 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?t=16836&highlight=), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16928&postdays=0&postorder=asc&start=0)**
+* Version: [release-20141029](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20141029)
+* Players: 20
+* Maps: Asymetric Battle, Doughnut, Tournament Island, Vegetation
+* Cast: SoScared
+
+**[RA - August 2014, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16650)**
+* Version: [release-20140722](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20140722)
 * Players: 15
-* Games: 34
-* Prizes: $120
-* Maps: Behind the Veil, Dual Cold Front, Keep Off The Grass 2, Man To Man, Ore Lord, Side Step, Singles, WarWind, Winterstorm
-* Cast: [Hecthor Doomhammer](https://www.twitch.tv/pauljongejans), [FiveAces](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7), [SoScared](https://www.youtube.com/user/SoScared101/search?query=global)
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![netherland](http://i.imgur.com/qfjyKAh.png
-) Gatekeeper
+* Maps: Bloody Delta, Forest Path, Keep off the Grass 2, Man to Man, Singles, Styrian mountains, East vs West, Tournament Island, Bad neighbours, Puddles Reduxe
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Kriess
 
+**[RA - February 2014, Ripsn Big Team Tournament
+1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16429), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16462), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16463)**
+* Version: [release-20131223](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20131223)
+* Players: 32
+* Cast: [Rider Rockon](https://www.youtube.com/user/RiderRockon/search?query=Big+Team), [Hamb](https://www.twitch.tv/h4mb/profile/highlights), [SoScared](https://www.youtube.com/playlist?list=PLvZ-6oCr-OhsBwn0NYvbj_jc38yhQ_onM)
+* Winner: Team Nukem
 
+**[TD - October 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16340)**
 
+* Version: playtest-20131026-2
+* Players: 12
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Norman, ![us](http://i.imgur.com/9txp6f5.png) OsamaBinladen
 
+**[RA - June 2013, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16291)**
 
+* Version: [release-20130514](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20130514)
+* Players: 16
+* Cast: [Hamb](https://www.twitch.tv/h4mb/profile/highlights)
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![nz](http://i.imgur.com/KuHNOFs.png) Ripley, ![nz](http://i.imgur.com/KuHNOFs.png) ScottNz
 
+**[RA - October 2012, Ripsn 1v1 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=16019)**
 
+* Version: [release-20121019](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20121019)
+* Players: 12
+* Maps: Forest Path 
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Buddha
 
+**[RA - September 2012, Ripsn 2v2 Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=15998)**
 
+* Version: [release-20120603](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20120603)
+* Players: 23
+* Maps: Haos Ridges
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Nukem, ![us](http://i.imgur.com/9txp6f5.png) Overkill
 
+**RA - August 2011, Ihptru/OraBot Summer Tournament**
+
+**RA - probably 2011, 1-2 tournaments by Ripsn**
