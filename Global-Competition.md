@@ -6,7 +6,7 @@
 * Games: 34
 * Prizes: $120
 * Maps: Behind the Veil, Dual Cold Front, Keep Off The Grass 2, Man To Man, Ore Lord, Side Step, Singles, WarWind, Winterstorm
-* Cast: [Hecthor Doomhammer](https://www.youtube.com/playlist?list=PLi5UzmvU26JY83Slu9vLv-NjgWlbYMxz_), [FiveAces](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7), [SoScared](https://www.youtube.com/user/SoScared101/search?query=global)
+* Cast: [Hecthor Doomhammer](https://www.youtube.com/playlist?list=PLi5UzmvU26JYSvTTT5P_8YYcf41iRf2g9), [FiveAces](https://www.youtube.com/watch?v=X4lkyO77zUo&list=PLwJbJ_UtmkDalP7NY1GmdOdeKlO4maCE7), [SoScared](https://www.youtube.com/user/SoScared101/search?query=global)
 * ![gold](http://i.imgur.com/P1sxEnN.png) ![netherland](http://i.imgur.com/qfjyKAh.png
 ) Gatekeeper
 
