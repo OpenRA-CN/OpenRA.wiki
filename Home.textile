@@ -20,6 +20,7 @@ h3. Community Resources
 * "Forums":http://www.sleipnirstuff.com/forum/viewforum.php?f=80 -- Bulletin Board
 * "Game Replays":http://www.gamereplays.org/openra/
 * "PC Gaming Wiki":http://pcgamingwiki.com/wiki/OpenRA
+* "Strategy Wiki":http://strategywiki.org/wiki/OpenRA
 
 h3. Status
 * "Ohloh Code Metrics":http://www.ohloh.net/p/openra
