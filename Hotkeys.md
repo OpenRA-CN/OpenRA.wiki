@@ -4,6 +4,15 @@ _Note: Many of these commands can be configured in the Input tab of the settings
 
 ---
 
+## Menu commands
+_in game_
+
+| Action | Keyboard / Mouse |
+| -------------: | :-----------: |
+| Chat | <kbd>Enter</kbd> |
+| Toggle Team/Global Chat | <kbd>Tab</kbd> |
+| Menu | <kbd>Esc</kbd> |
+
 ## Selection commands
 
 | Action | Keyboard / Mouse |
