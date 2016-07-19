@@ -1,4 +1,6 @@
+**Upcoming RA - September, SoScared 1v1 Red Alert Global League (RAGL) Season Two**
 
+**[Upcoming RA 1st - 7th August 2016, Ripley's Big Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19689)**
 
 **[RA - July 2016, Hecthor Doomhammer's Red Alert 1 vs 1 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19653), [2](http://challonge.com/DoomyRAConcept1)**
 * Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508)
