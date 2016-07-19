@@ -68,3 +68,4 @@ _with units selected_
 | Previous production tab (D2K only) | <kbd>Page up</kbd> |
 | Queue 5 units | <kbd>Shift</kbd> + left-click icon |
 | Cancel 5 units | <kbd>Shift</kbd> + right-click icon |
+| Cancel all units of type | <kbd>ctrl</kbd> + right-click icon |
