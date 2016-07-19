@@ -69,3 +69,4 @@ _with units selected_
 | Queue 5 units | <kbd>Shift</kbd> + left-click icon |
 | Cancel 5 units | <kbd>Shift</kbd> + right-click icon |
 | Cancel all units of type | <kbd>ctrl</kbd> + right-click icon |
+| Cancel one unit without stopping production | middle-mousebutton-click icon |
