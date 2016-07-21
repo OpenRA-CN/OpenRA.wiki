@@ -74,6 +74,7 @@ Next
   * Repair Pad HP increase from 600 to 700.
   * Artillery Turn Speed increased from 2 to 4.
   * MCV HP increase from 950 to 1200.
+* Removed some unused sprite sequence definitions. [[#11680](https://github.com/OpenRA/OpenRA/pull/11680)]
 
 **Red Alert**
 
@@ -111,6 +112,7 @@ Next
 * Changed the flak truck's weapon to use the flak explosion animation against ground targets. [[#11411](https://github.com/OpenRA/OpenRA/pull/11411)]
 * Changed LSTs to be able to travel on beach tiles for improved loading and unloading. [[#11594](https://github.com/OpenRA/OpenRA/pull/11594)]
 * Changed civilians to slowly wander around the map. [[#11520](https://github.com/OpenRA/OpenRA/pull/11520)]
+* Removed some unused sprite sequence definitions. [[#11680](https://github.com/OpenRA/OpenRA/pull/11680)]
 
 **Dune 2000**
 
@@ -122,6 +124,7 @@ Next
 * Changed the trajectory of large missiles to be more ballistic. [[#11293](https://github.com/OpenRA/OpenRA/pull/11293/)]
 * Replaced Death Hand missile sounds with faction speech. [[#11483](https://github.com/OpenRA/OpenRA/pull/11483/)]
 * Replaced primary tag sprite with real text rendering. [[#11565](https://github.com/OpenRA/OpenRA/pull/11565/)]
+* Removed some unused sprite sequence definitions. [[#11680](https://github.com/OpenRA/OpenRA/pull/11680)]
 
 **Engine / Modding**
 
