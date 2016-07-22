@@ -8,24 +8,76 @@ Execute OpenRA.Utility.exe to see a help windows with it's syntax: `OpenRA.Utili
 
 ```
 Run `OpenRA.Utility.exe [MOD]` to see a list of available commands.
-The available mods are: cnc, d2k, modchooser, ra, ts
+The available mods are: cnc, d2k, modchooser, ra
 
-  --check-code-style DIRECTORY    (Check the *.cs source code files in a directory for code style violations.)
-  --check-yaml [MAPFILE]    (Check a mod or map for certain yaml errors.)
-  --shp PNGFILE [PNGFILE ...]    (Combine a list of PNG images into a SHP)
-  --png SPRITEFILE PALETTE [--noshadow] [--nopadding]    (Convert a shp/tmp/R8 to a series of PNGs, optionally removing shadow)
-  --generate-dps-table     (Export the damage per second evaluation into a CSV file for inspection.)
-  --extract     (Extract files from mod packages to the current directory)
-  --extract-language-strings     (Extract translatable strings that are not yet localized and update chrome layout.)
-  --lua-docs     (Generate Lua API documentation in MarkDown format.)
-  --docs     (Generate trait documentation in MarkDown format.)
-  --map-preview MAPFILE    (Render PNG minimap of specified oramap file.)
-  --map-hash MAPFILE    (Generate hash of specified oramap file.)
-  --map-import FILENAME    (Convert a legacy INI/MPR map to the OpenRA format.)
-  --remap SRCMOD:PAL DESTMOD:PAL SRCSHP DESTSHP    (Remap SHPs to another palette)
-  --replay-metadata REPLAYFILE    (Print the game metadata from a replay file.)
-  --upgrade-map MAP CURRENTENGINE    (Upgrade map rules to the latest engine version.)
-  --upgrade-mod CURRENTENGINE    (Upgrade mod rules to the latest engine version.)
+  --argb2hex 
+  Convert a,r,g,b legacy colors into hex colors
+
+  --check-code-style DIRECTORY
+  Check the *.cs source code files in a directory for code style violations.
+
+  --check-explicit-interfaces 
+  Check for explicit interface implementation violations in all assemblies referenced by the specified mod.
+
+  --check-sequence-sprites 
+  Check the sequence definitions for missing sprite files.
+
+  --check-yaml [MAPFILE]
+  Check a mod or map for certain yaml errors.
+
+  --docs 
+  Generate trait documentation in MarkDown format.
+
+  --extract 
+  Extract files from mod packages to the current directory
+
+  --extract-language-strings 
+  Extract translatable strings that are not yet localized and update chrome layout.
+
+  --fix-classic-tilesets EXTENSIONS
+  Fixes missing template tile definitions and adds filename extensions.
+
+  --import-ra-map FILENAME
+  Convert a legacy Red Alert INI/MPR map to the OpenRA format.
+
+  --import-td-map FILENAME
+  Convert a legacy Tiberian Dawn INI/MPR map to the OpenRA format.
+
+  --lua-docs 
+  Generate Lua API documentation in MarkDown format.
+
+  --man-page 
+  Create a man page in troff format.
+
+  --map-hash MAPFILE
+  Generate hash of specified oramap file.
+
+  --map-rules MAPFILE
+  Merge custom map rules into a form suitable for including in map.yaml.
+
+  --png SPRITEFILE PALETTE [--noshadow] [--nopadding]
+  Convert a shp/tmp/R8 to a series of PNGs, optionally removing shadow
+
+  --remap SRCMOD:PAL DESTMOD:PAL SRCSHP DESTSHP
+  Remap SHPs to another palette
+
+  --replay-metadata REPLAYFILE
+  Print the game metadata from a replay file.
+
+  --resize-map MAPFILE WIDTH HEIGHT
+  Resize the map at the bottom corners.
+
+  --rgba2hex 
+  Convert r,g,b[,a] triples/quads into hex colors
+
+  --shp PNGFILE [PNGFILE ...]
+  Combine a list of PNG images into a SHP
+
+  --upgrade-map MAP CURRENTENGINE
+  Upgrade map rules to the latest engine version.
+
+  --upgrade-mod CURRENTENGINE
+  Upgrade mod rules to the latest engine version.
 ```
 ## How to convert an icon with OpenRA Utility
 The procedure not very complicated, though there are quirks due to the nature of the SHP format.
