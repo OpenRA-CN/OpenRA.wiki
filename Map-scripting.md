@@ -5,12 +5,20 @@ A basic guide to Lua can be found on the [`Programming in Lua (first edition)`](
 
 IDE support
 -----------
+You can use any programmers text editor or [Lua supporting IDE](http://lua-users.org/wiki/LuaIntegratedDevelopmentEnvironments) (integrated development environment).
 
-You can use any programmers text editor or [Lua supporting IDE](http://lua-users.org/wiki/LuaIntegratedDevelopmentEnvironments) (integrated development environment). A convenient way is to also use [MonoDevelop](http://monodevelop.com/) for both the C# editing and Lua scripting. Go to _Tools_ - _Add-In-Manager_ and install the [MonoDevelop Lua bindings](https://github.com/MonoDevelop/LuaBinding).
+### ZeroBrane Studio
+[ZeroBrane Studio](https://studio.zerobrane.com/) is cross-platform Open Source Lua IDE. Download the 
+[openra.lua](https://raw.githubusercontent.com/pkulchenko/ZeroBranePackage/master/openra.lua) file and place it in  in `ZBS/packages/` or `HOME/.zbstudio/packages`. Then restart and select `Project` - `Lua Interpreter` - `OpenRA`. The file then gets code completion and tooltips based on the [[Lua-API]] definition.
+
+![ZeroBrane Studio OpenRA Lua](https://cloud.githubusercontent.com/assets/756669/17059457/91bb2e04-5025-11e6-9136-1531835b7311.png)
+
+### MonoDevelop
+A convenient way is to also use [MonoDevelop](http://monodevelop.com/) for both the C# editing and Lua scripting. Go to _Tools_ - _Add-In-Manager_ and install the [MonoDevelop Lua bindings](https://github.com/MonoDevelop/LuaBinding).
 
 ![MonoDevelop Lua bindings](http://i.imgur.com/TnF5Ra4.png)
 
-You will then get syntax highlighting and basic code completion for the .lua files referenced in the OpenRA.sln main project file.
+You will then get syntax highlighting and templates for the .lua files referenced in the OpenRA.sln main project file.
 
 ![MonoDevelop OpenRA Lua](http://i.imgur.com/S6hN2uU.png)
 
