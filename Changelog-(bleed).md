@@ -42,6 +42,7 @@ Next
 * Added a timestamp to crash messages. [[#11589](https://github.com/OpenRA/OpenRA/pull/11589)]
 * Added queued reloading of aircraft. [[#11393](https://github.com/OpenRA/OpenRA/pull/11393)]
 * Added a ready checkbox for spectating admins. [[#11559](https://github.com/OpenRA/OpenRA/pull/11559)]
+* Added support for player experience ("score" based on more than just kills/deaths) tracking. [[#11627](https://github.com/OpenRA/OpenRA/pull/11627/)]
 * Changed smudges and craters to be removed when buildings are placed on top of them. [[#11207](https://github.com/OpenRA/OpenRA/pull/11207)]
 * Changed the hide map crate to not be available when explored map is enabled. [[#11473](https://github.com/OpenRA/OpenRA/pull/11473)]
 * Changed `Basic` and `Combat` observer stats to include `Assets Destroyed/Lost` instead of the `K/D` ratio. [[#11645](https://github.com/OpenRA/OpenRA/pull/11645)]
