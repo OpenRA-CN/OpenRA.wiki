@@ -11,7 +11,7 @@ You can use any programmers text editor or [Lua supporting IDE](http://lua-users
 [ZeroBrane Studio](https://studio.zerobrane.com/) is cross-platform Open Source Lua IDE. Download the 
 [openra.lua](https://raw.githubusercontent.com/pkulchenko/ZeroBranePackage/master/openra.lua) file and place it in  in `ZBS/packages/` or `HOME/.zbstudio/packages`. Then restart and select `Project` - `Lua Interpreter` - `OpenRA`. The file then gets code completion and tooltips based on the [[Lua-API]] definition.
 
-![ZeroBrane Studio OpenRA Lua](https://cloud.githubusercontent.com/assets/756669/17059457/91bb2e04-5025-11e6-9136-1531835b7311.png)
+![ZeroBrane Studio OpenRA Lua](https://i.imgur.com/wsh2oKP.png)
 
 ### MonoDevelop
 A convenient way is to also use [MonoDevelop](http://monodevelop.com/) for both the C# editing and Lua scripting. Go to _Tools_ - _Add-In-Manager_ and install the [MonoDevelop Lua bindings](https://github.com/MonoDevelop/LuaBinding).
