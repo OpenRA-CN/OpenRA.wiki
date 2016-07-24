@@ -90,7 +90,7 @@ Next
 * Fixed air strikes in mission Allies 05a. [[#11361](https://github.com/OpenRA/OpenRA/pull/11361)]
 * Fixed a crash when loading/unloading pillboxes while they force fire. [[#11577](https://github.com/OpenRA/OpenRA/pull/11577)]
 * Fixed dark player colored support power timers being hard see. [[#11647](https://github.com/OpenRA/OpenRA/pull/11647)]
-* Added burning trees. [[#11377](https://github.com/OpenRA/OpenRA/pull/11377), [#11408](https://github.com/OpenRA/OpenRA/pull/11408)]
+* Added burning trees. [[#11377](https://github.com/OpenRA/OpenRA/pull/11377), [#11408](https://github.com/OpenRA/OpenRA/pull/11408), [#11696](https://github.com/OpenRA/OpenRA/pull/11696)]
 * Added a "Lonestar AI" to Fort Lonestar. [[#10946](https://github.com/OpenRA/OpenRA/pull/10946/)]
 * Added gate actors for mappers. [[#10613](https://github.com/OpenRA/OpenRA/pull/10613), [#11369](https://github.com/OpenRA/OpenRA/pull/11369)]
 * Added co-op mission "Evacuation" (ported to Lua). [[#11316](https://github.com/OpenRA/OpenRA/pull/11316)]
