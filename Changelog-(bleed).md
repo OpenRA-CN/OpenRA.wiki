@@ -204,6 +204,7 @@ Next
 * Added a check for `mpspawn` ownership. [[#11336](https://github.com/OpenRA/OpenRA/pull/11336)]
 * Added sequence reference checks to `WithDeliveryAnimation`, `WithRoof` and `IonCannonPower`. [[#11639](https://github.com/OpenRA/OpenRA/pull/11639)
 * Added an `--actor-yaml` utility command that shows the merged yaml tree of a single actor. [[#11031](https://github.com/OpenRA/OpenRA/pull/11031)]
+* Added an `--settings-docs` utility command to generate a markdown file with the settings' documentation. [[#11571](https://github.com/OpenRA/OpenRA/pull/11571)]
 * Added support for deleting specific files at first mod launch. [[#11528](https://github.com/OpenRA/OpenRA/pull/11528/)]
 * Added `curl` to the build dependencies listed in the `INSTALL.md` file. [[#11631](https://github.com/OpenRA/OpenRA/pull/11631)]
 * Changed the legacy map importer to be smarter for single-player missions. [[#11402](https://github.com/OpenRA/OpenRA/pull/11402)]
