@@ -181,6 +181,7 @@ Next
 * Added support for speech notifications to various support power traits. [[#11560](https://github.com/OpenRA/OpenRA/pull/11560)]
 * Added documentation and lint testing to control group sprites. [[#11567](https://github.com/OpenRA/OpenRA/pull/11567)]
 * Added support for using the `HealthInit` in lua scripts. [[#11651](https://github.com/OpenRA/OpenRA/pull/11651)]
+* Added configuration options for specifying the capture cursor sequences. [[#11699](https://github.com/OpenRA/OpenRA/pull/11699)]
 * Changed `RejectsOrders` to be upgradable/disableable. [[#11497](https://github.com/OpenRA/OpenRA/pull/11497)]
 * Changed `Missile.RangeLimit` from duration (ticks) to distance (`WDist`). Use the [--upgrade-mod](https://github.com/OpenRA/OpenRA/wiki/Upgrading-mods-to-a-new-release) command for automatic conversion. [[#11205](https://github.com/OpenRA/OpenRA/pull/11205)]
 * Changed the `ParticleDensityFactor` property of the `WeatherOverlay` trait from a floating-point number to an integer. [[#11641](https://github.com/OpenRA/OpenRA/pull/11641)]
