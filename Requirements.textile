@@ -12,23 +12,12 @@ Network Card (desirable)
 Display capable of at least 1024x768
 
 <h3>Software Dependencies:</h3>
-These CLI libraries are cross-platform and included in the *thirdparty* folder:
-* "SDL2 C#":https://github.com/flibitijibibo/SDL2-CS
-* "Eluant":https://github.com/cdhowie/Eluant
-* "KopiLua":https://github.com/OpenRA/KopiLua (will be dropped in the future)
-* "SharpFont":https://github.com/Robmaister/SharpFont
-* "Mono.Nat":https://github.com/mono/Mono.Nat
-* "FuzzyLogicLibary":http://sourceforge.net/projects/fuzzynet/
 
 <h4>Windows Vista, 7, 8 (x86 and x64)</h4>
 * "NET Framework (Client Profile)":http://www.microsoft.com/en-us/download/details.aspx?id=17113 >= 4.0
-* "OpenAL":http://www.openal.org/creative-installers/oalinst.zip >= 1.1
-* "SDL":http://www.libsdl.org/download-2.0.php >= 2.0.2
-* "freetype6.dll":http://gnuwin32.sourceforge.net/downlinks/freetype-bin-zip.php
-* "zlib1.dll":http://gnuwin32.sourceforge.net/downlinks/zlib-bin-zip.php
 
 <h4>Mac OS X 10.6</h4>
-* "Mono Framework":http://www.mono-project.com/download/ >= 2.10
+* "Mono Framework":http://www.mono-project.com/download/ >= 3.2
 * "XQuartz":http://xquartz.macosforge.org
 
 <h4>Ubuntu 14.04</h4>
@@ -38,12 +27,14 @@ These CLI libraries are cross-platform and included in the *thirdparty* folder:
 * libopenal1
 * libfreetype6
 * libsdl2
+* liblua5.1
 
 <h4>openSUSE 13.1</h4>
 * mono-devel
 * openal-soft
 * freetype2
 * SDL2
+* liblua5_1
 
 <h2>Development</h2>
 Technically anything with git and a text editor, but you probably want at least the requirements to run the game, plus:
