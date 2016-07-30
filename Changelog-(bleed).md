@@ -100,6 +100,7 @@ Next
 * Added migration entry to delete the legacy scores.mix containing only Hell March at first mod launch. [[#11528](https://github.com/OpenRA/OpenRA/pull/11528/)]
 * Added content installation support the Counterstrike expansion disc. [[#11375](https://github.com/OpenRA/OpenRA/pull/11375)]
 * Added content installation support the Aftermath expansion disc. [[#11522](https://github.com/OpenRA/OpenRA/pull/11522)]
+* Added Aftermath and Desert content to mod chooser asset management. [[#11545](https://github.com/OpenRA/OpenRA/pull/11545)]
 * Changed the order of fake buildings in the build palette to match their real counterparts. [[#11379](https://github.com/OpenRA/OpenRA/pull/11379)]
 * Changed RA grenadier UI ordering. [[#11330](https://github.com/OpenRA/OpenRA/pull/11330/)]
 * Changed the 'Training' sound to 'Building' for all queues except Infantry. [[#11635](https://github.com/OpenRA/OpenRA/pull/11635)]
