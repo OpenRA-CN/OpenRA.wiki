@@ -29,6 +29,7 @@ Next
 * Fixed aircraft not taking off when their landing spot was sold. [[#11620](https://github.com/OpenRA/OpenRA/pull/11620)]
 * Fixed NPC units receiving units from crate pickups. [[#11574](https://github.com/OpenRA/OpenRA/pull/11574)]
 * Fixed palettes in the asset browser not working properly when the shellmap was disabled. [[#11630](https://github.com/OpenRA/OpenRA/pull/11630)]
+* Fixed not closing the sound device correctly. [[#11744](https://github.com/OpenRA/OpenRA/pull/11744)]
 * Improved keyboard scrolling smoothness. [[#11605](https://github.com/OpenRA/OpenRA/pull/11605)]
 * Improved in-game performance and memory usage. [[#11179](https://github.com/OpenRA/OpenRA/pull/11179), [#11376](https://github.com/OpenRA/OpenRA/pull/11376), [#11396](https://github.com/OpenRA/OpenRA/pull/11396)]
 * Added configurable hotkeys for the music player. [[#11136](https://github.com/OpenRA/OpenRA/pull/11136)]
