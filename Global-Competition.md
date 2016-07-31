@@ -1,6 +1,12 @@
 **Upcoming RA - September, SoScared 1v1 Red Alert Global League (RAGL) Season Two**
 
-**[Upcoming RA 1st - 7th August 2016, Ripley's Big Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19689)**
+**[RA - August 2016, Ripley's Big Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19689), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19735)**
+* Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508)
+* Players: 22
+* Games:
+* Maps: released maps
+* Cast: [SoScared](https://www.youtube.com/user/SoScared101), [Hamb](https://www.hamb.tv), [FiveAces](https://www.youtube.com/user/CovertFlobert)
+* Winner:
 
 **[RA - July 2016, Hecthor Doomhammer's Red Alert 1 vs 1 Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19653), [2](http://challonge.com/DoomyRAConcept1)**
 * Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508)
