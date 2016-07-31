@@ -4,7 +4,7 @@
 * Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508)
 * Players: 22
 * Games:
-* Maps: released maps
+* Maps: all released
 * Cast: [SoScared](https://www.youtube.com/user/SoScared101), [Hamb](https://www.hamb.tv), [FiveAces](https://www.youtube.com/user/CovertFlobert)
 * Winner:
 
