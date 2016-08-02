@@ -1,15 +1,16 @@
 [This page pertains to versions of OpenRA released in 2016 or later. <br/> For releases up to release-20151224, please have a look at [an older version of this page](
 https://github.com/OpenRA/OpenRA/wiki/Dedicated/f06b31865cc358b4f8602916023c4c837386a068)]
 
-OpenRA has a separate dedicated server which
-* is a console program (ie. does not use a GUI).
-* sets the first client that joins as admin; if the admin leaves, admin rights are assigned to a client who joined the server earlier then any other client.
-* spawns a new instance once a game has finished.
+OpenRA has a separate dedicated server which:
+
+* Is a console program (i.e. does not use a GUI).
+* Sets the first client that joins as admin; if the admin leaves, admin rights are assigned to a client who joined the server earlier then any other client.
+* Spawns a new instance once a game has finished.
 
 ### Setup
-On Unix (Linux and Mac) take the [launch-dedicated.sh](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.sh) shell script and on Windows take the [launch-dedicated.cmd](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.cmd) batch script as an example and adapt it to your needs. It enables the dedicated server mode by changing settings via command-line parameters. Please note that launch-dedicated.sh must be run from the same directory as OpenRA.Server.exe.
+On Unix (Linux and Mac) take the [launch-dedicated.sh](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.sh) shell script and on Windows take the [launch-dedicated.cmd](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.cmd) script as an example and adapt it to your needs. It enables the dedicated server mode by changing settings via command-line parameters. Please note that `launch-dedicated.sh` must be run from the same directory as OpenRA.Server.exe.
 
-You can also run OpenRA as a [docker container](http://www.docker.com/) using the [OpenRA docker files](https://github.com/rmoriz/openra-dockerfile) provided by the community.
+You can also run OpenRA as a [Docker container](http://www.docker.com/) using the [OpenRA Docker files](https://github.com/rmoriz/openra-dockerfile) provided by the community.
 
 You can also run a server on a [RaspberryPi](https://github.com/OpenRA/OpenRA/wiki/OpenRA-on-RaspberryPi).
 
@@ -21,12 +22,13 @@ To enable players to connect to your server over the internet, you have to make 
 
 ### Options
 
-You can
-* use `Server.DisableSinglePlayer=true` to keep people from playing just by themselves against bots on your map.
-* specify a password for your server with `Server.Password=PASSWORD`
-* create a blacklist containing IP addresses which are forbidden to join the server by using `Server.Ban=IP1,IP2,IP3,...,IPn`
-* configure a timeout after which started games have to be self-eliminated. by stating `Server.TimeOut=value`
-where `value` is a digit in milliseconds (1000 milliseconds = 1 second)
+You can:
+
+* Use `Server.DisableSinglePlayer=true` to keep people from playing just by themselves against bots on your map.
+* Specify a password for your server with `Server.Password=PASSWORD`
+* Create a blacklist containing IP addresses which are forbidden to join the server by using `Server.Ban=IP1,IP2,IP3,...,IPn`
+* Configure a timeout after which started games have to be completed using `Server.TimeOut=value`,
+where `value` is a digit in milliseconds (1000 milliseconds = 1 second).
 
 On Linux, you can find a complete list of server options in the `openra.6` man-page.
 
