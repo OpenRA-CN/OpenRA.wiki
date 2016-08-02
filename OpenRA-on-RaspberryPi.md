@@ -43,28 +43,26 @@ ifconfig eth0 | grep 'inet addr:' | cut -d: -f2 | awk '{ print $1}'
 #### Run OpenRA dedicated on system startup
 ```bash
 sudo su
-useradd -d /home/openra -m -s /sbin/nologin openra
-
+useradd --system --home=/usr/lib/openra --create-home --shell=/sbin/nologin openra
 
 cat << EOF > /lib/systemd/system/openra.service
 [Unit]
-Description=OpenRA dedicated server
-After=ssh.service
+Description=OpenRA Dedicated Server
 
 [Service]
 ExecStart=/usr/lib/openra/my-dedicated.sh
 ExecReload=/bin/kill -HUP $MAINPID
-KillMode=process
+KillMode=mixed
 Restart=on-failure
 WorkingDirectory=/usr/lib/openra
 User=openra
 
 [Install]
-Alias=openra.service
+WantedBy=multi-user.target
 EOF
 
 
-systemctl daemon-reload
-service openra start
-service openra status
+systemctl daemon-reload  # Optional unless the service already existed.
+systemctl enable --now openra.service
+systemctl status openra.service
 ```
