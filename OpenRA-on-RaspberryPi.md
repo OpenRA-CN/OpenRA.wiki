@@ -45,6 +45,7 @@ ifconfig eth0 | grep 'inet addr:' | cut -d: -f2 | awk '{ print $1}'
 sudo su
 useradd --system --home=/usr/lib/openra --create-home --shell=/sbin/nologin openra
 
+
 cat << EOF > /lib/systemd/system/openra.service
 [Unit]
 Description=OpenRA Dedicated Server
@@ -54,7 +55,7 @@ ExecStart=/usr/lib/openra/my-dedicated.sh
 ExecReload=/bin/kill -HUP $MAINPID
 KillMode=mixed
 Restart=on-failure
-WorkingDirectory=/usr/lib/openra
+WorkingDirectory=~
 User=openra
 
 [Install]
