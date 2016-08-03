@@ -69,7 +69,7 @@ Next
 * Changed infantry death animations to match the original game. [[#11328](https://github.com/OpenRA/OpenRA/pull/11328)]
 * Changed size of mission browser to avoid cut-off mission names. [[#11399](https://github.com/OpenRA/OpenRA/pull/11399)]
 * Changed civilians to slowly wander around the map. [[#11520](https://github.com/OpenRA/OpenRA/pull/11520)]
-* Changed balancing. [[#11550](https://github.com/OpenRA/OpenRA/pull/11550)]
+* Changed balancing. [[#11550](https://github.com/OpenRA/OpenRA/pull/11550), [#11758](https://github.com/OpenRA/OpenRA/pull/11758)]
   * APC AA Gun projectile speed increase from 1c6 to 2c0.
   * Flame Tank damage vs light increase from 67 to 100.
   * Flame Tank explosion damage increase from 100 to 115.
@@ -77,6 +77,15 @@ Next
   * Repair Pad HP increase from 600 to 700.
   * Artillery Turn Speed increased from 2 to 4.
   * MCV HP increase from 950 to 1200.
+  * Concrete Wall price increase from 100 to 150.
+  * Concrete Wall build time increase from 3 to 8 seconds.
+  * Hummers/Buggies damage vs wood reduced from 20 to 10.
+  * Hummers/Buggies damage vs armor reduced from 15 to 10.
+  * SAM site cost reduced from 700 to 650.
+  * SAM site construction time reduced from 32 to 28.
+  * Oil Derrick HP increased from 500 to 1000.
+  * Hospital HP increased from 1000 to 2500.
+  * Bio Lab HP Increased from 1000 to 2500.
 * Removed some unused sprite sequence definitions. [[#11680](https://github.com/OpenRA/OpenRA/pull/11680)]
 
 **Red Alert**
