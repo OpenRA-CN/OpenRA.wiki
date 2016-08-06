@@ -139,6 +139,8 @@ Next
 * Changed assets to require data from the v1.06 patch. [[#11587](https://github.com/OpenRA/OpenRA/pull/11587)]
 * Changed concrete slabs to be able to show craters. [[#11207](https://github.com/OpenRA/OpenRA/pull/11207)]
 * Changed the trajectory of large missiles to be more ballistic. [[#11293](https://github.com/OpenRA/OpenRA/pull/11293/)]
+* Changed balancing:
+  * Increased elite unit healing rate [[#11586](https://github.com/OpenRA/OpenRA/pull/11586)]
 * Replaced Death Hand missile sounds with faction speech. [[#11483](https://github.com/OpenRA/OpenRA/pull/11483/)]
 * Replaced primary tag sprite with real text rendering. [[#11565](https://github.com/OpenRA/OpenRA/pull/11565/)]
 * Removed some unused sprite sequence definitions. [[#11680](https://github.com/OpenRA/OpenRA/pull/11680)]
