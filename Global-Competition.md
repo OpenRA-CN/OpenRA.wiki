@@ -1,6 +1,6 @@
 **Upcoming RA - September, SoScared 1v1 Red Alert Global League (RAGL) Season Two**
 
-**[Mixed - August 2016, Ripley's Big Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19689), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19735)**
+**[Mixed - August 2016, Ripley's Big Team Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19689), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19735)**
 * Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508)
 * Players: 22
 * Games: 27
