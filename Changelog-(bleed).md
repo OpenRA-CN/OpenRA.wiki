@@ -164,7 +164,7 @@ Next
 * Added squad exclusion to `HackyAI`. [[#11512](https://github.com/OpenRA/OpenRA/pull/11512)]
 * Added support power speech notifications. [[#11483](https://github.com/OpenRA/OpenRA/pull/11483)]
 * Added a CustomTerrainDebugOverlay. [[#11211](https://github.com/OpenRA/OpenRA/pull/11211)]
-* Added UpgradeOnDamage trait granting upgrades at specified DamageStates. [[#11299](https://github.com/OpenRA/OpenRA/pull/11299)]
+* Added UpgradeOnDamage trait granting upgrades at specified DamageStates. [[#11299](https://github.com/OpenRA/OpenRA/pull/11299), [#11802](https://github.com/OpenRA/OpenRA/pull/11802)]
 * Added a maximum limit to `InfiltrateForCash`. [[#11423](https://github.com/OpenRA/OpenRA/pull/11423)]
 * Added support for customizing TeslaZap effect duration. [[#11422](https://github.com/OpenRA/OpenRA/pull/11422)]
 * Added support for proper Z sorting. [[#11058](https://github.com/OpenRA/OpenRA/pull/11058), [#11091](https://github.com/OpenRA/OpenRA/pull/11091), [#11124](https://github.com/OpenRA/OpenRA/pull/11124)]
