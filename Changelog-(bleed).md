@@ -138,6 +138,7 @@ Next
 * Fixed the creeps base on the Dune 2000 shellmap being in low power mode. [[#11342](https://github.com/OpenRA/OpenRA/pull/11342/)]
 * Fixed grenadier facings while standing. [[#11293](https://github.com/OpenRA/OpenRA/pull/11293/)]
 * Fixed a crash when loading the shellmap in the map editor. [[#11290](https://github.com/OpenRA/OpenRA/pull/11290)]
+* Fixed an infinite loop in the sandworm code. [[#11670](https://github.com/OpenRA/OpenRA/pull/11670)]
 * Added the new maps "Lynch Pass" and "Cliffmaze". [[#11390](https://github.com/OpenRA/OpenRA/pull/11390), [#11511](https://github.com/OpenRA/OpenRA/pull/11511)]
 * Added support for using a Gruntmods installation as a source for asset installation on Windows. [[#11587](https://github.com/OpenRA/OpenRA/pull/11587)]
 * Changed assets to require data from the v1.06 patch. [[#11587](https://github.com/OpenRA/OpenRA/pull/11587)]
