@@ -199,6 +199,7 @@ Next
 * Added `ActorExperienceModifier` to `GivesExperience` (defaults to 100x the value of the victim). [[#11474](https://github.com/OpenRA/OpenRA/pull/11474)]
 * Added a `PlayerExperience` trait and player `Experience` Lua property that works in conjunction with `PlayerExperienceModifier` from `GivesExperience`. [[#11474](https://github.com/OpenRA/OpenRA/pull/11474), [#11629](https://github.com/OpenRA/OpenRA/pull/11629)]
 * Added support for speech notifications to various support power traits. [[#11560](https://github.com/OpenRA/OpenRA/pull/11560)]
+* Added support for randomized death animations. [[#11772](https://github.com/OpenRA/OpenRA/pull/11772)]
 * Added documentation and lint testing to control group sprites. [[#11567](https://github.com/OpenRA/OpenRA/pull/11567)]
 * Added support for using the `HealthInit` in lua scripts. [[#11651](https://github.com/OpenRA/OpenRA/pull/11651)]
 * Added configuration options for specifying the capture cursor sequences. [[#11699](https://github.com/OpenRA/OpenRA/pull/11699)]
