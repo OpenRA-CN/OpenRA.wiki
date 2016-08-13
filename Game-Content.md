@@ -65,7 +65,7 @@ The steps here are a bit more involved, as the .MIX files we are interested in a
 3. Open a terminal/console window, change to the directory where you installed OpenRA.
 4. Run the following command: "`./OpenRA.Utility.exe ra --extract movies1.mix`"
 5. Move `movies1.mix` from the OpenRA installation directory to your ra game content directory.
-6. Insert the Allied disc.
+6. Insert the Soviet disc.
 7. Copy the `MAIN.MIX` file from the CD to your ra game content directory (you can overwrite the existing one).
 8. Open a terminal/console window, change to the directory where you installed OpenRA.
 9. Run the following command: "`./OpenRA.Utility.exe ra --extract movies2.mix`"
