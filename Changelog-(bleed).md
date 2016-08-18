@@ -5,6 +5,7 @@ Next
 
 **General Improvements**
 
+* Fixed that the Map Editor could not save maps with multiple visibility options. [[#11789](https://github.com/OpenRA/OpenRA/pull/11789)]
 * Fixed shellmap UI disappearing prematurely when starting a mission or replay. [[#11370](https://github.com/OpenRA/OpenRA/pull/11370)]
 * Fixed showing a lobby notification when re-selecting the currently chosen value of a dropdown dialog box. [[#11152](https://github.com/OpenRA/OpenRA/pull/11152)]
 * Fixed attempting to play non-existant notifications in the mod chooser. [[#11182](https://github.com/OpenRA/OpenRA/pull/11182)]
