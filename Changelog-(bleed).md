@@ -222,7 +222,7 @@ Next
 * Renamed `FriendlyFire` on `GivesExperience` and `Stances` on `GivesBounty` to `ValidStances` [[#11561](https://github.com/OpenRA/OpenRA/pull/11561)]
 * Replaced `PoisonedByTiberium` and `DamagedWithoutFoundations` by `DamagedByTerrain`. [[#11499](https://github.com/OpenRA/OpenRA/pull/11499), [#11653](https://github.com/OpenRA/OpenRA/pull/11653), [#11634](https://github.com/OpenRA/OpenRA/pull/11634)]
 * Unhardcoded the target(blocked) cursor(s) in PortableChrono. [[#11558](https://github.com/OpenRA/OpenRA/pull/11558)]
-* Unhardcoded the lobby options. [[#11176](https://github.com/OpenRA/OpenRA/pull/11176), [#11364](https://github.com/OpenRA/OpenRA/pull/11364), [#11451](https://github.com/OpenRA/OpenRA/pull/11451), [#11556](https://github.com/OpenRA/OpenRA/pull/11556), [#11705](https://github.com/OpenRA/OpenRA/pull/11705)]
+* Unhardcoded the lobby options. [[#11176](https://github.com/OpenRA/OpenRA/pull/11176), [#11364](https://github.com/OpenRA/OpenRA/pull/11364), [#11451](https://github.com/OpenRA/OpenRA/pull/11451), [#11556](https://github.com/OpenRA/OpenRA/pull/11556), [#11705](https://github.com/OpenRA/OpenRA/pull/11705), [#11838](https://github.com/OpenRA/OpenRA/pull/11838)]
 * Moved the `Carryall`-related traits to the `OpenRA.Mods.Common` namespace. [[#11498](https://github.com/OpenRA/OpenRA/pull/11498)]
 * Moved audio loaders from engine to the `OpenRA.Mods.Common` namespace. [[#11510](https://github.com/OpenRA/OpenRA/pull/11510)]
 * Removed some redundant effects and moved some mod-level elements from `Game` to `Mods.Common`. [[#11348](https://github.com/OpenRA/OpenRA/pull/11348)]
