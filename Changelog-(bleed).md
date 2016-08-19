@@ -243,7 +243,7 @@ Next
 * Changed the legacy map importer to be smarter for single-player missions. [[#11402](https://github.com/OpenRA/OpenRA/pull/11402)]
 * Updated OpenRA to require .NET version 4.5. [[#11284](https://github.com/OpenRA/OpenRA/pull/11284)]
 * Updated the MaxMind GeoIP2 library to 2.6.0 and its DB component to 2.0.0. [[#11285](https://github.com/OpenRA/OpenRA/pull/11285)]
-* Replaced Mono.NAT with Open.Nat 2.1.0. [[#11286](https://github.com/OpenRA/OpenRA/pull/11286), [#11580](https://github.com/OpenRA/OpenRA/pull/11580), [#11602](https://github.com/OpenRA/OpenRA/pull/11602), [#11694](https://github.com/OpenRA/OpenRA/pull/11694), [#11783](https://github.com/OpenRA/OpenRA/pull/11783)]
+* Replaced Mono.NAT with Open.Nat 2.1.0. [[#11286](https://github.com/OpenRA/OpenRA/pull/11286), [#11580](https://github.com/OpenRA/OpenRA/pull/11580), [#11602](https://github.com/OpenRA/OpenRA/pull/11602), [#11694](https://github.com/OpenRA/OpenRA/pull/11694), [#11783](https://github.com/OpenRA/OpenRA/pull/11783), [#11832](https://github.com/OpenRA/OpenRA/pull/11832)]
 
 **Dedicated Server**
 
