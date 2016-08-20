@@ -170,6 +170,7 @@ Next
 * Fixed the `Wanders` trait to be usable on its own. [[#11520](https://github.com/OpenRA/OpenRA/pull/11520)]
 * Fixed a crash when a single-turreted actor with multiple `SpawnActorOnDeath` traits gets killed. [[#11578](https://github.com/OpenRA/OpenRA/pull/11578)]
 * Added `WithTextDecoration` trait. [[#11565](https://github.com/OpenRA/OpenRA/pull/11565), [#11583](https://github.com/OpenRA/OpenRA/pull/11583)]
+* Added stance customizability to `SupportPowerChargeBar` and `SupportPowerTimer`. [[#11177](https://github.com/OpenRA/OpenRA/pull/11177)]
 * Added `RestrictMCVDeploymentFallbackToBase` property to `HackyAI` to give some control over where MCVs deploy. [[#11463](https://github.com/OpenRA/OpenRA/pull/11463)]
 * Added squad exclusion to `HackyAI`. [[#11512](https://github.com/OpenRA/OpenRA/pull/11512)]
 * Added support power speech notifications. [[#11483](https://github.com/OpenRA/OpenRA/pull/11483)]
