@@ -121,6 +121,7 @@ Next
 * Added content installation support the Aftermath expansion disc. [[#11522](https://github.com/OpenRA/OpenRA/pull/11522)]
 * Added Aftermath and Desert content to mod chooser asset management. [[#11545](https://github.com/OpenRA/OpenRA/pull/11545)]
 * Added ability to capture buildings to the "Rush" AI. [[#11417](https://github.com/OpenRA/OpenRA/pull/11417), [#11812](https://github.com/OpenRA/OpenRA/pull/11812), [#11814](https://github.com/OpenRA/OpenRA/pull/11814)]
+* Added group order support to mine layers. [[#11801](https://github.com/OpenRA/OpenRA/pull/11801)]
 * Changed the order of fake buildings in the build palette to match their real counterparts. [[#11379](https://github.com/OpenRA/OpenRA/pull/11379)]
 * Changed RA grenadier UI ordering. [[#11330](https://github.com/OpenRA/OpenRA/pull/11330/)]
 * Changed the 'Training' sound to 'Building' for all queues except Infantry. [[#11635](https://github.com/OpenRA/OpenRA/pull/11635)]
