@@ -225,6 +225,7 @@ Next
 * Renamed `WithSmoke` to `WithDamageOverlay` and made the sequence not play in reverse. [[#11180](https://github.com/OpenRA/OpenRA/pull/11180)]
 * Renamed `FriendlyFire` on `GivesExperience` and `Stances` on `GivesBounty` to `ValidStances` [[#11561](https://github.com/OpenRA/OpenRA/pull/11561)]
 * Replaced `PoisonedByTiberium` and `DamagedWithoutFoundations` by `DamagedByTerrain`. [[#11499](https://github.com/OpenRA/OpenRA/pull/11499), [#11653](https://github.com/OpenRA/OpenRA/pull/11653), [#11634](https://github.com/OpenRA/OpenRA/pull/11634)]
+* Replaced the `CustomBuildTimeValue` trait with the new `BuildDuration` and `BuildDurationModifier` fields on the `Buildable` trait. [[#11311](https://github.com/OpenRA/OpenRA/pull/11311)]
 * Unhardcoded the target(blocked) cursor(s) in PortableChrono. [[#11558](https://github.com/OpenRA/OpenRA/pull/11558)]
 * Unhardcoded the lobby options. [[#11176](https://github.com/OpenRA/OpenRA/pull/11176), [#11364](https://github.com/OpenRA/OpenRA/pull/11364), [#11451](https://github.com/OpenRA/OpenRA/pull/11451), [#11556](https://github.com/OpenRA/OpenRA/pull/11556), [#11705](https://github.com/OpenRA/OpenRA/pull/11705), [#11838](https://github.com/OpenRA/OpenRA/pull/11838)]
 * Moved the `Carryall`-related traits to the `OpenRA.Mods.Common` namespace. [[#11498](https://github.com/OpenRA/OpenRA/pull/11498)]
