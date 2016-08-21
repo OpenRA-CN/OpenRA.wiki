@@ -145,6 +145,7 @@ Next
 * Fixed a crash when loading the shellmap in the map editor. [[#11290](https://github.com/OpenRA/OpenRA/pull/11290)]
 * Fixed an infinite loop in the sandworm code. [[#11670](https://github.com/OpenRA/OpenRA/pull/11670)]
 * Fixed AI sometimes stopping production of infantry units. [[#11807](https://github.com/OpenRA/OpenRA/pull/11807)]
+* Fixed tiling errors in the map "Desert Twister". [[#11780](https://github.com/OpenRA/OpenRA/pull/11780)]
 * Added the new maps "Lynch Pass" and "Cliffmaze". [[#11390](https://github.com/OpenRA/OpenRA/pull/11390), [#11511](https://github.com/OpenRA/OpenRA/pull/11511)]
 * Added support for using a Gruntmods installation as a source for asset installation on Windows. [[#11587](https://github.com/OpenRA/OpenRA/pull/11587)]
 * Added new mission Atreides 03b. [[#11706](https://github.com/OpenRA/OpenRA/pull/11706)]
