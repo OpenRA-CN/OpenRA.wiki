@@ -148,6 +148,7 @@ Next
 * Fixed AI sometimes stopping production of infantry units. [[#11807](https://github.com/OpenRA/OpenRA/pull/11807)]
 * Added the new maps "Lynch Pass" and "Cliffmaze". [[#11390](https://github.com/OpenRA/OpenRA/pull/11390), [#11511](https://github.com/OpenRA/OpenRA/pull/11511)]
 * Added support for using a Gruntmods installation as a source for asset installation on Windows. [[#11587](https://github.com/OpenRA/OpenRA/pull/11587)]
+* Added new mission Atreides 03b. [[#11706](https://github.com/OpenRA/OpenRA/pull/11706)]
 * Changed assets to require data from the v1.06 patch. [[#11587](https://github.com/OpenRA/OpenRA/pull/11587)]
 * Changed concrete slabs to be able to show craters. [[#11207](https://github.com/OpenRA/OpenRA/pull/11207)]
 * Changed the trajectory of large missiles to be more ballistic. [[#11293](https://github.com/OpenRA/OpenRA/pull/11293/)]
