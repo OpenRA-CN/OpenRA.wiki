@@ -24,7 +24,7 @@ Next
 * Fixed wandering units starting immediately during the first game tick. [[#11515](https://github.com/OpenRA/OpenRA/pull/11515)]
 * Fixed that AI MCVs aimlessly drive around the map and almost never deploy. [[#11463](https://github.com/OpenRA/OpenRA/pull/11463)]
 * Fixed text input field of server password dialog being populated with the wrong password on retry and not being selected by default. [[#11533](https://github.com/OpenRA/OpenRA/pull/11533)]
-* Fixed weapon min/max range and validity checks. [[#11459](https://github.com/OpenRA/OpenRA/pull/11459)
+* Fixed weapon min/max range and validity checks. [[#11459](https://github.com/OpenRA/OpenRA/pull/11459)]
 * Fixed smudges spawning/growing on cells occupied by structures or vehicles. [[#11592](https://github.com/OpenRA/OpenRA/pull/11592)]
 * Fixed repair pads not getting sold properly when a vehicle repair is in progress. [[#11619](https://github.com/OpenRA/OpenRA/pull/11619)]
 * Fixed aircraft not taking off when their landing spot was sold. [[#11620](https://github.com/OpenRA/OpenRA/pull/11620)]
@@ -179,7 +179,7 @@ Next
 * Added UpgradeOnDamage trait granting upgrades at specified DamageStates. [[#11299](https://github.com/OpenRA/OpenRA/pull/11299), [#11802](https://github.com/OpenRA/OpenRA/pull/11802), [#11816](https://github.com/OpenRA/OpenRA/pull/11816)]
 * Added a maximum limit to `InfiltrateForCash`. [[#11423](https://github.com/OpenRA/OpenRA/pull/11423)]
 * Added support for customizing TeslaZap effect duration. [[#11422](https://github.com/OpenRA/OpenRA/pull/11422)]
-* Added support for proper Z sorting. [[#11058](https://github.com/OpenRA/OpenRA/pull/11058), [#11091](https://github.com/OpenRA/OpenRA/pull/11091), [#11124](https://github.com/OpenRA/OpenRA/pull/11124)]
+* Added support for proper Z sorting. [[#11058](https://github.com/OpenRA/OpenRA/pull/11058), [#11091](https://github.com/OpenRA/OpenRA/pull/11091), [#11124](https://github.com/OpenRA/OpenRA/pull/11124), [#11791](https://github.com/OpenRA/OpenRA/pull/11791)]
 * Added `CanUndeploy` property to `DeployToUpgrade`. [[#11014](https://github.com/OpenRA/OpenRA/pull/11014)]
 * Added `Map.ActorsInWorld` to the Lua API. Use it instead of `Map.ActorsInBox(Map.TopLeft, Map.BottomRight)`. [[#11065](https://github.com/OpenRA/OpenRA/pull/11065)]
 * Added `Utils.Where` for filtering collections to the Lua API. [[#11065](https://github.com/OpenRA/OpenRA/pull/11065)]
