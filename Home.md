@@ -20,7 +20,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
   * [webchat](http://kiwiirc.com/client/irc.freenode.org/openra/)
   * [logs](http://logs.openra.net/)
 * [Discord channel](https://discordapp.com/channels/153649279762694144/153649279762694144)
-* Mumble server: `mumble://64h.mine.nu`
+* [Mumble server](mumble://64h.mine.nu)
 * [Forums](http://www.sleipnirstuff.com/forum/viewforum.php?f=80) - Bulletin Board
 * [Game Replays](http://www.gamereplays.org/openra/)
 * [PC Gaming Wiki](http://pcgamingwiki.com/wiki/OpenRA)
