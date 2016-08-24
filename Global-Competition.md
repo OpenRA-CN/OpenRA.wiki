@@ -1,4 +1,4 @@
-**Upcoming RA - September, SoScared 1v1 Red Alert Global League (RAGL) Season Two**
+**Upcoming RA - September, 1v1 Red Alert Global League (RAGL) Season Two**
 * Administration: SoScared
 * Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508) / ?
 * Players:
@@ -25,7 +25,7 @@
 * ![gold](http://i.imgur.com/P1sxEnN.png) ![netherland](http://i.imgur.com/qfjyKAh.png
 ) Gatekeeper
 
-**[RA - April 2016, SoScared 1v1 Red Alert Global League (RAGL) Season One 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531), [4](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19709)**
+**[RA - April 2016, 1v1 Red Alert Global League (RAGL) Season One 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19488), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19512), [3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19531), [4](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19709)**
 * Administration: SoScared
 * Version: [release-20151224](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20151224) / [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508)
 * Players: 36
