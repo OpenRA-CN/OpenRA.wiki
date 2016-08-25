@@ -134,6 +134,7 @@ Next
 * Changed the flak truck's weapon to use the flak explosion animation against ground targets. [[#11411](https://github.com/OpenRA/OpenRA/pull/11411)]
 * Changed LSTs to be able to travel on beach tiles for improved loading and unloading. [[#11594](https://github.com/OpenRA/OpenRA/pull/11594)]
 * Changed civilians to slowly wander around the map. [[#11520](https://github.com/OpenRA/OpenRA/pull/11520)]
+* Changed a few maps for balance and aesthetics, and changed the order of spawn points. [[#11876](https://github.com/OpenRA/OpenRA/pull/11876)]
 * Removed some unused sprite sequence definitions. [[#11680](https://github.com/OpenRA/OpenRA/pull/11680)]
 * Removed some unused actors from a couple of missions. [[#11704](https://github.com/OpenRA/OpenRA/pull/11704)]
 
