@@ -72,6 +72,7 @@ Next
 * Added burning trees. [[#11180](https://github.com/OpenRA/OpenRA/pull/11180)]
 * Added Moebius, Chan and Delphi. [[#11397](https://github.com/OpenRA/OpenRA/pull/11397)]
 * Added ability to capture buildings to the "Cabal" AI. [[#11417](https://github.com/OpenRA/OpenRA/pull/11417), [#11812](https://github.com/OpenRA/OpenRA/pull/11812), [#11814](https://github.com/OpenRA/OpenRA/pull/11814)]
+* Added new GPS icons for the oil derrick, hospital and biolab tech buildings. [[#11883](https://github.com/OpenRA/OpenRA/pull/11883)]
 * Improved gunboat behaviour in GDI01 mission. [[#11328](https://github.com/OpenRA/OpenRA/pull/11328)]
 * Changed infantry death animations to match the original game. [[#11328](https://github.com/OpenRA/OpenRA/pull/11328)]
 * Changed size of mission browser to avoid cut-off mission names. [[#11399](https://github.com/OpenRA/OpenRA/pull/11399)]
