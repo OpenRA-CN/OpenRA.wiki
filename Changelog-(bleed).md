@@ -212,6 +212,7 @@ Next
 * Added documentation and lint testing to control group sprites. [[#11567](https://github.com/OpenRA/OpenRA/pull/11567)]
 * Added configuration options for specifying the capture cursor sequences. [[#11699](https://github.com/OpenRA/OpenRA/pull/11699)]
 * Added a `WaterTerrainTypes` field to the `HackyAI`, `Parachutable` and `WithCrateBody` traits, in preparation of deprecating the `IsWater` flag on `TerrainType`. [[#11638](https://github.com/OpenRA/OpenRA/pull/11638)]
+* Added a flag allowing to display empty selection bars to the `ISelectionBar` interface, to be used in custom classes in third-party mods. [[#11881](https://github.com/OpenRA/OpenRA/pull/11881)]
 * Improved the Lua API:
  * Added a method to randomize a collection. [[#11316](https://github.com/OpenRA/OpenRA/pull/11316)]
  * Added methods to retrieve player stats. [[#11316](https://github.com/OpenRA/OpenRA/pull/11316)]
