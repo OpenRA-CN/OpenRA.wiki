@@ -14,7 +14,6 @@ Next
 * Fixed an issue that could make active service depots unsellable and uncapturable. [[#11619](https://github.com/OpenRA/OpenRA/pull/11619)]
 * Fixed aircraft remaining on the ground after their airfield has been sold. [[#11620](https://github.com/OpenRA/OpenRA/pull/11620)]
 * Fixed civilian actors triggering give-unit crates. [[#11574](https://github.com/OpenRA/OpenRA/pull/11574)]
-* Fixed delivery aircraft not leaving the map properly. [[#11871](https://github.com/OpenRA/OpenRA/pull/11871)]
 * Added a new game content installer, with support for FMVs, expansion disks, and the Origin digital installs. [[#11375](https://github.com/OpenRA/OpenRA/pull/11375), [#11458](https://github.com/OpenRA/OpenRA/pull/11458), [#11461](https://github.com/OpenRA/OpenRA/pull/11461), [#11462](https://github.com/OpenRA/OpenRA/pull/11462), [#11467](https://github.com/OpenRA/OpenRA/pull/11467), [#11475](https://github.com/OpenRA/OpenRA/pull/11475), [#11522](https://github.com/OpenRA/OpenRA/pull/11522), [#11536](https://github.com/OpenRA/OpenRA/pull/11536), [#11623](https://github.com/OpenRA/OpenRA/pull/11623), [#11654](https://github.com/OpenRA/OpenRA/pull/11654), [#11745](https://github.com/OpenRA/OpenRA/pull/11745), [#11771](https://github.com/OpenRA/OpenRA/pull/11771)]
 * Added hotkeys for the music player, map-position bookmarks, moving to map edges, and queuing five units at once. [[#11118](https://github.com/OpenRA/OpenRA/pull/11118), [#11136](https://github.com/OpenRA/OpenRA/pull/11136), [#11130](https://github.com/OpenRA/OpenRA/pull/11130), [#11298](https://github.com/OpenRA/OpenRA/pull/11298), [#11604](https://github.com/OpenRA/OpenRA/pull/11604)]
 * Added support for configuring the scroll behavior for middle- and right-mouse buttons. [[#11148](https://github.com/OpenRA/OpenRA/pull/11148)]
@@ -40,7 +39,7 @@ Next
 * Fixed the AI not building repair pads, preventing it from building replacement MCVs. [[#11059](https://github.com/OpenRA/OpenRA/pull/11059)]
 * Fixed incorrect player color in the guard tower make animation. [[#11245](https://github.com/OpenRA/OpenRA/pull/11245)]
 * Fixed a collection of mission script and polish issues. [[#11302](https://github.com/OpenRA/OpenRA/pull/11302), [#11303](https://github.com/OpenRA/OpenRA/pull/11303), [#11328](https://github.com/OpenRA/OpenRA/pull/11328), [#11329](https://github.com/OpenRA/OpenRA/pull/11329), [#11399](https://github.com/OpenRA/OpenRA/pull/11399), [#11634](https://github.com/OpenRA/OpenRA/pull/11634), [#11680](https://github.com/OpenRA/OpenRA/pull/11680)]
-* Changed footprints of several tall structures. [[#11373](https://github.com/OpenRA/OpenRA/pull/11373)]
+* Fixed Nod delivery aircraft circling at the edge of the map. [[#11871](https://github.com/OpenRA/OpenRA/pull/11871)]
 * Fixed the artillery explosion sound. [[#11592](https://github.com/OpenRA/OpenRA/pull/11592)]
 * Added missions GDI 7 and Nod 7a, 7b, 7c, 8a, 8b and 9 [[#11090](https://github.com/OpenRA/OpenRA/pull/11090), [#11094](https://github.com/OpenRA/OpenRA/pull/11094), [#11235](https://github.com/OpenRA/OpenRA/pull/11235), [#11368](https://github.com/OpenRA/OpenRA/pull/11368) [#11281](https://github.com/OpenRA/OpenRA/pull/11281), [#11280](https://github.com/OpenRA/OpenRA/pull/11280), [#11283](https://github.com/OpenRA/OpenRA/pull/11283), [#11306](https://github.com/OpenRA/OpenRA/pull/11306), [#11347](https://github.com/OpenRA/OpenRA/pull/11347), [#11471](https://github.com/OpenRA/OpenRA/pull/11471)]
 * Added support for flame weapons igniting trees. [[#11180](https://github.com/OpenRA/OpenRA/pull/11180)]
@@ -48,6 +47,7 @@ Next
 * Added ability to capture buildings to the "Cabal" AI. [[#11417](https://github.com/OpenRA/OpenRA/pull/11417), [#11812](https://github.com/OpenRA/OpenRA/pull/11812), [#11814](https://github.com/OpenRA/OpenRA/pull/11814)]
 * Changed infantry death animations to match the original game. [[#11328](https://github.com/OpenRA/OpenRA/pull/11328)]
 * Changed civilians to slowly wander around the map. [[#11520](https://github.com/OpenRA/OpenRA/pull/11520)]
+* Changed footprints of several tall structures. [[#11373](https://github.com/OpenRA/OpenRA/pull/11373)]
 * Changed balancing. [[#11550](https://github.com/OpenRA/OpenRA/pull/11550), [#11758](https://github.com/OpenRA/OpenRA/pull/11758)]
   * APC AA Gun projectile speed increase from 1c6 to 2c0.
   * Flame Tank damage vs light increase from 67 to 100.
@@ -117,6 +117,7 @@ Next
 * Fixed a crash when loading the shellmap in the map editor. [[#11290](https://github.com/OpenRA/OpenRA/pull/11290)]
 * Fixed craters not appearing on top of concrete slabs. [[#11207](https://github.com/OpenRA/OpenRA/pull/11207)]
 * Fixed tiling errors in the map "Desert Twister". [[#11780](https://github.com/OpenRA/OpenRA/pull/11780)]
+* Fixed Starport dropship circling at the edge of the map. [[#11871](https://github.com/OpenRA/OpenRA/pull/11871)]
 * Added the new maps "Lynch Pass" and "Cliffmaze". [[#11390](https://github.com/OpenRA/OpenRA/pull/11390), [#11511](https://github.com/OpenRA/OpenRA/pull/11511)]
 * Added support for using a Gruntmods installation as a source for asset installation on Windows. [[#11587](https://github.com/OpenRA/OpenRA/pull/11587)]
 * Added new mission Atreides 03b. [[#11706](https://github.com/OpenRA/OpenRA/pull/11706)]
