@@ -148,6 +148,7 @@ Next
 * Added support for attack animations and overlays to start playing before a weapon fires. [[#11428](https://github.com/OpenRA/OpenRA/pull/11428)]
 * Added support for randomized death animations. [[#11772](https://github.com/OpenRA/OpenRA/pull/11772)]
 * Added a flag allowing to display empty selection bars to the `ISelectionBar` interface, to be used in custom classes in third-party mods. [[#11881](https://github.com/OpenRA/OpenRA/pull/11881)]
+* Added support for proper line-rendering with enabled depth buffer. [[#11864](https://github.com/OpenRA/OpenRA/pull/11864)]
 * Improved error message when mod loading failed. [[#11563](https://github.com/OpenRA/OpenRA/pull/11563)]
 * Improved in-game performance and memory usage. [[#11179](https://github.com/OpenRA/OpenRA/pull/11179), [#11376](https://github.com/OpenRA/OpenRA/pull/11376), [#11396](https://github.com/OpenRA/OpenRA/pull/11396)]
 * Improved weapon min/max range and validity checks. [[#11459](https://github.com/OpenRA/OpenRA/pull/11459)]
