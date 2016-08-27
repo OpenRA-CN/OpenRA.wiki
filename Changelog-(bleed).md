@@ -4,12 +4,9 @@ Next
 --------
 
 **General Improvements**
-
-* Fixed that the Map Editor could not save maps with multiple visibility options. [[#11789](https://github.com/OpenRA/OpenRA/pull/11789)]
-* Fixed shellmap UI disappearing prematurely when starting a mission or replay. [[#11370](https://github.com/OpenRA/OpenRA/pull/11370)]
+* Fixed screen border and other UI disappearing prematurely when starting a mission or replay. [[#11370](https://github.com/OpenRA/OpenRA/pull/11370)]
 * Fixed showing a lobby notification when re-selecting the currently chosen value of a dropdown dialog box. [[#11152](https://github.com/OpenRA/OpenRA/pull/11152)]
-* Fixed building demolishing being avoidable by redeploying. [[#11257](https://github.com/OpenRA/OpenRA/pull/11257)]
-* Fixed a crash when loading an invalid map file, which hid the real error message. [[#11354](https://github.com/OpenRA/OpenRA/pull/11354)]
+* Fixed an exploit that allowed C4 demolition to be cancelled by packup a construction yard. [[#11257](https://github.com/OpenRA/OpenRA/pull/11257)]
 * Fixed a crash when querying sound cards. [[#11183](https://github.com/OpenRA/OpenRA/pull/11183)]
 * Fixed a crash in the replay browser when it encounters a replay from another mod due to user error. [[#11241](https://github.com/OpenRA/OpenRA/pull/11241)]
 * Fixed a crash when opening the in-game menu (hitting `ESC` very often). [[#11404](https://github.com/OpenRA/OpenRA/pull/11404)]
@@ -171,6 +168,8 @@ Next
 * Fixed not closing the sound device correctly. [[#11744](https://github.com/OpenRA/OpenRA/pull/11744)]
 * Fixed a crash in `FrozenUnderFog` in conjunction with buildings only consisting of pathable `_` tiles. [[#11270](https://github.com/OpenRA/OpenRA/pull/11270)]
 * Fixed a crash when support powers were granted by actors which don't occupy space. [[#11514](https://github.com/OpenRA/OpenRA/pull/11514)]
+* Improved exception message when loading an invalid map file. [[#11354](https://github.com/OpenRA/OpenRA/pull/11354)]
+* Added support for saving maps with multiple visibility options in the map editor. [[#11789](https://github.com/OpenRA/OpenRA/pull/11789)]
 * Added `WithTextDecoration` trait. [[#11565](https://github.com/OpenRA/OpenRA/pull/11565), [#11583](https://github.com/OpenRA/OpenRA/pull/11583)]
 * Added stance customizability to `SupportPowerChargeBar` and `SupportPowerTimer`. [[#11177](https://github.com/OpenRA/OpenRA/pull/11177)]
 * Added `RestrictMCVDeploymentFallbackToBase` property to `HackyAI` to give some control over where MCVs deploy. [[#11463](https://github.com/OpenRA/OpenRA/pull/11463)]
