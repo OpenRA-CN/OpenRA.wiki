@@ -23,7 +23,7 @@ Next
 * Improved smoothness of keyboard and screen-edge scrolling. [[#11605](https://github.com/OpenRA/OpenRA/pull/11605)]
 * Improved behaviour of the lobby options: improved notifications and customizations persist between map changes. [[#11152](https://github.com/OpenRA/OpenRA/pull/11152), [#11176](https://github.com/OpenRA/OpenRA/pull/11176), [#11364](https://github.com/OpenRA/OpenRA/pull/11364), [#11451](https://github.com/OpenRA/OpenRA/pull/11451), [#11556](https://github.com/OpenRA/OpenRA/pull/11556), [#11705](https://github.com/OpenRA/OpenRA/pull/11705), [#11838](https://github.com/OpenRA/OpenRA/pull/11838)]
 * Improved behaviour of the server password dialog. [[#11533](https://github.com/OpenRA/OpenRA/pull/11533)]
-* Improved unit pathfinding and movement behaviour. [[#11470](https://github.com/OpenRA/OpenRA/pull/11470), [#11776](https://github.com/OpenRA/OpenRA/pull/11776), [#11788](https://github.com/OpenRA/OpenRA/pull/11788)]
+* Improved unit pathfinding and movement behaviour. [[#11470](https://github.com/OpenRA/OpenRA/pull/11470), [#11776](https://github.com/OpenRA/OpenRA/pull/11776), [#11788](https://github.com/OpenRA/OpenRA/pull/11788), [#11889](https://github.com/OpenRA/OpenRA/pull/11889)]
 * Improved behaviour of civilians and other wandering units. [[#11515](https://github.com/OpenRA/OpenRA/pull/11515)]
 * Improved aircraft reloading behaviour. [[#11393](https://github.com/OpenRA/OpenRA/pull/11393)]
 * Improved AI behaviour of MCVs and production. [[#11463](https://github.com/OpenRA/OpenRA/pull/11463), [#11807](https://github.com/OpenRA/OpenRA/pull/11807)]
