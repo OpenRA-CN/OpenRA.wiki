@@ -2,7 +2,7 @@
 
 OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red Alert_ game engine, updated to use the hardware acceleration of modern video cards using OpenGL and cross-platform positional sound built upon OpenAL. It runs on Windows, Linux and Mac OS X. Feel free to improve upon OpenRA. The development process is public and open to everyone. We are happy to include your patches after a code review.
 
-* *[[FAQ]]*
+* **[[FAQ]]** - Frequently Asked Questions
 * [[Installation]]
 * [[Hotkeys]]
 * [[Settings]]
