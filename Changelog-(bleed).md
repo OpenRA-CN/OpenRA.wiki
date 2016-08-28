@@ -201,6 +201,7 @@ Next
   * Generalized the `Carryall`-related traits and moved from d2k to the common dll. [[#11426](https://github.com/OpenRA/OpenRA/pull/11426), [#11498](https://github.com/OpenRA/OpenRA/pull/11498), [#11501](https://github.com/OpenRA/OpenRA/pull/11501)]
 * Improved the Lua API:
  * Fixed cooperative victory conditions triggering defeat instead of victory when an enemy team is defeated. [[#11316](https://github.com/OpenRA/OpenRA/pull/11316)]
+ * Fixed sometimes returning wrong values for the `Player.Team` and `Player.Faction` properties. [[#11809](https://github.com/OpenRA/OpenRA/pull/11809), [#11903](https://github.com/OpenRA/OpenRA/pull/11903)]
  * Added `Map.ActorsInWorld`. Use it instead of `Map.ActorsInBox(Map.TopLeft, Map.BottomRight)`. [[#11065](https://github.com/OpenRA/OpenRA/pull/11065)]
  * Added `Utils.Where` for filtering collections. [[#11065](https://github.com/OpenRA/OpenRA/pull/11065)]
  * Added `Utils.Shuffle` to randomize a collection. [[#11316](https://github.com/OpenRA/OpenRA/pull/11316)]
