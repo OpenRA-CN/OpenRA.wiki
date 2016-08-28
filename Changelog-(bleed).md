@@ -4,6 +4,7 @@ Next
 --------
 
 **General Improvements**
+
 * Fixed a persistent crash-on-start after selecting the "Output disabled" audio device option. [[11757](https://github.com/OpenRA/OpenRA/pull/11757), [#11878](https://github.com/OpenRA/OpenRA/pull/11878)]
 * Fixed a crash when opening the in-game menu (hitting `ESC` very often). [[#11404](https://github.com/OpenRA/OpenRA/pull/11404)]
 * Fixed a crash when opening the settings menu on systems that have audio devices containing special characters. [[#11183](https://github.com/OpenRA/OpenRA/pull/11183)]
@@ -103,6 +104,8 @@ Next
   * Reduced the range of the Artillery from 14 to 12 cells. [[#11249](https://github.com/OpenRA/OpenRA/pull/11249)]
   * Added slow self-healing to the harvester. [[#11254](https://github.com/OpenRA/OpenRA/pull/11254)]
   * Reduced effectiveness of demo truck against air targets. [[#11253](https://github.com/OpenRA/OpenRA/pull/11253), [#11734](https://github.com/OpenRA/OpenRA/pull/11734)]
+  * Reduced flamethrower and flame tower damage effectiveness against concrete walls and bridges from 50% down to 20%. [[#11910](https://github.com/OpenRA/OpenRA/pull/11910)]
+  * Increased rocket soldier damage effectiveness against concrete walls and bridges from 20% up to 50%. [[#11910](https://github.com/OpenRA/OpenRA/pull/11910)]
   * Increased range limit and effectiveness of MiG missiles. [[#11337](https://github.com/OpenRA/OpenRA/pull/11337)]
   * Increased range, range limit, effectiveness and salvo size of Longbow ground missiles. [[#11337](https://github.com/OpenRA/OpenRA/pull/11337)]
   * Increased effectiveness of grenadiers against heavy armor from 5 to 25%. [[#11549](https://github.com/OpenRA/OpenRA/pull/11549)]
