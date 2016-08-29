@@ -11,6 +11,7 @@ To play, use the start menu shortcuts placed under "OpenRA". The game will downl
 
 ### Folders:
 * Put custom maps into `My Documents\OpenRA\maps\ra`
+* Put `.oramod` packages into `My Documents\OpenRA\mods` (Release 20160508 and later)
 * [Game Content](Game Content) is put into `My Documents\OpenRA\Content\ra`
 * Logfiles can be found at `My Documents\OpenRA\Logs`
 * Replays are saved into `My Documents\OpenRA\Replays`
