@@ -173,6 +173,7 @@ Next
   * Renamed `FriendlyFire` on `GivesExperience` and `Stances` on `GivesBounty` to `ValidStances` [[#11561](https://github.com/OpenRA/OpenRA/pull/11561)]
   * Replaced `PoisonedByTiberium` and `DamagedWithoutFoundations` with a more general `DamagedByTerrain` trait. [[#11499](https://github.com/OpenRA/OpenRA/pull/11499), [#11653](https://github.com/OpenRA/OpenRA/pull/11653), [#11634](https://github.com/OpenRA/OpenRA/pull/11634)]
   * Replaced the `CustomBuildTimeValue` trait with `BuildDuration` and `BuildDurationModifier` fields on the `Buildable` trait. [[#11311](https://github.com/OpenRA/OpenRA/pull/11311)]
+  * Replaced the `AlliedMissiles` boolean on `JamsMissiles` by a Stances field (`DeflectionStances`). [[#11900](https://github.com/OpenRA/OpenRA/pull/11900)]
   * Changed `Missile.RangeLimit` from duration (ticks) to distance (`WDist`). [[#11205](https://github.com/OpenRA/OpenRA/pull/11205)]
   * Changed the `ParticleDensityFactor` property of the `WeatherOverlay` trait from a floating-point number to an integer. [[#11641](https://github.com/OpenRA/OpenRA/pull/11641)]
   * Removed the `WithSpriteRotorOverlay` trait. `WithIdleOverlay` in conjunction with upgrades can be used to do the same thing.  There is no full upgrade rule, please have a look at the PR to see the necessary changes. [[#11435](https://github.com/OpenRA/OpenRA/pull/11435)]
