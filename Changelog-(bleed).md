@@ -101,8 +101,13 @@ Next
 * Removed some unused sprite sequence definitions. [[#11680](https://github.com/OpenRA/OpenRA/pull/11680)]
 * Removed some unused actors from a couple of missions. [[#11704](https://github.com/OpenRA/OpenRA/pull/11704)]
 * Changed maps:
- * Fixed tiling errors and resource placement on Cold Front. [[#11272](https://github.com/OpenRA/OpenRA/pull/11272/)]
+ * Fixed tiling errors and resource placement on `Cold Front`. [[#11272](https://github.com/OpenRA/OpenRA/pull/11272/)]
  * Changed spawn point ordering and other aesthentic and balance changes on several maps. [[#11876](https://github.com/OpenRA/OpenRA/pull/11876)]
+  * Added `Barren Land`, `Desert Rats`, `Tandem`, `Crossfire`, `Pie of Animosity`, `Hypothermia`, `Nine Lives` and `Imminent Destruction`. [[#11893](https://github.com/OpenRA/OpenRA/pull/11893)]
+  * Replaced `Snowy Ridge` with `Icy Ridge`. [[#11893](https://github.com/OpenRA/OpenRA/pull/11893)]
+  * Replaced `Calm before the storm` with `X-Lake`. [[#11893](https://github.com/OpenRA/OpenRA/pull/11893)]
+  * Replaced `Great Sahara` with `Great Sahara 2`. [[#11893](https://github.com/OpenRA/OpenRA/pull/11893)]
+  * Removed `Equal Opportunity`, `First come, First served`, `Marooned II` and `Suffrage`. [[#11893](https://github.com/OpenRA/OpenRA/pull/11893)]
 * Changed balancing:
   * Reduced the range of the Artillery from 14 to 12 cells. [[#11249](https://github.com/OpenRA/OpenRA/pull/11249)]
   * Added slow self-healing to the harvester. [[#11254](https://github.com/OpenRA/OpenRA/pull/11254)]
