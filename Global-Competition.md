@@ -5,10 +5,10 @@
 * Games:
 * Prizes: $805, 405 Kel
 * Maps: Behind the Veil, Crossfire, Desert Rats, Dual Cold Front, Keep Off The Grass 2, Northwest Passage, Ore Lord, Sidestep, Singles, Tournament Island, Warwind, Winter Storm
-* ![master](http://i.imgur.com/P1sxEnN.png)
-* ![minion](http://i.imgur.com/jNZq5Hr.png)
-* ![recruit](http://i.imgur.com/BqySItD.png)
-* ![recruit](http://i.imgur.com/BqySItD.png)
+* ![master](http://i.imgur.com/P1sxEnN.png) (Masters)
+* ![minion](http://i.imgur.com/jNZq5Hr.png) (Minions)
+* ![recruit](http://i.imgur.com/BqySItD.png) (Recruits)
+* ![recruit](http://i.imgur.com/BqySItD.png) (Recruits)
 
 **[Mixed - August 2016, Ripley's Big Team Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19689), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19735)**
 * Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508)
