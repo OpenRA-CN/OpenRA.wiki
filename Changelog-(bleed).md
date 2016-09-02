@@ -187,7 +187,7 @@ Next
   * Changed the `ParticleDensityFactor` property of the `WeatherOverlay` trait from a floating-point number to an integer. [[#11641](https://github.com/OpenRA/OpenRA/pull/11641)]
   * Removed the `WithSpriteRotorOverlay` trait. `WithIdleOverlay` in conjunction with upgrades can be used to do the same thing.  There is no full upgrade rule, please have a look at the PR to see the necessary changes. [[#11435](https://github.com/OpenRA/OpenRA/pull/11435)]
   * Removed the legacy `PathfinderDebugOverlay` trait. [[#11882](https://github.com/OpenRA/OpenRA/pull/11882)]
-  * Added stance customizability to `SupportPowerChargeBar` and `SupportPowerTimer`. [[#11177](https://github.com/OpenRA/OpenRA/pull/11177)]
+  * Added stance customizability to `SupportPowerChargeBar` and `SupportPowerTimer`. [[#11177](https://github.com/OpenRA/OpenRA/pull/11177), [#11946](https://github.com/OpenRA/OpenRA/pull/11946)]
   * Added `RestrictMCVDeploymentFallbackToBase` property to `HackyAI` to give some control over where MCVs deploy. [[#11463](https://github.com/OpenRA/OpenRA/pull/11463)]
   * Added squad exclusion to `HackyAI`. [[#11512](https://github.com/OpenRA/OpenRA/pull/11512)]
   * Added a CustomTerrainDebugOverlay. [[#11211](https://github.com/OpenRA/OpenRA/pull/11211)]
