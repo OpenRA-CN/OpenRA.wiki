@@ -2,8 +2,8 @@
 
 | Position | Player | Flag | Played | Host wins | Host losses | Guest wins | Guest losses | Win/Loss | Points | Description |
 | :------: | :---: | :----: | :----: | :-------: | :---------: | :--------: | :----------: | :------: | :----: | :---------: |
-| 1 | Abcdefg30 | ![ger](http://www.icon2s.com/img16/16x16-flat-flag-icon-germany.png)  |  |  |  |  |  |  |  |
-| 2 | Anjew | ![aua](http://www.icon2s.com/img16/16x16-flat-flag-icon-australia.png)        |           |             |            |              |          |        |             |
+| 2 | Abcdefg30 | ![ger](http://www.icon2s.com/img16/16x16-flat-flag-icon-germany.png)  |  |  |  |  |  |  |  |
+| 1 | Anjew | ![aua](http://www.icon2s.com/img16/16x16-flat-flag-icon-australia.png)        |           |             |            |              |          |        |             |
 | 3 | Barf | ![us](http://www.icon2s.com/img16/16x16-flag-icon-united-states-of-americausa.png) |           |             |            |              |          |        |             |
 | 4 | FiveAces | ![aut](http://www.icon2s.com/img16/16x16-flat-flag-icon-austria.png)        |           |             |            |              |          |        |             |
 | 5 | Gatekeeper | ![net](http://www.icon2s.com/img16/16x16-flag-icon-netherlands.png) |           |             |            |              |          |        |             |
