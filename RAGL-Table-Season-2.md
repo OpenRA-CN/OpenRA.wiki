@@ -1,8 +1,8 @@
 **Maters' Division**
 
-Position Player
-*   1    ![de](http://i.imgur.com/dyFFjKj.png)Abcdefg30
-*   2    #Anjew 
+Position-Player
+*---1----![de](http://i.imgur.com/dyFFjKj.png)Abcdefg30
+*---2----#Anjew 
 *   3    #Barf 
 *   4    #FiveAces
 *   5    #Gatekeeper
