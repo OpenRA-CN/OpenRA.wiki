@@ -10,10 +10,10 @@ RA:GL - League Table - Masters' Division - Round X
 | 6 | Hamb |        |           |             |            |              |          |        |             |
 | 7 | Kazu |        |           |             |            |              |          |        |             |
 | 8 | Klaas |        |           |             |            |              |          |        |             |
-| 9 | Medium Tank |        |           |             |            |              |          |        |             |
-| 10 | Murto The Ray |        |           |             |            |              |          |        |             |
+| 9 | MediumTank |        |           |             |            |              |          |        |             |
+| 10 | MurtoTheRay |        |           |             |            |              |          |        |             |
 | 11 | SoScared |        |           |             |            |              |          |        |             |
-| 12 | Testosterone Rex |        |           |             |            |              |          |        |             |
+| 12 | TestosteroneRex |        |           |             |            |              |          |        |             |
 
 
 
