@@ -26,6 +26,7 @@ Next
 * Added timestamps to exception logs. [[#11589](https://github.com/OpenRA/OpenRA/pull/11589)]
 * Added a ready checkbox for spectating admins in the lobby. [[#11559](https://github.com/OpenRA/OpenRA/pull/11559)]
 * Added support for player experience ("score" based on more than just kills/deaths) tracking. [[#11627](https://github.com/OpenRA/OpenRA/pull/11627/), [#11723](https://github.com/OpenRA/OpenRA/pull/11723), [#11902](https://github.com/OpenRA/OpenRA/pull/11902)]
+* Added spectators to the player list. [[#11952](https://github.com/OpenRA/OpenRA/pull/11952)]
 * Improved smoothness of keyboard and screen-edge scrolling. [[#11605](https://github.com/OpenRA/OpenRA/pull/11605)]
 * Improved behaviour of the lobby options: improved notifications and customizations persist between map changes. [[#11152](https://github.com/OpenRA/OpenRA/pull/11152), [#11176](https://github.com/OpenRA/OpenRA/pull/11176), [#11364](https://github.com/OpenRA/OpenRA/pull/11364), [#11451](https://github.com/OpenRA/OpenRA/pull/11451), [#11556](https://github.com/OpenRA/OpenRA/pull/11556), [#11705](https://github.com/OpenRA/OpenRA/pull/11705), [#11838](https://github.com/OpenRA/OpenRA/pull/11838)]
 * Improved behaviour of the server password dialog. [[#11533](https://github.com/OpenRA/OpenRA/pull/11533)]
