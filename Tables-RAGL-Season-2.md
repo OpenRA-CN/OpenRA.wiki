@@ -2,7 +2,7 @@
 
 | Position | Player | Flag | Played | Host wins | Host losses | Guest wins | Guest losses | Win/Loss | Points | Description |
 | :------: | :---: | :----: | :----: | :-------: | :---------: | :--------: | :----------: | :------: | :----: | :---------: |
-| 1 | Abcdefg30 | [ger](http://www.icon2s.com/img16/16x16-flat-flag-icon-germany.png)  |  |  |  |  |  |  |  |
+| 1 | Abcdefg30 | ![ger](http://www.icon2s.com/img16/16x16-flat-flag-icon-germany.png)  |  |  |  |  |  |  |  |
 | 2 | Anjew |        |           |             |            |              |          |        |             |
 | 3 | Barf |        |           |             |            |              |          |        |             |
 | 4 | FiveAces |        |           |             |            |              |          |        |             |
