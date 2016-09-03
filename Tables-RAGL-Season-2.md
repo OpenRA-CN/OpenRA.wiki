@@ -1,6 +1,6 @@
 **RA:GL - League Table - Masters' Division - Round X**
 
-| Position | Flag | Player | Played | Host wins | Host losses | Guest wins | Guest losses | Win/Loss | Points | Description |
+| Position | Player | Flag | Played | Host wins | Host losses | Guest wins | Guest losses | Win/Loss | Points | Description |
 | :------: | :---: | :----: | :----: | :-------: | :---------: | :--------: | :----------: | :------: | :----: | :---------: |
 | 1 | Abcdefg30 |  |  |  |  |  |  |  |  |
 | 2 | Anjew |        |           |             |            |              |          |        |             |
