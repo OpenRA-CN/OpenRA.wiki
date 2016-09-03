@@ -32,3 +32,37 @@
 | 11 | Stepexxx |        |           |             |            |              |          |        |             |
 | 12 | T |        |           |             |            |              |          |        |             |
 
+**RA:GL - League Table - Recruit Division Alpha  - Round X**
+
+| Position | Player | Played | Host wins | Host losses | Guest wins | Guest losses | Win/Loss | Points | Description |
+| :------: | :----: | :----: | :-------: | :---------: | :--------: | :----------: | :------: | :----: | :---------: |
+| 1 | AmericanBlunt |  |  |  |  |  |  |  |  |
+| 2 | Blackened |        |           |             |            |              |          |        |             |
+| 3 | Chewey |        |           |             |            |              |          |        |             |
+| 4 | FasTSlack |        |           |             |            |              |          |        |             |
+| 5 | Flamewh33l |        |           |             |            |              |          |        |             |
+| 6 | Fundahl |        |           |             |            |              |          |        |             |
+| 7 | Lucassss |        |           |             |            |              |          |        |             |
+| 8 | Naigel |        |           |             |            |              |          |        |             |
+| 9 | Raymundo |        |           |             |            |              |          |        |             |
+| 10 | Smitty |        |           |             |            |              |          |        |             |
+| 11 | Snake |        |           |             |            |              |          |        |             |
+| 12 | Zaqzorn |        |           |             |            |              |          |        |             |
+
+**RA:GL - League Table - Recruit Division Beta  - Round X**
+
+| Position | Player | Played | Host wins | Host losses | Guest wins | Guest losses | Win/Loss | Points | Description |
+| :------: | :----: | :----: | :-------: | :---------: | :--------: | :----------: | :------: | :----: | :---------: |
+| 1 | Bone.Superr0x |  |  |  |  |  |  |  |  |
+| 2 | Chrisf |        |           |             |            |              |          |        |             |
+| 3 | Insomnic |        |           |             |            |              |          |        |             |
+| 4 | Jamesasthenia |        |           |             |            |              |          |        |             |
+| 5 | Kuba |        |           |             |            |              |          |        |             |
+| 6 | LeugensVanBedrog |        |           |             |            |              |          |        |             |
+| 7 | LorryDriver |        |           |             |            |              |          |        |             |
+| 8 | Orb |        |           |             |            |              |          |        |             |
+| 9 | Paja |        |           |             |            |              |          |        |             |
+| 10 | SirCake |        |           |             |            |              |          |        |             |
+| 11 | Strateeg |        |           |             |            |              |          |        |             |
+| 12 | Wee Man |        |           |             |            |              |          |        |             |
+
