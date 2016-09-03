@@ -1,4 +1,4 @@
-Maters' Division (12 players)
+Masters' Division (12 players)
 
     Abcdefg30 (Germany)
     Anjew (Australia)
