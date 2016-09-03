@@ -1,6 +1,6 @@
 **[RA - September, 1v1 Red Alert Global League (RAGL) Season Two](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19750), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19734)**
 _________________________________________________________________________________________________________
-  [Rulebook](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19750), [Feedback](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19717), [Tables]
+  [Rulebook](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19750), [Feedback](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19717), [Tables](https://github.com/OpenRA/OpenRA/wiki/Table---Red-Alert-Global-League-%28RAGL%29-Season-2)
 * Support: SoScared, jaZz_KCS
 * Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508) / ?
 * Players: 49
