@@ -1,7 +1,7 @@
 RA:GL - League Table - Masters' Division - Round X
 
 | Position | Player | Played | Host wins | Host losses | Guest wins | Guest losses | Win/Loss | Points | Description |
-| :------: | ------ | ------ | --------- | ----------- | ---------- | ------------ | -------- | ------ | ----------- |
+| :------: | :----: | ------ | --------- | ----------- | ---------- | ------------ | -------- | ------ | ----------- |
 | 1 | Abcdefg30 |        |           |             |            |              |          |        |             |
 | 2 | Anjew |        |           |             |            |              |          |        |             |
 | 3 | Barf |        |           |             |            |              |          |        |             |
@@ -11,7 +11,7 @@ RA:GL - League Table - Masters' Division - Round X
 | 7 | Kazu |        |           |             |            |              |          |        |             |
 | 8 | Klaas |        |           |             |            |              |          |        |             |
 | 9 | MediumTank |        |           |             |            |              |          |        |             |
-| 10 | MurtoTheRay |        |           |             |            |              |          |        |             |
+| 10 | Murto The Ray |        |           |             |            |              |          |        |             |
 | 11 | SoScared |        |           |             |            |              |          |        |             |
 | 12 | TestosteroneRex |        |           |             |            |              |          |        |             |
 
