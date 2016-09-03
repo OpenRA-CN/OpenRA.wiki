@@ -19,16 +19,16 @@
 
 | Position | Player | Played | Host wins | Host losses | Guest wins | Guest losses | Win/Loss | Points | Description |
 | :------: | :----: | :----: | :-------: | :---------: | :--------: | :----------: | :------: | :----: | :---------: |
-| 1 | Abcdefg30 |  |  |  |  |  |  |  |  |
-| 2 | Anjew |        |           |             |            |              |          |        |             |
-| 3 | Barf |        |           |             |            |              |          |        |             |
-| 4 | FiveAces |        |           |             |            |              |          |        |             |
-| 5 | Gatekeeper |        |           |             |            |              |          |        |             |
-| 6 | Hamb |        |           |             |            |              |          |        |             |
-| 7 | Kazu |        |           |             |            |              |          |        |             |
-| 8 | Klaas |        |           |             |            |              |          |        |             |
-| 9 | MediumTank |        |           |             |            |              |          |        |             |
-| 10 | MurtoTheRay |        |           |             |            |              |          |        |             |
-| 11 | SoScared |        |           |             |            |              |          |        |             |
-| 12 | TestosteroneRex |        |           |             |            |              |          |        |             |
+| 1 | Fahrrad |  |  |  |  |  |  |  |  |
+| 2 | FRenzy |        |           |             |            |              |          |        |             |
+| 3 | Han |        |           |             |            |              |          |        |             |
+| 4 | HenryTheSlav |        |           |             |            |              |          |        |             |
+| 5 | Jayman |        |           |             |            |              |          |        |             |
+| 6 | JuiceBox |        |           |             |            |              |          |        |             |
+| 7 | Kyrylo |        |           |             |            |              |          |        |             |
+| 8 | MicroBit |        |           |             |            |              |          |        |             |
+| 9 | NoobMapMaker |        |           |             |            |              |          |        |             |
+| 10 | OzzyOuzo |        |           |             |            |              |          |        |             |
+| 11 | Stepexxx |        |           |             |            |              |          |        |             |
+| 12 | T |        |           |             |            |              |          |        |             |
 
