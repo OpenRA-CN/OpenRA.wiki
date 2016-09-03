@@ -1,4 +1,4 @@
-**[RA - September, 1v1 Red Alert Global League (RAGL) Season Two](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19750), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19734)**
+**[RA - September, 1v1 Red Alert Global League (RAGL) Season 2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19750)**
 _________________________________________________________________________________________________________
   [Rulebook](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19750), [Feedback](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19717), [Tables](https://github.com/OpenRA/OpenRA/wiki/RAGL-Table-Season-2)
 * Support: SoScared, jaZz_KCS
