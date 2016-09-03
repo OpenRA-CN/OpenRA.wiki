@@ -83,6 +83,7 @@ Next
 * Fixed that dogs could attack and kill giant ants. [[#11945](https://github.com/OpenRA/OpenRA/pull/11945)]
 * Fixed footprints of several tall structures. [[#11373](https://github.com/OpenRA/OpenRA/pull/11373)]
 * Fixed a collection of mission script and polish issues. [[#11361](https://github.com/OpenRA/OpenRA/pull/11361), [#11666](https://github.com/OpenRA/OpenRA/pull/11666), [#11800](https://github.com/OpenRA/OpenRA/pull/11800), [#11930](https://github.com/OpenRA/OpenRA/pull/11930)]
+* Fixed incorrect GPS icon positions for units inside transports. [[#11867](https://github.com/OpenRA/OpenRA/pull/11867)]
 * Added support for flame weapons igniting trees. [[#11377](https://github.com/OpenRA/OpenRA/pull/11377), [#11408](https://github.com/OpenRA/OpenRA/pull/11408), [#11696](https://github.com/OpenRA/OpenRA/pull/11696)]
 * Added a "Lonestar AI" to Fort Lonestar. [[#10946](https://github.com/OpenRA/OpenRA/pull/10946/)]
 * Added gate actors for mappers. [[#10613](https://github.com/OpenRA/OpenRA/pull/10613), [#11369](https://github.com/OpenRA/OpenRA/pull/11369)]
