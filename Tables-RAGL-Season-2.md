@@ -1,4 +1,4 @@
-RA:GL - League Table - Masters' Division - Round X
+**RA:GL - League Table - Masters' Division - Round X**
 
 | Position | Player | Played | Host wins | Host losses | Guest wins | Guest losses | Win/Loss | Points | Description |
 | :------: | :----: | :----: | :-------: | :---------: | :--------: | :----------: | :------: | :----: | :---------: |
@@ -15,7 +15,7 @@ RA:GL - League Table - Masters' Division - Round X
 | 11 | SoScared |        |           |             |            |              |          |        |             |
 | 12 | TestosteroneRex |        |           |             |            |              |          |        |             |
 
-RA:GL - League Table - Minions' Division  - Round X
+**RA:GL - League Table - Minions' Division  - Round X**
 
 | Position | Player | Played | Host wins | Host losses | Guest wins | Guest losses | Win/Loss | Points | Description |
 | :------: | :----: | :----: | :-------: | :---------: | :--------: | :----------: | :------: | :----: | :---------: |
