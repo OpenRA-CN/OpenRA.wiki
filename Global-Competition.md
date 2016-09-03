@@ -1,8 +1,8 @@
 **[RA - September, 1v1 Red Alert Global League (RAGL) Season 2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19750)**
-* [Rulebook](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19750), [Feedback](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19717), [Tables]
+* [Rulebook](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19750), [Feedback](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19717), [Tables](https://github.com/OpenRA/OpenRA/wiki/Tables-RAGL-Season-2)
 * Support: SoScared, jaZz_KCS
 * Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508) / ?
-* Players: [49](https://github.com/OpenRA/OpenRA/wiki/Players-RAGL-Season-2)
+* Players: 49
 * Games:
 * Prizes: $805, 405 Kel
 * Maps: Behind the Veil, Crossfire, Desert Rats, Dual Cold Front, Keep Off The Grass 2, Northwest Passage, Ore Lord, Sidestep, Singles, Tournament Island, Warwind, Winter Storm
