@@ -138,6 +138,7 @@ Next
 * Fixed craters not appearing on top of concrete slabs. [[#11207](https://github.com/OpenRA/OpenRA/pull/11207)]
 * Fixed tiling errors in the map "Desert Twister". [[#11780](https://github.com/OpenRA/OpenRA/pull/11780)]
 * Fixed Starport dropship circling at the edge of the map. [[#11871](https://github.com/OpenRA/OpenRA/pull/11871)]
+* Fixed errors in the infantry sequences. [[#11949](https://github.com/OpenRA/OpenRA/pull/11949)]
 * Added the new maps "Lynch Pass" and "Cliffmaze". [[#11390](https://github.com/OpenRA/OpenRA/pull/11390), [#11511](https://github.com/OpenRA/OpenRA/pull/11511)]
 * Added support for using a Gruntmods installation as a source for asset installation on Windows. [[#11587](https://github.com/OpenRA/OpenRA/pull/11587)]
 * Added new mission Atreides 03b. [[#11706](https://github.com/OpenRA/OpenRA/pull/11706)]
