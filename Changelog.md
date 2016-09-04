@@ -36,7 +36,7 @@ Playtest-20160904
 * Improved behaviour of the server password dialog. [[#11533](https://github.com/OpenRA/OpenRA/pull/11533)]
 * Improved unit pathfinding and movement behaviour. [[#11470](https://github.com/OpenRA/OpenRA/pull/11470), [#11776](https://github.com/OpenRA/OpenRA/pull/11776), [#11788](https://github.com/OpenRA/OpenRA/pull/11788), [#11889](https://github.com/OpenRA/OpenRA/pull/11889)]
 * Improved behaviour of civilians and other wandering units. [[#11515](https://github.com/OpenRA/OpenRA/pull/11515)]
-* Improved aircraft reloading behaviour. [[#11393](https://github.com/OpenRA/OpenRA/pull/11393)]
+* Improved aircraft reloading behaviour. [[#11393](https://github.com/OpenRA/OpenRA/pull/11393), [#11956](https://github.com/OpenRA/OpenRA/pull/11956)]
 * Improved AI behaviour of MCVs and production. [[#11463](https://github.com/OpenRA/OpenRA/pull/11463), [#11807](https://github.com/OpenRA/OpenRA/pull/11807)]
 * Improved UPnP support for hosting local servers. [[#11286](https://github.com/OpenRA/OpenRA/pull/11286), [#11535](https://github.com/OpenRA/OpenRA/pull/11535), [#11580](https://github.com/OpenRA/OpenRA/pull/11580), [#11602](https://github.com/OpenRA/OpenRA/pull/11602), [#11694](https://github.com/OpenRA/OpenRA/pull/11694), [#11783](https://github.com/OpenRA/OpenRA/pull/11783), [#11832](https://github.com/OpenRA/OpenRA/pull/11832)]
 * Improved shading around player-colored text to improve contrast. [[#11693](https://github.com/OpenRA/OpenRA/pull/11693)]
