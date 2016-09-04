@@ -92,7 +92,7 @@ Next
 * Added support for flame weapons igniting trees. [[#11377](https://github.com/OpenRA/OpenRA/pull/11377), [#11408](https://github.com/OpenRA/OpenRA/pull/11408), [#11696](https://github.com/OpenRA/OpenRA/pull/11696)]
 * Added a "Lonestar AI" to Fort Lonestar. [[#10946](https://github.com/OpenRA/OpenRA/pull/10946/)]
 * Added gate actors for mappers. [[#10613](https://github.com/OpenRA/OpenRA/pull/10613), [#11369](https://github.com/OpenRA/OpenRA/pull/11369)]
-* Added the co-op missions "Evacuation" and "Exodus" (ported to Lua). [[#11316](https://github.com/OpenRA/OpenRA/pull/11316), [#11679](https://github.com/OpenRA/OpenRA/pull/11679)]
+* Added the co-op missions "Evacuation", "Exodus" and "Infiltration" (ported to Lua). [[#11316](https://github.com/OpenRA/OpenRA/pull/11316), [#11679](https://github.com/OpenRA/OpenRA/pull/11679), [#11702](https://github.com/OpenRA/OpenRA/pull/11702)]
 * Added a fake service depot to France. [[#11379](https://github.com/OpenRA/OpenRA/pull/11379)]
 * Added ability to capture buildings to the "Rush" AI. [[#11417](https://github.com/OpenRA/OpenRA/pull/11417), [#11812](https://github.com/OpenRA/OpenRA/pull/11812), [#11814](https://github.com/OpenRA/OpenRA/pull/11814)]
 * Added group order support to mine layers. [[#11801](https://github.com/OpenRA/OpenRA/pull/11801)]
