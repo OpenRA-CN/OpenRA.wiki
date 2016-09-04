@@ -1,4 +1,4 @@
-This is an automatically generated listing of the new Lua map scripting API, generated for playtest-20160424 of OpenRA.
+This is an automatically generated listing of the new Lua map scripting API, generated for playtest-20160904 of OpenRA.
 
 OpenRA allows custom maps and missions to be scripted using Lua 5.1.
 These scripts run in a sandbox that prevents access to unsafe functions (e.g. OS or file access), and limits the memory and CPU usage of the scripts.
@@ -24,12 +24,14 @@ For a basic guide about map scripts see the [`Map Scripting` wiki page](https://
 
 <h3>Global Tables</h3>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Actor</th></tr>
-<tr><td align="right" width="50%"><strong>int BuildTime(string type)</strong></td><td>Returns the build time (in ticks) of the requested unit type.</td></tr>
+<tr><td align="right" width="50%"><strong>int BuildTime(string type, string queue = nil)</strong></td><td>Returns the build time (in ticks) of the requested unit type.
+An optional second value can be used to exactly specify the producing queue type.</td></tr>
+<tr><td align="right" width="50%"><strong>int Cost(string type)</strong></td><td></td></tr>
 <tr><td align="right" width="50%"><strong>Actor Create(string type, bool addToWorld, LuaTable initTable)</strong></td><td>Create a new actor. initTable specifies a list of key-value pairs that defines the initial parameters for the actor's traits.</td></tr>
 <tr><td align="right" width="50%"><strong>int CruiseAltitude(string type)</strong></td><td>Returns the cruise altitude of the requested unit type (zero if it is ground-based).</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Beacon</th></tr>
-<tr><td align="right" width="50%"><strong>Beacon New(Player owner, WPos position, int duration = 750, bool showRadarPings = True, string palettePrefix = player)</strong></td><td>Creates a new beacon that stays for the specified time at the specified WPos. Does not remove player set beacons, nor gets removed by placing them.</td></tr>
+<tr><td align="right" width="50%"><strong>Beacon New(Player owner, WPos position, int duration = 750, bool showRadarPings = True)</strong></td><td>Creates a new beacon that stays for the specified time at the specified WPos. Does not remove player set beacons, nor gets removed by placing them.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Camera</th></tr>
 <tr><td align="right" width="50%"><strong>WPos Position { get; set; }</strong></td><td>The center of the visible viewport.</td></tr>
@@ -109,6 +111,7 @@ For a basic guide about map scripts see the [`Map Scripting` wiki page](https://
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Map</th></tr>
 <tr><td align="right" width="50%"><strong>Actor[] ActorsInBox(WPos topLeft, WPos bottomRight, LuaFunction filter = nil)</strong></td><td>Returns a table of all actors within the requested rectangle, filtered using the specified function.</td></tr>
 <tr><td align="right" width="50%"><strong>Actor[] ActorsInCircle(WPos location, WDist radius, LuaFunction filter = nil)</strong></td><td>Returns a table of all actors within the requested region, filtered using the specified function.</td></tr>
+<tr><td align="right" width="50%"><strong>Actor[] ActorsInWorld { get; }</strong></td><td>Returns a table of all the actors that are currently on the map/in the world.</td></tr>
 <tr><td align="right" width="50%"><strong>Actor[] ActorsWithTag(string tag)</strong></td><td>Returns a table of all actors tagged with the given string.</td></tr>
 <tr><td align="right" width="50%"><strong>WPos BottomRight { get; }</strong></td><td>Returns the location of the bottom-right corner of the map (assuming zero terrain height).</td></tr>
 <tr><td align="right" width="50%"><strong>WPos CenterOfCell(CPos cell)</strong></td><td>Returns the center of a cell in world coordinates.</td></tr>
@@ -118,6 +121,7 @@ matching the filter function called as function(CPos cell).</td></tr>
 <tr><td align="right" width="50%"><strong>string Difficulty { get; }</strong></td><td>Returns the difficulty selected by the player before starting the mission.</td></tr>
 <tr><td align="right" width="50%"><strong>bool IsNamedActor(Actor actor)</strong></td><td>Returns true if actor was originally specified in the map file.</td></tr>
 <tr><td align="right" width="50%"><strong>bool IsSinglePlayer { get; }</strong></td><td>Returns true if there is only one human player.</td></tr>
+<tr><td align="right" width="50%"><strong>LuaValue LobbyOption(string id)</strong></td><td>Returns the value of a `ScriptLobbyDropdown` selected in the game lobby.</td></tr>
 <tr><td align="right" width="50%"><strong>Actor NamedActor(string actorName)</strong></td><td>Returns the actor that was specified with a given name in the map file (or nil, if the actor is dead or not found).</td></tr>
 <tr><td align="right" width="50%"><strong>Actor[] NamedActors { get; }</strong></td><td>Returns a table of all the actors that were specified in the map file.</td></tr>
 <tr><td align="right" width="50%"><strong>CPos RandomCell()</strong></td><td>Returns a random cell inside the visible region of the map.</td></tr>
@@ -189,8 +193,10 @@ matching the filter function called as function(CPos cell).</td></tr>
 <tr><td align="right" width="50%"><strong>string FormatTime(int ticks, bool leadingMinuteZero = True)</strong></td><td>Returns the ticks formatted to HH:MM:SS.</td></tr>
 <tr><td align="right" width="50%"><strong>LuaValue Random(LuaValue[] collection)</strong></td><td>Returns a random value from a collection.</td></tr>
 <tr><td align="right" width="50%"><strong>int RandomInteger(int low, int high)</strong></td><td>Returns a random integer x in the range low &lt;= x &lt; high.</td></tr>
+<tr><td align="right" width="50%"><strong>LuaValue[] Shuffle(LuaValue[] collection)</strong></td><td>Returns the collection in a random order.</td></tr>
 <tr><td align="right" width="50%"><strong>LuaTable Skip(LuaTable table, int numElements)</strong></td><td>Skips over the first numElements members of a table and return the rest.</td></tr>
 <tr><td align="right" width="50%"><strong>LuaValue[] Take(int n, LuaValue[] source)</strong></td><td>Returns the first n values from a collection.</td></tr>
+<tr><td align="right" width="50%"><strong>LuaTable Where(LuaValue[] collection, LuaFunction func)</strong></td><td>Returns the original collection filtered with the func.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">WDist</th></tr>
 <tr><td align="right" width="50%"><strong>WDist FromCells(int numCells)</strong></td><td>Create a new WDist by cell distance.</td></tr>
@@ -233,12 +239,33 @@ Infiltrate the target actor.
 <b>Requires Trait:</b> Infiltrates
 </td></tr>
 </table>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">AmmoPool</th></tr>
+<tr><td width="50%" align="right"><strong>int AmmoCount(string poolName = primary)</strong>
+</td><td>
+Returns the count of the actor's specified ammopool.
+<br />
+<b>Requires Trait:</b> AmmoPool
+</td></tr>
+<tr><td width="50%" align="right"><strong>int MaximumAmmoCount(string poolName = primary)</strong>
+</td><td>
+Returns the maximum count of ammo the actor can load.
+<br />
+<b>Requires Trait:</b> AmmoPool
+</td></tr>
+<tr><td width="50%" align="right"><strong>void Reload(string poolName = primary, int amount = 1)</strong>
+</td><td>
+Adds the specified amount of ammo to the specified ammopool.
+(Use a negative amount to remove ammo.)
+<br />
+<b>Requires Trait:</b> AmmoPool
+</td></tr>
+</table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Combat</th></tr>
 <tr><td width="50%" align="right"><strong>void Attack(Actor targetActor, bool allowMove = True, bool forceAttack = False)</strong>
 </td><td>
 Attack the target actor. The target actor needs to be visible.
 <br />
-<b>Requires Traits:</b> IMove, AttackBase
+<b>Requires Trait:</b> AttackBase
 </td></tr>
 <tr><td width="50%" align="right"><strong>void AttackMove(CPos cell, int closeEnough = 0)</strong>
 <br /><em>Queued Activity</em>
@@ -252,7 +279,7 @@ Move to a cell, but stop and attack anything within range on the way. closeEnoug
 </td><td>
 Demolish the target actor.
 <br />
-<b>Requires Traits:</b> C4Demolition, IMove
+<b>Requires Traits:</b> Demolition, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Guard(Actor targetActor)</strong>
 <br /><em>Queued Activity</em>
@@ -391,6 +418,12 @@ Revoke an upgrade that was previously granted using GrantUpgrade.
 <br />
 <b>Requires Trait:</b> UpgradeManager
 </td></tr>
+<tr><td width="50%" align="right"><strong>void Sell()</strong>
+</td><td>
+Start selling the actor.
+<br />
+<b>Requires Trait:</b> Sellable
+</td></tr>
 <tr><td width="50%" align="right"><strong>string Stance { get; set; }</strong>
 </td><td>
 Current actor stance. Returns nil if this actor doesn't support stances.
@@ -447,6 +480,13 @@ Whether the actor can move (false if immobilized).
 <br />
 <b>Requires Trait:</b> Mobile
 </td></tr>
+<tr><td width="50%" align="right"><strong>void Land(Actor landOn)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Queues a landing activity on the specififed actor.
+<br />
+<b>Requires Trait:</b> Aircraft
+</td></tr>
 <tr><td width="50%" align="right"><strong>void Move(CPos cell)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
@@ -467,6 +507,13 @@ Moves within the cell grid. closeEnough defines an optional range (in cells) tha
 Moves from outside the world into the cell grid.
 <br />
 <b>Requires Trait:</b> Mobile
+</td></tr>
+<tr><td width="50%" align="right"><strong>void Resupply()</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Starts the resupplying activity when being on a host building.
+<br />
+<b>Requires Trait:</b> Aircraft
 </td></tr>
 <tr><td width="50%" align="right"><strong>void ReturnToBase(Actor airfield = nil)</strong>
 <br /><em>Queued Activity</em>
@@ -544,7 +591,19 @@ Activate the actor's Airstrike Power.
 <br />
 <b>Requires Trait:</b> AirstrikePower
 </td></tr>
+<tr><td width="50%" align="right"><strong>void SendAirstrikeFrom(CPos from, CPos to)</strong>
+</td><td>
+Activate the actor's Airstrike Power.
+<br />
+<b>Requires Trait:</b> AirstrikePower
+</td></tr>
 <tr><td width="50%" align="right"><strong>Actor[] SendParatroopers(WPos target, bool randomize = True, int facing = 0)</strong>
+</td><td>
+Activate the actor's Paratroopers Power. Returns the dropped units.
+<br />
+<b>Requires Trait:</b> ParatroopersPower
+</td></tr>
+<tr><td width="50%" align="right"><strong>Actor[] SendParatroopersFrom(CPos from, CPos to)</strong>
 </td><td>
 Activate the actor's Paratroopers Power. Returns the dropped units.
 <br />
@@ -570,6 +629,12 @@ Teleport an existing actor inside this transport.
 Command transport to paradrop passengers near the target cell.
 <br />
 <b>Requires Traits:</b> ParaDrop, Cargo
+</td></tr>
+<tr><td width="50%" align="right"><strong>int PassengerCount { get; }</strong>
+</td><td>
+Specifies the amount of passengers.
+<br />
+<b>Requires Trait:</b> Cargo
 </td></tr>
 <tr><td width="50%" align="right"><strong>Actor UnloadPassenger()</strong>
 </td><td>
@@ -597,56 +662,100 @@ Returns true if the player is allied with the other player.
 <br /><em>Queued Activity</em>
 </td><td>
 Add a primary mission objective for this player. The function returns the ID of the newly created objective, so that it can be referred to later.
+<br />
+<b>Requires Trait:</b> MissionObjectives
 </td></tr>
 <tr><td width="50%" align="right"><strong>int AddSecondaryObjective(string description)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Add a secondary mission objective for this player. The function returns the ID of the newly created objective, so that it can be referred to later.
+<br />
+<b>Requires Trait:</b> MissionObjectives
 </td></tr>
 <tr><td width="50%" align="right"><strong>string GetObjectiveDescription(int id)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Returns the description of an objective.
+<br />
+<b>Requires Trait:</b> MissionObjectives
 </td></tr>
 <tr><td width="50%" align="right"><strong>string GetObjectiveType(int id)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Returns the type of an objective.
+<br />
+<b>Requires Trait:</b> MissionObjectives
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool HasNoRequiredUnits()</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Returns true if this player has lost all units/actors that have the MustBeDestroyed trait (according to the short game option).
+<br />
+<b>Requires Trait:</b> MissionObjectives
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsObjectiveCompleted(int id)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Returns true if the objective has been successfully completed, false otherwise.
+<br />
+<b>Requires Trait:</b> MissionObjectives
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsObjectiveFailed(int id)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Returns true if the objective has been failed, false otherwise.
+<br />
+<b>Requires Trait:</b> MissionObjectives
 </td></tr>
 <tr><td width="50%" align="right"><strong>void MarkCompletedObjective(int id)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Mark an objective as completed.  This needs the objective ID returned by AddObjective as argument.  When this player has completed all primary objectives, (s)he has won the game.
+<br />
+<b>Requires Trait:</b> MissionObjectives
 </td></tr>
 <tr><td width="50%" align="right"><strong>void MarkFailedObjective(int id)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Mark an objective as failed.  This needs the objective ID returned by AddObjective as argument.  Secondary objectives do not have any influence whatsoever on the outcome of the game.
+<br />
+<b>Requires Trait:</b> MissionObjectives
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Player</th></tr>
+<tr><td width="50%" align="right"><strong>int BuildingsKilled { get; }</strong>
+</td><td>
+The total number of buildings killed by this player.
+<br />
+<b>Requires Trait:</b> PlayerStatistics
+</td></tr>
+<tr><td width="50%" align="right"><strong>int BuildingsLost { get; }</strong>
+</td><td>
+The total number of buildings lost by this player.
+<br />
+<b>Requires Trait:</b> PlayerStatistics
+</td></tr>
 <tr><td width="50%" align="right"><strong>HSLColor Color { get; }</strong>
 </td><td>
 The player's color.
 </td></tr>
+<tr><td width="50%" align="right"><strong>int DeathsCost { get; }</strong>
+</td><td>
+The combined value of all units lost by this player.
+<br />
+<b>Requires Trait:</b> PlayerStatistics
+</td></tr>
+<tr><td width="50%" align="right"><strong>int Experience { get; set; }</strong>
+</td><td>
+<b>Requires Trait:</b> PlayerExperience
+</td></tr>
 <tr><td width="50%" align="right"><strong>string Faction { get; }</strong>
 </td><td>
 The player's faction.
+</td></tr>
+<tr><td width="50%" align="right"><strong>Actor[] GetActors()</strong>
+</td><td>
+Returns all living actors staying inside the world for this player.
 </td></tr>
 <tr><td width="50%" align="right"><strong>Actor[] GetActorsByType(string type)</strong>
 </td><td>
@@ -676,6 +785,12 @@ Returns true if the player is the local player.
 </td><td>
 Returns true if the player is non combatant.
 </td></tr>
+<tr><td width="50%" align="right"><strong>int KillsCost { get; }</strong>
+</td><td>
+The combined value of units killed by this player.
+<br />
+<b>Requires Trait:</b> PlayerStatistics
+</td></tr>
 <tr><td width="50%" align="right"><strong>string Name { get; }</strong>
 </td><td>
 The player's name.
@@ -691,6 +806,18 @@ The player's spawnpoint ID.
 <tr><td width="50%" align="right"><strong>int Team { get; }</strong>
 </td><td>
 The player's team ID.
+</td></tr>
+<tr><td width="50%" align="right"><strong>int UnitsKilled { get; }</strong>
+</td><td>
+The total number of units killed by this player.
+<br />
+<b>Requires Trait:</b> PlayerStatistics
+</td></tr>
+<tr><td width="50%" align="right"><strong>int UnitsLost { get; }</strong>
+</td><td>
+The total number of units lost by this player.
+<br />
+<b>Requires Trait:</b> PlayerStatistics
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Power</th></tr>
