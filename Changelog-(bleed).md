@@ -101,7 +101,7 @@ Next
 * Added new singleplayer mission Allies 04. [[#11658](https://github.com/OpenRA/OpenRA/pull/11658)]
 * Added new GPS icons for the oil derrick, hospital and biolab tech buildings. [[#11883](https://github.com/OpenRA/OpenRA/pull/11883)]
 * Added showing the accumulated bounty for transports carrying passengers. [[#11868](https://github.com/OpenRA/OpenRA/pull/11868)]
-* Improved smoothness of keyboard and screen-edge scrolling. [[#11605](https://github.com/OpenRA/OpenRA
+* Improved smoothness of keyboard and screen-edge scrolling. [[#11605](https://github.com/OpenRA/OpenRA/pull/11605)]
 * Changed shroud to get explored on first GPS launch, ignoring power/radar. [[#11968](https://github.com/OpenRA/OpenRA/pull/11968)]
 * Changed the order of fake buildings in the build palette to match their real counterparts. [[#11379](https://github.com/OpenRA/OpenRA/pull/11379)]
 * Changed RA grenadier UI ordering. [[#11330](https://github.com/OpenRA/OpenRA/pull/11330/)]
