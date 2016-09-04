@@ -133,6 +133,7 @@ Next
 
 **Dune 2000**
 
+* Fixed the grenadier's attack and stand animations. [[#11965](https://github.com/OpenRA/OpenRA/pull/11965/)]
 * Fixed the creeps base on the Dune 2000 shellmap being in low power mode. [[#11342](https://github.com/OpenRA/OpenRA/pull/11342/)]
 * Fixed a crash when loading the shellmap in the map editor. [[#11290](https://github.com/OpenRA/OpenRA/pull/11290)]
 * Fixed craters not appearing on top of concrete slabs. [[#11207](https://github.com/OpenRA/OpenRA/pull/11207)]
