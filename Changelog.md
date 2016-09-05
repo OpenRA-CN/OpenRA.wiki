@@ -154,7 +154,7 @@ Playtest-20160904
 
 **Engine / Modding**
 
-* Fixed a crash when a single-turreted actor with multiple `SpawnActorOnDeath` traits is killed. [[#11578]
+* Fixed a crash when a single-turreted actor with multiple `SpawnActorOnDeath` traits is killed. [[#11578](https://github.com/OpenRA/OpenRA/pull/11578)]
 * Fixed a crash in `FrozenUnderFog` in when a building has no unpathable tiles. [[#11270](https://github.com/OpenRA/OpenRA/pull/11270)]
 * Fixed a crash when support powers were granted by actors that don't occupy space. [[#11514](https://github.com/OpenRA/OpenRA/pull/11514)]
 * Fixed a crash when flipped sprites are added to the world. [[#11206](https://github.com/OpenRA/OpenRA/pull/11206)]
