@@ -1,5 +1,12 @@
 This is the changelog for the _upcoming stable release_. The [changelog for the development branch](Changelog (bleed)) can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+Next Release
+------------------
+
+**Red Alert**
+
+* Fixed `Mobile Radar Jammer`s not working. [[#11983](https://github.com/OpenRA/OpenRA/pull/11983)]
+
 Playtest-20160904
 ------------------
 
