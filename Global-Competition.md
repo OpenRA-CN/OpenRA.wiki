@@ -2,7 +2,7 @@
 * [Rulebook](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19750), [Feedback](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19717), [Tables](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19770), [test_tables](https://github.com/OpenRA/OpenRA/wiki/Tables-RAGL-Season-2)
 * Support: SoScared, jaZz_KCS
 * Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508) / ?
-* Players: 49
+* Players: 48
 * Games:
 * Prizes: $805, 405 Kel
 * Maps: Behind the Veil, Crossfire, Desert Rats, Dual Cold Front, Keep Off The Grass 2, Northwest Passage, Ore Lord, Sidestep, Singles, Tournament Island, Warwind, Winter Storm
