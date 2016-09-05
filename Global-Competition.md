@@ -4,7 +4,7 @@
 * Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508) / ?
 * Players: 48
 * Games:
-* Prizes: $805, 405 Kel
+* Prizes: $805, 400 Kel
 * Maps: Behind the Veil, Crossfire, Desert Rats, Dual Cold Front, Keep Off The Grass 2, Northwest Passage, Ore Lord, Sidestep, Singles, Tournament Island, Warwind, Winter Storm
 * ![master](http://i.imgur.com/P1sxEnN.png) (Masters)
 * ![minion](http://i.imgur.com/jNZq5Hr.png) (Minions)
