@@ -3,6 +3,10 @@ This is the changelog for the _upcoming stable release_. The [changelog for the 
 Next Release
 ------------------
 
+**Tiberian Dawn**
+
+* Fixed some sandbag and chainlink walls being owned by the neutral player in GDI07. [[#11994](https://github.com/OpenRA/OpenRA/pull/11994)]
+
 **Red Alert**
 
 * Fixed `Mobile Radar Jammer`s not working. [[#11983](https://github.com/OpenRA/OpenRA/pull/11983)]
