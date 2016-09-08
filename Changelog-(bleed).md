@@ -2,3 +2,7 @@ This is the changelog for the development branch. The changelog for the upcoming
 
 Next+1
 -------
+
+**Engine / Modding**
+
+* Unhardcoded `LaserZap` beam transparency. [[#11912](https://github.com/OpenRA/OpenRA/pull/11912)]
