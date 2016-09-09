@@ -12,6 +12,7 @@ Next Release
 **Tiberian Dawn**
 
 * Fixed some sandbag and chainlink walls being owned by the neutral player in GDI07. [[#11994](https://github.com/OpenRA/OpenRA/pull/11994)]
+* Removed unused `Paradrop` trait from the C17 cargo plane. [[#11992](https://github.com/OpenRA/OpenRA/pull/11992)]
 
 **Red Alert**
 
