@@ -7,6 +7,7 @@ Next Release
 
 * Fixed spacing on the score screen player list across all mods. [[#11990](https://github.com/OpenRA/OpenRA/pull/11990)]
 * Fixed showing the income graph in the observer stats windows out-of-place under certain conditions. [[#11970](https://github.com/OpenRA/OpenRA/pull/11970)]
+* Changed the `syncreport.log` file to not be cleared when the game is re-started to preserve the vitally important information needed to debug desyncs. [[#11985](https://github.com/OpenRA/OpenRA/pull/11985)]
 
 **Tiberian Dawn**
 
