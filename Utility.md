@@ -80,7 +80,7 @@ The available mods are: cnc, d2k, modchooser, ra
   Upgrade mod rules to the latest engine version.
 ```
 ## How to convert an icon with OpenRA Utility
-The procedure not very complicated, though there are quirks due to the nature of the SHP format.
+The procedure is not very complicated, though there are quirks due to the nature of the SHP format.
 
 1. Get the palette of the game, e.g. Red Alert: `OpenRA.Utility ra --extract temperat.pal`
 1. Extract the SHP file you want to edit or use as a template from the .MIX archives: `OpenRA.Utility ra --extract ttnkicon.shp` with ttnkicon.shp beeing the cameo for the tesla tank. 
