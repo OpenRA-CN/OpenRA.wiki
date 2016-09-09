@@ -3,6 +3,10 @@ This is the changelog for the _upcoming stable release_. The [changelog for the 
 Next Release
 ------------------
 
+**General Improvements**
+
+* Fixed spacing on the score screen player list across all mods. [[#11990](https://github.com/OpenRA/OpenRA/pull/11990)]
+
 **Tiberian Dawn**
 
 * Fixed some sandbag and chainlink walls being owned by the neutral player in GDI07. [[#11994](https://github.com/OpenRA/OpenRA/pull/11994)]
