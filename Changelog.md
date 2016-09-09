@@ -6,6 +6,7 @@ Next Release
 **General Improvements**
 
 * Fixed spacing on the score screen player list across all mods. [[#11990](https://github.com/OpenRA/OpenRA/pull/11990)]
+* Fixed showing the income graph in the observer stats windows out-of-place under certain conditions. [[#11970](https://github.com/OpenRA/OpenRA/pull/11970)]
 
 **Tiberian Dawn**
 
