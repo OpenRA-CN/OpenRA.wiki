@@ -7,3 +7,5 @@ Since release 20160508 custom mods can be installed without admin rights in a di
 * Windows: `%USERPROFILE%\Documents\OpenRA\mods\` or `OpenRA\Support\mods\` (portable installation)
 * Mac OSX: `~/Library/Application Support/OpenRA/mods/`
 * Linux: `~/.openra/mods/`
+
+[ModDB](http://www.moddb.com/games/openra/mods) has an extensive list of available mods.
