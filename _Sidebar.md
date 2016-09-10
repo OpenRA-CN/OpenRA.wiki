@@ -16,15 +16,15 @@
 * [[Audio guide]] :sound: 
  - [[Adding Sounds]]
 * **[[Traits]]** :memo:
-* [[Palettes and Remaps]]
-* [[World Coordinate System]]
+* [[Palettes and Remaps]] :art: 
+* [[World Coordinate System]] :globe_with_meridians: 
 * [[Map scripting]]
  - **[[Lua-API]]** :clipboard:
 * **[[Actor-Upgrades]]** :new:
 * [[Mapping]] :construction: 
  - [[Map Format]]
 * [[Modding Guide]]
-* [[Pixelart]] :art: 
+* [[Pixelart]] :night_with_stars: 
  - [[Utility]]
 
 **Developers** :wrench:
