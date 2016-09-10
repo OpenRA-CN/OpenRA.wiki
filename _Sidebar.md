@@ -19,30 +19,13 @@
 * [[Palettes and Remaps]]
 * [[World Coordinate System]]
 * [[Map scripting]]
- - [[Custom Paradrops on a Map]]
- - [[Triggers]]
- - [[Setting a patrol]]
- - [[Making Production Buildings on a Map]]
+ - **[[Lua-API]]** :clipboard:
 * **[[Actor-Upgrades]]** :new:
-* **[[Lua-API]]** :clipboard:
 * [[Mapping]] :construction: 
+ - [[Map Format]]
 * [[Modding Guide]]
- - [[Adding a new faction]]
- - [[Creating a new unit]]
- - [[Defining custom AI]]
- - [[Adding a voxel unit ingame]]
- - [[Tech levels and Prerequisites]]
- - [[Adding a new weapon]] 
- - [[Switching vehicle body and turret]]
 * [[Pixelart]] :art: 
- - [[Creation of a new unit for OpenRA (step by step)]]
  - [[Utility]]
- - [Tileset Builder](https://github.com/OpenRA/TilesetBuilder/wiki)
- - [[Converting-a-3D-infantry-model-to-sprites]]
- - [[Adding-your-own-effect]]
- - [[Adding-custom-UI-cameo]]
-* [[Game Balancing]]
- - [[Unit Specific Balance]]
 
 **Developers** :wrench:
 * **[[Contributing]]** :heart:
