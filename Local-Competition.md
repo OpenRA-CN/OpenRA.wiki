@@ -1,4 +1,4 @@
-**Upcoming D2K - Oktober, Kochevnik Dune 2000 Tournament**
+**Upcoming D2K - October, Kochevnik Dune 2000 Tournament**
 
 **[D2K - June 2016, Kochevnik Dune 2000 1v1 Tournament](http://goodgame.ru/cup/3540/)**
 
