@@ -18,6 +18,10 @@ Next Release
 
 * Fixed `Mobile Radar Jammer`s not working. [[#11983](https://github.com/OpenRA/OpenRA/pull/11983)]
 
+**Dune 2000**
+
+* Fixed the `Sardaukar`'s prerequisites. [[#12003](https://github.com/OpenRA/OpenRA/pull/12003)]
+
 Playtest-20160904
 ------------------
 
