@@ -3,6 +3,10 @@ This is the changelog for the development branch. The changelog for the upcoming
 Next+1
 -------
 
+**Tiberian Dawn**
+
+* Fixed mission issues. [[#12023](https://github.com/OpenRA/OpenRA/pull/12023)]
+
 **Engine / Modding**
 
 * Unhardcoded `LaserZap` beam transparency. [[#11912](https://github.com/OpenRA/OpenRA/pull/11912)]
