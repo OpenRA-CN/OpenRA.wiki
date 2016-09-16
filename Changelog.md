@@ -23,6 +23,10 @@ Next Release
 
 * Fixed the `Sardaukar`'s prerequisites. [[#12003](https://github.com/OpenRA/OpenRA/pull/12003)]
 
+**Engine / Modding**
+
+* Renamed the `campaign-disable-experience.yaml` files to `disable-player-experience.yaml`. [[#12037](https://github.com/OpenRA/OpenRA/pull/12037)]
+
 Playtest-20160904
 ------------------
 
