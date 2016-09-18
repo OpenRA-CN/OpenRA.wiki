@@ -5,6 +5,7 @@ Next Release
 
 **General Improvements**
 
+* Fixed that rearming structures could get locked when sold while rearming units. [[#12051](https://github.com/OpenRA/OpenRA/pull/12051)]
 * Fixed not being able to close the chat window in replays. [[#12036](https://github.com/OpenRA/OpenRA/pull/12036)]
 * Fixed explicit oramap path lint checking. [[#12029](https://github.com/OpenRA/OpenRA/pull/12029)]
 * Fixed crash when launching from a different directory than the game binary. [[#12027](https://github.com/OpenRA/OpenRA/pull/12027)]
