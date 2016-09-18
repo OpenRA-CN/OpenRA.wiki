@@ -7,6 +7,7 @@ Next Release
 
 * Fixed explicit oramap path lint checking. [[#12029](https://github.com/OpenRA/OpenRA/pull/12029)]
 * Fixed crash when launching from a different directory than the game binary. [[#12027](https://github.com/OpenRA/OpenRA/pull/12027)]
+* Fixed crash if a replay can't be read. [[#12038](https://github.com/OpenRA/OpenRA/pull/12038)]
 * Fixed spacing on the score screen player list across all mods. [[#11990](https://github.com/OpenRA/OpenRA/pull/11990)]
 * Fixed showing the income graph in the observer stats windows out-of-place under certain conditions. [[#11970](https://github.com/OpenRA/OpenRA/pull/11970)]
 * Fixed support power speech notifications not being played. [[#11989](https://github.com/OpenRA/OpenRA/pull/11989)]
