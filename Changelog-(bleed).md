@@ -10,3 +10,4 @@ Next+1
 **Engine / Modding**
 
 * Unhardcoded `LaserZap` beam transparency. [[#11912](https://github.com/OpenRA/OpenRA/pull/11912)]
+* Moved most UI metrics to common. [[#11975](https://github.com/OpenRA/OpenRA/pull/11975)]
