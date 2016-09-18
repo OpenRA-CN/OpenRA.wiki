@@ -3,6 +3,10 @@ This is the changelog for the development branch. The changelog for the upcoming
 Next+1
 -------
 
+**General Improvements**
+
+* Improved out-of-memory logging. [[#12014](https://github.com/OpenRA/OpenRA/pull/12014)]
+
 **Tiberian Dawn**
 
 * Fixed mission issues. [[#12023](https://github.com/OpenRA/OpenRA/pull/12023)]
