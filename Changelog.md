@@ -13,6 +13,7 @@ Next Release
 * Fixed showing the income graph in the observer stats windows out-of-place under certain conditions. [[#11970](https://github.com/OpenRA/OpenRA/pull/11970)]
 * Fixed support power speech notifications not being played. [[#11989](https://github.com/OpenRA/OpenRA/pull/11989)]
 * Fixed TFD disc not being detected on OS X. [[#12030](https://github.com/OpenRA/OpenRA/pull/12030)]
+* Fixed the music track being reset occasionally. [[#12041](https://github.com/OpenRA/OpenRA/pull/12041)]
 * Changed the `syncreport.log` file to not be cleared when the game is re-started to preserve the vitally important information needed to debug desyncs. [[#11985](https://github.com/OpenRA/OpenRA/pull/11985)]
 * Changed the names of the two fullscreen modes to clarify their purpose. [[#12050](https://github.com/OpenRA/OpenRA/pull/12050)]
 
