@@ -3,6 +3,10 @@ This is the changelog for the development branch. The changelog for the upcoming
 Next+1
 -------
 
+**General Improvements**
+
+* Changed the names of the two fullscreen modes to clarify their purpose. [[#12050](https://github.com/OpenRA/OpenRA/pull/12050)]
+
 **Tiberian Dawn**
 
 * Fixed mission issues. [[#12023](https://github.com/OpenRA/OpenRA/pull/12023)]
