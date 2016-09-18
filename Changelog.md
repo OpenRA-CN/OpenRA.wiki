@@ -29,6 +29,7 @@ Next Release
 **Engine / Modding**
 
 * Renamed the `campaign-disable-experience.yaml` files to `disable-player-experience.yaml`. [[#12037](https://github.com/OpenRA/OpenRA/pull/12037)]
+* Fixed `AttackBomber` to account for terrain height. [[#11916](https://github.com/OpenRA/OpenRA/pull/11916)]
 
 Playtest-20160904
 ------------------
