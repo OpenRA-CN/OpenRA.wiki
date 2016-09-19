@@ -16,3 +16,7 @@ Next+1
 * Unhardcoded `LaserZap` beam transparency. [[#11912](https://github.com/OpenRA/OpenRA/pull/11912)]
 * Moved most UI metrics to common. [[#11975](https://github.com/OpenRA/OpenRA/pull/11975)]
 * Fixed crashing on bogus projectile angles (modders are still advised to use values between -255 and 255). [[#11821](https://github.com/OpenRA/OpenRA/pull/11821)]
+
+**Packaging & Utility**
+
+* Updated the bundled `SharpFont` library to version 4.0.1. [[#11932](https://github.com/OpenRA/OpenRA/pull/11932)]
