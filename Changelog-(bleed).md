@@ -16,6 +16,7 @@ Next+1
 * Fixed transparency of `LaserZap` beams being hard-coded. [[#11912](https://github.com/OpenRA/OpenRA/pull/11912)]
 * Fixed crashing on bogus projectile angles (modders are still advised to use values between -255 and 255). [[#11821](https://github.com/OpenRA/OpenRA/pull/11821)]
 * Added support for loading .mix files from .oramod archives. [[#12007](https://github.com/OpenRA/OpenRA/pull/12007)]
+* Added support for stances to `JamsRadar`. [[#11926](https://github.com/OpenRA/OpenRA/pull/11926)]
 * Moved most UI metrics to common. [[#11975](https://github.com/OpenRA/OpenRA/pull/11975)]
 
 **Packaging & Utility**
