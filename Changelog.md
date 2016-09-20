@@ -5,17 +5,13 @@ Next Release
 
 **General Improvements**
 
-* Fixed that rearming structures could get locked when sold while rearming units. [[#12051](https://github.com/OpenRA/OpenRA/pull/12051)]
-* Fixed not being able to close the chat window in replays. [[#12036](https://github.com/OpenRA/OpenRA/pull/12036)]
-* Fixed explicit oramap path lint checking. [[#12029](https://github.com/OpenRA/OpenRA/pull/12029)]
-* Fixed crash when launching from a different directory than the game binary. [[#12027](https://github.com/OpenRA/OpenRA/pull/12027)]
-* Fixed crash if a replay can't be read. [[#12038](https://github.com/OpenRA/OpenRA/pull/12038)]
+* Fixed an issue with the income graph display in the observer stats window. [[#11970](https://github.com/OpenRA/OpenRA/pull/11970)]* Fixed support power notifications. [[#11989](https://github.com/OpenRA/OpenRA/pull/11989)]
 * Fixed spacing on the score screen player list across all mods. [[#11990](https://github.com/OpenRA/OpenRA/pull/11990)]
-* Fixed showing the income graph in the observer stats windows out-of-place under certain conditions. [[#11970](https://github.com/OpenRA/OpenRA/pull/11970)]
-* Fixed support power speech notifications not being played. [[#11989](https://github.com/OpenRA/OpenRA/pull/11989)]
 * Fixed TFD disc not being detected on OS X. [[#12030](https://github.com/OpenRA/OpenRA/pull/12030)]
-* Fixed the music track being reset occasionally. [[#12041](https://github.com/OpenRA/OpenRA/pull/12041)]
-* Changed the `syncreport.log` file to not be cleared when the game is re-started to preserve the vitally important information needed to debug desyncs. [[#11985](https://github.com/OpenRA/OpenRA/pull/11985), [#12056](https://github.com/OpenRA/OpenRA/pull/12056)]
+* Fixed hotkeys for closing the chat window in replays. [[#12036](https://github.com/OpenRA/OpenRA/pull/12036)]
+* Fixed an issue that could make helipads and service depots un-sellable [[#12051](https://github.com/OpenRA/OpenRA/pull/12051)]
+* Fixed an issue that could cause music tracks to stop/skip. [[#12041](https://github.com/OpenRA/OpenRA/pull/12041)]
+* Changed the `syncreport.log` file to not be overwritten when the game is restarted. [[#11985](https://github.com/OpenRA/OpenRA/pull/11985), [#12056](https://github.com/OpenRA/OpenRA/pull/12056)]
 * Changed the names of the two fullscreen modes to clarify their purpose. [[#12050](https://github.com/OpenRA/OpenRA/pull/12050)]
 
 **Tiberian Dawn**
@@ -26,16 +22,23 @@ Next Release
 **Red Alert**
 
 * Fixed a crash when spies are evacuated in the "Exodus" mission. [[#12046](https://github.com/OpenRA/OpenRA/pull/12046)]
-* Fixed `Mobile Radar Jammer`s not working. [[#11983](https://github.com/OpenRA/OpenRA/pull/11983)]
+* Fixed enemy missiles not being deflected by Mobile Radar Jammers. [[#11983](https://github.com/OpenRA/OpenRA/pull/11983)]
 
 **Dune 2000**
 
-* Fixed the `Sardaukar`'s prerequisites. [[#12003](https://github.com/OpenRA/OpenRA/pull/12003)]
+* Changed Balancing:
+  * Fixed the `Sardaukar`'s prerequisites. [[#12003](https://github.com/OpenRA/OpenRA/pull/12003)]
 
 **Engine / Modding**
 
+* Fixed crash when launching from a different directory than the game binary. [[#12027](https://github.com/OpenRA/OpenRA/pull/12027)]
+* Fixed crash when attempting to load a replay with incorrect permissions. [[#12038](https://github.com/OpenRA/OpenRA/pull/12038)]
+* Changed `AttackBomber` to be heightmap-aware. [[#11916](https://github.com/OpenRA/OpenRA/pull/11916)]
 * Renamed the `campaign-disable-experience.yaml` files to `disable-player-experience.yaml`. [[#12037](https://github.com/OpenRA/OpenRA/pull/12037)]
-* Fixed `AttackBomber` to account for terrain height. [[#11916](https://github.com/OpenRA/OpenRA/pull/11916)]
+
+**Packaging & Utility**
+
+* Fixed --check-yaml failing for packaged maps. [[#12029](https://github.com/OpenRA/OpenRA/pull/12029)]
 
 Playtest-20160904
 ------------------
