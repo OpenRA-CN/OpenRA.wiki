@@ -25,6 +25,7 @@ Next Release
 
 **Red Alert**
 
+* Fixed a crash when spies are evacuated in the "Exodus" mission. [[#12046](https://github.com/OpenRA/OpenRA/pull/12046)]
 * Fixed `Mobile Radar Jammer`s not working. [[#11983](https://github.com/OpenRA/OpenRA/pull/11983)]
 
 **Dune 2000**
