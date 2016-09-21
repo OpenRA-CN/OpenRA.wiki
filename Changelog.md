@@ -29,6 +29,7 @@ Next Release
 
 * Changed Balancing:
   * Fixed the `Sardaukar`'s prerequisites. [[#12003](https://github.com/OpenRA/OpenRA/pull/12003)]
+* Fixed the admin indicator in the lobby being cut off. [[#12080](https://github.com/OpenRA/OpenRA/pull/12080)]
 
 **Engine / Modding**
 
