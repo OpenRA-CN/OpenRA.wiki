@@ -5,7 +5,8 @@ Next Release
 
 **General Improvements**
 
-* Fixed an issue with the income graph display in the observer stats window. [[#11970](https://github.com/OpenRA/OpenRA/pull/11970)]* Fixed support power notifications. [[#11989](https://github.com/OpenRA/OpenRA/pull/11989)]
+* Fixed an issue with the income graph display in the observer stats window. [[#11970](https://github.com/OpenRA/OpenRA/pull/11970)]
+* Fixed support power notifications. [[#11989](https://github.com/OpenRA/OpenRA/pull/11989)]
 * Fixed spacing on the score screen player list across all mods. [[#11990](https://github.com/OpenRA/OpenRA/pull/11990)]
 * Fixed TFD disc not being detected on OS X. [[#12030](https://github.com/OpenRA/OpenRA/pull/12030)]
 * Fixed hotkeys for closing the chat window in replays. [[#12036](https://github.com/OpenRA/OpenRA/pull/12036)]
