@@ -13,6 +13,7 @@ Next Release
 * Fixed an issue that could make helipads and service depots un-sellable [[#12051](https://github.com/OpenRA/OpenRA/pull/12051)]
 * Fixed an issue that could cause music tracks to stop/skip. [[#12041](https://github.com/OpenRA/OpenRA/pull/12041)]
 * Fixed an issue where badly formed maps could prevent players from joining dedicated servers. [[#12066](https://github.com/OpenRA/OpenRA/pull/12066)]
+* Fixed an issue that would leave servers in an unusable state, indicated by players having grey ping. [[#12075](https://github.com/OpenRA/OpenRA/pull/12075)]
 * Changed the `syncreport.log` file to not be overwritten when the game is restarted. [[#11985](https://github.com/OpenRA/OpenRA/pull/11985), [#12056](https://github.com/OpenRA/OpenRA/pull/12056)]
 * Changed the names of the two fullscreen modes to clarify their purpose. [[#12050](https://github.com/OpenRA/OpenRA/pull/12050)]
 
