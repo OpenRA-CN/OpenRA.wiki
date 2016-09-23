@@ -25,6 +25,7 @@ Next Release
 
 * Fixed some sandbag and chainlink walls being owned by the neutral player in GDI07. [[#11994](https://github.com/OpenRA/OpenRA/pull/11994)]
 * Fixed "Jump to last radar event" hotkey not working for spectators. [[#12021](https://github.com/OpenRA/OpenRA/pull/12021)]
+* Fixed AI to not produce units with captured factories in Nod missions. [[#12084](https://github.com/OpenRA/OpenRA/pull/12084)]
 * Removed unused `Paradrop` trait from the C17 cargo plane. [[#11992](https://github.com/OpenRA/OpenRA/pull/11992)]
 
 **Red Alert**
