@@ -16,6 +16,7 @@ Next Release
 * Fixed not being able to cancel the beacon placement mode. [[#12071](https://github.com/OpenRA/OpenRA/pull/12071)]
 * Fixed sprite control group decoration position. [[#12079](https://github.com/OpenRA/OpenRA/pull/12079)]
 * Fixed kicking players joining servers hosting a map with non-default rules [[#12026](https://github.com/OpenRA/OpenRA/pull/12026)]
+* Fixed being able to repair stuck units from long distance. [[#12085](https://github.com/OpenRA/OpenRA/pull/12085)]
 * Added timestamps to the filenames of exception and syncreport logfiles. [[#12077](https://github.com/OpenRA/OpenRA/pull/12077)]
 * Changed the `syncreport.log` file to not be overwritten when the game is restarted. [[#11985](https://github.com/OpenRA/OpenRA/pull/11985), [#12056](https://github.com/OpenRA/OpenRA/pull/12056)]
 * Changed the names of the two fullscreen modes to clarify their purpose. [[#12050](https://github.com/OpenRA/OpenRA/pull/12050)]
