@@ -20,6 +20,7 @@ Next Release
 * Added timestamps to the filenames of exception and syncreport logfiles. [[#12077](https://github.com/OpenRA/OpenRA/pull/12077)]
 * Changed the `syncreport.log` file to not be overwritten when the game is restarted. [[#11985](https://github.com/OpenRA/OpenRA/pull/11985), [#12056](https://github.com/OpenRA/OpenRA/pull/12056)]
 * Changed the names of the two fullscreen modes to clarify their purpose. [[#12050](https://github.com/OpenRA/OpenRA/pull/12050)]
+* Changed MP lobby to report (co-op) mission briefings. [[#11993](https://github.com/OpenRA/OpenRA/pull/11993)]
 
 **Tiberian Dawn**
 
