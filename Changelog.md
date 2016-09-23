@@ -43,6 +43,7 @@ Next Release
 
 * Fixed crash when launching from a different directory than the game binary. [[#12027](https://github.com/OpenRA/OpenRA/pull/12027)]
 * Fixed crash when attempting to load a replay with incorrect permissions. [[#12038](https://github.com/OpenRA/OpenRA/pull/12038)]
+* Fixed chevrons being invisible in mods with heightmap terrain. [[#12070](https://github.com/OpenRA/OpenRA/pull/12070)]
 * Changed `AttackBomber` to be heightmap-aware. [[#11916](https://github.com/OpenRA/OpenRA/pull/11916)]
 * Renamed the `campaign-disable-experience.yaml` files to `disable-player-experience.yaml`. [[#12037](https://github.com/OpenRA/OpenRA/pull/12037)]
 
