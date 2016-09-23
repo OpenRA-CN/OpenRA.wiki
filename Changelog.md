@@ -15,6 +15,7 @@ Next Release
 * Fixed a number of issues affecting game servers, including a bug that left them in an unusable state indicated by players having a grey ping. [[#12066](https://github.com/OpenRA/OpenRA/pull/12066), [#12074](https://github.com/OpenRA/OpenRA/pull/12074), [#12075](https://github.com/OpenRA/OpenRA/pull/12075), [#12076](https://github.com/OpenRA/OpenRA/pull/12076)]
 * Fixed not being able to cancel the beacon placement mode. [[#12071](https://github.com/OpenRA/OpenRA/pull/12071)]
 * Fixed sprite control group decoration position. [[#12079](https://github.com/OpenRA/OpenRA/pull/12079)]
+* Fixed kicking players joining servers hosting a map with non-default rules [[#12026](https://github.com/OpenRA/OpenRA/pull/12026)]
 * Added timestamps to the filenames of exception and syncreport logfiles. [[#12077](https://github.com/OpenRA/OpenRA/pull/12077)]
 * Changed the `syncreport.log` file to not be overwritten when the game is restarted. [[#11985](https://github.com/OpenRA/OpenRA/pull/11985), [#12056](https://github.com/OpenRA/OpenRA/pull/12056)]
 * Changed the names of the two fullscreen modes to clarify their purpose. [[#12050](https://github.com/OpenRA/OpenRA/pull/12050)]
