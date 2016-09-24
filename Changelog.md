@@ -5,6 +5,7 @@ Next Release
 
 **General Improvements**
 
+* Fixed a desync related to smudges. [[#12094](https://github.com/OpenRA/OpenRA/pull/12094)]
 * Fixed an issue with the income graph display in the observer stats window. [[#11970](https://github.com/OpenRA/OpenRA/pull/11970)]
 * Fixed support power notifications. [[#11989](https://github.com/OpenRA/OpenRA/pull/11989)]
 * Fixed spacing on the score screen player list across all mods. [[#11990](https://github.com/OpenRA/OpenRA/pull/11990)]
