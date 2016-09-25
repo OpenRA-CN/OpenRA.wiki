@@ -35,6 +35,9 @@ Next Release
 
 * Fixed a crash when spies are evacuated in the "Exodus" mission. [[#12046](https://github.com/OpenRA/OpenRA/pull/12046)]
 * Fixed enemy missiles not being deflected by Mobile Radar Jammers. [[#11983](https://github.com/OpenRA/OpenRA/pull/11983)]
+* Changed Balancing:
+  * Reduced Camo pillbox health from 600 to 450. [[#12040](https://github.com/OpenRA/OpenRA/pull/12040)]
+  * Increased mammoth tank speed from 42 to 50. [[#12040](https://github.com/OpenRA/OpenRA/pull/12040)]
 
 **Dune 2000**
 
