@@ -227,6 +227,7 @@ Playtest-20160904
 * Fixed crate parachuting behaviour in heightmap-enabled mods [[#11899](https://github.com/OpenRA/OpenRA/pull/11899)]
 * Fixed `ProvidesPrerequisite` not refreshing the tech tree on owner change. [[#11194](https://github.com/OpenRA/OpenRA/pull/11194), [#11374](https://github.com/OpenRA/OpenRA/pull/11374)]
 * Fixed an off-by-one error in `Utils.NormalizeFacing`. [[#11948](https://github.com/OpenRA/OpenRA/pull/11948)]
+* Fix `LaserZap` effects not being removed if `HitAnim` is not defined. [[#12110](https://github.com/OpenRA/OpenRA/pull/12110)]
 * Moved the resource tick logic from `PlayerResources` to `IngameCashCounterLogic`. [[#11907](https://github.com/OpenRA/OpenRA/pull/11907)]
 * Added support for per-pixel depth metadata and rendering. [[#11058](https://github.com/OpenRA/OpenRA/pull/11058), [#11091](https://github.com/OpenRA/OpenRA/pull/11091), [#11124](https://github.com/OpenRA/OpenRA/pull/11124), [#11791](https://github.com/OpenRA/OpenRA/pull/11791), [#11862](https://github.com/OpenRA/OpenRA/pull/11862), [#11864](https://github.com/OpenRA/OpenRA/pull/11864)]
 * Added support for customizing TeslaZap effect duration. [[#11422](https://github.com/OpenRA/OpenRA/pull/11422)]
