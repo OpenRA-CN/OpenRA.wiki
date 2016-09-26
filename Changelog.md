@@ -14,7 +14,7 @@ Next Release
 * Fixed an issue that could make helipads and service depots un-sellable. [[#12051](https://github.com/OpenRA/OpenRA/pull/12051)]
 * Fixed some issues related to aircraft reloading. [[#11982](https://github.com/OpenRA/OpenRA/pull/11982), [#12102](https://github.com/OpenRA/OpenRA/pull/12102)]
 * Fixed an issue that could cause music tracks to stop/skip. [[#12041](https://github.com/OpenRA/OpenRA/pull/12041)]
-* Fixed a number of issues affecting game servers, including a bug that left them in an unusable state indicated by players having a grey ping. [[#12026](https://github.com/OpenRA/OpenRA/pull/12026), [#12066](https://github.com/OpenRA/OpenRA/pull/12066), [#12074](https://github.com/OpenRA/OpenRA/pull/12074), [#12075](https://github.com/OpenRA/OpenRA/pull/12075), [#12076](https://github.com/OpenRA/OpenRA/pull/12076)]
+* Fixed a number of issues affecting game servers. [[#12026](https://github.com/OpenRA/OpenRA/pull/12026), [#12066](https://github.com/OpenRA/OpenRA/pull/12066), [#12074](https://github.com/OpenRA/OpenRA/pull/12074), [#12075](https://github.com/OpenRA/OpenRA/pull/12075), [#12076](https://github.com/OpenRA/OpenRA/pull/12076)]
 * Fixed not being able to cancel the beacon placement mode. [[#12071](https://github.com/OpenRA/OpenRA/pull/12071)]
 * Fixed sprite control group decoration position. [[#12079](https://github.com/OpenRA/OpenRA/pull/12079)]
 * Fixed being able to repair stuck units from long distance. [[#12085](https://github.com/OpenRA/OpenRA/pull/12085)]
