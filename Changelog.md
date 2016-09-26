@@ -5,9 +5,8 @@ Next Release
 
 **General Improvements**
 
-* Fixed a desync related to smudges. [[#12094](https://github.com/OpenRA/OpenRA/pull/12094)]
 * Fixed an issue with the income graph display in the observer stats window. [[#11970](https://github.com/OpenRA/OpenRA/pull/11970)]
-* Fixed support power notifications. [[#11989](https://github.com/OpenRA/OpenRA/pull/11989)]
+* Fixed missing support power speech notifications. [[#11989](https://github.com/OpenRA/OpenRA/pull/11989)]
 * Fixed spacing on the score screen player list across all mods. [[#11990](https://github.com/OpenRA/OpenRA/pull/11990)]
 * Fixed TFD disc not being detected on OS X. [[#12030](https://github.com/OpenRA/OpenRA/pull/12030)]
 * Fixed hotkeys for closing the chat window in replays. [[#12036](https://github.com/OpenRA/OpenRA/pull/12036)]
@@ -15,14 +14,16 @@ Next Release
 * Fixed some issues related to aircraft reloading. [[#11982](https://github.com/OpenRA/OpenRA/pull/11982), [#12102](https://github.com/OpenRA/OpenRA/pull/12102)]
 * Fixed an issue that could cause music tracks to stop/skip. [[#12041](https://github.com/OpenRA/OpenRA/pull/12041)]
 * Fixed a number of issues affecting game servers. [[#12026](https://github.com/OpenRA/OpenRA/pull/12026), [#12066](https://github.com/OpenRA/OpenRA/pull/12066), [#12074](https://github.com/OpenRA/OpenRA/pull/12074), [#12075](https://github.com/OpenRA/OpenRA/pull/12075), [#12076](https://github.com/OpenRA/OpenRA/pull/12076)]
+* Fixed crash when launching from a different directory than the game binary. [[#12027](https://github.com/OpenRA/OpenRA/pull/12027)]
+* Fixed crash when attempting to load a replay with incorrect permissions. [[#12038](https://github.com/OpenRA/OpenRA/pull/12038)]
 * Fixed not being able to cancel the beacon placement mode. [[#12071](https://github.com/OpenRA/OpenRA/pull/12071)]
 * Fixed sprite control group decoration position. [[#12079](https://github.com/OpenRA/OpenRA/pull/12079)]
 * Fixed being able to repair stuck units from long distance. [[#12085](https://github.com/OpenRA/OpenRA/pull/12085)]
+* Fixed a desync related to smudges. [[#12094](https://github.com/OpenRA/OpenRA/pull/12094)]
 * Fixed an integer overflow during 3D coordinate calculations. [[#12107](https://github.com/OpenRA/OpenRA/pull/12107)]
-* Added timestamps to the filenames of exception and syncreport logfiles. [[#12077](https://github.com/OpenRA/OpenRA/pull/12077)]
-* Changed the `syncreport.log` file to not be overwritten when the game is restarted. [[#11985](https://github.com/OpenRA/OpenRA/pull/11985), [#12056](https://github.com/OpenRA/OpenRA/pull/12056)]
+* Added timestamps to the filenames of exception and syncreport logfiles. [[#11985](https://github.com/OpenRA/OpenRA/pull/11985), [#12056](https://github.com/OpenRA/OpenRA/pull/12056), [#12077](https://github.com/OpenRA/OpenRA/pull/12077)]
 * Changed the names of the two fullscreen modes to clarify their purpose. [[#12050](https://github.com/OpenRA/OpenRA/pull/12050)]
-* Changed MP lobby to report (co-op) mission briefings. [[#11993](https://github.com/OpenRA/OpenRA/pull/11993)]
+* Added a chat notification reporting (co-op) mission briefings to the multiplayer lobby. [[#11993](https://github.com/OpenRA/OpenRA/pull/11993)]
 
 **Tiberian Dawn**
 
@@ -47,8 +48,6 @@ Next Release
 
 **Engine / Modding**
 
-* Fixed crash when launching from a different directory than the game binary. [[#12027](https://github.com/OpenRA/OpenRA/pull/12027)]
-* Fixed crash when attempting to load a replay with incorrect permissions. [[#12038](https://github.com/OpenRA/OpenRA/pull/12038)]
 * Fixed chevrons being invisible in mods with heightmap terrain. [[#12070](https://github.com/OpenRA/OpenRA/pull/12070)]
 * Changed `AttackBomber` to be heightmap-aware. [[#11916](https://github.com/OpenRA/OpenRA/pull/11916)]
 * Renamed the `campaign-disable-experience.yaml` files to `disable-player-experience.yaml`. [[#12037](https://github.com/OpenRA/OpenRA/pull/12037)]
