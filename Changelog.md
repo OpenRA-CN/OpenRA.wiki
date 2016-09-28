@@ -39,6 +39,11 @@ Next Release
 * Changed Balancing:
   * Reduced Camo pillbox health from 600 to 450. [[#12040](https://github.com/OpenRA/OpenRA/pull/12040)]
   * Increased mammoth tank speed from 42 to 50. [[#12040](https://github.com/OpenRA/OpenRA/pull/12040)]
+  * Reduced Missile Sub price from 2400 to 2000. [[#12106](https://github.com/OpenRA/OpenRA/pull/12106)]
+  * Reduced Missile Sub turn speed from 3 to 2. [[#12106](https://github.com/OpenRA/OpenRA/pull/12106)]
+  * Reduced Missile Sub ground missile damage from 300 to 250. [[#12106](https://github.com/OpenRA/OpenRA/pull/12106)]
+  * Increased Missile Sub ground missile speed and lowered angle. [[#12106](https://github.com/OpenRA/OpenRA/pull/12106)]
+  * Added AA missile to Missile Sub for basic AA capability. [[#12106](https://github.com/OpenRA/OpenRA/pull/12106)]
 
 **Dune 2000**
 
