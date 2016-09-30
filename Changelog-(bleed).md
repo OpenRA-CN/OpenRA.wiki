@@ -11,6 +11,7 @@ Next+1
 **Tiberian Dawn**
 
 * Fixed mission issues. [[#12023](https://github.com/OpenRA/OpenRA/pull/12023)]
+* Fixed the sounds played during an ion cannon attack. [[#11991](https://github.com/OpenRA/OpenRA/pull/11991)]
 
 **Engine / Modding**
 
