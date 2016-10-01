@@ -1,4 +1,4 @@
-This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20160904 of OpenRA.
+This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20161001 of OpenRA.
 
 * [OpenRA.Mods.Cnc.Traits](#openramodscnctraits)
  * [AttackPopupTurreted](#attackpopupturreted)
@@ -319,6 +319,7 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [WithProductionOverlay](#withproductionoverlay)
  * [WithRangeCircle](#withrangecircle)
  * [WithRankDecoration](#withrankdecoration)
+ * [WithRearmAnimation](#withrearmanimation)
  * [WithRepairAnimation](#withrepairanimation)
  * [WithRepairOverlay](#withrepairoverlay)
  * [WithResources](#withresources)
@@ -378,6 +379,7 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [GpsWatcher](#gpswatcher)
  * [HarvesterHuskModifier](#harvesterhuskmodifier)
  * [InfiltrateForCash](#infiltrateforcash)
+ * [InfiltrateForDecoration](#infiltratefordecoration)
  * [InfiltrateForExploration](#infiltrateforexploration)
  * [InfiltrateForPowerOutage](#infiltrateforpoweroutage)
  * [InfiltrateForSupportPower](#infiltrateforsupportpower)
@@ -715,6 +717,7 @@ Tag trait for `SupplyTruck` actors.
 <tr><td>CanHover</td><td>False</td><td>Boolean</td><td>Can the actor hover in place mid-air? If not, then the actor will have to remain in motion (circle around). </td></tr>
 <tr><td>LandWhenIdle</td><td>True</td><td>Boolean</td><td>Will this actor try to land after it has no more commands? </td></tr>
 <tr><td>TurnToLand</td><td>False</td><td>Boolean</td><td>Does this actor need to turn before landing? </td></tr>
+<tr><td>AbortOnResupply</td><td>True</td><td>Boolean</td><td>Does this actor cancel its previous activity after resupplying? </td></tr>
 <tr><td>LandAltitude</td><td>0c0</td><td>1D World Distance</td><td></td></tr>
 <tr><td>MaximumPitch</td><td>28</td><td>1D World Angle</td><td>How fast this actor ascends or descends when using horizontal take off/landing. </td></tr>
 <tr><td>AltitudeVelocity</td><td>0c43</td><td>1D World Distance</td><td>How fast this actor ascends or descends when using vertical take off/landing. </td></tr>
@@ -4008,6 +4011,16 @@ Renders an arbitrary circle when selected or placing a structure
 <tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
+### WithRearmAnimation
+Replaces the building animation when it rearms a unit.
+
+Requires trait: [`WithSpriteBody`](#withspritebody).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>PauseOnLowPower</td><td>False</td><td>Boolean</td><td></td></tr>
+</table>
+
 ### WithRepairAnimation
 Replaces the building animation when it repairs a unit.
 
@@ -4609,6 +4622,23 @@ This structure can be infiltrated causing funds to be stolen.
 <tr><td>Minimum</td><td>-1</td><td>Integer</td><td>Amount of guaranteed funds to claim when the victim does not have enough resources. When negative, the production price of the infiltrating actor will be used instead. </td></tr>
 <tr><td>Maximum</td><td>2147483647</td><td>Integer</td><td>Maximum amount of funds which will be stolen. </td></tr>
 <tr><td>Notification</td><td></td><td>String</td><td>Sound the victim will hear when they get robbed. </td></tr>
+</table>
+
+### InfiltrateForDecoration
+Reveals a decoration sprite to the indicated players when infiltrated.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Image used for this decoration. Defaults to the actor's type. </td></tr>
+<tr><td>Sequence</td><td></td><td>String</td><td>Sequence used for this decoration (can be animated). </td></tr>
+<tr><td>Palette</td><td>chrome</td><td>String</td><td>Palette to render the sprite in. Reference the world actor's PaletteFrom* traits. </td></tr>
+<tr><td>ReferencePoint</td><td>Top, Left</td><td>ReferencePoints</td><td>Point in the actor's selection box used as reference for offsetting the decoration image. Possible values are combinations of Center, Top, Bottom, Left, Right. </td></tr>
+<tr><td>ZOffset</td><td>1</td><td>Integer</td><td>The Z offset to apply when rendering this decoration. </td></tr>
+<tr><td>ValidStances</td><td>Ally</td><td>Stance</td><td>Player stances who can view the decoration. </td></tr>
+<tr><td>RequiresSelection</td><td>False</td><td>Boolean</td><td>Should this be visible only when selected? </td></tr>
+<tr><td>UpgradeTypes</td><td></td><td>Set of String</td><td>The upgrade types which can enable or disable this trait. </td></tr>
+<tr><td>UpgradeMinEnabledLevel</td><td>0</td><td>Integer</td><td>The minimum upgrade level at which this trait is enabled. Defaults to 0 (enabled by default). </td></tr>
+<tr><td>UpgradeMaxEnabledLevel</td><td>2147483647</td><td>Integer</td><td>The maximum upgrade level at which the trait is enabled. Defaults to UpgradeMaxAcceptedLevel (enabled for all levels greater than UpgradeMinEnabledLevel). Set this to a value smaller than UpgradeMaxAcceptedLevel to disable the trait at higher levels. Use UpgradeMaxAcceptedLevel: 2 (1 more) to be able to extend upgrade time. </td></tr>
+<tr><td>UpgradeMaxAcceptedLevel</td><td>1</td><td>Integer</td><td>The maximum upgrade level that this trait will accept. </td></tr>
 </table>
 
 ### InfiltrateForExploration
