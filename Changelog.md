@@ -45,6 +45,7 @@ Next Release
   * Reduced Missile Sub ground missile damage from 300 to 250. [[#12106](https://github.com/OpenRA/OpenRA/pull/12106)]
   * Increased Missile Sub ground missile speed and lowered angle. [[#12106](https://github.com/OpenRA/OpenRA/pull/12106)]
   * Added AA missile to Missile Sub for basic AA capability. [[#12106](https://github.com/OpenRA/OpenRA/pull/12106)]
+  * Added ability for spies to infiltrate and reveal fake buildings. [[#12086](https://github.com/OpenRA/OpenRA/pull/12086)]
 
 **Dune 2000**
 
