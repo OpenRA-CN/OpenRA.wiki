@@ -1,5 +1,12 @@
 This is the changelog for the _upcoming stable release_. The [changelog for the development branch](Changelog (bleed)) can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+Next Release
+------------
+
+**General Improvements**
+
+* Fixed floating text being visible above the shroud with fog disabled. [[#12144](https://github.com/OpenRA/OpenRA/pull/12144)]
+
 Playtest-20161001
 ------------------
 
