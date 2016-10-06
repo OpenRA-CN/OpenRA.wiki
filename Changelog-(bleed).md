@@ -5,7 +5,6 @@ Next+1
 
 **General Improvements**
 
-* Fixed floating text being visible above the shroud with fog disabled. [[#12144](https://github.com/OpenRA/OpenRA/pull/12144)]
 * Improved out-of-memory logging. [[#12014](https://github.com/OpenRA/OpenRA/pull/12014)]
 * Added tooltips to map resources. [[#12103](https://github.com/OpenRA/OpenRA/pull/12103)]
 
