@@ -6,6 +6,7 @@ Next Release
 **General Improvements**
 
 * Fixed floating text being visible above the shroud with fog disabled. [[#12144](https://github.com/OpenRA/OpenRA/pull/12144)]
+* Fixed the Audio Device settings showing unknown characters. [[#12167](https://github.com/OpenRA/OpenRA/pull/12167)]
 
 Playtest-20161001
 ------------------
