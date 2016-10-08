@@ -56,13 +56,19 @@ Now test that it still works. If so publish your changes:
 
 ### Windows
 
-* Before compiling, run **make.cmd** in the main OpenRA directory, and then type `dependencies` at the prompt.  This will copy the windows-specific dlls from the thirdparty directory into the game root.
+Before compiling, run **make.cmd** in the main OpenRA directory, and then type `dependencies` at the prompt.  This will copy the windows-specific dlls from the thirdparty directory into the game root.
 
-* Open **OpenRA.sln** with Visual Studio 2013/2012 (Community/Express). Then Build → Build Solution (F6). Alternatively, run `make all` using the PowerShell script.
+Using Visal Studio:
+
+* Open **OpenRA.sln** with Visual Studio 2013/2012 (Community/Express). Then Build → Build Solution (F6).
 * Right click on the OpenRA project (Solution 'OpenRA') in Solution Explorer → Properties. Change Single startup project into "OpenRA.Game".
-* And finally you can Debug → Start Without Debugging /  Start Debugging. (F5)
+* Start the game by going to Debug → Start Without Debugging / Start Debugging. (F5)
 
-* If you want to actually play with this self-compiled version, run `make version` from the PowerShell script.
+Using the PowerShell script (**make.cmd**):
+* Run **make.cmd** and choose the `all` option.
+* Run the created `OpenRA.exe`
+
+If you want to actually play with this self-compiled version, run **make.cmd** with the `version` option.
 
 ### Linux/Mac
 In order to build and package OpenRA you will need to install the following dependencies. Most Linux distributions will include packages for these - Mac users should install these manually (or via [Homebrew](https://github.com/Homebrew/homebrew)).
