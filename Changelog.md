@@ -7,6 +7,7 @@ Next Release
 
 * Fixed floating text being visible above the shroud with fog disabled. [[#12144](https://github.com/OpenRA/OpenRA/pull/12144)]
 * Fixed the Audio Device settings showing unknown characters. [[#12167](https://github.com/OpenRA/OpenRA/pull/12167)]
+* Fixed health bars being visible for actors that should not have them. [[#12169](https://github.com/OpenRA/OpenRA/pull/12169)]
 
 Playtest-20161001
 ------------------
