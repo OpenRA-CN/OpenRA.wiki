@@ -8,6 +8,11 @@ Next Release
 * Fixed floating text being visible above the shroud with fog disabled. [[#12144](https://github.com/OpenRA/OpenRA/pull/12144)]
 * Fixed the Audio Device settings showing unknown characters. [[#12167](https://github.com/OpenRA/OpenRA/pull/12167)]
 * Fixed health bars being visible for actors that should not have them. [[#12169](https://github.com/OpenRA/OpenRA/pull/12169)]
+* Fixed range circles being invisible when related traits are ordered unconventionally. [[#12168](https://github.com/OpenRA/OpenRA/pull/12168)]
+
+**Red Alert**
+
+* Fixed range circles being invisible on Desert Rats. [[#12168](https://github.com/OpenRA/OpenRA/pull/12168)]
 
 Playtest-20161001
 ------------------
