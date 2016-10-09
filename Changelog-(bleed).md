@@ -22,6 +22,7 @@ Next+1
 * Added support for loading .mix files from .oramod archives. [[#12007](https://github.com/OpenRA/OpenRA/pull/12007)]
 * Added support for stances to `JamsRadar`. [[#11926](https://github.com/OpenRA/OpenRA/pull/11926)]
 * Added a flag to all the `WithVoxel*` traits to disable automatically generating shadows. [[#12062](https://github.com/OpenRA/OpenRA/pull/12062)]
+* Added a number of features to the `LaserZap` projectile. [[#12068](https://github.com/OpenRA/OpenRA/pull/12068)]
 * Moved most UI metrics to common. [[#11975](https://github.com/OpenRA/OpenRA/pull/11975)]
 
 **Packaging & Utility**
