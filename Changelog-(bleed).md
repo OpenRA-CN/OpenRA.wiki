@@ -12,6 +12,7 @@ Next+1
 
 * Fixed mission issues. [[#12023](https://github.com/OpenRA/OpenRA/pull/12023)]
 * Fixed the sounds played during an ion cannon attack. [[#11991](https://github.com/OpenRA/OpenRA/pull/11991)]
+* Replaced misplaced temperate trees with desert ones on map Minus Two. [[#12052](https://github.com/OpenRA/OpenRA/pull/12052)]
 
 **Engine / Modding**
 
