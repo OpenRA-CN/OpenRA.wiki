@@ -14,6 +14,10 @@ Next+1
 * Fixed the sounds played during an ion cannon attack. [[#11991](https://github.com/OpenRA/OpenRA/pull/11991)]
 * Replaced misplaced temperate trees with desert ones on map Minus Two. [[#12052](https://github.com/OpenRA/OpenRA/pull/12052)]
 
+**Dune 2000**
+
+* Removed redundant duplicate chrome yaml files. [[#12175](https://github.com/OpenRA/OpenRA/pull/12175)]
+
 **Engine / Modding**
 
 * Fixed cloaked units uncloaking on damage instead of only on `DamageState` change. [[#12161](https://github.com/OpenRA/OpenRA/pull/12161)]
