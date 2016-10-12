@@ -10,9 +10,14 @@ Next Release
 * Fixed health bars being visible for actors that should not have them. [[#12169](https://github.com/OpenRA/OpenRA/pull/12169)]
 * Fixed range circles being invisible when related traits are ordered unconventionally. [[#12168](https://github.com/OpenRA/OpenRA/pull/12168)]
 
+**Tiberian Dawn**
+
+* Removed the AI's ability to use engineers. [[#12212](https://github.com/OpenRA/OpenRA/pull/12212)]
+
 **Red Alert**
 
 * Fixed range circles being invisible on Desert Rats. [[#12168](https://github.com/OpenRA/OpenRA/pull/12168)]
+* Removed the AI's ability to use engineers, mechanics and medic. [[#12212](https://github.com/OpenRA/OpenRA/pull/12212)]
 
 Playtest-20161001
 ------------------
