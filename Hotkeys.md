@@ -45,6 +45,7 @@ _with units selected_
 | Move units or attack targets | Right-click |
 | Attack move | <kbd>A</kbd> + right-click |
 | Force fire | <kbd>Ctrl</kbd> + right-click |
+| Force move | <kbd>Alt</kbd> + right-click |
 | Stop units | <kbd>S</kbd> |
 | Guard unit | <kbd>D</kbd> + right-click |
 | Hold position | <kbd>V</kbd> |
