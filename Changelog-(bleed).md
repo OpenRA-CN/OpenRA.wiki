@@ -12,7 +12,12 @@ Next+1
 
 * Fixed mission issues. [[#12023](https://github.com/OpenRA/OpenRA/pull/12023)]
 * Fixed the sounds played during an ion cannon attack. [[#11991](https://github.com/OpenRA/OpenRA/pull/11991)]
+* Fixed reveal range of chinook husks. [[#12217](https://github.com/OpenRA/OpenRA/pull/12217)]
 * Replaced misplaced temperate trees with desert ones on map Minus Two. [[#12052](https://github.com/OpenRA/OpenRA/pull/12052)]
+
+**Red Alert**
+
+* Fixed reveal range of chinook husks. [[#12217](https://github.com/OpenRA/OpenRA/pull/12217)]
 
 **Dune 2000**
 
