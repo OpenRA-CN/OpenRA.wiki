@@ -9,6 +9,7 @@ Next Release
 * Fixed the Audio Device settings showing unknown characters. [[#12167](https://github.com/OpenRA/OpenRA/pull/12167)]
 * Fixed health bars being visible for actors that should not have them. [[#12169](https://github.com/OpenRA/OpenRA/pull/12169)]
 * Fixed range circles being invisible when related traits are ordered unconventionally. [[#12168](https://github.com/OpenRA/OpenRA/pull/12168)]
+* Fixed AI failing to deploy MCVs if there are no construction yards left. [[#12214](https://github.com/OpenRA/OpenRA/pull/12214)]
 
 **Tiberian Dawn**
 
