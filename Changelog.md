@@ -18,6 +18,7 @@ Next Release
 **Red Alert**
 
 * Fixed range circles being invisible on Desert Rats. [[#12168](https://github.com/OpenRA/OpenRA/pull/12168)]
+* Fixed crash in some missions caused by yaks trying to attack invalid targets. [[#12160](https://github.com/OpenRA/OpenRA/pull/12160)]
 * Fixed units captured by the player still acting out scripted orders in the Evacuation mission. [[#1298](https://github.com/OpenRA/OpenRA/pull/12198)]
 * Removed the AI's ability to use engineers, mechanics and medic. [[#12212](https://github.com/OpenRA/OpenRA/pull/12212)]
 
