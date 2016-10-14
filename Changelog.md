@@ -20,6 +20,10 @@ Next Release
 * Fixed units captured by the player still acting out scripted orders in the Evacuation mission. [[#1298](https://github.com/OpenRA/OpenRA/pull/12198)]
 * Removed the AI's ability to use engineers, mechanics and medic. [[#12212](https://github.com/OpenRA/OpenRA/pull/12212)]
 
+**Dune 2000**
+
+* Added support for installation from an older/alternative D2k release. [[#12219](https://github.com/OpenRA/OpenRA/pull/12219)]
+
 Playtest-20161001
 ------------------
 
