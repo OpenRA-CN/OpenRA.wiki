@@ -21,6 +21,7 @@ Next+1
 
 **Dune 2000**
 
+* Fixed protected lobby, spawnpoint and colorpicker symbol offsets. [[#12172](https://github.com/OpenRA/OpenRA/pull/12172)]
 * Removed redundant duplicate chrome yaml files. [[#12175](https://github.com/OpenRA/OpenRA/pull/12175)]
 
 **Engine / Modding**
