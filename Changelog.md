@@ -25,7 +25,6 @@ Release 20161015
 * Fixed external capturing being able to cancel production queues. [[#11951](https://github.com/OpenRA/OpenRA/pull/11951)]
 * Fixed transformed MCVs being unable to undeploy in situations with multiple construction yards. [[#11951](https://github.com/OpenRA/OpenRA/pull/11951)]
 * Fixed an issue with the income graph display in the observer stats window. [[#11970](https://github.com/OpenRA/OpenRA/pull/11970)]
-* Fixed missing support power speech notifications. [[#11989](https://github.com/OpenRA/OpenRA/pull/11989)]
 * Fixed hotkeys for closing the chat window in replays. [[#12036](https://github.com/OpenRA/OpenRA/pull/12036)]
 * Fixed an issue that could make helipads and service depots un-sellable. [[#12051](https://github.com/OpenRA/OpenRA/pull/12051)]
 * Fixed an issue that could cause music tracks to stop/skip. [[#12041](https://github.com/OpenRA/OpenRA/pull/12041)]
@@ -207,7 +206,7 @@ Release 20161015
 * Improved weapon min/max range and validity checks. [[#11459](https://github.com/OpenRA/OpenRA/pull/11459)]
 * Improved exception message when loading an invalid map file. [[#11354](https://github.com/OpenRA/OpenRA/pull/11354)]
 * Improved customization options for the beacon effect. [[#11216](https://github.com/OpenRA/OpenRA/pull/11216)]
-* Improved customization options for support power speech notifications. [[#11483](https://github.com/OpenRA/OpenRA/pull/11483), [#11560](https://github.com/OpenRA/OpenRA/pull/11560)]
+* Improved customization options for support power speech notifications. [[#11483](https://github.com/OpenRA/OpenRA/pull/11483), [#11560](https://github.com/OpenRA/OpenRA/pull/11560), [#11989](https://github.com/OpenRA/OpenRA/pull/11989)]
 * Removed update rules for versions older than `release-20160508`. [[#11381](https://github.com/OpenRA/OpenRA/pull/11381)]
 * Trait changes (use OpenRA.Utility to automatically update your mod rules):
   * Split `WithSpriteControlGroup` from `SelectionDecorations` and added a new `WithTextControlGroup` trait. [[#11621](https://github.com/OpenRA/OpenRA/pull/11621), [#12079](https://github.com/OpenRA/OpenRA/pull/12079)]
