@@ -67,3 +67,7 @@ systemctl daemon-reload  # Optional unless the service already existed.
 systemctl enable --now openra.service
 systemctl status openra.service
 ```
+
+#### Pi-related tickets 
+
+[Suggestion: OpenRA on Raspberry Pi 3](https://github.com/OpenRA/OpenRA/issues/12231)
