@@ -1,13 +1,7 @@
 ![OpenRABerry](http://i.imgur.com/NqncNp3.png)
 ### Playing OpenRA on a RaspberryPi
-According to a Irc-conversation with Paul Chote in 2015 (RaspberryPi2)
 
-1. Add Xamarin's Mono repository
-2. Install SDL dependency plus all the Mono crap
-3. Clone and compile Openra
-4. Cry when you see it only runs at 1.5 FPS
-
-(he was using whatever GL support shipped with jessie with the vram turned to max)
+[Suggestion: OpenRA on Raspberry Pi 3](https://github.com/OpenRA/OpenRA/issues/12231)
 
 ### How to Set up a Dedicated Server
 1. Make sure you have **[Raspbian Jessie](https://www.raspberrypi.org/downloads/raspbian/)** installed on your Pi
@@ -67,7 +61,3 @@ systemctl daemon-reload  # Optional unless the service already existed.
 systemctl enable --now openra.service
 systemctl status openra.service
 ```
-
-#### Pi-related tickets 
-
-[Suggestion: OpenRA on Raspberry Pi 3](https://github.com/OpenRA/OpenRA/issues/12231)
