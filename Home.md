@@ -52,6 +52,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * [[Hacking]] - Understand the organisation of the source code
 * [[Branches and Releases]] - Source code organisation and schedules
 * [[License]] - Legal blurb about Free/Libre Open Source Software
+* [[Mod manifest]] - Structure and meaning of `mod.yaml` entries
 * [[Sequences]] Introduction and Initialization - How to define sprite animation sequences
 * [[Palettes and Remaps]] - How player colors are applied to sprites
 * [[World Coordinate System]] - Differences between map and world coordinates
