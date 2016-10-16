@@ -25,6 +25,7 @@
  - [[Map Format]]
  - [[Mission Map Tilesets]]
 * [[Modding Guide]]
+ - [[Mod manifest]]
 * [[Pixelart]] :night_with_stars: 
  - [[Utility]]
 
