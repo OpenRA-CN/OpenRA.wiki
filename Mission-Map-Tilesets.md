@@ -1,5 +1,5 @@
 # Dune 2k mission tilesets
-The correct tileset for a mission can be found inside the `.MIS` file of the mission. Search for "BLOX".
+The correct tileset for a mission can be found inside the `.MIS` file of the mission. Search for "BLOX". (except O5V1,H1V2,H1V2 -> see table)
 
 There are six tilesets: BLOXBASE, BLOXBAT, BLOXBGBS, BLOXICE, BLOXTREE, BLOXWAST.
 
@@ -66,6 +66,14 @@ Here are all D2k mission tilesets:
 		<TR>
 			<TD HEIGHT=20 ALIGN=LEFT>A9V2.MAP</TD>
 			<TD ALIGN=LEFT>BLOXBGBS.R8</TD>
+		</TR>
+		<TR>
+			<TD HEIGHT=20 ALIGN=LEFT>H1V1.MAP</TD>
+			<TD ALIGN=LEFT>BLOXBGBS.R8</TD>
+		</TR>
+		<TR>
+			<TD HEIGHT=20 ALIGN=LEFT>H1V2.MAP</TD>
+			<TD ALIGN=LEFT>BLOXWAST.R8</TD>
 		</TR>
 		<TR>
 			<TD HEIGHT=20 ALIGN=LEFT>H2V1.MAP</TD>
@@ -142,6 +150,10 @@ Here are all D2k mission tilesets:
 		<TR>
 			<TD HEIGHT=20 ALIGN=LEFT>O4V1.MAP</TD>
 			<TD ALIGN=LEFT>BLOXBAT.R8</TD>
+		</TR>
+		<TR>
+			<TD HEIGHT=20 ALIGN=LEFT>O5V1.MAP</TD>
+			<TD ALIGN=LEFT>BLOXTREE.R8</TD>
 		</TR>
 		<TR>
 			<TD HEIGHT=20 ALIGN=LEFT>O6V1.MAP</TD>
