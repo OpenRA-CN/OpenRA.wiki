@@ -120,6 +120,3 @@ You are right. This is, in fact, intended. OpenRA is not a clone. We have introd
 If you want the true legacy experience, visit our friends at [Play Red Alert 1 Online](http://redalert1.com/) and [Command & Conquer Gold: Project 1.06](http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/). They use the Open Source [CnCNet - Command & Conquer Online Service](http://cncnet.org/) for matches and chatting via the internet.
 
 There is also [D2k+](http://d2kplus.com/), a website dedicated to Dune 2000 modding and reverse engineering. Without their help the d2k mod in OpenRA would not be possible. They also offer patches and tutorials on how to play the original on modern computers.
-
-# I'm downloading packages for RA2 or Dune2000 packs via download but game doesn't start!
-If you can't start game, you can investigate with [Dependencies](https://github.com/OpenRA/OpenRA/wiki/Requirements). If you using Ubuntu 14.04 or 16.04 (and derivatives) you can use 'apt' commands.
