@@ -1,5 +1,5 @@
 # Dune 2k mission tilesets
-The correct tileset for a mission can be found inside the `.MIS` file of the mission. Search for "BLOX". (except O5V1,H1V2,H1V2 -> see table)
+The correct tileset for a mission can be found inside the `.MIS` file of the mission. Search for "BLOX". (except O5V1,H1V1,H1V2 -> see table)
 
 There are six tilesets: BLOXBASE, BLOXBAT, BLOXBGBS, BLOXICE, BLOXTREE, BLOXWAST.
 
