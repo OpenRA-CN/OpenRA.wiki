@@ -54,7 +54,7 @@
 * Players: 22
 * Games: 61
 * Cast: [FiveAces](https://www.youtube.com/watch?v=WwWphjCEGjo), [Hamb](https://www.twitch.tv/h4mb/profile/highlights)
-* Winner: Team Kyrylo
+* Winner: Team FlameWh33l
 
 **[RA - August 2015, Ripsn Team FFA Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=18182)**
 
