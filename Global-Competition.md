@@ -7,9 +7,6 @@
 * Prizes: $805, 400 Kel
 * Maps: Behind the Veil, Crossfire, Desert Rats, Dual Cold Front, Keep Off The Grass 2, Northwest Passage, Ore Lord, Sidestep, Singles, Tournament Island, Warwind, Winter Storm
 * ![master](http://i.imgur.com/P1sxEnN.png) (Masters)
-* ![minion](http://i.imgur.com/jNZq5Hr.png) (Minions)
-* ![recruit](http://i.imgur.com/BqySItD.png) (Recruits)
-* ![recruit](http://i.imgur.com/BqySItD.png) (Recruits)
 
 **[Mixed - August 2016, Ripley's Big Team Tournament 1](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19689), [2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19735)**
 * Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508)
@@ -37,8 +34,6 @@
 * Prizes: $275
 * Maps: Behind The Veil, Dual Cold Front, Dual Vegetation, Forest Path, Keep Off The Grass 2, Northwest Passage, Ore Lord, Sidestep, Singles, Tournament Island, Warwind, Winter Storm
 * ![master](http://i.imgur.com/P1sxEnN.png) ![at](http://i.imgur.com/yV16mXi.png) FiveAces (Masters)
-* ![minion](http://i.imgur.com/jNZq5Hr.png) ![de](http://i.imgur.com/dyFFjKj.png) Kazu (Minions)
-* ![recruit](http://i.imgur.com/BqySItD.png) ![greek](http://i.imgur.com/ppX5tYk.png) OzzyOuzo (Recruits)
 
 **[Mixed - March 2016, Ripsn 2v2 Tag Team Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19414)**
 * Version: [release-20151224](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#20151224)
