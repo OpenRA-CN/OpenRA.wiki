@@ -3,9 +3,8 @@ This is the changelog for the _current stable release_. The [changelog for the d
 Release 20161019
 ------------------
 
-**Red Alert**
-
-* Fixed a desync caused by GPS. [[#12260](https://github.com/OpenRA/OpenRA/pull/12260)]
+* Fixed the game speed option not working correctly in multiplayer. [[#12261](https://github.com/OpenRA/OpenRA/pull/12261)]
+* Fixed a desync caused by GPS in Red Alert. [[#12260](https://github.com/OpenRA/OpenRA/pull/12260)]
 
 
 Release 20161015
