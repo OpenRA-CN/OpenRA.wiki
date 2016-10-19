@@ -14,7 +14,7 @@ Display capable of at least 1024x768
 <h3>Software Dependencies:</h3>
 
 <h4>Windows Vista, 7, 8 (x86 and x64)</h4>
-* "NET Framework (Client Profile)":http://www.microsoft.com/en-us/download/details.aspx?id=17113 >= 4.0
+* "Microsoft .NET Framework 4.5":https://www.microsoft.com/en-US/download/details.aspx?id=30653 >= 4.5
 
 <h4>Mac OS X 10.6</h4>
 * "Mono Framework":http://www.mono-project.com/download/ >= 3.2
