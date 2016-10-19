@@ -1,5 +1,13 @@
 This is the changelog for the _current stable release_. The [changelog for the development branch](Changelog (bleed)) can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+Release 20161019
+------------------
+
+**Red Alert**
+
+* Fixed a desync caused by GPS. [[#12260](https://github.com/OpenRA/OpenRA/pull/12260)]
+
+
 Release 20161015
 ------------------
 
@@ -94,7 +102,6 @@ Release 20161015
 **Red Alert**
 
 * Fixed a crash when loading/unloading pillboxes while they force fire. [[#11577](https://github.com/OpenRA/OpenRA/pull/11577)]
-* Fixed a desync caused by GPS. [[#12260](https://github.com/OpenRA/OpenRA/pull/12260)]
 * Fixed the prerequisite of the supply truck being displayed. [[#11231](https://github.com/OpenRA/OpenRA/pull/11231/)]
 * Fixed minelayer reloading sound being heard by everyone. [[#11236](https://github.com/OpenRA/OpenRA/issues/11236)]
 * Fixed sound of exploding V2 rocket launchers. [[#11292](https://github.com/OpenRA/OpenRA/pull/11292)]
