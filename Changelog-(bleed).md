@@ -22,6 +22,7 @@ Next+1
 * Fixed mines appearing to enemy players through the fog when first placed. [[#12171](https://github.com/OpenRA/OpenRA/pull/12171)]
 * Updated map pool:
  * Fixed map author name and removed ore below the ore mines on `Pie Of Animosity`. [[#12249](https://github.com/OpenRA/OpenRA/pull/12249)]
+ * Fixed tiling errors on `Doubles`. [[#12191](https://github.com/OpenRA/OpenRA/pull/12191)]
 
 **Dune 2000**
 
