@@ -23,6 +23,7 @@ Next+1
 * Updated map pool:
  * Fixed map author name and removed ore below the ore mines on `Pie Of Animosity`. [[#12249](https://github.com/OpenRA/OpenRA/pull/12249)]
  * Fixed tiling errors on `Doubles`. [[#12191](https://github.com/OpenRA/OpenRA/pull/12191)]
+ * Removed misplaced ore on `Dual Cold Front`. [[#12218](https://github.com/OpenRA/OpenRA/pull/12218)]
 
 **Dune 2000**
 
