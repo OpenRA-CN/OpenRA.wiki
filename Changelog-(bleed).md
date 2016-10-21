@@ -20,6 +20,7 @@ Next
 * Fixed reveal range of chinook husks. [[#12217](https://github.com/OpenRA/OpenRA/pull/12217)]
 * Fixed Rush and Naval AI building redundant structures and made AI build Gap Generators. [[#12216](https://github.com/OpenRA/OpenRA/pull/12216)]
 * Fixed mines appearing to enemy players through the fog when first placed. [[#12171](https://github.com/OpenRA/OpenRA/pull/12171)]
+* Added technicians which will now spawn instead of civillians when a building is sold. [[#12174](https://github.com/OpenRA/OpenRA/pull/12174)]
 * Updated map pool:
  * Fixed map author name and removed ore below the ore mines on `Pie Of Animosity`. [[#12249](https://github.com/OpenRA/OpenRA/pull/12249)]
  * Fixed tiling errors on `Doubles`. [[#12191](https://github.com/OpenRA/OpenRA/pull/12191)]
