@@ -25,7 +25,7 @@ sudo cp /usr/lib/openra/launch-dedicated.sh /usr/lib/openra/my-dedicated.sh
 
 Now edit `/usr/lib/openra/my-dedicated.sh` server settings as explained at [installation steps](https://github.com/OpenRA/OpenRA/wiki/Dedicated).
 
-Start the server with `./my-dedicated.sh` , you can tell that its working when you see the message `Master server communication established`
+Start the server with `./my-dedicated.sh` , you can tell that it's working when you see the message `Master server communication established`
 
 ![Established](http://i.imgur.com/Ee1GWAj.jpg)
 
