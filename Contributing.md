@@ -1,3 +1,5 @@
+![openra-contributing](http://i.imgur.com/JDv0prX.png)
+
 A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub, source control, or open source projects.
 
 **TODO** :construction_worker: 
