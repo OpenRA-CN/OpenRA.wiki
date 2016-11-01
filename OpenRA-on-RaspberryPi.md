@@ -27,7 +27,7 @@ Now edit `/usr/lib/openra/my-dedicated.sh` server settings as explained at [inst
 
 Start the server with `./my-dedicated.sh` , you can tell that its working when you see the message `Master server communication established`
 
-![Established](http://i.imgur.com/jjvADMv.jpg)
+![Established](http://i.imgur.com/Ee1GWAj.jpg)
 
 #### Port Forwarding
 Make sure you have forwarded the necessary ports for your OpenRA server in your router.
