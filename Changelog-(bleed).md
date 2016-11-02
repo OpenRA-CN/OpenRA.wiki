@@ -27,6 +27,7 @@ Next
 * Added technicians which will now spawn instead of civillians when a building is sold. [[#12174](https://github.com/OpenRA/OpenRA/pull/12174)]
 * Updated map pool:
  * Fixed map author name and removed ore below the ore mines on `Pie Of Animosity`. [[#12249](https://github.com/OpenRA/OpenRA/pull/12249)]
+ * Fixed map author name on `Nine Lives`. [[#12332](https://github.com/OpenRA/OpenRA/pull/12332)]
  * Fixed tiling errors on `Doubles` and `Winter Storm`. [[#12191](https://github.com/OpenRA/OpenRA/pull/12191), [#12291](https://github.com/OpenRA/OpenRA/pull/12291)]
  * Fixed tiling error on the map 'Behind the Veil`. [[#12331](https://github.com/OpenRA/OpenRA/pull/12331)]
  * Removed misplaced ore on `Dual Cold Front`. [[#12218](https://github.com/OpenRA/OpenRA/pull/12218)]
