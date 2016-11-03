@@ -71,17 +71,18 @@ Using the PowerShell script (**make.cmd**):
 If you want to actually play with this self-compiled version, run **make.cmd** with the `version` option.
 
 ### Linux/Mac
-In order to build and package OpenRA you will need to install the following dependencies. Most Linux distributions will include packages for these - Mac users should install these manually (or via [Homebrew](https://github.com/Homebrew/homebrew)).
+OpenRA uses several external libraries to provide low-level functionality.  Most systems will already include these, but if OpenRA fails to compile or run then you should make sure that these are available:
+
 * [Mono framework](http://www.mono-project.com/download/)
-* [SDL 2](http://www.libsdl.org/download-2.0.php)
-* [Lua 5.1](http://www.lua.org/)
-* [NuGet](http://www.nuget.org/)
+* [SDL 2](http://www.libsdl.org/download-2.0.php) (Linux only: OpenRA includes a custom macOS dylib)
+* [Lua 5.1](http://www.lua.org/) (Linux only: OpenRA includes a custom macOS dylib)
+* [NuGet](http://www.nuget.org/) (not required: OpenRA includes a custom fallback if not available)
 * FreeType
 * OpenAL
-* xdg-utils
-* zenity
-* curl (included by default on Mac)
+* curl
 * unzip
+* xdg-utils (Linux only)
+* zenity (Linux only)
 
 Check INSTALL.md for the exact package names on a variety of distros.
 
