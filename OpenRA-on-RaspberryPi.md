@@ -11,7 +11,7 @@ Screenshot from OpenRA on the RaspberryPi3
 
 ### How to Set up a Dedicated Server
 1. Make sure you have **[Raspbian Jessie](https://www.raspberrypi.org/downloads/raspbian/)** installed on your Pi
-2. You need a established connection via network-cable to get the server working at the end
+2. You need a established connection via network-cable or WiFi to get the server working at the end
 
 The following list provides package dependencies required for running OpenRA as dedicated server.
 This is a community initiative, be prepared to get your hands dirty.
