@@ -1,6 +1,12 @@
 ![OpenRABerry](http://i.imgur.com/NqncNp3.png)
 ### Playing OpenRA on a RaspberryPi
 
+OpenRA is at this point "unplayable" on a RaspberryPi-3 (tested with gpu-mem = 512) but you can actually run it.
+A heat-indicator will popup on the top-right, warning you that your RaspberryPi is getting warmer.
+
+Screenshot from OpenRA on the RaspberryPi3
+[OpenRA](http://imgur.com/a/JbZdM)
+
 [Suggestion: OpenRA on Raspberry Pi 3](https://github.com/OpenRA/OpenRA/issues/12231)
 
 ### How to Set up a Dedicated Server
