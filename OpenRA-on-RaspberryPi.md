@@ -5,7 +5,7 @@ OpenRA is at this point "unplayable" on a RaspberryPi-3 (tested with gpu-mem = 5
 A heat-indicator will popup on the top-right, warning you that your RaspberryPi is getting warmer.
 
 Screenshot from OpenRA on the RaspberryPi3
-![OpenRA](http://imgur.com/a/JbZdM)
+![OpenRA](http://i.imgur.com/ic0QfIu.png)
 
 [Suggestion: OpenRA on Raspberry Pi 3](https://github.com/OpenRA/OpenRA/issues/12231)
 
