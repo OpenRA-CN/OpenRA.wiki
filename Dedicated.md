@@ -24,7 +24,7 @@ To enable players to connect to your server over the internet, you have to make 
 
 You can:
 
-* Use `Server.DisableSinglePlayer=true` to keep people from playing just by themselves against bots on your map.
+* Use `Server.EnableSingleplayer=true` to allow people to play just by themselves against bots on your map.
 * Specify a password for your server with `Server.Password=PASSWORD`
 * Create a blacklist containing IP addresses which are forbidden to join the server by using `Server.Ban=IP1,IP2,IP3,...,IPn`
 * Configure a timeout after which started games have to be completed using `Server.TimeOut=value`,
