@@ -22,7 +22,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * Mumble Server:
   * Can be found in public server list under _Europe -> Germany -> [64H] Multiplayer_
   * Also under direct address: _64h.mine.nu_ (Port: 64738)
-* [Discord channel](https://discordapp.com/channels/153649279762694144/153649279762694144)
+* [Community Discord channel](https://discord.gg/tuhp9m6)
 * [Forums](http://www.sleipnirstuff.com/forum/viewforum.php?f=80) - Bulletin Board
 * [Game Replays](http://www.gamereplays.org/openra/)
 * [Tournament/League Replays](http://64h.mine.nu:5534/mIRROR/ora_replays/)
