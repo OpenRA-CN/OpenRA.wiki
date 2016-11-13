@@ -33,7 +33,7 @@ Now, look at this. Could you imagine how difficult it would be to a novice playe
 # Mapping theory, Expansion, Economic building placement 
 
 ## Mapping Theory 
-Basically, When starting or in a multiplayer lobby about to play a game, examine the map you're about to play on; check spawn points, geometry of the map (Rivers, Lakes, Mountains, Ore placement). Check to see which spawn is situated closest to the most ore. 
+Basically, When starting or in a multiplayer lobby about to play a game, examine the map you're about to play on; check spawn points, geography of the map (Rivers, Lakes, Mountains, Ore placement). Check to see which spawn is situated closest to the most ore. 
 (for the sake of this chapter we'll assume this is a Free For All match and will cover teamplay later) 
 Determine where other players are situated if possible; understand their motives, goals and objectives. There are a number of questions you want to ask yourself: 
 
