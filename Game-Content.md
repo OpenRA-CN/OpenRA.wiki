@@ -8,9 +8,9 @@ Manual installation
 
 If you would like to install the game files manually then you may copy the *.MIX files to 
 
-* Windows: `%USERPROFILE%\My Documents\OpenRA\Content\$MOD` or `%ProgramFiles%\OpenRA\Support` (portable installation)
-* Mac OSX: `~/Library/Application Support/OpenRA/Content/$MOD`
-* Linux: `~/.openra/Content/$MOD` (Note: Linux is case-sensitive, so you have to change .MIX to .mix)
+* Windows: `%USERPROFILE%\My Documents\OpenRA\Content\$MOD\v2` or `%ProgramFiles%\OpenRA\Support` (portable installation)
+* Mac OSX: `~/Library/Application Support/OpenRA/Content/$MOD/v2`
+* Linux: `~/.openra/Content/$MOD/v2` (Note: Linux is case-sensitive, so you have to change .MIX to .mix)
 
 where `$MOD` is the mod ID:
 * `ra` for Red Alert
