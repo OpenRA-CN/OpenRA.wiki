@@ -8,7 +8,7 @@ Next
 * Fixed a bug that allowed any passenger type to enter any transport. [[#12275](https://github.com/OpenRA/OpenRA/pull/12275)]
 * Fixed render glitches after starting multiplayer games with explored map enabled. [[#12148](https://github.com/OpenRA/OpenRA/pull/12148)]
 * Fixed passengers of captured/hijacked actors not showing the correct playercolor. [[#12292](https://github.com/OpenRA/OpenRA/pull/12292)]
-* Fixed a potential crash related to smudges and terrain. [[#12354](https://github.com/OpenRA/OpenRA/pull/12354)]
+* Fixed a potential crash related to smudges and terrain. [[#12354](https://github.com/OpenRA/OpenRA/pull/12354), [#12398](https://github.com/OpenRA/OpenRA/pull/12398)]
 * Changed replay percentage to show as a tooltip. [[#12096](https://github.com/OpenRA/OpenRA/pull/12096)]
 * Improved out-of-memory logging. [[#12014](https://github.com/OpenRA/OpenRA/pull/12014)]
 * Added tooltips to map resources. [[#12103](https://github.com/OpenRA/OpenRA/pull/12103)]
