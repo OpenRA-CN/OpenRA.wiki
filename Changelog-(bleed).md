@@ -24,7 +24,7 @@ Next
 **Red Alert**
 
 * Fixed reveal range of chinook husks. [[#12217](https://github.com/OpenRA/OpenRA/pull/12217)]
-* Fixed Mechanic and Medic so they cannot heal enemy units. [[#12217](https://github.com/OpenRA/OpenRA/pull/12217)]
+* Fixed Mechanic and Medic so they cannot heal enemy units. [[#12339](https://github.com/OpenRA/OpenRA/pull/12339)]
 * Fixed Rush and Naval AI building redundant structures and made AI build Gap Generators. [[#12216](https://github.com/OpenRA/OpenRA/pull/12216)]
 * Fixed mines appearing to enemy players through the fog when first placed. [[#12171](https://github.com/OpenRA/OpenRA/pull/12171)]
 * Fixed rocket soldiers to follow enemies less aggressively. [[#12376](https://github.com/OpenRA/OpenRA/pull/12376)]
