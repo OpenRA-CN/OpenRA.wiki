@@ -78,9 +78,7 @@ The steps here are a bit more involved, as the .MIX files we are interested in a
 
 **Dune 2000**
 
-This one is easier again. In fact, the `Copy from CD` option in-game during the asset installation will already copy the movies, in contrast to the other two mods.
-
-If you have the need to install them manually, it's still easy since it just involves copying files from the CD to your hard drive. This will only work correctly for the assets from the English version of the game, as the files are named differently for other languages.
+This will only work correctly for the assets from the English version of the game (files from other versions need to be renamed, see the 3rd step), as the files are named differently for other languages.
 
 1. Insert the Dune 2000 disc.
 2. Move the contents of the `movies` directory on the CD into the `Movies` (note: upper-case!) subdirectory of the d2k game content directory.
