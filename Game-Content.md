@@ -57,9 +57,9 @@ The FMVs take up most of the space on the original game media (~500MB each), so 
 The installation of the movie files is quite straight-forward here. You need both the GDI and Nod disc for the installation, as each contains a different set of movies.
 
 1. Insert the GDI disc.
-2. Copy the `MOVIES.MIX` file from the CD to the cnc game content directory and rename it to `movies-gdi.mix`.
+2. Extract the contents of the `MOVIES.MIX` file from the CD to the cnc game content directory and put them into a folder called `movies` (Note: This folder must be lower case!).
 3. Insert the Nod disc.
-4. Copy the `MOVIES.MIX` file from the CD to the cnc game content directory and rename it to `movies-nod.mix`.
+4. Extract the contents of the `MOVIES.MIX` file and copy them into the `movies` folder as well.
 
 **Red Alert**
 
