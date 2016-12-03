@@ -47,6 +47,13 @@ and then open the folder of the mod you want to install content to:
 * `cnc` for Tiberian Dawn
 * `d2k` for Dune 2000
 
+## Important
+
+* Linux is case-sensitive, so you have to change the `.MIX` extension to `.mix`.
+* Due to content installer overhaul in the version `release-20161019` you need to further navigate into a directory called `v2` when installing content for the Red Alert or Dune 2000 mods. So the game content directory you need to use effectively gets `OpenRA\Content\ra\v2` or `OpenRA\Content\d2k\v2` respectively.
+
+You can now copy the `mix` files into the game contented directory you navigated to.
+
 Installing the full-motion videos
 ----
 
