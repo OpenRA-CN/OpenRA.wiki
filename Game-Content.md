@@ -57,7 +57,7 @@ The FMVs take up most of the space on the original game media (~500MB each), so 
 The installation of the movie files is quite straight-forward here. You need both the GDI and Nod disc for the installation, as each contains a different set of movies.
 
 1. Insert the GDI disc.
-2. Extract the contents of the `MOVIES.MIX` file from the CD to the cnc game content directory and put them into a folder called `movies` (Note: This folder must be lower case!).
+2. Extract the contents of the `MOVIES.MIX` file from the CD to the cnc game content directory and put them into a folder called `movies` (Note: This folder must be named lower case!).
 3. Insert the Nod disc.
 4. Extract the contents of the `MOVIES.MIX` file and copy them into the `movies` folder as well.
 
@@ -66,15 +66,11 @@ The installation of the movie files is quite straight-forward here. You need bot
 The steps here are a bit more involved, as the .MIX files we are interested in are actually contained in yet other .MIX files. So we have to extract them first. Here, too, you need both the Soviet and Allied disc.
 
 1. Insert the Allied disc.
-2. Copy the `MAIN.MIX` file from the CD to your ra game content directory.
-3. Open a terminal/console window, change to the directory where you installed OpenRA.
-4. Run the following command: "`./OpenRA.Utility.exe ra --extract movies1.mix`"
-5. Move `movies1.mix` from the OpenRA installation directory to your ra game content directory.
-6. Insert the Soviet disc.
-7. Copy the `MAIN.MIX` file from the CD to your ra game content directory (you can overwrite the existing one).
-8. Open a terminal/console window, change to the directory where you installed OpenRA.
-9. Run the following command: "`./OpenRA.Utility.exe ra --extract movies2.mix`"
-10. Move `movies2.mix` from the OpenRA installation directory to your ra game content directory.
+2. Extract the `movies1.mix` file from the `MAIN.MIX` file from the CD.
+3. Extract all contents of the `movies1.mix` file into a folder called `movies` (Note: This folder must be named lower case!).
+4. Insert the Soviet disc.
+5. Extract the `movies2.mix` file from the `MAIN.MIX` file from the CD.
+6. Extract all contents of the `movies2.mix` file into the `movies` folder.
 
 **Dune 2000**
 
