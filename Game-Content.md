@@ -3,19 +3,7 @@ Automatic installation (recommended)
 
 OpenRA will prompt you to install the original game content the first time that you launch a mod.  This process occurs automatically from inside the game: the game client can download a minimal set of game files from the internet, or copy the full game content (including music and movies) from an original install cd.
 
-Manual installation
 -----
-
-If you would like to install the game files manually then you may copy the *.MIX files to 
-
-* Windows: `%USERPROFILE%\My Documents\OpenRA\Content\$MOD\v2` or `%ProgramFiles%\OpenRA\Support` (portable installation)
-* Mac OSX: `~/Library/Application Support/OpenRA/Content/$MOD/v2`
-* Linux: `~/.openra/Content/$MOD/v2` (Note: Linux is case-sensitive, so you have to change .MIX to .mix)
-
-where `$MOD` is the mod ID:
-* `ra` for Red Alert
-* `cnc` for Tiberian Dawn
-* `d2k` for Dune 2000
 
 On the first run the game will ask whether you want to download a stripped down version automatically as both the full motion video :clapper: and music soundtrack :musical_score: are optional. For a wholesome multimedia experience you should copy the complete *.MIX content from the original game CD. Red Alert and Tiberian Dawn have been released by EA Games as freeware. You can download the :cd: CD-Images:
 
@@ -41,6 +29,23 @@ Same goes for Command & Conquer Tiberian Dawn:
 * [Command & Conquer Gold: Project 1.06](http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/)
 * [Command & Conquer Gold: Media Packs](http://nyerguds.arsaneus-design.com/fullcnc/media/)
 * [Command & Conquer Gold - Patched Installer for Windows 7, 8](http://digiex.net/downloads/download-center-2-0/games-downloads/2929-command-conquer-gold-full-hard-disk-install.html)
+
+Manual installation
+-----
+
+### Content folder location
+
+If you would like to install the game files manually then you need to navigate to the following directory
+
+* Windows: `%USERPROFILE%\My Documents\OpenRA\Content\`
+* Mac OSX: `~/Library/Application Support/OpenRA/Content/`
+* Linux: `~/.openra/Content/`
+* For portable installations: `Support\Content\` inside your `OpenRA` installation folder (create the folders if necessary)
+
+and then open the folder of the mod you want to install content to:
+* `ra` for Red Alert
+* `cnc` for Tiberian Dawn
+* `d2k` for Dune 2000
 
 Installing the full-motion videos
 ----
