@@ -86,7 +86,6 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 
 > **3. If you want to create a new tileset, check these pages:**
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
->- http://content.open-ra.org/?p=detail&table=guides&id=407
 
 **How to convert SHP to PNG files (for example, to edit units)?**
 >To do this, you need OpenRA.Utility (command line only).
@@ -238,7 +237,6 @@ Before starting to create your mod, there are file formats you should know:
 
 ***
 # Resources (Graphics)
->- http://content.open-ra.org/
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?t=7114&highlight=explosion
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?t=7482&highlight=explosion
 >- http://tinyurl.com/opengameart-org
