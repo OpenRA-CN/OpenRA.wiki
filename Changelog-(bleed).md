@@ -45,8 +45,10 @@ Next
 
 **Dune 2000**
 
-* Added new Shellmap. [[#12001](https://github.com/OpenRA/OpenRA/pull/12001)]
 * Fixed protected lobby, spawnpoint and colorpicker symbol offsets. [[#12172](https://github.com/OpenRA/OpenRA/pull/12172)]
+* Added new Shellmap. [[#12001](https://github.com/OpenRA/OpenRA/pull/12001)]
+* Balancing:
+ * Changed Saboteurs, Fremen and Stealth Raiders to unloak when receiving damage. [[#12290](https://github.com/OpenRA/OpenRA/pull/12290)]
 * Removed redundant duplicate chrome yaml files. [[#12175](https://github.com/OpenRA/OpenRA/pull/12175)]
 
 **Engine / Modding**
