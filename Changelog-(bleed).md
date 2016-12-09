@@ -78,7 +78,7 @@ Next
 * Changed `Bullet.Angle` field to `LaunchAngle`. [[#12004](https://github.com/OpenRA/OpenRA/pull/12004)]
 * Replaced or removed problematic `DelayedAction` in several places throughout the code. [[#12309](https://github.com/OpenRA/OpenRA/pull/12309), [#12341](https://github.com/OpenRA/OpenRA/pull/12341)]
 * Refactored some aspects of activities. [[#12315](https://github.com/OpenRA/OpenRA/pull/12315)]
-* Refactored upgrades to replace upgrade levels with upgrade conditions. [[#12381](https://github.com/OpenRA/OpenRA/pull/12381), [#12396](https://github.com/OpenRA/OpenRA/pull/12396)]
+* Refactored upgrades to replace upgrade levels with upgrade conditions. [[#12381](https://github.com/OpenRA/OpenRA/pull/12381), [#12396](https://github.com/OpenRA/OpenRA/pull/12396), [#12406](https://github.com/OpenRA/OpenRA/pull/12406)]
 
 **Packaging & Utility**
 
