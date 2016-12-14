@@ -32,6 +32,7 @@ Next
 * Fixed rocket soldiers to follow enemies less aggressively. [[#12376](https://github.com/OpenRA/OpenRA/pull/12376)]
 * Fixed 120mm bullets not harming infantry. [[#12348](https://github.com/OpenRA/OpenRA/pull/12348)]
 * Changed aircraft to reveal shroud from the point on the ground below them. [[#12432](https://github.com/OpenRA/OpenRA/pull/12432)]
+* Changed names of Shipyard to Naval Yard and Transport Helicopter to Chinook. [[#12469](https://github.com/OpenRA/OpenRA/pull/12469)]
 * Changed the Lonestar AI to really sell the walls instead of pretending to. [[#12234](https://github.com/OpenRA/OpenRA/pull/12234)]
 * Changed civilian buildings to spawn civilians when destroyed. [[#12352](https://github.com/OpenRA/OpenRA/pull/12352)]
 * Changed units to be aware of and avoid friendly mines. [[#12337](https://github.com/OpenRA/OpenRA/pull/12337)]
