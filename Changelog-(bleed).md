@@ -55,6 +55,8 @@ Next
 
 **Engine / Modding**
 
+* Fixed AI being unable to activate AllowMultiple support powers. [[#12452](https://github.com/OpenRA/OpenRA/pull/12452)]
+* Fixed AI support power targeting on `RectangularIsometric` maps. [[#12452](https://github.com/OpenRA/OpenRA/pull/12452)]
 * Fixed `HeliReturnToBase` not exposing a host actor parameter. [[#12162](https://github.com/OpenRA/OpenRA/pull/12162)]
 * Fixed cloaked units uncloaking on damage instead of only on `DamageState` change. [[#12161](https://github.com/OpenRA/OpenRA/pull/12161)]
 * Fixed transparency of `LaserZap` beams being hard-coded. [[#11912](https://github.com/OpenRA/OpenRA/pull/11912)]
