@@ -3,7 +3,7 @@
 * Support: SoScared, jaZz_KCS
 * Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508) / ?
 * Players: 48
-* Games:
+* Games: ~300
 * Prizes: $805, 400 Kel
 * Maps: Behind the Veil, Crossfire, Desert Rats, Dual Cold Front, Keep Off The Grass 2, Northwest Passage, Ore Lord, Sidestep, Singles, Tournament Island, Warwind, Winter Storm
 * ![master](http://i.imgur.com/P1sxEnN.png) ![at](http://i.imgur.com/yV16mXi.png) FiveAces
