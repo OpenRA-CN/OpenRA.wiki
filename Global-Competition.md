@@ -1,7 +1,7 @@
 **[RA - September, 1v1 Red Alert Global League (RAGL) Season 2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19750)**
 * [Rulebook](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19750), [Feedback](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19717), [Tables](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19770), [test_tables](https://github.com/OpenRA/OpenRA/wiki/test-github-tables)
 * Support: SoScared, jaZz_KCS
-* Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508) / ?
+* Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508) / [release-20161015](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20161015) / [release-20161019](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20161019)
 * Players: 48
 * Games: ~300
 * Prizes: $805, 400 Kel
