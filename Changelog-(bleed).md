@@ -11,6 +11,7 @@ Next
 * Fixed a potential crash related to smudges and terrain. [[#12354](https://github.com/OpenRA/OpenRA/pull/12354), [#12398](https://github.com/OpenRA/OpenRA/pull/12398)]
 * Fixed replay browser crashing on invalid replays. They are simply ignored now. [[#12357](https://github.com/OpenRA/OpenRA/pull/12357)]
 * Fixed team messages not being displayed in replays. [[#12457](https://github.com/OpenRA/OpenRA/pull/12457)]
+* Fixed helicopters not being targetable at the north edge of the map. [[#12458](https://github.com/OpenRA/OpenRA/pull/12458)]
 * Changed replay percentage to show as a tooltip. [[#12096](https://github.com/OpenRA/OpenRA/pull/12096)]
 * Improved out-of-memory logging. [[#12014](https://github.com/OpenRA/OpenRA/pull/12014)]
 * Added tooltips to map resources. [[#12103](https://github.com/OpenRA/OpenRA/pull/12103)]
