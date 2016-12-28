@@ -33,6 +33,7 @@ Next
 
 **Red Alert**
 
+* Fixed asset installation on 32 bit windows and with original RA CDs. [[#12484](https://github.com/OpenRA/OpenRA/pull/12484)]
 * Fixed crash related to minelayers. [[#12486](https://github.com/OpenRA/OpenRA/pull/12486)]
 * Fixed reveal range of chinook husks. [[#12217](https://github.com/OpenRA/OpenRA/pull/12217)]
 * Fixed Mechanic and Medic so they cannot heal enemy units. [[#12339](https://github.com/OpenRA/OpenRA/pull/12339)]
