@@ -109,6 +109,7 @@ Next
 * Added the `LargeAddressAware` flag to all object files. [[#12138](https://github.com/OpenRA/OpenRA/pull/12138)]
 * Added Open Age Ratings Service metadata to Linux packages. [[#12044](https://github.com/OpenRA/OpenRA/pull/12044)]
 * Added mipsel architecture support. [[#12441](https://github.com/OpenRA/OpenRA/pull/12441)]
+* Added API and auto-complete description generator for ZeroBrane Studio.  [[#11686](https://github.com/OpenRA/OpenRA/pull/11686)]
 * Added work-around for Open.Nat installation by nuget failing randomly. [[#12505](https://github.com/OpenRA/OpenRA/pull/12505)]
 * Updated the bundled `SharpFont` library to version 4.0.1. [[#11932](https://github.com/OpenRA/OpenRA/pull/11932)]
 * Changed installation to abort if .NET 4.5 isn't installed. [[#12491](https://github.com/OpenRA/OpenRA/pull/12491)]
