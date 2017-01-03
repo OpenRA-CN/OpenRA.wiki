@@ -63,8 +63,9 @@ Next
 
 * Fixed protected lobby, spawnpoint and colorpicker symbol offsets. [[#12172](https://github.com/OpenRA/OpenRA/pull/12172)]
 * Added new Shellmap. [[#12001](https://github.com/OpenRA/OpenRA/pull/12001)]
+* Changed building build menu icon order to be more logical. [[#12534](https://github.com/OpenRA/OpenRA/pull/12534)]
 * Balancing:
- * Changed Saboteurs, Fremen and Stealth Raiders to unloak when receiving damage. [[#12290](https://github.com/OpenRA/OpenRA/pull/12290)]
+ * Changed Saboteurs, Fremen and Stealth Raiders to uncloak when receiving damage. [[#12290](https://github.com/OpenRA/OpenRA/pull/12290)]
 * Removed redundant duplicate chrome yaml files. [[#12175](https://github.com/OpenRA/OpenRA/pull/12175)]
 
 **Engine / Modding**
