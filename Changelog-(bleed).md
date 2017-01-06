@@ -32,6 +32,56 @@ Next
 * Changed aircraft to reveal shroud from the point on the ground below them. [[#12432](https://github.com/OpenRA/OpenRA/pull/12432)]
 * Replaced misplaced temperate trees with desert ones on map Minus Two. [[#12052](https://github.com/OpenRA/OpenRA/pull/12052)]
 * Removed the shellmap. [[#12465](https://github.com/OpenRA/OpenRA/pull/12465)]
+* Changed balance [[#12536](https://github.com/OpenRA/OpenRA/pull/12536)]:
+ * Added stealth detection to Temple of Nod.
+ * Changed artillery minimum range from 2c896 to 3c0.
+ * Mammoth tank HP increased from 800 to 870.
+ * Ion cannon recharge time increased from 3:00 to 4:30.
+ * Nuke recharge timer increased from 5 to 6.
+ * Nuke area base damage increased from 100 to 110. (First spread damage 'wave')
+ * Nuke area damage falloff curve flattened (more damage to target further away from impact). (First spread damage 'wave')
+ * Airstrike timer increased from 3:30 to 4:00.
+ * Commando weapon range increased from 6c0 to 8c0.
+ * Commando weapon projectile speed increased from 1c682 to 5c682.
+ * Commando price increase from 1000 to 2000.
+ * Commando build time increased from 24 to 32. (2000 Build duration)
+ * Husks degrade interval timer increased from 2 to 6 (take longer to disappear).
+ * Mobile SAM HP increased from 120 to 180.
+ * Bike damage increased from 30 to 31.
+ * Chem damage vs none reduced from 100 to 70.
+ * Chem damage vs armor increased from 50 to 75.
+ * Grenadier accuracy reduced from 213 to 813.
+ * Flamer infantry damage vs armor reduced from 20 to 10.
+ * Flamer infantry damage vs none increased from 100 to 110.
+ * Harvester build time increased from 24 to 27.
+ * Harvester HP increased from 600 to 625.
+ * Refinery power reduced from 50 to 40.
+ * Refinery sell no longer refunds.
+ * Refinery tiberium hold reduced from 2000 to 700.
+ * Silo hold increased from 2000 to 3000.
+ * AGT HP decreased from 600 to 550.
+ * Light Tank price reduced from 700 to 650.
+ * Visceroid spawn probability reduced from 10% to 5%.
+ * Increased all building HP by 100.
+ * Gun turret HP increased from 400 to 410.
+ * Starting units adjusted.
+ * MCV build time decreased from 1:36 to 1:00.
+ * Engineer HP increased from 25 to 30.
+ * APC HP increased from 210 to 215.
+ * APC Damage vs light decreased from 105 to 100.
+ * APC cost decreased from 600 to 550.
+ * Samsite range increased from 8c0 to 12c0.
+ * Samsite spread damage decreased from 682 to 128.
+ * Samsite range limit increased from 9c614 to 15c0.
+ * Samsite reveal shroud decreased from 8c0 to 6c0.
+ * Samsite now fires two shots at a time.
+ * Recon Bike HP decreased from 120 to 110.
+ * Airstrip/Weapon Factory power increased from 30 to 50.
+ * Communication Center power increased from 40 to 50.
+ * APC movement speed increased from 128 to 132.
+ * MRLS range reduced from 12c0 to 11c0.
+ * MRLS damage vs none reduced from 35 to 25.
+ * Obelisk power reduced from 150 to 90.
 
 **Red Alert**
 
