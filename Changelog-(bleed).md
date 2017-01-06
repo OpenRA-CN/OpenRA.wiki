@@ -85,6 +85,7 @@ Next
 
 **Red Alert**
 
+* Added allied mission 6a from the original game. [[#12322](https://github.com/OpenRA/OpenRA/pull/12322)]
 * Fixed asset installation on 32 bit windows and with original RA CDs. [[#12484](https://github.com/OpenRA/OpenRA/pull/12484)]
 * Fixed potential crash in Monster Tank Madness. [[#12511](https://github.com/OpenRA/OpenRA/pull/12511)]
 * Fixed crash related to minelayers. [[#12486](https://github.com/OpenRA/OpenRA/pull/12486)]
