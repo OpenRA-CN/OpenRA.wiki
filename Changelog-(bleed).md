@@ -116,6 +116,7 @@ Next
 **Dune 2000**
 
 * Fixed protected lobby, spawnpoint and colorpicker symbol offsets. [[#12172](https://github.com/OpenRA/OpenRA/pull/12172)]
+* Fixed Trike/Raider muzzle flashes not showing. [[#12548](https://github.com/OpenRA/OpenRA/pull/12548)]
 * Added new Shellmap. [[#12001](https://github.com/OpenRA/OpenRA/pull/12001)]
 * Changed building build menu icon order to be more logical. [[#12534](https://github.com/OpenRA/OpenRA/pull/12534)]
 * Balancing:
@@ -137,6 +138,7 @@ Next
 * Added support for improved gap generator behaviour. [[#12307](https://github.com/OpenRA/OpenRA/pull/12307), [#12411](https://github.com/OpenRA/OpenRA/pull/12411)]
 * Added support for stances to `JamsRadar`. [[#11926](https://github.com/OpenRA/OpenRA/pull/11926)]
 * Added a flag to all the `WithVoxel*` traits to disable automatically generating shadows. [[#12062](https://github.com/OpenRA/OpenRA/pull/12062)]
+* Added simple, invisible `InstantHit` projectile. [[#12548](https://github.com/OpenRA/OpenRA/pull/12548)]
 * Added a number of features to the `LaserZap` projectile. [[#12068](https://github.com/OpenRA/OpenRA/pull/12068)]
 * Added support for multiple fire animations in `WithInfantryBody`. [[#11974](https://github.com/OpenRA/OpenRA/pull/11974)]
 * Added support for subtraction of two CPos in Lua. [[#12156](https://github.com/OpenRA/OpenRA/pull/12156)]
