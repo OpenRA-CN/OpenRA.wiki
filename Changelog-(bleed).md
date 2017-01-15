@@ -32,7 +32,7 @@ Next
 * Changed aircraft to reveal shroud from the point on the ground below them. [[#12432](https://github.com/OpenRA/OpenRA/pull/12432)]
 * Replaced misplaced temperate trees with desert ones on map Minus Two. [[#12052](https://github.com/OpenRA/OpenRA/pull/12052)]
 * Removed the shellmap. [[#12465](https://github.com/OpenRA/OpenRA/pull/12465)]
-* Changed balance [[#12536](https://github.com/OpenRA/OpenRA/pull/12536)]:
+* Changed balance [[#12536](https://github.com/OpenRA/OpenRA/pull/12536), [#12562](https://github.com/OpenRA/OpenRA/pull/12562)]:
  * Added stealth detection to Temple of Nod.
  * Changed artillery minimum range from 2c896 to 3c0.
  * Mammoth tank HP increased from 800 to 870.
@@ -82,6 +82,9 @@ Next
  * MRLS range reduced from 12c0 to 11c0.
  * MRLS damage vs none reduced from 35 to 25.
  * Obelisk power reduced from 150 to 90.
+ * Chinook speed increased from 140 to 150.
+ * Apache mobile speed decreased from 186 to 180.
+ * Both Orca and Apache turnspeed increased from 4 to 7.
 
 **Red Alert**
 
