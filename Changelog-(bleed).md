@@ -126,6 +126,7 @@ Next
 * Added new Shellmap. [[#12001](https://github.com/OpenRA/OpenRA/pull/12001)]
 * Improved and extended several tooltips. [[#12547](https://github.com/OpenRA/OpenRA/pull/12547)]
 * Changed building build menu icon order to be more logical. [[#12534](https://github.com/OpenRA/OpenRA/pull/12534)]
+* Changed Starport so it doesn't require power and cannot be powered down. [[#12568](https://github.com/OpenRA/OpenRA/pull/12568)]
 * Balancing:
  * Changed Saboteurs, Fremen and Stealth Raiders to uncloak when receiving damage. [[#12290](https://github.com/OpenRA/OpenRA/pull/12290)]
 * Removed redundant duplicate chrome yaml files. [[#12175](https://github.com/OpenRA/OpenRA/pull/12175)]
