@@ -148,6 +148,7 @@ Next
 * Added support for improved gap generator behaviour. [[#12307](https://github.com/OpenRA/OpenRA/pull/12307), [#12411](https://github.com/OpenRA/OpenRA/pull/12411)]
 * Added support for stances to `JamsRadar`. [[#11926](https://github.com/OpenRA/OpenRA/pull/11926)]
 * Added a flag to all the `WithVoxel*` traits to disable automatically generating shadows. [[#12062](https://github.com/OpenRA/OpenRA/pull/12062)]
+* Added `RevealOnFire` trait. [[#12557](https://github.com/OpenRA/OpenRA/pull/12557)]
 * Added simple, invisible `InstantHit` projectile. [[#12548](https://github.com/OpenRA/OpenRA/pull/12548)]
 * Added a number of features to the `LaserZap` projectile. [[#12068](https://github.com/OpenRA/OpenRA/pull/12068)]
 * Added support for multiple fire animations in `WithInfantryBody`. [[#11974](https://github.com/OpenRA/OpenRA/pull/11974)]
