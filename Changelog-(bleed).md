@@ -117,6 +117,7 @@ Next
  * Removed the `Bloody Delta` map. [[#12285](https://github.com/OpenRA/OpenRA/pull/12285)]
 * Changed balancing:
  * Increased cost for allied static defenses (except the AA gun) by $200 each. [[#12470](https://github.com/OpenRA/OpenRA/pull/12470)]
+ * Merged the two mine-layer variants. [[#12540](https://github.com/OpenRA/OpenRA/pull/12540)]
 
 **Dune 2000**
 
