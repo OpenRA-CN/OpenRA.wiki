@@ -1,4 +1,4 @@
-This is the changelog for the development branch. The changelog for the stable release is [here](Changelog). Archived changelogs from previous releases can be found on the [historical changelogs](Historical-Changelogs) page
+This is the **changelog for the development branch** not the [changelog for the stable release](https://github.com/OpenRA/OpenRA/wiki/Changelog). Archived changelogs from previous releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page
 
 Next
 -------
