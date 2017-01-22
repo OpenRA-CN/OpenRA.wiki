@@ -127,6 +127,7 @@ Next
 * Fixed that turrets were capturable. [[#12561](https://github.com/OpenRA/OpenRA/pull/12561)]
 * Fixed that tile 443 (diagonal sandy cliff ramp) wasn't passable by infantry. [[#12593](https://github.com/OpenRA/OpenRA/pull/12593)]
 * Fixed that on older maps, spice blooms would grow on unharvested spice. [[#12593](https://github.com/OpenRA/OpenRA/pull/12593)]
+* Fixed carryalls not being able to land on concrete. [[#12607](https://github.com/OpenRA/OpenRA/pull/12607)]
 * Added new Shellmap. [[#12001](https://github.com/OpenRA/OpenRA/pull/12001)]
 * Added new maps from the original game, Habbanya Ridge, Habbanya Erg, Sietch Tabr and Tsimpo. [[#12588](https://github.com/OpenRA/OpenRA/pull/12588), [#12589](https://github.com/OpenRA/OpenRA/pull/12589), [#12590](https://github.com/OpenRA/OpenRA/pull/12590), [#12591](https://github.com/OpenRA/OpenRA/pull/12591)]
 * Improved and extended several tooltips. [[#12547](https://github.com/OpenRA/OpenRA/pull/12547)]
