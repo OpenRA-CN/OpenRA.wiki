@@ -171,7 +171,7 @@ Next
 * Moved several trait interfaces etc. from engine to mod code. [[#12268](https://github.com/OpenRA/OpenRA/pull/12268), [#12284](https://github.com/OpenRA/OpenRA/pull/12284), [#12287](https://github.com/OpenRA/OpenRA/pull/12287)]
 * Changed `Bullet.Angle` field to `LaunchAngle`. [[#12004](https://github.com/OpenRA/OpenRA/pull/12004)]
 * Renamed the `TracksTarget` field on the `LaserZap` projectile to `TrackTarget`. [[#12158](https://github.com/OpenRA/OpenRA/pull/12158)]
-* Replaced or removed problematic `DelayedAction` in several places throughout the code. [[#12309](https://github.com/OpenRA/OpenRA/pull/12309), [#12341](https://github.com/OpenRA/OpenRA/pull/12341), [#12305](https://github.com/OpenRA/OpenRA/pull/12305), [#12355](https://github.com/OpenRA/OpenRA/pull/12355)]
+* Replaced or removed problematic `DelayedAction` in several places throughout the code. [[#12309](https://github.com/OpenRA/OpenRA/pull/12309), [#12341](https://github.com/OpenRA/OpenRA/pull/12341), [#12305](https://github.com/OpenRA/OpenRA/pull/12305), [#12355](https://github.com/OpenRA/OpenRA/pull/12355), [#12481](https://github.com/OpenRA/OpenRA/pull/12481)]
 * Replaced the use of camera actors for shroud reveal in the `NukePower` trait with an effect. [[#12355](https://github.com/OpenRA/OpenRA/pull/12355)]
 * Replaced `WithBuildingExplosion` with footprint support on `Explodes`. Be aware that there is no automatic update rule for this change and it will require manual intervention. [[#12338](https://github.com/OpenRA/OpenRA/pull/12338)]
 * Replaced the `CaptureAmount` setting from `CashTrickler` with a new `GivesCashOnCapture` trait. [[#12358](https://github.com/OpenRA/OpenRA/pull/12358)]
