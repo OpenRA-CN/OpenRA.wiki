@@ -184,6 +184,7 @@ Next
 **Packaging & Utility**
 
 * Fixed the map importer adding `spicebloom` instead of `spicebloom.spawnpoint` actors in Dune 2000. [[#12584](https://github.com/OpenRA/OpenRA/pull/12584)]
+* Fixed various quality issues with the deb packaging [[#12524#](https://github.com/OpenRA/OpenRA/pull/12524)]
 * Added Lint check for invalid map rules. [[#12136](https://github.com/OpenRA/OpenRA/pull/12136)]
 * Added Lint check for invalid projectile launch angles. [[#12004](https://github.com/OpenRA/OpenRA/pull/12004)]
 * Added the `LargeAddressAware` flag to all object files. [[#12138](https://github.com/OpenRA/OpenRA/pull/12138)]
