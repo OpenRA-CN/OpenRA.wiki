@@ -16,6 +16,7 @@ Next
 * Fixed air bursts leaving smudges on the ground. [[#12553](https://github.com/OpenRA/OpenRA/pull/12533)]
 * Added tooltips to map resources. [[#12103](https://github.com/OpenRA/OpenRA/pull/12103)]
 * Added support for HiDPI displays. [[#12501](https://github.com/OpenRA/OpenRA/pull/12501)]
+* Added check for 64 bit OS to optional system info transmission. [[#12610](https://github.com/OpenRA/OpenRA/pull/12610)]
 * Changed replay percentage to show as a tooltip. [[#12096](https://github.com/OpenRA/OpenRA/pull/12096)]
 * Changed sounds originating from shellmaps to be muted. [[#12465](https://github.com/OpenRA/OpenRA/pull/12465)]
 * Changed in-game sounds to be muted when the menu is opened. [[#12465](https://github.com/OpenRA/OpenRA/pull/12465)]
