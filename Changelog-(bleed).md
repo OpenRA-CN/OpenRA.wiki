@@ -140,6 +140,7 @@ Next
  * Changed Saboteurs, Fremen and Stealth Raiders to uncloak when receiving damage. [[#12290](https://github.com/OpenRA/OpenRA/pull/12290)]
  * Changed Sardaukar tech level to medium. [[#12583](https://github.com/OpenRA/OpenRA/pull/12583)]
 * Removed redundant duplicate chrome yaml files. [[#12175](https://github.com/OpenRA/OpenRA/pull/12175)]
+* Removed an unused `TargetTypes: Air` yaml node from `ornithopter`. [[#12619](https://github.com/OpenRA/OpenRA/pull/12619)]
 
 **Engine / Modding**
 
