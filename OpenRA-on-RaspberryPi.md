@@ -6,7 +6,7 @@ The [heat-indicator](https://s9.postimg.org/phynua5tn/over_temperature_85.png) w
 
 
 [Suggestion: OpenRA on Raspberry Pi 3](https://github.com/OpenRA/OpenRA/issues/12231)
-[RaspberryPi Forum Discussion]https://www.raspberrypi.org/forums/viewtopic.php?f=78&t=62527 
+[RaspberryPi Forum Discussion](https://www.raspberrypi.org/forums/viewtopic.php?f=78&t=62527)
 
 ### How to Set up a Dedicated Server
 1. Make sure you have **[Raspbian Jessie](https://www.raspberrypi.org/downloads/raspbian/)** installed on your Pi
