@@ -199,6 +199,7 @@ Next
 * Added mipsel architecture support. [[#12441](https://github.com/OpenRA/OpenRA/pull/12441)]
 * Added API and auto-complete description generator for ZeroBrane Studio. [[#11686](https://github.com/OpenRA/OpenRA/pull/11686)]
 * Added work-around for Open.Nat installation by nuget failing randomly. [[#12505](https://github.com/OpenRA/OpenRA/pull/12505)]
+* Added support for `liblua` installations in `/opt/local/`. [[#12631](https://github.com/OpenRA/OpenRA/pull/12631)]
 * Updated the bundled `SharpFont` library to version 4.0.1. [[#11932](https://github.com/OpenRA/OpenRA/pull/11932)]
 * Updated the Windows SDL2 to version 2.0.5. [[#12546](https://github.com/OpenRA/OpenRA/pull/12546)]
 * Changed installation to abort if .NET 4.5 isn't installed. [[#12491](https://github.com/OpenRA/OpenRA/pull/12491)]
