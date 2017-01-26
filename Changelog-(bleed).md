@@ -14,6 +14,7 @@ Next
 * Fixed team messages not being displayed in replays. [[#12457](https://github.com/OpenRA/OpenRA/pull/12457)]
 * Fixed helicopters not being targetable at the north edge of the map. [[#12458](https://github.com/OpenRA/OpenRA/pull/12458)]
 * Fixed air bursts leaving smudges on the ground. [[#12553](https://github.com/OpenRA/OpenRA/pull/12533)]
+* Fixed stored resources getting lost when selling refineries. [[#12624](https://github.com/OpenRA/OpenRA/pull/12624)]
 * Added tooltips to map resources. [[#12103](https://github.com/OpenRA/OpenRA/pull/12103)]
 * Added support for HiDPI displays. [[#12501](https://github.com/OpenRA/OpenRA/pull/12501)]
 * Added check for 64 bit OS to optional system info transmission. [[#12610](https://github.com/OpenRA/OpenRA/pull/12610)]
