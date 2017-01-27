@@ -22,7 +22,7 @@ Next
 * Changed sounds originating from shellmaps to be muted. [[#12465](https://github.com/OpenRA/OpenRA/pull/12465)]
 * Changed in-game sounds to be muted when the menu is opened. [[#12465](https://github.com/OpenRA/OpenRA/pull/12465)]
 * Improved out-of-memory logging. [[#12014](https://github.com/OpenRA/OpenRA/pull/12014)]
-* Improved in-game performance and memory usage. [[#12499](https://github.com/OpenRA/OpenRA/pull/12499)]
+* Improved in-game performance and memory usage. [[#12499](https://github.com/OpenRA/OpenRA/pull/12499), [#12599](https://github.com/OpenRA/OpenRA/pull/12599)]
 * Replaced an exception with a debug log message when the game is unable to place a starting unit on a map. [[#12179](https://github.com/OpenRA/OpenRA/pull/12179)]
 * Removed the `Server.Timeout` launch parameter/configuration setting. [[#12460](https://github.com/OpenRA/OpenRA/pull/12460)]
 * Removed the "Show shellmap" option. [[#12465](https://github.com/OpenRA/OpenRA/pull/12465)]
