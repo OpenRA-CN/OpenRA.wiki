@@ -26,6 +26,7 @@ Next
 * Replaced an exception with a debug log message when the game is unable to place a starting unit on a map. [[#12179](https://github.com/OpenRA/OpenRA/pull/12179)]
 * Removed the `Server.Timeout` launch parameter/configuration setting. [[#12460](https://github.com/OpenRA/OpenRA/pull/12460)]
 * Removed the "Show shellmap" option. [[#12465](https://github.com/OpenRA/OpenRA/pull/12465)]
+* Removed the filename from error messages in the asset browser. [[#12646](https://github.com/OpenRA/OpenRA/pull/12646)]
 
 **Tiberian Dawn**
 
