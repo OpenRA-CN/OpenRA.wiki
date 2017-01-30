@@ -140,6 +140,7 @@ Next
 * Added bouncing to debris. [[#12621](https://github.com/OpenRA/OpenRA/pull/12621)]
 * Allowed crates to spawn on more tile types. [[#12608](https://github.com/OpenRA/OpenRA/pull/12608)]
 * Improved and extended several tooltips. [[#12547](https://github.com/OpenRA/OpenRA/pull/12547)]
+* Improved and extended faction descriptions. [[#12658](https://github.com/OpenRA/OpenRA/pull/12658)]
 * Improved order of actors in the map editor. [[#12623](https://github.com/OpenRA/OpenRA/pull/12623)]
 * Changed unit spawn crates to spawn a wider selection of actors and fixed some prerequisites. [[#12581](https://github.com/OpenRA/OpenRA/pull/12581)]
 * Changed building build menu icon order to be more logical. [[#12534](https://github.com/OpenRA/OpenRA/pull/12534)]
