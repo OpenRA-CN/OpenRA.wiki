@@ -134,6 +134,7 @@ Next
 * Fixed the AIs not using the Fremen super weapon. [[#12618](https://github.com/OpenRA/OpenRA/pull/12618)]
 * Fixed the AIs not building all intended structures. [[#12622](https://github.com/OpenRA/OpenRA/pull/12622)]
 * Fixed wrong offset of the Heavy Factory for the Mercenary faction. [[#12461](https://github.com/OpenRA/OpenRA/pull/12641)]
+* Fixed the mercenary faction having no valid flag. [[#12647](https://github.com/OpenRA/OpenRA/pull/12647)]
 * Fixed wrong descriptions. [[#12644](https://github.com/OpenRA/OpenRA/pull/12644)]
 * Fixed thumpers not using the normal infantry voice. [[#12655](https://github.com/OpenRA/OpenRA/pull/12655)]
 * Added new Shellmap. [[#12001](https://github.com/OpenRA/OpenRA/pull/12001)]
