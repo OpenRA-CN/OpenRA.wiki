@@ -58,7 +58,7 @@ Now test that it still works. If so publish your changes:
 
 Before compiling, run **make.cmd** in the main OpenRA directory, and then type `dependencies` at the prompt.  This will copy the windows-specific dlls from the thirdparty directory into the game root.
 
-Using Visal Studio:
+Using Visual Studio:
 
 * Open **OpenRA.sln** with Visual Studio 2013/2012 (Community/Express). Then Build → Build Solution (F6).
 * Right click on the OpenRA project (Solution 'OpenRA') in Solution Explorer → Properties. Change Single startup project into "OpenRA.Game".
