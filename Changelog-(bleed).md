@@ -130,7 +130,7 @@ Next
 * Fixed protected lobby, spawnpoint and colorpicker symbol offsets. [[#12172](https://github.com/OpenRA/OpenRA/pull/12172)]
 * Fixed Trike/Raider muzzle flashes not showing. [[#12548](https://github.com/OpenRA/OpenRA/pull/12548)]
 * Fixed that turrets were capturable. [[#12561](https://github.com/OpenRA/OpenRA/pull/12561)]
-* Fixed that tile 443 (diagonal sandy cliff ramp) wasn't passable by infantry. [[#12593](https://github.com/OpenRA/OpenRA/pull/12593)]
+* Fixed passability of several tiles (443, 251, 306, 435 and 618). [[#12593](https://github.com/OpenRA/OpenRA/pull/12593), [#12653](https://github.com/OpenRA/OpenRA/pull/12653)]
 * Fixed that on older maps, spice blooms would grow on unharvested spice. [[#12593](https://github.com/OpenRA/OpenRA/pull/12593)]
 * Fixed carryalls not being able to land on concrete. [[#12607](https://github.com/OpenRA/OpenRA/pull/12607)]
 * Fixed the AIs not using the Fremen super weapon. [[#12618](https://github.com/OpenRA/OpenRA/pull/12618)]
