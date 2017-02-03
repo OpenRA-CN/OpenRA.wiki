@@ -1,4 +1,14 @@
-**[RA - September, 1v1 Red Alert Global League (RAGL) Season 2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19750)**
+**[RA - January 2017, 1v1 Raishiwis OpenRA King of the Hill Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19932)**
+* Version: [release-20161019](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20161019
+* Players: 11
+* Games: 10
+* Prizes:
+* Maps: Behind the Veil 2, Northwest Passage, Shadow Fiend, Green Belt, Ore Lord, Side Step, Roadkings, WarWind
+* Cast: [Raishiwi](https://www.twitch.tv/videos/117999892), [Hecthor Doomhammer](https://www.youtube.com/playlist?list=PLi5UzmvU26JYcRQhbGegIkqfZTyIDCuFD)
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) LorryDriver
+
+
+**[RA - September 2016, 1v1 Red Alert Global League (RAGL) Season 2](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19750)**
 * [Rulebook](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19750), [Feedback](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19717), [Tables](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19770), [test_tables](https://github.com/OpenRA/OpenRA/wiki/test-github-tables)
 * Support: SoScared, jaZz_KCS
 * Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508) / [release-20161015](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20161015) / [release-20161019](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20161019)
