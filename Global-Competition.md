@@ -3,7 +3,7 @@
 * Players: 11
 * Games: 10
 * Prizes:
-* Maps: Behind the Veil 2, Northwest Passage, Shadow Fiend, Green Belt, Ore Lord, Side Step, Roadkings, WarWind
+* Maps: Behind the Veil 2, Northwest Passage, Shadow Fiend, Green Belt, Side Step, Roadkings, WarWind
 * Cast: [Raishiwi](https://www.twitch.tv/videos/117999892), [Hecthor Doomhammer](https://www.youtube.com/playlist?list=PLi5UzmvU26JYcRQhbGegIkqfZTyIDCuFD)
 * ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) LorryDriver
 
