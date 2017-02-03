@@ -1,5 +1,5 @@
 **[RA - January 2017, 1v1 Raishiwis OpenRA King of the Hill Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19932)**
-* Version: [release-20161019](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20161019
+* Version: [release-20161019](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20161019)
 * Players: 11
 * Games: 10
 * Prizes:
