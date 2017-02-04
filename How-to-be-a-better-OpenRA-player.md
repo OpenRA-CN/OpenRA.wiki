@@ -2,6 +2,7 @@ OriginalAuthor: blaknite
 
 Source: https://www.thelanbox.com.au/stories/how-to-be-a-better-openra-player
 
+
 Joining a session of OpenRA for the first time can be intimidating. Not only are you having to learn all of the mechanics, but you're having to do it at lightning speed while someone's knocking at your door with an RPG. For your first few matches you'll be at a distinct disadvantage but there's a few key points you can learn up front that will make the experience much more fun.
 
 Hopefully what you learn here will improve your game and make competing with us much more fun. Oh, and if you're an experienced player and have other tips, leave them in the comments below!
