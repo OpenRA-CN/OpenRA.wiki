@@ -26,4 +26,45 @@ The game is always won by the player with the strongest army; to get a strong ar
 * Don't leave your money makers vulnerable.
 * Forward bases are an excellent place for distributing power generation. Don't let one attack cripple your defenses.
 
+##Base Building
+
+Here's some general tips for base building:
+
+* Place ore refineries as close to ore as possible. The less distance harvesters have to travel the more credits you'll make.
+* Distribute your power around all of your bases
+* Don't put all of your silos in one place. Losing all of your bank at once sucks.
+* If you rely on high tech, build a second tech centre.
+* Put a scattering of defense at the rear of your base to cover sneak attacks.
+* Use natural defenses to your advantage when building base defenses.
+
+##Combat
+
+Every unit in OpenRA has its counters and that's something you can only learn effectively through experience. What follows is a list of general tips to help you manage your units effectively during combat:
+
+* Force attack is your friend. You can do a lot of damage by forcing artillery and V2 rockets to attack ground (ctrl+click) near where you suspect an enemy to be forming an army or approaching from.
+* Learn the hot-keys for power-toggle, sell and repair. Using the repair option on a vehicle will make it return to the nearest supply depot for repairs.
+* Falling planes will do damage to anything they crash into.
+
+When defending your base there are few things you can do to keep your enemy at bay:
+
+* Group your defensive structures together near natural barriers
+* Place your anti-aircraft guns on the outskirts of your base to keep aircraft from getting close.
+* Keep a scattering of units to your rear just in case.
+* Ranged attack vehicles like V2 rockets and artillery make for excellent base defense.
+
+And if you're on the attack here's a few tips to help you cripple your enemy:
+
+* Harass any unprotected harvesters you come across. You'll reduce your enemy's ore intake and force them to pay for a new harvester.
+* Use units with long-range attacks to pick off base defenses from afar.
+* Take out the power first. Many base defenses require power to operate. You'll also decrease your opponent's build speed.
+* Next take out any construction buildings that may be creating pesky units or defenses.
+
+##Other Tips
+
+Like all games, OpenRA has it's quirks; here's a few to look out for:
+
+* Your harvesters are dumb. Keep an eye on them to make sure they are doing their job
+* Every time you issue an order your units will recalculate their pathfinding. Issue an order and leave them to do it.
+* The requirements of every unit are shown on their tooltips.
+* Have a look in the options and study/reassign any hotkeys you find useful.
 
