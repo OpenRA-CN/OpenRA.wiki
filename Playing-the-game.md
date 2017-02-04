@@ -1,12 +1,12 @@
 The best way to learn how to play this game is by watching recorded games. Analyzing replays is a great way to analyze mistakes. There are also some basic strategy guides to get started:
 
-* [How to be a better OpenRA player](https://github.com/OpenRA/OpenRA/wiki/How-to-be-a-better-OpenRA-player)
 * [Red Alert mod](https://github.com/OpenRA/OpenRA/wiki/The-New-Players-Guide-to-OpenRA)
 * [Tiberian Dawn mod] (https://github.com/OpenRA/OpenRA/wiki/Tiberian-Dawn-Strategy-Guide)
 * [Dune 2000 mod](https://github.com/OpenRA/OpenRA/wiki/Strategy-Guide-for-Dune-2000-Mod)
 
 ## Tips & Tricks
 
+* [How to be a better OpenRA player](https://github.com/OpenRA/OpenRA/wiki/How-to-be-a-better-OpenRA-player)
 * Learn the [Hotkeys](https://github.com/OpenRA/OpenRA/wiki/Hotkeys) and shortcuts.
 * Concentrate on harvesters and refineries in the early game. (To ensure a strong economy.)
 * Do not waste units. Example: do not attack with one Medium Tank against the enemy. Such an attack will result in both lost production time and money. This will also alert the enemy to build defenses which could be difficult to overcome later in game.
