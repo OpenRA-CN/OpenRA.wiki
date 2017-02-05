@@ -137,7 +137,7 @@ This documentation is aimed at modders. It displays all traits with default valu
  * [FrozenUnderFog](#frozenunderfog)
  * [HiddenUnderFog](#hiddenunderfog)
  * [HiddenUnderShroud](#hiddenundershroud)
- * [WithColoredOverlay](#WithColoredOverlay)
+ * [UpgradeOverlay](#upgradeoverlay)
  * [DamageMultiplier](#damagemultiplier)
  * [FirepowerMultiplier](#firepowermultiplier)
  * [InaccuracyMultiplier](#inaccuracymultiplier)
@@ -2003,7 +2003,7 @@ The actor stays invisible under the shroud.
 <tr><td>Type</td><td>Footprint</td><td>VisibilityType</td><td>Possible values are CenterPosition (reveal when the center is visible) and  Footprint (reveal when any footprint cell is visible). </td></tr>
 </table>
 
-### WithColoredOverlay
+### UpgradeOverlay
 Display a colored overlay when a timed upgrade is active.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
