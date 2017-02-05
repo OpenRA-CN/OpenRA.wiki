@@ -108,6 +108,7 @@ Next
 * Fixed Naval AI not being able to build MCVs. [[#12552](https://github.com/OpenRA/OpenRA/pull/12552)]
 * Added technicians which will now spawn instead of civillians when a building is sold. [[#12174](https://github.com/OpenRA/OpenRA/pull/12174)]
 * Added allied mission 6a from the original game. [[#12322](https://github.com/OpenRA/OpenRA/pull/12322)]
+* Changed Tanya to be uncrushable in missions. [[#12691](https://github.com/OpenRA/OpenRA/pull/12691)]
 * Changed aircraft to reveal shroud from the point on the ground below them. [[#12432](https://github.com/OpenRA/OpenRA/pull/12432)]
 * Changed names of Shipyard to Naval Yard and Transport Helicopter to Chinook. [[#12469](https://github.com/OpenRA/OpenRA/pull/12469)]
 * Changed the Lonestar AI to really sell the walls instead of pretending to. [[#12234](https://github.com/OpenRA/OpenRA/pull/12234)]
