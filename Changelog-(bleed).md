@@ -126,6 +126,13 @@ Next
 * Changed balancing:
  * Increased cost for allied static defenses (except the AA gun) by $200 each. [[#12470](https://github.com/OpenRA/OpenRA/pull/12470)]
  * Merged the two mine-layer variants. [[#12540](https://github.com/OpenRA/OpenRA/pull/12540)]
+ * Changed Gap Generator effect on sight ranges: [[#12690](https://github.com/OpenRA/OpenRA/pull/12690)]
+  * Infantry: None
+  * Aircraft: -2
+  * Naval units: Capped at 5
+  * Vehicles: Capped at 4, exceptions: Mobile Radar Jammer, Tesla Tank (capped at 6)
+  * Structures: Capped at 4, exceptions: Radar Dome, Tech Center (capped at 6)
+  * Defensives: Capped at 5, exceptions: Chronosphere, Iron Curtain, Tesla Coil (capped at 6)
 
 **Dune 2000**
 
