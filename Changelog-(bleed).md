@@ -9,6 +9,7 @@ Next
 * Fixed a bug that could cause a crash when unloading cargo from units with multiple cloaks. [[#12711](https://github.com/OpenRA/OpenRA/pull/12711)]
 * Fixed a bug that could cause engineers to repair enemy buildings. [[#12535](https://github.com/OpenRA/OpenRA/pull/12535)]
 * Fixed render glitches after starting multiplayer games with explored map enabled. [[#12148](https://github.com/OpenRA/OpenRA/pull/12148)]
+* Fixed that a move flash was shown when nudging units via building place order. [[#12712](https://github.com/OpenRA/OpenRA/pull/12712)]
 * Fixed passengers of captured/hijacked actors not showing the correct playercolor. [[#12292](https://github.com/OpenRA/OpenRA/pull/12292)]
 * Fixed a potential crash related to smudges and terrain. [[#12354](https://github.com/OpenRA/OpenRA/pull/12354), [#12398](https://github.com/OpenRA/OpenRA/pull/12398)]
 * Fixed replay browser crashing on invalid replays. They are simply ignored now. [[#12357](https://github.com/OpenRA/OpenRA/pull/12357)]
