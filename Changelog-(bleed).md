@@ -19,6 +19,7 @@ Next
 * Fixed stored resources getting lost when selling refineries. [[#12624](https://github.com/OpenRA/OpenRA/pull/12624)]
 * Fixed crashes that could occur when interacting with the UI whilst connected to IRC. [[#12318](https://github.com/OpenRA/OpenRA/pull/12318)]
 * Fixed weather particle positions when scrolling while paused. [[#12713](https://github.com/OpenRA/OpenRA/pull/12713)]
+* Fixed client drops stalling the game for other players. [[#12677](https://github.com/OpenRA/OpenRA/pull/12677)]
 * Added tooltips to map resources. [[#12103](https://github.com/OpenRA/OpenRA/pull/12103)]
 * Added support for HiDPI displays. [[#12501](https://github.com/OpenRA/OpenRA/pull/12501)]
 * Added check for 64 bit OS to optional system info transmission. [[#12610](https://github.com/OpenRA/OpenRA/pull/12610)]
