@@ -156,6 +156,8 @@ Next
 * Fixed wrong descriptions. [[#12644](https://github.com/OpenRA/OpenRA/pull/12644)]
 * Fixed thumpers not using the normal infantry voice. [[#12655](https://github.com/OpenRA/OpenRA/pull/12655)]
 * Fixed spice bloom spawners not being visible in the map editor. [[#12350](https://github.com/OpenRA/OpenRA/pull/12350)]
+* Fixed the armament offset of `Trike`s. [[#12746](https://github.com/OpenRA/OpenRA/pull/12746)]
+* Fixed walls being too high. [[#12746](https://github.com/OpenRA/OpenRA/pull/12746)]
 * Added new Shellmap. [[#12001](https://github.com/OpenRA/OpenRA/pull/12001)]
 * Added new maps from the original game, Habbanya Ridge, Habbanya Erg, Sietch Tabr and Tsimpo. [[#12588](https://github.com/OpenRA/OpenRA/pull/12588), [#12589](https://github.com/OpenRA/OpenRA/pull/12589), [#12590](https://github.com/OpenRA/OpenRA/pull/12590), [#12591](https://github.com/OpenRA/OpenRA/pull/12591)]
 * Added bouncing to debris. [[#12621](https://github.com/OpenRA/OpenRA/pull/12621)]
