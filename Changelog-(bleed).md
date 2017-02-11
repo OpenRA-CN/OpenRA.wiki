@@ -237,6 +237,7 @@ Next
 * Updated the Windows SDL2 to version 2.0.5. [[#12546](https://github.com/OpenRA/OpenRA/pull/12546)]
 * Changed installation to abort if .NET 4.5 isn't installed. [[#12491](https://github.com/OpenRA/OpenRA/pull/12491)]
 * Replaced the `--actor-yaml` utility command with `--resolved-rules`, `--resolved-sequences`, and `--resolved-weapons` commands. [[#12377](https://github.com/OpenRA/OpenRA/pull/12377)].
+* Removed the dependency on `Maxmind.GeoIP` and `Newtonsoft.Json`. [[#12702](https://github.com/OpenRA/OpenRA/pull/12702)]
 
 **Dedicated Server**
 
