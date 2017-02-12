@@ -14,7 +14,8 @@ Next
 * Fixed a potential crash related to smudges and terrain. [[#12354](https://github.com/OpenRA/OpenRA/pull/12354), [#12398](https://github.com/OpenRA/OpenRA/pull/12398)]
 * Fixed replay browser crashing on invalid replays. They are simply ignored now. [[#12357](https://github.com/OpenRA/OpenRA/pull/12357)]
 * Fixed team messages not being displayed in replays. [[#12457](https://github.com/OpenRA/OpenRA/pull/12457)]
-* Fixed helicopters not being targetable at the north edge of the map. [[#12458](https://github.com/OpenRA/OpenRA/pull/12458)]
+* Fixed aircraft not being targetable at the north edge of the map. [[#12458](https://github.com/OpenRA/OpenRA/pull/12458)]
+* Fixed aircraft not revealing shroud centered on the ground below them. [[#12432](https://github.com/OpenRA/OpenRA/pull/12432)]
 * Fixed air bursts leaving smudges on the ground. [[#12553](https://github.com/OpenRA/OpenRA/pull/12533)]
 * Fixed stored resources getting lost when selling refineries. [[#12624](https://github.com/OpenRA/OpenRA/pull/12624)]
 * Fixed crashes that could occur when interacting with the UI whilst connected to IRC. [[#12318](https://github.com/OpenRA/OpenRA/pull/12318)]
@@ -30,116 +31,84 @@ Next
 * Improved out-of-memory logging. [[#12014](https://github.com/OpenRA/OpenRA/pull/12014)]
 * Improved in-game performance and memory usage. [[#12499](https://github.com/OpenRA/OpenRA/pull/12499), [#12599](https://github.com/OpenRA/OpenRA/pull/12599)]
 * Replaced an exception with a debug log message when the game is unable to place a starting unit on a map. [[#12179](https://github.com/OpenRA/OpenRA/pull/12179)]
-
 * Removed the "Show shellmap" option. [[#12465](https://github.com/OpenRA/OpenRA/pull/12465)]
 * Removed the filename from error messages in the asset browser. [[#12646](https://github.com/OpenRA/OpenRA/pull/12646)]
 
 **Tiberian Dawn**
 
-* Fixed mission issues. [[#12023](https://github.com/OpenRA/OpenRA/pull/12023)]
-* Fixed the sounds played during an ion cannon attack. [[#11991](https://github.com/OpenRA/OpenRA/pull/11991)]
-* Fixed reveal range of chinook husks. [[#12217](https://github.com/OpenRA/OpenRA/pull/12217)]
-* Changed aircraft to reveal shroud from the point on the ground below them. [[#12432](https://github.com/OpenRA/OpenRA/pull/12432)]
-* Replaced misplaced temperate trees with desert ones on map Minus Two. [[#12052](https://github.com/OpenRA/OpenRA/pull/12052)]
-* Removed the shellmap. [[#12465](https://github.com/OpenRA/OpenRA/pull/12465)]
-* Overhauled the obelisk attack behaviour. [[#12697](https://github.com/OpenRA/OpenRA/pull/12697)]
-* Changed balance [[#12536](https://github.com/OpenRA/OpenRA/pull/12536), [#12562](https://github.com/OpenRA/OpenRA/pull/12562)]:
+* Fixed incorrect tree types on map Minus Two. [[#12052](https://github.com/OpenRA/OpenRA/pull/12052)]
+* Changed the shellmap to a static background. [[#12465](https://github.com/OpenRA/OpenRA/pull/12465)]
+* Changed balance [[#12536](https://github.com/OpenRA/OpenRA/pull/12536), [#12562](https://github.com/OpenRA/OpenRA/pull/12562), [#12217](https://github.com/OpenRA/OpenRA/pull/12217), [#12697](https://github.com/OpenRA/OpenRA/pull/12697)]:
  * Added stealth detection to Temple of Nod.
- * Changed artillery minimum range from 2c896 to 3c0.
- * Mammoth tank HP increased from 800 to 870.
+ * Destroyed vehicles take longer to disappear.
+ * Starting unit composition has been adjusted.
+ * Base building HP increased.
+ * Airstrip/Weapon Factory power usage increased.
+ * Communication Center power usage increased.
+ * Refinery power usage reduced by 10 units, selling no longer refunds cash.
+ * Refinery capacity significantly reduced, silo capacity significantly increased.
+ * Advanced Guard Tower HP reduced slightly.
+ * SAM site range and damage increased significantly, sight radius reduced.
+ * Grenadier accuracy reduced.
+ * Engineer HP increased slightly.
+ * Flamethrower infantry damage vs armor halved, damage vs infantry increased.
+ * Chemical warrior damage against infantry reduced, damage against armor increased.
+ * Halved probability of infantry mutatating into a visceroid when killed by tiberium or chem troopers.
+ * Commando range increased, price increased.
+ * Harvester HP increased, build time increased.
+ * Bike damage slightly increased, HP slightly reduced.
+ * Light Tank price reduced.
+ * Mobile SAM HP increase.
+ * MCV build time reduced.
+ * APC HP increased slightly, cost reduced slightly, damage vs light units reduced slightly.
+ * Artillery minimum range increased.
+ * Mammoth tank HP increased.
+ * APC movement speed increased slightly.
+ * MRLS range reduced, damage vs infantry reduced.
+ * Obelisk power usage reduced, improved targeting logic.
+ * Chinook speed increased, fixed sight radius of crashing wreck.
+ * Apache mobile speed reduced slightly, turn speed increased.
+ * Orca turn speed increased.
  * Ion cannon recharge time increased from 3:00 to 4:30.
- * Nuke recharge timer increased from 5 to 6.
- * Nuke area base damage increased from 100 to 110. (First spread damage 'wave')
- * Nuke area damage falloff curve flattened (more damage to target further away from impact). (First spread damage 'wave')
+ * Nuke recharge timer increased from 5:00 to 6:00 and increased damage radius.
  * Airstrike timer increased from 3:30 to 4:00.
- * Commando weapon range increased from 6c0 to 8c0.
- * Commando weapon projectile speed increased from 1c682 to 5c682.
- * Commando price increase from 1000 to 2000.
- * Commando build time increased from 24 to 32. (2000 Build duration)
- * Husks degrade interval timer increased from 2 to 6 (take longer to disappear).
- * Mobile SAM HP increased from 120 to 180.
- * Bike damage increased from 30 to 31.
- * Chem damage vs none reduced from 100 to 70.
- * Chem damage vs armor increased from 50 to 75.
- * Grenadier accuracy reduced from 213 to 813.
- * Flamer infantry damage vs armor reduced from 20 to 10.
- * Flamer infantry damage vs none increased from 100 to 110.
- * Harvester build time increased from 24 to 27.
- * Harvester HP increased from 600 to 625.
- * Refinery power reduced from 50 to 40.
- * Refinery sell no longer refunds.
- * Refinery tiberium hold reduced from 2000 to 700.
- * Silo hold increased from 2000 to 3000.
- * AGT HP decreased from 600 to 550.
- * Light Tank price reduced from 700 to 650.
- * Visceroid spawn probability reduced from 10% to 5%.
- * Increased all building HP by 100.
- * Gun turret HP increased from 400 to 410.
- * Starting units adjusted.
- * MCV build time decreased from 1:36 to 1:00.
- * Engineer HP increased from 25 to 30.
- * APC HP increased from 210 to 215.
- * APC Damage vs light decreased from 105 to 100.
- * APC cost decreased from 600 to 550.
- * Samsite range increased from 8c0 to 12c0.
- * Samsite spread damage decreased from 682 to 128.
- * Samsite range limit increased from 9c614 to 15c0.
- * Samsite reveal shroud decreased from 8c0 to 6c0.
- * Samsite now fires two shots at a time.
- * Recon Bike HP decreased from 120 to 110.
- * Airstrip/Weapon Factory power increased from 30 to 50.
- * Communication Center power increased from 40 to 50.
- * APC movement speed increased from 128 to 132.
- * MRLS range reduced from 12c0 to 11c0.
- * MRLS damage vs none reduced from 35 to 25.
- * Obelisk power reduced from 150 to 90.
- * Chinook speed increased from 140 to 150.
- * Apache mobile speed decreased from 186 to 180.
- * Both Orca and Apache turnspeed increased from 4 to 7.
 
 **Red Alert**
 
-* Fixed asset installation on 32 bit windows and with original RA CDs. [[#12484](https://github.com/OpenRA/OpenRA/pull/12484)]
+* Fixed asset installation not working from the original RA CDs or on 32 bit windows. [[#12484](https://github.com/OpenRA/OpenRA/pull/12484)]
 * Fixed potential crash in Monster Tank Madness. [[#12511](https://github.com/OpenRA/OpenRA/pull/12511)]
 * Fixed crash related to minelayers. [[#12486](https://github.com/OpenRA/OpenRA/pull/12486)]
-* Fixed reveal range of chinook husks. [[#12217](https://github.com/OpenRA/OpenRA/pull/12217)]
-* Fixed Mechanic and Medic so they cannot heal enemy units. [[#12339](https://github.com/OpenRA/OpenRA/pull/12339)]
-* Fixed Spy detection of other spies. [[#12565](https://github.com/OpenRA/OpenRA/pull/12565)]
-* Fixed Rush and Naval AI building redundant structures and made AI build Gap Generators. [[#12216](https://github.com/OpenRA/OpenRA/pull/12216)]
 * Fixed mines appearing to enemy players through the fog when first placed. [[#12171](https://github.com/OpenRA/OpenRA/pull/12171)]
-* Fixed rocket soldiers to follow enemies less aggressively. [[#12376](https://github.com/OpenRA/OpenRA/pull/12376)]
-* Fixed rocket soldiers not hitting targets above them by requiring a minimum horizontal distance. [[#12563](https://github.com/OpenRA/OpenRA/pull/12563)]
+* Fixed Mechanic and Medic healing enemy units. [[#12339](https://github.com/OpenRA/OpenRA/pull/12339)]
+* Fixed AI not building gap generators, Rush and Naval AI building redundant structures. [[#12216](https://github.com/OpenRA/OpenRA/pull/12216)]
 * Fixed 120mm bullets not harming infantry. [[#12348](https://github.com/OpenRA/OpenRA/pull/12348)]
 * Fixed Naval AI not being able to build MCVs. [[#12552](https://github.com/OpenRA/OpenRA/pull/12552)]
 * Fixed tank traps not showing up in the map editor. [[#12675](https://github.com/OpenRA/OpenRA/pull/12675)]
 * Fixed the armament offsets of the `Chrono Tank` and the `Phase Transport`. [[#12737](https://github.com/OpenRA/OpenRA/pull/12737)]
 * Added technicians which will now spawn instead of civillians when a building is sold. [[#12174](https://github.com/OpenRA/OpenRA/pull/12174)]
-* Added allied mission 6a from the original game. [[#12322](https://github.com/OpenRA/OpenRA/pull/12322)]
 * Added shadows to all projectiles. [[#12737](https://github.com/OpenRA/OpenRA/pull/12737)]
-* Changed Tanya to be uncrushable in missions. [[#12691](https://github.com/OpenRA/OpenRA/pull/12691)]
-* Changed aircraft to reveal shroud from the point on the ground below them. [[#12432](https://github.com/OpenRA/OpenRA/pull/12432)]
 * Changed names of Shipyard to Naval Yard and Transport Helicopter to Chinook. [[#12469](https://github.com/OpenRA/OpenRA/pull/12469)]
-* Changed the Lonestar AI to really sell the walls instead of pretending to. [[#12234](https://github.com/OpenRA/OpenRA/pull/12234)]
 * Changed civilian buildings to spawn civilians when destroyed. [[#12352](https://github.com/OpenRA/OpenRA/pull/12352)]
 * Changed units to be aware of and avoid friendly mines. [[#12337](https://github.com/OpenRA/OpenRA/pull/12337)]
 * Changed nuke to damage trees in a larger radius. [[#12467](https://github.com/OpenRA/OpenRA/pull/12467)]
-* Changed map pool:
+* Map / Mission changes:
  * Fixed map author name and removed ore below the ore mines on `Pie Of Animosity`. [[#12249](https://github.com/OpenRA/OpenRA/pull/12249)]
  * Fixed map author name on `Nine Lives`. [[#12332](https://github.com/OpenRA/OpenRA/pull/12332)]
  * Fixed tiling errors on `Doubles` and `Winter Storm`. [[#12191](https://github.com/OpenRA/OpenRA/pull/12191), [#12291](https://github.com/OpenRA/OpenRA/pull/12291)]
  * Fixed tiling error on the map 'Behind the Veil`. [[#12331](https://github.com/OpenRA/OpenRA/pull/12331)]
+ * Added allied mission 6a from the original game. [[#12322](https://github.com/OpenRA/OpenRA/pull/12322)]
  * Removed misplaced ore on `Dual Cold Front`. [[#12218](https://github.com/OpenRA/OpenRA/pull/12218)]
  * Removed the `Bloody Delta` map. [[#12285](https://github.com/OpenRA/OpenRA/pull/12285)]
-* Changed balancing:
+ * Changed the Lonestar AI to really sell the walls instead of pretending to. [[#12234](https://github.com/OpenRA/OpenRA/pull/12234)]
+ * Changed Tanya to be uncrushable in missions. [[#12691](https://github.com/OpenRA/OpenRA/pull/12691)]
+* Balance changes:
  * Increased cost for allied static defenses (except the AA gun) by $200 each. [[#12470](https://github.com/OpenRA/OpenRA/pull/12470)]
  * Merged the two mine-layer variants. [[#12540](https://github.com/OpenRA/OpenRA/pull/12540)]
-* Changed Gap Generator effect on sight ranges: [[#12690](https://github.com/OpenRA/OpenRA/pull/12690)]
- * Infantry: None
- * Aircraft: -2
- * Naval units: Capped at 5
- * Vehicles: Capped at 4, exceptions: Mobile Radar Jammer, Tesla Tank (capped at 6)
- * Structures: Capped at 4, exceptions: Radar Dome, Tech Center (capped at 6)
- * Defensives: Capped at 5, exceptions: Chronosphere, Iron Curtain, Tesla Coil (capped at 6)
+ * Fixed reveal range of chinook husks. [[#12217](https://github.com/OpenRA/OpenRA/pull/12217)]
+ * Fixed Spy detection of other spies. [[#12565](https://github.com/OpenRA/OpenRA/pull/12565)]
+ * Rocket soldier minimum range increased. [[#12563](https://github.com/OpenRA/OpenRA/pull/12563)]
+ * Rocket soldier follow enemies less aggressively. [[#12376](https://github.com/OpenRA/OpenRA/pull/12376)]
+ * Gap Generators now actively reduce enemy sight ranges. [[#12690](https://github.com/OpenRA/OpenRA/pull/12690)]
 
 **Dune 2000**
 
