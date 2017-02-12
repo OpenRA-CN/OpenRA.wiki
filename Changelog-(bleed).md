@@ -5,6 +5,7 @@ Next
 
 **General Improvements**
 
+* Fixed/improved firing offsets of prone infantry in all official mods. [[#12684](https://github.com/OpenRA/OpenRA/pull/12684)]
 * Fixed a bug that allowed any passenger type to enter any transport. [[#12275](https://github.com/OpenRA/OpenRA/pull/12275)]
 * Fixed that unit crates and MP starting units couldn't contain aircraft. [[#12730](https://github.com/OpenRA/OpenRA/pull/12730)]
 * Fixed a bug that could cause a crash when unloading cargo from units with multiple cloaks. [[#12711](https://github.com/OpenRA/OpenRA/pull/12711)]
