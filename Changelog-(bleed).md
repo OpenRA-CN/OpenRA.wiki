@@ -23,7 +23,7 @@ Next
 * Fixed client drops stalling the game for other players. [[#12677](https://github.com/OpenRA/OpenRA/pull/12677)]
 * Added tooltips to map resources. [[#12103](https://github.com/OpenRA/OpenRA/pull/12103)]
 * Added support for HiDPI displays. [[#12501](https://github.com/OpenRA/OpenRA/pull/12501)]
-* Added check for 64 bit OS to optional system info transmission. [[#12610](https://github.com/OpenRA/OpenRA/pull/12610)]
+* Added checks for 64 bit OS, window size and window scale to optional system info transmission. [[#12610](https://github.com/OpenRA/OpenRA/pull/12610), [#12649](https://github.com/OpenRA/OpenRA/pull/12649)]
 * Changed replay percentage to show as a tooltip. [[#12096](https://github.com/OpenRA/OpenRA/pull/12096)]
 * Changed sounds originating from shellmaps to be muted. [[#12465](https://github.com/OpenRA/OpenRA/pull/12465)]
 * Changed in-game sounds to be muted when the menu is opened. [[#12465](https://github.com/OpenRA/OpenRA/pull/12465)]
