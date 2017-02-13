@@ -153,6 +153,7 @@ Next
 * Added new maps from the original game, Habbanya Ridge, Habbanya Erg, Sietch Tabr and Tsimpo. [[#12588](https://github.com/OpenRA/OpenRA/pull/12588), [#12589](https://github.com/OpenRA/OpenRA/pull/12589), [#12590](https://github.com/OpenRA/OpenRA/pull/12590), [#12591](https://github.com/OpenRA/OpenRA/pull/12591)]
 * Added bouncing to debris. [[#12621](https://github.com/OpenRA/OpenRA/pull/12621)]
 * Added Ordos mission 1a and 1b. [[#12664](https://github.com/OpenRA/OpenRA/pull/12664)]
+* Added Harkonnen mission 1a. [[#12755](https://github.com/OpenRA/OpenRA/pull/12755)]
 * Added some previously disabled tiles. [[#12749](https://github.com/OpenRA/OpenRA/pull/12749)]
 * Allowed crates to spawn on more tile types. [[#12608](https://github.com/OpenRA/OpenRA/pull/12608)]
 * Improved and extended several tooltips. [[#12547](https://github.com/OpenRA/OpenRA/pull/12547)]
