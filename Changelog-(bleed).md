@@ -137,7 +137,7 @@ Next
 * Fixed Trike/Raider muzzle flashes not showing. [[#12548](https://github.com/OpenRA/OpenRA/pull/12548)]
 * Fixed a Grenadier idle animation not showing. [[#12751](https://github.com/OpenRA/OpenRA/pull/12751)]
 * Fixed that turrets were capturable. [[#12561](https://github.com/OpenRA/OpenRA/pull/12561)]
-* Fixed passability of several tiles to match original (58, 251, 306, 365, 366, 368, 435, 443 and 618). [[#12593](https://github.com/OpenRA/OpenRA/pull/12593), [#12653](https://github.com/OpenRA/OpenRA/pull/12653), [#12688](https://github.com/OpenRA/OpenRA/pull/12688)]
+* Fixed passability of several tiles to match original (58, 195, 251, 306, 365, 366, 368, 435, 443 and 618). [[#12593](https://github.com/OpenRA/OpenRA/pull/12593), [#12653](https://github.com/OpenRA/OpenRA/pull/12653), [#12688](https://github.com/OpenRA/OpenRA/pull/12688), [#12781](https://github.com/OpenRA/OpenRA/pull/12781)]
 * Fixed that on older maps, spice blooms would grow on unharvested spice. [[#12593](https://github.com/OpenRA/OpenRA/pull/12593)]
 * Fixed carryalls not being able to land on concrete. [[#12607](https://github.com/OpenRA/OpenRA/pull/12607)]
 * Fixed the AIs not using the Fremen super weapon. [[#12618](https://github.com/OpenRA/OpenRA/pull/12618)]
