@@ -87,6 +87,7 @@ Next
 * Fixed Naval AI not being able to build MCVs. [[#12552](https://github.com/OpenRA/OpenRA/pull/12552)]
 * Fixed tank traps not showing up in the map editor. [[#12675](https://github.com/OpenRA/OpenRA/pull/12675)]
 * Fixed the armament offsets of the `Chrono Tank` and the `Phase Transport`. [[#12737](https://github.com/OpenRA/OpenRA/pull/12737)]
+* Fixed power up/down sound effects for Gap Generator and SAM Site. [[#12778](https://github.com/OpenRA/OpenRA/pull/12778)]
 * Added technicians which will now spawn instead of civillians when a building is sold. [[#12174](https://github.com/OpenRA/OpenRA/pull/12174)]
 * Added shadows to all projectiles. [[#12737](https://github.com/OpenRA/OpenRA/pull/12737)]
 * Changed names of Shipyard to Naval Yard and Transport Helicopter to Chinook. [[#12469](https://github.com/OpenRA/OpenRA/pull/12469)]
