@@ -1,4 +1,4 @@
-Ingame you can cycle through stances by using the <kbd>Ctrl</kbd> + <kbd>Z</kbd> [hotkey](../Hotkeys).
+Ingame you can cycle through stances by using the <kbd>Ctrl</kbd> + <kbd>Z</kbd> [hotkey](../wiki/Hotkeys).
 
 There are a couple of simple things being controlled:
 * whether the unit retaliates when it takes damage
