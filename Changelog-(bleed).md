@@ -104,6 +104,10 @@ Next
  * Removed the `Bloody Delta` map. [[#12285](https://github.com/OpenRA/OpenRA/pull/12285)]
  * Changed the Lonestar AI to really sell the walls instead of pretending to. [[#12234](https://github.com/OpenRA/OpenRA/pull/12234)]
  * Changed Tanya to be uncrushable in missions. [[#12691](https://github.com/OpenRA/OpenRA/pull/12691)]
+* Map pool changes:
+ * Added Green Belt, Snow Off, Ensio Kaivo, Minor Pressure and Vihaan Lunta. [[#12767](https://github.com/OpenRA/OpenRA/pull/12767)]
+ * Removed Forest Path and Man to Man. [[#12767](https://github.com/OpenRA/OpenRA/pull/12767)]
+ * Altered Desert Rats and Dual Cold Front. [[#12767](https://github.com/OpenRA/OpenRA/pull/12767)]
 * Balance changes:
  * Increased cost for allied static defenses (except the AA gun) by $200 each. [[#12470](https://github.com/OpenRA/OpenRA/pull/12470)]
  * Increased HP of the Allied Tech Center from 400 to 600. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
