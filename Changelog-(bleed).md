@@ -95,8 +95,8 @@ Next
  * Changed the Lonestar AI to really sell the walls instead of pretending to. [[#12234](https://github.com/OpenRA/OpenRA/pull/12234)]
  * Changed Tanya to be uncrushable in missions. [[#12691](https://github.com/OpenRA/OpenRA/pull/12691)]
  * Added campaign mission "Cripple Iron Curtain Research" (allies06a). [[#12322](https://github.com/OpenRA/OpenRA/pull/12322)]
- * Added new MP maps Countercross, Green Belt, Snow Off, Ensio Kaivo, Minor Pressure and Vihaan Lunta. [[#12745](https://github.com/OpenRA/OpenRA/pull/12745), [#12767](https://github.com/OpenRA/OpenRA/pull/12767),]
- * Removed MP maps Bloody Delta, Blitzkrieg, Forest Path, Hopes Anchor, Man to Man. [#12285](https://github.com/OpenRA/OpenRA/pull/12285), #12745](https://github.com/OpenRA/OpenRA/pull/12745), [#12767](https://github.com/OpenRA/OpenRA/pull/12767)]
+ * Added new MP maps Countercross, Green Belt, Snow Off, Ensio Kaivo, Minor Pressure and Vihaan Lunta. [[#12745](https://github.com/OpenRA/OpenRA/pull/12745), [#12767](https://github.com/OpenRA/OpenRA/pull/12767)]
+ * Removed MP maps Bloody Delta, Blitzkrieg, Forest Path, Hopes Anchor, Man to Man. [[#12285](https://github.com/OpenRA/OpenRA/pull/12285), [#12745](https://github.com/OpenRA/OpenRA/pull/12745), [#12767](https://github.com/OpenRA/OpenRA/pull/12767)]
  * Changed MP maps Desert Rats and Dual Cold Front. [[#12218](https://github.com/OpenRA/OpenRA/pull/12218), [#12767](https://github.com/OpenRA/OpenRA/pull/12767)]
 * Balance changes [[#12376](https://github.com/OpenRA/OpenRA/pull/12376), [#12739](https://github.com/OpenRA/OpenRA/pull/12739), [#12470](https://github.com/OpenRA/OpenRA/pull/12470)]:
  * Increased cost for allied static defenses (except the AA gun).
