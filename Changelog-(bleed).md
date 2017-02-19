@@ -77,66 +77,47 @@ Next
 
 **Red Alert**
 
-* Fixed asset installation not working from the original RA CDs or on 32 bit windows. [[#12484](https://github.com/OpenRA/OpenRA/pull/12484)]
-* Fixed potential crash in Monster Tank Madness. [[#12511](https://github.com/OpenRA/OpenRA/pull/12511)]
-* Fixed crash related to minelayers. [[#12486](https://github.com/OpenRA/OpenRA/pull/12486)]
-* Fixed mines appearing to enemy players through the fog when first placed. [[#12171](https://github.com/OpenRA/OpenRA/pull/12171)]
-* Fixed Mechanic and Medic healing enemy units. [[#12339](https://github.com/OpenRA/OpenRA/pull/12339)]
-* Fixed AI not building gap generators, Rush and Naval AI building redundant structures. [[#12216](https://github.com/OpenRA/OpenRA/pull/12216)]
+* Fixed asset installation not working from the original RA CDs or on 32 bit Windows. [[#12484](https://github.com/OpenRA/OpenRA/pull/12484)]
+* Fixed a potential crash in Monster Tank Madness. [[#12511](https://github.com/OpenRA/OpenRA/pull/12511)]
+* Fixed a rare crash when using minelayers. [[#12486](https://github.com/OpenRA/OpenRA/pull/12486)]
+* Fixed mines being visible through the fog of war when first placed. [[#12171](https://github.com/OpenRA/OpenRA/pull/12171)]
+* Fixed Mechanic and Medic unintentionally healing enemy units. [[#12339](https://github.com/OpenRA/OpenRA/pull/12339)]
 * Fixed 120mm bullets not harming infantry. [[#12348](https://github.com/OpenRA/OpenRA/pull/12348)]
-* Fixed Naval AI not being able to build MCVs. [[#12552](https://github.com/OpenRA/OpenRA/pull/12552)]
-* Fixed tank traps not showing up in the map editor. [[#12675](https://github.com/OpenRA/OpenRA/pull/12675)]
+* Fixed tank trap map props not showing in the map editor sidebar. [[#12675](https://github.com/OpenRA/OpenRA/pull/12675)]
 * Fixed the armament offsets of the `Chrono Tank` and the `Phase Transport`. [[#12737](https://github.com/OpenRA/OpenRA/pull/12737)]
-* Fixed power up/down sound effects for Gap Generator and SAM Site. [[#12778](https://github.com/OpenRA/OpenRA/pull/12778)]
-* Added technicians which will now spawn instead of civillians when a building is sold. [[#12174](https://github.com/OpenRA/OpenRA/pull/12174)]
-* Added shadows to all projectiles. [[#12737](https://github.com/OpenRA/OpenRA/pull/12737)]
+* Fixed missing power up/down sound effects for Gap Generator and SAM Site. [[#12778](https://github.com/OpenRA/OpenRA/pull/12778)]
+* Fixed missing shadows on weapon projectiles. [[#12737](https://github.com/OpenRA/OpenRA/pull/12737)]
+* Improved AI build orders. [[#12216](https://github.com/OpenRA/OpenRA/pull/12216), [#12552](https://github.com/OpenRA/OpenRA/pull/12552)]
 * Changed names of Shipyard to Naval Yard and Transport Helicopter to Chinook. [[#12469](https://github.com/OpenRA/OpenRA/pull/12469)]
 * Changed civilian buildings to spawn civilians when destroyed. [[#12352](https://github.com/OpenRA/OpenRA/pull/12352)]
-* Changed units to be aware of and avoid friendly mines. [[#12337](https://github.com/OpenRA/OpenRA/pull/12337)]
-* Changed nuke to damage trees in a larger radius. [[#12467](https://github.com/OpenRA/OpenRA/pull/12467)]
 * Map / Mission changes:
- * Fixed map author name and removed ore below the ore mines on `Pie Of Animosity`. [[#12249](https://github.com/OpenRA/OpenRA/pull/12249)]
- * Fixed map author name on `Nine Lives`. [[#12332](https://github.com/OpenRA/OpenRA/pull/12332)]
- * Fixed tiling errors on `Doubles` and `Winter Storm`. [[#12191](https://github.com/OpenRA/OpenRA/pull/12191), [#12291](https://github.com/OpenRA/OpenRA/pull/12291)]
- * Fixed tiling error on the map 'Behind the Veil`. [[#12331](https://github.com/OpenRA/OpenRA/pull/12331)]
- * Added allied mission 6a from the original game. [[#12322](https://github.com/OpenRA/OpenRA/pull/12322)]
- * Removed misplaced ore on `Dual Cold Front`. [[#12218](https://github.com/OpenRA/OpenRA/pull/12218)]
+ * Fixed map errors on Behind the Veil, Doubles, Nine Lives, Pie Of Animosity, Winter Storm. [[#12191](https://github.com/OpenRA/OpenRA/pull/12191), [#12249](https://github.com/OpenRA/OpenRA/pull/12249), [#12291](https://github.com/OpenRA/OpenRA/pull/12291), [#12331](https://github.com/OpenRA/OpenRA/pull/12331), [#12332](https://github.com/OpenRA/OpenRA/pull/12332)]
  * Changed the Lonestar AI to really sell the walls instead of pretending to. [[#12234](https://github.com/OpenRA/OpenRA/pull/12234)]
  * Changed Tanya to be uncrushable in missions. [[#12691](https://github.com/OpenRA/OpenRA/pull/12691)]
-* Map pool changes:
- * Added Green Belt, Snow Off, Ensio Kaivo, Minor Pressure and Vihaan Lunta. [[#12767](https://github.com/OpenRA/OpenRA/pull/12767)]
- * Added `Countercross`. [[#12745](https://github.com/OpenRA/OpenRA/pull/12745)]
- * Removed Forest Path and Man to Man. [[#12767](https://github.com/OpenRA/OpenRA/pull/12767)]
- * Removed Bloody Delta`. [[#12285](https://github.com/OpenRA/OpenRA/pull/12285)]
- * Removed `Blitzkrieg` and `Hopes Anchor`. [[#12745](https://github.com/OpenRA/OpenRA/pull/12745)]
- * Altered Desert Rats and Dual Cold Front. [[#12767](https://github.com/OpenRA/OpenRA/pull/12767)]
-* Balance changes:
- * Increased cost for allied static defenses (except the AA gun) by $200 each. [[#12470](https://github.com/OpenRA/OpenRA/pull/12470)]
- * Increased HP of the Allied Tech Center from 400 to 600. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
- * Increased Flame Tower projectile speed from 204 to 250. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
- * Increased Light Tank reload delay from 13 to 22. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
- * Increased Light Tank general damage from 16 to 27. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
- * Increased Light Tank damage effectiveness against heavy armour from 40% to 45%. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
- * Increased Light Tank damage effectiveness against light armour from 100% to 110%. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
- * Increased Mobile Radar Jammer cost from $800 to $1100. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
- * Increased Mobile Radar Jammer build time from 20 to 22 seconds. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
- * Increased Mobile Radar Jammer's missile jamming ability range from 4 to 5 cells. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
- * Increased Mobile Radar Jammer's radar jamming ability range from 15 to 18 cells. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
- * Increased Mobile Radar Jammer vision range and cloak detection range from 6 to 7 cells. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
- * Increased Yak vision range from 10 to 11 cells. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
- * Increased MiG vision range from 12 to 13 cells. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
- * Increased MCV build time from 32 to 40 seconds. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
- * Reduced Mobile Gap Generator build time from 29 to 24 seconds. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
- * Reduced Destroyer Missile range from 9 to 7 and a half cells. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
- * Reduced Destroyer Missile tracking range from 11 to 9 and a half cells. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
- * Reduced Barracks health from 800 to 600 HP. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
+ * Added campaign mission "Cripple Iron Curtain Research" (allies06a). [[#12322](https://github.com/OpenRA/OpenRA/pull/12322)]
+ * Added new MP maps Countercross, Green Belt, Snow Off, Ensio Kaivo, Minor Pressure and Vihaan Lunta. [[#12745](https://github.com/OpenRA/OpenRA/pull/12745), [#12767](https://github.com/OpenRA/OpenRA/pull/12767),]
+ * Removed MP maps Bloody Delta, Blitzkrieg, Forest Path, Hopes Anchor, Man to Man. [#12285](https://github.com/OpenRA/OpenRA/pull/12285), #12745](https://github.com/OpenRA/OpenRA/pull/12745), [#12767](https://github.com/OpenRA/OpenRA/pull/12767)]
+ * Changed MP maps Desert Rats and Dual Cold Front. [[#12218](https://github.com/OpenRA/OpenRA/pull/12218), [#12767](https://github.com/OpenRA/OpenRA/pull/12767)]
+* Balance changes [[#12376](https://github.com/OpenRA/OpenRA/pull/12376), [#12739](https://github.com/OpenRA/OpenRA/pull/12739), [#12470](https://github.com/OpenRA/OpenRA/pull/12470)]:
+ * Increased cost for allied static defenses (except the AA gun).
+ * Increased HP of the Allied Tech Center.
+ * Increased Flame Tower projectile speed.
+ * Increased Light Tank damage and reload time.
+ * Increased Mobile Radar Jammer sight, jamming range, cost, and build time.
+ * Increased Yak and Mig vision range.
+ * Increased MCV build time.
+ * Reduced Mobile Gap Generator build time.
+ * Reduced Destroyer Missile range.
+ * Reduced Barracks health.
+ * Paratroopers now drops infantry with one veteran rank.
+ * Rocket soldier minimum range increased, and follow enemies less aggressively.
  * Merged the two mine-layer variants. [[#12540](https://github.com/OpenRA/OpenRA/pull/12540)]
  * Fixed reveal range of chinook husks. [[#12217](https://github.com/OpenRA/OpenRA/pull/12217)]
- * Fixed Spy detection of other spies. [[#12565](https://github.com/OpenRA/OpenRA/pull/12565)]
- * Rocket soldier minimum range increased. [[#12563](https://github.com/OpenRA/OpenRA/pull/12563)]
- * Rocket soldier follow enemies less aggressively. [[#12376](https://github.com/OpenRA/OpenRA/pull/12376)]
+ * Fixed Spys not detecting other spies. [[#12565](https://github.com/OpenRA/OpenRA/pull/12565)]
  * Gap Generators now actively reduce enemy sight ranges. [[#12690](https://github.com/OpenRA/OpenRA/pull/12690)]
- * Paratroopers will drop with one veteran rank. [[#12739](https://github.com/OpenRA/OpenRA/pull/12739)]
+ * Nuclear explosions ignite trees in a larger radius. [[#12467](https://github.com/OpenRA/OpenRA/pull/12467)]
+ * Changed units to be aware of and avoid friendly mines. [[#12337](https://github.com/OpenRA/OpenRA/pull/12337)]
+ * Civilians that appear when selling a structure replaced with Technicians. [[#12174](https://github.com/OpenRA/OpenRA/pull/12174)]
 
 **Dune 2000**
 
