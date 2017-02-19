@@ -204,7 +204,7 @@ Next
 * Added support for multiple fire animations in `WithInfantryBody`. [[#11974](https://github.com/OpenRA/OpenRA/pull/11974)]
 * Added support for subtraction of two CPos in Lua. [[#12156](https://github.com/OpenRA/OpenRA/pull/12156)]
 * Added support for applying a target flash to actors through lua. [[#12112](https://github.com/OpenRA/OpenRA/pull/12112)]
-* Added an `UpgradeOnMovement` trait. [[#11886](https://github.com/OpenRA/OpenRA/pull/11886)]
+* Added `GrantConditionOnMovement` trait (previously `UpgradeOnMovement`). [[#11886](https://github.com/OpenRA/OpenRA/pull/11886)]
 * Added upgrade support to `Tooltip` and `CashTrickler`. [[#11984](https://github.com/OpenRA/OpenRA/pull/11984), [#12358](https://github.com/OpenRA/OpenRA/pull/12358)]
 * Added support for customizing the initial facing of multiplayer starting units. [[12434](https://github.com/OpenRA/OpenRA/pull/12434)]
 * Added an `AllowSnapping` property to missile projectiles. [[#12377](https://github.com/OpenRA/OpenRA/pull/12377)]
