@@ -224,6 +224,7 @@ Next
 * Changed installation to abort if .NET 4.5 isn't installed. [[#12491](https://github.com/OpenRA/OpenRA/pull/12491)]
 * Replaced the `--actor-yaml` utility command with `--resolved-rules`, `--resolved-sequences`, and `--resolved-weapons` commands. [[#12377](https://github.com/OpenRA/OpenRA/pull/12377)].
 * Removed the dependency on `Maxmind.GeoIP` and `Newtonsoft.Json`. [[#12702](https://github.com/OpenRA/OpenRA/pull/12702)]
+* Removed deprecated Lua APIs and upgrade rules. [[#12804](https://github.com/OpenRA/OpenRA/pull/12804)]
 
 **Dedicated Server**
 
