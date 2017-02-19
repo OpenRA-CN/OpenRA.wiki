@@ -100,15 +100,15 @@ Next
  * Fixed tiling errors on `Doubles` and `Winter Storm`. [[#12191](https://github.com/OpenRA/OpenRA/pull/12191), [#12291](https://github.com/OpenRA/OpenRA/pull/12291)]
  * Fixed tiling error on the map 'Behind the Veil`. [[#12331](https://github.com/OpenRA/OpenRA/pull/12331)]
  * Added allied mission 6a from the original game. [[#12322](https://github.com/OpenRA/OpenRA/pull/12322)]
- * Added `Countercross` (8 players). [[#12745](https://github.com/OpenRA/OpenRA/pull/12745)]
  * Removed misplaced ore on `Dual Cold Front`. [[#12218](https://github.com/OpenRA/OpenRA/pull/12218)]
- * Removed the `Bloody Delta` map. [[#12285](https://github.com/OpenRA/OpenRA/pull/12285)]
- * Removed `Blitzkrieg` and `Hopes Anchor` maps. [[#12745](https://github.com/OpenRA/OpenRA/pull/12745)]
  * Changed the Lonestar AI to really sell the walls instead of pretending to. [[#12234](https://github.com/OpenRA/OpenRA/pull/12234)]
  * Changed Tanya to be uncrushable in missions. [[#12691](https://github.com/OpenRA/OpenRA/pull/12691)]
 * Map pool changes:
  * Added Green Belt, Snow Off, Ensio Kaivo, Minor Pressure and Vihaan Lunta. [[#12767](https://github.com/OpenRA/OpenRA/pull/12767)]
+ * Added `Countercross`. [[#12745](https://github.com/OpenRA/OpenRA/pull/12745)]
  * Removed Forest Path and Man to Man. [[#12767](https://github.com/OpenRA/OpenRA/pull/12767)]
+ * Removed Bloody Delta`. [[#12285](https://github.com/OpenRA/OpenRA/pull/12285)]
+ * Removed `Blitzkrieg` and `Hopes Anchor`. [[#12745](https://github.com/OpenRA/OpenRA/pull/12745)]
  * Altered Desert Rats and Dual Cold Front. [[#12767](https://github.com/OpenRA/OpenRA/pull/12767)]
 * Balance changes:
  * Increased cost for allied static defenses (except the AA gun) by $200 each. [[#12470](https://github.com/OpenRA/OpenRA/pull/12470)]
