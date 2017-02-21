@@ -23,7 +23,7 @@
 * **[[Actor-Upgrades]]** :new:
 * [[Mapping]] :construction: 
  - [[Map Format]]
- - [[Mission Map Tilesets]]
+ - [[D2k Map Tilesets]]
 * [[Modding Guide]]
  - [[Mod manifest]]
 * [[Pixelart]] :night_with_stars: 
