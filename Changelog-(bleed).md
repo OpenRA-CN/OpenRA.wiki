@@ -37,7 +37,7 @@ Next
 * Removed the filename from error messages in the asset browser. [[#12646](https://github.com/OpenRA/OpenRA/pull/12646)]
 
 **Tiberian Dawn**
-
+------------------
 * Added shadows to visible projectiles. [[#12801](https://github.com/OpenRA/OpenRA/pull/12801)]
 * Fixed incorrect tree types on map Minus Two. [[#12052](https://github.com/OpenRA/OpenRA/pull/12052)]
 * Changed sprite of Mobile SAM missile back to regular SAM missile. [[#12801](https://github.com/OpenRA/OpenRA/pull/12801)]
@@ -78,7 +78,7 @@ Next
  * Airstrike timer increased from 3:30 to 4:00.
 
 **Red Alert**
-
+--------------
 * Fixed asset installation not working from the original RA CDs or on 32 bit Windows. [[#12484](https://github.com/OpenRA/OpenRA/pull/12484)]
 * Fixed a potential crash in Monster Tank Madness. [[#12511](https://github.com/OpenRA/OpenRA/pull/12511)]
 * Fixed a rare crash when using minelayers. [[#12486](https://github.com/OpenRA/OpenRA/pull/12486)]
@@ -122,7 +122,7 @@ Next
  * Civilians that appear when selling a structure replaced with Technicians. [[#12174](https://github.com/OpenRA/OpenRA/pull/12174)]
 
 **Dune 2000**
-
+--------------
 * Fixed a crash when maps used actors owned by the mercenary faction. [[#12647](https://github.com/OpenRA/OpenRA/pull/12647)]
 * Fixed misaligned UI symbols. [[#12172](https://github.com/OpenRA/OpenRA/pull/12172)]
 * Fixed missing Trike/Raider muzzle flashes. [[#12548](https://github.com/OpenRA/OpenRA/pull/12548), [#12746](https://github.com/OpenRA/OpenRA/pull/12746)]
@@ -158,7 +158,7 @@ Next
  * Changed Starport so it doesn't require power and cannot be powered down. [[#12568](https://github.com/OpenRA/OpenRA/pull/12568)]
 
 **Engine / Modding**
-
+---------------------
 * Fixed AI being unable to activate AllowMultiple support powers. [[#12452](https://github.com/OpenRA/OpenRA/pull/12452)]
 * Fixed AI support power targeting on `RectangularIsometric` maps. [[#12452](https://github.com/OpenRA/OpenRA/pull/12452)]
 * Fixed `HeliReturnToBase` not exposing a host actor parameter. [[#12162](https://github.com/OpenRA/OpenRA/pull/12162)]
@@ -209,7 +209,7 @@ Next
 * Removed the `ts` and `ra` dlls and merged their contents into the `cnc` dll. [[#12678](https://github.com/OpenRA/OpenRA/pull/12678), [#12757](https://github.com/OpenRA/OpenRA/pull/12757)]
 
 **Packaging & Utility**
-
+-------------------------
 * Fixed the map importer adding `spicebloom` instead of `spicebloom.spawnpoint` actors in Dune 2000. [[#12584](https://github.com/OpenRA/OpenRA/pull/12584)]
 * Fixed various quality issues with the deb packaging [[#12524#](https://github.com/OpenRA/OpenRA/pull/12524)]
 * Added Lint check for invalid map rules. [[#12136](https://github.com/OpenRA/OpenRA/pull/12136)]
@@ -229,7 +229,7 @@ Next
 * Removed deprecated Lua APIs and upgrade rules. [[#12804](https://github.com/OpenRA/OpenRA/pull/12804)]
 
 **Dedicated Server**
-
+----------------------
 * Fixed an exploit that allowed people to lock down a server so that players could not join anymore. [[#12459](https://github.com/OpenRA/OpenRA/pull/12459)]
 * Changed server list to sort servers with spectators above empty servers. [[#12710](https://github.com/OpenRA/OpenRA/pull/12710)]
 * Removed the unneeded `AllowPortForward` parameter. [[#12323](https://github.com/OpenRA/OpenRA/pull/12323)]
