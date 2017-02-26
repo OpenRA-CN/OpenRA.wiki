@@ -133,6 +133,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Fixed crates not spawning on spice, or concrete. [[#12608](https://github.com/OpenRA/OpenRA/pull/12608)]
 * Fixed starport animation getting highlighted when not playing. [[#12848](https://github.com/OpenRA/OpenRA/pull/12848)]
 * Improved building explosion effects. [[#12621](https://github.com/OpenRA/OpenRA/pull/12621), [#12770](https://github.com/OpenRA/OpenRA/pull/12770)]
+* Improved drop position and other aspects of Ornithopter strikes. [[#12816](https://github.com/OpenRA/OpenRA/pull/12816)]
 * Improved and extended several unit tooltips. [[#12547](https://github.com/OpenRA/OpenRA/pull/12547), [#12644](https://github.com/OpenRA/OpenRA/pull/12644)]
 * Improved and extended faction descriptions. [[#12658](https://github.com/OpenRA/OpenRA/pull/12658), [#12660](https://github.com/OpenRA/OpenRA/pull/12660)]
 * Changed unit spawn crates to spawn a wider selection of actors and fixed some prerequisites. [[#12581](https://github.com/OpenRA/OpenRA/pull/12581)]
