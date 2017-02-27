@@ -125,6 +125,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Fixed missing Trike/Raider muzzle flashes. [[#12548](https://github.com/OpenRA/OpenRA/pull/12548), [#12746](https://github.com/OpenRA/OpenRA/pull/12746)]
 * Fixed missing Grenadier idle animation. [[#12751](https://github.com/OpenRA/OpenRA/pull/12751)]
 * Fixed Carryalls not being able to land on concrete. [[#12607](https://github.com/OpenRA/OpenRA/pull/12607)]
+* Fixed Carryalls still picking up units that changed their owner. [[#12826](https://github.com/OpenRA/OpenRA/pull/12826)]
 * Fixed the AIs not using the Fremen super weapon. [[#12618](https://github.com/OpenRA/OpenRA/pull/12618)]
 * Fixed the AIs not building all intended structures. [[#12622](https://github.com/OpenRA/OpenRA/pull/12622)]
 * Fixed incorrect artwork positioning for the Mercenary Heavy Factory. [[#12461](https://github.com/OpenRA/OpenRA/pull/12641)]
