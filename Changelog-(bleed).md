@@ -158,6 +158,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 
 **Engine / Modding**
 ---------------------
+* Fixed bogus `Illegal character in path` error when a file is not found. [[#12693](https://github.com/OpenRA/OpenRA/pull/12693)]
 * Fixed AI being unable to activate support powers with `AllowMultiple: true`. [[#12452](https://github.com/OpenRA/OpenRA/pull/12452)]
 * Fixed AI support power targeting on `RectangularIsometric` maps. [[#12452](https://github.com/OpenRA/OpenRA/pull/12452)]
 * Fixed cloaked units uncloaking on damage instead of only on `DamageState` change. [[#12161](https://github.com/OpenRA/OpenRA/pull/12161)]
