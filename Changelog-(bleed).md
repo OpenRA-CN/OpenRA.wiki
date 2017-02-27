@@ -120,6 +120,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 
 **Dune 2000**
 --------------
+* Added that enemies shooting at players' or allied units reveal shroud and fog. [[#12808](https://github.com/OpenRA/OpenRA/pull/12808)]
 * Fixed a crash when maps used actors owned by the mercenary faction. [[#12647](https://github.com/OpenRA/OpenRA/pull/12647)]
 * Fixed misaligned UI symbols. [[#12172](https://github.com/OpenRA/OpenRA/pull/12172)]
 * Fixed missing Trike/Raider muzzle flashes. [[#12548](https://github.com/OpenRA/OpenRA/pull/12548), [#12746](https://github.com/OpenRA/OpenRA/pull/12746)]
