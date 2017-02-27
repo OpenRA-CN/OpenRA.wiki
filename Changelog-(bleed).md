@@ -37,14 +37,14 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Fixed incorrect tree types on map Minus Two. [[#12052](https://github.com/OpenRA/OpenRA/pull/12052)]
 * Changed sprite of Mobile SAM missile back to regular SAM missile. [[#12801](https://github.com/OpenRA/OpenRA/pull/12801)]
 * Changed the shellmap to a static background. [[#12465](https://github.com/OpenRA/OpenRA/pull/12465)]
-* Balance changes [[#12536](https://github.com/OpenRA/OpenRA/pull/12536), [#12562](https://github.com/OpenRA/OpenRA/pull/12562), [#12217](https://github.com/OpenRA/OpenRA/pull/12217), [#12697](https://github.com/OpenRA/OpenRA/pull/12697), [#12432](https://github.com/OpenRA/OpenRA/pull/12432)]:
+* Balance changes [[#12536](https://github.com/OpenRA/OpenRA/pull/12536), [#12562](https://github.com/OpenRA/OpenRA/pull/12562), [#12217](https://github.com/OpenRA/OpenRA/pull/12217), [#12697](https://github.com/OpenRA/OpenRA/pull/12697), [#12432](https://github.com/OpenRA/OpenRA/pull/12432), [#12838](https://github.com/OpenRA/OpenRA/pull/12838)]:
  * Added stealth detection to Temple of Nod.
  * Destroyed vehicles take longer to disappear.
  * Starting unit composition has been adjusted.
  * Base building HP increased.
  * Airstrip/Weapon Factory power usage increased.
  * Communication Center power usage increased.
- * Refinery power usage reduced by 10 units, selling no longer refunds cash.
+ * Refinery power usage reduced by 10 units.
  * Refinery capacity significantly reduced, silo capacity significantly increased.
  * Advanced Guard Tower HP reduced slightly.
  * SAM site range and damage increased significantly, sight radius reduced.
