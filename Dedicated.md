@@ -24,7 +24,7 @@ To enable players to connect to your server over the internet, you have to make 
 
 You can:
 
-* Change the mod the dedicated server should run by altering the 'Game.Mod=ra' line. (Possible values are 'cnc', 'ra' and 'd2k')
+* Change the mod the dedicated server should run by altering the 'Game.Mod=ra' line. (Possible values include 'cnc', 'ra' and 'd2k')
 * Use `Server.EnableSingleplayer=true` to allow people to play just by themselves against bots on your server.
 * Specify a password for your server with `Server.Password=PASSWORD`
 * Create a blacklist containing IP addresses which are forbidden to join the server by using `Server.Ban=IP1,IP2,IP3,...,IPn`
