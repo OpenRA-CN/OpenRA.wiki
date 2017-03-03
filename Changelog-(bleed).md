@@ -188,7 +188,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Added support for multiple fire animations in `WithInfantryBody`. [[#11974](https://github.com/OpenRA/OpenRA/pull/11974)]
 * Added a new `RevealOnFire` trait to reveal actors that fire on another player. [[#12557](https://github.com/OpenRA/OpenRA/pull/12557)]
 * Added a new `GrantConditionOnMovement` trait. [[#11886](https://github.com/OpenRA/OpenRA/pull/11886)]
-* Added condition support to `Tooltip`, `CashTrickler`, and `AutoTargetIgnore`. [[#11984](https://github.com/OpenRA/OpenRA/pull/11984), [#12358](https://github.com/OpenRA/OpenRA/pull/12358), [#12863](https://github.com/OpenRA/OpenRA/pull/12863)]
+* Added condition support to `AutoTargetIgnore`, `CashTrickler`, `Infiltrates`, and `Tooltip`. [[#11984](https://github.com/OpenRA/OpenRA/pull/11984), [#12358](https://github.com/OpenRA/OpenRA/pull/12358), [#12863](https://github.com/OpenRA/OpenRA/pull/12863), [#12681](https://github.com/OpenRA/OpenRA/pull/12681)]
 * Added experience multipliers. [[#12572](https://github.com/OpenRA/OpenRA/pull/12572)]
 * Added `MaxUnloadQueue` and `UnloadQueueCostModifier` to `Harvester`. [[#12645](https://github.com/OpenRA/OpenRA/pull/12645)]
 * Added support for multiple cloak types on cargo-carrying actors. [[#12711](https://github.com/OpenRA/OpenRA/pull/12711)]
