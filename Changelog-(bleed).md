@@ -212,6 +212,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 -------------------------
 * Added support for subtraction of two CPos in Lua. [[#12156](https://github.com/OpenRA/OpenRA/pull/12156)]
 * Added support for applying a target flash to actors through lua. [[#12112](https://github.com/OpenRA/OpenRA/pull/12112)]
+* Added support for querying the terrain type of a cell. [[#12769](https://github.com/OpenRA/OpenRA/pull/12769)]
 * Fixed helicopters ignoring the specified helipad when ordered to return to base via Lua. [[#12162](https://github.com/OpenRA/OpenRA/pull/12162)]
 
 **Packaging & Utility**
