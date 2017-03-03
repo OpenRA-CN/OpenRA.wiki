@@ -143,7 +143,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Map / Mission changes:
  * Fixed several terrain tile passability types to match the original game. [[#12593](https://github.com/OpenRA/OpenRA/pull/12593), [#12653](https://github.com/OpenRA/OpenRA/pull/12653), [#12688](https://github.com/OpenRA/OpenRA/pull/12688), [#12781](https://github.com/OpenRA/OpenRA/pull/12781), [#12783](https://github.com/OpenRA/OpenRA/pull/12783)]
  * Added Ordos mission 1a and 1b. [[#12664](https://github.com/OpenRA/OpenRA/pull/12664)]
- * Added Harkonnen mission 1a, 1b and 2a. [[#12755](https://github.com/OpenRA/OpenRA/pull/12755), [#12779](https://github.com/OpenRA/OpenRA/pull/12779), [#12811](https://github.com/OpenRA/OpenRA/pull/12811)]
+ * Added Harkonnen mission 1a, 1b, 2a and 2b. [[#12755](https://github.com/OpenRA/OpenRA/pull/12755), [#12779](https://github.com/OpenRA/OpenRA/pull/12779), [#12811](https://github.com/OpenRA/OpenRA/pull/12811), [#12832](https://github.com/OpenRA/OpenRA/pull/12832)]
  * Added Atreides mission 4. [[#12743](https://github.com/OpenRA/OpenRA/pull/12743)]
  * Added new Shellmap. [[#12001](https://github.com/OpenRA/OpenRA/pull/12001)]
  * Added new maps from the original game, Habbanya Ridge, Habbanya Erg, Sietch Tabr and Tsimpo. [[#12588](https://github.com/OpenRA/OpenRA/pull/12588), [#12589](https://github.com/OpenRA/OpenRA/pull/12589), [#12590](https://github.com/OpenRA/OpenRA/pull/12590), [#12591](https://github.com/OpenRA/OpenRA/pull/12591)]
