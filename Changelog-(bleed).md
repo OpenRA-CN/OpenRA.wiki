@@ -121,13 +121,13 @@ This is the **changelog for the development branch** not the [changelog for the 
 
 **Dune 2000**
 --------------
-* Added that enemies shooting at players' or allied units reveal shroud and fog. [[#12808](https://github.com/OpenRA/OpenRA/pull/12808)]
+
 * Fixed a crash when maps used actors owned by the mercenary faction. [[#12647](https://github.com/OpenRA/OpenRA/pull/12647)]
 * Fixed misaligned UI symbols. [[#12172](https://github.com/OpenRA/OpenRA/pull/12172)]
 * Fixed missing Trike/Raider muzzle flashes. [[#12548](https://github.com/OpenRA/OpenRA/pull/12548), [#12746](https://github.com/OpenRA/OpenRA/pull/12746)]
 * Fixed missing Grenadier idle animation. [[#12751](https://github.com/OpenRA/OpenRA/pull/12751)]
 * Fixed Carryalls not being able to land on concrete. [[#12607](https://github.com/OpenRA/OpenRA/pull/12607)]
-* Fixed Carryalls still picking up units that changed their owner. [[#12826](https://github.com/OpenRA/OpenRA/pull/12826)]
+* Fixed Carryalls picking up units that were captured by other players. [[#12826](https://github.com/OpenRA/OpenRA/pull/12826)]
 * Fixed the AIs not using the Fremen super weapon. [[#12618](https://github.com/OpenRA/OpenRA/pull/12618)]
 * Fixed the AIs not building all intended structures. [[#12622](https://github.com/OpenRA/OpenRA/pull/12622)]
 * Fixed incorrect artwork positioning for the Mercenary Heavy Factory. [[#12461](https://github.com/OpenRA/OpenRA/pull/12641)]
@@ -158,10 +158,10 @@ This is the **changelog for the development branch** not the [changelog for the 
  * Changed Sardaukar tech level to medium. [[#12583](https://github.com/OpenRA/OpenRA/pull/12583)]
  * Changed building repair and terrain damage to resemble the original. [[#12598](https://github.com/OpenRA/OpenRA/pull/12598)]
  * Changed Starport so it doesn't require power and cannot be powered down. [[#12568](https://github.com/OpenRA/OpenRA/pull/12568)]
+ * Added shroud/fog reveal when an enemy unit shoots at a player. [[#12808](https://github.com/OpenRA/OpenRA/pull/12808)]
 
 **Engine / Modding**
 ---------------------
-* Fixed bogus `Illegal character in path` error when a file is not found. [[#12693](https://github.com/OpenRA/OpenRA/pull/12693)]
 * Fixed AI being unable to activate support powers with `AllowMultiple: true`. [[#12452](https://github.com/OpenRA/OpenRA/pull/12452)]
 * Fixed AI support power targeting on `RectangularIsometric` maps. [[#12452](https://github.com/OpenRA/OpenRA/pull/12452)]
 * Fixed cloaked units uncloaking on damage instead of only on `DamageState` change. [[#12161](https://github.com/OpenRA/OpenRA/pull/12161)]
@@ -172,7 +172,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Fixed another bug in the yaml merger. [[#12615](https://github.com/OpenRA/OpenRA/pull/12615)]
 * Fixed various issues with the `AmbientSound` trait. [[#12672](https://github.com/OpenRA/OpenRA/pull/12672)]
 * Fixed misleading exception message when an asset package cannot be loaded. [[#12790](https://github.com/OpenRA/OpenRA/pull/12790)]
-* Added support for switching to mods from other engine installations. [[#12600](https://github.com/OpenRA/OpenRA/pull/12600), [#12765](https://github.com/OpenRA/OpenRA/pull/12765), [#12795](https://github.com/OpenRA/OpenRA/pull/12795)]
+* Fixed misleading crash messages when explicitly referenced files are missing. [[#12693](https://github.com/OpenRA/OpenRA/pull/12693)]* Added support for switching to mods from other engine installations. [[#12600](https://github.com/OpenRA/OpenRA/pull/12600), [#12765](https://github.com/OpenRA/OpenRA/pull/12765), [#12795](https://github.com/OpenRA/OpenRA/pull/12795)]
 * Added support for loading .mix files from .oramod archives. [[#12007](https://github.com/OpenRA/OpenRA/pull/12007)]
 * Added support for customizing the initial facing of starting units. [[12434](https://github.com/OpenRA/OpenRA/pull/12434)]
 * Added a new `InstantHit` projectile. [[#12548](https://github.com/OpenRA/OpenRA/pull/12548)]
