@@ -35,6 +35,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 ------------------
 * Added shadows to visible projectiles. [[#12801](https://github.com/OpenRA/OpenRA/pull/12801)]
 * Fixed incorrect tree types on map Minus Two. [[#12052](https://github.com/OpenRA/OpenRA/pull/12052)]
+* Fixed tech level on several missions. [[#12818](https://github.com/OpenRA/OpenRA/pull/12818)]
 * Changed sprite of Mobile SAM missile back to regular SAM missile. [[#12801](https://github.com/OpenRA/OpenRA/pull/12801)]
 * Changed the shellmap to a static background. [[#12465](https://github.com/OpenRA/OpenRA/pull/12465)]
 * Overhauled map pool. [[#12798](https://github.com/OpenRA/OpenRA/pull/12798)]
