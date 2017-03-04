@@ -203,7 +203,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Changed several aspects of the underlying activity code in preparation for future fixes. [[#12315](https://github.com/OpenRA/OpenRA/pull/12315), [#12461](https://github.com/OpenRA/OpenRA/pull/12461)]
 * Changed `SupportPower` target designation sequences' defaults to 'null'. [[#12751](https://github.com/OpenRA/OpenRA/pull/12751), [#12782](https://github.com/OpenRA/OpenRA/pull/12782)]
 * Changed `Bullet.Angle` field to `LaunchAngle`. [[#12004](https://github.com/OpenRA/OpenRA/pull/12004)]
-* Changed `Cloak` to not force-disable itself when the actor is critically damaged. Use `GrantConditionOnDamageState` if you want to reenable this behaviour. [[#12759](https://github.com/OpenRA/OpenRA/pull/12759)]
+* Changed `Cloak` to not force-disable itself when the actor is critically damaged. Use `GrantConditionOnDamageState` if you want to reenable this behaviour. [[#12759](https://github.com/OpenRA/OpenRA/pull/12759), [#12885](https://github.com/OpenRA/OpenRA/pull/12885)]
 * Replaced an exception with a debug log message when the game is unable to place a starting unit on a map. [[#12179](https://github.com/OpenRA/OpenRA/pull/12179)]
 * Replaced `WithBuildingExplosion` with footprint support on `Explodes`. Be aware that there is no automatic update rule for this change and it will require manual intervention. [[#12338](https://github.com/OpenRA/OpenRA/pull/12338)]
 * Replaced the `CaptureAmount` setting from `CashTrickler` with a new `GivesCashOnCapture` trait. [[#12358](https://github.com/OpenRA/OpenRA/pull/12358)]
