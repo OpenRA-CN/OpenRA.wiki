@@ -67,3 +67,4 @@ The condition is granted by the `GrantExternalConditionPower` trait on the `IRON
 		OnFireSound: ironcur9.aud
 ```
 
+_TODO: Explain condition levels and other more complicated uses_
