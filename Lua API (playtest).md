@@ -1,4 +1,5 @@
-This is an automatically generated listing of the new Lua map scripting API, generated for playtest-20161001 of OpenRA.
+Failed to enumerate mod search path ^/mods: Directory '/home/travis/.openra/mods' not found.
+This is an automatically generated listing of the new Lua map scripting API, generated for playtest-20170303 of OpenRA.
 
 OpenRA allows custom maps and missions to be scripted using Lua 5.1.
 These scripts run in a sandbox that prevents access to unsafe functions (e.g. OS or file access), and limits the memory and CPU usage of the scripts.
@@ -126,6 +127,7 @@ matching the filter function called as function(CPos cell).</td></tr>
 <tr><td align="right" width="50%"><strong>Actor[] NamedActors { get; }</strong></td><td>Returns a table of all the actors that were specified in the map file.</td></tr>
 <tr><td align="right" width="50%"><strong>CPos RandomCell()</strong></td><td>Returns a random cell inside the visible region of the map.</td></tr>
 <tr><td align="right" width="50%"><strong>CPos RandomEdgeCell()</strong></td><td>Returns a random cell on the visible border of the map.</td></tr>
+<tr><td align="right" width="50%"><strong>string TerrainType(CPos cell)</strong></td><td>Returns the type of the terrain at the target cell.</td></tr>
 <tr><td align="right" width="50%"><strong>WPos TopLeft { get; }</strong></td><td>Returns the location of the top-left corner of the map (assuming zero terrain height).</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Media</th></tr>
@@ -206,10 +208,6 @@ matching the filter function called as function(CPos cell).</td></tr>
 <tr><td align="right" width="50%"><strong>WPos New(int x, int y, int z)</strong></td><td>Create a new WPos with the specified coordinates.</td></tr>
 <tr><td align="right" width="50%"><strong>WPos Zero { get; }</strong></td><td>The world coordinate origin.</td></tr>
 </table>
-<table align="center" width="1024"><tr><th colspan="2" width="1024">WRange</th></tr>
-<tr><td align="right" width="50%"><strong>WDist FromCells(int numCells)</strong></td><td>Create a new WRange by cell distance. DEPRECATED! Will be removed.</td></tr>
-<tr><td align="right" width="50%"><strong>WDist New(int r)</strong></td><td>Create a new WRange. DEPRECATED! Will be removed.</td></tr>
-</table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">WVec</th></tr>
 <tr><td align="right" width="50%"><strong>WVec New(int x, int y, int z)</strong></td><td>Create a new WVec with the specified coordinates.</td></tr>
 <tr><td align="right" width="50%"><strong>WVec Zero { get; }</strong></td><td>The world zero-vector.</td></tr>
@@ -274,6 +272,12 @@ Move to a cell, but stop and attack anything within range on the way. closeEnoug
 <br />
 <b>Requires Traits:</b> IMove, AttackBase
 </td></tr>
+<tr><td width="50%" align="right"><strong>bool CanTarget(Actor targetActor)</strong>
+</td><td>
+Checks if the targeted actor is a valid target for this actor.
+<br />
+<b>Requires Trait:</b> AttackBase
+</td></tr>
 <tr><td width="50%" align="right"><strong>void Demolish(Actor target)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
@@ -311,11 +315,17 @@ Patrol along a set of given waypoints until a condition becomes true. The actor 
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">General</th></tr>
+<tr><td width="50%" align="right"><strong>bool AcceptsCondition(string condition)</strong>
+</td><td>
+Check whether this actor accepts a specific external condition.
+<br />
+<b>Requires Trait:</b> ExternalCondition
+</td></tr>
 <tr><td width="50%" align="right"><strong>bool AcceptsUpgrade(string upgrade)</strong>
 </td><td>
-Check whether this actor accepts a specific upgrade.
+Check whether this actor accepts a specific upgrade. DEPRECATED! Will be removed.
 <br />
-<b>Requires Trait:</b> UpgradeManager
+<b>Requires Trait:</b> ExternalCondition
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool AddTag(string tag)</strong>
 </td><td>
@@ -346,17 +356,30 @@ Remove the actor from the game, without triggering any death notification.
 </td><td>
 The direction that the actor is facing.
 </td></tr>
+<tr><td width="50%" align="right"><strong>void Flash(int duration = 4, Player asPlayer = nil)</strong>
+</td><td>
+Render a target flash on the actor. If set, 'asPlayer'
+defines which player palette to use. Duration is in ticks.
+</td></tr>
+<tr><td width="50%" align="right"><strong>int GrantCondition(string condition, int duration = 0)</strong>
+</td><td>
+Grant an external condition on this actor and return the revocation token.
+Conditions must be defined on an ExternalConditions trait on the actor.
+If duration > 0 the condition will be automatically revoked after the defined number of ticks
+<br />
+<b>Requires Trait:</b> ExternalCondition
+</td></tr>
 <tr><td width="50%" align="right"><strong>void GrantTimedUpgrade(string upgrade, int duration)</strong>
 </td><td>
-Grant a limited-time upgrade to this actor.
+Grant a limited-time upgrade to this actor. DEPRECATED! Will be removed.
 <br />
-<b>Requires Trait:</b> UpgradeManager
+<b>Requires Trait:</b> ExternalCondition
 </td></tr>
 <tr><td width="50%" align="right"><strong>void GrantUpgrade(string upgrade)</strong>
 </td><td>
-Grant an upgrade to this actor.
+Grant an upgrade to this actor. DEPRECATED! Will be removed.
 <br />
-<b>Requires Trait:</b> UpgradeManager
+<b>Requires Trait:</b> ExternalCondition
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool HasProperty(string name)</strong>
 </td><td>
@@ -412,11 +435,17 @@ The player that owns the actor.
 </td><td>
 Remove a tag from the actor. Returns true on success, false otherwise (tag was not present).
 </td></tr>
+<tr><td width="50%" align="right"><strong>void RevokeCondition(int token)</strong>
+</td><td>
+Revoke a condition using the token returned by GrantCondition.
+<br />
+<b>Requires Trait:</b> ExternalCondition
+</td></tr>
 <tr><td width="50%" align="right"><strong>void RevokeUpgrade(string upgrade)</strong>
 </td><td>
-Revoke an upgrade that was previously granted using GrantUpgrade.
+Revoke an upgrade that was previously granted using GrantUpgrade. DEPRECATED! Will be removed.
 <br />
-<b>Requires Trait:</b> UpgradeManager
+<b>Requires Trait:</b> ExternalCondition
 </td></tr>
 <tr><td width="50%" align="right"><strong>void Sell()</strong>
 </td><td>
@@ -515,10 +544,10 @@ Starts the resupplying activity when being on a host building.
 <br />
 <b>Requires Trait:</b> Aircraft
 </td></tr>
-<tr><td width="50%" align="right"><strong>void ReturnToBase(Actor airfield = nil)</strong>
+<tr><td width="50%" align="right"><strong>void ReturnToBase(Actor destination = nil)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
-Return to the base, which is either the airfield given, or an auto-selected one otherwise.
+Return to the base, which is either the destination given, or an auto-selected one otherwise.
 <br />
 <b>Requires Trait:</b> Aircraft
 </td></tr>
@@ -794,10 +823,6 @@ The combined value of units killed by this player.
 <tr><td width="50%" align="right"><strong>string Name { get; }</strong>
 </td><td>
 The player's name.
-</td></tr>
-<tr><td width="50%" align="right"><strong>string Race { get; }</strong>
-</td><td>
-The player's race. (DEPRECATED! Use the `Faction` property.)
 </td></tr>
 <tr><td width="50%" align="right"><strong>int Spawn { get; }</strong>
 </td><td>
