@@ -1,13 +1,13 @@
 This page collates the changelogs from earlier releases.  See [[Changelog]] for the latest (pre-)release and [[Changelog (bleed)]] for development version changes.
 
-Release 20161019
+20161019
 ------------------
 
 * Fixed the game speed option not working correctly in multiplayer. [[#12261](https://github.com/OpenRA/OpenRA/pull/12261)]
 * Fixed a desync caused by GPS in Red Alert. [[#12260](https://github.com/OpenRA/OpenRA/pull/12260)]
 
 
-Release 20161015
+20161015
 ------------------
 
 **General Improvements**
