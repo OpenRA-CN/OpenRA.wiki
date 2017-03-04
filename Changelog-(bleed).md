@@ -20,6 +20,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Fixed stored resources being lost when a refinery is sold. [[#12624](https://github.com/OpenRA/OpenRA/pull/12624)]
 * Fixed weather particle positions when scrolling while paused. [[#12713](https://github.com/OpenRA/OpenRA/pull/12713)]
 * Fixed a game stall when a player disconnects while another player is experiencing connection issues. [[#12677](https://github.com/OpenRA/OpenRA/pull/12677)]
+* Fixed a bug which allowed MCVs to be deployed anywhere. [[#12558](https://github.com/OpenRA/OpenRA/pull/12886)]
 * Added tooltips to map resources. [[#12103](https://github.com/OpenRA/OpenRA/pull/12103)]
 * Added support for HiDPI displays. [[#12501](https://github.com/OpenRA/OpenRA/pull/12501)]
 * Added checks for 64 bit OS, window size and window scale to optional system information collection. [[#12610](https://github.com/OpenRA/OpenRA/pull/12610), [#12649](https://github.com/OpenRA/OpenRA/pull/12649)]
