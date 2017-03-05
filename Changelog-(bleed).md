@@ -2,3 +2,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 
 **Next**
 -------
+
+**General Improvements**
+-------------------------
+* Fixed support powers not being enabled by cheats. [[#12859](https://github.com/OpenRA/OpenRA/pull/12859)]
