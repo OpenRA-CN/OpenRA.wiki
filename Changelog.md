@@ -3,6 +3,10 @@ This is the changelog for the **upcoming stable release**. The [changelog for th
 **Next Playtest**
 -------
 
+**Tiberian Dawn**
+-------
+* Overhauled map pool. [[#12908](https://github.com/OpenRA/OpenRA/pull/12908)]
+
 **Red Alert**
 -------
 * Fixed Spies having no attack sequence. [[#12920](https://github.com/OpenRA/OpenRA/pull/12920)]
