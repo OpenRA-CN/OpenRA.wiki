@@ -1,4 +1,3 @@
-Failed to enumerate mod search path ^/mods: Directory '/home/travis/.openra/mods' not found.
 This is an automatically generated listing of the new Lua map scripting API, generated for playtest-20170304 of OpenRA.
 
 OpenRA allows custom maps and missions to be scripted using Lua 5.1.
