@@ -5,7 +5,7 @@ This is the changelog for the **upcoming stable release**. The [changelog for th
 
 **Tiberian Dawn**
 -------
-* Overhauled map pool. [[#12908](https://github.com/OpenRA/OpenRA/pull/12908)]
+* Overhauled map pool. [[#12908](https://github.com/OpenRA/OpenRA/pull/12908), [#12935](https://github.com/OpenRA/OpenRA/pull/12935)]
 
 **Red Alert**
 -------
