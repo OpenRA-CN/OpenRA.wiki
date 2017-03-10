@@ -6,3 +6,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 **General Improvements**
 -------------------------
 * Fixed support powers not being enabled by cheats. [[#12859](https://github.com/OpenRA/OpenRA/pull/12859)]
+
+**Red Alert**
+-------------------------
+* Changed Turkish Flag outline to blue. [[#12887](https://github.com/OpenRA/OpenRA/pull/12887)]
