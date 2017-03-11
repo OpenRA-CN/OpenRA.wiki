@@ -3,6 +3,10 @@ This is the changelog for the **upcoming stable release**. The [changelog for th
 **Next Playtest**
 -------
 
+**General Improvements**
+-------------------------
+* Fixed an issue that prevented the AI from placing refineries near resource fields. [[#12941](https://github.com/OpenRA/OpenRA/pull/12941)]
+
 **Tiberian Dawn**
 -------
 * Overhauled map pool. [[#12908](https://github.com/OpenRA/OpenRA/pull/12908), [#12935](https://github.com/OpenRA/OpenRA/pull/12935)]
