@@ -11,8 +11,8 @@ This is the changelog for the **upcoming stable release**. The [changelog for th
 -------
 * Fixed Spies having no attack sequence. [[#12920](https://github.com/OpenRA/OpenRA/pull/12920)]
 * Map / Mission changes:
- * Added new MP maps Polar Disorder, Siberian Pass. [[#12933](https://github.com/OpenRA/OpenRA/pull/12933)]
- * Removed MP maps Arctic Triangle Affair, Barren Land, Chokepoint. [[#12933](https://github.com/OpenRA/OpenRA/pull/12933)]
+ * Added new MP maps Opposite Force, Polar Disorder, Siberian Pass, Six Below Zero. [[#12933](https://github.com/OpenRA/OpenRA/pull/12933), [#12942](https://github.com/OpenRA/OpenRA/pull/12942)]
+ * Removed MP maps Arctic Triangle Affair, Barren Land, Chokepoint, Snowy Island. [[#12933](https://github.com/OpenRA/OpenRA/pull/12933, [#12942](https://github.com/OpenRA/OpenRA/pull/12942))]
 
 **Playtest 20170303**
 -------
