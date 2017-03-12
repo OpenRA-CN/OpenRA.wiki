@@ -6,6 +6,7 @@ This is the changelog for the **upcoming stable release**. The [changelog for th
 **General Improvements**
 -------------------------
 * Fixed an issue that prevented the AI from placing refineries near resource fields. [[#12941](https://github.com/OpenRA/OpenRA/pull/12941)]
+* Fixed crash when master server query returns unexpected data. [[#12946](https://github.com/OpenRA/OpenRA/pull/12946)]
 
 **Tiberian Dawn**
 -------
