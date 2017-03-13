@@ -111,5 +111,6 @@ Ideas and brainstorming:
 * Book burning : raid civilian homes for books, burn them with flamethrowers. Builds op story during campaign.
 * http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16504
 * Death metal: Burn churces with the molotov guy from micro while death metal plays in the background
+* Hunger games; one send crates
 
 
