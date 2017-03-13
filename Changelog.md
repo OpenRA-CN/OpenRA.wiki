@@ -11,11 +11,13 @@ This is the changelog for the **upcoming stable release**. The [changelog for th
 **Tiberian Dawn**
 -------
 * Fixed obelisks not dropping targets when they move out of range. [[#12947](https://github.com/OpenRA/OpenRA/pull/12947)]
+* Added 1-cell-wide cliff pieces to all tilesets. [[#12945](https://github.com/OpenRA/OpenRA/pull/12945)]
 * Overhauled map pool. [[#12908](https://github.com/OpenRA/OpenRA/pull/12908), [#12935](https://github.com/OpenRA/OpenRA/pull/12935)]
 
 **Red Alert**
 -------
 * Fixed Spies having no attack sequence. [[#12920](https://github.com/OpenRA/OpenRA/pull/12920)]
+* Added 1-cell-wide cliff pieces to all tilesets. [[#12945](https://github.com/OpenRA/OpenRA/pull/12945)]
 * Balance changes:
  * Increased vision range of Yak and MiG versus gap generation. [[#12951](https://github.com/OpenRA/OpenRA/pull/12951)]
 * Map / Mission changes:
