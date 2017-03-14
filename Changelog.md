@@ -24,6 +24,13 @@ This is the changelog for the **upcoming stable release**. The [changelog for th
  * Added new MP maps Opposite Force, Polar Disorder, Siberian Pass, Six Below Zero. [[#12933](https://github.com/OpenRA/OpenRA/pull/12933), [#12942](https://github.com/OpenRA/OpenRA/pull/12942)]
  * Removed MP maps Arctic Triangle Affair, Barren Land, Chokepoint, Snowy Island. [[#12933](https://github.com/OpenRA/OpenRA/pull/12933, [#12942](https://github.com/OpenRA/OpenRA/pull/12942))]
 
+**Dune 2000**
+--------------
+* Balancing:
+ * Added cloak detection to defenses. [[#12953](https://github.com/OpenRA/OpenRA/pull/12953)]
+ * Increased the cloak detection range of infantry. [[#12953](https://github.com/OpenRA/OpenRA/pull/12953)]
+
+
 **Playtest 20170303**
 -------
 
