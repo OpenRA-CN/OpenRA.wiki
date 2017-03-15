@@ -151,7 +151,7 @@ This is the changelog for the **upcoming stable release**. The [changelog for th
  * Fixed reveal range of chinook husks. [[#12217](https://github.com/OpenRA/OpenRA/pull/12217)]
  * Fixed Spys not detecting other spies. [[#12565](https://github.com/OpenRA/OpenRA/pull/12565)]
  * Gap Generators now actively reduce enemy sight ranges. [[#12690](https://github.com/OpenRA/OpenRA/pull/12690)]
- * Nuclear explosions ignite trees in a larger radius. [[#12467](https://github.com/OpenRA/OpenRA/pull/12467)]
+ * Nuclear explosions burn down trees in a larger radius. [[#12467](https://github.com/OpenRA/OpenRA/pull/12467)]
  * Changed units to be aware of and avoid friendly mines. [[#12337](https://github.com/OpenRA/OpenRA/pull/12337)]
  * Civilians that appear when selling a structure replaced with Technicians. [[#12174](https://github.com/OpenRA/OpenRA/pull/12174)]
  * Aircraft sight is now centered on the ground directly below them. [[#12432](https://github.com/OpenRA/OpenRA/pull/12432)]
