@@ -26,7 +26,7 @@ This is the changelog for the **upcoming stable release**. The [changelog for th
   * Fixed issues with Allies-06a mission script. [[#12842](https://github.com/OpenRA/OpenRA/pull/12842)]
   * Added new MP maps Opposite Force, Polar Disorder, Siberian Pass, Six Below Zero. [[#12933](https://github.com/OpenRA/OpenRA/pull/12933), [#12942](https://github.com/OpenRA/OpenRA/pull/12942)]
   * Removed MP maps Arctic Triangle Affair, Barren Land, Chokepoint, Snowy Island. [[#12933](https://github.com/OpenRA/OpenRA/pull/12933), [#12942](https://github.com/OpenRA/OpenRA/pull/12942)]
-  * Reverted alteration of map Dual Cold Front. [[#12968](https://github.com/OpenRA/OpenRA/pull/12968)]
+  * Reverted: Alteration of map Dual Cold Front. [[#12968](https://github.com/OpenRA/OpenRA/pull/12968)]
 
 **Dune 2000**
 --------------
