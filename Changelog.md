@@ -21,6 +21,7 @@ This is the changelog for the **upcoming stable release**. The [changelog for th
 * Balance changes:
   * Increased vision range of Yak and MiG versus gap generation. [[#12951](https://github.com/OpenRA/OpenRA/pull/12951)]
   * Reverted: Changed units to be aware of and avoid friendly mines. [[#12967](https://github.com/OpenRA/OpenRA/pull/12967)]
+  * Doubled the price and production duration of sandbags, fences and walls. [[#12970](https://github.com/OpenRA/OpenRA/pull/12970)]
 * Map / Mission changes:
   * Fixed issues with Allies-06a mission script. [[#12842](https://github.com/OpenRA/OpenRA/pull/12842)]
   * Added new MP maps Opposite Force, Polar Disorder, Siberian Pass, Six Below Zero. [[#12933](https://github.com/OpenRA/OpenRA/pull/12933), [#12942](https://github.com/OpenRA/OpenRA/pull/12942)]
