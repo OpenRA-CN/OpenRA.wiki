@@ -1,4 +1,4 @@
-OriginalAuthor: blaknite
+Original author: blaknite
 
 Source: https://www.thelanbox.com.au/stories/how-to-be-a-better-openra-player
 
@@ -7,47 +7,48 @@ Joining a session of OpenRA for the first time can be intimidating. Not only are
 
 Hopefully what you learn here will improve your game and make competing with us much more fun. Oh, and if you're an experienced player and have other tips, leave them in the comments below!
 
-##The Very Beginning
+## The Very Beginning
 How the first few minutes play out can make or break your game. If you get it wrong, even by a few seconds or credits, you've opened yourself up to a rush attack. To get you on on the right track:
 
 * Don't waste time moving your MCV around finding the best spot. Resources are always within reach of your starting   location, a pre-game glance at the map and clever placement of your first power-plant usually reveals them. If it does, you know where to place your refinery.
 * Economy is important throughout the whole game and getting a leg up early will set you on a path to victory. Ore fields with mine shafts regenerate ore, you should concentrate on those first. Building a second refinery and then selling it off is a good way to get a second harvester built early and save some cash.
 * Don't rush straight into building units until your economy can support it. Build just enough that you can hold of any early game harassment.
 * If you haven't set starting points manually you can figure out where you are on the map by scrolling until you hit the edge. If you made sure to study the map this can help you find ore and natural defenses early on.
-* Watch your power; if you run out you'll reduce your build speed until you're back in surplus.
+* Watch your power; if you run out you'll reduce your build speed until you're back in surplus. You are able to toggle power-down on buildings that go dark when they have no power.
 * Do some scouting. Surprise attacks suck.
 
-##Your First Expansion
+## Your First Expansion
 The game is always won by the player with the strongest army; to get a strong army you need a strong economy. Base expansion is critical step in winning any game of OpenRA. Here's some tips on base expansion:
 
 * You'll need a war factory and a service depot to build a new MCV.
-* Expand your base to near-by ore fields.
-* Have a pre-built refinery and base defense structure in your queues ready to pop down as soon as you deploy.
+* Expand your base to the next ore fields, send a few units to guard the MCV and keep an eye on it (to prevent sneak attacks).
+* Have a pre-built refinery and base defense structure in your queues ready to pop down as soon as you deploy the MCV.
 * Don't leave your money makers vulnerable.
 * Forward bases are an excellent place for distributing power generation. Don't let one attack cripple your defenses.
 
-##Base Building
+## Base Building
 
 Here's some general tips for base building:
 
 * Place ore refineries as close to ore as possible. The less distance harvesters have to travel the more credits you'll make.
 * Distribute your power around all of your bases
 * Don't put all of your silos in one place. Losing all of your bank at once sucks.
-* If you rely on high tech, build a second tech centre.
+* If you rely on high tech, build a second tech center.
 * Put a scattering of defense at the rear of your base to cover sneak attacks.
 * Use natural defenses to your advantage when building base defenses.
 
-##Combat
+## Combat
 
 Every unit in OpenRA has its counters and that's something you can only learn effectively through experience. What follows is a list of general tips to help you manage your units effectively during combat:
 
-* Force attack is your friend. You can do a lot of damage by forcing artillery and V2 rockets to attack ground (ctrl+click) near where you suspect an enemy to be forming an army or approaching from.
-* Learn the hot-keys for power-toggle, sell and repair. Using the repair option on a vehicle will make it return to the nearest supply depot for repairs.
-* Falling planes will do damage to anything they crash into.
+* Move your units with attack-move (`a+click`) if you want that they destroy anything in their way.
+* Force attack is your friend. You can do a lot of damage by forcing artillery and V2 rockets to attack ground (`ctrl+click`) near where you suspect an enemy to be forming an army or approaching from.
+* Learn the hot-keys for power-toggle, sell and repair. Using the repair option on a vehicle will make it return to the nearest repair depot to repair.
+* Falling planes will do damage to anything they crash into (If you can't rescue your plane anymore, try to crash it into an infantry blob if one is there).
 
 When defending your base there are few things you can do to keep your enemy at bay:
 
-* Group your defensive structures together near natural barriers
+* Group your defensive structures together near natural barriers.
 * Place your anti-aircraft guns on the outskirts of your base to keep aircraft from getting close.
 * Keep a scattering of units to your rear just in case.
 * Ranged attack vehicles like V2 rockets and artillery make for excellent base defense.
@@ -59,11 +60,11 @@ And if you're on the attack here's a few tips to help you cripple your enemy:
 * Take out the power first. Many base defenses require power to operate. You'll also decrease your opponent's build speed.
 * Next take out any construction buildings that may be creating pesky units or defenses.
 
-##Other Tips
+## Other Tips
 
 Like all games, OpenRA has it's quirks; here's a few to look out for:
 
-* Your harvesters are dumb. Keep an eye on them to make sure they are doing their job
+* Your harvesters are dumb. Keep an eye on them to make sure they are doing their job.
 * Every time you issue an order your units will recalculate their pathfinding. Issue an order and leave them to do it.
 * The requirements of every unit are shown on their tooltips.
 * Have a look in the options and study/reassign any hotkeys you find useful.
