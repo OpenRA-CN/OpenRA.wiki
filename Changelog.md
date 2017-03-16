@@ -31,8 +31,8 @@ This is the changelog for the **upcoming stable release**. The [changelog for th
 **Dune 2000**
 --------------
 * Balancing:
- * Added cloak detection to defenses. [[#12953](https://github.com/OpenRA/OpenRA/pull/12953)]
- * Increased the cloak detection range of infantry. [[#12953](https://github.com/OpenRA/OpenRA/pull/12953)]
+  * Added cloak detection to defenses. [[#12953](https://github.com/OpenRA/OpenRA/pull/12953)]
+  * Increased the cloak detection range of infantry. [[#12953](https://github.com/OpenRA/OpenRA/pull/12953)]
 
 
 **Playtest 20170303**
