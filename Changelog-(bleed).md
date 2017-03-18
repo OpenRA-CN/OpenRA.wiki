@@ -7,6 +7,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 -------------------------
 * Fixed support powers not being enabled by cheats. [[#12859](https://github.com/OpenRA/OpenRA/pull/12859)]
 * Fixed units uncloaking when selfhealing or receiving 0 (rounded down) damage. [[#12969](https://github.com/OpenRA/OpenRA/pull/12969)]
+* Added a "Fast" game speed to all mods. [[#12987](https://github.com/OpenRA/OpenRA/pull/12987)]
 
 **Red Alert**
 -------------------------
