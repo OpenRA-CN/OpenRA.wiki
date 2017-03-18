@@ -11,3 +11,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 **Red Alert**
 -------------------------
 * Changed Turkish Flag outline to blue. [[#12887](https://github.com/OpenRA/OpenRA/pull/12887)]
+
+**Dune 2000**
+-------------------------
+* Added missing tiles to arrakis.yaml and fixed the map import. [[#12784](https://github.com/OpenRA/OpenRA/pull/12784)]
