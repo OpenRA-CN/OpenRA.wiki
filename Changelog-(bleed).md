@@ -21,4 +21,5 @@ This is the **changelog for the development branch** not the [changelog for the 
 
 **Engine / Modding**
 -------------------------
+* Added a note about EnemyWatcher being required for On(Player)Discovered. [[#12989](https://github.com/OpenRA/OpenRA/pull/12989)]
 * Removed the dead ActorGroupProxy trait. [[#12860](https://github.com/OpenRA/OpenRA/pull/12860)]
