@@ -15,3 +15,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 **Dune 2000**
 -------------------------
 * Added missing tiles to arrakis.yaml and fixed the map import. [[#12784](https://github.com/OpenRA/OpenRA/pull/12784)]
+
+**Engine / Modding**
+-------------------------
+* Removed the dead ActorGroupProxy trait. [[#12860](https://github.com/OpenRA/OpenRA/pull/12860)]
