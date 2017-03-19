@@ -21,5 +21,6 @@ This is the **changelog for the development branch** not the [changelog for the 
 
 **Engine / Modding**
 -------------------------
+* Fixed contrails geting rendered between loading in and loading out position. [[#12882](https://github.com/OpenRA/OpenRA/pull/12882)]
 * Added a note about EnemyWatcher being required for On(Player)Discovered. [[#12989](https://github.com/OpenRA/OpenRA/pull/12989)]
 * Removed the dead ActorGroupProxy trait. [[#12860](https://github.com/OpenRA/OpenRA/pull/12860)]
