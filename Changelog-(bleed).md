@@ -26,3 +26,4 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Added a note about EnemyWatcher being required for On(Player)Discovered. [[#12989](https://github.com/OpenRA/OpenRA/pull/12989)]
 * Removed the dead ActorGroupProxy trait. [[#12860](https://github.com/OpenRA/OpenRA/pull/12860)]
 * Fixed GrantConditionOnPrerequisite not refreshing when the actor's owner changes.[[#12981](https://github.com/OpenRA/OpenRA/pull/12981)]
+* Improved Lua scripting documentation for Reinforce & ReinforceWithTransport. [[#12986](https://github.com/OpenRA/OpenRA/pull/12986)]
