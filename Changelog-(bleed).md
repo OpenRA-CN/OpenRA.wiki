@@ -28,3 +28,4 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Removed the dead ActorGroupProxy trait. [[#12860](https://github.com/OpenRA/OpenRA/pull/12860)]
 * Fixed GrantConditionOnPrerequisite not refreshing when the actor's owner changes.[[#12981](https://github.com/OpenRA/OpenRA/pull/12981)]
 * Improved Lua scripting documentation for Reinforce & ReinforceWithTransport. [[#12986](https://github.com/OpenRA/OpenRA/pull/12986)]
+* Implement airburst support to Bullet. [[#12634](https://github.com/OpenRA/OpenRA/pull/12634)]
