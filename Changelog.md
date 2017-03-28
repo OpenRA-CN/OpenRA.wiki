@@ -24,6 +24,7 @@ This is the changelog for the **upcoming stable release**. The [changelog for th
   * Doubled the price and production duration of sandbags, fences and walls. [[#12970](https://github.com/OpenRA/OpenRA/pull/12970)]
 * Map / Mission changes:
   * Fixed issues with Allies-06a mission script. [[#12842](https://github.com/OpenRA/OpenRA/pull/12842)]
+  * Fixed tile errors on Minor Pressure, Vihaan Lunta and Ensio Kaivo. [[#12997](https://github.com/OpenRA/OpenRA/pull/12997)]
   * Added new MP maps Opposite Force, Polar Disorder, Siberian Pass, Six Below Zero. [[#12933](https://github.com/OpenRA/OpenRA/pull/12933), [#12942](https://github.com/OpenRA/OpenRA/pull/12942)]
   * Removed MP maps Arctic Triangle Affair, Barren Land, Chokepoint, Snowy Island. [[#12933](https://github.com/OpenRA/OpenRA/pull/12933), [#12942](https://github.com/OpenRA/OpenRA/pull/12942)]
   * Reverted: Alteration of map Dual Cold Front. [[#12968](https://github.com/OpenRA/OpenRA/pull/12968)]
