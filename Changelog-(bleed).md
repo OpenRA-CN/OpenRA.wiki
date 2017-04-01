@@ -31,3 +31,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Added airburst support to `Bullet`. [[#12634](https://github.com/OpenRA/OpenRA/pull/12634)]
 * Improved Lua scripting documentation for `Reinforce` & `ReinforceWithTransport`. [[#12986](https://github.com/OpenRA/OpenRA/pull/12986)]
 * Removed the dead `ActorGroupProxy` trait. [[#12860](https://github.com/OpenRA/OpenRA/pull/12860)]
+
+**Packaging**
+-------------
+* Added mod selection to the Windows game launcher script in preparation of the modchooser removal. [[#13033](https://github.com/OpenRA/OpenRA/pull/13033)]
