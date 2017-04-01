@@ -17,6 +17,7 @@ This is the changelog for the **upcoming stable release**. The [changelog for th
 **Red Alert**
 -------
 * Fixed Spies having no attack sequence. [[#12920](https://github.com/OpenRA/OpenRA/pull/12920)]
+* Fixed vision range of aircraft husks versus gap generation. [[#13031](https://github.com/OpenRA/OpenRA/pull/13031)]
 * Added 1-cell-wide cliff pieces to all tilesets. [[#12945](https://github.com/OpenRA/OpenRA/pull/12945)]
 * Balance changes:
   * Increased vision range of Yak and MiG versus gap generation. [[#12951](https://github.com/OpenRA/OpenRA/pull/12951)]
