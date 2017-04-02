@@ -27,6 +27,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 -------------------------
 * Fixed contrails geting rendered between loading in and loading out position. [[#12882](https://github.com/OpenRA/OpenRA/pull/12882)]
 * Fixed `GrantConditionOnPrerequisite` not refreshing when the actor's owner changes.[[#12981](https://github.com/OpenRA/OpenRA/pull/12981)]
+* Fixed stack traces not resolving debug symbols. [[#12888](https://github.com/OpenRA/OpenRA/pull/12888)]
 * Added a note about `EnemyWatcher` being required for `On(Player)Discovered`. [[#12989](https://github.com/OpenRA/OpenRA/pull/12989)]
 * Added airburst support to `Bullet`. [[#12634](https://github.com/OpenRA/OpenRA/pull/12634)]
 * Improved Lua scripting documentation for `Reinforce` & `ReinforceWithTransport`. [[#12986](https://github.com/OpenRA/OpenRA/pull/12986)]
