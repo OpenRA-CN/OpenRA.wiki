@@ -36,6 +36,9 @@ This is the changelog for the **upcoming stable release**. The [changelog for th
   * Added cloak detection to defenses. [[#12953](https://github.com/OpenRA/OpenRA/pull/12953)]
   * Increased the cloak detection range of infantry. [[#12953](https://github.com/OpenRA/OpenRA/pull/12953)]
 
+**Lua API**
+------------
+* Fixed aircraft not being able to perform the `Hunt` activity. [[#13020](https://github.com/OpenRA/OpenRA/pull/13020)]
 
 **Playtest 20170303**
 -------
