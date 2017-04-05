@@ -12,6 +12,7 @@ This is the changelog for the **upcoming stable release**. The [changelog for th
 -------
 * Fixed obelisks not dropping targets when they move out of range. [[#12947](https://github.com/OpenRA/OpenRA/pull/12947)]
 * Added 1-cell-wide cliff pieces to all tilesets. [[#12945](https://github.com/OpenRA/OpenRA/pull/12945)]
+* Added a lot of maps. [[#13019](https://github.com/OpenRA/OpenRA/pull/13019)]
 * Changed balance:
   * Lowered vision range for the MLRS and artillery from 8 cells to 5. [[#13042](https://github.com/OpenRA/OpenRA/pull/13042)]
 * Overhauled map pool. [[#12908](https://github.com/OpenRA/OpenRA/pull/12908), [#12935](https://github.com/OpenRA/OpenRA/pull/12935)]
