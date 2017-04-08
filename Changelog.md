@@ -1,6 +1,6 @@
 This is the changelog for the **upcoming stable release**. The [changelog for the development branch](Changelog (bleed)) can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
-**Next Playtest**
+**Playtest 20170408**
 -------
 
 **General Improvements**
