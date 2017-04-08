@@ -35,6 +35,7 @@ This is the changelog for the **upcoming stable release**. The [changelog for th
 
 **Dune 2000**
 --------------
+* Fixed a crash when a harvester died at the same moment it was being picked up by a carryall. [[#13079](https://github.com/OpenRA/OpenRA/pull/13079)]
 * Balancing:
   * Added cloak detection to defenses. [[#12953](https://github.com/OpenRA/OpenRA/pull/12953)]
   * Increased the cloak detection range of infantry. [[#12953](https://github.com/OpenRA/OpenRA/pull/12953)]
