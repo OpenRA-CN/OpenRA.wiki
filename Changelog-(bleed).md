@@ -15,6 +15,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 **Red Alert**
 -------------------------
 * Fixed that 'Real tough guy' difficulty didn't fit the UI. [[#12982](https://github.com/OpenRA/OpenRA/pull/12982)]
+* Updated map 'Behind the Veil'. [[#13083](https://github.com/OpenRA/OpenRA/pull/13083)]
 * Changed Turkish Flag outline to blue. [[#12887](https://github.com/OpenRA/OpenRA/pull/12887)]
 
 **Dune 2000**
