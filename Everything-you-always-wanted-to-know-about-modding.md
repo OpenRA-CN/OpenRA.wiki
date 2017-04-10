@@ -4,7 +4,7 @@ Here are some informations, links, tutorials that you might need to know before 
 First of all, you must have installed OpenRA.
 There are three kind of versions you might be interested in:
 - the official release, always available from here: http://openra.net.
-- the playtest (recommanded), which is a pre-compiled development version: http://openra.net/download/ 
+- the playtest (recommended), which is a pre-compiled development version: http://openra.net/download/ 
 
 More information about the installation can be found [here](https://github.com/OpenRA/OpenRA/wiki/Installation).
 
