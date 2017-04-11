@@ -13,6 +13,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Changed the sort order of in-progress games in the multiplayer browser to ascending by play time. [[#12973](https://github.com/OpenRA/OpenRA/pull/12973)]
 * Unified all ingame message prefixes. [[#12974](https://github.com/OpenRA/OpenRA/pull/12974)]
 * Aircraft flying in circles are considered idle now. [[#13021](https://github.com/OpenRA/OpenRA/pull/13021)]
+* When changing rally point with the ctrl key pressed, primary building is set if it is the only building of its type selected. [[#12977](https://github.com/OpenRA/OpenRA/pull/12977)]
 
 **Red Alert**
 -------------------------
