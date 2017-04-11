@@ -44,3 +44,4 @@ This is the **changelog for the development branch** not the [changelog for the 
 -------------
 * Added mod selection to the Windows game launcher script in preparation of the modchooser removal. [[#13033](https://github.com/OpenRA/OpenRA/pull/13033)]
 * Overhauled launch-game.sh used for launching in OS X/Linux/POSIX systems. [[#12992](https://github.com/OpenRA/OpenRA/pull/12992)]
+* Removed `.oramod` and `.orarep` file type handlers from Windows and Linux. [[#12909](https://github.com/OpenRA/OpenRA/pull/12909)]
