@@ -26,6 +26,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 -------------------------
 * Added missing tiles to arrakis.yaml and fixed the map import. [[#12784](https://github.com/OpenRA/OpenRA/pull/12784)]
 * Added Ordos missions from the original game: 2a and 2b. [[#12880](https://github.com/OpenRA/OpenRA/pull/12880), [#13047](https://github.com/OpenRA/OpenRA/pull/13047)]
+* Added Atreides mission 5 from the original game. [[#12785](https://github.com/OpenRA/OpenRA/pull/12785)]
 * Added new maps from the original game: Arakeen, Leto's Erg, Thufir's Point, Carthag and Mauddib's Cave. [[#12900](https://github.com/OpenRA/OpenRA/pull/12900), [#12904](https://github.com/OpenRA/OpenRA/pull/12904), [#12903](https://github.com/OpenRA/OpenRA/pull/12903), [#12901](https://github.com/OpenRA/OpenRA/pull/12901), [#12902](https://github.com/OpenRA/OpenRA/pull/12902)]
 * Removed Sonic Tanks' immunity to other friendly Sonic Tanks. [[#13024](https://github.com/OpenRA/OpenRA/pull/13024)]
 
