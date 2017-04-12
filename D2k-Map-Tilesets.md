@@ -225,6 +225,7 @@ Remember to add .R8 (tileset format) to import a map correctly. Example (Mission
 		</TR>
 	</TBODY>
 </TABLE>
+
 # Multiplayer Map Tilesets:
 <TABLE FRAME=VOID CELLSPACING=0 COLS=2 RULES=NONE BORDER=0>
 	<COLGROUP><COL WIDTH=158><COL WIDTH=148></COLGROUP>
