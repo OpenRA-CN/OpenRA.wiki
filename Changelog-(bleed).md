@@ -22,6 +22,10 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Updated maps 'Behind the Veil' and 'Tandem'. [[#13083](https://github.com/OpenRA/OpenRA/pull/13083), [#13085](https://github.com/OpenRA/OpenRA/pull/13085)]
 * Changed Turkish Flag outline to blue. [[#12887](https://github.com/OpenRA/OpenRA/pull/12887)]
 
+**Tiberian Dawn**
+-------------------------
+* Changed Commando target scan radius from 6 to 8 so it will fire at maximum range when attack moving. [[#13056](https://github.com/OpenRA/OpenRA/pull/13056)]
+
 **Dune 2000**
 -------------------------
 * Added missing tiles to arrakis.yaml and fixed the map import. [[#12784](https://github.com/OpenRA/OpenRA/pull/12784)]
