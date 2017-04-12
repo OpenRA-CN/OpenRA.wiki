@@ -10,6 +10,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Fixed not being able to connect to a server with a map containing bogus custom rules. [[#12976](https://github.com/OpenRA/OpenRA/pull/12976)]
 * Fixed pre-damaged bridge tiles visually transforming to undamaged ones. [[#13089](https://github.com/OpenRA/OpenRA/pull/13089)]
 * Added a "Fast" game speed to all mods. [[#12987](https://github.com/OpenRA/OpenRA/pull/12987)]
+* Added new 'Scroll-zoom Modifier' option `None` for simpler/faster zooming. [[#13066](https://github.com/OpenRA/OpenRA/pull/13066)]
 * Changed the sort order of in-progress games in the multiplayer browser to ascending by play time. [[#12973](https://github.com/OpenRA/OpenRA/pull/12973)]
 * Unified all ingame message prefixes. [[#12974](https://github.com/OpenRA/OpenRA/pull/12974)]
 * Aircraft flying in circles are considered idle now. [[#13021](https://github.com/OpenRA/OpenRA/pull/13021)]
