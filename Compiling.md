@@ -68,7 +68,7 @@ Using the PowerShell script (**make.cmd**):
 * Run **make.cmd** and choose the `all` option.
 * Run the created `OpenRA.exe`
 
-If you want to actually play with this self-compiled version, run **make.cmd** with the `version` option.  If you have downnloaded the source tarball/.zip instead of using git, add the appropriate version string like this: `make.cmd version release-yyyymmdd`.
+If you want to actually play with this self-compiled version, run **make.cmd** with the `version` option.  If you have downloaded the source tarball/.zip instead of using git, add the appropriate version string like this: `make.cmd version release-yyyymmdd`.
 
 ### Linux/Mac
 OpenRA uses several external libraries to provide low-level functionality.  Most systems will already include these, but if OpenRA fails to compile or run then you should make sure that these are available:
