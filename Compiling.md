@@ -93,7 +93,7 @@ From a terminal in the OpenRA source directory:
 * Run the game with:
 `launch-game.sh` or `mono --debug OpenRA.Game.exe`
 
-* If you want to actually play with this self-compiled version, run `make version`. If you have downnloaded the source tarball/.zip instead of using git, add the appropriate version string like this: `make version VERSION=release-yyyymmdd`.
+* If you want to actually play with this self-compiled version, run `make version`. If you have downloaded the source tarball/.zip instead of using git, add the appropriate version string like this: `make version VERSION=release-yyyymmdd`.
 
 *Note:* You can also change [settings](Settings) via command-line parameters like `Game.Mod=ra`.
 
