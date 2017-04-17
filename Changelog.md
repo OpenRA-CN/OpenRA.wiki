@@ -7,6 +7,10 @@ This is the changelog for the **upcoming stable release**. The [changelog for th
 -------
 * Fixed allies06a ('Cripple Iron Curtain') freezing when yaks try to attack camo pillboxes. [[#13102](https://github.com/OpenRA/OpenRA/pull/13102)]
 
+**Engine / Modding**
+---------------------
+
+* Added a hidden `DisableWindowsDPIScaling` graphics option to disable DPI scaling on Windows. [[#13127](https://github.com/OpenRA/OpenRA/pull/13127)]
 
 **Playtest 20170408**
 -------
