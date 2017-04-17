@@ -3,6 +3,10 @@ This is the changelog for the **upcoming stable release**. The [changelog for th
 **Release**
 -------
 
+**General Improvements**
+-------------------------
+* Fixed a potential crash when aircraft try to return to an airfield/helipad. [[#13148](https://github.com/OpenRA/OpenRA/pull/13148)]
+
 **Red Alert**
 -------
 * Fixed allies06a ('Cripple Iron Curtain') freezing when yaks try to attack camo pillboxes. [[#13102](https://github.com/OpenRA/OpenRA/pull/13102)]
