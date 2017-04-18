@@ -43,6 +43,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 -------------------------
 * Fixed contrails geting rendered between loading in and loading out position. [[#12882](https://github.com/OpenRA/OpenRA/pull/12882)]
 * Fixed `GrantConditionOnPrerequisite` not refreshing when the actor's owner changes.[[#12981](https://github.com/OpenRA/OpenRA/pull/12981)]
+* Fixed that actors could perform actions other than moving while inside a tunnel. [[#13149](https://github.com/OpenRA/OpenRA/pull/13149)]
 * Fixed stack traces not resolving debug symbols. [[#12888](https://github.com/OpenRA/OpenRA/pull/12888)]
 * Fix duplicate muzzle rendering. [[#13088](https://github.com/OpenRA/OpenRA/pull/13088)]
 * Fixed `VeteranProductionIcons` overlay not being removed when the prerequisite is removed. [[#13117](https://github.com/OpenRA/OpenRA/pull/13117)]
