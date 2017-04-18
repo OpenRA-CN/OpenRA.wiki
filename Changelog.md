@@ -10,6 +10,7 @@ This is the changelog for the **upcoming stable release**. The [changelog for th
 **Red Alert**
 -------
 * Fixed allies06a ('Cripple Iron Curtain') freezing when yaks try to attack camo pillboxes. [[#13102](https://github.com/OpenRA/OpenRA/pull/13102)]
+* Fixed mapping errors on several of the newly added maps. [[#13123](https://github.com/OpenRA/OpenRA/pull/13123)]
 
 **Engine / Modding**
 ---------------------
