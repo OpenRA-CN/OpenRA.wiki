@@ -29,6 +29,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 **Tiberian Dawn**
 -------------------------
 * Changed Commando target scan radius from 6 to 8 so it will fire at maximum range when attack moving. [[#13056](https://github.com/OpenRA/OpenRA/pull/13056)]
+* Increased the flame infantry attack spread from 341 to 468. [[#13139](https://github.com/OpenRA/OpenRA/pull/13139)]
 
 **Dune 2000**
 -------------------------
