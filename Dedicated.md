@@ -28,8 +28,6 @@ You can:
 * Use `Server.EnableSingleplayer=true` to allow people to play just by themselves against bots on your server.
 * Specify a password for your server with `Server.Password=PASSWORD`
 * Create a blacklist containing IP addresses which are forbidden to join the server by using `Server.Ban=IP1,IP2,IP3,...,IPn`
-* Configure a timeout after which started games have to be completed using `Server.TimeOut=value`,
-where `value` is a digit in milliseconds (1000 milliseconds = 1 second).
 
 On Linux, you can find a complete list of server options in the `openra.6` man-page.
 
