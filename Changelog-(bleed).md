@@ -16,9 +16,8 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Added additional logging when downloaded content extraction fails. [[#13119](https://github.com/OpenRA/OpenRA/pull/13119)]
 * Added tooltips to the production statistics. [[#13007](https://github.com/OpenRA/OpenRA/pull/13007)]
 * Changed the sort order of in-progress games in the multiplayer browser to ascending by play time. [[#12973](https://github.com/OpenRA/OpenRA/pull/12973)]
-* Unified all ingame message prefixes. [[#12974](https://github.com/OpenRA/OpenRA/pull/12974)]
-* Aircraft flying in circles are considered idle now. [[#13021](https://github.com/OpenRA/OpenRA/pull/13021)]
-* When changing rally point with the ctrl key pressed, primary building is set if it is the only building of its type selected. [[#12977](https://github.com/OpenRA/OpenRA/pull/12977)]
+* Changed all ingame message prefixes to be more consistent. [[#12974](https://github.com/OpenRA/OpenRA/pull/12974)]
+* Changed also setting the primary building when setting a rallypoint while holding the CTRL key. [[#12977](https://github.com/OpenRA/OpenRA/pull/12977)]
 
 **Red Alert**
 -------------------------
@@ -44,8 +43,11 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Fixed `GrantConditionOnPrerequisite` not refreshing when the actor's owner changes.[[#12981](https://github.com/OpenRA/OpenRA/pull/12981)]
 * Fixed that actors could perform actions other than moving while inside a tunnel. [[#13149](https://github.com/OpenRA/OpenRA/pull/13149)]
 * Fixed stack traces not resolving debug symbols. [[#12888](https://github.com/OpenRA/OpenRA/pull/12888)]
-* Fix duplicate muzzle rendering. [[#13088](https://github.com/OpenRA/OpenRA/pull/13088)]
+* Fixed duplicate muzzle rendering. [[#13088](https://github.com/OpenRA/OpenRA/pull/13088)]
 * Fixed `VeteranProductionIcons` overlay not being removed when the prerequisite is removed. [[#13117](https://github.com/OpenRA/OpenRA/pull/13117)]
+* Fixed armaments blocking the use of other armaments in `AttackGarrisoned`. [[#13110](https://github.com/OpenRA/OpenRA/pull/13110)]
+* Fixed harvesters harvesting resources from underground. [[#13160](https://github.com/OpenRA/OpenRA/pull/13160)]
+* Fixed mobile units not returning to the ground layer when becoming idle. [[#13159](https://github.com/OpenRA/OpenRA/pull/13159)]
 * Added `WithTurretedAttackAnimation` trait. [[#13143](https://github.com/OpenRA/OpenRA/pull/13143)]
 * Added an `Offset` property to `SpawnActorOnDeath`. [[#13106](https://github.com/OpenRA/OpenRA/pull/13106)]
 * Added a note about `EnemyWatcher` being required for `On(Player)Discovered`. [[#12989](https://github.com/OpenRA/OpenRA/pull/12989)]
@@ -56,12 +58,10 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Added `ChangesTerrain` trait to allow map overlay actors to change the terrain type. [[#11774](https://github.com/OpenRA/OpenRA/pull/11774)]
 * Added support for mods to customize the URLs used for ingame news, master server and map repository access. [[#13141](https://github.com/OpenRA/OpenRA/pull/13141)]
 * Added support for customizing the `LightPaletteRotator` trait. [[#13161](https://github.com/OpenRA/OpenRA/pull/13161)]
+* Changed aircraft flying in circles to be considered idle. [[#13021](https://github.com/OpenRA/OpenRA/pull/13021)]
 * Improved Lua scripting documentation for `Reinforce` & `ReinforceWithTransport`. [[#12986](https://github.com/OpenRA/OpenRA/pull/12986)]
 * Renamed `SupplyTruck` and `AcceptsSupplies` traits to `DeliversCash` and `AcceptsDeliveredCash`, respectively, while adding stance and type support. [[#13000](https://github.com/OpenRA/OpenRA/pull/13000)]
 * Removed the dead `ActorGroupProxy` trait. [[#12860](https://github.com/OpenRA/OpenRA/pull/12860)]
-* Fixed armaments blocking the use of other armaments in `AttackGarrisoned`. [[#13110](https://github.com/OpenRA/OpenRA/pull/13110)]
-* Fixed harvesters harvesting resources from underground. [[#13160](https://github.com/OpenRA/OpenRA/pull/13160)]
-* Mobile units are forced to return to the ground layer when becoming idle now. [[#13159](https://github.com/OpenRA/OpenRA/pull/13159)]
 
 **Packaging**
 -------------
