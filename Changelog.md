@@ -43,7 +43,7 @@ This is the changelog for the **current stable release**. The [changelog for the
 * Added 1-cell-wide cliff pieces to all tilesets. [[#12945](https://github.com/OpenRA/OpenRA/pull/12945)]
 * Changed sprite of Mobile SAM missile back to regular SAM missile. [[#12801](https://github.com/OpenRA/OpenRA/pull/12801)]
 * Changed the shellmap to a static background. [[#12465](https://github.com/OpenRA/OpenRA/pull/12465)]
-* Overhauled map pool. [[#12052](https://github.com/OpenRA/OpenRA/pull/12052), [#12798](https://github.com/OpenRA/OpenRA/pull/12798), [#12908](https://github.com/OpenRA/OpenRA/pull/12908), [#12935](https://github.com/OpenRA/OpenRA/pull/12935), [#13019](https://github.com/OpenRA/OpenRA/pull/13019)]
+* Overhauled map pool with many new and improved maps. [[#12052](https://github.com/OpenRA/OpenRA/pull/12052), [#12798](https://github.com/OpenRA/OpenRA/pull/12798), [#12908](https://github.com/OpenRA/OpenRA/pull/12908), [#12935](https://github.com/OpenRA/OpenRA/pull/12935), [#13019](https://github.com/OpenRA/OpenRA/pull/13019), [#13166](https://github.com/OpenRA/OpenRA/pull/13166)]
 * Balance changes [[#12536](https://github.com/OpenRA/OpenRA/pull/12536), [#12562](https://github.com/OpenRA/OpenRA/pull/12562), [#12217](https://github.com/OpenRA/OpenRA/pull/12217), [#12697](https://github.com/OpenRA/OpenRA/pull/12697), [#12432](https://github.com/OpenRA/OpenRA/pull/12432), [#12838](https://github.com/OpenRA/OpenRA/pull/12838)]:
   * Added stealth detection to Temple of Nod.
   * Destroyed vehicles take longer to disappear.
