@@ -60,6 +60,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Removed the dead `ActorGroupProxy` trait. [[#12860](https://github.com/OpenRA/OpenRA/pull/12860)]
 * Fixed armaments blocking the use of other armaments in `AttackGarrisoned`. [[#13110](https://github.com/OpenRA/OpenRA/pull/13110)]
 * Fixed harvesters harvesting resources from underground. [[#13160](https://github.com/OpenRA/OpenRA/pull/13160)]
+* Mobile units are forced to return to the ground layer when becoming idle now. [[#13159](https://github.com/OpenRA/OpenRA/pull/13159)]
 
 **Packaging**
 -------------
