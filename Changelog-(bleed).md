@@ -63,7 +63,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Added support for customizing the `LightPaletteRotator` trait. [[#13161](https://github.com/OpenRA/OpenRA/pull/13161)]
 * Changed aircraft flying in circles to be considered idle. [[#13021](https://github.com/OpenRA/OpenRA/pull/13021)]
 * Improved Lua scripting documentation for `Reinforce` & `ReinforceWithTransport`. [[#12986](https://github.com/OpenRA/OpenRA/pull/12986)]
-* Improved condition system. [[#13074](https://github.com/OpenRA/OpenRA/pull/13074)]
+* Improved condition system. [[#13074](https://github.com/OpenRA/OpenRA/pull/13074), [#13134](https://github.com/OpenRA/OpenRA/pull/13134)]
 * Renamed `SupplyTruck` and `AcceptsSupplies` traits to `DeliversCash` and `AcceptsDeliveredCash`, respectively, while adding stance and type support. [[#13000](https://github.com/OpenRA/OpenRA/pull/13000)]
 * Removed the dead `ActorGroupProxy` trait. [[#12860](https://github.com/OpenRA/OpenRA/pull/12860)]
 * Removed support for loading .oramod files, and loading mods from the support directory. [[#13049](https://github.com/OpenRA/OpenRA/pull/13049)]
