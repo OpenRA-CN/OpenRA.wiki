@@ -27,6 +27,12 @@ Graphics:
 	WindowedSize: 1440,900
 ```
 
+### Disable Windows DPI Scaling
+```yaml
+Graphics:
+	DisableWindowsDPIScaling: True
+```
+
 ### Tweak the time for perf.log output
 ```yaml
 Debug:
