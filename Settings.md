@@ -30,7 +30,7 @@ Graphics:
 ### Tweak the time for perf.log output
 ```yaml
 Debug:
-	LongTickThreshold: 0.001
+	LongTickThresholdMs: 1
 ```
 
 ### Show incompatible games in server browser
