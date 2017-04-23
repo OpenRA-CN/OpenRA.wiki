@@ -67,6 +67,9 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Renamed `SupplyTruck` and `AcceptsSupplies` traits to `DeliversCash` and `AcceptsDeliveredCash`, respectively, while adding stance and type support. [[#13000](https://github.com/OpenRA/OpenRA/pull/13000)]
 * Removed the dead `ActorGroupProxy` trait. [[#12860](https://github.com/OpenRA/OpenRA/pull/12860)]
 * Removed support for loading .oramod files, and loading mods from the support directory. [[#13049](https://github.com/OpenRA/OpenRA/pull/13049)]
+* Reworked line build logic with condition granting and segment features (see `LineBuild`, `GrantConditionOnLineBuildDirection`, `LineBuildSegmentExternalCondition`, & the [TS mod laser fence](https://github.com/OpenRA/OpenRA/pull/13025/commits/0ddb63111723db70e4fc77f51e7ff962539392f4)). [[#13025](https://github.com/OpenRA/OpenRA/pull/13025)]
+* Added `EnergyWall` trait for temporary barriers that cause damage when activated. [[#13025](https://github.com/OpenRA/OpenRA/pull/13025)]
+* Added support for granting a condition while the make animation plays. [[#13025](https://github.com/OpenRA/OpenRA/pull/13025)]
 
 **Packaging**
 -------------
