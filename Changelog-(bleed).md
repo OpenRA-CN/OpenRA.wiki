@@ -79,6 +79,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Added support for granting a condition while the make animation plays. [[#13025](https://github.com/OpenRA/OpenRA/pull/13025)]
 * Disallowed attacking from tunnels and from underground. [[#12924](https://github.com/OpenRA/OpenRA/pull/12924)]
 * Added Reject field to RejectsOrders for blacklisting orders.[[#13202](https://github.com/OpenRA/OpenRA/pull/13202)]
+* Refactored some logic to remove `IDisable` in favor of condition-based solutions (work in progress). [[#12955](https://github.com/OpenRA/OpenRA/pull/12955)]
 
 **Packaging**
 -------------
