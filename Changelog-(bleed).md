@@ -20,6 +20,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Added additional logging when downloaded content extraction fails. [[#13119](https://github.com/OpenRA/OpenRA/pull/13119)]
 * Added tooltips to the production statistics. [[#13007](https://github.com/OpenRA/OpenRA/pull/13007)]
 * Changed the sort order of in-progress games in the multiplayer browser to ascending by play time. [[#12973](https://github.com/OpenRA/OpenRA/pull/12973)]
+* Changed lobby so hosts can change Team and Spawn of any player. [[#13002](https://github.com/OpenRA/OpenRA/pull/13002)]
 * Changed all ingame message prefixes to be more consistent. [[#12974](https://github.com/OpenRA/OpenRA/pull/12974)]
 * Changed also setting the primary building when setting a rallypoint while holding the CTRL key. [[#12977](https://github.com/OpenRA/OpenRA/pull/12977)]
 * Replaced the mod chooser with a dedicated content manager. [[#13049](https://github.com/OpenRA/OpenRA/pull/13049), [#13172](https://github.com/OpenRA/OpenRA/pull/13172), [#13133](https://github.com/OpenRA/OpenRA/pull/13133)]
