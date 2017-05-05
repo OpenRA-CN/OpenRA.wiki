@@ -86,6 +86,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Disallowed attacking from tunnels and from underground. [[#12924](https://github.com/OpenRA/OpenRA/pull/12924)]
 * Added Reject field to RejectsOrders for blacklisting orders.[[#13202](https://github.com/OpenRA/OpenRA/pull/13202)]
 * Refactored some logic to remove `IDisable` in favor of condition-based solutions (work in progress). [[#12955](https://github.com/OpenRA/OpenRA/pull/12955)]
+* Fixed `RangeMultiplier` regression. [[#13219](https://github.com/OpenRA/OpenRA/pull/13219)]
 
 **Packaging**
 -------------
