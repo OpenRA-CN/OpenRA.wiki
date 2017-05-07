@@ -13,6 +13,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Fixed pre-damaged bridge tiles visually transforming to undamaged ones. [[#13089](https://github.com/OpenRA/OpenRA/pull/13089)]
 * Fixed lost players being able to pause the game. [[#13050](https://github.com/OpenRA/OpenRA/pull/13050)]
 * Fixed that global chat name was reset when connecting. [[#12971](https://github.com/OpenRA/OpenRA/pull/12971)]
+* Fixed pathfinding when units leave a repair depot. [[#13093](https://github.com/OpenRA/OpenRA/pull/13093)]
 * Added a "Fast" game speed to all mods. [[#12987](https://github.com/OpenRA/OpenRA/pull/12987)]
 * Added error dialogue if saving a map in the editor failed. [[#13150](https://github.com/OpenRA/OpenRA/pull/13150)]
 * Added tooltip to Lobby Map title. [[#13005](https://github.com/OpenRA/OpenRA/pull/13005)]
