@@ -92,6 +92,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Added Reject field to RejectsOrders for blacklisting orders.[[#13202](https://github.com/OpenRA/OpenRA/pull/13202)]
 * Refactored some logic to remove `IDisable` in favor of condition-based solutions (work in progress). [[#12955](https://github.com/OpenRA/OpenRA/pull/12955), [#12996](https://github.com/OpenRA/OpenRA/pull/12996)]
 * Fixed `RangeMultiplier` regression. [[#13219](https://github.com/OpenRA/OpenRA/pull/13219)]
+* Rescaled isometric world coordinates to measure 1024 along the cell axes. [[#13253](https://github.com/OpenRA/OpenRA/pull/13253)]
 
 **Packaging**
 -------------
