@@ -31,6 +31,8 @@ You can:
 
 On Linux, you can find a complete list of server options in the `openra.6` man-page.
 
+Looking at [launch-dedicated.sh](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.sh) or [launch-dedicated.cmd](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.cmd) might also give an idea of the possible settings and how they are to be used. 
+
 ### Message of the Day
 You can add a MotD on your server.
 Create the file `motd.txt` in the OpenRA Support Directory:
