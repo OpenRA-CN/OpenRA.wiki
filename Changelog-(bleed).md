@@ -7,21 +7,16 @@ This is the **changelog for the development branch** not the [changelog for the 
 -------------------------
 * Fixed support powers not being enabled by cheats. [[#12859](https://github.com/OpenRA/OpenRA/pull/12859)]
 * Fixed that helicopters needing reload were not choosing the closest pad. [[#13178](https://github.com/OpenRA/OpenRA/pull/13178)]
-* Fixed that toggling the observer shroud selector repeatedly could slow the game. [[#13248](https://github.com/OpenRA/OpenRA/pull/13248)]
 * Fixed that middle-mouse-button scrolling could move in the wrong direction when close to map border. [[#13096](https://github.com/OpenRA/OpenRA/pull/13096)]
 * Fixed that making screenshots in menu wasn't possible. [[#13186](https://github.com/OpenRA/OpenRA/pull/13186)]
 * Fixed units uncloaking when selfhealing or receiving 0 (rounded down) damage. [[#12969](https://github.com/OpenRA/OpenRA/pull/12969)]
 * Fixed not being able to connect to a server with a map containing bogus custom rules. [[#12976](https://github.com/OpenRA/OpenRA/pull/12976)]
-* Fixed pre-damaged bridge tiles visually transforming to undamaged ones. [[#13089](https://github.com/OpenRA/OpenRA/pull/13089)]
-* Fixed lost players being able to pause the game. [[#13050](https://github.com/OpenRA/OpenRA/pull/13050)]
 * Fixed that global chat name was reset when connecting. [[#12971](https://github.com/OpenRA/OpenRA/pull/12971)]
 * Fixed pathfinding when units leave a repair depot. [[#13093](https://github.com/OpenRA/OpenRA/pull/13093)]
-* Added a "Fast" game speed to all mods. [[#12987](https://github.com/OpenRA/OpenRA/pull/12987)]
 * Added numbering to AIs in-game if there is more than one of the same type. [[#13232](https://github.com/OpenRA/OpenRA/pull/13232)]
 * Added error dialogue if saving a map in the editor failed. [[#13150](https://github.com/OpenRA/OpenRA/pull/13150)]
 * Added tooltip to Lobby Map title. [[#13005](https://github.com/OpenRA/OpenRA/pull/13005)]
 * Added new 'Scroll-zoom Modifier' option `None` for simpler/faster zooming. [[#13066](https://github.com/OpenRA/OpenRA/pull/13066)]
-* Added additional logging when downloaded content extraction fails. [[#13119](https://github.com/OpenRA/OpenRA/pull/13119)]
 * Added tooltips to the production statistics. [[#13007](https://github.com/OpenRA/OpenRA/pull/13007)]
 * Changed the sort order of in-progress games in the multiplayer browser to ascending by play time. [[#12973](https://github.com/OpenRA/OpenRA/pull/12973)]
 * Changed lobby so hosts can change Team and Spawn of any player. [[#13002](https://github.com/OpenRA/OpenRA/pull/13002)]
@@ -32,14 +27,10 @@ This is the **changelog for the development branch** not the [changelog for the 
 
 **Red Alert**
 -------------------------
-* Fixed that 'Real tough guy' difficulty didn't fit the UI. [[#12982](https://github.com/OpenRA/OpenRA/pull/12982)]
-* Updated maps 'Behind the Veil', 'Tandem' and 'Winterstorm'. [[#13083](https://github.com/OpenRA/OpenRA/pull/13083), [#13085](https://github.com/OpenRA/OpenRA/pull/13085), [#13086](https://github.com/OpenRA/OpenRA/pull/13086)]
-* Changed Turkish Flag outline to blue. [[#12887](https://github.com/OpenRA/OpenRA/pull/12887)]
 * Added ship repairing to repair command cursor. [[#13104](https://github.com/OpenRA/OpenRA/pull/13104)]
 
 **Tiberian Dawn**
 -------------------------
-* Fixed a bug that made the map editor spam debug.log. [[#13176](https://github.com/OpenRA/OpenRA/pull/13176)]
 * Changed Commando target scan radius from 6 to 8 so it will fire at maximum range when attack moving. [[#13056](https://github.com/OpenRA/OpenRA/pull/13056)]
 * Increased the flame infantry attack spread from 341 to 468. [[#13139](https://github.com/OpenRA/OpenRA/pull/13139)]
 
@@ -49,7 +40,6 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Added campaign missions Ordos 2a, 2b and 4, Atreides 5, Harkonnen 3a and 3b. [[#12880](https://github.com/OpenRA/OpenRA/pull/12880), [#13047](https://github.com/OpenRA/OpenRA/pull/13047), [#13063](https://github.com/OpenRA/OpenRA/pull/13063), [#12785](https://github.com/OpenRA/OpenRA/pull/12785), [#13118](https://github.com/OpenRA/OpenRA/pull/13118), [#13156](https://github.com/OpenRA/OpenRA/pull/13156)]
 * Added new maps from the original game: Arakeen, Leto's Erg, Thufir's Point, Carthag and Mauddib's Cave. [[#12900](https://github.com/OpenRA/OpenRA/pull/12900), [#12904](https://github.com/OpenRA/OpenRA/pull/12904), [#12903](https://github.com/OpenRA/OpenRA/pull/12903), [#12901](https://github.com/OpenRA/OpenRA/pull/12901), [#12902](https://github.com/OpenRA/OpenRA/pull/12902)]
 * Changed all units to reveal shroud for a short amount of time after they are killed. [[#12999](https://github.com/OpenRA/OpenRA/pull/12999)]
-* Removed Sonic Tanks' immunity to other friendly Sonic Tanks. [[#13024](https://github.com/OpenRA/OpenRA/pull/13024)]
 * Updated the mods' logo and icons. [[#13211](https://github.com/OpenRA/OpenRA/pull/13211)]
 
 **Engine / Modding**
