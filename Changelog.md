@@ -1,5 +1,31 @@
 This is the changelog for the **current stable release**. The [changelog for the development branch](Changelog (bleed)) can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+**Upcoming Bugfix Release**
+-------
+
+**General Improvements**
+-------------------------
+* Fixed that toggling the observer shroud selector repeatedly could slow the game. [[#13248](https://github.com/OpenRA/OpenRA/pull/13248)]
+* Fixed pre-damaged bridge tiles visually transforming to undamaged ones. [[#13089](https://github.com/OpenRA/OpenRA/pull/13089)]
+* Fixed lost players being able to pause the game. [[#13050](https://github.com/OpenRA/OpenRA/pull/13050)]
+* Added a "Fast" game speed to all mods. [[#12987](https://github.com/OpenRA/OpenRA/pull/12987)]
+* Added additional logging when downloaded content extraction fails. [[#13119](https://github.com/OpenRA/OpenRA/pull/13119)]
+
+**Red Alert**
+-------------------------
+* Fixed that 'Real tough guy' difficulty didn't fit the UI. [[#12982](https://github.com/OpenRA/OpenRA/pull/12982)]
+* Updated maps 'Behind the Veil', 'Tandem' and 'Winterstorm'. [[#13083](https://github.com/OpenRA/OpenRA/pull/13083), [#13085](https://github.com/OpenRA/OpenRA/pull/13085), [#13086](https://github.com/OpenRA/OpenRA/pull/13086)]
+* Changed Turkish Flag outline to blue. [[#12887](https://github.com/OpenRA/OpenRA/pull/12887)]
+
+**Tiberian Dawn**
+-------------------------
+* Fixed a bug that made the map editor spam debug.log. [[#13176](https://github.com/OpenRA/OpenRA/pull/13176)]
+
+**Dune 2000**
+-------------------------
+* Removed Sonic Tanks' immunity to other friendly Sonic Tanks. [[#13024](https://github.com/OpenRA/OpenRA/pull/13024)]
+
+
 **Release 20170421**
 -------
 
