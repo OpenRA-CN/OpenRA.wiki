@@ -26,6 +26,11 @@ This is the changelog for the **current stable release**. The [changelog for the
 -------------------------
 * Removed Sonic Tanks' immunity to other friendly Sonic Tanks. [[#13024](https://github.com/OpenRA/OpenRA/pull/13024)]
 
+**Engine / Modding**
+---------------------
+* Fixed stack traces not resolving debug symbols. [[#12888](https://github.com/OpenRA/OpenRA/pull/12888)]
+
+
 
 **Release 20170421**
 -------
