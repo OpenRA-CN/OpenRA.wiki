@@ -6,6 +6,7 @@ This is the changelog for the **current stable release**. The [changelog for the
 **General Improvements**
 -------------------------
 * Fixed that toggling the observer shroud selector repeatedly could slow the game. [[#13248](https://github.com/OpenRA/OpenRA/pull/13248)]
+* Fixed that switching to another map when 1st slot was empty would replace player slot with AI. [[#13290](https://github.com/OpenRA/OpenRA/pull/13290)]
 * Fixed pre-damaged bridge tiles visually transforming to undamaged ones. [[#13089](https://github.com/OpenRA/OpenRA/pull/13089)]
 * Fixed lost players being able to pause the game. [[#13050](https://github.com/OpenRA/OpenRA/pull/13050)]
 * Fixed/worked around resolution issues in (legacy) Fullscreen on OSX. [[#13282](https://github.com/OpenRA/OpenRA/pull/13282)]
