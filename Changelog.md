@@ -13,6 +13,7 @@ This is the changelog for the **current stable release**. The [changelog for the
 * Changed DPI scaling on Windows to be disabled by default. [[#13278](https://github.com/OpenRA/OpenRA/pull/13278)]
 * Added a "Fast" game speed to all mods. [[#12987](https://github.com/OpenRA/OpenRA/pull/12987)]
 * Added additional logging when downloaded content extraction fails. [[#13119](https://github.com/OpenRA/OpenRA/pull/13119)]
+* Added work-around for Mono 5.0 cursor enumerator bug. [[#13317](https://github.com/OpenRA/OpenRA/pull/13317)]
 
 **Red Alert**
 -------------------------
