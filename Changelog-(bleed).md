@@ -32,6 +32,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 **Red Alert**
 -------------------------
 * Added ship repairing to repair command cursor. [[#13104](https://github.com/OpenRA/OpenRA/pull/13104)]
+* Removed some workarounds from allies05a. [[#12896](https://github.com/OpenRA/OpenRA/pull/12896)]
 
 **Tiberian Dawn**
 -------------------------
