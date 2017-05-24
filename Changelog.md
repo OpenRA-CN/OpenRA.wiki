@@ -12,6 +12,7 @@ This is the changelog for the **current stable release**. The [changelog for the
 * Fixed pre-damaged bridge tiles visually transforming to undamaged ones. [[#13089](https://github.com/OpenRA/OpenRA/pull/13089)]
 * Fixed lost players being able to pause the game. [[#13050](https://github.com/OpenRA/OpenRA/pull/13050)]
 * Fixed/worked around resolution issues in (legacy) Fullscreen on OSX. [[#13282](https://github.com/OpenRA/OpenRA/pull/13282)]
+* Fixed an issue that reduced the randomness of the AI between games. [[#13273](https://github.com/OpenRA/OpenRA/pull/13273)]
 * Changed DPI scaling on Windows to be disabled by default. [[#13278](https://github.com/OpenRA/OpenRA/pull/13278)]
 * Added a "Fast" game speed to all mods. [[#12987](https://github.com/OpenRA/OpenRA/pull/12987)]
 * Added additional logging when downloaded content extraction fails. [[#13119](https://github.com/OpenRA/OpenRA/pull/13119)]
