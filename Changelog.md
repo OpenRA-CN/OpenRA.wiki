@@ -10,6 +10,7 @@ This is the changelog for the **current stable release**. The [changelog for the
 * Fixed a performance issue caused by repeatedly toggling the observer view selector. [[#13248](https://github.com/OpenRA/OpenRA/pull/13248)]
 * Fixed a graphical issue when switching maps in the lobby with an empty first slot and an AI. [[#13290](https://github.com/OpenRA/OpenRA/pull/13290)]
 * Fixed cloaked actors (including submarines) announcing themselves to the battlefield when first built. [[#13338](https://github.com/OpenRA/OpenRA/pull/13338)]
+* Fixed that units could be repaired remotely over distance if the repair pad was unreachable. [[#13358](https://github.com/OpenRA/OpenRA/pull/13358)]
 * Fixed a graphical issue with pre-damaged bridges. [[#13089](https://github.com/OpenRA/OpenRA/pull/13089)]
 * Fixed an issue that significantly reduced the randomness of AI between games. [[#13273](https://github.com/OpenRA/OpenRA/pull/13273)]
 * Fixed/worked around resolution issues in (legacy) Fullscreen mode on OSX. [[#13282](https://github.com/OpenRA/OpenRA/pull/13282)]
