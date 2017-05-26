@@ -5,27 +5,27 @@ This is the changelog for the **current stable release**. The [changelog for the
 
 **General Improvements**
 -------------------------
-* Fixed lost players being able to pause the game. [[#13050](https://github.com/OpenRA/OpenRA/pull/13050)]
-* Fixed that toggling the observer shroud selector repeatedly could slow the game. [[#13248](https://github.com/OpenRA/OpenRA/pull/13248)]
-* Fixed that switching to another map when 1st slot was empty would replace player slot with AI. [[#13290](https://github.com/OpenRA/OpenRA/pull/13290)]
-* Fixed cloak sounds playing on build for initially cloaked actors. [[#13338](https://github.com/OpenRA/OpenRA/pull/13338)]
-* Fixed pre-damaged bridge tiles visually transforming to undamaged ones. [[#13089](https://github.com/OpenRA/OpenRA/pull/13089)]
-* Fixed an issue that reduced the randomness of the AI between games. [[#13273](https://github.com/OpenRA/OpenRA/pull/13273)]
-* Fixed/worked around resolution issues in (legacy) Fullscreen on OSX. [[#13282](https://github.com/OpenRA/OpenRA/pull/13282)]
+* Fixed an issue with cursors not working on the Mono 5.0 runtime. [[#13317](https://github.com/OpenRA/OpenRA/pull/13317)]
+* Fixed defeated players being able to pause the game. [[#13050](https://github.com/OpenRA/OpenRA/pull/13050)]
+* Fixed a performance issue caused by repeatedly toggling the observer view selector. [[#13248](https://github.com/OpenRA/OpenRA/pull/13248)]
+* Fixed a graphical issue when switching maps in the lobby with an empty first slot and an AI. [[#13290](https://github.com/OpenRA/OpenRA/pull/13290)]
+* Fixed cloaked actors (including submarines) announcing themselves to the battlefield when first built. [[#13338](https://github.com/OpenRA/OpenRA/pull/13338)]
+* Fixed a graphical issue with pre-damaged bridges. [[#13089](https://github.com/OpenRA/OpenRA/pull/13089)]
+* Fixed an issue that significantly reduced the randomness of AI between games. [[#13273](https://github.com/OpenRA/OpenRA/pull/13273)]
+* Fixed/worked around resolution issues in (legacy) Fullscreen mode on OSX. [[#13282](https://github.com/OpenRA/OpenRA/pull/13282)]
 * Changed DPI scaling on Windows to be disabled by default. [[#13278](https://github.com/OpenRA/OpenRA/pull/13278)]
 * Added a "Fast" game speed to all mods. [[#12987](https://github.com/OpenRA/OpenRA/pull/12987)]
-* Added additional logging when downloaded content extraction fails. [[#13119](https://github.com/OpenRA/OpenRA/pull/13119)]
-* Added work-around for Mono 5.0 cursor enumerator bug. [[#13317](https://github.com/OpenRA/OpenRA/pull/13317)]
+* Improved debug logging when downloaded content extraction fails. [[#13119](https://github.com/OpenRA/OpenRA/pull/13119)]
 
 **Red Alert**
 -------------------------
-* Fixed that 'Real tough guy' difficulty didn't fit the UI. [[#12982](https://github.com/OpenRA/OpenRA/pull/12982)]
+* Fixed 'Real tough guy' difficulty not fitting in the mission browser UI. [[#12982](https://github.com/OpenRA/OpenRA/pull/12982)]
 * Updated maps 'Behind the Veil', 'Tandem' and 'Winterstorm'. [[#13083](https://github.com/OpenRA/OpenRA/pull/13083), [#13085](https://github.com/OpenRA/OpenRA/pull/13085), [#13086](https://github.com/OpenRA/OpenRA/pull/13086)]
 * Changed Turkish Flag outline to blue. [[#12887](https://github.com/OpenRA/OpenRA/pull/12887)]
 
 **Tiberian Dawn**
 -------------------------
-* Fixed a bug that made the map editor spam debug.log. [[#13176](https://github.com/OpenRA/OpenRA/pull/13176)]
+* Fixed an issue that caused spurious messages to be written to debug.log. [[#13176](https://github.com/OpenRA/OpenRA/pull/13176)]
 
 **Dune 2000**
 -------------------------
@@ -34,8 +34,6 @@ This is the changelog for the **current stable release**. The [changelog for the
 **Engine / Modding**
 ---------------------
 * Fixed stack traces not resolving debug symbols. [[#12888](https://github.com/OpenRA/OpenRA/pull/12888)]
-
-
 
 **Release 20170421**
 -------
