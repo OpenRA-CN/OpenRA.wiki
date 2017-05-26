@@ -6,6 +6,7 @@ This is the changelog for the **current stable release**. The [changelog for the
 **General Improvements**
 -------------------------
 * Fixed an issue with cursors not working on the Mono 5.0 runtime. [[#13317](https://github.com/OpenRA/OpenRA/pull/13317)]
+* Fixed a potential crash while loading map previews. [[#13362](https://github.com/OpenRA/OpenRA/pull/13362)]
 * Fixed defeated players being able to pause the game. [[#13050](https://github.com/OpenRA/OpenRA/pull/13050)]
 * Fixed a performance issue caused by repeatedly toggling the observer view selector. [[#13248](https://github.com/OpenRA/OpenRA/pull/13248)]
 * Fixed a graphical issue when switching maps in the lobby with an empty first slot and an AI. [[#13290](https://github.com/OpenRA/OpenRA/pull/13290)]
