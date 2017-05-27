@@ -17,6 +17,7 @@ This is the changelog for the **current stable release**. The [changelog for the
 * Fixed/worked around resolution issues in (legacy) Fullscreen mode on OSX. [[#13282](https://github.com/OpenRA/OpenRA/pull/13282)]
 * Changed DPI scaling on Windows to be disabled by default. [[#13278](https://github.com/OpenRA/OpenRA/pull/13278)]
 * Added a "Fast" game speed to all mods. [[#12987](https://github.com/OpenRA/OpenRA/pull/12987)]
+* Added support for blacklist responses. [[#13205](https://github.com/OpenRA/OpenRA/pull/13205)]
 * Improved debug logging when downloaded content extraction fails. [[#13119](https://github.com/OpenRA/OpenRA/pull/13119)]
 
 **Red Alert**
