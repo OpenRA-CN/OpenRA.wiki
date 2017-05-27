@@ -27,6 +27,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Changed also setting the primary building when setting a rallypoint while holding the CTRL key. [[#12977](https://github.com/OpenRA/OpenRA/pull/12977)]
 * Replaced the mod chooser with a dedicated content manager. [[#13049](https://github.com/OpenRA/OpenRA/pull/13049), [#13172](https://github.com/OpenRA/OpenRA/pull/13172), [#13133](https://github.com/OpenRA/OpenRA/pull/13133)]
 * Fixed repair cursor visual feedback target where repair facility was flashing instead. [[#13181](https://github.com/OpenRA/OpenRA/pull/13181)]
+* Added forwards compatibility to saved settings by keeping unknown settings. [[#13226](https://github.com/OpenRA/OpenRA/pull/13226)]
 
 **Red Alert**
 -------------------------
