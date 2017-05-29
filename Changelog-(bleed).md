@@ -96,6 +96,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Unhardcoded mod package loaders. [[#13223](https://github.com/OpenRA/OpenRA/pull/13223)]
 * Added multiple sprite body support to animation traits. [[#13294](https://github.com/OpenRA/OpenRA/pull/13294)]
 * Made the `IsCloseEnoughToBase` function virtual. [[#13381](https://github.com/OpenRA/OpenRA/pull/13381)]
+* Reworked zip (oramap) file loading/saving. [[#13344](https://github.com/OpenRA/OpenRA/pull/13344)]
 
 **Packaging**
 -------------
