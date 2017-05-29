@@ -76,6 +76,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Added `LocalOrientation` field to the `WithVoxelBarrel` trait. [[#13293](https://github.com/OpenRA/OpenRA/pull/13293)]
 * Added `KillCargo` and `FlashScreen` fields to `PortableChrono`. [[#13354](https://github.com/OpenRA/OpenRA/pull/13354)]
 * Added more detailed error message when creating invalid frozen actors. [[#13155](https://github.com/OpenRA/OpenRA/pull/13155)]
+* Added support for granting conditions on different actor stances. [[#13389](https://github.com/OpenRA/OpenRA/pull/13389)]
 * Changed aircraft flying in circles to be considered idle. [[#13021](https://github.com/OpenRA/OpenRA/pull/13021)]
 * Changed default `Scale` of `RenderVoxels` from 10 to 12 to give Westwood voxels their correct size. [[#13210](https://github.com/OpenRA/OpenRA/pull/13210)]
 * Improved Lua scripting documentation for `Reinforce` & `ReinforceWithTransport`. [[#12986](https://github.com/OpenRA/OpenRA/pull/12986)]
