@@ -93,7 +93,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Fixed `RangeMultiplier` regression. [[#13219](https://github.com/OpenRA/OpenRA/pull/13219)]
 * Rescaled isometric world coordinates to measure 1024 along the cell axes. [[#13253](https://github.com/OpenRA/OpenRA/pull/13253)]
 * Replaced legacy chrome expression evaluator with unified integer expression compiling. [[#13134](https://github.com/OpenRA/OpenRA/pull/13134), [#13224](https://github.com/OpenRA/OpenRA/pull/13224), [#13247](https://github.com/OpenRA/OpenRA/pull/13247)]
-* Unhardcoded mod package loaders. [[#13223](https://github.com/OpenRA/OpenRA/pull/13223)]
+* Unhardcoded mod package loaders. [[#13223](https://github.com/OpenRA/OpenRA/pull/13223), [#13345](https://github.com/OpenRA/OpenRA/pull/13345)]
 * Added multiple sprite body support to animation traits. [[#13294](https://github.com/OpenRA/OpenRA/pull/13294)]
 * Made the `IsCloseEnoughToBase` function virtual. [[#13381](https://github.com/OpenRA/OpenRA/pull/13381)]
 * Reworked zip (oramap) file loading/saving. [[#13344](https://github.com/OpenRA/OpenRA/pull/13344)]
