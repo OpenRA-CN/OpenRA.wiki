@@ -95,6 +95,7 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Replaced legacy chrome expression evaluator with unified integer expression compiling. [[#13134](https://github.com/OpenRA/OpenRA/pull/13134), [#13224](https://github.com/OpenRA/OpenRA/pull/13224), [#13247](https://github.com/OpenRA/OpenRA/pull/13247)]
 * Unhardcoded mod package loaders. [[#13223](https://github.com/OpenRA/OpenRA/pull/13223)]
 * Added multiple sprite body support to animation traits. [[#13294](https://github.com/OpenRA/OpenRA/pull/13294)]
+* Made the `IsCloseEnoughToBase` function virtual. [[#13381](https://github.com/OpenRA/OpenRA/pull/13381)]
 
 **Packaging**
 -------------
