@@ -1,4 +1,4 @@
-This is the **changelog for the development branch** not the [changelog for the stable release](https://github.com/OpenRA/OpenRA/wiki/Changelog). Archived changelogs from previous releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page
+This is the **changelog for the development branch**, not the [changelog for the current stable release](https://github.com/OpenRA/OpenRA/wiki/Changelog). Archived changelogs from previous releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
 **Next**
 -------
@@ -15,6 +15,8 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Fixed pathfinding when units leave a repair depot. [[#13093](https://github.com/OpenRA/OpenRA/pull/13093)]
 * Fixed an issue that could reset a player's color when switching slots in the lobby. [[#13201](https://github.com/OpenRA/OpenRA/pull/13201)]
 * Fixed several issues with the global chat. [[#13185](https://github.com/OpenRA/OpenRA/pull/13185)]
+* Fixed repair cursor visual feedback target where repair facility was flashing instead. [[#13181](https://github.com/OpenRA/OpenRA/pull/13181)]
+* Fixed hit checking and improved debugging visuals. [[#13340](https://github.com/OpenRA/OpenRA/pull/13340)]
 * Added automatic detection of multiplayer LAN games. [[#13132](https://github.com/OpenRA/OpenRA/pull/13132), [#13351](https://github.com/OpenRA/OpenRA/pull/13351)]
 * Added numbering to AIs in-game if there is more than one of the same type. [[#13232](https://github.com/OpenRA/OpenRA/pull/13232)]
 * Added error dialogue if saving a map in the editor failed. [[#13150](https://github.com/OpenRA/OpenRA/pull/13150)]
@@ -22,14 +24,12 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Added new 'Scroll-zoom Modifier' option `None` for simpler/faster zooming. [[#13066](https://github.com/OpenRA/OpenRA/pull/13066)]
 * Added tooltips to the production statistics. [[#13007](https://github.com/OpenRA/OpenRA/pull/13007)]
 * Added support for installing maps from the replay browser. [[#13233](https://github.com/OpenRA/OpenRA/pull/13233)]
+* Added forwards compatibility to saved settings by keeping unknown settings. [[#13226](https://github.com/OpenRA/OpenRA/pull/13226)]
 * Changed the sort order of in-progress games in the multiplayer browser to ascending by play time. [[#12973](https://github.com/OpenRA/OpenRA/pull/12973)]
 * Changed lobby so hosts can change Team and Spawn of any player. [[#13002](https://github.com/OpenRA/OpenRA/pull/13002)]
 * Changed all ingame message prefixes to be more consistent. [[#12974](https://github.com/OpenRA/OpenRA/pull/12974)]
 * Changed also setting the primary building when setting a rallypoint while holding the CTRL key. [[#12977](https://github.com/OpenRA/OpenRA/pull/12977)]
 * Replaced the mod chooser with a dedicated content manager. [[#13049](https://github.com/OpenRA/OpenRA/pull/13049), [#13172](https://github.com/OpenRA/OpenRA/pull/13172), [#13133](https://github.com/OpenRA/OpenRA/pull/13133), [#13380](https://github.com/OpenRA/OpenRA/pull/13380)]
-* Fixed repair cursor visual feedback target where repair facility was flashing instead. [[#13181](https://github.com/OpenRA/OpenRA/pull/13181)]
-* Added forwards compatibility to saved settings by keeping unknown settings. [[#13226](https://github.com/OpenRA/OpenRA/pull/13226)]
-* Fixed hit checking and imporoved debugging visuals. [[#13340](https://github.com/OpenRA/OpenRA/pull/13340)]
 
 **Red Alert**
 -------------------------
@@ -59,6 +59,8 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Fixed armaments blocking the use of other armaments in `AttackGarrisoned`. [[#13110](https://github.com/OpenRA/OpenRA/pull/13110)]
 * Fixed harvesters harvesting resources from underground. [[#13160](https://github.com/OpenRA/OpenRA/pull/13160)]
 * Fixed mobile units not returning to the ground layer when becoming idle. [[#13159](https://github.com/OpenRA/OpenRA/pull/13159)]
+* Fixed `RangeMultiplier` regression. [[#13219](https://github.com/OpenRA/OpenRA/pull/13219)]
+* Fixed isometric world coordinates to measure 1024 along the cell axes. [[#13253](https://github.com/OpenRA/OpenRA/pull/13253)]
 * Added `WithTurretedAttackAnimation` trait. [[#13143](https://github.com/OpenRA/OpenRA/pull/13143)]
 * Added an `Offset` property to `SpawnActorOnDeath`. [[#13106](https://github.com/OpenRA/OpenRA/pull/13106)]
 * Added a note about `EnemyWatcher` being required for `On(Player)Discovered`. [[#12989](https://github.com/OpenRA/OpenRA/pull/12989)]
@@ -77,6 +79,10 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Added `KillCargo` and `FlashScreen` fields to `PortableChrono`. [[#13354](https://github.com/OpenRA/OpenRA/pull/13354)]
 * Added more detailed error message when creating invalid frozen actors. [[#13155](https://github.com/OpenRA/OpenRA/pull/13155)]
 * Added support for granting conditions on different actor stances. [[#13389](https://github.com/OpenRA/OpenRA/pull/13389)]
+* Added `EnergyWall` trait for temporary barriers that cause damage when activated. [[#13025](https://github.com/OpenRA/OpenRA/pull/13025)]
+* Added support for granting a condition while the make animation plays. [[#13025](https://github.com/OpenRA/OpenRA/pull/13025)]
+* Added `Reject` field to `RejectsOrders` for blacklisting orders. [[#13202](https://github.com/OpenRA/OpenRA/pull/13202)]
+* Added multiple sprite body support to animation traits. [[#13294](https://github.com/OpenRA/OpenRA/pull/13294)]
 * Changed aircraft flying in circles to be considered idle. [[#13021](https://github.com/OpenRA/OpenRA/pull/13021)]
 * Changed default `Scale` of `RenderVoxels` from 10 to 12 to give Westwood voxels their correct size. [[#13210](https://github.com/OpenRA/OpenRA/pull/13210)]
 * Changed the `StartGame` method in `BlankLoadScreen` to be virtual, allowing mods to override it. [[#13402](https://github.com/OpenRA/OpenRA/pull/13402)]
@@ -85,19 +91,13 @@ This is the **changelog for the development branch** not the [changelog for the 
 * Improved compatibility with 3rd-party mod dlls on Windows. [[#13190](https://github.com/OpenRA/OpenRA/pull/13190)]
 * Improved Transforms logic. [[#12919](https://github.com/OpenRA/OpenRA/pull/12919)]
 * Renamed `SupplyTruck` and `AcceptsSupplies` traits to `DeliversCash` and `AcceptsDeliveredCash`, respectively, while adding stance and type support. [[#13000](https://github.com/OpenRA/OpenRA/pull/13000)]
+* Replaced legacy chrome expression evaluator with unified integer expression compiling. [[#13134](https://github.com/OpenRA/OpenRA/pull/13134), [#13224](https://github.com/OpenRA/OpenRA/pull/13224), [#13247](https://github.com/OpenRA/OpenRA/pull/13247)]
 * Removed the dead `ActorGroupProxy` trait. [[#12860](https://github.com/OpenRA/OpenRA/pull/12860)]
 * Removed support for loading .oramod files, and loading mods from the support directory. [[#13049](https://github.com/OpenRA/OpenRA/pull/13049)]
 * Expanded line build logic with condition granting and segment features (see `LineBuild`, `GrantConditionOnLineBuildDirection`, `LineBuildSegmentExternalCondition`, & the [TS mod laser fence](https://github.com/OpenRA/OpenRA/pull/13025/commits/0ddb63111723db70e4fc77f51e7ff962539392f4)). [[#13025](https://github.com/OpenRA/OpenRA/pull/13025)]
-* Added `EnergyWall` trait for temporary barriers that cause damage when activated. [[#13025](https://github.com/OpenRA/OpenRA/pull/13025)]
-* Added support for granting a condition while the make animation plays. [[#13025](https://github.com/OpenRA/OpenRA/pull/13025)]
 * Disallowed attacking from tunnels and from underground. [[#12924](https://github.com/OpenRA/OpenRA/pull/12924)]
-* Added Reject field to RejectsOrders for blacklisting orders.[[#13202](https://github.com/OpenRA/OpenRA/pull/13202)]
 * Refactored some logic to remove `IDisable` in favor of condition-based solutions (work in progress). [[#12955](https://github.com/OpenRA/OpenRA/pull/12955), [#12996](https://github.com/OpenRA/OpenRA/pull/12996)]
-* Fixed `RangeMultiplier` regression. [[#13219](https://github.com/OpenRA/OpenRA/pull/13219)]
-* Rescaled isometric world coordinates to measure 1024 along the cell axes. [[#13253](https://github.com/OpenRA/OpenRA/pull/13253)]
-* Replaced legacy chrome expression evaluator with unified integer expression compiling. [[#13134](https://github.com/OpenRA/OpenRA/pull/13134), [#13224](https://github.com/OpenRA/OpenRA/pull/13224), [#13247](https://github.com/OpenRA/OpenRA/pull/13247)]
 * Unhardcoded mod package loaders. [[#13223](https://github.com/OpenRA/OpenRA/pull/13223), [#13345](https://github.com/OpenRA/OpenRA/pull/13345), [#13347](https://github.com/OpenRA/OpenRA/pull/13347)]
-* Added multiple sprite body support to animation traits. [[#13294](https://github.com/OpenRA/OpenRA/pull/13294)]
 * Made the `IsCloseEnoughToBase` function virtual. [[#13381](https://github.com/OpenRA/OpenRA/pull/13381)]
 * Reworked zip (oramap) file loading/saving. [[#13344](https://github.com/OpenRA/OpenRA/pull/13344)]
 
