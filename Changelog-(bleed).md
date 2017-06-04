@@ -61,6 +61,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed duplicate muzzle rendering. [[#13088](https://github.com/OpenRA/OpenRA/pull/13088)]
 * Fixed `VeteranProductionIcons` overlay not being removed when the prerequisite is removed. [[#13117](https://github.com/OpenRA/OpenRA/pull/13117)]
 * Fixed armaments blocking the use of other armaments in `AttackGarrisoned`. [[#13110](https://github.com/OpenRA/OpenRA/pull/13110)]
+* Fixed that some traits implemented their own `INotifyCreated` instead of using the inherited one from their base trait. [[#13410](https://github.com/OpenRA/OpenRA/pull/13410)]
 * Fixed harvesters harvesting resources from underground. [[#13160](https://github.com/OpenRA/OpenRA/pull/13160)]
 * Fixed mobile units not returning to the ground layer when becoming idle. [[#13159](https://github.com/OpenRA/OpenRA/pull/13159)]
 * Fixed `RangeMultiplier` regression. [[#13219](https://github.com/OpenRA/OpenRA/pull/13219)]
