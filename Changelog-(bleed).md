@@ -111,6 +111,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added mod selection to the Windows game launcher script. [[#13033](https://github.com/OpenRA/OpenRA/pull/13033)]
 * Added support for using the Windows game launcher script with parameters. [[#13116](https://github.com/OpenRA/OpenRA/pull/13116)]
 * Added support for per-mod launchers on Windows. [[#12966](https://github.com/OpenRA/OpenRA/pull/12966)]
+* Added a `VERSION` file to explicitly declare the engine version of the game. [[#13443](https://github.com/OpenRA/OpenRA/pull/13443)]
 * Overhauled launch-game.sh used for launching in OS X/Linux/POSIX systems. [[#12992](https://github.com/OpenRA/OpenRA/pull/12992)]
 * Overhauled all packaging scripts. [[#13215](https://github.com/OpenRA/OpenRA/pull/13215)]
 * Removed `.oramod` and `.orarep` file type handlers from Windows and Linux. [[#12909](https://github.com/OpenRA/OpenRA/pull/12909)]
