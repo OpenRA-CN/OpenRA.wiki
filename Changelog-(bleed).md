@@ -93,6 +93,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for granting a condition while the make animation plays. [[#13025](https://github.com/OpenRA/OpenRA/pull/13025)]
 * Added `Reject` field to `RejectsOrders` for blacklisting orders. [[#13202](https://github.com/OpenRA/OpenRA/pull/13202)]
 * Added multiple sprite body support to animation traits. [[#13294](https://github.com/OpenRA/OpenRA/pull/13294)]
+* Added AutoTargetPriority trait for smarter AutoTarget logic. [[#13383](https://github.com/OpenRA/OpenRA/pull/13383)]
 * Changed aircraft flying in circles to be considered idle. [[#13021](https://github.com/OpenRA/OpenRA/pull/13021)]
 * Changed default `Scale` of `RenderVoxels` from 10 to 12 to give Westwood voxels their correct size. [[#13210](https://github.com/OpenRA/OpenRA/pull/13210)]
 * Changed the `StartGame` method in `BlankLoadScreen` to be virtual, allowing mods to override it. [[#13402](https://github.com/OpenRA/OpenRA/pull/13402)]
