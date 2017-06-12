@@ -34,6 +34,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed structure hit-boxes to reflect their size and allow units to fire on multiple locations. [[#13196](https://github.com/OpenRA/OpenRA/pull/13196), [#13448](https://github.com/OpenRA/OpenRA/pull/13448)]
 * Replaced the mod chooser with a dedicated content manager. [[#13049](https://github.com/OpenRA/OpenRA/pull/13049), [#13172](https://github.com/OpenRA/OpenRA/pull/13172), [#13133](https://github.com/OpenRA/OpenRA/pull/13133), [#13380](https://github.com/OpenRA/OpenRA/pull/13380)]
 * Replaced the `Cycle Stances` hotkey (`Ctrl-Z`) with a set of dedicated hotkeys for each stance (`Alt-A` to `Alt-F` by default). [#13263](https://github.com/OpenRA/OpenRA/pull/13263)]
+* Improved in-game performance and memory usage. [#13502](https://github.com/OpenRA/OpenRA/pull/13502)]
 
 **Red Alert**
 -------------------------
