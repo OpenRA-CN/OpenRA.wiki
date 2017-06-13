@@ -5,9 +5,9 @@ In this tutorial, we are going to add some cool weather effects to a map of your
 First of all, search the map you want the weather effect to be added.
 Possible locations are here:
 
-*Users\\--Username-\Documents\OpenRA\maps*
+*Users\\-Username-\Documents\OpenRA\maps*
 
-*Program Files\OpenRA\mods\\--mod-\maps*
+*Program Files\OpenRA\mods\\-mod-\maps*
 
 If your map is a `.oramap` file, open it with e.g. 7zip file manager.
 Then open the `map.yaml`.
