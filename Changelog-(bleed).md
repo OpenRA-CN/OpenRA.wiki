@@ -40,6 +40,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------------------------
 * Added ship repairing to repair command cursor. [[#13104](https://github.com/OpenRA/OpenRA/pull/13104)]
 * Removed some workarounds from allies05a. [[#12896](https://github.com/OpenRA/OpenRA/pull/12896)]
+* Added a unit command bar. [[#13488](https://github.com/OpenRA/OpenRA/pull/13488)]
 
 **Tiberian Dawn**
 -------------------------
