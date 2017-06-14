@@ -38,6 +38,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Red Alert**
 -------------------------
+* Fixed Rush AI building redundant airfields and helipads. [[#13500](https://github.com/OpenRA/OpenRA/pull/13500)]
 * Added ship repairing to repair command cursor. [[#13104](https://github.com/OpenRA/OpenRA/pull/13104)]
 * Removed some workarounds from allies05a. [[#12896](https://github.com/OpenRA/OpenRA/pull/12896)]
 * Added a unit command bar. [[#13488](https://github.com/OpenRA/OpenRA/pull/13488)]
