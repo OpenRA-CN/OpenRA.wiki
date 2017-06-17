@@ -100,6 +100,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed aircraft flying in circles to be considered idle. [[#13021](https://github.com/OpenRA/OpenRA/pull/13021)]
 * Changed default `Scale` of `RenderVoxels` from 10 to 12 to give Westwood voxels their correct size. [[#13210](https://github.com/OpenRA/OpenRA/pull/13210)]
 * Changed the `StartGame` method in `BlankLoadScreen` to be virtual, allowing mods to override it. [[#13402](https://github.com/OpenRA/OpenRA/pull/13402)]
+* Changed the `GrantConditionOnDeploy.IsValidTerrain` method to be more flexible. [[#13519](https://github.com/OpenRA/OpenRA/pull/13519)]
 * Improved Lua scripting documentation for `Reinforce` & `ReinforceWithTransport`. [[#12986](https://github.com/OpenRA/OpenRA/pull/12986)]
 * Improved condition system. [[#13074](https://github.com/OpenRA/OpenRA/pull/13074), [#13134](https://github.com/OpenRA/OpenRA/pull/13134)]
 * Improved compatibility with 3rd-party mod dlls on Windows. [[#13190](https://github.com/OpenRA/OpenRA/pull/13190)]
