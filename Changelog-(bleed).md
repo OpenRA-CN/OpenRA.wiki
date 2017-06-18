@@ -19,6 +19,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed hit checking and improved debugging visuals. [[#13340](https://github.com/OpenRA/OpenRA/pull/13340)]
 * Fixed scrolling keys getting stuck under certain circumstances. [[#13115](https://github.com/OpenRA/OpenRA/pull/13115)]
 * Fixed bridge repairing not working as a queued order. [[#13508](https://github.com/OpenRA/OpenRA/pull/13508)]
+* Fixed a crash when using Support directory. [[#13525](https://github.com/OpenRA/OpenRA/pull/13525)]
 * Added automatic detection of multiplayer LAN games. [[#13132](https://github.com/OpenRA/OpenRA/pull/13132), [#13351](https://github.com/OpenRA/OpenRA/pull/13351)]
 * Added numbering to AIs in-game if there is more than one of the same type. [[#13232](https://github.com/OpenRA/OpenRA/pull/13232)]
 * Added error dialogue if saving a map in the editor failed. [[#13150](https://github.com/OpenRA/OpenRA/pull/13150)]
