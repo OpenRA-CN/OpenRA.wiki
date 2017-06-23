@@ -7,23 +7,30 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------------------------
 * Fixed support powers not being enabled by cheats. [[#12859](https://github.com/OpenRA/OpenRA/pull/12859)]
 * Fixed that helicopters needing reload were not choosing the closest pad. [[#13178](https://github.com/OpenRA/OpenRA/pull/13178)]
-* Fixed that middle-mouse-button scrolling could move in the wrong direction when close to map border. [[#13096](https://github.com/OpenRA/OpenRA/pull/13096)]
-* Fixed that making screenshots in menu wasn't possible. [[#13186](https://github.com/OpenRA/OpenRA/pull/13186)]
 * Fixed units uncloaking when selfhealing or receiving 0 (rounded down) damage. [[#12969](https://github.com/OpenRA/OpenRA/pull/12969)]
-* Fixed not being able to connect to a server with a map containing bogus custom rules. [[#12976](https://github.com/OpenRA/OpenRA/pull/12976)]
-* Fixed that global chat name was reset when connecting. [[#12971](https://github.com/OpenRA/OpenRA/pull/12971)]
 * Fixed pathfinding when units leave a repair depot. [[#13093](https://github.com/OpenRA/OpenRA/pull/13093)]
-* Fixed an issue that could reset a player's color when switching slots in the lobby. [[#13201](https://github.com/OpenRA/OpenRA/pull/13201)]
-* Fixed several issues with the global chat. [[#13185](https://github.com/OpenRA/OpenRA/pull/13185)]
-* Fixed repair cursor visual feedback target where repair facility was flashing instead. [[#13181](https://github.com/OpenRA/OpenRA/pull/13181)]
 * Fixed hit checking and improved debugging visuals. [[#13340](https://github.com/OpenRA/OpenRA/pull/13340)]
-* Fixed scrolling keys getting stuck under certain circumstances. [[#13115](https://github.com/OpenRA/OpenRA/pull/13115)]
 * Fixed bridge repairing not working as a queued order. [[#13508](https://github.com/OpenRA/OpenRA/pull/13508)]
 * Fixed move not working as a queued order when combined with other commands. [[#13528](https://github.com/OpenRA/OpenRA/pull/13528)]
-* Fixed a crash when using Support directory. [[#13525](https://github.com/OpenRA/OpenRA/pull/13525)]
-* Fixed crash in yaml testing when the sprite image is `null`. [[#13466](https://github.com/OpenRA/OpenRA/pull/13466)]
+* Changed structure hit-boxes to reflect their size and allow units to fire on multiple locations. [[#13196](https://github.com/OpenRA/OpenRA/pull/13196), [#13448](https://github.com/OpenRA/OpenRA/pull/13448), [#13460](https://github.com/OpenRA/OpenRA/pull/13460), [#13497](https://github.com/OpenRA/OpenRA/pull/13497)]
+* Changed units entering buildings to go to the closest point of the building, not the middle, lessening their chances of being crushed. [[#13495](https://github.com/OpenRA/OpenRA/pull/13495)].
+* Changed the "Defend" stance so that units will no longer automatically target non-defense structures. [[#13520](https://github.com/OpenRA/OpenRA/pull/13520)]
+* Improved in-game performance and memory usage. [[#13502](https://github.com/OpenRA/OpenRA/pull/13502), [#13461](https://github.com/OpenRA/OpenRA/pull/13461), [#13485](https://github.com/OpenRA/OpenRA/pull/13485), [#13527](https://github.com/OpenRA/OpenRA/pull/13527)]
+
+**UI Improvements**
+-------------------------
+* Fixed an issue that could reset a player's color when switching slots in the lobby. [[#13201](https://github.com/OpenRA/OpenRA/pull/13201)]
+* Fixed repair cursor visual feedback target where repair facility was flashing instead. [[#13181](https://github.com/OpenRA/OpenRA/pull/13181)]
+* Fixed that middle-mouse-button scrolling could move in the wrong direction when close to map border. [[#13096](https://github.com/OpenRA/OpenRA/pull/13096)]
+* Fixed that making screenshots in menu wasn't possible. [[#13186](https://github.com/OpenRA/OpenRA/pull/13186)]
+* Fixed not being able to connect to a server with a map containing bogus custom rules. [[#12976](https://github.com/OpenRA/OpenRA/pull/12976)]
+* Fixed several issues with the global chat. [[#13185](https://github.com/OpenRA/OpenRA/pull/13185)]
+* Fixed that global chat name was reset when connecting. [[#12971](https://github.com/OpenRA/OpenRA/pull/12971)]
+* Fixed scrolling keys getting stuck under certain circumstances. [[#13115](https://github.com/OpenRA/OpenRA/pull/13115)]
+* Changed also setting the primary building when setting a rallypoint while holding the CTRL key. [[#12977](https://github.com/OpenRA/OpenRA/pull/12977)]
 * Fixed the server browser not displaying the current mod first. [[#13413](https://github.com/OpenRA/OpenRA/pull/13413)]
 * Added automatic detection of multiplayer LAN games. [[#13132](https://github.com/OpenRA/OpenRA/pull/13132), [#13351](https://github.com/OpenRA/OpenRA/pull/13351)]
+* Changed all ingame message prefixes to be more consistent. [[#12974](https://github.com/OpenRA/OpenRA/pull/12974)]
 * Added numbering to AIs in-game if there is more than one of the same type. [[#13232](https://github.com/OpenRA/OpenRA/pull/13232)]
 * Added error dialogue if saving a map in the editor failed. [[#13150](https://github.com/OpenRA/OpenRA/pull/13150)]
 * Added tooltip to Lobby Map title. [[#13005](https://github.com/OpenRA/OpenRA/pull/13005)]
@@ -34,14 +41,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed the sort order of in-progress games in the multiplayer browser to ascending by play time. [[#12973](https://github.com/OpenRA/OpenRA/pull/12973)]
 * Changed lobby so hosts can change Team and Spawn of any player. [[#13002](https://github.com/OpenRA/OpenRA/pull/13002)]
 * Changed tooltips for unoccupied spawnpoints in the replay browser to be disabled. [[#13409](https://github.com/OpenRA/OpenRA/pull/13409)]
-* Changed all ingame message prefixes to be more consistent. [[#12974](https://github.com/OpenRA/OpenRA/pull/12974)]
-* Changed also setting the primary building when setting a rallypoint while holding the CTRL key. [[#12977](https://github.com/OpenRA/OpenRA/pull/12977)]
-* Changed structure hit-boxes to reflect their size and allow units to fire on multiple locations. [[#13196](https://github.com/OpenRA/OpenRA/pull/13196), [#13448](https://github.com/OpenRA/OpenRA/pull/13448), [#13460](https://github.com/OpenRA/OpenRA/pull/13460), [#13497](https://github.com/OpenRA/OpenRA/pull/13497)]
-* Changed units entering buildings to go to the closest point of the building, not the middle, lessening their chances of being crushed. [[#13495](https://github.com/OpenRA/OpenRA/pull/13495)].
-* Changed the "Defend" stance so that units will no longer automatically target non-defense structures. [[#13520](https://github.com/OpenRA/OpenRA/pull/13520)]
 * Replaced the mod chooser with a dedicated content manager. [[#13049](https://github.com/OpenRA/OpenRA/pull/13049), [#13172](https://github.com/OpenRA/OpenRA/pull/13172), [#13133](https://github.com/OpenRA/OpenRA/pull/13133), [#13380](https://github.com/OpenRA/OpenRA/pull/13380)]
 * Replaced the `Cycle Stances` hotkey (`Ctrl-Z`) with a set of dedicated hotkeys for each stance (`Alt-A` to `Alt-F` by default). [#13263](https://github.com/OpenRA/OpenRA/pull/13263)]
-* Improved in-game performance and memory usage. [[#13502](https://github.com/OpenRA/OpenRA/pull/13502), [#13461](https://github.com/OpenRA/OpenRA/pull/13461), [#13485](https://github.com/OpenRA/OpenRA/pull/13485), [#13527](https://github.com/OpenRA/OpenRA/pull/13527)]
 
 **Red Alert**
 -------------------------
@@ -65,7 +66,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed all units to reveal shroud for a short amount of time after they are killed. [[#12999](https://github.com/OpenRA/OpenRA/pull/12999)]
 * Updated the mods' logo and icons. [[#13211](https://github.com/OpenRA/OpenRA/pull/13211)]
 
-**Engine / Modding**
+**Engine / Modding (Game logic)**
 -------------------------
 * Fixed contrails getting rendered between loading in and loading out position. [[#12882](https://github.com/OpenRA/OpenRA/pull/12882)]
 * Fixed `GrantConditionOnPrerequisite` not refreshing when the actor's owner changes. [[#12981](https://github.com/OpenRA/OpenRA/pull/12981)]
@@ -86,10 +87,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added airburst support to `Bullet`. [[#12634](https://github.com/OpenRA/OpenRA/pull/12634)]
 * Added `TrackTarget` and `DamageDuration` properties to `TeslaZap`. [[#13475](https://github.com/OpenRA/OpenRA/pull/13475)]
 * Added forward movement support to `GravityBomb`. [[#12606](https://github.com/OpenRA/OpenRA/pull/12606)]
-* Added ability to run Dune 2000, Tiberian Dawn, and Tiberian Sun from MonoDevelop / Xamarin Studio as alternate run configurations with Red Alert as the default run configuration. [[#12906](https://github.com/OpenRA/OpenRA/pull/12906)]\
-* Added ability to specify custom mod search paths for dedicated servers and utility commands using the `MOD_SEARCH_PATHS` environment variable. [[#12828](https://github.com/OpenRA/OpenRA/pull/12828)]
 * Added `ChangesTerrain` trait to allow map overlay actors to change the terrain type. [[#11774](https://github.com/OpenRA/OpenRA/pull/11774)]
-* Added support for mods to customize the URLs used for ingame news, master server and map repository access. [[#13141](https://github.com/OpenRA/OpenRA/pull/13141)]
 * Added lint check and exception for when no player owns the world of a map. [[#13270](https://github.com/OpenRA/OpenRA/pull/13270)]
 * Added support for customizing the `LightPaletteRotator` trait. [[#13161](https://github.com/OpenRA/OpenRA/pull/13161)]
 * Added `StartBurstReport`, `AfterFireSound` and `AfterFireSoundDelay` to weapons. [[#13204](https://github.com/OpenRA/OpenRA/pull/13204), [#13292](https://github.com/OpenRA/OpenRA/pull/13292)]
@@ -110,25 +108,30 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed the `GrantConditionOnDeploy.IsValidTerrain` method to be more flexible. [[#13519](https://github.com/OpenRA/OpenRA/pull/13519)]
 * Improved Lua scripting documentation for `Reinforce` & `ReinforceWithTransport`. [[#12986](https://github.com/OpenRA/OpenRA/pull/12986)]
 * Improved condition system. [[#13074](https://github.com/OpenRA/OpenRA/pull/13074), [#13134](https://github.com/OpenRA/OpenRA/pull/13134)]
-* Improved compatibility with 3rd-party mod dlls on Windows. [[#13190](https://github.com/OpenRA/OpenRA/pull/13190)]
 * Improved `Transforms` logic. [[#12919](https://github.com/OpenRA/OpenRA/pull/12919)]
 * Renamed `SupplyTruck` and `AcceptsSupplies` traits to `DeliversCash` and `AcceptsDeliveredCash`, respectively, while adding stance and type support. [[#13000](https://github.com/OpenRA/OpenRA/pull/13000)]
 * Replaced legacy chrome expression evaluator with unified integer expression compiling. [[#13134](https://github.com/OpenRA/OpenRA/pull/13134), [#13224](https://github.com/OpenRA/OpenRA/pull/13224), [#13247](https://github.com/OpenRA/OpenRA/pull/13247)]
 * Removed the dead `ActorGroupProxy` trait. [[#12860](https://github.com/OpenRA/OpenRA/pull/12860)]
-* Removed support for loading .oramod files, and loading mods from the support directory. [[#13049](https://github.com/OpenRA/OpenRA/pull/13049)]
 * Expanded line build logic with condition granting and segment features (see `LineBuild`, `GrantConditionOnLineBuildDirection`, `LineBuildSegmentExternalCondition`, & the [TS mod laser fence](https://github.com/OpenRA/OpenRA/pull/13025/commits/0ddb63111723db70e4fc77f51e7ff962539392f4)). [[#13025](https://github.com/OpenRA/OpenRA/pull/13025)]
 * Disallowed attacking from tunnels and from underground. [[#12924](https://github.com/OpenRA/OpenRA/pull/12924)]
 * Refactored some logic to remove `IDisable` in favor of condition-based solutions (work in progress). [[#12955](https://github.com/OpenRA/OpenRA/pull/12955), [#12996](https://github.com/OpenRA/OpenRA/pull/12996)]
 * Unhardcoded mod package loaders. [[#13223](https://github.com/OpenRA/OpenRA/pull/13223), [#13345](https://github.com/OpenRA/OpenRA/pull/13345), [#13347](https://github.com/OpenRA/OpenRA/pull/13347)]
 * Made the `IsCloseEnoughToBase` function virtual. [[#13381](https://github.com/OpenRA/OpenRA/pull/13381)]
-* Reworked zip (oramap) file loading/saving. [[#13344](https://github.com/OpenRA/OpenRA/pull/13344)]
 
-**Packaging**
+**Packaging / Utilities / Mod Support**
 -------------
 * Added mod selection to the Windows game launcher script. [[#13033](https://github.com/OpenRA/OpenRA/pull/13033)]
 * Added support for using the Windows game launcher script with parameters. [[#13116](https://github.com/OpenRA/OpenRA/pull/13116)]
 * Added support for per-mod launchers on Windows. [[#12966](https://github.com/OpenRA/OpenRA/pull/12966)]
 * Added a `VERSION` file to explicitly declare the engine version of the game. [[#13443](https://github.com/OpenRA/OpenRA/pull/13443)]
+* Added support for mods to customize the URLs used for ingame news, master server and map repository access. [[#13141](https://github.com/OpenRA/OpenRA/pull/13141)]
+* Added ability to run Dune 2000, Tiberian Dawn, and Tiberian Sun from MonoDevelop / Xamarin Studio as alternate run configurations with Red Alert as the default run configuration. [[#12906](https://github.com/OpenRA/OpenRA/pull/12906)]\
+* Added ability to specify custom mod search paths for dedicated servers and utility commands using the `MOD_SEARCH_PATHS` environment variable. [[#12828](https://github.com/OpenRA/OpenRA/pull/12828)]
+* Fixed a crash when using Support directory. [[#13525](https://github.com/OpenRA/OpenRA/pull/13525)]
+* Fixed crash in yaml testing when the sprite image is `null`. [[#13466](https://github.com/OpenRA/OpenRA/pull/13466)]
 * Overhauled launch-game.sh used for launching in OS X/Linux/POSIX systems. [[#12992](https://github.com/OpenRA/OpenRA/pull/12992)]
 * Overhauled all packaging scripts. [[#13215](https://github.com/OpenRA/OpenRA/pull/13215)]
+* Improved compatibility with 3rd-party mod dlls on Windows. [[#13190](https://github.com/OpenRA/OpenRA/pull/13190)]
+* Reworked zip (oramap) file loading/saving. [[#13344](https://github.com/OpenRA/OpenRA/pull/13344)]
+* Removed support for loading .oramod files, and loading mods from the support directory. [[#13049](https://github.com/OpenRA/OpenRA/pull/13049)]
 * Removed `.oramod` and `.orarep` file type handlers from Windows and Linux. [[#12909](https://github.com/OpenRA/OpenRA/pull/12909)]
