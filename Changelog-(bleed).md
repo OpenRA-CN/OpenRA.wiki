@@ -67,8 +67,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Engine / Modding**
 -------------------------
-* Fixed contrails geting rendered between loading in and loading out position. [[#12882](https://github.com/OpenRA/OpenRA/pull/12882)]
-* Fixed `GrantConditionOnPrerequisite` not refreshing when the actor's owner changes.[[#12981](https://github.com/OpenRA/OpenRA/pull/12981)]
+* Fixed contrails getting rendered between loading in and loading out position. [[#12882](https://github.com/OpenRA/OpenRA/pull/12882)]
+* Fixed `GrantConditionOnPrerequisite` not refreshing when the actor's owner changes. [[#12981](https://github.com/OpenRA/OpenRA/pull/12981)]
 * Fixed that actors could perform actions other than moving while inside a tunnel. [[#13149](https://github.com/OpenRA/OpenRA/pull/13149)]
 * Fixed duplicate muzzle rendering. [[#13088](https://github.com/OpenRA/OpenRA/pull/13088)]
 * Fixed `VeteranProductionIcons` overlay not being removed when the prerequisite is removed. [[#13117](https://github.com/OpenRA/OpenRA/pull/13117)]
@@ -84,8 +84,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added an `Offset` property to `SpawnActorOnDeath`. [[#13106](https://github.com/OpenRA/OpenRA/pull/13106)]
 * Added a note about `EnemyWatcher` being required for `On(Player)Discovered`. [[#12989](https://github.com/OpenRA/OpenRA/pull/12989)]
 * Added airburst support to `Bullet`. [[#12634](https://github.com/OpenRA/OpenRA/pull/12634)]
-* Added an `TrackTarget` and `DamageDuration` properties to `TeslaZap`. [[#13475](https://github.com/OpenRA/OpenRA/pull/13475)]
-* Added forward movement support to GravityBomb. [[#12606](https://github.com/OpenRA/OpenRA/pull/12606)]
+* Added `TrackTarget` and `DamageDuration` properties to `TeslaZap`. [[#13475](https://github.com/OpenRA/OpenRA/pull/13475)]
+* Added forward movement support to `GravityBomb`. [[#12606](https://github.com/OpenRA/OpenRA/pull/12606)]
 * Added ability to run Dune 2000, Tiberian Dawn, and Tiberian Sun from MonoDevelop / Xamarin Studio as alternate run configurations with Red Alert as the default run configuration. [[#12906](https://github.com/OpenRA/OpenRA/pull/12906)]\
 * Added ability to specify custom mod search paths for dedicated servers and utility commands using the `MOD_SEARCH_PATHS` environment variable. [[#12828](https://github.com/OpenRA/OpenRA/pull/12828)]
 * Added `ChangesTerrain` trait to allow map overlay actors to change the terrain type. [[#11774](https://github.com/OpenRA/OpenRA/pull/11774)]
@@ -103,7 +103,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for granting a condition while the make animation plays. [[#13025](https://github.com/OpenRA/OpenRA/pull/13025)]
 * Added `Reject` field to `RejectsOrders` for blacklisting orders. [[#13202](https://github.com/OpenRA/OpenRA/pull/13202)]
 * Added multiple sprite body support to animation traits. [[#13294](https://github.com/OpenRA/OpenRA/pull/13294), [#13350](https://github.com/OpenRA/OpenRA/pull/13350)]
-* Added AutoTargetPriority trait for smarter AutoTarget logic. [[#13383](https://github.com/OpenRA/OpenRA/pull/13383)]
+* Added `AutoTargetPriority` trait for smarter `AutoTarget` logic. [[#13383](https://github.com/OpenRA/OpenRA/pull/13383)]
 * Changed aircraft flying in circles to be considered idle. [[#13021](https://github.com/OpenRA/OpenRA/pull/13021)]
 * Changed default `Scale` of `RenderVoxels` from 10 to 12 to give Westwood voxels their correct size. [[#13210](https://github.com/OpenRA/OpenRA/pull/13210)]
 * Changed the `StartGame` method in `BlankLoadScreen` to be virtual, allowing mods to override it. [[#13402](https://github.com/OpenRA/OpenRA/pull/13402)]
@@ -111,7 +111,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved Lua scripting documentation for `Reinforce` & `ReinforceWithTransport`. [[#12986](https://github.com/OpenRA/OpenRA/pull/12986)]
 * Improved condition system. [[#13074](https://github.com/OpenRA/OpenRA/pull/13074), [#13134](https://github.com/OpenRA/OpenRA/pull/13134)]
 * Improved compatibility with 3rd-party mod dlls on Windows. [[#13190](https://github.com/OpenRA/OpenRA/pull/13190)]
-* Improved Transforms logic. [[#12919](https://github.com/OpenRA/OpenRA/pull/12919)]
+* Improved `Transforms` logic. [[#12919](https://github.com/OpenRA/OpenRA/pull/12919)]
 * Renamed `SupplyTruck` and `AcceptsSupplies` traits to `DeliversCash` and `AcceptsDeliveredCash`, respectively, while adding stance and type support. [[#13000](https://github.com/OpenRA/OpenRA/pull/13000)]
 * Replaced legacy chrome expression evaluator with unified integer expression compiling. [[#13134](https://github.com/OpenRA/OpenRA/pull/13134), [#13224](https://github.com/OpenRA/OpenRA/pull/13224), [#13247](https://github.com/OpenRA/OpenRA/pull/13247)]
 * Removed the dead `ActorGroupProxy` trait. [[#12860](https://github.com/OpenRA/OpenRA/pull/12860)]
