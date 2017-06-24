@@ -27,6 +27,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed several issues with the global chat. [[#13185](https://github.com/OpenRA/OpenRA/pull/13185)]
 * Fixed that global chat name was reset when connecting. [[#12971](https://github.com/OpenRA/OpenRA/pull/12971)]
 * Fixed scrolling keys getting stuck under certain circumstances. [[#13115](https://github.com/OpenRA/OpenRA/pull/13115)]
+* Fixed flickering tooltips on the Slow game speed. [[#13365](https://github.com/OpenRA/OpenRA/pull/13365)]
 * Changed also setting the primary building when setting a rallypoint while holding the CTRL key. [[#12977](https://github.com/OpenRA/OpenRA/pull/12977)]
 * Fixed the server browser not displaying the current mod first. [[#13413](https://github.com/OpenRA/OpenRA/pull/13413)]
 * Added automatic detection of multiplayer LAN games. [[#13132](https://github.com/OpenRA/OpenRA/pull/13132), [#13351](https://github.com/OpenRA/OpenRA/pull/13351)]
