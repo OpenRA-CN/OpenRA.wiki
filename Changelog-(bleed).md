@@ -29,16 +29,16 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed that global chat name was reset when connecting. [[#12971](https://github.com/OpenRA/OpenRA/pull/12971)]
 * Fixed scrolling keys getting stuck under certain circumstances. [[#13115](https://github.com/OpenRA/OpenRA/pull/13115)]
 * Fixed flickering tooltips on the Slow game speed. [[#13365](https://github.com/OpenRA/OpenRA/pull/13365)]
-* Changed also setting the primary building when setting a rallypoint while holding the CTRL key. [[#12977](https://github.com/OpenRA/OpenRA/pull/12977)]
 * Fixed the server browser not displaying the current mod first. [[#13413](https://github.com/OpenRA/OpenRA/pull/13413)]
 * Added automatic detection of multiplayer LAN games. [[#13132](https://github.com/OpenRA/OpenRA/pull/13132), [#13351](https://github.com/OpenRA/OpenRA/pull/13351)]
-* Changed all ingame message prefixes to be more consistent. [[#12974](https://github.com/OpenRA/OpenRA/pull/12974)]
 * Added numbering to AIs in-game if there is more than one of the same type. [[#13232](https://github.com/OpenRA/OpenRA/pull/13232)]
 * Added tooltip to Lobby Map title. [[#13005](https://github.com/OpenRA/OpenRA/pull/13005)]
 * Added new 'Scroll-zoom Modifier' option `None` for simpler/faster zooming. [[#13066](https://github.com/OpenRA/OpenRA/pull/13066)]
 * Added tooltips to the production statistics. [[#13007](https://github.com/OpenRA/OpenRA/pull/13007)]
 * Added support for installing maps from the replay browser. [[#13233](https://github.com/OpenRA/OpenRA/pull/13233)]
 * Added forwards compatibility to saved settings by keeping unknown settings. [[#13226](https://github.com/OpenRA/OpenRA/pull/13226)]
+* Changed all ingame message prefixes to be more consistent. [[#12974](https://github.com/OpenRA/OpenRA/pull/12974)]
+* Changed also setting the primary building when setting a rallypoint while holding the CTRL key. [[#12977](https://github.com/OpenRA/OpenRA/pull/12977)]
 * Changed the sort order of in-progress games in the multiplayer browser to ascending by play time. [[#12973](https://github.com/OpenRA/OpenRA/pull/12973)]
 * Changed lobby so hosts can change Team and Spawn of any player. [[#13002](https://github.com/OpenRA/OpenRA/pull/13002)]
 * Changed tooltips for unoccupied spawnpoints in the replay browser to be disabled. [[#13409](https://github.com/OpenRA/OpenRA/pull/13409)]
@@ -50,13 +50,13 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------------------------
 * Fixed Rush AI building redundant airfields and helipads. [[#13500](https://github.com/OpenRA/OpenRA/pull/13500)]
 * Added ship repairing to repair command cursor. [[#13104](https://github.com/OpenRA/OpenRA/pull/13104)]
-* Removed some workarounds from allies05a. [[#12896](https://github.com/OpenRA/OpenRA/pull/12896)]
 * Added a unit command bar. [[#13488](https://github.com/OpenRA/OpenRA/pull/13488), [#13548](https://github.com/OpenRA/OpenRA/pull/13548)]
+* Removed some workarounds from allies05a. [[#12896](https://github.com/OpenRA/OpenRA/pull/12896)]
 
 **Tiberian Dawn**
 -------------------------
-* Added a unit command bar. [[#13442](https://github.com/OpenRA/OpenRA/pull/13442)]
 * Fixed helicopters not being repaired on their helipad. [[#13388](https://github.com/OpenRA/OpenRA/pull/13388)]
+* Added a unit command bar. [[#13442](https://github.com/OpenRA/OpenRA/pull/13442)]
 * Changed Commando target scan radius from 6 to 8 so it will fire at maximum range when attack moving. [[#13056](https://github.com/OpenRA/OpenRA/pull/13056)]
 * Increased the flame infantry attack spread from 341 to 468. [[#13139](https://github.com/OpenRA/OpenRA/pull/13139)]
 
