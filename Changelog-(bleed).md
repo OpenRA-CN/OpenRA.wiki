@@ -121,6 +121,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Renamed `SupplyTruck` and `AcceptsSupplies` traits to `DeliversCash` and `AcceptsDeliveredCash`, respectively, while adding stance and type support. [[#13000](https://github.com/OpenRA/OpenRA/pull/13000)]
 * Replaced legacy chrome expression evaluator with unified integer expression compiling. [[#13134](https://github.com/OpenRA/OpenRA/pull/13134), [#13224](https://github.com/OpenRA/OpenRA/pull/13224), [#13247](https://github.com/OpenRA/OpenRA/pull/13247)]
 * Removed the dead `ActorGroupProxy` trait. [[#12860](https://github.com/OpenRA/OpenRA/pull/12860)]
+* Removed `ApplyToAllTargetablePositions` hack from `Rectangle` hit-shape. [[#13563](https://github.com/OpenRA/OpenRA/pull/13563)]
 * Expanded line build logic with condition granting and segment features (see `LineBuild`, `GrantConditionOnLineBuildDirection`, `LineBuildSegmentExternalCondition`, & the [TS mod laser fence](https://github.com/OpenRA/OpenRA/pull/13025/commits/0ddb63111723db70e4fc77f51e7ff962539392f4)). [[#13025](https://github.com/OpenRA/OpenRA/pull/13025)]
 * Disallowed attacking from tunnels and from underground. [[#12924](https://github.com/OpenRA/OpenRA/pull/12924)]
 * Refactored some logic to remove `IDisable` in favor of condition-based solutions (work in progress). [[#12955](https://github.com/OpenRA/OpenRA/pull/12955), [#12996](https://github.com/OpenRA/OpenRA/pull/12996)]
