@@ -128,6 +128,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Refactored some logic to remove `IDisable` in favor of condition-based solutions (work in progress). [[#12955](https://github.com/OpenRA/OpenRA/pull/12955), [#12996](https://github.com/OpenRA/OpenRA/pull/12996)]
 * Unhardcoded mod package loaders. [[#13223](https://github.com/OpenRA/OpenRA/pull/13223), [#13345](https://github.com/OpenRA/OpenRA/pull/13345), [#13347](https://github.com/OpenRA/OpenRA/pull/13347)]
 * Made the `IsCloseEnoughToBase` function virtual. [[#13381](https://github.com/OpenRA/OpenRA/pull/13381)]
+* Made `SpawnActorOnDeath` conditional. [[#13576](https://github.com/OpenRA/OpenRA/pull/13576)]
 
 **Map Editor**
 -------------
