@@ -14,6 +14,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed move not working as a queued order when combined with other commands. [[#13528](https://github.com/OpenRA/OpenRA/pull/13528)]
 * Fixed games starting with only one player when the server admin is a spectator. [[#13271](https://github.com/OpenRA/OpenRA/pull/13271)]
 * Fixed that starting any mod resulted in a bogus exception in debug.log. [[#13367](https://github.com/OpenRA/OpenRA/pull/13367)]
+* Added a unit command bar to issue common commands and change unit stances. [[#13488](https://github.com/OpenRA/OpenRA/pull/13488), [#13548](https://github.com/OpenRA/OpenRA/pull/13548), [#13552](https://github.com/OpenRA/OpenRA/pull/13552)]
 * Changed structure hit-boxes to reflect their size and allow units to fire on multiple locations. [[#13196](https://github.com/OpenRA/OpenRA/pull/13196), [#13448](https://github.com/OpenRA/OpenRA/pull/13448), [#13460](https://github.com/OpenRA/OpenRA/pull/13460), [#13497](https://github.com/OpenRA/OpenRA/pull/13497), [#13529](https://github.com/OpenRA/OpenRA/pull/13529)]
 * Changed units entering buildings to go to the closest point of the building, not the middle, lessening their chances of being crushed. [[#13495](https://github.com/OpenRA/OpenRA/pull/13495)].
 * Changed the "Defend" stance so that units will no longer automatically target non-defense structures. [[#13520](https://github.com/OpenRA/OpenRA/pull/13520), [#13542](https://github.com/OpenRA/OpenRA/pull/13542)]
@@ -51,20 +52,17 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------------------------
 * Fixed Rush AI building redundant airfields and helipads. [[#13500](https://github.com/OpenRA/OpenRA/pull/13500)]
 * Added ship repairing to repair command cursor. [[#13104](https://github.com/OpenRA/OpenRA/pull/13104)]
-* Added a unit command bar. [[#13488](https://github.com/OpenRA/OpenRA/pull/13488), [#13548](https://github.com/OpenRA/OpenRA/pull/13548)]
 * Removed some workarounds from allies05a. [[#12896](https://github.com/OpenRA/OpenRA/pull/12896)]
 
 **Tiberian Dawn**
 -------------------------
 * Fixed helicopters not being repaired on their helipad. [[#13388](https://github.com/OpenRA/OpenRA/pull/13388)]
-* Added a unit command bar. [[#13442](https://github.com/OpenRA/OpenRA/pull/13442)]
 * Changed Commando target scan radius from 6 to 8 so it will fire at maximum range when attack moving. [[#13056](https://github.com/OpenRA/OpenRA/pull/13056)]
 * Increased the flame infantry attack spread from 341 to 468. [[#13139](https://github.com/OpenRA/OpenRA/pull/13139)]
 
 **Dune 2000**
 -------------------------
 * Fixed that concrete was visible on radar. [[#13537](https://github.com/OpenRA/OpenRA/pull/13537)]
-* Added a unit command bar. [[#13552](https://github.com/OpenRA/OpenRA/pull/13552)]
 * Added missing tiles to arrakis.yaml, fixed some tiles and map editor categories and fixed the map import. [[#12784](https://github.com/OpenRA/OpenRA/pull/12784), [#13297](https://github.com/OpenRA/OpenRA/pull/13297)]
 * Added campaign missions Ordos 2a, 2b, 3a, 3b and 4, Atreides 5, Harkonnen 3a, 3b and 4. [[#12880](https://github.com/OpenRA/OpenRA/pull/12880), [#13047](https://github.com/OpenRA/OpenRA/pull/13047), [#13063](https://github.com/OpenRA/OpenRA/pull/13063), [#12785](https://github.com/OpenRA/OpenRA/pull/12785), [#13118](https://github.com/OpenRA/OpenRA/pull/13118), [#13156](https://github.com/OpenRA/OpenRA/pull/13156), [#13259](https://github.com/OpenRA/OpenRA/pull/13259), [#13324](https://github.com/OpenRA/OpenRA/pull/13324), [#13377](https://github.com/OpenRA/OpenRA/pull/13377)]
 * Added new maps from the original game: [[#12900](https://github.com/OpenRA/OpenRA/pull/12900), [#12904](https://github.com/OpenRA/OpenRA/pull/12904), [#12903](https://github.com/OpenRA/OpenRA/pull/12903), [#12901](https://github.com/OpenRA/OpenRA/pull/12901), [#12902](https://github.com/OpenRA/OpenRA/pull/12902), [#13395](https://github.com/OpenRA/OpenRA/pull/13395), [#13396](https://github.com/OpenRA/OpenRA/pull/13396), [#13397](https://github.com/OpenRA/OpenRA/pull/13397), [#13398](https://github.com/OpenRA/OpenRA/pull/13398)]
