@@ -1,5 +1,7 @@
 If you just want to run a pre-built version of the code, see [[Installation]].
 
+In case you just want to run the developer version (but do code changes), jump ahead to [this section](#test-your-changes).
+
 <h3>Setting up a Development Environment </h3>
 
 You will need a system that satisfies the hardware [[requirements]] for running OpenRA.
