@@ -155,7 +155,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Overhauled all packaging scripts. [[#13215](https://github.com/OpenRA/OpenRA/pull/13215)]
 * Improved the windows make and launcher scripts. [[#13359](https://github.com/OpenRA/OpenRA/pull/13359)]
 * Improved compatibility with 3rd-party mod dlls on Windows. [[#13190](https://github.com/OpenRA/OpenRA/pull/13190)]
-* Reworked zip (oramap) file loading/saving. [[#13344](https://github.com/OpenRA/OpenRA/pull/13344)]
+* Reworked zip (oramap) file loading/saving. [[#13344](https://github.com/OpenRA/OpenRA/pull/13344), [#13613](https://github.com/OpenRA/OpenRA/pull/13613)]
 * Replaced the CURRENTENGINE description with OLDENGINE for upgrading. [[#13531](https://github.com/OpenRA/OpenRA/pull/13531)]
 * Removed support for loading .oramod files, and loading mods from the support directory. [[#13049](https://github.com/OpenRA/OpenRA/pull/13049)]
 * Removed `.oramod` and `.orarep` file type handlers from Windows and Linux. [[#12909](https://github.com/OpenRA/OpenRA/pull/12909)]
