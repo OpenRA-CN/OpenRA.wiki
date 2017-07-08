@@ -131,7 +131,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Disallowed attacking from tunnels and from underground. [[#12924](https://github.com/OpenRA/OpenRA/pull/12924)]
 * Refactored `Building` footprint logic. [[#13561](https://github.com/OpenRA/OpenRA/pull/13561)]
 * Refactored some logic to remove `IDisable` in favor of condition-based solutions (work in progress). [[#12955](https://github.com/OpenRA/OpenRA/pull/12955), [#12996](https://github.com/OpenRA/OpenRA/pull/12996)]
-* Unhardcoded mod package loaders. [[#13223](https://github.com/OpenRA/OpenRA/pull/13223), [#13345](https://github.com/OpenRA/OpenRA/pull/13345), [#13347](https://github.com/OpenRA/OpenRA/pull/13347)]
+* Unhardcoded mod package loaders. [[#13223](https://github.com/OpenRA/OpenRA/pull/13223), [#13345](https://github.com/OpenRA/OpenRA/pull/13345), [#13347](https://github.com/OpenRA/OpenRA/pull/13347), [#13559](https://github.com/OpenRA/OpenRA/pull/13559)]
 * Made the `IsCloseEnoughToBase` function virtual. [[#13381](https://github.com/OpenRA/OpenRA/pull/13381)]
 * Made `SpawnActorOnDeath` & `Explodes` conditional. [[#13576](https://github.com/OpenRA/OpenRA/pull/13576), [#13342](https://github.com/OpenRA/OpenRA/pull/13342)]
 
