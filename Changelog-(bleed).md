@@ -26,6 +26,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed an issue that could reset a player's color when switching slots in the lobby. [[#13201](https://github.com/OpenRA/OpenRA/pull/13201)]
 * Fixed repair cursor visual feedback target where repair facility was flashing instead. [[#13181](https://github.com/OpenRA/OpenRA/pull/13181)]
 * Fixed that middle-mouse-button scrolling could move in the wrong direction when close to map border. [[#13096](https://github.com/OpenRA/OpenRA/pull/13096)]
+* Fixed that Joystick scrolling could get stuck. [[#13310](https://github.com/OpenRA/OpenRA/pull/13310)]
 * Fixed that making screenshots in menu wasn't possible. [[#13186](https://github.com/OpenRA/OpenRA/pull/13186)]
 * Fixed not being able to connect to a server with a map containing bogus custom rules. [[#12976](https://github.com/OpenRA/OpenRA/pull/12976)]
 * Fixed several issues with the global chat. [[#13185](https://github.com/OpenRA/OpenRA/pull/13185)]
