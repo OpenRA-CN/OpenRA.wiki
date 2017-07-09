@@ -47,7 +47,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed lobby so hosts can change Team and Spawn of any player. [[#13002](https://github.com/OpenRA/OpenRA/pull/13002)]
 * Changed tooltips for unoccupied spawnpoints in the replay browser to be disabled. [[#13409](https://github.com/OpenRA/OpenRA/pull/13409)]
 * Improved lobby faction tooltips. [[#13541](https://github.com/OpenRA/OpenRA/pull/13541), [#13602](https://github.com/OpenRA/OpenRA/pull/13602)]
-* Improved map editor. [[#13339](https://github.com/OpenRA/OpenRA/pull/13339), [#13353](https://github.com/OpenRA/OpenRA/pull/13353)]
 * Replaced the mod chooser with a dedicated content manager. [[#13049](https://github.com/OpenRA/OpenRA/pull/13049), [#13172](https://github.com/OpenRA/OpenRA/pull/13172), [#13133](https://github.com/OpenRA/OpenRA/pull/13133), [#13380](https://github.com/OpenRA/OpenRA/pull/13380)]
 * Replaced the `Cycle Stances` hotkey (`Ctrl-Z`) with a set of dedicated hotkeys for each stance (`Alt-A` to `Alt-F` by default). [#13263](https://github.com/OpenRA/OpenRA/pull/13263)]
 
@@ -139,6 +138,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------------
 * Fixed the value of the total resource display. [[#13318](https://github.com/OpenRA/OpenRA/pull/13318)]
 * Added error dialogue if saving a map in the editor failed. [[#13150](https://github.com/OpenRA/OpenRA/pull/13150)]
+* Added support for multiple terrain categories per template. [[#13339](https://github.com/OpenRA/OpenRA/pull/13339)]
+* Added Actor Categories and Categories dropdown filter. [[#13353](https://github.com/OpenRA/OpenRA/pull/13353)]
 
 **Packaging / Utilities / Mod Support**
 -------------
