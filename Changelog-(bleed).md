@@ -59,8 +59,19 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Tiberian Dawn**
 -------------------------
 * Fixed helicopters not being repaired on their helipad. [[#13388](https://github.com/OpenRA/OpenRA/pull/13388)]
-* Changed Commando target scan radius from 6 to 8 so it will fire at maximum range when attack moving. [[#13056](https://github.com/OpenRA/OpenRA/pull/13056)]
-* Increased the flame infantry attack spread from 341 to 468. [[#13139](https://github.com/OpenRA/OpenRA/pull/13139)]
+* Several balance changes: [[#13056](https://github.com/OpenRA/OpenRA/pull/13056), [#13139](https://github.com/OpenRA/OpenRA/pull/13139), [#13556](https://github.com/OpenRA/OpenRA/pull/13556)]
++ Changed Commando target scan radius from 6 to 8 so it will fire at maximum range when attack moving.
++ Increased the flame infantry attack spread from 341 to 468.
++ Orca damage increased from 25 to 28.
++ Apache ammo reload reduced from 200 to 40.
++ Apache ammo reload amount reduced from 10 to 1.
++ Sam now fires two missiles and does extra damage.
++ Sam range increase from 8c0 to 10c0.
++ Sam range limit from 9c614 to 12c0.
++ Humvee damag vs light increased from 50 to 55.
++ Crate can now spawn Viceroids.
++ Crate can now trigger an atomic explosion.
++ Crate veterancy level now gives general rank instead of stripe 1.
 
 **Dune 2000**
 -------------------------
