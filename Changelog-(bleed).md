@@ -168,6 +168,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed crash in yaml testing when the sprite image is `null`. [[#13466](https://github.com/OpenRA/OpenRA/pull/13466)]
 * Overhauled launch-game.sh used for launching in OS X/Linux/POSIX systems. [[#12992](https://github.com/OpenRA/OpenRA/pull/12992)]
 * Overhauled all packaging scripts. [[#13215](https://github.com/OpenRA/OpenRA/pull/13215)]
+* Split install-core into finer grained targets for the mod template. [[#13612](https://github.com/OpenRA/OpenRA/pull/13612)]
 * Moved code style checking to its own executable. [[#13611](https://github.com/OpenRA/OpenRA/pull/13611)]
 * Improved the windows make and launcher scripts. [[#13359](https://github.com/OpenRA/OpenRA/pull/13359)]
 * Improved compatibility with 3rd-party mod dlls on Windows. [[#13190](https://github.com/OpenRA/OpenRA/pull/13190)]
