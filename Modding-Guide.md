@@ -19,7 +19,7 @@ After the `Game.Mod=` you should declare which mod you want to load. To run the 
 
 ## Mod Directory Layout
 
-The game root is located at `C:\Program Files (x86)\OpenRA\` on Windows and at `/usr/lib/openra` on Linux. TODO: Mac path.
+The game root is located at `C:\Program Files (x86)\OpenRA\` on Windows and at `/usr/lib/openra` on Linux.
 
 Each mod has a directory inside the `mods` directory in the game root. It is the name of this directory which is used when naming mods to load. Everything related to a particular mod is contained within this directory (with the possible exception of user maps, which can be loaded from other locations too.)
 
