@@ -35,14 +35,8 @@ The only file which is _absolutely required_ for a mod is `mod.yaml`. This conta
 Nothing forces you to lay out a mod this way, but it's easier if everything is consistent.
 
 ## Adding a faction to your mod
-You need to modify following files: 
-* system.yaml
-* voice.yaml
-* chrome.yaml
 
-The faction will now start out with the MCV only.
-
-[Click here for in depth guide](Adding-a-new-faction)
+[Click here for the in depth guide](Adding-a-new-faction).
 
 ## Adding units
 * [Adding sprite based (SHP) units](Creating-a-new-unit)
@@ -50,4 +44,4 @@ The faction will now start out with the MCV only.
 
 ## Adding a new weapon
 
-[Click here for a brief guide](Adding-a-new-weapon)
+[Click here for a brief guide](Adding-a-new-weapon).
