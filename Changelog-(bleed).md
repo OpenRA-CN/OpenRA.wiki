@@ -55,6 +55,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------------------------
 * Fixed Rush AI building redundant airfields and helipads. [[#13500](https://github.com/OpenRA/OpenRA/pull/13500)]
 * Added ship repairing to repair command cursor. [[#13104](https://github.com/OpenRA/OpenRA/pull/13104)]
+* Added weapon strafing to the Yak. [[#13522](https://github.com/OpenRA/OpenRA/pull/13522)]
 * Removed some workarounds from allies05a. [[#12896](https://github.com/OpenRA/OpenRA/pull/12896)]
 * Removed a black tile on template 438 of the desert tileset. [[#13622](https://github.com/OpenRA/OpenRA/pull/13622)]
 
@@ -129,6 +130,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `ForceDisplayAtGroundLevel` boolean to `CreateEffectWarhead`. [[#13456](https://github.com/OpenRA/OpenRA/pull/13456)]
 * Added `GrantConditionOnBotOwner` trait to enable logic for AI-owned actors. [[#13382](https://github.com/OpenRA/OpenRA/pull/13382)]
 * Added support for untargetable building cells. [[#13553](https://github.com/OpenRA/OpenRA/pull/13553)]
+* Added weapon strafing support. [[#13522](https://github.com/OpenRA/OpenRA/pull/13522)]
 * Changed projectile/warhead victim scan radius auto-calculation to trigger on negative values, to allow disabling them with `0`. [[#13544](https://github.com/OpenRA/OpenRA/pull/13544)]
 * Changed aircraft flying in circles to be considered idle. [[#13021](https://github.com/OpenRA/OpenRA/pull/13021)]
 * Changed default `Scale` of `RenderVoxels` from 10 to 12 to give Westwood voxels their correct size. [[#13210](https://github.com/OpenRA/OpenRA/pull/13210)]
