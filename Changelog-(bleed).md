@@ -20,7 +20,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed structure hit-boxes to reflect their size and allow units to fire on multiple locations. [[#13196](https://github.com/OpenRA/OpenRA/pull/13196), [#13448](https://github.com/OpenRA/OpenRA/pull/13448), [#13460](https://github.com/OpenRA/OpenRA/pull/13460), [#13497](https://github.com/OpenRA/OpenRA/pull/13497), [#13529](https://github.com/OpenRA/OpenRA/pull/13529)]
 * Changed units entering buildings to go to the closest point of the building, not the middle, lessening their chances of being crushed. [[#13495](https://github.com/OpenRA/OpenRA/pull/13495)].
 * Changed the "Defend" stance so that units will no longer automatically target non-defense structures. [[#13520](https://github.com/OpenRA/OpenRA/pull/13520), [#13542](https://github.com/OpenRA/OpenRA/pull/13542)]
-* Improved in-game performance and memory usage. [[#13502](https://github.com/OpenRA/OpenRA/pull/13502), [#13461](https://github.com/OpenRA/OpenRA/pull/13461), [#13485](https://github.com/OpenRA/OpenRA/pull/13485), [#13527](https://github.com/OpenRA/OpenRA/pull/13527), [#13535](https://github.com/OpenRA/OpenRA/pull/13535)]
+* Improved in-game performance and memory usage. [[#13502](https://github.com/OpenRA/OpenRA/pull/13502), [#13461](https://github.com/OpenRA/OpenRA/pull/13461), [#13485](https://github.com/OpenRA/OpenRA/pull/13485), [#13527](https://github.com/OpenRA/OpenRA/pull/13527), [#13535](https://github.com/OpenRA/OpenRA/pull/13535), [#13521](https://github.com/OpenRA/OpenRA/pull/13521)]
 
 **UI Improvements**
 -------------------------
