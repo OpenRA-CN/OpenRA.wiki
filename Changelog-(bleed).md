@@ -62,9 +62,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Tiberian Dawn**
 -------------------------
 * Fixed helicopters not being repaired on their helipad. [[#13388](https://github.com/OpenRA/OpenRA/pull/13388)]
-* Several balance changes: [[#13056](https://github.com/OpenRA/OpenRA/pull/13056), [#13139](https://github.com/OpenRA/OpenRA/pull/13139), [#13556](https://github.com/OpenRA/OpenRA/pull/13556)]
+* Several balance changes: [[#13056](https://github.com/OpenRA/OpenRA/pull/13056), [#13139](https://github.com/OpenRA/OpenRA/pull/13139), [#13556](https://github.com/OpenRA/OpenRA/pull/13556), [#13636](https://github.com/OpenRA/OpenRA/pull/13636)]
   * Changed Commando target scan radius from 6 to 8 so it will fire at maximum range when attack moving.
   * Increased the flame infantry attack spread from 341 to 468.
+  * Adjusted Airstrike damage versus non-defense structures to account for larger hit zones.
   * Orca damage increased from 25 to 28.
   * Apache ammo reload reduced from 200 to 40.
   * Apache ammo reload amount reduced from 10 to 1.
