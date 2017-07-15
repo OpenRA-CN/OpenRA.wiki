@@ -6,6 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **General Improvements**
 -------------------------
 * Fixed support powers not being enabled by cheats. [[#12859](https://github.com/OpenRA/OpenRA/pull/12859)]
+* Fixed that infantry sometimes did not move close enough to shoot. [[#13620](https://github.com/OpenRA/OpenRA/pull/13620)]
 * Fixed that helicopters needing reload were not choosing the closest pad. [[#13178](https://github.com/OpenRA/OpenRA/pull/13178)]
 * Fixed that helicopters with minimum weapon range of zero could hang the game under certain circumstances. [[#13608](https://github.com/OpenRA/OpenRA/pull/13608)]
 * Fixed units uncloaking when selfhealing or receiving 0 (rounded down) damage. [[#12969](https://github.com/OpenRA/OpenRA/pull/12969)]
