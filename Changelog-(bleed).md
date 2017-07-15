@@ -54,6 +54,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Red Alert**
 -------------------------
 * Fixed Rush AI building redundant airfields and helipads. [[#13500](https://github.com/OpenRA/OpenRA/pull/13500)]
+* Fixed ship wakes not animating. [[#13627](https://github.com/OpenRA/OpenRA/pull/13627)]
 * Added ship repairing to repair command cursor. [[#13104](https://github.com/OpenRA/OpenRA/pull/13104)]
 * Added weapon strafing to the Yak. [[#13522](https://github.com/OpenRA/OpenRA/pull/13522)]
 * Removed some workarounds from allies05a. [[#12896](https://github.com/OpenRA/OpenRA/pull/12896)]
