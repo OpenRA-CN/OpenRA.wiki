@@ -5,17 +5,13 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **General Improvements**
 -------------------------
-* Fixed support powers not being enabled by cheats. [[#12859](https://github.com/OpenRA/OpenRA/pull/12859)]
+* Fixed the "Build Everything" cheat not enabling faction-specific support powers. [[#12859](https://github.com/OpenRA/OpenRA/pull/12859)]
 * Fixed that infantry sometimes did not move close enough to shoot. [[#13620](https://github.com/OpenRA/OpenRA/pull/13620)]
-* Fixed that helicopters needing reload were not choosing the closest pad. [[#13178](https://github.com/OpenRA/OpenRA/pull/13178)]
-* Fixed that helicopters with minimum weapon range of zero could hang the game under certain circumstances. [[#13608](https://github.com/OpenRA/OpenRA/pull/13608)]
 * Fixed units uncloaking when selfhealing or receiving 0 (rounded down) damage. [[#12969](https://github.com/OpenRA/OpenRA/pull/12969)]
 * Fixed pathfinding when units leave a repair depot. [[#13093](https://github.com/OpenRA/OpenRA/pull/13093)]
-* Fixed hit checking and improved debugging visuals. [[#13340](https://github.com/OpenRA/OpenRA/pull/13340)]
 * Fixed bridge repairing not working as a queued order. [[#13508](https://github.com/OpenRA/OpenRA/pull/13508)]
 * Fixed move not working as a queued order when combined with other commands. [[#13528](https://github.com/OpenRA/OpenRA/pull/13528)]
 * Fixed games starting with only one player when the server admin is a spectator. [[#13271](https://github.com/OpenRA/OpenRA/pull/13271)]
-* Fixed that starting any mod resulted in a bogus exception in debug.log. [[#13367](https://github.com/OpenRA/OpenRA/pull/13367)]
 * Fixed an issue that could prevent downloaded asset installation on non-english locales. [[#13573](https://github.com/OpenRA/OpenRA/pull/13573)]
 * Added a unit command bar to issue common commands and change unit stances. [[#13488](https://github.com/OpenRA/OpenRA/pull/13488), [#13548](https://github.com/OpenRA/OpenRA/pull/13548), [#13552](https://github.com/OpenRA/OpenRA/pull/13552), [#13593](https://github.com/OpenRA/OpenRA/pull/13593)]
 * Changed structure hit-boxes to reflect their size and allow units to fire on multiple locations. [[#13196](https://github.com/OpenRA/OpenRA/pull/13196), [#13448](https://github.com/OpenRA/OpenRA/pull/13448), [#13460](https://github.com/OpenRA/OpenRA/pull/13460), [#13497](https://github.com/OpenRA/OpenRA/pull/13497), [#13529](https://github.com/OpenRA/OpenRA/pull/13529)]
@@ -56,6 +52,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------------------------
 * Fixed Rush AI building redundant airfields and helipads. [[#13500](https://github.com/OpenRA/OpenRA/pull/13500)]
 * Fixed ship wakes not animating. [[#13627](https://github.com/OpenRA/OpenRA/pull/13627)]
+* Fixed that helicopters needing reload were not choosing the closest pad. [[#13178](https://github.com/OpenRA/OpenRA/pull/13178)]
 * Added ship repairing to repair command cursor. [[#13104](https://github.com/OpenRA/OpenRA/pull/13104)]
 * Added weapon strafing to the Yak. [[#13522](https://github.com/OpenRA/OpenRA/pull/13522)]
 * Removed some workarounds from allies05a. [[#12896](https://github.com/OpenRA/OpenRA/pull/12896)]
@@ -108,6 +105,9 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed incomplete logging of yaml ruleset exceptions. [[#13372](https://github.com/OpenRA/OpenRA/pull/13372)]
 * Fixed unit tests failing in some development environments. [[#13517](https://github.com/OpenRA/OpenRA/pull/13517)]
 * Fixed a crash in `SpreadDamageWarhead` if `Range` or `Spread` is equal to or greater than `32c0`. [[#13645](https://github.com/OpenRA/OpenRA/pull/13645)]
+* Fixed that helicopters with minimum weapon range of zero could hang the game under certain circumstances. [[#13608](https://github.com/OpenRA/OpenRA/pull/13608)]
+* Fixed hit checking and improved debugging visuals. [[#13340](https://github.com/OpenRA/OpenRA/pull/13340)]
+* Fixed that starting any mod resulted in a bogus exception in debug.log. [[#13367](https://github.com/OpenRA/OpenRA/pull/13367)]
 * Added `HitShape` trait, moved `Shape` from `Health` there and renamed it to `Type`. `HitShape` also houses targetable offsets. [[#13314](https://github.com/OpenRA/OpenRA/pull/13314)]
 * Added `WithTurretedAttackAnimation` trait. [[#13143](https://github.com/OpenRA/OpenRA/pull/13143)]
 * Added an `Offset` property to `SpawnActorOnDeath`. [[#13106](https://github.com/OpenRA/OpenRA/pull/13106)]
