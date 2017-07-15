@@ -113,6 +113,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a `RangeCircleMode` property to `RenderRangeCircle`. [[#13431](https://github.com/OpenRA/OpenRA/pull/13431)]
 * Added a note about `EnemyWatcher` being required for `On(Player)Discovered`. [[#12989](https://github.com/OpenRA/OpenRA/pull/12989)]
 * Added airburst support to `Bullet`. [[#12634](https://github.com/OpenRA/OpenRA/pull/12634)]
+* Added `TerrainHeightAware` toggle to `Missile`, allowing to disable it in mods with flat terrain for better performance. [[#13628](https://github.com/OpenRA/OpenRA/pull/13628)]
 * Added `TrackTarget` and `DamageDuration` properties to `TeslaZap`. [[#13475](https://github.com/OpenRA/OpenRA/pull/13475)]
 * Added forward movement support to `GravityBomb`. [[#12606](https://github.com/OpenRA/OpenRA/pull/12606)]
 * Added `ChangesTerrain` trait to allow map overlay actors to change the terrain type. [[#11774](https://github.com/OpenRA/OpenRA/pull/11774)]
