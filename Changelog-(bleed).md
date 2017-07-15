@@ -5,63 +5,55 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **General Improvements**
 -------------------------
-* Fixed the "Build Everything" cheat not enabling faction-specific support powers. [[#12859](https://github.com/OpenRA/OpenRA/pull/12859)]
-* Fixed that infantry sometimes did not move close enough to shoot. [[#13620](https://github.com/OpenRA/OpenRA/pull/13620)]
-* Fixed units uncloaking when selfhealing or receiving 0 (rounded down) damage. [[#12969](https://github.com/OpenRA/OpenRA/pull/12969)]
-* Fixed pathfinding when units leave a repair depot. [[#13093](https://github.com/OpenRA/OpenRA/pull/13093)]
-* Fixed bridge repairing not working as a queued order. [[#13508](https://github.com/OpenRA/OpenRA/pull/13508)]
-* Fixed move not working as a queued order when combined with other commands. [[#13528](https://github.com/OpenRA/OpenRA/pull/13528)]
-* Fixed games starting with only one player when the server admin is a spectator. [[#13271](https://github.com/OpenRA/OpenRA/pull/13271)]
-* Fixed an issue that could prevent downloaded asset installation on non-english locales. [[#13573](https://github.com/OpenRA/OpenRA/pull/13573)]
-* Added a unit command bar to issue common commands and change unit stances. [[#13488](https://github.com/OpenRA/OpenRA/pull/13488), [#13548](https://github.com/OpenRA/OpenRA/pull/13548), [#13552](https://github.com/OpenRA/OpenRA/pull/13552), [#13593](https://github.com/OpenRA/OpenRA/pull/13593)]
-* Changed structure hit-boxes to reflect their size and allow units to fire on multiple locations. [[#13196](https://github.com/OpenRA/OpenRA/pull/13196), [#13448](https://github.com/OpenRA/OpenRA/pull/13448), [#13460](https://github.com/OpenRA/OpenRA/pull/13460), [#13497](https://github.com/OpenRA/OpenRA/pull/13497), [#13529](https://github.com/OpenRA/OpenRA/pull/13529)]
-* Changed units entering buildings to go to the closest point of the building, not the middle, lessening their chances of being crushed. [[#13495](https://github.com/OpenRA/OpenRA/pull/13495)].
-* Changed the "Defend" stance so that units will no longer automatically target non-defense structures. [[#13520](https://github.com/OpenRA/OpenRA/pull/13520), [#13542](https://github.com/OpenRA/OpenRA/pull/13542)]
-* Improved in-game performance and memory usage. [[#13502](https://github.com/OpenRA/OpenRA/pull/13502), [#13461](https://github.com/OpenRA/OpenRA/pull/13461), [#13485](https://github.com/OpenRA/OpenRA/pull/13485), [#13527](https://github.com/OpenRA/OpenRA/pull/13527), [#13535](https://github.com/OpenRA/OpenRA/pull/13535), [#13521](https://github.com/OpenRA/OpenRA/pull/13521)]
-
-**UI Improvements**
--------------------------
+* Fixed an issue that could prevent infantry from moving into range to attack a target. [[#13620](https://github.com/OpenRA/OpenRA/pull/13620)]
+* Fixed issues with unit pathfinding when moving to a repair depot rally point. [[#13093](https://github.com/OpenRA/OpenRA/pull/13093)]
+* Fixed faction-specific support powers not being enabled by the "Build Everything" cheat. [[#12859](https://github.com/OpenRA/OpenRA/pull/12859)]
+* Fixed several issues with queued unit orders. [[#13508](https://github.com/OpenRA/OpenRA/pull/13508), [#13528](https://github.com/OpenRA/OpenRA/pull/13528)]
+* Fixed a visual gitch when using the repair cursor on damaged units. [[#13181](https://github.com/OpenRA/OpenRA/pull/13181)]
+* Fixed several issues with mouse and hotkey scrolling. [[#13096](https://github.com/OpenRA/OpenRA/pull/13096), [#13115](https://github.com/OpenRA/OpenRA/pull/13115), [#13310](https://github.com/OpenRA/OpenRA/pull/13310)]
+* Fixed duplicated AI names when multiple of the same type are in a game. [[#13232](https://github.com/OpenRA/OpenRA/pull/13232)]
+* Fixed an issue that could prevent the "quick install" assets from being extracted on non-english locales. [[#13573](https://github.com/OpenRA/OpenRA/pull/13573)]
+* Fixed multiplayer games starting automatically with only one player when the game admin switches to a spectator slot. [[#13271](https://github.com/OpenRA/OpenRA/pull/13271)]
 * Fixed an issue that could reset a player's color when switching slots in the lobby. [[#13201](https://github.com/OpenRA/OpenRA/pull/13201)]
-* Fixed repair cursor visual feedback target where repair facility was flashing instead. [[#13181](https://github.com/OpenRA/OpenRA/pull/13181)]
-* Fixed that middle-mouse-button scrolling could move in the wrong direction when close to map border. [[#13096](https://github.com/OpenRA/OpenRA/pull/13096)]
-* Fixed that Joystick scrolling could get stuck. [[#13310](https://github.com/OpenRA/OpenRA/pull/13310)]
-* Fixed that making screenshots in menu wasn't possible. [[#13186](https://github.com/OpenRA/OpenRA/pull/13186)]
-* Fixed not being able to connect to a server with a map containing bogus custom rules. [[#12976](https://github.com/OpenRA/OpenRA/pull/12976)]
-* Fixed several issues with the global chat. [[#13185](https://github.com/OpenRA/OpenRA/pull/13185)]
-* Fixed that global chat name was reset when connecting. [[#12971](https://github.com/OpenRA/OpenRA/pull/12971)]
-* Fixed scrolling keys getting stuck under certain circumstances. [[#13115](https://github.com/OpenRA/OpenRA/pull/13115)]
-* Fixed flickering tooltips on the Slow game speed. [[#13365](https://github.com/OpenRA/OpenRA/pull/13365)]
-* Fixed the server browser not displaying the current mod first. [[#13413](https://github.com/OpenRA/OpenRA/pull/13413)]
-* Added automatic detection of multiplayer LAN games. [[#13132](https://github.com/OpenRA/OpenRA/pull/13132), [#13351](https://github.com/OpenRA/OpenRA/pull/13351)]
-* Added numbering to AIs in-game if there is more than one of the same type. [[#13232](https://github.com/OpenRA/OpenRA/pull/13232)]
-* Added tooltip to Lobby Map title. [[#13005](https://github.com/OpenRA/OpenRA/pull/13005)]
-* Added new 'Scroll-zoom Modifier' option `None` for simpler/faster zooming. [[#13066](https://github.com/OpenRA/OpenRA/pull/13066)]
-* Added tooltips to the production statistics. [[#13007](https://github.com/OpenRA/OpenRA/pull/13007)]
-* Added support for installing maps from the replay browser. [[#13233](https://github.com/OpenRA/OpenRA/pull/13233)]
-* Added forwards compatibility to saved settings by keeping unknown settings. [[#13226](https://github.com/OpenRA/OpenRA/pull/13226)]
-* Changed all ingame message prefixes to be more consistent. [[#12974](https://github.com/OpenRA/OpenRA/pull/12974)]
-* Changed also setting the primary building when setting a rallypoint while holding the CTRL key. [[#12977](https://github.com/OpenRA/OpenRA/pull/12977)]
-* Changed the sort order of in-progress games in the multiplayer browser to ascending by play time. [[#12973](https://github.com/OpenRA/OpenRA/pull/12973)]
-* Changed lobby so hosts can change Team and Spawn of any player. [[#13002](https://github.com/OpenRA/OpenRA/pull/13002)]
-* Changed tooltips for unoccupied spawnpoints in the replay browser to be disabled. [[#13409](https://github.com/OpenRA/OpenRA/pull/13409)]
-* Improved lobby faction tooltips. [[#13541](https://github.com/OpenRA/OpenRA/pull/13541), [#13602](https://github.com/OpenRA/OpenRA/pull/13602)]
-* Replaced the mod chooser with a dedicated content manager. [[#13049](https://github.com/OpenRA/OpenRA/pull/13049), [#13172](https://github.com/OpenRA/OpenRA/pull/13172), [#13133](https://github.com/OpenRA/OpenRA/pull/13133), [#13380](https://github.com/OpenRA/OpenRA/pull/13380)]
-* Replaced the `Cycle Stances` hotkey (`Ctrl-Z`) with a set of dedicated hotkeys for each stance (`Alt-A` to `Alt-F` by default). [#13263](https://github.com/OpenRA/OpenRA/pull/13263)]
+* Fixed the screenshot hotkey not working in menus. [[#13186](https://github.com/OpenRA/OpenRA/pull/13186)]
+* Fixed "Connection Failed" errors when connecting to a server hosting a map with invalid custom rules. [[#12976](https://github.com/OpenRA/OpenRA/pull/12976)]
+* Fixed several issues with the global chat UI and behaviour. [[#12971](https://github.com/OpenRA/OpenRA/pull/12971), [#13185](https://github.com/OpenRA/OpenRA/pull/13185)]
+* Fixed inconsistent message prefixes for system messages in the game chat. [[#12974](https://github.com/OpenRA/OpenRA/pull/12974)]
+* Fixed several visual glitches related to tooltips. [[#13005](https://github.com/OpenRA/OpenRA/pull/13005), [#13365](https://github.com/OpenRA/OpenRA/pull/13365), [#13409](https://github.com/OpenRA/OpenRA/pull/13409), [#13541](https://github.com/OpenRA/OpenRA/pull/13541), [#13602](https://github.com/OpenRA/OpenRA/pull/13602)]
+[#13535](https://github.com/OpenRA/OpenRA/pull/13535), [#13521](https://github.com/OpenRA/OpenRA/pull/13521)]
+* Added detection of LAN games to the multiplayer server list. [[#13132](https://github.com/OpenRA/OpenRA/pull/13132), [#13351](https://github.com/OpenRA/OpenRA/pull/13351)]
+* Added support for game admins changing the Team and Spawn of other players. [[#13002](https://github.com/OpenRA/OpenRA/pull/13002)]
+* Added a new 'Scroll-zoom Modifier' option `None` for simpler/faster zooming. [[#13066](https://github.com/OpenRA/OpenRA/pull/13066)]
+* Added new tooltips to the spectator production statistics. [[#13007](https://github.com/OpenRA/OpenRA/pull/13007)]
+* Added the ability to install maps from the replay browser. [[#13233](https://github.com/OpenRA/OpenRA/pull/13233)]
+* Improved the ordering of games in the multiplayer server list. [[#12973](https://github.com/OpenRA/OpenRA/pull/12973), [#13413](https://github.com/OpenRA/OpenRA/pull/13413)]
+* Improved in-game performance and memory usage. [[#13502](https://github.com/OpenRA/OpenRA/pull/13502), [#13461](https://github.com/OpenRA/OpenRA/pull/13461), [#13485](https://github.com/OpenRA/OpenRA/pull/13485), [#13527](https://github.com/OpenRA/OpenRA/pull/13527), 
+* Replaced the in-game mod chooser with OS-level shortcuts for each game. [[#13049](https://github.com/OpenRA/OpenRA/pull/13049), [#13172](https://github.com/OpenRA/OpenRA/pull/13172), [#13133](https://github.com/OpenRA/OpenRA/pull/13133), [#13380](https://github.com/OpenRA/OpenRA/pull/13380)]
+
+**Gameplay Improvements**
+-------------------------
+* Added a unit command bar with buttons to issue common commands and change unit stances. [[#13263](https://github.com/OpenRA/OpenRA/pull/13263), [#13488](https://github.com/OpenRA/OpenRA/pull/13488), [#13548](https://github.com/OpenRA/OpenRA/pull/13548), [#13552](https://github.com/OpenRA/OpenRA/pull/13552), [#13593](https://github.com/OpenRA/OpenRA/pull/13593)]
+* Improved unit targeting and damage calculations to account for the physical size of buildings. [[#13196](https://github.com/OpenRA/OpenRA/pull/13196), [#13448](https://github.com/OpenRA/OpenRA/pull/13448), [#13460](https://github.com/OpenRA/OpenRA/pull/13460), [#13495](https://github.com/OpenRA/OpenRA/pull/13495), [#13497](https://github.com/OpenRA/OpenRA/pull/13497), [#13529](https://github.com/OpenRA/OpenRA/pull/13529)]
+  * Units will now fire at multiple locations on most structures.
+  * Units that enter structures (commandos, spies, etc) no longer have to run to the middle of large structures.
+* Changed the "Defend" stance to no longer automatically target non-combat structures. [[#13520](https://github.com/OpenRA/OpenRA/pull/13520), [#13542](https://github.com/OpenRA/OpenRA/pull/13542)]
 
 **Red Alert**
 -------------------------
-* Fixed Rush AI building redundant airfields and helipads. [[#13500](https://github.com/OpenRA/OpenRA/pull/13500)]
+* Fixed Rush AI building too many airfields and helipads. [[#13500](https://github.com/OpenRA/OpenRA/pull/13500)]
 * Fixed ship wakes not animating. [[#13627](https://github.com/OpenRA/OpenRA/pull/13627)]
-* Fixed that helicopters needing reload were not choosing the closest pad. [[#13178](https://github.com/OpenRA/OpenRA/pull/13178)]
-* Added ship repairing to repair command cursor. [[#13104](https://github.com/OpenRA/OpenRA/pull/13104)]
-* Added weapon strafing to the Yak. [[#13522](https://github.com/OpenRA/OpenRA/pull/13522)]
-* Removed some workarounds from allies05a. [[#12896](https://github.com/OpenRA/OpenRA/pull/12896)]
-* Removed a black tile on template 438 of the desert tileset. [[#13622](https://github.com/OpenRA/OpenRA/pull/13622)]
+* Fixed helicopters not travelling to the closes helipad to reload. [[#13178](https://github.com/OpenRA/OpenRA/pull/13178)]
+* Fixed the repair cursor not working for ships. [[#13104](https://github.com/OpenRA/OpenRA/pull/13104)]
+* Fixed some code workarounds in allies05a. [[#12896](https://github.com/OpenRA/OpenRA/pull/12896)]
+* Fixed black tile on template 438 of the desert tileset in the map editor. [[#13622](https://github.com/OpenRA/OpenRA/pull/13622)]
+* Changed also setting the primary building when setting a rallypoint while holding the CTRL key. [[#12977](https://github.com/OpenRA/OpenRA/pull/12977)]
+* Balance changes:
+  * Added weapon strafing to the Yak. [[#13522](https://github.com/OpenRA/OpenRA/pull/13522)]
 
 **Tiberian Dawn**
 -------------------------
-* Fixed helicopters not being repaired on their helipad. [[#13388](https://github.com/OpenRA/OpenRA/pull/13388)]
-* Several balance changes: [[#13056](https://github.com/OpenRA/OpenRA/pull/13056), [#13139](https://github.com/OpenRA/OpenRA/pull/13139), [#13556](https://github.com/OpenRA/OpenRA/pull/13556), [#13636](https://github.com/OpenRA/OpenRA/pull/13636)]
+* Fixed helicopters not repairing on their helipad. [[#13388](https://github.com/OpenRA/OpenRA/pull/13388)]
+* Balance changes: [[#13056](https://github.com/OpenRA/OpenRA/pull/13056), [#13139](https://github.com/OpenRA/OpenRA/pull/13139), [#13556](https://github.com/OpenRA/OpenRA/pull/13556), [#13636](https://github.com/OpenRA/OpenRA/pull/13636)]
   * Changed Commando target scan radius from 6 to 8 so it will fire at maximum range when attack moving.
   * Increased the flame infantry attack spread from 341 to 468.
   * Adjusted Airstrike damage versus non-defense structures to account for larger hit zones.
@@ -78,15 +70,15 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Dune 2000**
 -------------------------
-* Fixed that concrete was visible on radar. [[#13537](https://github.com/OpenRA/OpenRA/pull/13537)]
-* Added missing tiles to arrakis.yaml, fixed some tiles and map editor categories and fixed the map import. [[#12784](https://github.com/OpenRA/OpenRA/pull/12784), [#13297](https://github.com/OpenRA/OpenRA/pull/13297)]
+* Fixed concrete slabs being visible on radar. [[#13537](https://github.com/OpenRA/OpenRA/pull/13537)]
+* Fixed and improved several tileset issues in the map importer and map editor. [[#12784](https://github.com/OpenRA/OpenRA/pull/12784), [#13297](https://github.com/OpenRA/OpenRA/pull/13297)]
+* Added new higher resolution mod logo. [[#13211](https://github.com/OpenRA/OpenRA/pull/13211)]
 * Added campaign missions Ordos 2a, 2b, 3a, 3b and 4, Atreides 5, Harkonnen 3a, 3b and 4. [[#12880](https://github.com/OpenRA/OpenRA/pull/12880), [#13047](https://github.com/OpenRA/OpenRA/pull/13047), [#13063](https://github.com/OpenRA/OpenRA/pull/13063), [#12785](https://github.com/OpenRA/OpenRA/pull/12785), [#13118](https://github.com/OpenRA/OpenRA/pull/13118), [#13156](https://github.com/OpenRA/OpenRA/pull/13156), [#13259](https://github.com/OpenRA/OpenRA/pull/13259), [#13324](https://github.com/OpenRA/OpenRA/pull/13324), [#13377](https://github.com/OpenRA/OpenRA/pull/13377)]
 * Added new maps from the original game: [[#12900](https://github.com/OpenRA/OpenRA/pull/12900), [#12904](https://github.com/OpenRA/OpenRA/pull/12904), [#12903](https://github.com/OpenRA/OpenRA/pull/12903), [#12901](https://github.com/OpenRA/OpenRA/pull/12901), [#12902](https://github.com/OpenRA/OpenRA/pull/12902), [#13395](https://github.com/OpenRA/OpenRA/pull/13395), [#13396](https://github.com/OpenRA/OpenRA/pull/13396), [#13397](https://github.com/OpenRA/OpenRA/pull/13397), [#13398](https://github.com/OpenRA/OpenRA/pull/13398)]
 * Updated Habbanya Erg and Imperial Basin maps. [[#13399](https://github.com/OpenRA/OpenRA/pull/13399)]
-* Changed all units to reveal shroud for a short amount of time after they are killed. [[#12999](https://github.com/OpenRA/OpenRA/pull/12999)]
-* Updated the mods' logo and icons. [[#13211](https://github.com/OpenRA/OpenRA/pull/13211)]
 * Balancing:
   * Changed airstrike damage to account for hit-shape changes. [[#13465](https://github.com/OpenRA/OpenRA/pull/13465)]
+  * Units now reveal shroud for a short amount of time after they are killed. [[#12999](https://github.com/OpenRA/OpenRA/pull/12999)]
 
 **Engine / Modding (Game logic)**
 -------------------------
@@ -108,6 +100,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed that helicopters with minimum weapon range of zero could hang the game under certain circumstances. [[#13608](https://github.com/OpenRA/OpenRA/pull/13608)]
 * Fixed hit checking and improved debugging visuals. [[#13340](https://github.com/OpenRA/OpenRA/pull/13340)]
 * Fixed that starting any mod resulted in a bogus exception in debug.log. [[#13367](https://github.com/OpenRA/OpenRA/pull/13367)]
+* Fixed units uncloaking when selfhealing or receiving 0 (rounded down) damage. [[#12969](https://github.com/OpenRA/OpenRA/pull/12969)]
 * Added `HitShape` trait, moved `Shape` from `Health` there and renamed it to `Type`. `HitShape` also houses targetable offsets. [[#13314](https://github.com/OpenRA/OpenRA/pull/13314)]
 * Added `WithTurretedAttackAnimation` trait. [[#13143](https://github.com/OpenRA/OpenRA/pull/13143)]
 * Added an `Offset` property to `SpawnActorOnDeath`. [[#13106](https://github.com/OpenRA/OpenRA/pull/13106)]
@@ -136,6 +129,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `GrantConditionOnBotOwner` trait to enable logic for AI-owned actors. [[#13382](https://github.com/OpenRA/OpenRA/pull/13382)]
 * Added support for untargetable building cells. [[#13553](https://github.com/OpenRA/OpenRA/pull/13553)]
 * Added weapon strafing support. [[#13522](https://github.com/OpenRA/OpenRA/pull/13522)]
+* Added forwards compatibility to saved settings by keeping unknown settings. [[#13226](https://github.com/OpenRA/OpenRA/pull/13226)]
 * Changed projectile/warhead victim scan radius auto-calculation to trigger on negative values, to allow disabling them with `0`. [[#13544](https://github.com/OpenRA/OpenRA/pull/13544)]
 * Changed aircraft flying in circles to be considered idle. [[#13021](https://github.com/OpenRA/OpenRA/pull/13021)]
 * Changed default `Scale` of `RenderVoxels` from 10 to 12 to give Westwood voxels their correct size. [[#13210](https://github.com/OpenRA/OpenRA/pull/13210)]
