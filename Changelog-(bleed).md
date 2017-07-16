@@ -55,19 +55,15 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed helicopters not repairing on their helipad. [[#13388](https://github.com/OpenRA/OpenRA/pull/13388)]
 * Balance changes: [[#13056](https://github.com/OpenRA/OpenRA/pull/13056), [#13139](https://github.com/OpenRA/OpenRA/pull/13139), [#13556](https://github.com/OpenRA/OpenRA/pull/13556), [#13636](https://github.com/OpenRA/OpenRA/pull/13636), [#13231](https://github.com/OpenRA/OpenRA/pull/13231)]
   * Added Supply Truck vehicle for transferring funds between players.
-  * Changed Commando target scan radius from 6 to 8 so it will fire at maximum range when attack moving.
-  * Increased the flame infantry attack spread from 341 to 468.
+  * Commando will now identify targets at its maximum weapon range.
+  * Increased the Flamethrower infantry attack spread.
   * Adjusted Airstrike damage versus non-defense structures to account for larger hit zones.
-  * Orca damage increased from 25 to 28.
-  * Apache ammo reload reduced from 200 to 40.
-  * Apache ammo reload amount reduced from 10 to 1.
-  * Sam now fires two missiles and does extra damage.
-  * Sam range increase from 8c0 to 10c0.
-  * Sam range limit from 9c614 to 12c0.
-  * Humvee damag vs light increased from 50 to 55.
-  * Crate can now spawn Viceroids.
-  * Crate can now trigger an atomic explosion.
-  * Crate veterancy level now gives general rank instead of stripe 1.
+  * Orca damage increased by 10%.
+  * Apache reloading changed to reload individual shots instead of full clips.
+  * SAM Site range and damage increased.
+  * Humvee damage vs light armor increased by 10%.
+  * Added "bad" crate effects: Spawn Visceroid and Atomic explosion.
+  * Adjusted Veterancy crate effect to grant elite status.
 
 **Dune 2000**
 -------------------------
