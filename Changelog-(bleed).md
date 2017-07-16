@@ -139,6 +139,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added error dialogue when saving a map fails. [[#13150](https://github.com/OpenRA/OpenRA/pull/13150)]
 * Added support for multiple terrain categories per template. [[#13339](https://github.com/OpenRA/OpenRA/pull/13339)]
 * Added Actor Categories and Categories dropdown filter. [[#13353](https://github.com/OpenRA/OpenRA/pull/13353)]
+* Added search fields to the template and actor lists. [[#13596](https://github.com/OpenRA/OpenRA/pull/13596)]
 
 **Packaging / Utilities / Mod Support**
 -------------
