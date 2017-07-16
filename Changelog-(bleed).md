@@ -119,6 +119,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `StartBurstReport`, `AfterFireSound` and `AfterFireSoundDelay` to weapons. [[#13204](https://github.com/OpenRA/OpenRA/pull/13204), [#13292](https://github.com/OpenRA/OpenRA/pull/13292)]
 * Added condition support to `SpawnActorOnDeath`. [[#13576](https://github.com/OpenRA/OpenRA/pull/13576)]
 * Added condition support to `Explodes`. [[#13342](https://github.com/OpenRA/OpenRA/pull/13342)]
+* Added `ReloadArmamentsBar` trait to display armament reload progress. [[#13432](https://github.com/OpenRA/OpenRA/pull/13432)]
 * Improved logging of yaml ruleset exceptions. [[#13372](https://github.com/OpenRA/OpenRA/pull/13372)]
 * Improved error messages when creating invalid frozen actors. [[#13155](https://github.com/OpenRA/OpenRA/pull/13155)]
 * Improved line build logic with condition granting and segment features (see `LineBuild`, `GrantConditionOnLineBuildDirection`, `LineBuildSegmentExternalCondition`). [[#13025](https://github.com/OpenRA/OpenRA/pull/13025)]
