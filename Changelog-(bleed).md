@@ -53,7 +53,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Tiberian Dawn**
 -------------------------
 * Fixed helicopters not repairing on their helipad. [[#13388](https://github.com/OpenRA/OpenRA/pull/13388)]
-* Balance changes: [[#13056](https://github.com/OpenRA/OpenRA/pull/13056), [#13139](https://github.com/OpenRA/OpenRA/pull/13139), [#13556](https://github.com/OpenRA/OpenRA/pull/13556), [#13636](https://github.com/OpenRA/OpenRA/pull/13636)]
+* Balance changes: [[#13056](https://github.com/OpenRA/OpenRA/pull/13056), [#13139](https://github.com/OpenRA/OpenRA/pull/13139), [#13556](https://github.com/OpenRA/OpenRA/pull/13556), [#13636](https://github.com/OpenRA/OpenRA/pull/13636), [#13231](https://github.com/OpenRA/OpenRA/pull/13231)]
+  * Added Supply Truck vehicle for transferring funds between players.
   * Changed Commando target scan radius from 6 to 8 so it will fire at maximum range when attack moving.
   * Increased the flame infantry attack spread from 341 to 468.
   * Adjusted Airstrike damage versus non-defense structures to account for larger hit zones.
