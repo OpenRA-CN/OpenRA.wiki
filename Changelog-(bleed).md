@@ -42,13 +42,21 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------------------------
 * Fixed Rush AI building too many airfields and helipads. [[#13500](https://github.com/OpenRA/OpenRA/pull/13500)]
 * Fixed ship wakes not animating. [[#13627](https://github.com/OpenRA/OpenRA/pull/13627)]
+* Fixed some pixels on Longbow and Chinook sprites not being remapped. [[#13627](https://github.com/OpenRA/OpenRA/pull/13627)]
 * Fixed helicopters not travelling to the closes helipad to reload. [[#13178](https://github.com/OpenRA/OpenRA/pull/13178)]
 * Fixed the repair cursor not working for ships. [[#13104](https://github.com/OpenRA/OpenRA/pull/13104)]
 * Fixed some code workarounds in allies05a. [[#12896](https://github.com/OpenRA/OpenRA/pull/12896)]
 * Fixed black tile on template 438 of the desert tileset in the map editor. [[#13622](https://github.com/OpenRA/OpenRA/pull/13622)]
 * Changed also setting the primary building when setting a rallypoint while holding the CTRL key. [[#12977](https://github.com/OpenRA/OpenRA/pull/12977)]
-* Balance changes:
-  * Added weapon strafing to the Yak. [[#13522](https://github.com/OpenRA/OpenRA/pull/13522)]
+* Tweaked performance by reducing harvester ore scan radius from order/last mined position. [[#13640](https://github.com/OpenRA/OpenRA/pull/13640)]
+* Increased distance of how far helicopters move from helipad after reloading. [[#13640](https://github.com/OpenRA/OpenRA/pull/13640)]
+* Balance changes: [[#13522](https://github.com/OpenRA/OpenRA/pull/13522), [#13640](https://github.com/OpenRA/OpenRA/pull/13640)]
+  * Added weapon strafing to the Yak.
+  * Silo - Stores 3k - Build Adjacency: 4c0, up from 2c0
+  * Kennel - Build adjacency: 4c0, up from 2c0
+  * Service Depot - 30% faster repair speed, add traversable cells
+  * War Factory, Soviet Tech Center, Sub Pen, Naval Yard - vision range: 5c0, up from 4c0
+  * Unified cloak detection range on all defensive structures - range: 6c0 (Turret -1, Tesla Coil -2)
 
 **Tiberian Dawn**
 -------------------------
