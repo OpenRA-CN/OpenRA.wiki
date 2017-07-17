@@ -56,7 +56,15 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Kennel - Build adjacency: 4c0, up from 2c0
   * Service Depot - 30% faster repair speed, add traversable cells
   * War Factory, Soviet Tech Center, Sub Pen, Naval Yard - vision range: 5c0, up from 4c0
-  * Unified cloak detection range on all defensive structures - range: 6c0 (Turret -1, Tesla Coil -2)
+  * Unified cloak detection range on all defenses - range: 6c0 (Turret -1, Tesla Coil -2)
+  * Dog - HP: 18, up from 12
+  * +1c0 vision range for Medium, Heavy and Mammoth Tank
+  * Power-down/low-power reduces vision range down to 5c0 from 10c0 on Radar Dome, Iron Curtain and Chronosphere.
+  * Camo. Pillbox – cost $700, down from $800 - HP 400, down from 450
+  * Walls/Sandbag/Fence - No longer gives experience
+  * Hospital – vision range 4, up from 3 - HP 800, down from 1000
+  * Oil Derrick - vision range 4, up from 3 - HP 800, down from 1000
+  * Civilian/Technician – vision range 3, up from 2
 
 **Tiberian Dawn**
 -------------------------
