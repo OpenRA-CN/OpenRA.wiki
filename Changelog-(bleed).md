@@ -51,7 +51,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Reorganized the templates for desert beaches. [[#13644](https://github.com/OpenRA/OpenRA/pull/13644#issuecomment-315799169)]
 * Tweaked performance by reducing harvester ore scan radius from order/last mined position. [[#13640](https://github.com/OpenRA/OpenRA/pull/13640)]
 * Increased distance of how far helicopters move from helipad after reloading. [[#13640](https://github.com/OpenRA/OpenRA/pull/13640)]
-* Balance changes: [[#13522](https://github.com/OpenRA/OpenRA/pull/13522), [#13640](https://github.com/OpenRA/OpenRA/pull/13640)]
+* Balance changes: [[#13522](https://github.com/OpenRA/OpenRA/pull/13522), [#13640](https://github.com/OpenRA/OpenRA/pull/13640), [#13643](https://github.com/OpenRA/OpenRA/pull/13643)]
   * Added weapon strafing to the Yak.
   * Silo - Stores 3k - Build Adjacency: 4c0, up from 2c0
   * Kennel - Build adjacency: 4c0, up from 2c0
@@ -66,6 +66,9 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Hospital – vision range 4, up from 3 - HP 800, down from 1000
   * Oil Derrick - vision range 4, up from 3 - HP 800, down from 1000
   * Civilian/Technician – vision range 3, up from 2
+  * Adjusted Artillery, Parabomb, Cruiser, Missile Sub, ABomb and Nuke Truck damage vs Wood to account for larger building hit-shapes
+  * Swapped Sub Pen and Naval Yard armor type from Light to Wood
+  * Swapped Gap Generator 1000 HP Wood armor to 500 HP Heavy armor
 
 **Tiberian Dawn**
 -------------------------
