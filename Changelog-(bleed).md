@@ -52,7 +52,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Reorganized the templates for desert beaches. [[#13644](https://github.com/OpenRA/OpenRA/pull/13644#issuecomment-315799169)]
 * Tweaked performance by reducing harvester ore scan radius from order/last mined position. [[#13640](https://github.com/OpenRA/OpenRA/pull/13640)]
 * Increased distance of how far helicopters move from helipad after reloading. [[#13640](https://github.com/OpenRA/OpenRA/pull/13640)]
-* Balance changes: [[#13522](https://github.com/OpenRA/OpenRA/pull/13522), [#13640](https://github.com/OpenRA/OpenRA/pull/13640), [#13643](https://github.com/OpenRA/OpenRA/pull/13643)]
+* Balance changes: [[#13522](https://github.com/OpenRA/OpenRA/pull/13522), [#13640](https://github.com/OpenRA/OpenRA/pull/13640), [#13643](https://github.com/OpenRA/OpenRA/pull/13643), [#13653](https://github.com/OpenRA/OpenRA/pull/13653)]
   * Added weapon strafing to the Yak.
   * Silo - Stores 3k - Build Adjacency: 4c0, up from 2c0
   * Kennel - Build adjacency: 4c0, up from 2c0
@@ -61,7 +61,9 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Unified cloak detection range on all defenses - range: 6c0 (Turret -1, Tesla Coil -2)
   * Dog - HP: 18, up from 12
   * +1c0 vision range for Medium, Heavy and Mammoth Tank
-  * Power-down/low-power reduces vision range down to 5c0 from 10c0 on Radar Dome, Iron Curtain and Chronosphere.
+  * Increased vision range while powered from 5c0 to 6c0 on Missile Silo
+  * Reduced vision range down to 6c0 from 10c0 on Iron Curtain and Chronosphere
+  * Power-down/low-power reduces vision range down to 5c0 from 10c0 on Radar Dome, Iron Curtain and Chronosphere
   * Camo. Pillbox – cost $700, down from $800 - HP 400, down from 450
   * Walls/Sandbag/Fence - No longer gives experience
   * Hospital – vision range 4, up from 3 - HP 800, down from 1000
