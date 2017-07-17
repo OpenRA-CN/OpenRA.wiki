@@ -42,7 +42,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------------------------
 * Fixed Rush AI building too many airfields and helipads. [[#13500](https://github.com/OpenRA/OpenRA/pull/13500)]
 * Fixed ship wakes not animating. [[#13627](https://github.com/OpenRA/OpenRA/pull/13627)]
-* Fixed some pixels on Longbow and Chinook sprites not being remapped. [[#13627](https://github.com/OpenRA/OpenRA/pull/13627)]
+* Fixed some pixels on Longbow and Chinook sprites not being remapped. [[#13640](https://github.com/OpenRA/OpenRA/pull/13640)]
 * Fixed helicopters not travelling to the closes helipad to reload. [[#13178](https://github.com/OpenRA/OpenRA/pull/13178)]
 * Fixed the repair cursor not working for ships. [[#13104](https://github.com/OpenRA/OpenRA/pull/13104)]
 * Fixed some code workarounds in allies05a. [[#12896](https://github.com/OpenRA/OpenRA/pull/12896)]
