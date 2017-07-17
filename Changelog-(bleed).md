@@ -7,6 +7,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------------------------
 * Fixed an issue that could prevent infantry from moving into range to attack a target. [[#13620](https://github.com/OpenRA/OpenRA/pull/13620)]
 * Fixed issues with unit pathfinding when moving to a repair depot rally point. [[#13093](https://github.com/OpenRA/OpenRA/pull/13093)]
+* Fixed issues with Harvester resource claim logic. [[#13646](https://github.com/OpenRA/OpenRA/pull/13646)]
 * Fixed faction-specific support powers not being enabled by the "Build Everything" cheat. [[#12859](https://github.com/OpenRA/OpenRA/pull/12859)]
 * Fixed several issues with queued unit orders. [[#13508](https://github.com/OpenRA/OpenRA/pull/13508), [#13528](https://github.com/OpenRA/OpenRA/pull/13528)]
 * Fixed a visual gitch when using the repair cursor on damaged units. [[#13181](https://github.com/OpenRA/OpenRA/pull/13181)]
