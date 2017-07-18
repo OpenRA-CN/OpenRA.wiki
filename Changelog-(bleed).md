@@ -52,7 +52,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Reorganized the templates for desert beaches. [[#13644](https://github.com/OpenRA/OpenRA/pull/13644#issuecomment-315799169)]
 * Tweaked performance by reducing harvester ore scan radius from order/last mined position. [[#13640](https://github.com/OpenRA/OpenRA/pull/13640)]
 * Increased distance of how far helicopters move from helipad after reloading. [[#13640](https://github.com/OpenRA/OpenRA/pull/13640)]
-* Balance changes: [[#13522](https://github.com/OpenRA/OpenRA/pull/13522), [#13640](https://github.com/OpenRA/OpenRA/pull/13640), [#13643](https://github.com/OpenRA/OpenRA/pull/13643), [#13653](https://github.com/OpenRA/OpenRA/pull/13653)]
+* Balance changes: [[#13640](https://github.com/OpenRA/OpenRA/pull/13640), [#13643](https://github.com/OpenRA/OpenRA/pull/13643), [#13653](https://github.com/OpenRA/OpenRA/pull/13653)]
   * Silo - Stores 3k - Build Adjacency: 4c0, up from 2c0
   * Kennel - Build adjacency: 4c0, up from 2c0
   * Service Depot - 30% faster repair speed, add traversable cells
