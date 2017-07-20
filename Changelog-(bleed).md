@@ -22,6 +22,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed inconsistent message prefixes for system messages in the game chat. [[#12974](https://github.com/OpenRA/OpenRA/pull/12974)]
 * Fixed several visual glitches related to tooltips. [[#13005](https://github.com/OpenRA/OpenRA/pull/13005), [#13365](https://github.com/OpenRA/OpenRA/pull/13365), [#13409](https://github.com/OpenRA/OpenRA/pull/13409), [#13541](https://github.com/OpenRA/OpenRA/pull/13541), [#13602](https://github.com/OpenRA/OpenRA/pull/13602)]
 [#13535](https://github.com/OpenRA/OpenRA/pull/13535), [#13521](https://github.com/OpenRA/OpenRA/pull/13521)]
+* Fixed not being able to launch a mod after installing the required content. [[#13665](https://github.com/OpenRA/OpenRA/pull/13665)]
 * Added detection of LAN games to the multiplayer server list. [[#13132](https://github.com/OpenRA/OpenRA/pull/13132), [#13351](https://github.com/OpenRA/OpenRA/pull/13351)]
 * Added support for game admins changing the Team and Spawn of other players. [[#13002](https://github.com/OpenRA/OpenRA/pull/13002)]
 * Added a new 'Scroll-zoom Modifier' option `None` for simpler/faster zooming. [[#13066](https://github.com/OpenRA/OpenRA/pull/13066)]
