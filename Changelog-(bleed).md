@@ -48,6 +48,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the repair cursor not working for ships. [[#13104](https://github.com/OpenRA/OpenRA/pull/13104)]
 * Fixed some code workarounds in allies05a. [[#12896](https://github.com/OpenRA/OpenRA/pull/12896)]
 * Fixed black tile on template 438 of the desert tileset in the map editor. [[#13622](https://github.com/OpenRA/OpenRA/pull/13622)]
+* Fixed supply trucks being selected by the "Select all combat units" hotkey. [[#13668](https://github.com/OpenRA/OpenRA/pull/13668)]
 * Changed also setting the primary building when setting a rallypoint while holding the CTRL key. [[#12977](https://github.com/OpenRA/OpenRA/pull/12977)]
 * Reorganized the templates for desert beaches. [[#13644](https://github.com/OpenRA/OpenRA/pull/13644#issuecomment-315799169)]
 * Tweaked performance by reducing harvester ore scan radius from order/last mined position. [[#13640](https://github.com/OpenRA/OpenRA/pull/13640)]
