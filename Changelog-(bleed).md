@@ -116,7 +116,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed that starting any mod resulted in a bogus exception in debug.log. [[#13367](https://github.com/OpenRA/OpenRA/pull/13367)]
 * Fixed units uncloaking when selfhealing or receiving 0 (rounded down) damage. [[#12969](https://github.com/OpenRA/OpenRA/pull/12969)]
 * Fixed unknown setting values being erased from settings.yaml. [[#13226](https://github.com/OpenRA/OpenRA/pull/13226)]
-* Added support for mod-defined mod package formats. [[#13223](https://github.com/OpenRA/OpenRA/pull/13223), [#13344](https://github.com/OpenRA/OpenRA/pull/13344), [#13345](https://github.com/OpenRA/OpenRA/pull/13345), [#13347](https://github.com/OpenRA/OpenRA/pull/13347), [#13559](https://github.com/OpenRA/OpenRA/pull/13559), [#13613](https://github.com/OpenRA/OpenRA/pull/13613)]
+* Added support for mod-defined mod package formats. [[#13223](https://github.com/OpenRA/OpenRA/pull/13223), [#13344](https://github.com/OpenRA/OpenRA/pull/13344), [#13345](https://github.com/OpenRA/OpenRA/pull/13345), [#13347](https://github.com/OpenRA/OpenRA/pull/13347), [#13559](https://github.com/OpenRA/OpenRA/pull/13559), [#13613](https://github.com/OpenRA/OpenRA/pull/13613), [#13666](https://github.com/OpenRA/OpenRA/pull/13666)]
 * Added `WithTurretedAttackAnimation` trait. [[#13143](https://github.com/OpenRA/OpenRA/pull/13143)]
 * Added an `Offset` property to `SpawnActorOnDeath`. [[#13106](https://github.com/OpenRA/OpenRA/pull/13106)]
 * Added `ChangesTerrain` trait to allow map overlay actors to change the terrain type. [[#11774](https://github.com/OpenRA/OpenRA/pull/11774)]
