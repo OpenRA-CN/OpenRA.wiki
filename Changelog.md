@@ -1,5 +1,12 @@
 This is the changelog for the **upcoming stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+**Next Playtest**
+-------
+
+**Red Alert**
+* Fixed bots being enabled on Poland Raid (they were supposed to be disabled for performance reasons). [[#13696](https://github.com/OpenRA/OpenRA/pull/13696)]
+
+
 **Playtest 20170722**
 -------
 
