@@ -4,7 +4,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 
 
-**Engine**
+**Engine/Modding**
 -------
 
-Added `Railgun` projectile type. [[#13463](https://github.com/OpenRA/OpenRA/pull/13463)]
+* Added `Railgun` projectile type. [[#13463](https://github.com/OpenRA/OpenRA/pull/13463)]
+* Added special traits for the TD Gunboat behaviour. [[#13635](https://github.com/OpenRA/OpenRA/pull/13635)]
