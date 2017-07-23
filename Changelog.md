@@ -5,6 +5,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 
 **Red Alert**
 * Fixed bots being enabled on Poland Raid (they were supposed to be disabled for performance reasons). [[#13696](https://github.com/OpenRA/OpenRA/pull/13696)]
+* Fixed MAD Tanks and Demo Trucks not deploying using the command bar button. [[#13700](https://github.com/OpenRA/OpenRA/pull/13700)]
 * Balance:
   * Changed Silo and Kennel build Adjacency back to 2 cells. [[#13680](https://github.com/OpenRA/OpenRA/pull/13680)]
 
