@@ -12,4 +12,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 
 * Added `Railgun` projectile type. [[#13463](https://github.com/OpenRA/OpenRA/pull/13463)]
-* Added special traits for the TD Gunboat behaviour. [[#13635](https://github.com/OpenRA/OpenRA/pull/13635)]
+* Replaced the `Mobile.OnRails` flag used by the TD Gunboat with dedicated traits. [[#13635](https://github.com/OpenRA/OpenRA/pull/13635)]
