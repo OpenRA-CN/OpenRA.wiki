@@ -4,7 +4,7 @@ OpenRA comes with an easily understandable [map editor](Mapping). This tool allo
 * [Creating a new unit for OpenRA (alternative)](https://github.com/OpenRA/OpenRA/wiki/Creation-of-a-new-unit-for-OpenRA-%28alternative%29)
 * [How to use OpenRA Utility](https://github.com/OpenRA/OpenRA/wiki/Utility)
 * [How to create a new tileset using OpenRA TilesetBuilder](https://github.com/OpenRA/OpenRA/wiki/Tileset-Builder)
-* [Reference for creating new tiles with water (color cycling)](https://www.youtube.com/watch?v=bRwHpU_kcPE#t=51m40s)
+* [Reference for creating new tiles with color cycling](https://www.youtube.com/watch?v=bRwHpU_kcPE#t=51m40s)
 * [Converting a 3D infantry model to sprites](https://github.com/OpenRA/OpenRA/wiki/Converting-a-3D-infantry-model-to-sprites)
 * [Adding your own effect](https://github.com/OpenRA/OpenRA/wiki/Adding-your-own-effect)
 * [Adding custom UI cameo](https://github.com/OpenRA/OpenRA/wiki/Adding-custom-UI-cameo)
