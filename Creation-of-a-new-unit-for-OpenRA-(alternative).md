@@ -24,9 +24,3 @@ I'm using three programs - 3dsMax 9, [Bulk Rename Utility](http://www.bulkrename
 - select the optimization; under `Frame Size` choose the desired frame size (e.g. infantry 50x39, mammoth tank 48x48), under `Extra Settings` choose `Auto select background by pixel 0,0`; then, click `ok`
 - use the fifth tool icon `Replace Color` to select the correct colors for team and shadow; beware the dark shades receiving the background color (0 in RA palette)
 - now we save it as SHP(TS) and put to our mod/bits
-
-
-<bountysource-plugin>
----
-Want to back this issue? **[Post a bounty on it!](https://www.bountysource.com/issues/27022737-creating-a-new-unit-shp-alternative?utm_campaign=plugin&utm_content=tracker%2F36085&utm_medium=issues&utm_source=github)** We accept bounties via [Bountysource](https://www.bountysource.com/?utm_campaign=plugin&utm_content=tracker%2F36085&utm_medium=issues&utm_source=github).
-</bountysource-plugin>
