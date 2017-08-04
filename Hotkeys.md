@@ -92,6 +92,27 @@ _with units selected_
 | Cancel all units of type | <kbd>ctrl</kbd> + right-click icon |
 | Cancel one unit without stopping production | middle-mousebutton-click icon |
 
+## Viewport
+
+| Action | Keyboard / Mouse |
+| -------------: | :-----------: |
+| Scroll up | <kbd>:arrow_up:</kbd> |
+| Scroll down | <kbd>:arrow_down:</kbd> |
+| Scroll left | <kbd>:arrow_left:</kbd> |
+| Scroll right | <kbd>:arrow_right:</kbd> |
+| Jump to top edge | <kbd>Alt</kbd> + <kbd>:arrow_up:</kbd> |
+| Jump to bottom edge | <kbd>Alt</kbd> + <kbd>:arrow_down:</kbd> |
+| Jump to left edge | <kbd>Alt</kbd> + <kbd>:arrow_left:</kbd> |
+| Jump to right edge | <kbd>Alt</kbd> + <kbd>:arrow_right:</kbd> |
+| Record bookmark #1 | <kbd>Ctrl</kbd> + <kbd>Q</kbd> |
+| Record bookmark #2 | <kbd>Ctrl</kbd> + <kbd>W</kbd> |
+| Record bookmark #3 | <kbd>Ctrl</kbd> + <kbd>E</kbd> |
+| Record bookmark #4 | <kbd>Ctrl</kbd> + <kbd>R</kbd> |
+| Jump to bookmark #1 | <kbd>Alt</kbd> + <kbd>Q</kbd> |
+| Jump to bookmark #2 | <kbd>Alt</kbd> + <kbd>W</kbd> |
+| Jump to bookmark #3 | <kbd>Alt</kbd> + <kbd>E</kbd> |
+| Jump to bookmark #4 | <kbd>Alt</kbd> + <kbd>R</kbd> |
+
 ## Spectating
 
 | Action | Keyboard / Mouse |
