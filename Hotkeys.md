@@ -98,3 +98,13 @@ _with units selected_
 | Switch view between members of a certain team | <kbd>1</kbd> - <kbd>9</kbd> |
 | Switch to the "All Players" view | <kbd>-</kbd> |
 | Disable shroud | <kbd>=</kbd> |
+
+## Replays
+
+| Action | Keyboard / Mouse |
+| -------------: | :-----------: |
+| Pause | <kbd>Pause</kbd> |
+| Slow speed | <kbd>F5</kbd> |
+| Regular speed | <kbd>F6</kbd> |
+| Fast speed | <kbd>F7</kbd> |
+| Maximum speed | <kbd>F8</kbd> |
