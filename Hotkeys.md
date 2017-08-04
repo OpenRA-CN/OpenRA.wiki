@@ -86,3 +86,12 @@ _with units selected_
 | Cancel 5 units | <kbd>Shift</kbd> + right-click icon |
 | Cancel all units of type | <kbd>ctrl</kbd> + right-click icon |
 | Cancel one unit without stopping production | middle-mousebutton-click icon |
+
+## Spectating
+
+| Action | Keyboard / Mouse |
+| -------------: | :-----------: |
+| Switch view between players without a team | <kbd>0</kbd> |
+| Switch view between members of a certain team | <kbd>1</kbd> - <kbd>9</kbd> |
+| Switch to the "All Players" view | <kbd>-</kbd> |
+| Disable shroud | <kbd>=</kbd> |
