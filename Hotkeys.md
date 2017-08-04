@@ -42,6 +42,7 @@ _in game_
 | Jump to next base | <kbd>H</kbd> |
 | Place rally point | Select building and right-click area |
 | Show all Health Bars | <kbd>,</kbd> |
+| Toggle player stance colors | <kbd>Ctrl</kbd> + <kbd>,</kbd> |
 | Toggle pixel doubling | <kbd>.</kbd> |
 
 ## Move and attack commands
