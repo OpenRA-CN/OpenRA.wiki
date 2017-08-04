@@ -5,6 +5,12 @@ _Note: Many of these commands can be configured in the Input tab of the settings
 ---
 
 ## Menu commands
+_general_
+
+| Action | Keyboard / Mouse |
+| -------------: | :-----------: |
+| Take a screenshot | <kbd>Ctrl</kbd> + <kbd>P</kbd> |
+
 _in game_
 
 | Action | Keyboard / Mouse |
