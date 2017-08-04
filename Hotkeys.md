@@ -18,6 +18,7 @@ _in game_
 | Chat | <kbd>Enter</kbd> |
 | Toggle Team/Global Chat | <kbd>Tab</kbd> |
 | Menu | <kbd>Esc</kbd> |
+| Mute Audio | <kbd>M</kbd>
 
 ## Selection commands
 
