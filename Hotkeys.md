@@ -57,7 +57,10 @@ _with units selected_
 | Hold position | <kbd>V</kbd> |
 | Deploy / Return to base | <kbd>F</kbd> |
 | Scatter units | <kbd>Ctrl</kbd> + <kbd>X</kbd> |
-| Change stance | <kbd>Ctrl</kbd> + <kbd>Z</kbd> |
+| Hold Fire stance | <kbd>Alt</kbd> + <kbd>F</kbd> |
+| Return Fire stance | <kbd>Alt</kbd> + <kbd>D</kbd> |
+| Defend stance | <kbd>Alt</kbd> + <kbd>S</kbd> |
+| Attack Anything stance | <kbd>Alt</kbd> + <kbd>A</kbd> |
 
 ## Production and sidebar commands
 
