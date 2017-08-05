@@ -16,6 +16,10 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 -------------------------
 * Improved the exception message when a Bridge's DemolishWeapon cannot be found. [[#13691](https://github.com/OpenRA/OpenRA/pull/13691)]
 
+**Utilities**
+-------------------------
+* Added support for generating weapon documentation. [[#11913](https://github.com/OpenRA/OpenRA/pull/11913)]
+
 **Playtest 20170722**
 -------
 
