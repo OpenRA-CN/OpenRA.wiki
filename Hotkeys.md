@@ -26,6 +26,7 @@ _in game_
 | -------------: | :-----------: |
 | Select a unit | click |
 | Add a unit to selection | <kbd>Shift</kbd> + click |
+| Add a group to selection | <kbd>Shift</kbd> + <kbd>0</kbd> - <kbd>9</kbd> |
 | Select a group of units | Click and drag a box around the desired units |
 | Select highest priority units on screen | <kbd>Q</kbd> |
 | Select highest priority units on map | Double-tap <kbd>Q</kbd> |
