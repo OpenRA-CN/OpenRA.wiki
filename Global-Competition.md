@@ -1,3 +1,13 @@
+**[RA - March-June 2017, 1v1 Red Alert Global League (RAGL) Season 3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=20000)**
+* [Rulebook](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19974), [Feedback](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=20217), [Tables](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=20000) 
+* Support: SoScared, jaZz_KCS
+* Version: [release-20161019](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20161019)/[release-20170421](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#release-20170421)/[release-20170527](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#release-20170527-hotfix-release)
+* Players: 48
+* Games: ~300
+* Prizes: $666.66, 250 Kel
+* Maps: [Agenda](http://resource.openra.net/maps/19724/), [Behind the Veil 2](http://resource.openra.net/maps/19725/), [Desert Rats](http://resource.openra.net/maps/19748/), [Green Belt](http://resource.openra.net/maps/19727/), [Keep off The Grass 2](http://resource.openra.net/maps/19749/), [Northwest Passage](http://resource.openra.net/maps/19728/), [Patches](http://resource.openra.net/maps/19729/), [Pitfight](http://resource.openra.net/maps/19730/), [Rocky Ravine](http://resource.openra.net/maps/19808/), [Winter Storm 2](http://resource.openra.net/maps/19731/)
+* ![master](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) LorryDriver
+
 **[RA - January 2017, 1v1 Raishiwis OpenRA King of the Hill Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19932)**
 * Version: [release-20161019](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20161019)
 * Players: 11
