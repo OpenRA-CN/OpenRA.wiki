@@ -7,6 +7,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 
 * Added chat commands to toggle the different visualization overlays. [[#13328](https://github.com/OpenRA/OpenRA/pull/13328)]
+* Improved performance. [[#13777](https://github.com/OpenRA/OpenRA/pull/13777)]
 
 **Engine/Modding**
 -------
