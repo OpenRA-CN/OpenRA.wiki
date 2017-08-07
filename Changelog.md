@@ -13,6 +13,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed MAD Tanks and Demo Trucks not deploying using the command bar button. [[#13700](https://github.com/OpenRA/OpenRA/pull/13700)]
 * Fixed ammo boxes causing errors (because of duplicate `Targetable` values). [[#13758](https://github.com/OpenRA/OpenRA/pull/13758)]
 * Fixed the Aftermath expansion installer metadata for Linux. [[#13760](https://github.com/OpenRA/OpenRA/pull/13760)]
+* Fixed explosion effects on trees. [[#13693](https://github.com/OpenRA/OpenRA/pull/13693)]
 * Balance:
   * Changed Silo and Kennel build Adjacency back to 2 cells. [[#13680](https://github.com/OpenRA/OpenRA/pull/13680)]
 
