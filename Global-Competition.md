@@ -1,6 +1,6 @@
 **[RA - July 2017, Hecthor Doomhammer's Red Alert 1 vs 1 Tournament 2017](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=20154)**
 * [Brackets](http://challonge.com/DoomyRedAlertTourney2017)
-* Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508)
+* Version: [release-20170527](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#release-20170527-hotfix-release)
 * Players: 16
 * Games: 16
 * Prizes: €250
