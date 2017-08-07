@@ -1,3 +1,13 @@
+**[RA - July 2017, Hecthor Doomhammer's Red Alert 1 vs 1 Tournament 2017](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=20154)**
+* [Brackets](http://challonge.com/DoomyRedAlertTourney2017)
+* Version: [release-20160508](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20160508)
+* Players: 16
+* Games: 16
+* Prizes: €250
+* Maps: Behind The Veil, Desert Rats, Dual Cold Front, Green Belt, Keep Off The Grass 2, North West Passage, Ore Lord, Siberian Pass, Side Step, Snow off, Warwind, Winterstorm 
+* Cast: [Hecthor Doomhammer and FiveAces](https://www.youtube.com/playlist?list=PLi5UzmvU26JZOvPZQ_GUTns7aUagkHj3k)
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) LorryDriver
+
 **[RA - March-June 2017, 1v1 Red Alert Global League (RAGL) Season 3](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=20000)**
 * [Rulebook](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=19974), [Feedback](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=20217), [Tables](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=20000) 
 * Support: SoScared, jaZz_KCS
