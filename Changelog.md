@@ -3,6 +3,10 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 **Next Playtest**
 -------
 
+**General Improvements**
+-------------------------
+* Fixed harvester docking activities getting lost under certain circumstances. [[#13714](https://github.com/OpenRA/OpenRA/pull/13714)]
+
 **Red Alert**
 -------------------------
 * Fixed bots being enabled on Poland Raid (they were supposed to be disabled for performance reasons). [[#13696](https://github.com/OpenRA/OpenRA/pull/13696)]
