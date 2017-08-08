@@ -21,6 +21,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 **Tiberian Dawn**
 -------------------------
 * Fixed the SAM Site hitshape. [[#13738](https://github.com/OpenRA/OpenRA/pull/13738)]
+* Fixed some prerequisites not being displayed. [[#13789](https://github.com/OpenRA/OpenRA/pull/13789)]
 * Balance changes: [[#13764](https://github.com/OpenRA/OpenRA/pull/13764)]
   * Engineer movement speed reduced to 48 from 56.
   * Helicopter crash damage increased to 100 from 40.
