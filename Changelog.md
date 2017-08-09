@@ -7,6 +7,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 -------------------------
 * Fixed a crash in the lobby if a player quits while the client tooltip is active. [[#13757](https://github.com/OpenRA/OpenRA/pull/13757)]
 * Fixed harvester docking activities getting lost under certain circumstances. [[#13714](https://github.com/OpenRA/OpenRA/pull/13714)]
+* Changed command bar buttons to not play the click sound when activated using a hotkey. [[#13782](https://github.com/OpenRA/OpenRA/pull/13782)]
 
 **Red Alert**
 -------------------------
