@@ -18,6 +18,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed ground units being able to stay on a water tile (tile 409). [[#13786](https://github.com/OpenRA/OpenRA/pull/13786)]
 * Balance:
   * Changed Silo and Kennel build Adjacency back to 2 cells. [[#13680](https://github.com/OpenRA/OpenRA/pull/13680)]
+  * Fine-tuned some vision ranges, particularly versus generated gap. [[#13712](https://github.com/OpenRA/OpenRA/pull/13712)]
 
 **Tiberian Dawn**
 -------------------------
