@@ -13,7 +13,7 @@
 * Support: SoScared, jaZz_KCS
 * Version: [release-20161019](https://github.com/OpenRA/OpenRA/wiki/Changelog#release-20161019)/[release-20170421](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#release-20170421)/[release-20170527](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#release-20170527-hotfix-release)
 * Players: 48
-* Games: ~300
+* Games: 325
 * Prizes: $666.66, 250 Kel
 * Maps: [Agenda](http://resource.openra.net/maps/19724/), [Behind the Veil 2](http://resource.openra.net/maps/19725/), [Desert Rats](http://resource.openra.net/maps/19748/), [Green Belt](http://resource.openra.net/maps/19727/), [Keep off The Grass 2](http://resource.openra.net/maps/19749/), [Northwest Passage](http://resource.openra.net/maps/19728/), [Patches](http://resource.openra.net/maps/19729/), [Pitfight](http://resource.openra.net/maps/19730/), [Rocky Ravine](http://resource.openra.net/maps/19808/), [Winter Storm 2](http://resource.openra.net/maps/19731/)
 * ![master](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) LorryDriver
