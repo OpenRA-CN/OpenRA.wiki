@@ -35,6 +35,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 **Engine / Modding (Game logic)**
 -------------------------
 * Improved the exception message when a Bridge's DemolishWeapon cannot be found. [[#13691](https://github.com/OpenRA/OpenRA/pull/13691)]
+* Fixed `LaunchSound` and `LaunchSpeechNotification` not functioning on `SpawnActorPower`. [[#13740](https://github.com/OpenRA/OpenRA/pull/13740)]
 
 **Utilities**
 -------------------------
