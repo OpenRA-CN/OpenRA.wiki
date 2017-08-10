@@ -25,6 +25,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Balance:
   * Changed Silo and Kennel build Adjacency back to 2 cells. [[#13680](https://github.com/OpenRA/OpenRA/pull/13680)]
   * Fine-tuned some vision ranges, particularly versus generated gap. [[#13712](https://github.com/OpenRA/OpenRA/pull/13712)]
+  * Several more balance adjustments (head [here](https://github.com/OpenRA/OpenRA/pull/13790) for details). [[#13790](https://github.com/OpenRA/OpenRA/pull/13790)]
 
 **Tiberian Dawn**
 -------------------------
