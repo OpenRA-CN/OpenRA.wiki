@@ -22,6 +22,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed the SAM Site hitshape. [[#13738](https://github.com/OpenRA/OpenRA/pull/13738)]
 * Fixed ground units being able to stay on a water tile (tile 409). [[#13786](https://github.com/OpenRA/OpenRA/pull/13786)]
 * Fixed editor category of interior tile 384 (wall corner). [[#13792](https://github.com/OpenRA/OpenRA/pull/13792)]
+* Enabled stances on MiG and Yak. [[#13695](https://github.com/OpenRA/OpenRA/pull/13695)]
 * Balance:
   * Changed Silo and Kennel build Adjacency back to 2 cells. [[#13680](https://github.com/OpenRA/OpenRA/pull/13680)]
   * Fine-tuned some vision ranges, particularly versus generated gap. [[#13712](https://github.com/OpenRA/OpenRA/pull/13712)]
@@ -43,6 +44,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Improved the exception message when a Bridge's DemolishWeapon cannot be found. [[#13691](https://github.com/OpenRA/OpenRA/pull/13691)]
 * Fixed `LaunchSound` and `LaunchSpeechNotification` not functioning on `SpawnActorPower`. [[#13740](https://github.com/OpenRA/OpenRA/pull/13740)]
 * Fixed buildings spawned from `SpawnActorOnDeath` not properly occupying `=` footprint cells. [[#13796](https://github.com/OpenRA/OpenRA/pull/13796)]
+* Removed obsolete `TargetWhenIdle` and `TargetWhenDamaged` from `AutoTarget` (use stances instead). [[#13695](https://github.com/OpenRA/OpenRA/pull/13695)]
 
 **Utilities**
 -------------------------
