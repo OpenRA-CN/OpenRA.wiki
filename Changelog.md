@@ -29,6 +29,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 
 **Tiberian Dawn**
 -------------------------
+* Added husk to Supply Truck. [[#13795](https://github.com/OpenRA/OpenRA/pull/13795)]
 * Fixed the SAM Site hitshape. [[#13738](https://github.com/OpenRA/OpenRA/pull/13738)]
 * Fixed some prerequisites not being displayed. [[#13789](https://github.com/OpenRA/OpenRA/pull/13789)]
 * Balance changes: [[#13764](https://github.com/OpenRA/OpenRA/pull/13764)]
