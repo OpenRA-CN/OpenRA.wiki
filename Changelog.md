@@ -24,6 +24,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed the SAM Site firing offset. [[#13808](https://github.com/OpenRA/OpenRA/pull/13808)]
 * Fixed ground units being able to stay on a water tile (tile 409). [[#13786](https://github.com/OpenRA/OpenRA/pull/13786)]
 * Fixed editor category of interior tile 384 (wall corner). [[#13792](https://github.com/OpenRA/OpenRA/pull/13792)]
+* Fixed issues with mission scripts. [[#13819](https://github.com/OpenRA/OpenRA/pull/13819)]
 * Enabled stances on MiG and Yak. [[#13695](https://github.com/OpenRA/OpenRA/pull/13695)]
 * Balance:
   * Changed Silo and Kennel build Adjacency back to 2 cells. [[#13680](https://github.com/OpenRA/OpenRA/pull/13680)]
