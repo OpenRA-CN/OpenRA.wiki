@@ -6,6 +6,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 **General Improvements**
 -------------------------
 * Fixed a crash in the lobby if a player quits while the client tooltip is active. [[#13757](https://github.com/OpenRA/OpenRA/pull/13757)]
+* Fixed some movement stuttering issues. [[#13830](https://github.com/OpenRA/OpenRA/pull/13830)]
 * Fixed harvester docking activities getting lost under certain circumstances. [[#13714](https://github.com/OpenRA/OpenRA/pull/13714)]
 * Fixed the UI getting stuck when hovering over it using middle mouse scrolling. [[#13812](https://github.com/OpenRA/OpenRA/pull/13812)]
 * Added a `ViewportEdgeScrollMargin` settings entry to improve use on touch screens. [[#13815](https://github.com/OpenRA/OpenRA/pull/13815)]
