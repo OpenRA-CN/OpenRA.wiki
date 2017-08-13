@@ -13,6 +13,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed audio device names not being shown correctly. [[#13621](https://github.com/OpenRA/OpenRA/pull/13621)]
 * Added a `ViewportEdgeScrollMargin` settings entry to improve use on touch screens. [[#13815](https://github.com/OpenRA/OpenRA/pull/13815)]
 * Changed command bar buttons to not play the click sound when activated using a hotkey. [[#13782](https://github.com/OpenRA/OpenRA/pull/13782)]
+* Changed Attack-move and Guard command bar buttons to remove toggling and allow holding to reactivate. [[#13807](https://github.com/OpenRA/OpenRA/pull/13807)]
 * Reverted aircraft flying in circles being considered as idle. [[#13814](https://github.com/OpenRA/OpenRA/pull/13814)]
 
 **Red Alert**
