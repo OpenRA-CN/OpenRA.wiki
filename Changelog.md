@@ -52,8 +52,10 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed buildings spawned from `SpawnActorOnDeath` not properly occupying `=` footprint cells. [[#13796](https://github.com/OpenRA/OpenRA/pull/13796)]
 * Removed obsolete `TargetWhenIdle` and `TargetWhenDamaged` from `AutoTarget` (use stances instead). [[#13695](https://github.com/OpenRA/OpenRA/pull/13695)]
 
-**Utilities**
+
+**Packaging / Utilities**
 -------------------------
+* Fixed the windows installer not being .NET 4.5 compatible. [[#13833](https://github.com/OpenRA/OpenRA/pull/13833)]
 * Added support for generating weapon documentation. [[#11913](https://github.com/OpenRA/OpenRA/pull/11913)]
 
 **Playtest 20170722**
