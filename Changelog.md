@@ -41,6 +41,10 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
   * Rocket infantry damage against no armor reduced to 20 from 30.
   * Orca damage against no armor reduced to 30 from 50.
 
+**Dune 2000**
+-------------------------
+* Fixed minor UI artwork glitch. [[#13834](https://github.com/OpenRA/OpenRA/pull/13834)]
+
 **Engine / Modding (Game logic)**
 -------------------------
 * Improved the exception message when a Bridge's DemolishWeapon cannot be found. [[#13691](https://github.com/OpenRA/OpenRA/pull/13691)]
