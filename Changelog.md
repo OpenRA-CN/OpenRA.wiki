@@ -59,6 +59,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed the windows installer not being .NET 4.5 compatible. [[#13833](https://github.com/OpenRA/OpenRA/pull/13833)]
 * Added support for generating weapon documentation. [[#11913](https://github.com/OpenRA/OpenRA/pull/11913)]
 * Updated the OS X launcher. [[#13838](https://github.com/OpenRA/OpenRA/pull/13838)]
+* Updated BeaconLib to version 1.0.1. [[#13824](https://github.com/OpenRA/OpenRA/pull/13824)]
 
 **Playtest 20170722**
 -------
