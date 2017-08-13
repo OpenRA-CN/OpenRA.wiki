@@ -5,13 +5,15 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **General Improvements**
 -------
-
 * Added chat commands to toggle the different visualization overlays. [[#13328](https://github.com/OpenRA/OpenRA/pull/13328)]
 * Improved performance. [[#13777](https://github.com/OpenRA/OpenRA/pull/13777)]
 
+**Red Alert**
+-------
+* Fixed General Stavros run animation and made him take cover when under fire. [[#13787](https://github.com/OpenRA/OpenRA/pull/13787)]
+
 **Engine/Modding**
 -------
-
 * Added `Railgun` projectile type. [[#13463](https://github.com/OpenRA/OpenRA/pull/13463)]
 * Improved overridability of Armament.CheckFire aspects. [[#13597](https://github.com/OpenRA/OpenRA/pull/13597)]
 * Replaced the `Mobile.OnRails` flag used by the TD Gunboat with dedicated traits. [[#13635](https://github.com/OpenRA/OpenRA/pull/13635)]
