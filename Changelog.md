@@ -9,6 +9,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed some movement stuttering issues. [[#13830](https://github.com/OpenRA/OpenRA/pull/13830)]
 * Fixed harvester docking activities getting lost under certain circumstances. [[#13714](https://github.com/OpenRA/OpenRA/pull/13714)]
 * Fixed the UI getting stuck when hovering over it using middle mouse scrolling. [[#13812](https://github.com/OpenRA/OpenRA/pull/13812)]
+* Fixed incorrect handling of move orders that are issued outside the map. [[#13715](https://github.com/OpenRA/OpenRA/pull/13715)]
 * Added a `ViewportEdgeScrollMargin` settings entry to improve use on touch screens. [[#13815](https://github.com/OpenRA/OpenRA/pull/13815)]
 * Changed command bar buttons to not play the click sound when activated using a hotkey. [[#13782](https://github.com/OpenRA/OpenRA/pull/13782)]
 * Reverted aircraft flying in circles being considered as idle. [[#13814](https://github.com/OpenRA/OpenRA/pull/13814)]
