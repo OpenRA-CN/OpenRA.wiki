@@ -12,6 +12,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 * Fixed General Stavros run animation and made him take cover when under fire. [[#13787](https://github.com/OpenRA/OpenRA/pull/13787)]
 
+**Dune 2000**
+-------
+* Changed houses to use original colors in missions and on shellmap. [[#13655](https://github.com/OpenRA/OpenRA/pull/13655)]
+
 **Engine/Modding**
 -------
 * Added `Railgun` projectile type. [[#13463](https://github.com/OpenRA/OpenRA/pull/13463)]
