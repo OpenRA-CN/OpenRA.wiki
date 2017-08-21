@@ -12,7 +12,7 @@ Thanks to the community there is now an exhaustive documentation on the game fil
 * [Map format](http://freecnc.org/dev/map-format/)
 * [Template format](http://freecnc.org/dev/template-format/)
 * [CnC & RA Video list](http://freecnc.org/dev/video-lists/)
-* [Dune 2 SHP specification](Dune 2 SHP specification)
+* [Dune 2 SHP specification](Dune-2-SHP-specification)
 * [InstallShield v3](https://github.com/ahnurmi/openiw/wiki/InstallShield-v3)
 
 ### Red Alert
@@ -24,7 +24,7 @@ Thanks to the community there is now an exhaustive documentation on the game fil
 * [C&C Gold extracted INI rules](http://nyerguds.arsaneus-design.com/cnc95upd/inirules/)
 * [self-made RULES.INI](https://gist.github.com/Mailaender/41415be1769a1625f16b)
 * [Command & Conquer Maps](http://vladan.bato.net/cnc/cncmap1f.txt)
-* [single-player maps](C&C Singleplayer Maps)
+* [single-player maps](C&C-Singleplayer-Maps)
 * [missions](http://nyerguds.arsaneus-design.com/cncstuff/cctxt/ccmanual.txt)
 
 ### Dune 2000
