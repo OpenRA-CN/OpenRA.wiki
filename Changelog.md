@@ -29,6 +29,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed ground units being able to stay on a water tile (tile 409). [[#13786](https://github.com/OpenRA/OpenRA/pull/13786)]
 * Fixed editor category of interior tile 384 (wall corner). [[#13792](https://github.com/OpenRA/OpenRA/pull/13792)]
 * Fixed issues with mission scripts. [[#13819](https://github.com/OpenRA/OpenRA/pull/13819)]
+* Removed misplaced ore on Dual Cold Front. [[#13887](https://github.com/OpenRA/OpenRA/pull/13887)]
 * Enabled stances on MiG and Yak. [[#13695](https://github.com/OpenRA/OpenRA/pull/13695)]
 * Added 2-player map 'Agenda' and updated 'Great Sahara 2'. [[#13828](https://github.com/OpenRA/OpenRA/pull/13828)]
 * Balance:
