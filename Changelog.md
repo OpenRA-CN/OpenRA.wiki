@@ -52,6 +52,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 **Dune 2000**
 -------------------------
 * Fixed minor UI artwork glitch. [[#13834](https://github.com/OpenRA/OpenRA/pull/13834)]
+* Fixed that harvester husks were drawn under the refinery. [[#13875](https://github.com/OpenRA/OpenRA/pull/13875)]
 * Adjusted sonic tank damage. [[#13870](https://github.com/OpenRA/OpenRA/pull/13870)]
 
 **Engine / Modding (Game logic)**
