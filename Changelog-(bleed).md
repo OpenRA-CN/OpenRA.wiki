@@ -19,6 +19,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 * Changed houses to use original colors in missions and on shellmap. [[#13655](https://github.com/OpenRA/OpenRA/pull/13655)]
 * Added global script for campaign missions and fixed a few mission script bugs. [[#13592](https://github.com/OpenRA/OpenRA/pull/13592)]
+* Removed most cloak/uncloak sounds to match original D2k. [[#13872](https://github.com/OpenRA/OpenRA/pull/13872)]
 
 **Engine/Modding**
 -------
