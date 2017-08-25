@@ -9,7 +9,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added 'Enable debug commands in replays' option under Advanced settings. [[#13813](https://github.com/OpenRA/OpenRA/pull/13813)]
 * Added chat panel to the in-game menu. [[#13408](https://github.com/OpenRA/OpenRA/pull/13408)]
 * Added support for loading replays from sub-directories. [[#13818](https://github.com/OpenRA/OpenRA/pull/13818)]
-* Improved performance. [[#13777](https://github.com/OpenRA/OpenRA/pull/13777)]
+* Improved performance. [[#13777](https://github.com/OpenRA/OpenRA/pull/13777), [#13603](https://github.com/OpenRA/OpenRA/pull/13603)]
 
 **Red Alert**
 -------
