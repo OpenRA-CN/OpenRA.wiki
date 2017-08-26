@@ -62,6 +62,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed `LaunchSound` and `LaunchSpeechNotification` not functioning on `SpawnActorPower`. [[#13740](https://github.com/OpenRA/OpenRA/pull/13740)]
 * Fixed buildings spawned from `SpawnActorOnDeath` not properly occupying `=` footprint cells. [[#13796](https://github.com/OpenRA/OpenRA/pull/13796)]
 * Fixed actors not ignoring disabled armaments. [[#13856](https://github.com/OpenRA/OpenRA/pull/13856)]
+* Fixed line-damage projectiles not damaging units along the cardinal directions. [[#13894](https://github.com/OpenRA/OpenRA/pull/13894)
 * Added `SkipMakeAnimation` flag to `GrantConditionOnDeploy` and `Sellable` traits. [[#13822](https://github.com/OpenRA/OpenRA/pull/13822)] 
 * Removed obsolete `TargetWhenIdle` and `TargetWhenDamaged` from `AutoTarget` (use stances instead). [[#13695](https://github.com/OpenRA/OpenRA/pull/13695)]
 * Improved the exception message when a Bridge's DemolishWeapon cannot be found. [[#13691](https://github.com/OpenRA/OpenRA/pull/13691)]
