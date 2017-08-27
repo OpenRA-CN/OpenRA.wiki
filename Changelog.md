@@ -29,8 +29,8 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed ground units being able to stay on a water tile (tile 409). [[#13786](https://github.com/OpenRA/OpenRA/pull/13786)]
 * Fixed editor category of interior tile 384 (wall corner). [[#13792](https://github.com/OpenRA/OpenRA/pull/13792)]
 * Fixed issues with mission scripts. [[#13819](https://github.com/OpenRA/OpenRA/pull/13819)]
+* Fixed stances not being available on MiG and Yak. [[#13695](https://github.com/OpenRA/OpenRA/pull/13695)]
 * Removed misplaced ore on Dual Cold Front. [[#13887](https://github.com/OpenRA/OpenRA/pull/13887)]
-* Enabled stances on MiG and Yak. [[#13695](https://github.com/OpenRA/OpenRA/pull/13695)]
 * Added 2-player map 'Agenda' and updated 'Great Sahara 2'. [[#13828](https://github.com/OpenRA/OpenRA/pull/13828)]
 * Balance:
   * Changed Silo and Kennel build Adjacency back to 2 cells. [[#13680](https://github.com/OpenRA/OpenRA/pull/13680)]
@@ -40,21 +40,22 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 
 **Tiberian Dawn**
 -------------------------
-* Added husk to Supply Truck. [[#13795](https://github.com/OpenRA/OpenRA/pull/13795)]
+
 * Fixed the SAM Site hitshape. [[#13738](https://github.com/OpenRA/OpenRA/pull/13738)]
 * Fixed some prerequisites not being displayed. [[#13789](https://github.com/OpenRA/OpenRA/pull/13789)]
-* Increased HP and added heavy armor type to bridges. [[#13776](https://github.com/OpenRA/OpenRA/pull/13776)]
+* Added husk to Supply Truck. [[#13795](https://github.com/OpenRA/OpenRA/pull/13795)]
 * Balance changes: [[#13764](https://github.com/OpenRA/OpenRA/pull/13764)]
   * Engineer movement speed reduced to 48 from 56.
   * Helicopter crash damage increased to 100 from 40.
   * Rocket infantry damage against no armor reduced to 20 from 30.
   * Orca damage against no armor reduced to 30 from 50.
+  * Increased HP and added heavy armor type to bridges. [[#13776](https://github.com/OpenRA/OpenRA/pull/13776)]
 
 **Dune 2000**
 -------------------------
 * Fixed minor UI artwork glitch. [[#13834](https://github.com/OpenRA/OpenRA/pull/13834)]
 * Fixed that harvester husks were drawn under the refinery. [[#13875](https://github.com/OpenRA/OpenRA/pull/13875)]
-* Adjusted sonic tank damage. [[#13870](https://github.com/OpenRA/OpenRA/pull/13870)]
+* Fixed incorrect sonic tank damage. [[#13870](https://github.com/OpenRA/OpenRA/pull/13870)]
 
 **Engine / Modding (Game logic)**
 -------------------------
