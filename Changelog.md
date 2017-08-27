@@ -11,11 +11,11 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed the UI getting stuck when hovering over it using middle mouse scrolling. [[#13812](https://github.com/OpenRA/OpenRA/pull/13812)]
 * Fixed incorrect handling of move orders that are issued outside the map. [[#13715](https://github.com/OpenRA/OpenRA/pull/13715)]
 * Fixed audio device names not being shown correctly. [[#13621](https://github.com/OpenRA/OpenRA/pull/13621)]
+* Fixed aircraft leaving their ordered location in some situations. [[#13814](https://github.com/OpenRA/OpenRA/pull/13814)]
 * Added a `ViewportEdgeScrollMargin` settings entry to improve use on touch screens. [[#13815](https://github.com/OpenRA/OpenRA/pull/13815)]
 * Added 64/32 bit OpenRA process check to sysinfo. [[#13859](https://github.com/OpenRA/OpenRA/pull/13859)]
 * Changed command bar buttons to not play the click sound when activated using a hotkey. [[#13782](https://github.com/OpenRA/OpenRA/pull/13782)]
 * Changed Attack-move and Guard command bar buttons to remove toggling and allow holding to reactivate. [[#13807](https://github.com/OpenRA/OpenRA/pull/13807)]
-* Reverted aircraft flying in circles being considered as idle. [[#13814](https://github.com/OpenRA/OpenRA/pull/13814)]
 
 **Red Alert**
 -------------------------
