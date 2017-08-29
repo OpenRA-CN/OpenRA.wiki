@@ -5,8 +5,8 @@ This documentation is aimed at modders. It displays a template for weapon defini
 * [OpenRA.Mods.Common.Projectiles](#openramodscommonprojectiles)
  * [AreaBeam](#areabeam)
  * [Bullet](#bullet)
- * [InstantHit](#instanthit)
  * [GravityBomb](#gravitybomb)
+ * [InstantHit](#instanthit)
  * [LaserZap](#laserzap)
  * [Missile](#missile)
  * [Railgun](#railgun)
@@ -19,6 +19,8 @@ This documentation is aimed at modders. It displays a template for weapon defini
  * [LeaveSmudgeWarhead](#leavesmudgewarhead)
  * [SpreadDamageWarhead](#spreaddamagewarhead)
  * [TargetDamageWarhead](#targetdamagewarhead)
+* [OpenRA.Mods.D2k.Warheads](#openramodsd2kwarheads)
+ * [ChangeOwnerWarhead](#changeownerwarhead)
 
 ## OpenRA.Mods.Cnc.Projectiles
 
@@ -93,16 +95,6 @@ This documentation is aimed at modders. It displays a template for weapon defini
 <tr><td>BounceBlockerScanRadius</td><td>-0c1</td><td>1D World Distance</td><td>Extra search radius beyond path for actors with ValidBounceBlockerStances. If set to a negative value (default),  it will automatically scale to the largest health shape. Only set custom values if you know what you're doing. </td></tr>
 </table>
 
-### InstantHit
-Simple, invisible, usually direct-on-target projectile.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Inaccuracy</td><td>0c0</td><td>1D World Distance</td><td>Maximum offset at the maximum range. </td></tr>
-<tr><td>Blockable</td><td>False</td><td>Boolean</td><td>Projectile can be blocked. </td></tr>
-<tr><td>Width</td><td>0c1</td><td>1D World Distance</td><td>The width of the projectile. </td></tr>
-<tr><td>BlockerScanRadius</td><td>-0c1</td><td>1D World Distance</td><td>Scan radius for actors with projectile-blocking trait. If set to a negative value (default), it will automatically scale to the blocker with the largest health shape. Only set custom values if you know what you're doing. </td></tr>
-</table>
-
 ### GravityBomb
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
@@ -114,6 +106,16 @@ Simple, invisible, usually direct-on-target projectile.
 <tr><td>ShadowPalette</td><td>shadow</td><td>String</td><td></td></tr>
 <tr><td>Velocity</td><td>0,0,0</td><td>3D World Vector</td><td>Projectile movement vector per tick (forward, right, up), use negative values for opposite directions. </td></tr>
 <tr><td>Acceleration</td><td>0,0,-15</td><td>3D World Vector</td><td>Value added to Velocity every tick. </td></tr>
+</table>
+
+### InstantHit
+Simple, invisible, usually direct-on-target projectile.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Inaccuracy</td><td>0c0</td><td>1D World Distance</td><td>Maximum offset at the maximum range. </td></tr>
+<tr><td>Blockable</td><td>False</td><td>Boolean</td><td>Projectile can be blocked. </td></tr>
+<tr><td>Width</td><td>0c1</td><td>1D World Distance</td><td>The width of the projectile. </td></tr>
+<tr><td>BlockerScanRadius</td><td>-0c1</td><td>1D World Distance</td><td>Scan radius for actors with projectile-blocking trait. If set to a negative value (default), it will automatically scale to the blocker with the largest health shape. Only set custom values if you know what you're doing. </td></tr>
 </table>
 
 ### LaserZap
@@ -331,6 +333,22 @@ Laser effect with helix coiling around.
 <tr><td>Damage</td><td>0</td><td>Integer</td><td>How much (raw) damage to deal. </td></tr>
 <tr><td>DamageTypes</td><td></td><td>Set of String</td><td>Types of damage that this warhead causes. Leave empty for no damage. </td></tr>
 <tr><td>Versus</td><td></td><td>Mapping of String to Integer</td><td>Damage percentage versus each armortype. </td></tr>
+<tr><td>ValidTargets</td><td>Ground, Water</td><td>Set of String</td><td>What types of targets are affected. </td></tr>
+<tr><td>InvalidTargets</td><td></td><td>Set of String</td><td>What types of targets are unaffected. Overrules ValidTargets. </td></tr>
+<tr><td>ValidStances</td><td>Enemy, Neutral, Ally</td><td>Stance</td><td>What diplomatic stances are affected. </td></tr>
+<tr><td>AffectsParent</td><td>False</td><td>Boolean</td><td>Can this warhead affect the actor that fired it. </td></tr>
+<tr><td>Delay</td><td>0</td><td>Integer</td><td>Delay in ticks before applying the warhead effect. 0 = instant (old model). </td></tr>
+<tr><td>DebugOverlayColor</td><td>FF0000</td><td>Color (RRGGBB[AA] notation)</td><td>The color used for this warhead's visualization in the world's `WarheadDebugOverlay` trait. </td></tr>
+</table>
+
+## OpenRA.Mods.D2k.Warheads
+
+### ChangeOwnerWarhead
+Interacts with the DynamicOwnerChange trait.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Duration</td><td>0</td><td>Integer</td><td>Duration of the owner change (in ticks). Set to 0 to make it permanent. </td></tr>
+<tr><td>Range</td><td>1c0</td><td>1D World Distance</td><td></td></tr>
 <tr><td>ValidTargets</td><td>Ground, Water</td><td>Set of String</td><td>What types of targets are affected. </td></tr>
 <tr><td>InvalidTargets</td><td></td><td>Set of String</td><td>What types of targets are unaffected. Overrules ValidTargets. </td></tr>
 <tr><td>ValidStances</td><td>Enemy, Neutral, Ally</td><td>Stance</td><td>What diplomatic stances are affected. </td></tr>
