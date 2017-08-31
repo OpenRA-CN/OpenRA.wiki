@@ -32,6 +32,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Replaced the `Mobile.OnRails` flag used by the TD Gunboat with dedicated traits. [[#13635](https://github.com/OpenRA/OpenRA/pull/13635)]
 * Fixed `FacingTolerance` of `AttackFrontal` not working properly. [[#13530](https://github.com/OpenRA/OpenRA/pull/13530), [#13794](https://github.com/OpenRA/OpenRA/pull/13794)]
 * Fixed custom animations not being canceled always. [[#13745](https://github.com/OpenRA/OpenRA/pull/13745)]
+* Fixed `WithShadow` making the whole actor invisible when disabled. [[#13952](https://github.com/OpenRA/OpenRA/pull/13952)]
 * Added `LandOnCondition` Boolean expression to `Aircraft` trait which forces landing and prevents takeoffs. [[#13434](https://github.com/OpenRA/OpenRA/pull/13434), [#13811](https://github.com/OpenRA/OpenRA/pull/13811)]
 * Made `Captures` conditional. [[#13010](https://github.com/OpenRA/OpenRA/pull/13010)]
 * Made `AppearsOnRadar` conditional and player-stance-aware. [[#13386](https://github.com/OpenRA/OpenRA/pull/13386)]
