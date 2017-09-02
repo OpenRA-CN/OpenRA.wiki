@@ -9,6 +9,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed some movement stuttering issues. [[#13830](https://github.com/OpenRA/OpenRA/pull/13830)]
 * Fixed harvester docking activities getting lost under certain circumstances. [[#13714](https://github.com/OpenRA/OpenRA/pull/13714)]
 * Fixed the UI getting stuck when hovering over it using middle mouse scrolling. [[#13812](https://github.com/OpenRA/OpenRA/pull/13812)]
+* Fixed the map editor search fields never yielding focus, blocking Esc. [[#13965](https://github.com/OpenRA/OpenRA/pull/13965)]
 * Fixed that dropdowns allowed scrolling the containing menu via mousewheel. [[#13921](https://github.com/OpenRA/OpenRA/pull/13921)]
 * Fixed incorrect handling of move orders that are issued outside the map. [[#13715](https://github.com/OpenRA/OpenRA/pull/13715)]
 * Fixed audio device names not being shown correctly. [[#13621](https://github.com/OpenRA/OpenRA/pull/13621)]
