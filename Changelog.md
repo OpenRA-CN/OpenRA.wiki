@@ -65,7 +65,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 
 **Engine / Modding (Game logic)**
 -------------------------
-
+* Fixed `EjectOnDeath` ejecting pilots at ground level when `EjectOnGround` is false.[[#13892](https://github.com/OpenRA/OpenRA/pull/13892)]
 * Fixed `LaunchSound` and `LaunchSpeechNotification` not functioning on `SpawnActorPower`. [[#13740](https://github.com/OpenRA/OpenRA/pull/13740)]
 * Fixed buildings spawned from `SpawnActorOnDeath` not properly occupying `=` footprint cells. [[#13796](https://github.com/OpenRA/OpenRA/pull/13796)]
 * Fixed actors not ignoring disabled armaments. [[#13856](https://github.com/OpenRA/OpenRA/pull/13856)]
