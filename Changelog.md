@@ -34,6 +34,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed issues with mission scripts. [[#13819](https://github.com/OpenRA/OpenRA/pull/13819)]
 * Fixed stances not being available on MiG and Yak. [[#13695](https://github.com/OpenRA/OpenRA/pull/13695)]
 * Improved APC and Jeep muzzle offsets. [[#13957](https://github.com/OpenRA/OpenRA/pull/13957)]
+* Changed landed aircraft to explode directly when destroyed instead of spawning a husk (which then exploded). [[#13891](https://github.com/OpenRA/OpenRA/pull/13891)]
 * Removed misplaced ore on Dual Cold Front. [[#13887](https://github.com/OpenRA/OpenRA/pull/13887)]
 * Removed a misplaced ore mine on Opposite Force. [[#13958](https://github.com/OpenRA/OpenRA/pull/13958)]
 * Added back MiGs on shellmap. [[#13909](https://github.com/OpenRA/OpenRA/pull/13909)]
