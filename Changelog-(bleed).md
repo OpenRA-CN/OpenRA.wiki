@@ -14,11 +14,17 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Red Alert**
 -------
 * Fixed General Stavros run animation and made him take cover when under fire. [[#13787](https://github.com/OpenRA/OpenRA/pull/13787)]
+* Fixed the atomic bomb missile delay and offsets. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
+
+**Tiberian Sun**
+-------
+* Added the nuclear missile smoke animation to the Temple of Nod. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
 
 **Dune 2000**
 -------
 * Changed houses to use original colors in missions and on shellmap. [[#13655](https://github.com/OpenRA/OpenRA/pull/13655)]
 * Added global script for campaign missions and fixed a few mission script bugs. [[#13592](https://github.com/OpenRA/OpenRA/pull/13592)]
+* Added the Harkonnen death hand launch animation. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
 * Removed most cloak/uncloak sounds to match original D2k. [[#13872](https://github.com/OpenRA/OpenRA/pull/13872)]
 * Fixed the Thumper deploy animation. [[#13737](https://github.com/OpenRA/OpenRA/pull/13737)]
 
@@ -29,6 +35,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for per-burst delays and renamed `BurstDelay` to `BurstDelays`. [[#13684](https://github.com/OpenRA/OpenRA/pull/13684)]
 * Added support for by-passing resource storage and directly adding resources to cash balance. [[#13800](https://github.com/OpenRA/OpenRA/pull/13800)]
 * Added `VTOL`, `TakeOffOnResupply` and `TakeOffOnCreation` to `Aircraft`. [[#13865](https://github.com/OpenRA/OpenRA/pull/13865)]
+* Added `WithNukeLaunchAnimation` and `WithNukeLaunchOverlay` to complement `NukePower`. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
 * Improved overridability of Armament.CheckFire aspects. [[#13597](https://github.com/OpenRA/OpenRA/pull/13597)]
 * Replaced the `Mobile.OnRails` flag used by the TD Gunboat with dedicated traits. [[#13635](https://github.com/OpenRA/OpenRA/pull/13635)]
 * Fixed `FacingTolerance` of `AttackFrontal` not working properly. [[#13530](https://github.com/OpenRA/OpenRA/pull/13530), [#13794](https://github.com/OpenRA/OpenRA/pull/13794)]
