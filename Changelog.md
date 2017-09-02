@@ -24,7 +24,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed MAD Tanks and Demo Trucks not deploying using the command bar button. [[#13700](https://github.com/OpenRA/OpenRA/pull/13700)]
 * Fixed ammo boxes causing errors (because of duplicate `Targetable` values). [[#13758](https://github.com/OpenRA/OpenRA/pull/13758)]
 * Fixed the Aftermath expansion installer metadata for Linux. [[#13760](https://github.com/OpenRA/OpenRA/pull/13760)]
-* Fixed explosion effects on trees. [[#13693](https://github.com/OpenRA/OpenRA/pull/13693)]
+* Fixed explosion effects on trees and other map actors. [[#13693](https://github.com/OpenRA/OpenRA/pull/13693), [#13961](https://github.com/OpenRA/OpenRA/pull/13961)]
 * Fixed the SAM Site hitshape. [[#13738](https://github.com/OpenRA/OpenRA/pull/13738)]
 * Fixed the SAM Site firing offset. [[#13808](https://github.com/OpenRA/OpenRA/pull/13808)]
 * Fixed ground units being able to stay on a water tile (tile 409). [[#13786](https://github.com/OpenRA/OpenRA/pull/13786)]
