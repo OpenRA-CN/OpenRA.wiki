@@ -31,7 +31,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Engine/Modding**
 -------
-* Fixed `EjectOnDeath` ejecting pilots at ground level when `EjectOnGround` is false.[[#13892](https://github.com/OpenRA/OpenRA/pull/13892)
 * Added `Railgun` projectile type. [[#13463](https://github.com/OpenRA/OpenRA/pull/13463)]
 * Added support for per-burst delays and renamed `BurstDelay` to `BurstDelays`. [[#13684](https://github.com/OpenRA/OpenRA/pull/13684)]
 * Added support for by-passing resource storage and directly adding resources to cash balance. [[#13800](https://github.com/OpenRA/OpenRA/pull/13800)]
