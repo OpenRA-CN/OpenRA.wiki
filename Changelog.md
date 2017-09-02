@@ -43,7 +43,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
   * Changed Silo and Kennel build Adjacency back to 2 cells. [[#13680](https://github.com/OpenRA/OpenRA/pull/13680)]
   * Fine-tuned some vision ranges, particularly versus generated gap. [[#13712](https://github.com/OpenRA/OpenRA/pull/13712)]
   * Slightly re-increased Artillery damage versus infantry and buildings. [[#13877](https://github.com/OpenRA/OpenRA/pull/13877)]
-  * Several more balance adjustments (head [here](https://github.com/OpenRA/OpenRA/pull/13790) for details). [[#13790](https://github.com/OpenRA/OpenRA/pull/13790), [#13930](https://github.com/OpenRA/OpenRA/pull/13930)]
+  * Several more balance adjustments (head [here](https://github.com/OpenRA/OpenRA/pull/13790) for details). [[#13790](https://github.com/OpenRA/OpenRA/pull/13790), [#13930](https://github.com/OpenRA/OpenRA/pull/13930), [#13878](https://github.com/OpenRA/OpenRA/pull/13878)]
 
 **Tiberian Dawn**
 -------------------------
