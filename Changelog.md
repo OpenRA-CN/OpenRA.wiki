@@ -34,20 +34,19 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed issues with mission scripts. [[#13819](https://github.com/OpenRA/OpenRA/pull/13819)]
 * Fixed stances not being available on MiG and Yak. [[#13695](https://github.com/OpenRA/OpenRA/pull/13695)]
 * Improved APC and Jeep muzzle offsets. [[#13957](https://github.com/OpenRA/OpenRA/pull/13957)]
-* Changed landed aircraft to explode directly when destroyed instead of spawning a husk (which then exploded). [[#13891](https://github.com/OpenRA/OpenRA/pull/13891)]
+* Changed landed aircraft to explode directly (instead of spawning a husk which then explodes). [[#13891](https://github.com/OpenRA/OpenRA/pull/13891)]
 * Removed misplaced ore on Dual Cold Front. [[#13887](https://github.com/OpenRA/OpenRA/pull/13887)]
 * Removed a misplaced ore mine on Opposite Force. [[#13958](https://github.com/OpenRA/OpenRA/pull/13958)]
 * Added back MiGs on shellmap. [[#13909](https://github.com/OpenRA/OpenRA/pull/13909)]
 * Added 2-player map 'Agenda' and updated 'Great Sahara 2'. [[#13828](https://github.com/OpenRA/OpenRA/pull/13828)]
 * Balance:
   * Changed Silo and Kennel build Adjacency back to 2 cells. [[#13680](https://github.com/OpenRA/OpenRA/pull/13680)]
-  * Fine-tuned some vision ranges, particularly versus generated gap. [[#13712](https://github.com/OpenRA/OpenRA/pull/13712)]
+  * Fine-tuned some vision ranges, particularly versus generated gap. [[#13712](https://github.com/OpenRA/OpenRA/pull/13712), [#13878](https://github.com/OpenRA/OpenRA/pull/13878)]
   * Slightly re-increased Artillery damage versus infantry and buildings. [[#13877](https://github.com/OpenRA/OpenRA/pull/13877)]
-  * Several more balance adjustments (head [here](https://github.com/OpenRA/OpenRA/pull/13790) for details). [[#13790](https://github.com/OpenRA/OpenRA/pull/13790), [#13930](https://github.com/OpenRA/OpenRA/pull/13930), [#13878](https://github.com/OpenRA/OpenRA/pull/13878)]
+  * Several more balance adjustments (head [here](https://github.com/OpenRA/OpenRA/pull/13790) for details). [[#13790](https://github.com/OpenRA/OpenRA/pull/13790), [#13930](https://github.com/OpenRA/OpenRA/pull/13930)]
 
 **Tiberian Dawn**
 -------------------------
-
 * Fixed the SAM Site hitshape. [[#13738](https://github.com/OpenRA/OpenRA/pull/13738)]
 * Fixed some prerequisites not being displayed. [[#13789](https://github.com/OpenRA/OpenRA/pull/13789)]
 * Added husk to Supply Truck. [[#13795](https://github.com/OpenRA/OpenRA/pull/13795)]
