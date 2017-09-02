@@ -15,7 +15,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 * Fixed General Stavros run animation and made him take cover when under fire. [[#13787](https://github.com/OpenRA/OpenRA/pull/13787)]
 * Fixed the atomic bomb missile delay and offsets. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
-* Changed landed aircraft to explode directly instead of spawning a husk (which then exploded). [[#13891](https://github.com/OpenRA/OpenRA/pull/13891)]
 
 **Tiberian Dawn**
 -------
