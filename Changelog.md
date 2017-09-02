@@ -17,6 +17,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Added a `ViewportEdgeScrollMargin` settings entry to improve use on touch screens. [[#13815](https://github.com/OpenRA/OpenRA/pull/13815)]
 * Added 64/32 bit OpenRA process check to sysinfo. [[#13859](https://github.com/OpenRA/OpenRA/pull/13859)]
 * Changed command bar buttons to not play the click sound when activated using a hotkey. [[#13782](https://github.com/OpenRA/OpenRA/pull/13782)]
+* Changed default observer/replay setting to 'All players' if shroud is disabled. [[#13927](https://github.com/OpenRA/OpenRA/pull/13927)]
 * Changed Attack-move and Guard command bar buttons to remove toggling and allow holding to reactivate. [[#13807](https://github.com/OpenRA/OpenRA/pull/13807)]
 
 **Red Alert**
