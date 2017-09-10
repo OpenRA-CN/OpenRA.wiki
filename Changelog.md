@@ -7,6 +7,10 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 -------------------------
 * Changed owner of all actors on Agenda from Creep to Neutral. [[#13972](https://github.com/OpenRA/OpenRA/pull/13972)]
 
+**Dune 2000**
+-------------------------
+* Removed dummy support overlay (which caused pixel errors). [[#14007](https://github.com/OpenRA/OpenRA/pull/14007)]
+
 **Packaging / Utilities**
 -------------------------
 * Always use noget to fetch dependencies. [[#14005](https://github.com/OpenRA/OpenRA/pull/14005)]
