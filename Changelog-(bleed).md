@@ -44,4 +44,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Moved several trait interfaces to the OpenRA.Mods.Common library. [[#13991](https://github.com/OpenRA/OpenRA/pull/13991)]
 * Made `Captures` conditional. [[#13010](https://github.com/OpenRA/OpenRA/pull/13010)]
 * Made `AppearsOnRadar` conditional and player-stance-aware. [[#13386](https://github.com/OpenRA/OpenRA/pull/13386)]
-* Made several hardcoded hotkeys configurable. [[#13706](https://github.com/OpenRA/OpenRA/pull/13706), [#13711](https://github.com/OpenRA/OpenRA/pull/13711)]
+* Unhardcoded several hotkeys and related logic. [[#13706](https://github.com/OpenRA/OpenRA/pull/13706), [#13711](https://github.com/OpenRA/OpenRA/pull/13711), [#13966](https://github.com/OpenRA/OpenRA/pull/13966)]
