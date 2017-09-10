@@ -3,6 +3,10 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 **Next Playtest**
 -------
 
+**Red Alert**
+-------------------------
+* Changed owner of all actors on Agenda from Creep to Neutral. [[#13972](https://github.com/OpenRA/OpenRA/pull/13972)]
+
 **Packaging / Utilities**
 -------------------------
 * Always use noget to fetch dependencies. [[#14005](https://github.com/OpenRA/OpenRA/pull/14005)]
