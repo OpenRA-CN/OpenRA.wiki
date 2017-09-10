@@ -5,6 +5,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 
 **Red Alert**
 -------------------------
+* Fixed water splashes appearing on bridges. [[#13990](https://github.com/OpenRA/OpenRA/pull/13990)]
 * Changed owner of all actors on Agenda from Creep to Neutral. [[#13972](https://github.com/OpenRA/OpenRA/pull/13972)]
 
 **Dune 2000**
