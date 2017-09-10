@@ -3,6 +3,10 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 **Next Playtest**
 -------
 
+**General Improvements**
+------------------------
+* Fixed mouse pointer not being centered on buildings during placement. [[#14006](https://github.com/OpenRA/OpenRA/pull/14006)]
+
 **Red Alert**
 -------------------------
 * Fixed water splashes appearing on bridges. [[#13990](https://github.com/OpenRA/OpenRA/pull/13990)]
