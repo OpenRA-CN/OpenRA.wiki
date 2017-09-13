@@ -32,6 +32,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 * Added `Railgun` projectile type. [[#13463](https://github.com/OpenRA/OpenRA/pull/13463)]
 * Added support for per-burst delays and renamed `BurstDelay` to `BurstDelays`. [[#13684](https://github.com/OpenRA/OpenRA/pull/13684)]
+* Added more RevealDisguiseOn types and unhardcoded some events. [[#13639](https://github.com/OpenRA/OpenRA/pull/13639)]
 * Added support for by-passing resource storage and directly adding resources to cash balance. [[#13800](https://github.com/OpenRA/OpenRA/pull/13800)]
 * Added `VTOL`, `TakeOffOnResupply` and `TakeOffOnCreation` to `Aircraft`. [[#13865](https://github.com/OpenRA/OpenRA/pull/13865)]
 * Added `WithNukeLaunchAnimation` and `WithNukeLaunchOverlay` to complement `NukePower`. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
