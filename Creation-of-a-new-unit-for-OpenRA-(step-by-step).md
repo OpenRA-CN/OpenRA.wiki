@@ -8,7 +8,6 @@ In this tutorial, I will show you what I did to create the SHP file of my Aircra
 # 3DSMAX
 
 1) Open this 3DS MAX default scene and start modeling:
->- http://www.4shared.com/file/XIwj98JB/default_scene_with_16_cameras.html
 >- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=15123 (Raminator's default scene)
 
 2) Once your unit/vehicle is finished, make sure that these checkboxes are enabled:
