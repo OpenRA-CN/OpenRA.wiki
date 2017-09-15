@@ -51,3 +51,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Made `Captures` conditional. [[#13010](https://github.com/OpenRA/OpenRA/pull/13010)]
 * Made `AppearsOnRadar` conditional and player-stance-aware. [[#13386](https://github.com/OpenRA/OpenRA/pull/13386)]
 * Unhardcoded several hotkeys and related logic. [[#13706](https://github.com/OpenRA/OpenRA/pull/13706), [#13711](https://github.com/OpenRA/OpenRA/pull/13711), [#13966](https://github.com/OpenRA/OpenRA/pull/13966)]
+* Renamed `WithTurretedSpriteBody` to `WithEmbeddedTurretSpriteBody`. [[#14023](https://github.com/OpenRA/OpenRA/pull/14023)]
