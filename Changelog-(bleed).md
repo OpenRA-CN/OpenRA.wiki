@@ -15,6 +15,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Red Alert**
 -------
+* Added missing red wall tiles to Interior tileset. [[#13793](https://github.com/OpenRA/OpenRA/pull/13793)]
 * Fixed General Stavros run animation and made him take cover when under fire. [[#13787](https://github.com/OpenRA/OpenRA/pull/13787)]
 * Fixed the atomic bomb missile delay and offsets. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
 * Cleaned up Bomber John yaml files. [[#13845](https://github.com/OpenRA/OpenRA/pull/13845)]
