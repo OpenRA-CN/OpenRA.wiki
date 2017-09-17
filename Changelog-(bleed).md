@@ -35,6 +35,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Engine/Modding**
 -------
 * Fixed an AI crash when a faction has an undeployable MCV actor. [[#13886](https://github.com/OpenRA/OpenRA/pull/13886)]
+* Fixed height calculations in custom terrain layers. [[#14038](https://github.com/OpenRA/OpenRA/pull/14038)]
 * Added `Railgun` projectile type. [[#13463](https://github.com/OpenRA/OpenRA/pull/13463)]
 * Added support for disabling adjacency on the `Building` trait. [[#13845](https://github.com/OpenRA/OpenRA/pull/13845)]
 * Added support for per-burst delays and renamed `BurstDelay` to `BurstDelays`. [[#13684](https://github.com/OpenRA/OpenRA/pull/13684)]
