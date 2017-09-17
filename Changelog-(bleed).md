@@ -15,9 +15,9 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Red Alert**
 -------
-* Added missing red wall tiles to Interior tileset. [[#13793](https://github.com/OpenRA/OpenRA/pull/13793)]
 * Fixed General Stavros run animation and made him take cover when under fire. [[#13787](https://github.com/OpenRA/OpenRA/pull/13787)]
 * Fixed the atomic bomb missile delay and offsets. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
+* Added missing red wall tiles to Interior tileset. [[#13793](https://github.com/OpenRA/OpenRA/pull/13793)]
 * Cleaned up Bomber John yaml files. [[#13845](https://github.com/OpenRA/OpenRA/pull/13845)]
 
 **Tiberian Dawn**
@@ -26,16 +26,19 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Dune 2000**
 -------
-* Changed houses to use original colors in missions and on shellmap. [[#13655](https://github.com/OpenRA/OpenRA/pull/13655)]
+* Fixed the Thumper deploy animation. [[#13737](https://github.com/OpenRA/OpenRA/pull/13737)]
 * Added global script for campaign missions and fixed a few mission script bugs. [[#13592](https://github.com/OpenRA/OpenRA/pull/13592)]
 * Added the Harkonnen death hand launch animation. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
+* Changed houses to use original colors in missions and on shellmap. [[#13655](https://github.com/OpenRA/OpenRA/pull/13655)]
 * Removed most cloak/uncloak sounds to match original D2k. [[#13872](https://github.com/OpenRA/OpenRA/pull/13872)]
-* Fixed the Thumper deploy animation. [[#13737](https://github.com/OpenRA/OpenRA/pull/13737)]
 
 **Engine/Modding**
 -------
 * Fixed an AI crash when a faction has an undeployable MCV actor. [[#13886](https://github.com/OpenRA/OpenRA/pull/13886)]
 * Fixed height calculations in custom terrain layers. [[#14038](https://github.com/OpenRA/OpenRA/pull/14038)]
+* Fixed `FacingTolerance` of `AttackFrontal` not working properly. [[#13530](https://github.com/OpenRA/OpenRA/pull/13530), [#13794](https://github.com/OpenRA/OpenRA/pull/13794)]
+* Fixed custom animations not being canceled always. [[#13745](https://github.com/OpenRA/OpenRA/pull/13745)]
+* Fixed `WithShadow` making the whole actor invisible when disabled. [[#13952](https://github.com/OpenRA/OpenRA/pull/13952)]
 * Added `Railgun` projectile type. [[#13463](https://github.com/OpenRA/OpenRA/pull/13463)]
 * Added support for disabling adjacency on the `Building` trait. [[#13845](https://github.com/OpenRA/OpenRA/pull/13845)]
 * Added support for per-burst delays and renamed `BurstDelay` to `BurstDelays`. [[#13684](https://github.com/OpenRA/OpenRA/pull/13684)]
@@ -49,9 +52,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed PlayerPaletteFromCurrentTileset. [[#13944](https://github.com/OpenRA/OpenRA/pull/13944)]
 * Improved overridability of Armament.CheckFire aspects. [[#13597](https://github.com/OpenRA/OpenRA/pull/13597)]
 * Replaced the `Mobile.OnRails` flag used by the TD Gunboat with dedicated traits. [[#13635](https://github.com/OpenRA/OpenRA/pull/13635)]
-* Fixed `FacingTolerance` of `AttackFrontal` not working properly. [[#13530](https://github.com/OpenRA/OpenRA/pull/13530), [#13794](https://github.com/OpenRA/OpenRA/pull/13794)]
-* Fixed custom animations not being canceled always. [[#13745](https://github.com/OpenRA/OpenRA/pull/13745)]
-* Fixed `WithShadow` making the whole actor invisible when disabled. [[#13952](https://github.com/OpenRA/OpenRA/pull/13952)]
 * Moved several trait interfaces to the OpenRA.Mods.Common library. [[#13991](https://github.com/OpenRA/OpenRA/pull/13991)]
 * Made `Captures` conditional. [[#13010](https://github.com/OpenRA/OpenRA/pull/13010)]
 * Made `AppearsOnRadar` conditional and player-stance-aware. [[#13386](https://github.com/OpenRA/OpenRA/pull/13386)]
