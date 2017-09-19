@@ -8,6 +8,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Added "Assault Move" modifier (Ctrl) to attack move. [[#14010](https://github.com/OpenRA/OpenRA/pull/14010)]
 * Fixed mouse pointer not being centered on buildings during placement. [[#14006](https://github.com/OpenRA/OpenRA/pull/14006)]
 * Fixed music randomly stopping. [[#14017](https://github.com/OpenRA/OpenRA/pull/14017)]
+* Fixed cheats re-enabling `OneShot` support powers. [[#14042](https://github.com/OpenRA/OpenRA/pull/14042)]
 
 **Red Alert**
 -------------------------
