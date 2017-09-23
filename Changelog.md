@@ -13,6 +13,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 **Red Alert**
 -------------------------
 * Fixed water splashes appearing on bridges. [[#13990](https://github.com/OpenRA/OpenRA/pull/13990)]
+* Fixed surface weapons damaging submerged submarines. [[#14058](https://github.com/OpenRA/OpenRA/pull/14058)]
 * Fixed vehicles spawning infantry when killed. [[#14021](https://github.com/OpenRA/OpenRA/pull/14021)]
 * Changed owner of all actors on Agenda from Creep to Neutral. [[#13972](https://github.com/OpenRA/OpenRA/pull/13972)]
 
