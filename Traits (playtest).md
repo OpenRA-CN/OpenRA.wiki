@@ -1503,6 +1503,8 @@ Provides access to the attack-move command, which will make the actor automatica
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>AttackMoveScanCondition</td><td></td><td>String</td><td>The condition to grant to self while scanning for targets during an attack-move. </td></tr>
+<tr><td>AssaultMoveScanCondition</td><td></td><td>String</td><td>The condition to grant to self while scanning for targets during an assault-move. </td></tr>
 </table>
 
 ### AttackWander
