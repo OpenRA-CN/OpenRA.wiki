@@ -11,7 +11,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added chat panel to the in-game menu. [[#13408](https://github.com/OpenRA/OpenRA/pull/13408)]
 * Added support for loading replays from sub-directories. [[#13818](https://github.com/OpenRA/OpenRA/pull/13818)]
 * Improved AI handling of naval vessels by separating it from land units. [[#13605](https://github.com/OpenRA/OpenRA/pull/13605)]
-* Improved performance. [[#13777](https://github.com/OpenRA/OpenRA/pull/13777), [#13603](https://github.com/OpenRA/OpenRA/pull/13603), [#13797](https://github.com/OpenRA/OpenRA/pull/13797), [#13979](https://github.com/OpenRA/OpenRA/pull/13979)]
+* Improved performance. [[#13777](https://github.com/OpenRA/OpenRA/pull/13777), [#13603](https://github.com/OpenRA/OpenRA/pull/13603), [#13797](https://github.com/OpenRA/OpenRA/pull/13797), [#13979](https://github.com/OpenRA/OpenRA/pull/13979), [#14048](https://github.com/OpenRA/OpenRA/pull/14048)]
 
 **Red Alert**
 -------
