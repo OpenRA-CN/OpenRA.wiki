@@ -59,3 +59,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Made `WithSpriteTurret.TurretOffset` overridable. [[#14061](https://github.com/OpenRA/OpenRA/pull/14061)]
 * Unhardcoded several hotkeys and related logic. [[#13706](https://github.com/OpenRA/OpenRA/pull/13706), [#13711](https://github.com/OpenRA/OpenRA/pull/13711), [#13966](https://github.com/OpenRA/OpenRA/pull/13966), [#13974](https://github.com/OpenRA/OpenRA/pull/13974)]
 * Renamed `WithTurretedSpriteBody` to `WithEmbeddedTurretSpriteBody`. [[#14023](https://github.com/OpenRA/OpenRA/pull/14023)]
+
+**Packaging/Utilities**
+-------
+* Added auto-generated settings documentation deployment. [[#11722](https://github.com/OpenRA/OpenRA/pull/11722)]
