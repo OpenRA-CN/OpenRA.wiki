@@ -51,6 +51,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for granting a condition while performing an external capture. [[#13854](https://github.com/OpenRA/OpenRA/pull/13854)]
 * Added `DeliversExperience` and `AcceptsDeliveredExperience` traits ("Generals pilot logic"). [[#13623](https://github.com/OpenRA/OpenRA/pull/13623)]
 * Added `StartSequence` and `EndSequence` fields to `WithRepairOverlay`. [[#13940](https://github.com/OpenRA/OpenRA/pull/13940)]
+* Added `RequiresCondition` support to `ProvidesPrerequisite`. [[#13842](https://github.com/OpenRA/OpenRA/pull/13842)]
 * Changed `Land` activity to support landing mid-air. [[#13701](https://github.com/OpenRA/OpenRA/pull/13701)]
 * Removed PlayerPaletteFromCurrentTileset. [[#13944](https://github.com/OpenRA/OpenRA/pull/13944)]
 * Improved overridability of Armament.CheckFire aspects. [[#13597](https://github.com/OpenRA/OpenRA/pull/13597)]
