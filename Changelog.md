@@ -3,6 +3,11 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 **Next Playtest**
 -------
 
+**General Improvements**
+-------
+* Fixed global chat history timestamps resetting on rejoining servers and game ending. [[#14072](https://github.com/OpenRA/OpenRA/pull/14072)]
+
+
 **Red Alert**
 -------
 * Added minelayer deployment to command bar plus some related fixes. [[#14074](https://github.com/OpenRA/OpenRA/pull/14074)]
