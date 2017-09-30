@@ -731,6 +731,7 @@ Tag trait for stuff that should not trigger mines.
 <tr><td>RearmBuildings</td><td>fix</td><td>Set of String</td><td></td></tr>
 <tr><td>AmmoPoolName</td><td>primary</td><td>String</td><td></td></tr>
 <tr><td>MinefieldDepth</td><td>1c512</td><td>1D World Distance</td><td></td></tr>
+<tr><td>Voice</td><td>Action</td><td>String</td><td>Voice to use when ordered to lay a minefield. </td></tr>
 </table>
 
 ### ChronoshiftPaletteEffect
