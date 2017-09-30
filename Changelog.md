@@ -7,7 +7,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 -------
 * Fixed global chat history timestamps resetting on rejoining servers and game ending. [[#14072](https://github.com/OpenRA/OpenRA/pull/14072)]
 * Fixed some issues with AttackMove and AssaultMove. [[#14070](https://github.com/OpenRA/OpenRA/pull/14070)]
-
+* Fixed in-game map installation on Windows and Linux. [[#14075](https://github.com/OpenRA/OpenRA/pull/14075)]
 
 **Red Alert**
 -------
