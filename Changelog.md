@@ -133,7 +133,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed contrails getting rendered between loading in and loading out position. [[#12882](https://github.com/OpenRA/OpenRA/pull/12882)]
 * Fixed `GrantConditionOnPrerequisite` not refreshing when the actor's owner changes. [[#12981](https://github.com/OpenRA/OpenRA/pull/12981)]
 * Fixed `VeteranProductionIcons` overlay not being removed when the prerequisite is removed. [[#13117](https://github.com/OpenRA/OpenRA/pull/13117)]
-* Fixed several issues with subterranean unit and tunnel logic. [[#12924](https://github.com/OpenRA/OpenRA/pull/12924), [#13149](https://github.com/OpenRA/OpenRA/pull/13149), [#13159](https://github.com/OpenRA/OpenRA/pull/13159), [#13160](https://github.com/OpenRA/OpenRA/pull/13160, [#13511](https://github.com/OpenRA/OpenRA/pull/13511)]
+* Fixed several issues with subterranean unit and tunnel logic. [[#12924](https://github.com/OpenRA/OpenRA/pull/12924), [#13149](https://github.com/OpenRA/OpenRA/pull/13149), [#13159](https://github.com/OpenRA/OpenRA/pull/13159), [#13160](https://github.com/OpenRA/OpenRA/pull/13160), [#13511](https://github.com/OpenRA/OpenRA/pull/13511)]
 * Fixed a visual glitch with duplicated muzzle rendering. [[#13088](https://github.com/OpenRA/OpenRA/pull/13088)]
 * Fixed armaments blocking the use of other armaments in `AttackGarrisoned`. [[#13110](https://github.com/OpenRA/OpenRA/pull/13110)]
 * Fixed `RangeMultiplier` not working as expected. [[#13219](https://github.com/OpenRA/OpenRA/pull/13219)]
