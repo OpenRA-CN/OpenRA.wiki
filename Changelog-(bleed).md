@@ -42,6 +42,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed `FacingTolerance` of `AttackFrontal` not working properly. [[#13530](https://github.com/OpenRA/OpenRA/pull/13530), [#13794](https://github.com/OpenRA/OpenRA/pull/13794)]
 * Fixed custom animations not being canceled always. [[#13745](https://github.com/OpenRA/OpenRA/pull/13745)]
 * Fixed `WithShadow` making the whole actor invisible when disabled. [[#13952](https://github.com/OpenRA/OpenRA/pull/13952)]
+* Fixed crash if mod doesn't use `ResourceLayer`. [[#14088](https://github.com/OpenRA/OpenRA/pull/14088)]
 * Added `Railgun` projectile type. [[#13463](https://github.com/OpenRA/OpenRA/pull/13463)]
 * Added support for playing sound on delivered/accepted donation and playing animation on receiving actor. [[#13717](https://github.com/OpenRA/OpenRA/pull/13717)]
 * Added support for disabling adjacency on the `Building` trait. [[#13845](https://github.com/OpenRA/OpenRA/pull/13845)]
