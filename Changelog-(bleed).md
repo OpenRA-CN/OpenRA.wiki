@@ -31,6 +31,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the Thumper deploy animation. [[#13737](https://github.com/OpenRA/OpenRA/pull/13737)]
 * Added global script for campaign missions and fixed a few mission script bugs. [[#13592](https://github.com/OpenRA/OpenRA/pull/13592)]
 * Added the Harkonnen death hand launch animation. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
+* Added devastator self destruct upon deployment. [[#13884](https://github.com/OpenRA/OpenRA/pull/13884)]
 * Changed houses to use original colors in missions and on shellmap. [[#13655](https://github.com/OpenRA/OpenRA/pull/13655)]
 * Removed most cloak/uncloak sounds to match original D2k. [[#13872](https://github.com/OpenRA/OpenRA/pull/13872)]
 
