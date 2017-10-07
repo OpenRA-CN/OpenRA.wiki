@@ -74,3 +74,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Packaging/Utilities**
 -------
 * Added auto-generated settings documentation deployment. [[#11722](https://github.com/OpenRA/OpenRA/pull/11722)]
+* Increased performance during mod lint checks. [[#13938](https://github.com/OpenRA/OpenRA/pull/13938)]
