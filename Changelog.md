@@ -207,7 +207,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed a crash when using a local/portable Support directory. [[#13525](https://github.com/OpenRA/OpenRA/pull/13525)]
 * Fixed lint crash when a sprite image is `null`. [[#13466](https://github.com/OpenRA/OpenRA/pull/13466)]
 * Added a `VERSION` file to explicitly declare the engine version of the game. [[#13443](https://github.com/OpenRA/OpenRA/pull/13443)]
-* Added a utility command pre-register mod metadata during Windows / .deb installation. [[#13539](https://github.com/OpenRA/OpenRA/pull/13539), [#14075](https://github.com/OpenRA/OpenRA/pull/14075)]
+* Added a utility command pre-register mod metadata during Windows / .deb installation. [[#13539](https://github.com/OpenRA/OpenRA/pull/13539), [#14075](https://github.com/OpenRA/OpenRA/pull/14075), [#14152](https://github.com/OpenRA/OpenRA/pull/14152)]
 * Added lint check and exception for when no player owns the world of a map. [[#13270](https://github.com/OpenRA/OpenRA/pull/13270)]
 * Added mod selection to the Windows game launcher script. [[#13033](https://github.com/OpenRA/OpenRA/pull/13033)]
 * Added support for mods to customize the URLs used for ingame news, master server and map repository access. [[#13141](https://github.com/OpenRA/OpenRA/pull/13141)]
