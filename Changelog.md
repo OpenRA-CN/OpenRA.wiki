@@ -44,7 +44,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
   * Units will now fire at multiple locations on most structures.
   * Units that enter structures (commandos, spies, etc) no longer have to run to the middle of large structures.
 * Added "Assault Move" modifier (Ctrl) to attack move. [[#14010](https://github.com/OpenRA/OpenRA/pull/14010), [#14070](https://github.com/OpenRA/OpenRA/pull/14070)]
-* Changed the "Defend" stance to no longer automatically target non-combat structures. [[#13520](https://github.com/OpenRA/OpenRA/pull/13520), [#13542](https://github.com/OpenRA/OpenRA/pull/13542)]
+* Changed the "Defend" stance to no longer automatically target non-combat structures. [[#13520](https://github.com/OpenRA/OpenRA/pull/13520), [#13542](https://github.com/OpenRA/OpenRA/pull/13542), [#14119](https://github.com/OpenRA/OpenRA/pull/14119)]
 
 **Red Alert**
 -------------------------
