@@ -49,6 +49,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed `WithShadow` making the whole actor invisible when disabled. [[#13952](https://github.com/OpenRA/OpenRA/pull/13952)]
 * Fixed crash if mod doesn't use `ResourceLayer`. [[#14088](https://github.com/OpenRA/OpenRA/pull/14088)]
 * Fixed SHP(TS) sprites starting with an empty frame not getting loaded. [[#13882](https://github.com/OpenRA/OpenRA/pull/13882)]
+* Fixed `Cargo` implicitly requiring the `ConditionManager` trait. [[#14113](https://github.com/OpenRA/OpenRA/pull/14113)]
 * Added `InitialDelay` to `CashTrickler` and added `CashTricklerBar` trait. [[#14026](https://github.com/OpenRA/OpenRA/pull/14026)]
 * Added `Railgun` projectile type. [[#13463](https://github.com/OpenRA/OpenRA/pull/13463)]
 * Added support for playing sound on delivered/accepted donation and playing animation on receiving actor. [[#13717](https://github.com/OpenRA/OpenRA/pull/13717)]
