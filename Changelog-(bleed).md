@@ -22,7 +22,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed that unarmed vehicles could rank up. [[#14125](https://github.com/OpenRA/OpenRA/pull/14125)]
 * Fixed tile errors on Asymmetric Battle and Haos Ridges. [[#14128](https://github.com/OpenRA/OpenRA/pull/14128), [#14127](https://github.com/OpenRA/OpenRA/pull/14127)]
 * Fixed the atomic bomb missile delay and offsets. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
-* Fixed some bridge tiles being categorized as road tiles. [[#14132]()]
+* Fixed some bridge tiles being categorized as road tiles. [[#14132](https://github.com/OpenRA/OpenRA/pull/14132)]
+* Fixed chronoshifting an actor multiple times overriding the original return location. [[#14155](https://github.com/OpenRA/OpenRA/pull/14155)]
 * Added missing red wall tiles to Interior tileset. [[#13793](https://github.com/OpenRA/OpenRA/pull/13793)]
 * Cleaned up Bomber John yaml files. [[#13845](https://github.com/OpenRA/OpenRA/pull/13845)]
 
