@@ -7,6 +7,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 * Fixed an issue that could cause the AI to build more structures of certain types than it should. [[#14025](https://github.com/OpenRA/OpenRA/pull/14025)]
 * Fixed a potential crash related to yaml overrides. [[#14090](https://github.com/OpenRA/OpenRA/pull/14090)]
+* Fixed editor crashing on invisible actors. [[#14122](https://github.com/OpenRA/OpenRA/pull/14122)]
 * Fixed that blocked reinforcements wouldn't look for alternative landing spots. [[#13785](https://github.com/OpenRA/OpenRA/pull/13785)]
 * Added chat commands to toggle the different visualization overlays. [[#13328](https://github.com/OpenRA/OpenRA/pull/13328)]
 * Added 'Enable debug commands in replays' option under Advanced settings. [[#13813](https://github.com/OpenRA/OpenRA/pull/13813)]
