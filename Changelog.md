@@ -1,8 +1,7 @@
 This is the changelog for the **upcoming stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
 **Release 20171014**
--------
-*This changelog encompasses the changes from playtests [20170722](https://github.com/OpenRA/OpenRA/wiki/Changelog/f4a27f19459d2dd35d4bc08a75a741363f146422), [20170902](https://github.com/OpenRA/OpenRA/wiki/Changelog/04b8887b703daf31a2512edfe308cf61ee2a4169), [20170923](https://github.com/OpenRA/OpenRA/wiki/Changelog/220e5f8c63171bf17cbc9004514340e03d986e7d), and [20170930](https://github.com/OpenRA/OpenRA/wiki/Changelog/2614e763116f1923d41589d2f5e365983e5c825f).*
+-------------------------
 
 **General Improvements**
 -------------------------
