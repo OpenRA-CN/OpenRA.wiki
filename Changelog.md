@@ -1,6 +1,6 @@
 This is the changelog for the **upcoming stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
-**Next Release**
+**Release 20171014**
 -------
 *This changelog encompasses the changes from playtests [20170722](https://github.com/OpenRA/OpenRA/wiki/Changelog/f4a27f19459d2dd35d4bc08a75a741363f146422), [20170902](https://github.com/OpenRA/OpenRA/wiki/Changelog/04b8887b703daf31a2512edfe308cf61ee2a4169), [20170923](https://github.com/OpenRA/OpenRA/wiki/Changelog/220e5f8c63171bf17cbc9004514340e03d986e7d), and [20170930](https://github.com/OpenRA/OpenRA/wiki/Changelog/2614e763116f1923d41589d2f5e365983e5c825f).*
 
@@ -26,6 +26,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed a crash in the lobby if a player quits while the client tooltip is active. [[#13757](https://github.com/OpenRA/OpenRA/pull/13757)]
 * Fixed display of non-english audio device names in the settings menu. [[#13621](https://github.com/OpenRA/OpenRA/pull/13621)]
 * Fixed mousewheel scrolling issues with dropdowns. [[#13921](https://github.com/OpenRA/OpenRA/pull/13921)]
+* Added character limit of 2500 to chat. [[#14166](https://github.com/OpenRA/OpenRA/pull/14166)]
 * Added detection of LAN games to the multiplayer server list. [[#13132](https://github.com/OpenRA/OpenRA/pull/13132), [#13351](https://github.com/OpenRA/OpenRA/pull/13351), [#13824](https://github.com/OpenRA/OpenRA/pull/13824)]
 * Added support for game admins changing the Team and Spawn of other players. [[#13002](https://github.com/OpenRA/OpenRA/pull/13002)]
 * Added a new 'Scroll-zoom Modifier' option `None` for simpler/faster zooming. [[#13066](https://github.com/OpenRA/OpenRA/pull/13066)]
