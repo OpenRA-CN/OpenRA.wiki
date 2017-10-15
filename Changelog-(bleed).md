@@ -30,6 +30,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added "Reinforcements arrived" notification when paratroopers land. [[#14161](https://github.com/OpenRA/OpenRA/pull/14161)]
 * Added missing red wall tiles to Interior tileset. [[#13793](https://github.com/OpenRA/OpenRA/pull/13793)]
 * Changed aircraft crash explosions. [[#14106](https://github.com/OpenRA/OpenRA/pull/14106)]
+* Changed Gunboat and Submarine to be available at Low tech level. [[#14188](https://github.com/OpenRA/OpenRA/pull/14188)]
 * Cleaned up Bomber John yaml files. [[#13845](https://github.com/OpenRA/OpenRA/pull/13845)]
 
 **Tiberian Dawn**
