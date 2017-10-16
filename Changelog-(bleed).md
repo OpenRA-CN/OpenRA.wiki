@@ -91,4 +91,5 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 * Added auto-generated settings documentation deployment. [[#11722](https://github.com/OpenRA/OpenRA/pull/11722)]
 * Changed `--check-yaml` utility command / `make test` to not check custom maps by default. [[#14136](https://github.com/OpenRA/OpenRA/pull/14136)]
+* Updated the openSUSE Linux Installation documentation. [[#14172](https://github.com/OpenRA/OpenRA/pull/14172)]
 * Increased performance during mod lint checks. [[#13938](https://github.com/OpenRA/OpenRA/pull/13938)]
