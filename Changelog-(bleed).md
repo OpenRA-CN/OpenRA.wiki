@@ -77,6 +77,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `StartSequence` and `EndSequence` fields to `WithRepairOverlay`. [[#13940](https://github.com/OpenRA/OpenRA/pull/13940)]
 * Added `RequiresCondition` support to `ProvidesPrerequisite`. [[#13842](https://github.com/OpenRA/OpenRA/pull/13842)]
 * Added support for a percentual chance to play the `ImpactSound` of a `CreateEffectWarhead`. [[#14089](https://github.com/OpenRA/OpenRA/pull/14089)]
+* Changed rally point indicator to be optional (no sequences required). [[#14266](https://github.com/OpenRA/OpenRA/pull/14266)]
 * Changed `DefaultSpriteSequence` to allow derived classes to enhance `sprites`. [[#14147](https://github.com/OpenRA/OpenRA/pull/14147)]
 * Changed `Land` activity to support landing mid-air. [[#13701](https://github.com/OpenRA/OpenRA/pull/13701)]
 * Removed PlayerPaletteFromCurrentTileset. [[#13944](https://github.com/OpenRA/OpenRA/pull/13944)]
