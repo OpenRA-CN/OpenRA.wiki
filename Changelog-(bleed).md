@@ -26,6 +26,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Red Alert**
 -------
 * Fixed General Stavros run animation and made him take cover when under fire. [[#13787](https://github.com/OpenRA/OpenRA/pull/13787)]
+* Fixed Submarines not auto-targeting submerged enemy subs when detected by sensors. [[#14198](https://github.com/OpenRA/OpenRA/pull/14198)]
 * Fixed that unarmed vehicles could rank up. [[#14125](https://github.com/OpenRA/OpenRA/pull/14125)]
 * Fixed tile errors on Asymmetric Battle and Haos Ridges. [[#14128](https://github.com/OpenRA/OpenRA/pull/14128), [#14127](https://github.com/OpenRA/OpenRA/pull/14127)]
 * Fixed the atomic bomb missile delay and offsets. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
