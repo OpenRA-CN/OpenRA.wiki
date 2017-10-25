@@ -11,6 +11,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed that blocked reinforcements wouldn't look for alternative landing spots. [[#13785](https://github.com/OpenRA/OpenRA/pull/13785)]
 * Fixed helicopters facing the target's center instead of the attacked position. [[#14180](https://github.com/OpenRA/OpenRA/pull/14180)]
 * Fixed players retaining their team when switching to a spectator in the lobby. [[#14213](https://github.com/OpenRA/OpenRA/pull/14213)]
+* Fixed "Unit Ready" notification playing when a production structure is sold while waiting to produce a blocked unit. [[#14221](https://github.com/OpenRA/OpenRA/pull/14221)]
 * Added chat commands to toggle the different visualization overlays. [[#13328](https://github.com/OpenRA/OpenRA/pull/13328)]
 * Added 'Enable debug commands in replays' option under Advanced settings. [[#13813](https://github.com/OpenRA/OpenRA/pull/13813)]
 * Added check for invalid default gamespeed when loading mod or map rules. [[#14149](https://github.com/OpenRA/OpenRA/pull/14149)]
