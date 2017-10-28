@@ -1,5 +1,19 @@
 This is the changelog for the **upcoming stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+**Next Release**
+-------------------------
+
+**General Improvements**
+-------------------------
+* Fixed helicopters facing the target's center instead of the attacked position. [[#14180](https://github.com/OpenRA/OpenRA/pull/14180)]
+* Fixed "Unit Ready" notification playing when a production structure is sold while waiting to produce a blocked unit. [[#14221](https://github.com/OpenRA/OpenRA/pull/14221)]
+* Improved performance when posting larger blocks of text in the chat. [[#14167](https://github.com/OpenRA/OpenRA/pull/14167)]
+
+**Red Alert**
+-------
+* Fixed Submarines not auto-targeting submerged enemy subs when detected by sensors. [[#14198](https://github.com/OpenRA/OpenRA/pull/14198)]
+
+
 **Release 20171014**
 -------------------------
 
