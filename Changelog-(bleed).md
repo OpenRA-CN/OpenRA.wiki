@@ -9,7 +9,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a potential crash related to yaml overrides. [[#14090](https://github.com/OpenRA/OpenRA/pull/14090)]
 * Fixed editor crashing on invisible actors. [[#14122](https://github.com/OpenRA/OpenRA/pull/14122)]
 * Fixed that blocked reinforcements wouldn't look for alternative landing spots. [[#13785](https://github.com/OpenRA/OpenRA/pull/13785)]
-* Fixed players retaining their team when switching to a spectator in the lobby. [[#14213](https://github.com/OpenRA/OpenRA/pull/14213)]
 * Added chat commands to toggle the different visualization overlays. [[#13328](https://github.com/OpenRA/OpenRA/pull/13328)]
 * Added 'Enable debug commands in replays' option under Advanced settings. [[#13813](https://github.com/OpenRA/OpenRA/pull/13813)]
 * Added check for invalid default gamespeed when loading mod or map rules. [[#14149](https://github.com/OpenRA/OpenRA/pull/14149)]
