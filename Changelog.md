@@ -14,6 +14,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 -------
 * Fixed Submarines not auto-targeting submerged enemy subs when detected by sensors. [[#14198](https://github.com/OpenRA/OpenRA/pull/14198)]
 * Fixed tile errors on Asymmetric Battle and Haos Ridges. [[#14128](https://github.com/OpenRA/OpenRA/pull/14128), [#14127](https://github.com/OpenRA/OpenRA/pull/14127)]
+* Fixed some bridge tiles being categorized as road tiles. [[#14132](https://github.com/OpenRA/OpenRA/pull/14132)]
 
 
 **Release 20171014**
