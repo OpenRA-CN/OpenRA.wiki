@@ -9,6 +9,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 * Fixed "Unit Ready" notification playing when a production structure is sold while waiting to produce a blocked unit. [[#14221](https://github.com/OpenRA/OpenRA/pull/14221)]
 * Fixed a crash caused by using bogus text. [[#14176](https://github.com/OpenRA/OpenRA/pull/14199)]
 * Fixed players retaining their team when switching to a spectator in the lobby. [[#14213](https://github.com/OpenRA/OpenRA/pull/14213)]
+* Fixed ingame mod switching not working on macOS 10.13. [[#14246](https://github.com/OpenRA/OpenRA/pull/14246)]
 * Improved performance when posting larger blocks of text in the chat. [[#14167](https://github.com/OpenRA/OpenRA/pull/14167)]
 
 **Red Alert**
