@@ -65,6 +65,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added YamlException if traits like `Explodes` don't find the defined weapon(s). [[#14111](https://github.com/OpenRA/OpenRA/pull/14111)]
 * Added `InitialDelay` to `CashTrickler` and added `CashTricklerBar` trait. [[#14026](https://github.com/OpenRA/OpenRA/pull/14026)]
 * Added `ValidStances`, `TargetTypes`, and `RevealDisguiseType` `Move` to `Disguise` trait. [[#14236](https://github.com/OpenRA/OpenRA/pull/14236)]
+* Added support for multiple `(External)Capturable` types. [[#14230](https://github.com/OpenRA/OpenRA/pull/14230)]
 * Added `Railgun` projectile type. [[#13463](https://github.com/OpenRA/OpenRA/pull/13463)]
 * Added support for playing sound on delivered/accepted donation and playing animation on receiving actor. [[#13717](https://github.com/OpenRA/OpenRA/pull/13717)]
 * Added support for disabling adjacency on the `Building` trait. [[#13845](https://github.com/OpenRA/OpenRA/pull/13845)]
