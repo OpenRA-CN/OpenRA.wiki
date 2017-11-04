@@ -82,6 +82,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for a percentual chance to play the `ImpactSound` of a `CreateEffectWarhead`. [[#14089](https://github.com/OpenRA/OpenRA/pull/14089)]
 * Added support for disabling display of remaining build time. [[#14268](https://github.com/OpenRA/OpenRA/pull/14268)]
 * Added `ShowTicks` to `Sellable`. [[#14287](https://github.com/OpenRA/OpenRA/pull/14287)]
+* Added a `GrantConditionOnAttack` trait. [[#13736](https://github.com/OpenRA/OpenRA/pull/13736)]
 * Changed rally point indicator to be optional (no sequences required). [[#14266](https://github.com/OpenRA/OpenRA/pull/14266)]
 * Changed RallyPoint cursor to be customisable. [[#14267](https://github.com/OpenRA/OpenRA/pull/14267)]
 * Changed `DefaultSpriteSequence` to allow derived classes to enhance `sprites`. [[#14147](https://github.com/OpenRA/OpenRA/pull/14147)]
