@@ -62,6 +62,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed SHP(TS) sprites starting with an empty frame not getting loaded. [[#13882](https://github.com/OpenRA/OpenRA/pull/13882)]
 * Fixed `Cargo` implicitly requiring the `ConditionManager` trait. [[#14113](https://github.com/OpenRA/OpenRA/pull/14113)]
 * Fixed `AttackMove` ignoring `MoveIntoShroud` settings. [[#13935](https://github.com/OpenRA/OpenRA/pull/13935)]
+* Fixed the `Refund` tooltip showing when the `Sellable` trait is currently disabled. [[#14285](https://github.com/OpenRA/OpenRA/pull/14285)]
 * Added YamlException if traits like `Explodes` don't find the defined weapon(s). [[#14111](https://github.com/OpenRA/OpenRA/pull/14111)]
 * Added `InitialDelay` to `CashTrickler` and added `CashTricklerBar` trait. [[#14026](https://github.com/OpenRA/OpenRA/pull/14026)]
 * Added `ValidStances`, `TargetTypes`, and `RevealDisguiseType` `Move` to `Disguise` trait. [[#14236](https://github.com/OpenRA/OpenRA/pull/14236)]
