@@ -48,6 +48,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 * Fixed the Thumper deploy animation. [[#13737](https://github.com/OpenRA/OpenRA/pull/13737)]
 * Fixed that unarmed vehicles could rank up. [[#14125](https://github.com/OpenRA/OpenRA/pull/14125)]
+* Fixed GDI07 secondary objective description. [[#14344](https://github.com/OpenRA/OpenRA/pull/14344)]
 * Added mission Harkonnen 6a. [[#14164](https://github.com/OpenRA/OpenRA/pull/14164)]
 * Added global script for campaign missions and fixed a few mission script bugs. [[#13592](https://github.com/OpenRA/OpenRA/pull/13592)]
 * Added the Harkonnen death hand launch animation. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
