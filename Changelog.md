@@ -15,6 +15,7 @@ This is the changelog for the **upcoming stable release**. The [[changelog for t
 **Red Alert**
 -------
 * Fixed Submarines not auto-targeting submerged enemy subs when detected by sensors. [[#14198](https://github.com/OpenRA/OpenRA/pull/14198)]
+* Fixed Spy voices on Move and Disguise orders. [[#14322](https://github.com/OpenRA/OpenRA/pull/14322)]
 * Fixed tile errors on several maps. [[#14128](https://github.com/OpenRA/OpenRA/pull/14128), [#14127](https://github.com/OpenRA/OpenRA/pull/14127), [#14318](https://github.com/OpenRA/OpenRA/pull/14318)]
 * Fixed some bridge tiles being categorized as road tiles. [[#14132](https://github.com/OpenRA/OpenRA/pull/14132)]
 * Fixed name of Fake Naval Yard. [[#14299](https://github.com/OpenRA/OpenRA/pull/14299)]
