@@ -35,6 +35,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a random visual (only) explosion on Flamethrower death. [[#14107](https://github.com/OpenRA/OpenRA/pull/14107)]
 * Changed aircraft crash explosions. [[#14106](https://github.com/OpenRA/OpenRA/pull/14106)]
 * Cleaned up Bomber John yaml files. [[#13845](https://github.com/OpenRA/OpenRA/pull/13845)]
+* Cleaned up all campaign mission yaml files. [[#14326](https://github.com/OpenRA/OpenRA/pull/14326)]
 * Changed "V2 Rocket" name to "V2 Rocket Launcher". [[#14296](https://github.com/OpenRA/OpenRA/pull/14296)]
 * Balancing:
   * Changed Gunboat and Submarine to be available at Low tech level. [[#14188](https://github.com/OpenRA/OpenRA/pull/14188)]
