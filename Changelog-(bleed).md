@@ -81,6 +81,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for by-passing resource storage and directly adding resources to cash balance. [[#13800](https://github.com/OpenRA/OpenRA/pull/13800)]
 * Added `VTOL`, `TakeOffOnResupply` and `TakeOffOnCreation` to `Aircraft`. [[#13865](https://github.com/OpenRA/OpenRA/pull/13865)]
 * Added `WithNukeLaunchAnimation` and `WithNukeLaunchOverlay` to complement `NukePower`. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
+* Added `ShowTicks` to `InfiltrateForCash`. [[#14361](https://github.com/OpenRA/OpenRA/pull/14361)]
 * Added `LandOnCondition` Boolean expression to `Aircraft` trait which forces landing and prevents takeoffs. [[#13434](https://github.com/OpenRA/OpenRA/pull/13434), [#13811](https://github.com/OpenRA/OpenRA/pull/13811)]
 * Added support for granting a condition while performing an external capture. [[#13854](https://github.com/OpenRA/OpenRA/pull/13854)]
 * Added `DeliversExperience` and `AcceptsDeliveredExperience` traits ("Generals pilot logic"). [[#13623](https://github.com/OpenRA/OpenRA/pull/13623)]
