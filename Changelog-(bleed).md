@@ -103,6 +103,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Refactored power-related traits. [[#13998](https://github.com/OpenRA/OpenRA/pull/13998)]
 * Moved several trait interfaces to the OpenRA.Mods.Common library. [[#13991](https://github.com/OpenRA/OpenRA/pull/13991)]
 * Made `Captures` conditional. [[#13010](https://github.com/OpenRA/OpenRA/pull/13010)]
+* Made `Capturable` and `ExternalCapturable` conditional. [[#13516](https://github.com/OpenRA/OpenRA/pull/13516)]
 * Made `AppearsOnRadar` conditional and player-stance-aware. [[#13386](https://github.com/OpenRA/OpenRA/pull/13386)]
 * Made `WithSpriteTurret.TurretOffset` overridable. [[#14061](https://github.com/OpenRA/OpenRA/pull/14061)]
 * Unhardcoded several hotkeys and related logic. [[#13706](https://github.com/OpenRA/OpenRA/pull/13706), [#13711](https://github.com/OpenRA/OpenRA/pull/13711), [#13966](https://github.com/OpenRA/OpenRA/pull/13966), [#13974](https://github.com/OpenRA/OpenRA/pull/13974)]
