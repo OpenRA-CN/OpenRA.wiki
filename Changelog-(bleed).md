@@ -46,6 +46,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added the nuclear missile smoke animation to the Temple of Nod. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
 * Added "Limit ConYard Area" checkbox to lobby options. [[#14209](https://github.com/OpenRA/OpenRA/pull/14209)]
 * Mission changes:
+  * Fixed reinforcements in Nod06a not playing a notification. [[#14354](https://github.com/OpenRA/OpenRA/pull/14354)]
   * Fixed GDI07 secondary objective description. [[#14344](https://github.com/OpenRA/OpenRA/pull/14344)]
   * Removed enemy airstrike from Normal difficulty on Nod06a [[#14343](https://github.com/OpenRA/OpenRA/pull/14343)]
 
