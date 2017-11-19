@@ -1,28 +1,5 @@
 This is the changelog for the **upcoming stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
-**Next Release**
--------------------------
-
-**General Improvements**
--------------------------
-* Fixed helicopters facing the target's center instead of the attacked position. [[#14180](https://github.com/OpenRA/OpenRA/pull/14180)]
-* Fixed "Unit Ready" notification playing when a production structure is sold while waiting to produce a blocked unit. [[#14221](https://github.com/OpenRA/OpenRA/pull/14221)]
-* Fixed a crash caused by using bogus text. [[#14176](https://github.com/OpenRA/OpenRA/pull/14199)]
-* Fixed players retaining their team when switching to a spectator in the lobby. [[#14213](https://github.com/OpenRA/OpenRA/pull/14213)]
-* Fixed ingame mod switching not working on macOS 10.13. [[#14246](https://github.com/OpenRA/OpenRA/pull/14246)]
-* Improved performance when posting larger blocks of text in the chat. [[#14167](https://github.com/OpenRA/OpenRA/pull/14167)]
-
-**Red Alert**
--------
-* Fixed Submarines not auto-targeting submerged enemy subs when detected by sensors. [[#14198](https://github.com/OpenRA/OpenRA/pull/14198)]
-* Fixed Spy voices on Move and Disguise orders. [[#14322](https://github.com/OpenRA/OpenRA/pull/14322)]
-* Fixed tile errors on several maps. [[#14128](https://github.com/OpenRA/OpenRA/pull/14128), [#14127](https://github.com/OpenRA/OpenRA/pull/14127), [#14318](https://github.com/OpenRA/OpenRA/pull/14318)]
-* Fixed some bridge tiles being categorized as road tiles. [[#14132](https://github.com/OpenRA/OpenRA/pull/14132)]
-* Fixed name of Fake Naval Yard. [[#14299](https://github.com/OpenRA/OpenRA/pull/14299)]
-* Fixed excessive damage to structures from exploding barrels. [[#14314](https://github.com/OpenRA/OpenRA/pull/14314)]
-* Added GPS dots for Communications Center and Forward Command. [[#14274](https://github.com/OpenRA/OpenRA/pull/14274)]
-
-
 **Release 20171014**
 -------------------------
 
