@@ -23,7 +23,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Red Alert**
 -------
 * Fixed "Secure the convoy's path" objective being completed without securing a path on Allies 02 mission. [[#14123](https://github.com/OpenRA/OpenRA/pull/14123)]
-* Added revealing enemy base after capturing radar dome in Allies 06a mission. [[#14328](https://github.com/OpenRA/OpenRA/pull/14328)]
 * Fixed General Stavros run animation and made him take cover when under fire. [[#13787](https://github.com/OpenRA/OpenRA/pull/13787)]
 * Fixed that disabled Tesla Coils could still detect stealthed units. [[#14370](https://github.com/OpenRA/OpenRA/pull/14370)]
 * Fixed that unarmed vehicles could rank up. [[#14125](https://github.com/OpenRA/OpenRA/pull/14125)]
@@ -32,6 +31,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed inconsistencies with `AcceptsDeliveredCash`. [[#14269](https://github.com/OpenRA/OpenRA/pull/14269)]
 * Fixed chronoshift being able to target areas outside the map. [[#14200](https://github.com/OpenRA/OpenRA/issues/14200)]
 * Fixed desert tree husks using the wrong color palette. [[#14373](https://github.com/OpenRA/OpenRA/pull/14373)]
+* Added revealing enemy base after capturing radar dome in Allies 06a mission. [[#14328](https://github.com/OpenRA/OpenRA/pull/14328)]
 * Added "Reinforcements arrived" notification when paratroopers land. [[#14161](https://github.com/OpenRA/OpenRA/pull/14161)]
 * Added missing red wall tiles to Interior tileset. [[#13793](https://github.com/OpenRA/OpenRA/pull/13793)]
 * Added "Limit ConYard Area" checkbox to lobby options. [[#14209](https://github.com/OpenRA/OpenRA/pull/14209)]
