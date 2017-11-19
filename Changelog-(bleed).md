@@ -22,9 +22,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Red Alert**
 -------
-* Fixed "Secure the convoy's path" objective being completed without securing a path on Allies 02 mission. [[#14123](https://github.com/OpenRA/OpenRA/pull/14123)]
-* Fixed some minor issues on Allies 03a and 03b missions. [[#14121](https://github.com/OpenRA/OpenRA/pull/14121)]
-* Fixed General Stavros run animation and made him take cover when under fire. [[#13787](https://github.com/OpenRA/OpenRA/pull/13787)]
 * Fixed that disabled Tesla Coils could still detect stealthed units. [[#14370](https://github.com/OpenRA/OpenRA/pull/14370)]
 * Fixed that unarmed vehicles could rank up. [[#14125](https://github.com/OpenRA/OpenRA/pull/14125)]
 * Fixed the atomic bomb missile delay and offsets. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
@@ -32,15 +29,19 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed inconsistencies with `AcceptsDeliveredCash`. [[#14269](https://github.com/OpenRA/OpenRA/pull/14269)]
 * Fixed chronoshift being able to target areas outside the map. [[#14200](https://github.com/OpenRA/OpenRA/issues/14200)]
 * Fixed desert tree husks using the wrong color palette. [[#14373](https://github.com/OpenRA/OpenRA/pull/14373)]
-* Added revealing enemy base after capturing radar dome in Allies 06a mission. [[#14328](https://github.com/OpenRA/OpenRA/pull/14328)]
 * Added "Reinforcements arrived" notification when paratroopers land. [[#14161](https://github.com/OpenRA/OpenRA/pull/14161)]
 * Added missing red wall tiles to Interior tileset. [[#13793](https://github.com/OpenRA/OpenRA/pull/13793)]
 * Added "Limit ConYard Area" checkbox to lobby options. [[#14209](https://github.com/OpenRA/OpenRA/pull/14209)]
 * Added a random visual (only) explosion on Flamethrower death. [[#14107](https://github.com/OpenRA/OpenRA/pull/14107)]
 * Changed aircraft crash explosions. [[#14106](https://github.com/OpenRA/OpenRA/pull/14106)]
 * Fixed various issue with custom minigames. [[#13845](https://github.com/OpenRA/OpenRA/pull/13845), [#14377](https://github.com/OpenRA/OpenRA/pull/14377), [#14353](https://github.com/OpenRA/OpenRA/pull/14353)]
-* Cleaned up all campaign mission yaml files. [[#14326](https://github.com/OpenRA/OpenRA/pull/14326)]
 * Changed "V2 Rocket" name to "V2 Rocket Launcher". [[#14296](https://github.com/OpenRA/OpenRA/pull/14296)]
+* Campaign fixes:
+  * Fixed "Secure the convoy's path" objective being completed without securing a path on Allies 02 mission. [[#14123](https://github.com/OpenRA/OpenRA/pull/14123)]
+  * Fixed some minor issues on Allies 03a and 03b missions. [[#14121](https://github.com/OpenRA/OpenRA/pull/14121)]
+  * Fixed General Stavros run animation and made him take cover when under fire. [[#13787](https://github.com/OpenRA/OpenRA/pull/13787)]
+  * General code quality fixes for campaign mission yaml files. [[#14326](https://github.com/OpenRA/OpenRA/pull/14326)]
+  * The enemy base is now revealed after capturing radar dome in Allies 06a. [[#14328](https://github.com/OpenRA/OpenRA/pull/14328)]
 * Balancing:
   * Changed Gunboat and Submarine to be available at Low tech level. [[#14188](https://github.com/OpenRA/OpenRA/pull/14188)]
   * Reduced Pillbox damage vs Light armor. [[#14244](https://github.com/OpenRA/OpenRA/pull/14244)]
