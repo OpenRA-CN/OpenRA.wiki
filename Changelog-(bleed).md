@@ -23,7 +23,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Red Alert**
 -------
 * Fixed that disabled Tesla Coils could still detect stealthed units. [[#14370](https://github.com/OpenRA/OpenRA/pull/14370)]
-* Fixed faction colors in all missions to match original. [[#14277](https://github.com/OpenRA/OpenRA/pull/14277)]
 * Fixed that unarmed vehicles could rank up. [[#14125](https://github.com/OpenRA/OpenRA/pull/14125)]
 * Fixed the atomic bomb missile delay and offsets. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
 * Fixed chronoshifting an actor multiple times overriding the original return location. [[#14155](https://github.com/OpenRA/OpenRA/pull/14155)]
@@ -38,6 +37,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed various issue with custom minigames. [[#13845](https://github.com/OpenRA/OpenRA/pull/13845), [#14377](https://github.com/OpenRA/OpenRA/pull/14377), [#14353](https://github.com/OpenRA/OpenRA/pull/14353)]
 * Changed "V2 Rocket" name to "V2 Rocket Launcher". [[#14296](https://github.com/OpenRA/OpenRA/pull/14296)]
 * Campaign fixes:
+  * Fixed faction colors in all missions to match original. [[#14277](https://github.com/OpenRA/OpenRA/pull/14277)]
   * Fixed "Secure the convoy's path" objective being completed without securing a path on Allies 02 mission. [[#14123](https://github.com/OpenRA/OpenRA/pull/14123)]
   * Fixed some minor issues on Allies 03a and 03b missions. [[#14121](https://github.com/OpenRA/OpenRA/pull/14121)]
   * Fixed General Stavros run animation and made him take cover when under fire. [[#13787](https://github.com/OpenRA/OpenRA/pull/13787)]
