@@ -42,7 +42,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Balancing:
   * Changed Gunboat and Submarine to be available at Low tech level. [[#14188](https://github.com/OpenRA/OpenRA/pull/14188)]
   * Reduced Pillbox damage vs Light armor. [[#14244](https://github.com/OpenRA/OpenRA/pull/14244)]
-
+  * Improved Soviet faction crate bonuses to match Allies. [[#14204](https://github.com/OpenRA/OpenRA/pull/14204)]
 **Tiberian Dawn**
 -------
 * Added the nuclear missile smoke animation to the Temple of Nod. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
