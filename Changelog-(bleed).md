@@ -18,7 +18,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Refactored order interaction with targets. [[#13995](https://github.com/OpenRA/OpenRA/pull/13995), [#14189](https://github.com/OpenRA/OpenRA/pull/14189), [#14295](https://github.com/OpenRA/OpenRA/pull/14295)]
 * Refactored GPS dot code. [[#14117](https://github.com/OpenRA/OpenRA/pull/14117)]
 * Improved AI handling of naval vessels by separating it from land units. [[#13605](https://github.com/OpenRA/OpenRA/pull/13605)]
-* Improved performance and memory usage. [[#13777](https://github.com/OpenRA/OpenRA/pull/13777), [#13603](https://github.com/OpenRA/OpenRA/pull/13603), [#13797](https://github.com/OpenRA/OpenRA/pull/13797), [#13979](https://github.com/OpenRA/OpenRA/pull/13979), [#14043](https://github.com/OpenRA/OpenRA/pull/14043), [#14048](https://github.com/OpenRA/OpenRA/pull/14048), [#14374](https://github.com/OpenRA/OpenRA/pull/14374), [#14376](https://github.com/OpenRA/OpenRA/pull/14376)]
+* Improved performance and memory usage. [[#13777](https://github.com/OpenRA/OpenRA/pull/13777), [#13603](https://github.com/OpenRA/OpenRA/pull/13603), [#13797](https://github.com/OpenRA/OpenRA/pull/13797), [#13979](https://github.com/OpenRA/OpenRA/pull/13979), [#14043](https://github.com/OpenRA/OpenRA/pull/14043), [#14048](https://github.com/OpenRA/OpenRA/pull/14048), [#14374](https://github.com/OpenRA/OpenRA/pull/14374), [#14376](https://github.com/OpenRA/OpenRA/pull/14376), [#14375](https://github.com/OpenRA/OpenRA/pull/14375)]
 
 **Red Alert**
 -------
