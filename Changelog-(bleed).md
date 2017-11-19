@@ -48,6 +48,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added the nuclear missile smoke animation to the Temple of Nod. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
 * Added "Limit ConYard Area" checkbox to lobby options. [[#14209](https://github.com/OpenRA/OpenRA/pull/14209)]
 * Fixed structures without power still detecting cloaked units. [[#14368](https://github.com/OpenRA/OpenRA/pull/14368)]
+* Fix `t09.husk` being available on the wrong tilesets. [[#14372](https://github.com/OpenRA/OpenRA/pull/14372)]
 * Removed `TilesetOverride` for the desert tree `t08.husk`. [[#14369](https://github.com/OpenRA/OpenRA/pull/14369)]
 * Mission changes:
   * Fixed reinforcements in Nod06a not playing a notification. [[#14354](https://github.com/OpenRA/OpenRA/pull/14354)]
