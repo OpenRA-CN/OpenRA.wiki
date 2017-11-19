@@ -40,7 +40,7 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Fixed "Secure the convoy's path" objective being completed without securing a path on Allies 02 mission. [[#14123](https://github.com/OpenRA/OpenRA/pull/14123)]
   * Fixed some minor issues on Allies 03a and 03b missions. [[#14121](https://github.com/OpenRA/OpenRA/pull/14121)]
   * Fixed General Stavros run animation and made him take cover when under fire. [[#13787](https://github.com/OpenRA/OpenRA/pull/13787)]
-  * General code quality fixes for campaign mission yaml files. [[#14326](https://github.com/OpenRA/OpenRA/pull/14326)]
+  * General code quality fixes for campaign mission yaml files. [[#14326](https://github.com/OpenRA/OpenRA/pull/14326), [#14386](https://github.com/OpenRA/OpenRA/pull/14386)]
   * The enemy base is now revealed after capturing radar dome in Allies 06a. [[#14328](https://github.com/OpenRA/OpenRA/pull/14328)]
 * Balancing:
   * Changed Gunboat and Submarine to be available at Low tech level. [[#14188](https://github.com/OpenRA/OpenRA/pull/14188)]
