@@ -30,6 +30,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed chronoshifting an actor multiple times overriding the original return location. [[#14155](https://github.com/OpenRA/OpenRA/pull/14155)]
 * Fixed inconsistencies with `AcceptsDeliveredCash`. [[#14269](https://github.com/OpenRA/OpenRA/pull/14269)]
 * Fixed chronoshift being able to target areas outside the map. [[#14200](https://github.com/OpenRA/OpenRA/issues/14200)]
+* Fixed desert tree husks using the wrong color palette. [[#14373](https://github.com/OpenRA/OpenRA/pull/14373)]
 * Added "Reinforcements arrived" notification when paratroopers land. [[#14161](https://github.com/OpenRA/OpenRA/pull/14161)]
 * Added missing red wall tiles to Interior tileset. [[#13793](https://github.com/OpenRA/OpenRA/pull/13793)]
 * Added "Limit ConYard Area" checkbox to lobby options. [[#14209](https://github.com/OpenRA/OpenRA/pull/14209)]
