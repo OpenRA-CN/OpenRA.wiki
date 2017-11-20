@@ -124,6 +124,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `ReloadAmmoPool` and reworked the way that limited ammunition works. [[#13538](https://github.com/OpenRA/OpenRA/pull/13538)]
 * Added `DisguisedAsCondition` to `Disguise` to support disguise-specific conditions. [[#14059](https://github.com/OpenRA/OpenRA/pull/14059)]
 * Added a temporary `RenderBeforeBuildComplete` option to `WithIdleOverlay` to force the overlay to display during make animations. [[#14271](https://github.com/OpenRA/OpenRA/pull/14271)]
+* Added `RequiresBuildableArea` trait and `AreaTypes` filter on both `GivesBuildableArea` and `RequiresBuildableArea`. [[#13641](https://github.com/OpenRA/OpenRA/pull/13641)]
 * Changed rally point indicator to be optional (no sequences required). [[#14266](https://github.com/OpenRA/OpenRA/pull/14266)]
 * Changed RallyPoint cursor to be customisable. [[#14267](https://github.com/OpenRA/OpenRA/pull/14267)]
 * Changed `DefaultSpriteSequence` to allow derived classes to enhance `sprites`. [[#14147](https://github.com/OpenRA/OpenRA/pull/14147)]
