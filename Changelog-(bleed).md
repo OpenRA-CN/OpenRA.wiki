@@ -147,6 +147,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Packaging/Utilities**
 -------
 * Added auto-generated settings documentation deployment. [[#11722](https://github.com/OpenRA/OpenRA/pull/11722)]
+* Added versioned tarball, generated during package creation. [[#14226](https://github.com/OpenRA/OpenRA/pull/14226)]
 * Changed `--check-yaml` utility command / `make test` to not check custom maps by default. [[#14136](https://github.com/OpenRA/OpenRA/pull/14136)]
 * Changed macOS builds to 64 bit and updated SDL2 dependency. [[#14378](https://github.com/OpenRA/OpenRA/pull/14378)]
 * Updated the openSUSE Linux Installation documentation. [[#14172](https://github.com/OpenRA/OpenRA/pull/14172)]
