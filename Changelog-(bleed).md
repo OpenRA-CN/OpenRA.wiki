@@ -48,6 +48,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added missing red wall tiles to Interior tileset. [[#13793](https://github.com/OpenRA/OpenRA/pull/13793)]
 * Added "Limit ConYard Area" checkbox to lobby options. [[#14209](https://github.com/OpenRA/OpenRA/pull/14209)]
 * Added a random visual (only) explosion on Flamethrower death. [[#14107](https://github.com/OpenRA/OpenRA/pull/14107)]
+* Add "Real tough guy" difficulty to Allies04. [[#14394](https://github.com/OpenRA/OpenRA/pull/14394)]
 * Changed aircraft crash explosions. [[#14106](https://github.com/OpenRA/OpenRA/pull/14106)]
 * Fixed various issue with custom minigames. [[#13845](https://github.com/OpenRA/OpenRA/pull/13845), [#14377](https://github.com/OpenRA/OpenRA/pull/14377), [#14353](https://github.com/OpenRA/OpenRA/pull/14353)]
 * Changed "V2 Rocket" name to "V2 Rocket Launcher". [[#14296](https://github.com/OpenRA/OpenRA/pull/14296)]
