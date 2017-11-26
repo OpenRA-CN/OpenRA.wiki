@@ -46,6 +46,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added "Real tough guy" difficulty to Allies04. [[#14394](https://github.com/OpenRA/OpenRA/pull/14394)]
 * Changed aircraft crash explosions. [[#14106](https://github.com/OpenRA/OpenRA/pull/14106)]
 * Changed "V2 Rocket" name to "V2 Rocket Launcher". [[#14296](https://github.com/OpenRA/OpenRA/pull/14296)]
+* Removed raised launcher animation from V2 Launcher due to glitches. [[#14393](https://github.com/OpenRA/OpenRA/pull/14393)]
 * Campaign fixes:
   * Fixed faction colors in all missions to match original. [[#14277](https://github.com/OpenRA/OpenRA/pull/14277)]
   * Fixed "Secure the convoy's path" objective being completed without securing a path on Allies 02 mission. [[#14123](https://github.com/OpenRA/OpenRA/pull/14123)]
