@@ -90,6 +90,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Engine/Modding**
 -------
 * Fixed an AI crash when a faction has an undeployable MCV actor. [[#13886](https://github.com/OpenRA/OpenRA/pull/13886)]
+* Fixed crash when `ProvidesPrerequisite` is defined on the player. [[#14428](https://github.com/OpenRA/OpenRA/pull/14428)]
 * Fixed height calculations in custom terrain layers. [[#14038](https://github.com/OpenRA/OpenRA/pull/14038)]
 * Fixed `FacingTolerance` of `AttackFrontal` not working properly. [[#13530](https://github.com/OpenRA/OpenRA/pull/13530), [#13794](https://github.com/OpenRA/OpenRA/pull/13794)]
 * Fixed custom animations not being canceled always. [[#13745](https://github.com/OpenRA/OpenRA/pull/13745)]
