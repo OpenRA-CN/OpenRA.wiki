@@ -7,6 +7,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 * Fixed helicopters facing the target's center instead of the attacked position. [[#14180](https://github.com/OpenRA/OpenRA/pull/14180)]
 * Fixed "Unit Ready" notification playing when a production structure is sold while waiting to produce a blocked unit. [[#14221](https://github.com/OpenRA/OpenRA/pull/14221)]
+* Fixed in-game text overlays not changing owner color when owner changed through lua script. [[#14391](https://github.com/OpenRA/OpenRA/pull/14391)]
 * Fixed players retaining their team when switching to a spectator in the lobby. [[#14213](https://github.com/OpenRA/OpenRA/pull/14213)]
 * Fixed ingame mod switching not working on macOS 10.13. [[#14246](https://github.com/OpenRA/OpenRA/pull/14246)]
 * Fixed an issue that could cause the AI to build more structures of certain types than it should. [[#14025](https://github.com/OpenRA/OpenRA/pull/14025)]
