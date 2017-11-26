@@ -76,6 +76,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 * Fixed the Thumper deploy animation. [[#13737](https://github.com/OpenRA/OpenRA/pull/13737)]
 * Fixed that unarmed vehicles could rank up. [[#14125](https://github.com/OpenRA/OpenRA/pull/14125)]
+* Fixed and improved vehicle husk tooltips. [[#14401](https://github.com/OpenRA/OpenRA/pull/14401)]
 * Added missions Harkonnen 6a and 6b. [[#14164](https://github.com/OpenRA/OpenRA/pull/14164), [#14288](https://github.com/OpenRA/OpenRA/pull/14288)]
 * Added global script for campaign missions and fixed a few mission script bugs. [[#13592](https://github.com/OpenRA/OpenRA/pull/13592)]
 * Added the Harkonnen death hand launch animation. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
