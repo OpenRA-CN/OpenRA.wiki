@@ -55,6 +55,7 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Fixed General Stavros run animation and made him take cover when under fire. [[#13787](https://github.com/OpenRA/OpenRA/pull/13787)]
   * General code quality fixes for campaign mission yaml files. [[#14326](https://github.com/OpenRA/OpenRA/pull/14326), [#14386](https://github.com/OpenRA/OpenRA/pull/14386)]
   * The enemy base is now revealed after capturing radar dome in Allies 06a. [[#14328](https://github.com/OpenRA/OpenRA/pull/14328)]
+  * The enemy base is now revealed after capturing radar dome in Soviet 05. [[#14329](https://github.com/OpenRA/OpenRA/pull/14329)]
 * Balancing:
   * Changed Gunboat and Submarine to be available at Low tech level. [[#14188](https://github.com/OpenRA/OpenRA/pull/14188)]
   * Reduced Pillbox damage vs Light armor. [[#14244](https://github.com/OpenRA/OpenRA/pull/14244)]
