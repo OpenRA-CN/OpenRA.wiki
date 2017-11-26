@@ -135,7 +135,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved overridability of Armament.CheckFire aspects. [[#13597](https://github.com/OpenRA/OpenRA/pull/13597)]
 * Replaced the `Mobile.OnRails` flag used by the TD Gunboat with dedicated traits. [[#13635](https://github.com/OpenRA/OpenRA/pull/13635)]
 * Refactored `Move` activity in preparation of future improvements. [[#13749](https://github.com/OpenRA/OpenRA/pull/13749)]
-* Refactored power-related traits. [[#13998](https://github.com/OpenRA/OpenRA/pull/13998)]
+* Refactored power-related traits. [[#13998](https://github.com/OpenRA/OpenRA/pull/13998), [#14416](https://github.com/OpenRA/OpenRA/pull/14416)]
 * Moved several trait interfaces to the OpenRA.Mods.Common library. [[#13991](https://github.com/OpenRA/OpenRA/pull/13991)]
 * Made `Captures` conditional. [[#13010](https://github.com/OpenRA/OpenRA/pull/13010)]
 * Made `Capturable` and `ExternalCapturable` conditional. [[#13516](https://github.com/OpenRA/OpenRA/pull/13516)]
