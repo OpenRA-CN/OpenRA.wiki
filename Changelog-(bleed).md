@@ -64,6 +64,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 * Added the nuclear missile smoke animation to the Temple of Nod. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
 * Added "Limit ConYard Area" checkbox to lobby options. [[#14209](https://github.com/OpenRA/OpenRA/pull/14209)]
+* Fixed Rocket Launchers' launcher glitching up and down when turning while aiming. [[#14425](https://github.com/OpenRA/OpenRA/pull/14425)]
 * Fixed that "north-facing" cliffs on tilesets other than desert were partially passable. [[#14413](https://github.com/OpenRA/OpenRA/pull/14413)]
 * Fixed structures without power still detecting cloaked units. [[#14368](https://github.com/OpenRA/OpenRA/pull/14368)]
 * Fixed `t09.husk` being available on the wrong tilesets. [[#14372](https://github.com/OpenRA/OpenRA/pull/14372)]
