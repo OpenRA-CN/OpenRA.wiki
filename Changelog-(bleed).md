@@ -104,7 +104,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the `Refund` tooltip showing when the `Sellable` trait is currently disabled. [[#14285](https://github.com/OpenRA/OpenRA/pull/14285)]
 * Fixed a potential crash related to yaml overrides. [[#14090](https://github.com/OpenRA/OpenRA/pull/14090)]
 * Fixed a crash caused by using bogus text. [[#14176](https://github.com/OpenRA/OpenRA/pull/14199)]
-* Added `AutoRenderSize` und `CustomRenderSize` traits for more flexibility in determining when sprite actors are considered 'off-screen'. [[#13899](https://github.com/OpenRA/OpenRA/pull/13899)]
+* Added `AutoRenderSize` und `CustomRenderSize` traits for more flexibility in determining when sprite actors are considered 'off-screen'. [[#13899](https://github.com/OpenRA/OpenRA/pull/13899)], [[#14398](https://github.com/OpenRA/OpenRA/pull/14398)]
 * Added YamlException if traits like `Explodes` don't find the defined weapon(s). [[#14111](https://github.com/OpenRA/OpenRA/pull/14111)]
 * Added `InitialDelay` to `CashTrickler` and added `CashTricklerBar` trait. [[#14026](https://github.com/OpenRA/OpenRA/pull/14026)]
 * Added `ValidStances`, `TargetTypes`, and `RevealDisguiseType` `Move` to `Disguise` trait. [[#14236](https://github.com/OpenRA/OpenRA/pull/14236)]
