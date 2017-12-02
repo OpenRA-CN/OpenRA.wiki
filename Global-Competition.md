@@ -1,3 +1,16 @@
+**[RA - Nov 18th 2017, NoobMapMaker's The Dark Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=20354)**
+* [Mirror (contains all maps, replays and forum thread copies)](http://openra.mine.nu/mIRROR/ora_replays/The_Dark_Tournament/)
+* Version: release-20171014
+* Players: 12
+* Games: 33
+* Prizes: $150
+* Maps: custom
+* Cast: [SoScared](https://www.twitch.tv/soscared), [corrode](https://www.twitch.tv/corrodecasts)
+* Co-casters: NoobMapMaker, netnazgul, Gatekeeper, ZxGanon
+* VOD: [youtube playlist](https://www.youtube.com/watch?v=8b9Zkefm-_w&list=PLeCJTn9ZGN2vZ4f6gS4Y4uNzRzu1owI6B)
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![netherland](http://i.imgur.com/qfjyKAh.png
+) Gatekeeper
+
 **[RA - July 2017, Hecthor Doomhammer's Red Alert 1 vs 1 Tournament 2017](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=20154)**
 * [Brackets](http://challonge.com/DoomyRedAlertTourney2017)
 * Version: [release-20170527](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs#release-20170527-hotfix-release)
