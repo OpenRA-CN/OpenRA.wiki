@@ -61,21 +61,20 @@ This is the **changelog for the development branch**, not the [changelog for the
   * The enemy base is now revealed after capturing radar dome in Allies 06a. [[#14328](https://github.com/OpenRA/OpenRA/pull/14328)]
   * The enemy base is now revealed after capturing radar dome in Soviet 05. [[#14329](https://github.com/OpenRA/OpenRA/pull/14329)]
 * Balancing:
-  * Changed Gunboat and Submarine to be available at Low tech level. [[#14188](https://github.com/OpenRA/OpenRA/pull/14188)]
-  * Reduced Pillbox damage vs Light armor. [[#14244](https://github.com/OpenRA/OpenRA/pull/14244)]
+  * Changed `Gunboat` and `Submarine` to be available at Low tech level. [[#14188](https://github.com/OpenRA/OpenRA/pull/14188)]
+  * Reduced `Pillbox` damage versus light armor. [[#14244](https://github.com/OpenRA/OpenRA/pull/14244)]
   * Improved Soviet faction crate bonuses to match Allies. [[#14204](https://github.com/OpenRA/OpenRA/pull/14204)]
-* Balance changes [[#14471](https://github.com/OpenRA/OpenRA/pull/14471)]:
-  * `Light Tank` damage versus wood increased by 10%. Reload delay reduced from 22 to 21.
-  * Minimum range of `Artillery` and `V2 Rocket Launcher` increased by 2 cells (5c0).
-  * `Grenadier` explosion changed to small explosion. Explode chance now 100%.
-  * `Pillbox` and `Camo Pillbox` power consumption increased to 20 from 15.
-  * Fake Building DamageThreshold changed to 70% from 90%.
-  * `MiG` damage versus heavy increased by 15%. HP increased to 75 from 70.
-  * `Cruiser` and `Missile Sub` range increased from 16c0 to 20c0.
-  * `Cruiser` inaccuracy decreased from 2c938 to 1c938.
-  * `Missile Sub` inaccuracy decreased from 2c938 to 0c614.
-  * `Depth Charge` speed increased from 85 to 125.
-  * `Submarine` vision increased by 2 (8c0)
+  * `Light Tank` damage versus wood increased by 10%. Reload delay reduced from 22 to 21. [[#14471](https://github.com/OpenRA/OpenRA/pull/14471)]
+  * Minimum range of `Artillery` and `V2 Rocket Launcher` increased by 2 cells (5c0). [[#14471](https://github.com/OpenRA/OpenRA/pull/14471)]
+  * `Grenadier` explosion changed to small explosion. Explode chance now 100%. [[#14471](https://github.com/OpenRA/OpenRA/pull/14471)]
+  * `Pillbox` and `Camo Pillbox` power consumption increased to 20 from 15. [[#14471](https://github.com/OpenRA/OpenRA/pull/14471)]
+  * Fake Building DamageThreshold changed to 70% from 90%. [[#14471](https://github.com/OpenRA/OpenRA/pull/14471)]
+  * `MiG` damage versus heavy increased by 15%. HP increased to 75 from 70. [[#14471](https://github.com/OpenRA/OpenRA/pull/14471)]
+  * `Cruiser` and `Missile Sub` range increased from 16c0 to 20c0. [[#14471](https://github.com/OpenRA/OpenRA/pull/14471)]
+  * `Cruiser` inaccuracy decreased from 2c938 to 1c938. [[#14471](https://github.com/OpenRA/OpenRA/pull/14471)]
+  * `Missile Sub` inaccuracy decreased from 2c938 to 0c614. [[#14471](https://github.com/OpenRA/OpenRA/pull/14471)]
+  * `Depth Charge` speed increased from 85 to 125. [[#14471](https://github.com/OpenRA/OpenRA/pull/14471)]
+  * `Submarine` vision increased by 2 (8c0). [[#14471](https://github.com/OpenRA/OpenRA/pull/14471)]
 
 **Tiberian Dawn**
 -------
