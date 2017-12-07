@@ -44,6 +44,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed desert tree husks using the wrong color palette. [[#14373](https://github.com/OpenRA/OpenRA/pull/14373)]
 * Fixed various issues with custom minigames. [[#13845](https://github.com/OpenRA/OpenRA/pull/13845), [#14377](https://github.com/OpenRA/OpenRA/pull/14377), [#14353](https://github.com/OpenRA/OpenRA/pull/14353)]
 * Fixed waypoints on Survival 01 and Evacuation, which also fixed the latter not ending. [[#14452](https://github.com/OpenRA/OpenRA/pull/14452)]
+* Fixed outdated weapon definitions on maps Monster Tank Madness and Survival 02. [[#14317](https://github.com/OpenRA/OpenRA/pull/14317)]
 * Added GPS dots for Communications Center and Forward Command. [[#14274](https://github.com/OpenRA/OpenRA/pull/14274)]
 * Added "Reinforcements arrived" notification when paratroopers land. [[#14161](https://github.com/OpenRA/OpenRA/pull/14161)]
 * Added missing red wall tiles to Interior tileset. [[#13793](https://github.com/OpenRA/OpenRA/pull/13793)]
