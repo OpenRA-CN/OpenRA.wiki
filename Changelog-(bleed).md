@@ -165,6 +165,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Refactored `Move` activity in preparation of future improvements. [[#13749](https://github.com/OpenRA/OpenRA/pull/13749)]
 * Refactored power-related traits. [[#13998](https://github.com/OpenRA/OpenRA/pull/13998), [#14416](https://github.com/OpenRA/OpenRA/pull/14416)]
 * Moved several trait interfaces to the OpenRA.Mods.Common library. [[#13991](https://github.com/OpenRA/OpenRA/pull/13991)]
+* Moved hotkey definitions to mod yaml. [[#14379](https://github.com/OpenRA/OpenRA/pull/14379)]
 * Made `Captures` conditional. [[#13010](https://github.com/OpenRA/OpenRA/pull/13010)]
 * Made `Capturable` and `ExternalCapturable` conditional. [[#13516](https://github.com/OpenRA/OpenRA/pull/13516)]
 * Made `AppearsOnRadar` conditional and player-stance-aware. [[#13386](https://github.com/OpenRA/OpenRA/pull/13386)]
