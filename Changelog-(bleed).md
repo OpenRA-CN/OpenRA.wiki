@@ -17,6 +17,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed an issue that required a game restart in order to download a map if the download failed once. [[#14410](https://github.com/OpenRA/OpenRA/pull/14410)]
 * Fixed empty UI elements interfering with user mouse input to underlying elements. [[#14418](https://github.com/OpenRA/OpenRA/pull/14418)]
 * Fixed the stance decoration of the command bar not getting set when changing stances using Lua. [[#14421](https://github.com/OpenRA/OpenRA/pull/14421)]
+* Fixed the AI spamming harvester resource searches. [[#14469](https://github.com/OpenRA/OpenRA/pull/14469)]
 * Added chat commands to toggle the different visualization overlays. [[#13328](https://github.com/OpenRA/OpenRA/pull/13328)]
 * Added 'Enable debug commands in replays' option under Advanced settings. [[#13813](https://github.com/OpenRA/OpenRA/pull/13813)]
 * Added chat panel to the in-game menu. [[#13408](https://github.com/OpenRA/OpenRA/pull/13408)]
