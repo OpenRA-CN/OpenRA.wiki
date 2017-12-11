@@ -5,6 +5,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **General Improvements**
 -------
+* Fixed various long-standing graphical and selection issues. [[#14482](https://github.com/OpenRA/OpenRA/pull/14482)]
 * Fixed no icons appearing on task bar in Windows and re-added error dialog. [[#14435](https://github.com/OpenRA/OpenRA/pull/14435)]
 * Fixed helicopters facing the target's center instead of the attacked position. [[#14180](https://github.com/OpenRA/OpenRA/pull/14180)]
 * Fixed "Unit Ready" notification playing when a production structure is sold while waiting to produce a blocked unit. [[#14221](https://github.com/OpenRA/OpenRA/pull/14221)]
