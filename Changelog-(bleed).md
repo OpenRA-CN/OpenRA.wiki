@@ -107,6 +107,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the refinery smoke animation. [[#14430](https://github.com/OpenRA/OpenRA/pull/14430)]
 * Fixed the hi-tech factory offset. [[#14430](https://github.com/OpenRA/OpenRA/pull/14430)]
 * Fixed several building selection boxes. [[#14405](https://github.com/OpenRA/OpenRA/pull/14405)]
+* Multiplied all damage and hitpoints by 10. [[#14461](https://github.com/OpenRA/OpenRA/pull/14461)]
 * Added support for 3 more game disc versions to from-CD installer. [[#14446](https://github.com/OpenRA/OpenRA/pull/14446)]
 * Added global script for campaign missions and fixed a few mission script bugs. [[#13592](https://github.com/OpenRA/OpenRA/pull/13592)]
 * Added the Harkonnen death hand launch animation. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
