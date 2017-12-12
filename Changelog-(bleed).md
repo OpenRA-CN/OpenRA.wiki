@@ -165,6 +165,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed `Land` activity to support landing mid-air. [[#13701](https://github.com/OpenRA/OpenRA/pull/13701)]
 * Refactored order interaction with targets. [[#13995](https://github.com/OpenRA/OpenRA/pull/13995), [#14189](https://github.com/OpenRA/OpenRA/pull/14189), [#14295](https://github.com/OpenRA/OpenRA/pull/14295)]
 * Refactored GPS dot code. [[#14117](https://github.com/OpenRA/OpenRA/pull/14117)]
+* Refactored lobby Map Options to be dynamically generated. [[#14359](https://github.com/OpenRA/OpenRA/pull/14359)]
 * Removed PlayerPaletteFromCurrentTileset. [[#13944](https://github.com/OpenRA/OpenRA/pull/13944)]
 * Removed most `Actor.IsDisabled` checks in favor of `IsTraitPaused` or `IsTraitDisabled` checks. [[#14202](https://github.com/OpenRA/OpenRA/pull/14202)]
 * Improved overridability of Armament.CheckFire aspects. [[#13597](https://github.com/OpenRA/OpenRA/pull/13597)]
