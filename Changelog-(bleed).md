@@ -30,6 +30,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Red Alert**
 -------
 * Fixed Submarines not auto-targeting submerged enemy subs when detected by sensors. [[#14198](https://github.com/OpenRA/OpenRA/pull/14198)]
+* Fixed naval Transport spawning at the center of Sub Pens. [[#14098](https://github.com/OpenRA/OpenRA/pull/14098)]
 * Fixed Spy voices on Move and Disguise orders. [[#14322](https://github.com/OpenRA/OpenRA/pull/14322)]
 * Fixed badgers showing owner row on campaign. [[#14400](https://github.com/OpenRA/OpenRA/pull/14400)]
 * Fixed small cactus being available in editor on temperate and snow terrain. [[#14472](https://github.com/OpenRA/OpenRA/pull/14472)]
@@ -131,6 +132,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the `Refund` tooltip showing when the `Sellable` trait is currently disabled. [[#14285](https://github.com/OpenRA/OpenRA/pull/14285)]
 * Fixed a potential crash related to yaml overrides. [[#14090](https://github.com/OpenRA/OpenRA/pull/14090)]
 * Fixed a crash caused by using bogus text. [[#14176](https://github.com/OpenRA/OpenRA/pull/14199)]
+* Added ExitTypes for linking exits to specific production types. [[#14098](https://github.com/OpenRA/OpenRA/pull/14098)]
 * Added 'Show ScreenMap' debug option. [[#14473](https://github.com/OpenRA/OpenRA/pull/14473)]
 * Added `AutoRenderSize` und `CustomRenderSize` traits for more flexibility in determining when sprite actors are considered 'off-screen'. [[#13899](https://github.com/OpenRA/OpenRA/pull/13899)], [[#14398](https://github.com/OpenRA/OpenRA/pull/14398)]
 * Added YamlException if traits like `Explodes` don't find the defined weapon(s). [[#14111](https://github.com/OpenRA/OpenRA/pull/14111)]
