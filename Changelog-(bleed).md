@@ -178,7 +178,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed `WithSpriteTurret.TurretOffset` to be overridable. [[#14061](https://github.com/OpenRA/OpenRA/pull/14061)]
 * Refactored order interaction with targets. [[#13995](https://github.com/OpenRA/OpenRA/pull/13995), [#14189](https://github.com/OpenRA/OpenRA/pull/14189), [#14295](https://github.com/OpenRA/OpenRA/pull/14295)]
 * Refactored GPS dot code. [[#14117](https://github.com/OpenRA/OpenRA/pull/14117)]
-* Refactored lobby Map Options to be dynamically generated. [[#14359](https://github.com/OpenRA/OpenRA/pull/14359)]
+* Refactored lobby Map Options to be dynamically generated. [[#14359](https://github.com/OpenRA/OpenRA/pull/14359), [#14532](https://github.com/OpenRA/OpenRA/pull/14532)]
 * Refactored `Move` activity in preparation of future improvements. [[#13749](https://github.com/OpenRA/OpenRA/pull/13749)]
 * Refactored power-related traits. [[#13998](https://github.com/OpenRA/OpenRA/pull/13998), [#14416](https://github.com/OpenRA/OpenRA/pull/14416)]
 * Refactored and unhardcoded hotkeys and related logic. [[#13706](https://github.com/OpenRA/OpenRA/pull/13706), [#13711](https://github.com/OpenRA/OpenRA/pull/13711), [#13966](https://github.com/OpenRA/OpenRA/pull/13966), [#13974](https://github.com/OpenRA/OpenRA/pull/13974), [#14379](https://github.com/OpenRA/OpenRA/pull/14379)]
