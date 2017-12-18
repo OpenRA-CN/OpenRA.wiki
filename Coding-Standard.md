@@ -5,6 +5,7 @@ For your convenience this repository supports [EditorConfig](http://editorconfig
 ## The Short Version
 
 * Use tabs for indentation, not spaces.
+* Avoid trailing whitespace (tabs, spaces) at the end of code lines.  This includes empty lines.
 * Write code, comments, and commit messages in English using standard ASCII encoding.  Patches that add a Byte Order Mark to a file will be rejected.
 * Use `var` when declaring temporary variables inside methods.
 * Naming:
