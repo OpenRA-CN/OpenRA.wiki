@@ -19,6 +19,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed empty UI elements interfering with user mouse input to underlying elements. [[#14418](https://github.com/OpenRA/OpenRA/pull/14418)]
 * Fixed the stance decoration of the command bar not getting set when changing stances using Lua. [[#14421](https://github.com/OpenRA/OpenRA/pull/14421)]
 * Fixed the AI spamming harvester resource searches. [[#14469](https://github.com/OpenRA/OpenRA/pull/14469)]
+* Fixed the support power tooltip time coloring. [[#14540](https://github.com/OpenRA/OpenRA/pull/14540)]
 * Added chat commands to toggle the different visualization overlays. [[#13328](https://github.com/OpenRA/OpenRA/pull/13328)]
 * Added 'Enable debug commands in replays' option under Advanced settings. [[#13813](https://github.com/OpenRA/OpenRA/pull/13813)]
 * Added chat panel to the in-game menu. [[#13408](https://github.com/OpenRA/OpenRA/pull/13408)]
