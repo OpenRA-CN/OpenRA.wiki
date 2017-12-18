@@ -51,6 +51,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed waypoints on Survival 01 and Evacuation, which also fixed the latter not ending. [[#14452](https://github.com/OpenRA/OpenRA/pull/14452)]
 * Fixed outdated weapon definitions on maps Monster Tank Madness and Survival 02. [[#14317](https://github.com/OpenRA/OpenRA/pull/14317)]
 * Fixed tooltips for Parabombs. [[#14414](https://github.com/OpenRA/OpenRA/pull/14414)]
+* Fixed engineers not being able to capture buildings from certain angles. [[#14539](https://github.com/OpenRA/OpenRA/pull/14539)]
 * Added GPS dots for Communications Center and Forward Command. [[#14274](https://github.com/OpenRA/OpenRA/pull/14274)]
 * Added "Reinforcements arrived" notification when paratroopers land. [[#14161](https://github.com/OpenRA/OpenRA/pull/14161)]
 * Added missing red wall tiles to Interior tileset. [[#13793](https://github.com/OpenRA/OpenRA/pull/13793)]
