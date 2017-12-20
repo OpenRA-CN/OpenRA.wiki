@@ -35,7 +35,8 @@ Examples
 --------
 
 - [Single-Player Missions](https://github.com/OpenRA/OpenRA/search?l=lua&q=mission&type=Code)
-- [Tiberian Dawn Shellmap](https://github.com/OpenRA/OpenRA/tree/bleed/mods/cnc/maps/shellmap)
+- [Red Alert Shellmap](https://github.com/OpenRA/OpenRA/tree/bleed/mods/ra/maps/desert-shellmap)
+- [Dune 2000 Shellmap](https://github.com/OpenRA/OpenRA/tree/bleed/mods/d2k/maps/shellmap)
 
 #### See also
  - [[Mapping]]
