@@ -167,7 +167,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `ShowTicks` to `Sellable`. [[#14287](https://github.com/OpenRA/OpenRA/pull/14287)]
 * Added a `GrantConditionOnAttack` trait. [[#13736](https://github.com/OpenRA/OpenRA/pull/13736)]
 * Added `CaptureTypes` filter to `TransformOnCapture`. [[#13523](https://github.com/OpenRA/OpenRA/pull/13523)]
-* Added `ReloadAmmoPool` and refactored the way that limited ammunition works. [[#13538](https://github.com/OpenRA/OpenRA/pull/13538)]
+* Added `ReloadAmmoPool` and refactored the way that limited ammunition works. [[#13538](https://github.com/OpenRA/OpenRA/pull/13538), [#14556](https://github.com/OpenRA/OpenRA/pull/14556)]
 * Added `DisguisedAsCondition` to `Disguise` to support disguise-specific conditions. [[#14059](https://github.com/OpenRA/OpenRA/pull/14059), [#14383](https://github.com/OpenRA/OpenRA/pull/14383)]
 * Added a temporary `RenderBeforeBuildComplete` option to `WithIdleOverlay` to force the overlay to display during make animations. [[#14271](https://github.com/OpenRA/OpenRA/pull/14271)]
 * Added `RequiresBuildableArea` trait and `AreaTypes` filter on both `GivesBuildableArea` and `RequiresBuildableArea`. [[#13641](https://github.com/OpenRA/OpenRA/pull/13641)]
