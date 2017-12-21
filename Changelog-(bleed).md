@@ -72,6 +72,7 @@ This is the **changelog for the development branch**, not the [changelog for the
   * The enemy base is now revealed after capturing radar dome in Soviet 05. [[#14329](https://github.com/OpenRA/OpenRA/pull/14329)]
 * Balancing:
   * Multiplied all damage and hitpoints by 100. [[#14301](https://github.com/OpenRA/OpenRA/pull/14301)]
+  * Units will no longer target GPS dots. [[#14117](https://github.com/OpenRA/OpenRA/pull/14117)]
   * Changed `Gunboat` and `Submarine` to be available at Low tech level. [[#14188](https://github.com/OpenRA/OpenRA/pull/14188)]
   * Reduced `Pillbox` damage versus light armor. [[#14244](https://github.com/OpenRA/OpenRA/pull/14244)]
   * Improved Soviet faction crate bonuses to match Allies. [[#14204](https://github.com/OpenRA/OpenRA/pull/14204)]
