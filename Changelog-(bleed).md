@@ -121,7 +121,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added additional maps from the original game. [[#14512](https://github.com/OpenRA/OpenRA/pull/14512), [#14514](https://github.com/OpenRA/OpenRA/pull/14514), [#14515](https://github.com/OpenRA/OpenRA/pull/14515), [#14516](https://github.com/OpenRA/OpenRA/pull/14516), [#14517](https://github.com/OpenRA/OpenRA/pull/14517), [#14518](https://github.com/OpenRA/OpenRA/pull/14518), [#14519](https://github.com/OpenRA/OpenRA/pull/14519), [#14520](https://github.com/OpenRA/OpenRA/pull/14520), [#14521](https://github.com/OpenRA/OpenRA/pull/14521), [#14522](https://github.com/OpenRA/OpenRA/pull/14522)]
 * Changed houses to use original colors in missions and on shellmap. [[#13655](https://github.com/OpenRA/OpenRA/pull/13655)]
 * Removed most cloak/uncloak sounds to match original D2k. [[#13872](https://github.com/OpenRA/OpenRA/pull/13872)]
-* Finish implementing Harkonnen campaign (added missions Harkonnen 5, 6a and 6b). [[#14164](https://github.com/OpenRA/OpenRA/pull/14164), [#14288](https://github.com/OpenRA/OpenRA/pull/14288), [#14388](https://github.com/OpenRA/OpenRA/pull/14388), [#14457](https://github.com/OpenRA/OpenRA/pull/14457)]
+* Finish implementing Harkonnen campaign (added missions Harkonnen 5, 6a, 6b and 7). [[#14164](https://github.com/OpenRA/OpenRA/pull/14164), [#14288](https://github.com/OpenRA/OpenRA/pull/14288), [#14388](https://github.com/OpenRA/OpenRA/pull/14388), [#14457](https://github.com/OpenRA/OpenRA/pull/14457), [#14426](https://github.com/OpenRA/OpenRA/pull/14426)]
 
 **Engine/Modding**
 -------
