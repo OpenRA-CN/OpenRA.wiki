@@ -21,6 +21,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the AI spamming harvester resource searches. [[#14469](https://github.com/OpenRA/OpenRA/pull/14469)]
 * Fixed the support power tooltip time coloring. [[#14540](https://github.com/OpenRA/OpenRA/pull/14540)]
 * Fixed AIs using support powers with cheat-like precision on fog-covered targets. [[#14492](https://github.com/OpenRA/OpenRA/pull/14492)]
+* Fixed that husks of a player would disappear when the player surrenders. [[#13276](https://github.com/OpenRA/OpenRA/pull/13276)]
 * Added chat commands to toggle the different visualization overlays. [[#13328](https://github.com/OpenRA/OpenRA/pull/13328)]
 * Added 'Enable debug commands in replays' option under Advanced settings. [[#13813](https://github.com/OpenRA/OpenRA/pull/13813)]
 * Added chat panel to the in-game menu. [[#13408](https://github.com/OpenRA/OpenRA/pull/13408)]
