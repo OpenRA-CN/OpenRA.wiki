@@ -199,6 +199,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Renamed `WithTurretedSpriteBody` to `WithEmbeddedTurretSpriteBody`. [[#14023](https://github.com/OpenRA/OpenRA/pull/14023)]
 * Moved several trait interfaces to the OpenRA.Mods.Common library. [[#13991](https://github.com/OpenRA/OpenRA/pull/13991)]
 
+**Server/Networking**
+-------
+* Fixed invalid orders from unvalidated clients not being rejected. [[#14566](https://github.com/OpenRA/OpenRA/pull/14566)]
+
 **Packaging/Utilities**
 -------
 * Added auto-generated settings documentation deployment. [[#11722](https://github.com/OpenRA/OpenRA/pull/11722)]
