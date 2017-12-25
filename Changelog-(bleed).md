@@ -189,7 +189,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed `AppearsOnRadar` to be conditional and player-stance-aware. [[#13386](https://github.com/OpenRA/OpenRA/pull/13386)]
 * Changed `GivesBounty` to be conditional. [[#14363](https://github.com/OpenRA/OpenRA/pull/14363)]
 * Changed `WithSpriteTurret.TurretOffset` to be overridable. [[#14061](https://github.com/OpenRA/OpenRA/pull/14061)]
-* Refactored order interaction with targets. [[#13995](https://github.com/OpenRA/OpenRA/pull/13995), [#14189](https://github.com/OpenRA/OpenRA/pull/14189), [#14295](https://github.com/OpenRA/OpenRA/pull/14295), [#14537](https://github.com/OpenRA/OpenRA/pull/14537), [#14561](https://github.com/OpenRA/OpenRA/pull/14561)]
+* Refactored order interaction with targets. [[#13995](https://github.com/OpenRA/OpenRA/pull/13995), [#14189](https://github.com/OpenRA/OpenRA/pull/14189), [#14295](https://github.com/OpenRA/OpenRA/pull/14295), [#14537](https://github.com/OpenRA/OpenRA/pull/14537), [#14561](https://github.com/OpenRA/OpenRA/pull/14561), [#14558](https://github.com/OpenRA/OpenRA/pull/14558)]
 * Refactored GPS dot code. [[#14117](https://github.com/OpenRA/OpenRA/pull/14117)]
 * Refactored lobby Map Options to be dynamically generated. [[#14359](https://github.com/OpenRA/OpenRA/pull/14359), [#14532](https://github.com/OpenRA/OpenRA/pull/14532)]
 * Refactored `Move` activity in preparation of future improvements. [[#13749](https://github.com/OpenRA/OpenRA/pull/13749)]
