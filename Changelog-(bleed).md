@@ -143,6 +143,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the `Refund` tooltip showing when the `Sellable` trait is currently disabled. [[#14285](https://github.com/OpenRA/OpenRA/pull/14285)]
 * Fixed a potential crash related to yaml overrides. [[#14090](https://github.com/OpenRA/OpenRA/pull/14090)]
 * Fixed a crash caused by using bogus text. [[#14176](https://github.com/OpenRA/OpenRA/pull/14199)]
+* Fixed a crash caused by `WithProductionOverlay` assuming an old behaviour. [[#14574](https://github.com/OpenRA/OpenRA/pull/14574)]
 * Fixed the current mod not being registered if bogus `LaunchPath` was given. [[#14422](https://github.com/OpenRA/OpenRA/pull/14422)]
 * Fixed `PassengerConditions` not being granted for `InitialUnits`. [[#14485](https://github.com/OpenRA/OpenRA/pull/14485)]
 * Added ExitTypes for linking exits to specific production types. [[#14098](https://github.com/OpenRA/OpenRA/pull/14098)]
