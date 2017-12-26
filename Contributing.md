@@ -16,7 +16,7 @@ A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub,
     - Alternatively, the Git command line is always an option. 
 - C# IDE (if you intend on modifying code)
     - [MonoDevelop](http://monodevelop.com/) is a nice IDE for Mono/C# development. It is the most common Mono/C# IDE.
-    - [Visual Studio Code](https://code.visualstudio.com/) is a new IDE by Microsoft designed to be a more modern version of Visual Studio. 
+    - [Visual Studio Code](https://code.visualstudio.com/) is a new multi-platform IDE by Microsoft designed to be a lighter version of Visual Studio. 
     - Windows only: [Microsoft Visual Studio](https://www.visualstudio.com/) 2013 or above or [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/Default.aspx)
 
 ## **GitHub account setup**
