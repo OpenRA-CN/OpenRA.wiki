@@ -9,12 +9,15 @@ A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub,
 
 ## **What you need**
 - A GitHub account (this website!)
-- Git
- - Windows: We recommend [Git Extensions](http://gitextensions.github.io/) or [msysgit](http://msysgit.github.io/). Experience showed that the GitHub for Windows client is not suited for our workflow.
- - Linux/Mac: Git (via the command line) should come bundled with your OS (you may want to update it or use a GUI application).
+- A Git client
+    - The official GitHub client for Windows and Mac is not suited for our workflow. Please do not use it.
+    - [GitKraken](https://www.gitkraken.com/) is a great multi-platform Git client, supporting Windows, Mac, and Linux.
+    - Windows only: [Git Extensions](http://gitextensions.github.io/) or [msysgit](http://msysgit.github.io/) work well.
+    - Alternatively, the Git command line is always an option. 
 - C# IDE (if you intend on modifying code)
- - Windows: [Microsoft Visual Studio](https://www.visualstudio.com/) 2013 or above or [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/Default.aspx)
- - Linux/Mac: [MonoDevelop](http://monodevelop.com/) is very similar to Visual Studio and is the most common Mono/.NET IDE.
+    - [MonoDevelop](http://monodevelop.com/) is a nice IDE for Mono/C# development. It is the most common Mono/C# IDE.
+    - [Visual Studio Code](https://code.visualstudio.com/) is a new IDE by Microsoft designed to be a more modern version of Visual Studio. 
+    - Windows only: [Microsoft Visual Studio](https://www.visualstudio.com/) 2013 or above or [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/Default.aspx)
 
 ## **GitHub account setup**
 **TIP: If you are interested purely in compiling the code, and not contributing, feel free to skip to the Cloning step, replacing `$YOU` with `OpenRA`, then skip to the Compiling section**.
