@@ -148,6 +148,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash caused by `WithProductionOverlay` assuming an old behaviour. [[#14574](https://github.com/OpenRA/OpenRA/pull/14574)]
 * Fixed the current mod not being registered if bogus `LaunchPath` was given. [[#14422](https://github.com/OpenRA/OpenRA/pull/14422)]
 * Fixed `PassengerConditions` not being granted for `InitialUnits`. [[#14485](https://github.com/OpenRA/OpenRA/pull/14485)]
+* Fixed crash when `GrantConditionOnPrerequisite` is defined on the player. [[#14568](https://github.com/OpenRA/OpenRA/pull/14568)]
 * Added ExitTypes for linking exits to specific production types. [[#14098](https://github.com/OpenRA/OpenRA/pull/14098)]
 * Added 'Show ScreenMap' debug option. [[#14473](https://github.com/OpenRA/OpenRA/pull/14473)]
 * Added `AutoRenderSize` und `CustomRenderSize` traits for more flexibility in determining when sprite actors are considered 'off-screen'. [[#13899](https://github.com/OpenRA/OpenRA/pull/13899)], [[#14398](https://github.com/OpenRA/OpenRA/pull/14398)]
