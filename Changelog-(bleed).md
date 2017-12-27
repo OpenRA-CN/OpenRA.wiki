@@ -120,6 +120,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed several building selection boxes. [[#14405](https://github.com/OpenRA/OpenRA/pull/14405)]
 * Fixed building upgrades requiring a Construction Yard. [[#14433](https://github.com/OpenRA/OpenRA/pull/14433)]
 * Fixed a crash when maps remove the `FreeActorWithDelivery` trait from refineries. [[#14545](https://github.com/OpenRA/OpenRA/pull/14545)]
+* Fixed incorrect carryall-pickup indicator position. [[#14585](https://github.com/OpenRA/OpenRA/pull/14585)]
 * Multiplied all damage and hitpoints by 10. [[#14461](https://github.com/OpenRA/OpenRA/pull/14461)]
 * Added support for 3 more game disc versions to from-CD installer. [[#14446](https://github.com/OpenRA/OpenRA/pull/14446)]
 * Added global script for campaign missions and fixed a few mission script bugs. [[#13592](https://github.com/OpenRA/OpenRA/pull/13592)]
