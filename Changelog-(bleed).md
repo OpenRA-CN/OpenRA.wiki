@@ -184,6 +184,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added actor `EffectiveOwner` property to the Lua API. [[#14454](https://github.com/OpenRA/OpenRA/pull/14454)]
 * Added condition support to production traits. [[#14387](https://github.com/OpenRA/OpenRA/pull/14387)]
 * Added `Types` support to the `InfiltrateFor*` traits. [[#14311](https://github.com/OpenRA/OpenRA/pull/14311)]
+* Added `/kill` and `/dispose` developer chat commands. [[#14291](https://github.com/OpenRA/OpenRA/pull/14291)]
 * Changed several `Armament.CheckFire` aspects to be overridable. [[#13597](https://github.com/OpenRA/OpenRA/pull/13597)]
 * Changed rally point indicator to be optional (no sequences required). [[#14266](https://github.com/OpenRA/OpenRA/pull/14266)]
 * Changed `RallyPoint` cursor to be customisable. [[#14267](https://github.com/OpenRA/OpenRA/pull/14267)]
