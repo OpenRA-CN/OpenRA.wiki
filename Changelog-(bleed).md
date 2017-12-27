@@ -206,6 +206,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed `PlayerPaletteFromCurrentTileset`. [[#13944](https://github.com/OpenRA/OpenRA/pull/13944)]
 * Removed `Actor.IsDisabled` checks in favor of `IsTraitPaused` or `IsTraitDisabled` checks. [[#14202](https://github.com/OpenRA/OpenRA/pull/14202), [#14387](https://github.com/OpenRA/OpenRA/pull/14387), [#14562](https://github.com/OpenRA/OpenRA/pull/14562)]
 * Replaced the `Mobile.OnRails` flag used by the TD Gunboat with dedicated traits. [[#13635](https://github.com/OpenRA/OpenRA/pull/13635)]
+* Replaced `CanPowerDown` with a more general `ToggleConditionOnOrder` trait. [[#14583](https://github.com/OpenRA/OpenRA/pull/14583)]
 * Renamed `WithTurretedSpriteBody` to `WithEmbeddedTurretSpriteBody`. [[#14023](https://github.com/OpenRA/OpenRA/pull/14023)]
 * Moved several trait interfaces to the OpenRA.Mods.Common library. [[#13991](https://github.com/OpenRA/OpenRA/pull/13991)]
 
