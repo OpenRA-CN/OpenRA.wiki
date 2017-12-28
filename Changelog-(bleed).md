@@ -185,6 +185,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `/kill` and `/dispose` developer chat commands. [[#14291](https://github.com/OpenRA/OpenRA/pull/14291)]
 * Added condition support to many more traits. [[#13010](https://github.com/OpenRA/OpenRA/pull/13010), [#13386](https://github.com/OpenRA/OpenRA/pull/13386), [#13434](https://github.com/OpenRA/OpenRA/pull/13434), [#13516](https://github.com/OpenRA/OpenRA/pull/13516), [#13811](https://github.com/OpenRA/OpenRA/pull/13811), [#13842](https://github.com/OpenRA/OpenRA/pull/13842), [#13854](https://github.com/OpenRA/OpenRA/pull/13854), [#14059](https://github.com/OpenRA/OpenRA/pull/14059), [#14363](https://github.com/OpenRA/OpenRA/pull/14363), [#14383](https://github.com/OpenRA/OpenRA/pull/14383), [#14387](https://github.com/OpenRA/OpenRA/pull/14387), [#14567](https://github.com/OpenRA/OpenRA/pull/14567)]
 * Added a player stance filter to `AppearsOnRadar`. [[#13386](https://github.com/OpenRA/OpenRA/pull/13386)]
+* Added support for custom generic stance prefixes on `Tooltip`. [[#14404](https://github.com/OpenRA/OpenRA/pull/14404)]
 * Changed several `Armament.CheckFire` aspects to be overridable. [[#13597](https://github.com/OpenRA/OpenRA/pull/13597)]
 * Changed rally point indicator to be optional (no sequences required). [[#14266](https://github.com/OpenRA/OpenRA/pull/14266)]
 * Changed `RallyPoint` cursor to be customisable. [[#14267](https://github.com/OpenRA/OpenRA/pull/14267)]
