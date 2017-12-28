@@ -60,8 +60,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added GPS dots for Communications Center and Forward Command. [[#14274](https://github.com/OpenRA/OpenRA/pull/14274)]
 * Added "Reinforcements arrived" notification when paratroopers land. [[#14161](https://github.com/OpenRA/OpenRA/pull/14161)]
 * Added missing red wall tiles to Interior tileset. [[#13793](https://github.com/OpenRA/OpenRA/pull/13793)]
-* Added "Limit ConYard Area" checkbox to lobby options. [[#14209](https://github.com/OpenRA/OpenRA/pull/14209), [#14417](https://github.com/OpenRA/OpenRA/pull/14417)]
-* Added "Kill Bounties" checkbox to lobby options. [[#14363](https://github.com/OpenRA/OpenRA/pull/14363), [#14590](https://github.com/OpenRA/OpenRA/pull/14590)]
+* Added "Limit ConYard Area", "Kill Bounties", and "Redeployable MCVs" lobby options. [[#14209](https://github.com/OpenRA/OpenRA/pull/14209), [#14417](https://github.com/OpenRA/OpenRA/pull/14417), [#14363](https://github.com/OpenRA/OpenRA/pull/14363), [#14590](https://github.com/OpenRA/OpenRA/pull/14590), [#14567](https://github.com/OpenRA/OpenRA/pull/14567)]
 * Added a random visual (only) explosion on Flamethrower death. [[#14107](https://github.com/OpenRA/OpenRA/pull/14107)]
 * Added "Real tough guy" difficulty to Allies04. [[#14394](https://github.com/OpenRA/OpenRA/pull/14394)]
 * Changed aircraft crash explosions. [[#14106](https://github.com/OpenRA/OpenRA/pull/14106)]
@@ -96,7 +95,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Tiberian Dawn**
 -------
 * Added the nuclear missile smoke animation to the Temple of Nod. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
-* Added "Limit ConYard Area" checkbox to lobby options. [[#14209](https://github.com/OpenRA/OpenRA/pull/14209)]
+* Added "Limit ConYard Area" and "Redeployable MCVs" lobby options. [[#14209](https://github.com/OpenRA/OpenRA/pull/14209), [#14567](https://github.com/OpenRA/OpenRA/pull/14567)]
 * Multiplied all damage and hitpoints by 100. [[#14448](https://github.com/OpenRA/OpenRA/pull/14448)]
 * Fixed Rocket Launchers' launcher glitching up and down when turning while aiming. [[#14425](https://github.com/OpenRA/OpenRA/pull/14425)]
 * Fixed that "north-facing" cliffs on tilesets other than desert were partially passable. [[#14413](https://github.com/OpenRA/OpenRA/pull/14413)]
@@ -183,7 +182,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added actor `EffectiveOwner` property to the Lua API. [[#14454](https://github.com/OpenRA/OpenRA/pull/14454)]
 * Added `Types` support to the `InfiltrateFor*` traits. [[#14311](https://github.com/OpenRA/OpenRA/pull/14311)]
 * Added `/kill` and `/dispose` developer chat commands. [[#14291](https://github.com/OpenRA/OpenRA/pull/14291)]
-* Added condition support to many more traits. [[#13010](https://github.com/OpenRA/OpenRA/pull/13010), [#13386](https://github.com/OpenRA/OpenRA/pull/13386), [#13434](https://github.com/OpenRA/OpenRA/pull/13434), [#13516](https://github.com/OpenRA/OpenRA/pull/13516), [#13811](https://github.com/OpenRA/OpenRA/pull/13811), [#13842](https://github.com/OpenRA/OpenRA/pull/13842), [#13854](https://github.com/OpenRA/OpenRA/pull/13854), [#14059](https://github.com/OpenRA/OpenRA/pull/14059), [#14363](https://github.com/OpenRA/OpenRA/pull/14363), [#14383](https://github.com/OpenRA/OpenRA/pull/14383), [#14387](https://github.com/OpenRA/OpenRA/pull/14387)]
+* Added condition support to many more traits. [[#13010](https://github.com/OpenRA/OpenRA/pull/13010), [#13386](https://github.com/OpenRA/OpenRA/pull/13386), [#13434](https://github.com/OpenRA/OpenRA/pull/13434), [#13516](https://github.com/OpenRA/OpenRA/pull/13516), [#13811](https://github.com/OpenRA/OpenRA/pull/13811), [#13842](https://github.com/OpenRA/OpenRA/pull/13842), [#13854](https://github.com/OpenRA/OpenRA/pull/13854), [#14059](https://github.com/OpenRA/OpenRA/pull/14059), [#14363](https://github.com/OpenRA/OpenRA/pull/14363), [#14383](https://github.com/OpenRA/OpenRA/pull/14383), [#14387](https://github.com/OpenRA/OpenRA/pull/14387), [#14567](https://github.com/OpenRA/OpenRA/pull/14567)]
 * Added a player stance filter to `AppearsOnRadar`. [[#13386](https://github.com/OpenRA/OpenRA/pull/13386)]
 * Changed several `Armament.CheckFire` aspects to be overridable. [[#13597](https://github.com/OpenRA/OpenRA/pull/13597)]
 * Changed rally point indicator to be optional (no sequences required). [[#14266](https://github.com/OpenRA/OpenRA/pull/14266)]
