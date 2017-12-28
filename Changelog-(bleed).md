@@ -35,6 +35,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Red Alert**
 -------
 * Fixed Submarines not auto-targeting submerged enemy subs when detected by sensors. [[#14198](https://github.com/OpenRA/OpenRA/pull/14198)]
+* Fixed units not auto-targeting mines even when revealed. [[#14588](https://github.com/OpenRA/OpenRA/pull/14588)]
 * Fixed naval Transport spawning at the center of Sub Pens. [[#14098](https://github.com/OpenRA/OpenRA/pull/14098)]
 * Fixed Spy voices on Move and Disguise orders. [[#14322](https://github.com/OpenRA/OpenRA/pull/14322)]
 * Fixed badgers showing owner row on campaign. [[#14400](https://github.com/OpenRA/OpenRA/pull/14400)]
