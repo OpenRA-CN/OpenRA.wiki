@@ -18,7 +18,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed an issue that required a game restart in order to download a map if the download failed once. [[#14410](https://github.com/OpenRA/OpenRA/pull/14410)]
 * Fixed empty UI elements interfering with user mouse input to underlying elements. [[#14418](https://github.com/OpenRA/OpenRA/pull/14418)]
 * Fixed the stance decoration of the command bar not getting set when changing stances using Lua. [[#14421](https://github.com/OpenRA/OpenRA/pull/14421)]
-* Fixed the AI spamming harvester resource searches. [[#14469](https://github.com/OpenRA/OpenRA/pull/14469)]
+* Fixed that AI performed its own, map-wide harvester resource scans far too often. [[#14469](https://github.com/OpenRA/OpenRA/pull/14469)]
 * Fixed the support power tooltip time coloring. [[#14540](https://github.com/OpenRA/OpenRA/pull/14540)]
 * Fixed AIs using support powers with cheat-like precision on fog-covered targets. [[#14492](https://github.com/OpenRA/OpenRA/pull/14492)]
 * Fixed that husks of a player would disappear when the player surrenders. [[#13276](https://github.com/OpenRA/OpenRA/pull/13276)]
@@ -105,8 +105,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed `t09.husk` being available on the wrong tilesets. [[#14372](https://github.com/OpenRA/OpenRA/pull/14372)]
 * Removed `TilesetOverride` for the desert tree `t08.husk`. [[#14369](https://github.com/OpenRA/OpenRA/pull/14369)]
 * Mission changes:
-  * Fixed reinforcements in Nod06a not playing a notification. [[#14354](https://github.com/OpenRA/OpenRA/pull/14354)]
   * Fixed GDI07 secondary objective description. [[#14344](https://github.com/OpenRA/OpenRA/pull/14344)]
+  * Fixed reinforcements in Nod06a not playing a notification. [[#14354](https://github.com/OpenRA/OpenRA/pull/14354)]
   * Removed enemy airstrike from Normal difficulty on Nod06a [[#14343](https://github.com/OpenRA/OpenRA/pull/14343)]
 
 **Dune 2000**
@@ -153,7 +153,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed `WithProductionDoorOverlay` remaining visible during transform animations. [[#14546](https://github.com/OpenRA/OpenRA/pull/14546)]
 * Added ExitTypes for linking exits to specific production types. [[#14098](https://github.com/OpenRA/OpenRA/pull/14098), [#14508](https://github.com/OpenRA/OpenRA/pull/14508)]
 * Added 'Show ScreenMap' debug option. [[#14473](https://github.com/OpenRA/OpenRA/pull/14473)]
-* Added `AutoRenderSize` und `CustomRenderSize` traits for more flexibility in determining when sprite actors are considered 'off-screen'. [[#13899](https://github.com/OpenRA/OpenRA/pull/13899)], [[#14398](https://github.com/OpenRA/OpenRA/pull/14398)]
+* Added `AutoRenderSize` und `CustomRenderSize` traits for more flexibility in determining when sprite actors are considered 'off-screen'. [[#13899](https://github.com/OpenRA/OpenRA/pull/13899), [#14398](https://github.com/OpenRA/OpenRA/pull/14398)]
 * Added YamlException if traits like `Explodes` don't find the defined weapon(s). [[#14111](https://github.com/OpenRA/OpenRA/pull/14111)]
 * Added `InitialDelay` to `CashTrickler` and added `CashTricklerBar` trait. [[#14026](https://github.com/OpenRA/OpenRA/pull/14026)]
 * Added `ValidStances`, `TargetTypes`, and `RevealDisguiseType` `Move` to `Disguise` trait. [[#14236](https://github.com/OpenRA/OpenRA/pull/14236)]
