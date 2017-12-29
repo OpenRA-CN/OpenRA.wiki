@@ -58,6 +58,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed outdated weapon definitions on maps Monster Tank Madness and Survival 02. [[#14317](https://github.com/OpenRA/OpenRA/pull/14317)]
 * Fixed tooltips for Parabombs. [[#14414](https://github.com/OpenRA/OpenRA/pull/14414)]
 * Fixed engineers not being able to capture buildings from certain angles. [[#14539](https://github.com/OpenRA/OpenRA/pull/14539)]
+* Fixed Longbow only firing missiles from one side. [[#14579](https://github.com/OpenRA/OpenRA/pull/14579)]
 * Added GPS dots for Communications Center and Forward Command. [[#14274](https://github.com/OpenRA/OpenRA/pull/14274)]
 * Added "Reinforcements arrived" notification when paratroopers land. [[#14161](https://github.com/OpenRA/OpenRA/pull/14161)]
 * Added missing red wall tiles to Interior tileset. [[#13793](https://github.com/OpenRA/OpenRA/pull/13793)]
@@ -100,6 +101,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed dead trees appearing white on the minimap. [[#14584](https://github.com/OpenRA/OpenRA/pull/14584)]
 * Fixed incorrect dead tree artwork for `t08`. [[#14369](https://github.com/OpenRA/OpenRA/pull/14369)]
 * Fixed dead tree `t09` availability in the map editor. [[#14372](https://github.com/OpenRA/OpenRA/pull/14372)]
+* Fixed Orca and APCs only firing from one barrel/side. [[#14579](https://github.com/OpenRA/OpenRA/pull/14579)]
 * Added the nuclear missile smoke animation to the Temple of Nod. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
 * Added "Limit ConYard Area" and "Redeployable MCVs" lobby options. [[#14209](https://github.com/OpenRA/OpenRA/pull/14209), [#14567](https://github.com/OpenRA/OpenRA/pull/14567)]
 * Mission changes:
@@ -195,6 +197,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed `DefaultSpriteSequence` to allow derived classes to enhance `sprites`. [[#14147](https://github.com/OpenRA/OpenRA/pull/14147)]
 * Changed `Land` activity to support landing mid-air. [[#13701](https://github.com/OpenRA/OpenRA/pull/13701)]
 * Changed `WithSpriteTurret.TurretOffset` to be overridable. [[#14061](https://github.com/OpenRA/OpenRA/pull/14061)]
+* Changed `Burst: 1` weapons to cycle through all defined muzzle points. [[#14579](https://github.com/OpenRA/OpenRA/pull/14579)]
 * Refactored order interaction with targets. [[#13995](https://github.com/OpenRA/OpenRA/pull/13995), [#14189](https://github.com/OpenRA/OpenRA/pull/14189), [#14295](https://github.com/OpenRA/OpenRA/pull/14295), [#14537](https://github.com/OpenRA/OpenRA/pull/14537), [#14561](https://github.com/OpenRA/OpenRA/pull/14561), [#14558](https://github.com/OpenRA/OpenRA/pull/14558)]
 * Refactored GPS dot code. [[#14117](https://github.com/OpenRA/OpenRA/pull/14117)]
 * Refactored lobby Map Options to be dynamically generated. [[#14359](https://github.com/OpenRA/OpenRA/pull/14359), [#14532](https://github.com/OpenRA/OpenRA/pull/14532)]
