@@ -105,8 +105,9 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed `TilesetOverride` for the desert tree `t08.husk`. [[#14369](https://github.com/OpenRA/OpenRA/pull/14369)]
 * Mission changes:
   * Fixed GDI07 secondary objective description. [[#14344](https://github.com/OpenRA/OpenRA/pull/14344)]
+  * Fixed Chinooks not being removed in Nod04b. [[#14593](https://github.com/OpenRA/OpenRA/pull/14593)]
   * Fixed reinforcements in Nod06a not playing a notification. [[#14354](https://github.com/OpenRA/OpenRA/pull/14354)]
-  * Removed enemy airstrike from Normal difficulty on Nod06a [[#14343](https://github.com/OpenRA/OpenRA/pull/14343)]
+  * Removed enemy airstrike from Normal difficulty on Nod06a. [[#14343](https://github.com/OpenRA/OpenRA/pull/14343)]
 
 **Dune 2000**
 -------
