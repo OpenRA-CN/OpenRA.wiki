@@ -95,20 +95,21 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Tiberian Dawn**
 -------
+* Fixed Rocket Launcher turret artwork glitches when turning while aiming. [[#14425](https://github.com/OpenRA/OpenRA/pull/14425)]
+* Fixed unit pathability of "north-facing" cliffs on tilesets other than desert. [[#14413](https://github.com/OpenRA/OpenRA/pull/14413)]
+* Fixed dead trees appearing white on the minimap. [[#14584](https://github.com/OpenRA/OpenRA/pull/14584)]
+* Fixed incorrect dead tree artwork for `t08`. [[#14369](https://github.com/OpenRA/OpenRA/pull/14369)]
+* Fixed dead tree `t09` availability in the map editor. [[#14372](https://github.com/OpenRA/OpenRA/pull/14372)]
 * Added the nuclear missile smoke animation to the Temple of Nod. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
 * Added "Limit ConYard Area" and "Redeployable MCVs" lobby options. [[#14209](https://github.com/OpenRA/OpenRA/pull/14209), [#14567](https://github.com/OpenRA/OpenRA/pull/14567)]
-* Multiplied all damage and hitpoints by 100. [[#14448](https://github.com/OpenRA/OpenRA/pull/14448)]
-* Fixed Rocket Launchers' launcher glitching up and down when turning while aiming. [[#14425](https://github.com/OpenRA/OpenRA/pull/14425)]
-* Fixed that "north-facing" cliffs on tilesets other than desert were partially passable. [[#14413](https://github.com/OpenRA/OpenRA/pull/14413)]
-* Fixed radar color of burnt trees. [[#14584](https://github.com/OpenRA/OpenRA/pull/14584)]
-* Fixed structures without power still detecting cloaked units. [[#14368](https://github.com/OpenRA/OpenRA/pull/14368)]
-* Fixed `t09.husk` being available on the wrong tilesets. [[#14372](https://github.com/OpenRA/OpenRA/pull/14372)]
-* Removed `TilesetOverride` for the desert tree `t08.husk`. [[#14369](https://github.com/OpenRA/OpenRA/pull/14369)]
 * Mission changes:
   * Fixed GDI07 secondary objective description. [[#14344](https://github.com/OpenRA/OpenRA/pull/14344)]
   * Fixed Chinooks not being removed in Nod04b. [[#14593](https://github.com/OpenRA/OpenRA/pull/14593)]
   * Fixed reinforcements in Nod06a not playing a notification. [[#14354](https://github.com/OpenRA/OpenRA/pull/14354)]
   * Removed enemy airstrike from Normal difficulty on Nod06a. [[#14343](https://github.com/OpenRA/OpenRA/pull/14343)]
+* Balance Changes:
+  * Advanced base defenses and Communcation Center / Temple of Nod no longer detect stealth while low power. [[#14368](https://github.com/OpenRA/OpenRA/pull/14368)]
+  * Multiplied all damage and hitpoints by 100. [[#14448](https://github.com/OpenRA/OpenRA/pull/14448)]
 
 **Dune 2000**
 -------
