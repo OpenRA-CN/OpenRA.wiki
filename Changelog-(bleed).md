@@ -135,6 +135,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Balance Changes:
   * Building upgrades no longer require a Construction Yard. [[#14433](https://github.com/OpenRA/OpenRA/pull/14433)]
   * All unit heath and damage amounts have been scaled by 10 to reduce calculation errors. [[#14461](https://github.com/OpenRA/OpenRA/pull/14461)]
+  * Hid the owner row. [[#14403](https://github.com/OpenRA/OpenRA/pull/14403)]
 
 **Engine/Modding**
 -------
