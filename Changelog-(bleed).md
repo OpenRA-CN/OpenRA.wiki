@@ -60,6 +60,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed "V2 Rocket" name to "V2 Rocket Launcher". [[#14296](https://github.com/OpenRA/OpenRA/pull/14296)]
 * Improved visual explosions when aircraft crash. [[#14106](https://github.com/OpenRA/OpenRA/pull/14106)]
 * Campaign Fixes:
+  * Added Allies 06b mission. [[#14277](https://github.com/OpenRA/OpenRA/pull/14277)]
   * Changed faction colors to match the original game. [[#14277](https://github.com/OpenRA/OpenRA/pull/14277)]
   * Fixed "Secure the convoy's path" objective being completed without securing a path on Allies 02. [[#14123](https://github.com/OpenRA/OpenRA/pull/14123)]
   * Fixed several minor issues on Allies 03a and 03b missions. [[#14121](https://github.com/OpenRA/OpenRA/pull/14121)]
