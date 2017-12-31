@@ -159,7 +159,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed in-game text overlays not changing color when owner changed through lua script. [[#14391](https://github.com/OpenRA/OpenRA/pull/14391)]
 * Fixed the map importer failing to import newlines in briefings. [[#14503](https://github.com/OpenRA/OpenRA/pull/14503)]
 * Added chat commands to toggle visualization overlays. [[#13328](https://github.com/OpenRA/OpenRA/pull/13328)]
-* Added support for restricting production `Exit`s to specific production types. [[#14098](https://github.com/OpenRA/OpenRA/pull/14098), [#14508](https://github.com/OpenRA/OpenRA/pull/14508)]
+* Added support for restricting production `Exit`s to specific production types. [[#14098](https://github.com/OpenRA/OpenRA/pull/14098), [#14508](https://github.com/OpenRA/OpenRA/pull/14508), [#14605](https://github.com/OpenRA/OpenRA/pull/14605)]
 * Added `InitialDelay` to `CashTrickler` and added `CashTricklerBar` trait. [[#14026](https://github.com/OpenRA/OpenRA/pull/14026)]
 * Added `ValidStances`, `TargetTypes`, and `RevealDisguiseType` `Move` to `Disguise` trait. [[#14236](https://github.com/OpenRA/OpenRA/pull/14236)]
 * Added support for multiple `(External)Capturable` types. [[#14230](https://github.com/OpenRA/OpenRA/pull/14230)]
