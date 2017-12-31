@@ -33,7 +33,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the AI treating naval units as if they were ground based. [[#13605](https://github.com/OpenRA/OpenRA/pull/13605)]
 * Fixed the AI building more structures of certain types than it should. [[#14025](https://github.com/OpenRA/OpenRA/pull/14025)]
 * Fixed the AI ignoring the shroud targeting superweapons. [[#14492](https://github.com/OpenRA/OpenRA/pull/14492)]
-* Improved "Attack of Flee" decision logic. [[#14466](https://github.com/OpenRA/OpenRA/pull/14466), [#14468](https://github.com/OpenRA/OpenRA/pull/14468)]
+* Improved "Attack or Flee" decision logic. [[#14466](https://github.com/OpenRA/OpenRA/pull/14466), [#14468](https://github.com/OpenRA/OpenRA/pull/14468)]
 
 **Red Alert**
 -------
