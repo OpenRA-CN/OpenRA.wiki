@@ -8,6 +8,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed dead vehicle husks disappearing when a player surrenders. [[#13276](https://github.com/OpenRA/OpenRA/pull/13276)]
 * Fixed helicopters facing the center of a building instead of the position it is targeting. [[#14180](https://github.com/OpenRA/OpenRA/pull/14180)]
 * Fixed players retaining their team affiliation when switching to a spectator in the lobby. [[#14213](https://github.com/OpenRA/OpenRA/pull/14213)]
+* Fixed the color validator overriding spectator colors. [[#14611](https://github.com/OpenRA/OpenRA/pull/14611)]
 * Fixed "Unit Ready" notification playing when a production structure is sold while waiting to produce a unit. [[#14221](https://github.com/OpenRA/OpenRA/pull/14221)]
 * Fixed the "Retry" button not working for failed map downloads. [[#14410](https://github.com/OpenRA/OpenRA/pull/14410)]
 * Fixed units and buildings failing to render in some cases when at the edge of the screen. [[#13899](https://github.com/OpenRA/OpenRA/pull/13899), [#14398](https://github.com/OpenRA/OpenRA/pull/14398), [#14473](https://github.com/OpenRA/OpenRA/pull/14473), [#14482](https://github.com/OpenRA/OpenRA/pull/14482), [#14509](https://github.com/OpenRA/OpenRA/pull/14509)]
