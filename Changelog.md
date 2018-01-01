@@ -10,7 +10,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed players retaining their team affiliation when switching to a spectator in the lobby. [[#14213](https://github.com/OpenRA/OpenRA/pull/14213)]
 * Fixed "Unit Ready" notification playing when a production structure is sold while waiting to produce a unit. [[#14221](https://github.com/OpenRA/OpenRA/pull/14221)]
 * Fixed the "Retry" button not working for failed map downloads. [[#14410](https://github.com/OpenRA/OpenRA/pull/14410)]
-* Fixed units and buildings failing to render in some cases when at the edge of the screen. [[#13899](https://github.com/OpenRA/OpenRA/pull/13899), [#14398](https://github.com/OpenRA/OpenRA/pull/14398), [#14473](https://github.com/OpenRA/OpenRA/pull/14473), [#14482](https://github.com/OpenRA/OpenRA/pull/14482), [#14509](https://github.com/OpenRA/OpenRA/pull/14509)]
+* Fixed units and buildings failing to render in some cases when at the edge of the screen. [[#13899](https://github.com/OpenRA/OpenRA/pull/13899), [#14398](https://github.com/OpenRA/OpenRA/pull/14398), [#14473](https://github.com/OpenRA/OpenRA/pull/14473), [#14482](https://github.com/OpenRA/OpenRA/pull/14482), [#14509](https://github.com/OpenRA/OpenRA/pull/14509), [#14626](https://github.com/OpenRA/OpenRA/pull/14626)]
 * Fixed a bug that allowed players to send messages to protected game lobbies. [[#14566](https://github.com/OpenRA/OpenRA/pull/14566)]
 * Fixed a crash caused when invalid unicode characters appear in chat. [[#14176](https://github.com/OpenRA/OpenRA/pull/14199)]
 * Fixed "Pin to Taskbar" not working on Windows. [[#14435](https://github.com/OpenRA/OpenRA/pull/14435)]
