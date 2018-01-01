@@ -8,7 +8,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed dead vehicle husks disappearing when a player surrenders. [[#13276](https://github.com/OpenRA/OpenRA/pull/13276)]
 * Fixed helicopters facing the center of a building instead of the position it is targeting. [[#14180](https://github.com/OpenRA/OpenRA/pull/14180)]
 * Fixed players retaining their team affiliation when switching to a spectator in the lobby. [[#14213](https://github.com/OpenRA/OpenRA/pull/14213)]
-* Fixed the color validator overriding spectator colors. [[#14611](https://github.com/OpenRA/OpenRA/pull/14611)]
 * Fixed "Unit Ready" notification playing when a production structure is sold while waiting to produce a unit. [[#14221](https://github.com/OpenRA/OpenRA/pull/14221)]
 * Fixed the "Retry" button not working for failed map downloads. [[#14410](https://github.com/OpenRA/OpenRA/pull/14410)]
 * Fixed units and buildings failing to render in some cases when at the edge of the screen. [[#13899](https://github.com/OpenRA/OpenRA/pull/13899), [#14398](https://github.com/OpenRA/OpenRA/pull/14398), [#14473](https://github.com/OpenRA/OpenRA/pull/14473), [#14482](https://github.com/OpenRA/OpenRA/pull/14482), [#14509](https://github.com/OpenRA/OpenRA/pull/14509)]
@@ -24,7 +23,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added an outdated version warning to the main menu. [[#14596](https://github.com/OpenRA/OpenRA/pull/14596)]
 * Added support for maps and minigames to customize the visible options in the lobby. [[#14359](https://github.com/OpenRA/OpenRA/pull/14359), [#14532](https://github.com/OpenRA/OpenRA/pull/14532)]
 * Added a server list tab to the multiplayer lobby. [[#14599](https://github.com/OpenRA/OpenRA/pull/14599)]
-* Improved the multiplayer menu UI. [[#14563](https://github.com/OpenRA/OpenRA/pull/14563), [#14571](https://github.com/OpenRA/OpenRA/pull/14571), [#14581](https://github.com/OpenRA/OpenRA/pull/14581), [#14591](https://github.com/OpenRA/OpenRA/pull/14591), [#14610](https://github.com/OpenRA/OpenRA/pull/14610)]
+* Improved the multiplayer menu UI. [[#14563](https://github.com/OpenRA/OpenRA/pull/14563), [#14571](https://github.com/OpenRA/OpenRA/pull/14571), [#14581](https://github.com/OpenRA/OpenRA/pull/14581), [#14591](https://github.com/OpenRA/OpenRA/pull/14591), [#14610](https://github.com/OpenRA/OpenRA/pull/14610), [#14611](https://github.com/OpenRA/OpenRA/pull/14611)]
 * Removed the ingame IRC Global Chat. [[#14496](https://github.com/OpenRA/OpenRA/pull/14496)]
 * Improved performance and memory usage. [[#13777](https://github.com/OpenRA/OpenRA/pull/13777), [#13603](https://github.com/OpenRA/OpenRA/pull/13603), [#13797](https://github.com/OpenRA/OpenRA/pull/13797), [#13979](https://github.com/OpenRA/OpenRA/pull/13979), [#14560](https://github.com/OpenRA/OpenRA/pull/14560), [#14043](https://github.com/OpenRA/OpenRA/pull/14043), [#14048](https://github.com/OpenRA/OpenRA/pull/14048), [#14167](https://github.com/OpenRA/OpenRA/pull/14167), [#14374](https://github.com/OpenRA/OpenRA/pull/14374), [#14376](https://github.com/OpenRA/OpenRA/pull/14376), [#14375](https://github.com/OpenRA/OpenRA/pull/14375), [#14437](https://github.com/OpenRA/OpenRA/pull/14437), [#14441](https://github.com/OpenRA/OpenRA/pull/14441), [#14443](https://github.com/OpenRA/OpenRA/pull/14443), [#14444](https://github.com/OpenRA/OpenRA/pull/14444), [#14440](https://github.com/OpenRA/OpenRA/pull/14440), [#14442](https://github.com/OpenRA/OpenRA/pull/14442), [#14439](https://github.com/OpenRA/OpenRA/pull/14439), [#14477](https://github.com/OpenRA/OpenRA/pull/14477), [#14438](https://github.com/OpenRA/OpenRA/pull/14438), [#14436](https://github.com/OpenRA/OpenRA/pull/14436), [#14469](https://github.com/OpenRA/OpenRA/pull/14469), [#14528](https://github.com/OpenRA/OpenRA/pull/14528), [#14524](https://github.com/OpenRA/OpenRA/pull/14524), [#14531](https://github.com/OpenRA/OpenRA/pull/14531), [#14530](https://github.com/OpenRA/OpenRA/pull/14530), [#14513](https://github.com/OpenRA/OpenRA/pull/14513), [#14510](https://github.com/OpenRA/OpenRA/pull/14510), [#14529](https://github.com/OpenRA/OpenRA/pull/14529), [#14525](https://github.com/OpenRA/OpenRA/pull/14525), [#14082](https://github.com/OpenRA/OpenRA/pull/14082)]
 * Improved hotkey customization support.  Please note that any custom hotkeys must be reset in the settings. [[#13706](https://github.com/OpenRA/OpenRA/pull/13706), [#13711](https://github.com/OpenRA/OpenRA/pull/13711), [#13966](https://github.com/OpenRA/OpenRA/pull/13966), [#13974](https://github.com/OpenRA/OpenRA/pull/13974), [#14379](https://github.com/OpenRA/OpenRA/pull/14379)]
@@ -61,7 +60,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a random visual (only) explosion on Flamethrower death. [[#14107](https://github.com/OpenRA/OpenRA/pull/14107)]
 * Changed "V2 Rocket" name to "V2 Rocket Launcher". [[#14296](https://github.com/OpenRA/OpenRA/pull/14296)]
 * Improved visual explosions when aircraft crash. [[#14106](https://github.com/OpenRA/OpenRA/pull/14106)]
-* Campaign Fixes:
+* Campaign Changes:
   * Added Allies 06b mission. [[#14277](https://github.com/OpenRA/OpenRA/pull/14277)]
   * Changed faction colors to match the original game. [[#14277](https://github.com/OpenRA/OpenRA/pull/14277)]
   * Fixed "Secure the convoy's path" objective being completed without securing a path on Allies 02. [[#14123](https://github.com/OpenRA/OpenRA/pull/14123)]
@@ -136,10 +135,11 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Fixed faction colors in missions and on shellmap. [[#13655](https://github.com/OpenRA/OpenRA/pull/13655)]
   * Finished implementing Harkonnen campaign (added missions Harkonnen 5, 6a, 6b, 7, 8, 9a and 9b). [[#14164](https://github.com/OpenRA/OpenRA/pull/14164), [#14288](https://github.com/OpenRA/OpenRA/pull/14288), [#14388](https://github.com/OpenRA/OpenRA/pull/14388), [#14457](https://github.com/OpenRA/OpenRA/pull/14457), [#14458](https://github.com/OpenRA/OpenRA/pull/14458), [#14459](https://github.com/OpenRA/OpenRA/pull/14459), [#14426](https://github.com/OpenRA/OpenRA/pull/14426), [#14429](https://github.com/OpenRA/OpenRA/pull/14429), [#14427](https://github.com/OpenRA/OpenRA/pull/14427), [#14434](https://github.com/OpenRA/OpenRA/pull/14434)]
   * Improved AI super weapon targeting on Harkonnen missions 7, 8, 9a and 9b. [[#14607](https://github.com/OpenRA/OpenRA/pull/14607)]
+  * Changes tooltips to match the original game. [[#14403](https://github.com/OpenRA/OpenRA/pull/14403)]
 * Balance Changes:
   * Building upgrades no longer require a Construction Yard. [[#14433](https://github.com/OpenRA/OpenRA/pull/14433)]
   * All unit heath and damage amounts have been scaled by 10 to reduce calculation errors. [[#14461](https://github.com/OpenRA/OpenRA/pull/14461)]
-  * Hid the owner row. [[#14403](https://github.com/OpenRA/OpenRA/pull/14403)]
+
 
 **Engine/Modding**
 -------
