@@ -54,6 +54,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed engineers not being able to capture buildings from certain angles. [[#14539](https://github.com/OpenRA/OpenRA/pull/14539)]
 * Fixed Longbow only firing missiles from one side. [[#14579](https://github.com/OpenRA/OpenRA/pull/14579)]
 * Fixed civilians not panicking when coming out of a destroyed building. [[#14601](https://github.com/OpenRA/OpenRA/pull/14601)]
+* Fixed blocked enemy units being produced when an enemy factory is captured. [[#14220](https://github.com/OpenRA/OpenRA/pull/14220)]
 * Added unique GPS indicators for Communications Center and Forward Command. [[#14274](https://github.com/OpenRA/OpenRA/pull/14274)]
 * Added "Reinforcements arrived" notification when paratroopers land. [[#14161](https://github.com/OpenRA/OpenRA/pull/14161)]
 * Added "Limit ConYard Area", "Kill Bounties", and "Redeployable MCVs" lobby options. [[#14209](https://github.com/OpenRA/OpenRA/pull/14209), [#14417](https://github.com/OpenRA/OpenRA/pull/14417), [#14363](https://github.com/OpenRA/OpenRA/pull/14363), [#14590](https://github.com/OpenRA/OpenRA/pull/14590), [#14567](https://github.com/OpenRA/OpenRA/pull/14567)]
