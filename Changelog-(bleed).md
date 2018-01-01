@@ -155,6 +155,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a map editor crash when the map contains an invisible actor. [[#14122](https://github.com/OpenRA/OpenRA/pull/14122)]
 * Fixed `AttackMove` ignoring `Mobile`'s `MoveIntoShroud` property. [[#13935](https://github.com/OpenRA/OpenRA/pull/13935)]
 * Fixed the `Refund` tooltip appearing when the `Sellable` trait is disabled. [[#14285](https://github.com/OpenRA/OpenRA/pull/14285)]
+* Fixed several issues with frozen actors. [[#14619](https://github.com/OpenRA/OpenRA/pull/14619)]
 * Fixed a crash when a yaml file contains multiple definitions of the same node. [[#14090](https://github.com/OpenRA/OpenRA/pull/14090)]
 * Fixed an issue that could prevent mouseover actions from working properly with custom UI layouts. [[#14418](https://github.com/OpenRA/OpenRA/pull/14418)]
 * Fixed `PassengerConditions` not being granted for `InitialUnits`. [[#14485](https://github.com/OpenRA/OpenRA/pull/14485)]
