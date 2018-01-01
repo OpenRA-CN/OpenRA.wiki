@@ -127,6 +127,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed a crash when maps remove the `FreeActorWithDelivery` trait from refineries. [[#14545](https://github.com/OpenRA/OpenRA/pull/14545)]
 * Fixed incorrect carryall-pickup indicator position. [[#14585](https://github.com/OpenRA/OpenRA/pull/14585)]
 * Fixed missing Harkonnen palace death hand launch animation. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
+* Fixed incorrect background for the in-game client tooltip. [[#14628](https://github.com/OpenRA/OpenRA/pull/14628)]
 * Improved destroyed vehicle tooltips. [[#14401](https://github.com/OpenRA/OpenRA/pull/14401)]
 * Improved selection box sizes for several buildings. [[#14405](https://github.com/OpenRA/OpenRA/pull/14405)]
 * Added support for 3 more game disc versions to from-CD installer. [[#14446](https://github.com/OpenRA/OpenRA/pull/14446)]
