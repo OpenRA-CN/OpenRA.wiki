@@ -47,7 +47,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed Supply Trucks being able to target Gap Generators, and not Chronospheres. [[#14269](https://github.com/OpenRA/OpenRA/pull/14269)]
 * Fixed name of Fake Naval Yard. [[#14299](https://github.com/OpenRA/OpenRA/pull/14299)]
 * Fixed Spies using the wrong voice responses for Move and Disguise orders. [[#14322](https://github.com/OpenRA/OpenRA/pull/14322)]
-* Fixed various polish issues with tooltips. [[#14371](https://github.com/OpenRA/OpenRA/pull/14371), [#14414](https://github.com/OpenRA/OpenRA/pull/14414), [#14400](https://github.com/OpenRA/OpenRA/pull/14400), [#14540](https://github.com/OpenRA/OpenRA/pull/14540)]
+* Fixed various polish issues with tooltips. [[#14371](https://github.com/OpenRA/OpenRA/pull/14371), [#14414](https://github.com/OpenRA/OpenRA/pull/14414), [#14400](https://github.com/OpenRA/OpenRA/pull/14400), [#14540](https://github.com/OpenRA/OpenRA/pull/14540), [#14625](https://github.com/OpenRA/OpenRA/pull/14625)]
 * Fixed burnt desert trees using the wrong color palette. [[#14373](https://github.com/OpenRA/OpenRA/pull/14373)]
 * Fixed burnt trees appearing white on the minimap. [[#14584](https://github.com/OpenRA/OpenRA/pull/14584)]
 * Fixed V2 Rocket Launcher artwork glitches when firing from certain facings. [[#14393](https://github.com/OpenRA/OpenRA/pull/14393)]
