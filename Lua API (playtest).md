@@ -148,7 +148,7 @@ matching the filter function called as function(CPos cell).</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Reinforcements</th></tr>
 <tr><td align="right" width="50%"><strong>Actor[] Reinforce(Player owner, String[] actorTypes, CPos[] entryPath, int interval = 25, LuaFunction actionFunc = nil)</strong></td><td>Send reinforcements consisting of multiple units. Supports ground-based, naval and air units. The first member of the entryPath array will be the units' spawnpoint, while the last one will be their destination. If actionFunc is given, it will be executed once a unit has reached its destination. actionFunc will be called as actionFunc(Actor actor). Returns a table containing the deployed units.</td></tr>
-<tr><td align="right" width="50%"><strong>LuaTable ReinforceWithTransport(Player owner, string actorType, String[] cargoTypes, CPos[] entryPath, CPos[] exitPath = nil, LuaFunction actionFunc = nil, LuaFunction exitFunc = nil)</strong></td><td>Send reinforcements in a transport. A transport can be a ground unit (APC etc.), ships and aircraft. The first member of the entryPath array will be the spawnpoint for the transport, while the last one will be its destination. The last member of the exitPath array is be the place where the transport will be removed from the game. When the transport has reached the destination, it will unload its cargo unless a custom actionFunc has been supplied. Afterwards, the transport will follow the exitPath and leave the map, unless a custom exitFunc has been supplied. actionFunc will be called as actionFunc(Actor transport, Actor[] cargo). exitFunc will be called as exitFunc(Actor transport). Returns a table in which the first value is the transport, and the second a table containing the deployed units.</td></tr>
+<tr><td align="right" width="50%"><strong>LuaTable ReinforceWithTransport(Player owner, string actorType, String[] cargoTypes, CPos[] entryPath, CPos[] exitPath = nil, LuaFunction actionFunc = nil, LuaFunction exitFunc = nil, int dropRange = 3)</strong></td><td>Send reinforcements in a transport. A transport can be a ground unit (APC etc.), ships and aircraft. The first member of the entryPath array will be the spawnpoint for the transport, while the last one will be its destination. The last member of the exitPath array is be the place where the transport will be removed from the game. When the transport has reached the destination, it will unload its cargo unless a custom actionFunc has been supplied. Afterwards, the transport will follow the exitPath and leave the map, unless a custom exitFunc has been supplied. actionFunc will be called as actionFunc(Actor transport, Actor[] cargo). exitFunc will be called as exitFunc(Actor transport). dropRange determines how many cells away the transport will try to land if the actual destination is blocked (if the transport is an aircraft). Returns a table in which the first value is the transport, and the second a table containing the deployed units.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Trigger</th></tr>
 <tr><td align="right" width="50%"><strong>void AfterDelay(int delay, LuaFunction func)</strong></td><td>Call a function after a specified delay. The callback function will be called as func().</td></tr>
@@ -350,6 +350,10 @@ Queue a new transformation.
 <br /><em>Queued Activity</em>
 </td><td>
 Remove the actor from the game, without triggering any death notification.
+</td></tr>
+<tr><td width="50%" align="right"><strong>Player EffectiveOwner { get; }</strong>
+</td><td>
+The effective owner of the actor.
 </td></tr>
 <tr><td width="50%" align="right"><strong>int Facing { get; }</strong>
 </td><td>
@@ -592,10 +596,11 @@ Check whether the factory's production queue that builds this type of actor is c
 <br />
 <b>Requires Traits:</b> ScriptTriggers, ProductionQueue
 </td></tr>
-<tr><td width="50%" align="right"><strong>void Produce(string actorType, string factionVariant = nil)</strong>
+<tr><td width="50%" align="right"><strong>void Produce(string actorType, string factionVariant = nil, string productionType = nil)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Build a unit, ignoring the production queue. The activity will wait if the exit is blocked.
+If productionType is nil or unavailable, then an exit will be selected based on Buildable info.
 <br />
 <b>Requires Trait:</b> Production
 </td></tr>
