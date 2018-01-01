@@ -202,7 +202,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed remaining uses of seconds in support power times (now specified in ticks). [[#14366](https://github.com/OpenRA/OpenRA/pull/14366)]
 * Changed `--check-yaml` utility command / `make test` to not check custom maps by default. [[#14136](https://github.com/OpenRA/OpenRA/pull/14136)]
 * Changed macOS builds to 64 bit and updated SDL2 dependency. [[#14378](https://github.com/OpenRA/OpenRA/pull/14378)]
-* Refactored order interaction with targets. [[#13995](https://github.com/OpenRA/OpenRA/pull/13995), [#14189](https://github.com/OpenRA/OpenRA/pull/14189), [#14295](https://github.com/OpenRA/OpenRA/pull/14295), [#14537](https://github.com/OpenRA/OpenRA/pull/14537), [#14561](https://github.com/OpenRA/OpenRA/pull/14561), [#14558](https://github.com/OpenRA/OpenRA/pull/14558)]
+* Refactored order interaction with targets. [[#13995](https://github.com/OpenRA/OpenRA/pull/13995), [#14189](https://github.com/OpenRA/OpenRA/pull/14189), [#14295](https://github.com/OpenRA/OpenRA/pull/14295), [#14537](https://github.com/OpenRA/OpenRA/pull/14537), [#14561](https://github.com/OpenRA/OpenRA/pull/14561), [#14558](https://github.com/OpenRA/OpenRA/pull/14558), [#14608](https://github.com/OpenRA/OpenRA/pull/14608)]
 * Refactored GPS dot code. [[#14117](https://github.com/OpenRA/OpenRA/pull/14117)]
 * Refactored power-related traits. [[#13998](https://github.com/OpenRA/OpenRA/pull/13998), [#14416](https://github.com/OpenRA/OpenRA/pull/14416)]
 * Removed `PlayerPaletteFromCurrentTileset` trait. [[#13944](https://github.com/OpenRA/OpenRA/pull/13944)]
