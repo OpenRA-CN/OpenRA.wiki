@@ -111,6 +111,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Campaign Changes:
   * Fixed GDI07 secondary objective description. [[#14344](https://github.com/OpenRA/OpenRA/pull/14344)]
   * Fixed Chinooks not being removed in Nod04b. [[#14593](https://github.com/OpenRA/OpenRA/pull/14593)]
+  * Fixed Chinook unloading mid-air and not being removed in Nod05. [[#14617](https://github.com/OpenRA/OpenRA/pull/14617)]
+  * Fixed GDI base being on low power in Nod05. [[#14617](https://github.com/OpenRA/OpenRA/pull/14617)]
   * Fixed reinforcements in Nod06a not playing a notification. [[#14354](https://github.com/OpenRA/OpenRA/pull/14354)]
   * Removed enemy airstrike from Normal difficulty on Nod06a. [[#14343](https://github.com/OpenRA/OpenRA/pull/14343)]
 * Balance Changes:
