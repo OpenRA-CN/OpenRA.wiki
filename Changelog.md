@@ -79,7 +79,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * Fixed outdated weapon definitions on maps Monster Tank Madness and Survival 02. [[#14317](https://github.com/OpenRA/OpenRA/pull/14317)]
   * Fixed waypoints on Survival 01 and Evacuation, which also fixed the latter not ending. [[#14452](https://github.com/OpenRA/OpenRA/pull/14452)]
 * Balancing:
-  * All unit heath and damage amounts have been scaled by 100 to reduce calculation errors. [[#14301](https://github.com/OpenRA/OpenRA/pull/14301)]
+  * All unit health and damage amounts have been scaled by 100 to reduce calculation errors. [[#14301](https://github.com/OpenRA/OpenRA/pull/14301)]
   * Reduced damage to structures from exploding barrels. [[#14314](https://github.com/OpenRA/OpenRA/pull/14314)]
   * Units will no longer target units revealed by the GPS Satellite. [[#14117](https://github.com/OpenRA/OpenRA/pull/14117)]
   * Disabled Tesla Coils no longer detect stealthed units. [[#14370](https://github.com/OpenRA/OpenRA/pull/14370)]
@@ -117,7 +117,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * Removed enemy airstrike from Normal difficulty on Nod06a. [[#14343](https://github.com/OpenRA/OpenRA/pull/14343)]
 * Balance Changes:
   * Advanced base defenses and Communcation Center / Temple of Nod no longer detect stealth while low power. [[#14368](https://github.com/OpenRA/OpenRA/pull/14368)]
-  * All unit heath and damage amounts have been scaled by 100 to reduce calculation errors. [[#14448](https://github.com/OpenRA/OpenRA/pull/14448)]
+  * All unit health and damage amounts have been scaled by 100 to reduce calculation errors. [[#14448](https://github.com/OpenRA/OpenRA/pull/14448)]
 
 **Dune 2000**
 -------
@@ -142,7 +142,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * Changes tooltips to match the original game. [[#14403](https://github.com/OpenRA/OpenRA/pull/14403)]
 * Balance Changes:
   * Building upgrades no longer require a Construction Yard. [[#14433](https://github.com/OpenRA/OpenRA/pull/14433)]
-  * All unit heath and damage amounts have been scaled by 10 to reduce calculation errors. [[#14461](https://github.com/OpenRA/OpenRA/pull/14461)]
+  * All unit health and damage amounts have been scaled by 10 to reduce calculation errors. [[#14461](https://github.com/OpenRA/OpenRA/pull/14461)]
 
 
 **Engine/Modding**
