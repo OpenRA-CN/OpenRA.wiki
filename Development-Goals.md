@@ -15,15 +15,12 @@ The following list is a work in progress, and may be out of date.
 ### Gameplay features
 
 - Properly handle game desynchronization events, displaying an ingame UI instead of throwing an exception.
-- Add support for a global chat system that can be accessed from anywhere in the game.
 
 ### Modding / engine features
 
 - Moving the generic RTS gameplay code from the Mods.RA assembly into Mods.Common.
-- Add support for loading 'oramod' packages from the support directory for thirdparty mods.
 - Renaming game-specific trait names (such as IronCurtain or Chronoshift) to generic names (such as Shield or Teleport). [[#6336](https://github.com/OpenRA/OpenRA/issues/6336)]
 - Moving file parsers for assets and asset containers into mod code to allow other projects to implement their own file types.
-- Move the mod-specific asset installation code into our common mod chooser.
 - Improve support for map scripting by exposing more useful gameplay features to the lua scripts.
 
 ### Tiberian Dawn and Red Alert
