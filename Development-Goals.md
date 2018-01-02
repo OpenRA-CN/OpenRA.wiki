@@ -12,17 +12,6 @@ The core development team has a number of long-term goals, which have been plann
 
 The following list is a work in progress, and may be out of date.
 
-### Gameplay features
-
-- Properly handle game desynchronization events, displaying an ingame UI instead of throwing an exception.
-
-### Modding / engine features
-
-- Moving the generic RTS gameplay code from the Mods.RA assembly into Mods.Common.
-- Renaming game-specific trait names (such as IronCurtain or Chronoshift) to generic names (such as Shield or Teleport). [[#6336](https://github.com/OpenRA/OpenRA/issues/6336)]
-- Moving file parsers for assets and asset containers into mod code to allow other projects to implement their own file types.
-- Improve support for map scripting by exposing more useful gameplay features to the lua scripts.
-
 ### Tiberian Dawn and Red Alert
 
 These mods are now essentially feature-complete for multiplayer gaming.  The focus for these mods is now:
@@ -38,7 +27,3 @@ Our eventual goal is for our D2K mod to be a faithful thematic recreation of the
 ### Tiberian Sun / Red Alert 2
 
 The next major step in OpenRA is to add support for the "second generation" Westwood games.  This has been a major effort, and will continue for the foreseeable future.  The current focus is exclusively towards Tiberian Sun while we implement the low-level components, but Red Alert 2 will be feasible once this work has been completed.
-
-- Add support for TS/RA2 tilesets and height-mapped terrain [[#5350](https://github.com/OpenRA/OpenRA/issues/5350)]
-- Rewrite the graphics renderer to support the depth-buffer manipulation required by TS/RA2.
-- Implement support for actor-specific logic (subterranean units, laser walls, gates, etc).
