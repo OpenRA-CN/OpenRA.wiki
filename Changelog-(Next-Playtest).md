@@ -14,6 +14,8 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 
 **Tiberian Dawn**
 -------
+* Balance Changes:
+  * Reduced the value of civilians to 10 to avoid too high XP awards. [[#14630](https://github.com/OpenRA/OpenRA/pull/14630)]
 
 **Dune 2000**
 -------
