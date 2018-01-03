@@ -2,3 +2,22 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Next Release**
 -------------------------
+
+**General Improvements**
+-------
+
+**AI Improvements**
+-------
+
+**Red Alert**
+-------
+
+**Tiberian Dawn**
+-------
+
+**Dune 2000**
+-------
+
+
+**Engine/Modding**
+-------
