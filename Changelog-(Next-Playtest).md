@@ -11,6 +11,8 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 
 **Red Alert**
 -------
+* Campaign fixes:
+  * Fixed soviet Tech Center being attacked automatically in both allies06 missions. [[#14631](https://github.com/OpenRA/OpenRA/pull/14631)]
 
 **Tiberian Dawn**
 -------
