@@ -8,6 +8,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 
 **AI Improvements**
 -------
+* Added MCVs to the AI protection logic. [[#14637](https://github.com/OpenRA/OpenRA/pull/14637)]
 
 **Red Alert**
 -------
