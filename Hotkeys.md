@@ -128,7 +128,7 @@ _with units selected_
 
 | Action | Keyboard / Mouse |
 | -------------: | :-----------: |
-| Pause | <kbd>Pause</kbd> |
+| Pause/Play | <kbd>Pause</kbd> |
 | Slow speed | <kbd>F5</kbd> |
 | Regular speed | <kbd>F6</kbd> |
 | Fast speed | <kbd>F7</kbd> |
