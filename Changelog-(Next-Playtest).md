@@ -26,5 +26,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 **Dune 2000**
 -------
 
+* Removed "Mission Aborted" sound when leaving a game. [[#14677](https://github.com/OpenRA/OpenRA/pull/14677)]
+
 **Engine/Modding**
 -------
