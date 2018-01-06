@@ -5,6 +5,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 
 **General Improvements**
 -------
+* Fixed crash when the mouse-overed support power loses all instances. [[#14650](https://github.com/OpenRA/OpenRA/pull/14650)]
 
 **AI Improvements**
 -------
