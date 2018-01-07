@@ -13,6 +13,8 @@ You can also run a server on a [RaspberryPi](https://github.com/OpenRA/OpenRA/wi
 
 If you want to setup multiple auto-updating release, playtest or bleed game servers which run in separate screen sessions, have a look at [ihptru's script](https://github.com/ihptru/OpenRA-Servers-AutoUpdating).
 
+Server operators should request access to the https://github.com/orgs/OpenRA/teams/server-hosts so that they can be notified of important changes and participate in server-related discussion.  Members of this team will also show the OpenRA organization on their GitHub profile, recognizing their contribution to the community.
+
 ### Forwarding ports
 
 To enable players to connect to your server over the internet, you have to make sure to configure your firewall appropriately. With regular home routers, this usually means enabling port-forwarding. The server uses TCP port 1234 by default. For the necessary steps to enable port-forwarding on your equipment, consult the user manual of your router. Unfortunately there are far too many different router models out there, so we cannot give you any more help than that.
