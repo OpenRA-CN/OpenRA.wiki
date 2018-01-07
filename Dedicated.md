@@ -1,6 +1,3 @@
-[This page pertains to versions of OpenRA released in 2016 or later. <br/> For releases up to release-20151224, please have a look at [an older version of this page](
-https://github.com/OpenRA/OpenRA/wiki/Dedicated/f06b31865cc358b4f8602916023c4c837386a068)]
-
 OpenRA has a separate dedicated server which:
 
 * Is a console program (i.e. does not use a GUI).
@@ -39,9 +36,6 @@ Create the file `motd.txt` in the OpenRA Support Directory:
 * Windows: `My Documents\OpenRA\motd.txt`
 * Mac OSX: `~/Library/Application Support/OpenRA/motd.txt`
 * Linux: `~/.openra/motd.txt`
-
-### Synchronizing maps
-In contrast with older releases, it is no longer necessary to have maps locally installed on your server for people to play them. Just install OpenRA and start a server. People will be able to play all maps that are available on the [Resource Center](http://resource.openra.net).
 
 ### Problems
 Search for dedicated server related [bug reports](https://github.com/OpenRA/OpenRA/labels/Dedicated).
