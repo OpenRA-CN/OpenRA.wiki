@@ -13,7 +13,7 @@ You can also run a server on a [RaspberryPi](https://github.com/OpenRA/OpenRA/wi
 
 If you want to setup multiple auto-updating release, playtest or bleed game servers which run in separate screen sessions, have a look at [ihptru's script](https://github.com/ihptru/OpenRA-Servers-AutoUpdating).
 
-Server operators should request access to the https://github.com/orgs/OpenRA/teams/server-hosts so that they can be notified of important changes and participate in server-related discussion.  Members of this team will also show the OpenRA organization on their GitHub profile, recognizing their contribution to the community.
+Server operators should request access to the [Server Hosts](https://github.com/orgs/OpenRA/teams/server-hosts) team to stay up to date with important changes, and to participate in server-related discussion.  Members of this team will also show the OpenRA organization on their GitHub profile, recognizing their contribution to the community.
 
 ### Forwarding ports
 
