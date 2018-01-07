@@ -1,4 +1,4 @@
-As of release-20110511, this is the official coding standard, which should be used as part of the process for reviewing patches. It is based on the [.NET conventions](http://msdn.microsoft.com/en-us/library/czefa0ke), which should be consulted where guidelines are missing here. You should use [StyleCop](https://stylecop.codeplex.com/) or the OpenRA.Utility `--check-code-style` command to check your code prior to submission.  Our automated test suite will fail if your code contains style violations.
+This page outlines OpenRA's coding standard, which is based on the [.NET conventions](http://msdn.microsoft.com/en-us/library/czefa0ke). Please consult the .NET conventions for any points that are not covered here. You should use [StyleCop](https://stylecop.codeplex.com/) or the OpenRA.Utility `--check-code-style` command to check your code prior to submission.  Our automated test suite will fail if your code contains style violations.
 
 For your convenience this repository supports [EditorConfig](http://editorconfig.org/) to set up source code editors according to this projects format convention.
 
