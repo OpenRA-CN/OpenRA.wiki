@@ -13,13 +13,13 @@ For your convenience this repository supports [EditorConfig](http://editorconfig
   * Private variable names are camelCase
   * Public variable names are PascalCase.
 * Keep functions short, and return early instead of nesting conditionals.
-* Braces around code blocks should reside on their own line, and should be omitted if the block contains a single statement (applies to each block separately for if-else statements).  The exception to this rule is when there is a short statement (such as a property definition) where the entire statement can reside on a single line.
+* Fields should be declared `readonly` if they are initialized in the constructor and then not expected to change.
+* Braces around code blocks should reside on their own line, and should be omitted if the block contains a single statement (applies to each block separately for if-else statements).  The two exceptions to this rule are when there is a short statement (such as a property definition) where the entire statement can reside on a single line, or where the inner statement uses braces in which case all outer blocks should also include braces.
 * Avoid excessive parenthesis around calculations.  StyleCop will flag this error.
 * Include a single space around binary operators. StyleCop will flag this error.
 * Do not explicitly declare `private` methods. Methods are private by default in C#.
 * Don't use excessive xml documentation. A short `/// <summary />` is usually sufficient.  If you find that you need to explain what each of your parameters does, then you should consider renaming the parameters or splitting the function into smaller chunks.
 * Comments go on the line above what you want to comment on.
-* Avoid unnecessary trait lookups by using `TraitOrDefault<MyTrait>` and a null check instead of `HasTrait<MyTrait>` followed by `Trait<MyTrait>` query.
 
 ## Additional Details
 
