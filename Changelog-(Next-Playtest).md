@@ -26,6 +26,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 **Dune 2000**
 -------
 * Fixed a crash in mission Harkonnen 5. [[#14678](https://github.com/OpenRA/OpenRA/pull/14678)]
+* Fixed that upgrades were enabled in all 2nd missions. [[#14658](https://github.com/OpenRA/OpenRA/pull/14658)]
 * Removed "Mission Aborted" sound when leaving a game. [[#14677](https://github.com/OpenRA/OpenRA/pull/14677)]
 
 **Engine/Modding**
