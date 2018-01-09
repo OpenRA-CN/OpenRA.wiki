@@ -7,6 +7,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 -------
 * Fixed crash when the mouse-overed support power loses all instances. [[#14650](https://github.com/OpenRA/OpenRA/pull/14650)]
 * Fixed actors flickering on transition between visible and frozen under fog. [[#14666](https://github.com/OpenRA/OpenRA/pull/14666)]
+* Fixed server list in the match lobby not refreshing when being switched to. [[#14646](https://github.com/OpenRA/OpenRA/pull/14646)]
 * Changed all access to web services to use HTTPS. [[#14669](https://github.com/OpenRA/OpenRA/pull/14669)]
 
 **AI Improvements**
