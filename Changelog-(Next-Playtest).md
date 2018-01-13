@@ -5,6 +5,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 
 **General Improvements**
 -------
+* Fixed UI time/color for queues unaffected by low power. [[#14702](https://github.com/OpenRA/OpenRA/pull/14702)]
 * Fixed crash when the mouse-overed support power loses all instances. [[#14650](https://github.com/OpenRA/OpenRA/pull/14650)]
 * Fixed actors flickering on transition between visible and frozen under fog. [[#14666](https://github.com/OpenRA/OpenRA/pull/14666)]
 * Fixed multiplayer desync when using /kill and /dispose commands. [[#14705](https://github.com/OpenRA/OpenRA/pull/14705)]
