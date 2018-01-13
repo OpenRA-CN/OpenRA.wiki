@@ -29,6 +29,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 
 **Dune 2000**
 -------
+* Fixed primary building flag not working properly. [[#14700](https://github.com/OpenRA/OpenRA/pull/14700)]
 * Fixed a crash in mission Harkonnen 5. [[#14678](https://github.com/OpenRA/OpenRA/pull/14678)]
 * Fixed that upgrades were enabled in all 2nd missions. [[#14658](https://github.com/OpenRA/OpenRA/pull/14658)]
 * Fixed that upgrades were speed up by additional buildings. [[#14701](https://github.com/OpenRA/OpenRA/pull/14701)]
