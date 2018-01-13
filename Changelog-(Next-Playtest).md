@@ -6,6 +6,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 **General Improvements**
 -------
 * Fixed bogus sell values and other potential issues with high actor hitpoints. [[#14651](https://github.com/OpenRA/OpenRA/pull/14651)]
+* Fixed `ProduceActorPower` not caring about `PrimaryBuilding`. [[#14661](https://github.com/OpenRA/OpenRA/pull/14661)]
 * Fixed UI time/color for queues unaffected by low power. [[#14702](https://github.com/OpenRA/OpenRA/pull/14702)]
 * Fixed crash when the mouse-overed support power loses all instances. [[#14650](https://github.com/OpenRA/OpenRA/pull/14650)]
 * Fixed actors flickering on transition between visible and frozen under fog. [[#14666](https://github.com/OpenRA/OpenRA/pull/14666)]
@@ -37,6 +38,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 * Fixed missing production bar on the High-tech Factory. [[#14682](https://github.com/OpenRA/OpenRA/pull/14682)]
 * Fixed the armor type of several structures. [[#14690](https://github.com/OpenRA/OpenRA/pull/14690)]
 * Fixed that walls were always visible through through the fog of war. [[#14683](https://github.com/OpenRA/OpenRA/pull/14683)]
+* Added `PrimaryBuilding` to palaces. [[#14661](https://github.com/OpenRA/OpenRA/pull/14661)]
 * Removed "Mission Aborted" sound when leaving a game. [[#14677](https://github.com/OpenRA/OpenRA/pull/14677)]
 
 **Engine/Modding**
