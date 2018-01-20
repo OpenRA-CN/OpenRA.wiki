@@ -1,6 +1,6 @@
 This is an experiment in getting reasonable play out of the absolute minimum amount of machinery. That makes it almost exactly opposite to the abandoned [[Gecko AI]] project, which is a comprehensive scriptable AI. HackyAI shares a lot of ideas with the original RA bots. Everyone is welcome to contribute hacks to improve it, of course.
 
-However, all additions, improvements and tweaks should follow code style standards and [[AI Development Guidelines]].
+However, all improvements and tweaks should follow code style standards and [[AI Development Guidelines]].
 
 ## Basic behavior
 
