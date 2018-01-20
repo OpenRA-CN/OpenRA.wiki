@@ -36,3 +36,4 @@ The most notable ones include:
 * Team coordination: The AI should be able to share information with its teammates, and react to their circumstances.
 This includes both human and AI players.
 * Use of mod specific buildings and units, such as spies, engineers and thumpers.
+* Precise economic management. So that AI is aware of it's resources and is able to reallocate them as needed. 
