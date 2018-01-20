@@ -34,6 +34,7 @@
 * **[[Compiling]]**
 * [[Hacking]]
 * [[Coding Standard]] :scroll:
+* [[AI Development Guidelines]]
 * [[Branches and Releases]] :calendar: 
 * [[Release Checklist|Playtest or Release Checklist]] :white_check_mark:
 * [[Sequences]]
