@@ -21,6 +21,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 **Red Alert**
 -------
 * Fixed that mechanics didn't auto-repair most vehicles. [[#14663](https://github.com/OpenRA/OpenRA/pull/14663)]
+* Fixed that flamers sometimes explode with a wrong explosion type. [[#14751](https://github.com/OpenRA/OpenRA/pull/14751)]
 * Campaign fixes:
   * Fixed soviet Tech Center being attacked automatically in both allies06 missions. [[#14631](https://github.com/OpenRA/OpenRA/pull/14631)]
 
