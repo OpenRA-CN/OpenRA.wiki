@@ -24,6 +24,8 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 * Fixed that flamers sometimes explode with a wrong explosion type. [[#14751](https://github.com/OpenRA/OpenRA/pull/14751)]
 * Campaign fixes:
   * Fixed soviet Tech Center being attacked automatically in both allies06 missions. [[#14631](https://github.com/OpenRA/OpenRA/pull/14631)]
+* Balance Changes:
+  * Minimum range of Artillery and V2 Rocket Launcher reduced to 4 cells. [[#14753](https://github.com/OpenRA/OpenRA/pull/14753)]
 
 **Tiberian Dawn**
 -------
