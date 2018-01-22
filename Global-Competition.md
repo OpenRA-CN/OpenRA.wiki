@@ -1,4 +1,4 @@
-**[TD - Jan 15th 2018 - 1v1 League](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=20371)
+**[TD - Jan 15th 2018 - 1v1 League](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=20371)**
 * Version: release-20171014
 * Cast: [ZxGanon](https://www.twitch.tv/zxganon_)
 * Co-casters: Borgmo
