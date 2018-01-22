@@ -1,3 +1,9 @@
+**[TD - Jan 15th 2018 - 1v1 League]
+* for details read (http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=20371)
+* Version: release-20171014
+* Cast: [ZxGanon](https://www.twitch.tv/zxganon_)
+* Co-casters: Borgmo
+
 **[RA - Nov 18th 2017, NoobMapMaker's The Dark Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=20354)**
 * [Mirror (contains all maps, replays and forum thread copies)](http://openra.mine.nu/mIRROR/ora_replays/The_Dark_Tournament/)
 * Version: release-20171014
