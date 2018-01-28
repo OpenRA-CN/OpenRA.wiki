@@ -6,6 +6,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 **General Improvements**
 -------
 * Fixed chat notification sound getting louder over time under certain circumstances. [[#14765](https://github.com/OpenRA/OpenRA/pull/14765)]
+* Fixed Actions/min statistic not working properly. [[#14764](https://github.com/OpenRA/OpenRA/pull/14764)]
 * Fixed bogus sell values and other potential issues with high actor hitpoints. [[#14651](https://github.com/OpenRA/OpenRA/pull/14651)]
 * Fixed `ProduceActorPower` not caring about `PrimaryBuilding`. [[#14661](https://github.com/OpenRA/OpenRA/pull/14661)]
 * Fixed UI time/color for queues unaffected by low power. [[#14702](https://github.com/OpenRA/OpenRA/pull/14702)]
