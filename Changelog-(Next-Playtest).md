@@ -17,6 +17,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 * Fixed server list in the match lobby not refreshing when being switched to. [[#14646](https://github.com/OpenRA/OpenRA/pull/14646)]
 * Changed all access to web services to use HTTPS. [[#14669](https://github.com/OpenRA/OpenRA/pull/14669)]
 
+
 **AI Improvements**
 -------
 * Added MCVs to the AI protection logic. [[#14637](https://github.com/OpenRA/OpenRA/pull/14637)]
@@ -33,6 +34,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 **Tiberian Dawn**
 -------
 * Removed the helicopter `ReturnToBase` notice from command bar deploy description. [[#14649](https://github.com/OpenRA/OpenRA/pull/14649)]
+* Fixed flashing of command bar deploy button in connection with aircraft. [[#14730](https://github.com/OpenRA/OpenRA/pull/14730)]
 * Balance Changes:
   * Reduced the value of civilians to 10 to avoid too high XP awards. [[#14630](https://github.com/OpenRA/OpenRA/pull/14630)]
   * Decreased the damage of APCs and increased the health of Obelisks. [[#14728](https://github.com/OpenRA/OpenRA/pull/14728)]
