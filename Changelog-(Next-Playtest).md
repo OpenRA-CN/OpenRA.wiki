@@ -15,6 +15,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 * Fixed actors flickering on transition between visible and frozen under fog. [[#14666](https://github.com/OpenRA/OpenRA/pull/14666)]
 * Fixed multiplayer desync when using /kill and /dispose commands. [[#14705](https://github.com/OpenRA/OpenRA/pull/14705)]
 * Fixed server list in the match lobby not refreshing when being switched to. [[#14646](https://github.com/OpenRA/OpenRA/pull/14646)]
+* Fixed husks not showing an owner row in the tooltip. [[#14780](https://github.com/OpenRA/OpenRA/pull/14780)]
 * Changed all access to web services to use HTTPS. [[#14669](https://github.com/OpenRA/OpenRA/pull/14669)]
 
 
