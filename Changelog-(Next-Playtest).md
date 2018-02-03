@@ -7,6 +7,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 -------
 * Fixed potential lobby crashes and in-game issues related to orders. [[#14748](https://github.com/OpenRA/OpenRA/pull/14748)]
 * Fixed chat notification sound getting louder over time under certain circumstances. [[#14765](https://github.com/OpenRA/OpenRA/pull/14765)]
+* Fixed missing click sounds for observer statistic hotkeys. [[#14779](https://github.com/OpenRA/OpenRA/pull/14779)]
 * Fixed Actions/min statistic not working properly. [[#14764](https://github.com/OpenRA/OpenRA/pull/14764)]
 * Fixed bogus sell values and other potential issues with high actor hitpoints. [[#14651](https://github.com/OpenRA/OpenRA/pull/14651)]
 * Fixed `ProduceActorPower` not caring about `PrimaryBuilding`. [[#14661](https://github.com/OpenRA/OpenRA/pull/14661)]
