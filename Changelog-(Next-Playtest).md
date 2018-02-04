@@ -5,6 +5,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 
 **General Improvements**
 -------
+* Fixed that switching to server in another mod would leave you on the main menu. [[#14783](https://github.com/OpenRA/OpenRA/pull/14783)]
 * Fixed that game could be unpaused after it had ended. [[#14778](https://github.com/OpenRA/OpenRA/pull/14778)]
 * Fixed a crash triggered by orders targeting an actor that just died. [[#14781](https://github.com/OpenRA/OpenRA/pull/14781)]
 * Fixed potential lobby crashes and in-game issues related to orders. [[#14748](https://github.com/OpenRA/OpenRA/pull/14748)]
