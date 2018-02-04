@@ -29,6 +29,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 
 **Red Alert**
 -------
+* Updated map pool. See here for details: [[#14768](https://github.com/OpenRA/OpenRA/pull/14768)]
 * Fixed that mechanics didn't auto-repair most vehicles. [[#14663](https://github.com/OpenRA/OpenRA/pull/14663)]
 * Fixed that flamers sometimes explode with a wrong explosion type. [[#14751](https://github.com/OpenRA/OpenRA/pull/14751)]
 * Campaign fixes:
