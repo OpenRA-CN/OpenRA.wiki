@@ -6,6 +6,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 **General Improvements**
 -------
 * Fixed that game could be unpaused after it had ended. [[#14778](https://github.com/OpenRA/OpenRA/pull/14778)]
+* Fixed a crash triggered by orders targeting an actor that just died. [[#14781](https://github.com/OpenRA/OpenRA/pull/14781)]
 * Fixed potential lobby crashes and in-game issues related to orders. [[#14748](https://github.com/OpenRA/OpenRA/pull/14748)]
 * Fixed chat notification sound getting louder over time under certain circumstances. [[#14765](https://github.com/OpenRA/OpenRA/pull/14765)]
 * Fixed missing click sounds for observer statistic hotkeys. [[#14779](https://github.com/OpenRA/OpenRA/pull/14779)]
