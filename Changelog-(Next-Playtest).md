@@ -59,6 +59,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 * Fixed Fremen, Saboteurs and Death Hand missiles spawning at palaces of other factions. [[#14722](https://github.com/OpenRA/OpenRA/pull/14722)]
 * Added `PrimaryBuilding` to palaces. [[#14661](https://github.com/OpenRA/OpenRA/pull/14661)]
 * Removed "Mission Aborted" sound when leaving a game. [[#14677](https://github.com/OpenRA/OpenRA/pull/14677)]
+* Seperated Imperial and Harkonnen Sardaukars. [[#14786](https://github.com/OpenRA/OpenRA/pull/14786)]
 
 **Engine/Modding**
 -------
