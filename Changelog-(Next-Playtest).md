@@ -56,6 +56,7 @@ This is the **changelog for the next playtest**, not the changelog for [the curr
 * Fixed missing production bar on the High-tech Factory. [[#14682](https://github.com/OpenRA/OpenRA/pull/14682)]
 * Fixed the armor type of several structures. [[#14690](https://github.com/OpenRA/OpenRA/pull/14690)]
 * Fixed that walls were always visible through through the fog of war. [[#14683](https://github.com/OpenRA/OpenRA/pull/14683)]
+* Fixed Fremen, Saboteurs and Death Hand missiles spawning at palaces of other factions. [[#14722](https://github.com/OpenRA/OpenRA/pull/14722)]
 * Added `PrimaryBuilding` to palaces. [[#14661](https://github.com/OpenRA/OpenRA/pull/14661)]
 * Removed "Mission Aborted" sound when leaving a game. [[#14677](https://github.com/OpenRA/OpenRA/pull/14677)]
 
