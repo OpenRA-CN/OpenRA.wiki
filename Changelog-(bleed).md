@@ -21,3 +21,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Engine/Modding**
 -------
+* Made `AttackSuicides` coditional. [[#14759](https://github.com/OpenRA/OpenRA/pull/14759)]
