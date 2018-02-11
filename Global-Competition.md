@@ -1,3 +1,10 @@
+**[RA - Feb 10 2018 - Foretaste Tournament](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=20424)**
+* Version: playtest-20180208
+* Cast: [Lorrydriver](https://www.twitch.tv/lorrydriverora), [FiveAces](https://www.youtube.com/user/CovertFlobert)
+* Players: 10
+* Prizes: $325
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Smitty
+
 **[TD - Jan 15th 2018 - 1v1 League](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=20371)**
 * Version: release-20171014
 * Cast: [ZxGanon](https://www.twitch.tv/zxganon_)
@@ -15,6 +22,13 @@
 * VOD: [youtube playlist](https://www.youtube.com/watch?v=8b9Zkefm-_w&list=PLeCJTn9ZGN2vZ4f6gS4Y4uNzRzu1owI6B)
 * ![gold](http://i.imgur.com/P1sxEnN.png) ![netherland](http://i.imgur.com/qfjyKAh.png
 ) Gatekeeper
+
+**[RA - March-June 2017, 1v1 Red Alert Global League (RAGL) Season 4](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=20271)**
+* Support: Blackened, .1, netnazgul
+* Version: release-20170527, release-20171014
+* Players: 67
+* Prizes: $253, 400 Kel
+* ![master](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) LorryDriver
 
 **[RA - July 2017, Hecthor Doomhammer's Red Alert 1 vs 1 Tournament 2017](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=20154)**
 * [Brackets](http://challonge.com/DoomyRedAlertTourney2017)
