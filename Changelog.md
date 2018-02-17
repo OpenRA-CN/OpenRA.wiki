@@ -141,6 +141,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed missing Harkonnen palace death hand launch animation. [[#13874](https://github.com/OpenRA/OpenRA/pull/13874)]
 * Fixed incorrect background for the in-game client tooltip. [[#14628](https://github.com/OpenRA/OpenRA/pull/14628)]
 * Fixed missing production progress bar on the High-tech Factory. [[#14682](https://github.com/OpenRA/OpenRA/pull/14682)]
+* Fixed Death Hand missiles spawning at palaces of other factions. [[#14722](https://github.com/OpenRA/OpenRA/pull/14722), [#14793](https://github.com/OpenRA/OpenRA/pull/14793), [#14826](https://github.com/OpenRA/OpenRA/pull/14826)]
+* Fixed Fremen and Saboteurs spawning at Harkonnen and Corrino palaces. [[#14722](https://github.com/OpenRA/OpenRA/pull/14722), [#14793](https://github.com/OpenRA/OpenRA/pull/14793), [#14826](https://github.com/OpenRA/OpenRA/pull/14826)]
 * Fixed walls being visible through through the fog of war. [[#14683](https://github.com/OpenRA/OpenRA/pull/14683)]
 * Improved destroyed vehicle tooltips. [[#14401](https://github.com/OpenRA/OpenRA/pull/14401)]
 * Improved selection box sizes for several buildings. [[#14405](https://github.com/OpenRA/OpenRA/pull/14405)]
