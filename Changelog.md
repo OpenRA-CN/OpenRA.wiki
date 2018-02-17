@@ -65,7 +65,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 **General Improvements**
 -------
-* Fixed dead vehicle husks disappearing when a player surrenders. [[#13276](https://github.com/OpenRA/OpenRA/pull/13276)]
+* Fixed dead vehicle husks disappearing when a player surrenders. [[#13276](https://github.com/OpenRA/OpenRA/pull/13276), [#14804](https://github.com/OpenRA/OpenRA/pull/14804)]
 * Fixed helicopters facing the center of a building instead of the position it is targeting. [[#14180](https://github.com/OpenRA/OpenRA/pull/14180)]
 * Fixed players retaining their team affiliation when switching to a spectator in the lobby. [[#14213](https://github.com/OpenRA/OpenRA/pull/14213)]
 * Fixed "Unit Ready" notification playing when a production structure is sold while waiting to produce a unit. [[#14221](https://github.com/OpenRA/OpenRA/pull/14221)]
