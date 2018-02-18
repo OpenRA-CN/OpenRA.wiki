@@ -130,6 +130,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * All unit health and damage amounts have been scaled by 100 to reduce calculation errors. [[#14448](https://github.com/OpenRA/OpenRA/pull/14448), [#14651](https://github.com/OpenRA/OpenRA/pull/14651)]
   * Reduced the value of civilians to 10 to avoid too high XP awards. [[#14630](https://github.com/OpenRA/OpenRA/pull/14630)]
   * Decreased the damage of APCs and increased the health of Obelisks. [[#14728](https://github.com/OpenRA/OpenRA/pull/14728)]
+  * Increased build time of APCs. [[#14829](https://github.com/OpenRA/OpenRA/pull/14829)]
 
 **Dune 2000**
 -------
