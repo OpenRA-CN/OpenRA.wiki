@@ -18,7 +18,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Dune 2000**
 -------
-
+* Added Ordos mission 5. [[#14798](https://github.com/OpenRA/OpenRA/pull/14798)]
 
 **Engine/Modding**
 -------
