@@ -21,4 +21,5 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Engine/Modding**
 -------
+* Added `IsPlayerPalette` support to `Bullet`, `Missile` and `GravityBomb`. [[#14818](https://github.com/OpenRA/OpenRA/pull/14818)]
 * Made `AttackSuicides` coditional. [[#14759](https://github.com/OpenRA/OpenRA/pull/14759)]
