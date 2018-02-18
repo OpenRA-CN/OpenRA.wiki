@@ -5,6 +5,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **General Improvements**
 -------
+* Performance and memory optimizations. [[#14754](https://github.com/OpenRA/OpenRA/pull/14754)]
 
 **AI Improvements**
 -------
