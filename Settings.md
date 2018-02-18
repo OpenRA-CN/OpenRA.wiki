@@ -1,4 +1,4 @@
-This documentation is aimed at server administrators. It displays all settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version {DEV_VERSION} of OpenRA.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version {DEV_VERSION} of OpenRA.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=ra`.
 
@@ -9,8 +9,43 @@ All settings can be changed by starting the game via a command-line parameter li
 
 If you create the folder `Support` relative to the OpenRA main directory, everything including settings gets stored there to aid portable installations.
 
+## Debug
+### LongTickThresholdMs
+Amount of time required for triggering perf.log output.
 
+**Default Value:** 1
 
+```yaml
+Debug: 
+	LongTickThresholdMs: 1
+```
+### IgnoreVersionMismatch
+Show incompatible games in server browser.
+
+**Default Value:** False
+
+```yaml
+Debug: 
+	IgnoreVersionMismatch: False
+```
+### CheckVersion
+Check whether a newer version is available online.
+
+**Default Value:** True
+
+```yaml
+Debug: 
+	CheckVersion: True
+```
+### SendSystemInformation
+Allow the collection of anonymous data such as Operating System, .NET runtime, OpenGL version and language settings.
+
+**Default Value:** True
+
+```yaml
+Debug: 
+	SendSystemInformation: True
+```
 
 ## Graphics
 ### Mode
@@ -67,8 +102,16 @@ Disable high resolution DPI scaling on Windows operating systems.
 Graphics: 
 	DisableWindowsDPIScaling: True
 ```
+## Player
+### Name
+Sets the player nickname for in-game and IRC chat.
 
+**Default Value:** Newbie
 
+```yaml
+Player: 
+	Name: Newbie
+```
 ## Server
 ### Name
 Sets the server name.
@@ -123,15 +166,6 @@ Allow users to enable NAT discovery for external IP detection and automatic port
 ```yaml
 Server: 
 	DiscoverNatDevices: False
-```
-### AllowPortForward
-Set this to false to disable UPnP even if compatible devices are found.
-
-**Default Value:** True
-
-```yaml
-Server: 
-	AllowPortForward: True
 ```
 ### NatDiscoveryTimeout
 Time in milliseconds to search for UPnP enabled NAT devices.

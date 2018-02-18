@@ -1,12 +1,11 @@
 This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version {DEV_VERSION} of OpenRA.
 
-* [OpenRA.Mods.Cnc.Effects](#openramodscnceffects)
-  * [GpsDot](#gpsdot)
 * [OpenRA.Mods.Cnc.Traits](#openramodscnctraits)
   * [PlaceSimpleBeacon](#placesimplebeacon)
   * [AttackLeap](#attackleap)
-  * [AttackTesla](#attacktesla)
   * [AttackPopupTurreted](#attackpopupturreted)
+  * [AttackTDGunboatTurreted](#attacktdgunboatturreted)
+  * [AttackTesla](#attacktesla)
   * [ClonesProducedUnits](#clonesproducedunits)
   * [ProductionAirdrop](#productionairdrop)
   * [TiberianSunRefinery](#tiberiansunrefinery)
@@ -16,6 +15,7 @@ This documentation is aimed at modders. It displays all traits with default valu
   * [Disguise](#disguise)
   * [EnergyWall](#energywall)
   * [FrozenUnderFogUpdatedByGps](#frozenunderfogupdatedbygps)
+  * [GpsDot](#gpsdot)
   * [GpsWatcher](#gpswatcher)
   * [HarvesterHuskModifier](#harvesterhuskmodifier)
   * [InfiltrateForCash](#infiltrateforcash)
@@ -38,6 +38,7 @@ This documentation is aimed at modders. It displays all traits with default valu
   * [ChronoshiftPower](#chronoshiftpower)
   * [GpsPower](#gpspower)
   * [IonCannonPower](#ioncannonpower)
+  * [TDGunboat](#tdgunboat)
   * [TSShroudPalette](#tsshroudpalette)
   * [VoxelNormalsPalette](#voxelnormalspalette)
 * [OpenRA.Mods.Cnc.Traits.Render](#openramodscnctraitsrender)
@@ -45,6 +46,7 @@ This documentation is aimed at modders. It displays all traits with default valu
   * [WithDeliveryAnimation](#withdeliveryanimation)
   * [WithDisguisingInfantryBody](#withdisguisinginfantrybody)
   * [WithDockingOverlay](#withdockingoverlay)
+  * [WithEmbeddedTurretSpriteBody](#withembeddedturretspritebody)
   * [WithGunboatBody](#withgunboatbody)
   * [WithLandingCraftAnimation](#withlandingcraftanimation)
   * [WithPermanentInjury](#withpermanentinjury)
@@ -59,16 +61,16 @@ This documentation is aimed at modders. It displays all traits with default valu
   * [HackyAI](#hackyai)
 * [OpenRA.Mods.Common.Commands](#openramodscommoncommands)
   * [ChatCommands](#chatcommands)
+  * [DebugVisualizationCommands](#debugvisualizationcommands)
   * [DevCommands](#devcommands)
   * [HelpCommand](#helpcommand)
   * [PlayerCommands](#playercommands)
-* [OpenRA.Mods.Common.Effects](#openramodscommoneffects)
-  * [Contrail](#contrail)
 * [OpenRA.Mods.Common.Scripting](#openramodscommonscripting)
   * [LuaScript](#luascript)
   * [ScriptTriggers](#scripttriggers)
 * [OpenRA.Mods.Common.Traits](#openramodscommontraits)
   * [AcceptsDeliveredCash](#acceptsdeliveredcash)
+  * [AcceptsDeliveredExperience](#acceptsdeliveredexperience)
   * [Aircraft](#aircraft)
   * [AttackBomber](#attackbomber)
   * [AttackHeli](#attackheli)
@@ -100,13 +102,13 @@ This documentation is aimed at modders. It displays all traits with default valu
   * [Bridge](#bridge)
   * [BridgeHut](#bridgehut)
   * [BridgePlaceholder](#bridgeplaceholder)
-  * [GivesBuildableArea](#givesbuildablearea)
   * [Building](#building)
   * [BuildingInfluence](#buildinginfluence)
   * [Exit](#exit)
   * [FreeActor](#freeactor)
   * [FreeActorWithDelivery](#freeactorwithdelivery)
   * [Gate](#gate)
+  * [GivesBuildableArea](#givesbuildablearea)
   * [GroundLevelBridge](#groundlevelbridge)
   * [LegacyBridgeHut](#legacybridgehut)
   * [LineBuild](#linebuild)
@@ -116,6 +118,7 @@ This documentation is aimed at modders. It displays all traits with default valu
   * [Refinery](#refinery)
   * [RepairableBuilding](#repairablebuilding)
   * [RepairsUnits](#repairsunits)
+  * [RequiresBuildableArea](#requiresbuildablearea)
   * [Reservable](#reservable)
   * [Burns](#burns)
   * [Capturable](#capturable)
@@ -129,19 +132,22 @@ This documentation is aimed at modders. It displays all traits with default valu
   * [CombatDebugOverlay](#combatdebugoverlay)
   * [CommandBarBlacklist](#commandbarblacklist)
   * [ConditionManager](#conditionmanager)
-  * [DisableOnCondition](#disableoncondition)
   * [ExternalCondition](#externalcondition)
   * [GrantCondition](#grantcondition)
+  * [GrantConditionOnAttack](#grantconditiononattack)
   * [GrantConditionOnBotOwner](#grantconditiononbotowner)
   * [GrantConditionOnDamageState](#grantconditionondamagestate)
   * [GrantConditionOnDeploy](#grantconditionondeploy)
-  * [GrantConditionOnDisabled](#grantconditionondisabled)
+  * [GrantConditionOnFaction](#grantconditiononfaction)
   * [GrantConditionOnLineBuildDirection](#grantconditiononlinebuilddirection)
   * [GrantConditionOnMovement](#grantconditiononmovement)
+  * [GrantConditionOnPowerState](#grantconditiononpowerstate)
   * [GrantConditionOnPrerequisite](#grantconditiononprerequisite)
   * [GrantConditionOnTerrain](#grantconditiononterrain)
   * [LineBuildSegmentExternalCondition](#linebuildsegmentexternalcondition)
   * [ProximityExternalCondition](#proximityexternalcondition)
+  * [ToggleConditionOnOrder](#toggleconditiononorder)
+  * [Contrail](#contrail)
   * [Crate](#crate)
   * [CrateAction](#crateaction)
   * [DuplicateUnitCrateAction](#duplicateunitcrateaction)
@@ -157,10 +163,10 @@ This documentation is aimed at modders. It displays all traits with default valu
   * [SupportPowerCrateAction](#supportpowercrateaction)
   * [CreatesShroud](#createsshroud)
   * [Crushable](#crushable)
-  * [CustomSelectionSize](#customselectionsize)
   * [CustomSellValue](#customsellvalue)
   * [DamagedByTerrain](#damagedbyterrain)
   * [DeliversCash](#deliverscash)
+  * [DeliversExperience](#deliversexperience)
   * [Demolishable](#demolishable)
   * [Demolition](#demolition)
   * [DetectCloaked](#detectcloaked)
@@ -223,6 +229,7 @@ This documentation is aimed at modders. It displays all traits with default valu
   * [BaseAttackNotifier](#baseattacknotifier)
   * [ClassicProductionQueue](#classicproductionqueue)
   * [ConquestVictoryConditions](#conquestvictoryconditions)
+  * [DeveloperMode](#developermode)
   * [EnemyWatcher](#enemywatcher)
   * [GrantConditionOnPrerequisiteManager](#grantconditiononprerequisitemanager)
   * [HarvesterAttackNotifier](#harvesterattacknotifier)
@@ -243,10 +250,8 @@ This documentation is aimed at modders. It displays all traits with default valu
   * [Plug](#plug)
   * [Pluggable](#pluggable)
   * [AffectedByPowerOutage](#affectedbypoweroutage)
-  * [CanPowerDown](#canpowerdown)
   * [PowerManager](#powermanager)
   * [Power](#power)
-  * [RequiresPower](#requirespower)
   * [ScalePowerWithHealth](#scalepowerwithhealth)
   * [PowerTooltip](#powertooltip)
   * [ProducibleWithLevel](#produciblewithlevel)
@@ -258,6 +263,7 @@ This documentation is aimed at modders. It displays all traits with default valu
   * [ProximityCapturable](#proximitycapturable)
   * [QuantizeFacingsFromSequence](#quantizefacingsfromsequence)
   * [RejectsOrders](#rejectsorders)
+  * [ReloadAmmoPool](#reloadammopool)
   * [CustomTerrainDebugOverlay](#customterraindebugoverlay)
   * [DrawLineToTarget](#drawlinetotarget)
   * [Repairable](#repairable)
@@ -308,6 +314,7 @@ This documentation is aimed at modders. It displays all traits with default valu
   * [JumpjetActorLayer](#jumpjetactorlayer)
   * [LegacyBridgeLayer](#legacybridgelayer)
   * [LoadWidgetAtGameStart](#loadwidgetatgamestart)
+  * [LobbyPrerequisiteCheckbox](#lobbyprerequisitecheckbox)
   * [MPStartLocations](#mpstartlocations)
   * [MPStartUnits](#mpstartunits)
   * [MapBuildRadius](#mapbuildradius)
@@ -321,7 +328,6 @@ This documentation is aimed at modders. It displays all traits with default valu
   * [PaletteFromPlayerPaletteWithAlpha](#palettefromplayerpalettewithalpha)
   * [PaletteFromRGBA](#palettefromrgba)
   * [PathFinder](#pathfinder)
-  * [PlayerPaletteFromCurrentTileset](#playerpalettefromcurrenttileset)
   * [RadarPings](#radarpings)
   * [ResourceClaimLayer](#resourceclaimlayer)
   * [ResourceLayer](#resourcelayer)
@@ -344,7 +350,7 @@ This documentation is aimed at modders. It displays all traits with default valu
   * [ProvidesRadar](#providesradar)
   * [RadarColorFromTerrain](#radarcolorfromterrain)
 * [OpenRA.Mods.Common.Traits.Render](#openramodscommontraitsrender)
-  * [AutoSelectionSize](#autoselectionsize)
+  * [CashTricklerBar](#cashtricklerbar)
   * [Hovers](#hovers)
   * [LeavesTrails](#leavestrails)
   * [ProductionBar](#productionbar)
@@ -360,6 +366,7 @@ This documentation is aimed at modders. It displays all traits with default valu
   * [SupportPowerChargeBar](#supportpowerchargebar)
   * [TimedConditionBar](#timedconditionbar)
   * [VeteranProductionIconOverlay](#veteranproductioniconoverlay)
+  * [WithAcceptDeliveredCashAnimation](#withacceptdeliveredcashanimation)
   * [WithAttackAnimation](#withattackanimation)
   * [WithAttackOverlay](#withattackoverlay)
   * [WithBridgeSpriteBody](#withbridgespritebody)
@@ -384,6 +391,8 @@ This documentation is aimed at modders. It displays all traits with default valu
   * [WithMakeAnimation](#withmakeanimation)
   * [WithMoveAnimation](#withmoveanimation)
   * [WithMuzzleOverlay](#withmuzzleoverlay)
+  * [WithNukeLaunchAnimation](#withnukelaunchanimation)
+  * [WithNukeLaunchOverlay](#withnukelaunchoverlay)
   * [WithParachute](#withparachute)
   * [WithProductionDoorOverlay](#withproductiondooroverlay)
   * [WithProductionOverlay](#withproductionoverlay)
@@ -400,8 +409,7 @@ This documentation is aimed at modders. It displays all traits with default valu
   * [WithSpriteTurret](#withspriteturret)
   * [WithTextControlGroupDecoration](#withtextcontrolgroupdecoration)
   * [WithTextDecoration](#withtextdecoration)
-  * [WithTurretedAttackAnimation](#withturretedattackanimation)
-  * [WithTurretedSpriteBody](#withturretedspritebody)
+  * [WithTurretAttackAnimation](#withturretattackanimation)
   * [WithVoxelBarrel](#withvoxelbarrel)
   * [WithVoxelBody](#withvoxelbody)
   * [WithVoxelTurret](#withvoxelturret)
@@ -437,30 +445,20 @@ This documentation is aimed at modders. It displays all traits with default valu
   * [WithDeliveryOverlay](#withdeliveryoverlay)
 * [OpenRA.Traits](#openratraits)
   * [DebugPauseState](#debugpausestate)
-  * [DeveloperMode](#developermode)
+  * [Interactable](#interactable)
   * [FixedColorPalette](#fixedcolorpalette)
   * [FrozenActorLayer](#frozenactorlayer)
   * [IndexedPlayerPalette](#indexedplayerpalette)
   * [PlayerColorPalette](#playercolorpalette)
   * [PlayerHighlightPalette](#playerhighlightpalette)
   * [PlayerResources](#playerresources)
+  * [Shroud](#shroud)
   * [Selectable](#selectable)
+  * [DebugVisualizations](#debugvisualizations)
   * [Faction](#faction)
   * [ResourceType](#resourcetype)
   * [ScreenMap](#screenmap)
   * [ScreenShaker](#screenshaker)
-  * [Shroud](#shroud)
-
-## OpenRA.Mods.Cnc.Effects
-
-### GpsDot
-Attach this to actors to render pictograms while hidden.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Image</td><td>gpsdot</td><td>String</td><td>Sprite collection for symbols. </td></tr>
-<tr><td>String</td><td>Infantry</td><td>String</td><td>Sprite used for this actor. </td></tr>
-<tr><td>IndicatorPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
-</table>
 
 ## OpenRA.Mods.Cnc.Traits
 
@@ -483,13 +481,54 @@ Dogs use this attack model.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Speed</td><td>0c426</td><td>1D World Distance</td><td>Leap speed (in units/tick). </td></tr>
 <tr><td>Angle</td><td>56</td><td>1D World Angle</td><td></td></tr>
-<tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
+<tr><td>FacingTolerance</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Collection of String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### AttackPopupTurreted
+Actor's turret rises from the ground before attacking.
+
+Requires traits: [`Building`](#building), [`Turreted`](#turreted), [`WithEmbeddedTurretSpriteBody`](#withembeddedturretspritebody).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>CloseDelay</td><td>125</td><td>Integer</td><td>How many game ticks should pass before closing the actor's turret. </td></tr>
+<tr><td>DefaultFacing</td><td>0</td><td>Integer</td><td></td></tr>
+<tr><td>ClosedDamageMultiplier</td><td>50</td><td>Integer</td><td>The percentage of damage that is received while this actor is closed. </td></tr>
+<tr><td>OpeningSequence</td><td>opening</td><td>String</td><td>Sequence to play when opening. </td></tr>
+<tr><td>ClosingSequence</td><td>closing</td><td>String</td><td>Sequence to play when closing. </td></tr>
+<tr><td>ClosedIdleSequence</td><td>closed-idle</td><td>String</td><td>Idle sequence to play when closed. </td></tr>
+<tr><td>Turrets</td><td>primary</td><td>Collection of String</td><td>Turret names </td></tr>
+<tr><td>Armaments</td><td>primary, secondary</td><td>Collection of String</td><td>Armament names </td></tr>
+<tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
+<tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
+<tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
+<tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
+<tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### AttackTDGunboatTurreted
+Actor has a visual turret used to attack.
+
+Requires traits: [`TDGunboat`](#tdgunboat), [`Turreted`](#turreted).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Turrets</td><td>primary</td><td>Collection of String</td><td>Turret names </td></tr>
+<tr><td>Armaments</td><td>primary, secondary</td><td>Collection of String</td><td>Armament names </td></tr>
+<tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
+<tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
+<tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
+<tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
+<tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -508,27 +547,7 @@ Implements the charge-then-burst attack logic specific to the RA tesla coil.
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
-<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
-</table>
-
-### AttackPopupTurreted
-Actor's turret rises from the ground before attacking.
-
-Requires traits: [`Building`](#building), [`Turreted`](#turreted), [`WithTurretedSpriteBody`](#withturretedspritebody).
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>CloseDelay</td><td>125</td><td>Integer</td><td>How many game ticks should pass before closing the actor's turret. </td></tr>
-<tr><td>DefaultFacing</td><td>0</td><td>Integer</td><td></td></tr>
-<tr><td>ClosedDamageMultiplier</td><td>50</td><td>Integer</td><td>The percentage of damage that is received while this actor is closed. </td></tr>
-<tr><td>OpeningSequence</td><td>opening</td><td>String</td><td>Sequence to play when opening. </td></tr>
-<tr><td>ClosingSequence</td><td>closing</td><td>String</td><td>Sequence to play when closing. </td></tr>
-<tr><td>ClosedIdleSequence</td><td>closed-idle</td><td>String</td><td>Idle sequence to play when closed. </td></tr>
-<tr><td>Armaments</td><td>primary, secondary</td><td>Collection of String</td><td>Armament names </td></tr>
-<tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
-<tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
-<tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
-<tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
-<tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -548,6 +567,8 @@ Deliver the unit in production via skylift.
 <tr><td>ReadyAudio</td><td>Reinforce</td><td>String</td><td></td></tr>
 <tr><td>ActorType</td><td>c17</td><td>String</td><td>Cargo aircraft used for delivery. Must have the `Aircraft` trait. </td></tr>
 <tr><td>Produces</td><td><em>(required)</em></td><td>Collection of String</td><td>e.g. Infantry, Vehicles, Aircraft, Buildings </td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### TiberianSunRefinery
@@ -559,6 +580,7 @@ Requires trait: [`WithSpriteBody`](#withspritebody).
 <tr><td>IsDragRequired</td><td>False</td><td>Boolean</td><td>Does the refinery require the harvester to be dragged in? </td></tr>
 <tr><td>DragOffset</td><td>0,0,0</td><td>3D World Vector</td><td>Vector by which the harvester will be dragged when docking. </td></tr>
 <tr><td>DragLength</td><td>0</td><td>Integer</td><td>In how many steps to perform the dragging? </td></tr>
+<tr><td>UseStorage</td><td>True</td><td>Boolean</td><td>Store resources in silos. Adds cash directly without storing if set to false. </td></tr>
 <tr><td>DiscardExcessResources</td><td>False</td><td>Boolean</td><td>Discard resources once silo capacity has been reached. </td></tr>
 <tr><td>ShowTicks</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>TickLifetime</td><td>30</td><td>Integer</td><td></td></tr>
@@ -590,7 +612,10 @@ Requires trait: [`Disguise`](#disguise).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>GenericName</td><td></td><td>String</td><td>An optional generic name (i.e. "Soldier" or "Structure")to be shown to chosen players. </td></tr>
-<tr><td>GenericStancePrefix</td><td>True</td><td>Boolean</td><td>Prefix generic tooltip name with 'Enemy' or 'Allied'. </td></tr>
+<tr><td>GenericStancePrefix</td><td>True</td><td>Boolean</td><td>Prefix generic tooltip name with 'Ally/Neutral/EnemyPrefix'. </td></tr>
+<tr><td>AllyPrefix</td><td>Allied</td><td>String</td><td>Prefix to display in the tooltip for allied units. </td></tr>
+<tr><td>NeutralPrefix</td><td></td><td>String</td><td>Prefix to display in the tooltip for neutral units. </td></tr>
+<tr><td>EnemyPrefix</td><td>Enemy</td><td>String</td><td>Prefix to display in the tooltip for enemy units. </td></tr>
 <tr><td>GenericVisibility</td><td>None</td><td>Stance</td><td>Player stances that the generic name should be shown to. </td></tr>
 <tr><td>ShowOwnerRow</td><td>True</td><td>Boolean</td><td>Show the actor's owner and their faction flag </td></tr>
 <tr><td>Name</td><td></td><td>String</td><td></td></tr>
@@ -603,7 +628,10 @@ Provides access to the disguise command, which makes the actor appear to be anot
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
 <tr><td>DisguisedCondition</td><td></td><td>String</td><td>The condition to grant to self while disguised. </td></tr>
-<tr><td>RevealDisguiseOn</td><td>Attack</td><td>RevealDisguiseType</td><td>Triggers which cause the actor to drop it's disguise. Possible values: None, Attack, Damaged. </td></tr>
+<tr><td>ValidStances</td><td>Enemy, Neutral, Ally</td><td>Stance</td><td>What diplomatic stances can this actor disguise as. </td></tr>
+<tr><td>TargetTypes</td><td>Disguise</td><td>Set of String</td><td>Target types of actors that this actor disguise as. </td></tr>
+<tr><td>RevealDisguiseOn</td><td>Attack</td><td>RevealDisguiseType</td><td>Triggers which cause the actor to drop it's disguise. Possible values: None, Attack, Damaged, Unload, Infiltrate, Demolish, Move. </td></tr>
+<tr><td>DisguisedAsConditions</td><td></td><td>Mapping of String to String</td><td>Conditions to grant when disguised as specified actor. A dictionary of [actor id]: [condition]. </td></tr>
 </table>
 
 ### EnergyWall
@@ -613,7 +641,6 @@ Will open and be passable for actors that appear friendly when there are no enem
 <tr><td>Weapon</td><td><em>(required)</em></td><td>String</td><td>The weapon to attack units on top of the wall with when activated. </td></tr>
 <tr><td>ActiveCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to activate this trait. </td></tr>
 <tr><td>TerrainTypes</td><td></td><td>Set of String</td><td>Where you are allowed to place the building (Water, Clear, ...) </td></tr>
-<tr><td>Adjacent</td><td>2</td><td>Integer</td><td>The range to the next building it can be constructed. Set it higher for walls. </td></tr>
 <tr><td>Footprint</td><td></td><td>Mapping of 2D Cell Vector to FootprintCellType</td><td>x means cell is blocked, capital X means blocked but not counting as targetable,  = means part of the footprint but passable, _ means completely empty. </td></tr>
 <tr><td>Dimensions</td><td>1,1</td><td>2D Cell Vector</td><td></td></tr>
 <tr><td>LocalCenterOffset</td><td>0,0,0</td><td>3D World Vector</td><td>Shift center of the actor by this offset. </td></tr>
@@ -631,6 +658,15 @@ Updates frozen actors of actors that change owners, are sold or die whilst havin
 
 Requires trait: [`FrozenUnderFog`](#frozenunderfog).
 
+### GpsDot
+Show an indicator revealing the actor underneath the fog when a GPSWatcher is activated.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Image</td><td>gpsdot</td><td>String</td><td>Sprite collection for symbols. </td></tr>
+<tr><td>String</td><td>Infantry</td><td>String</td><td>Sprite used for this actor. </td></tr>
+<tr><td>IndicatorPalettePrefix</td><td>player</td><td>String</td><td></td></tr>
+</table>
+
 ### GpsWatcher
 Required for `GpsPower`. Attach this to the player actor.
 
@@ -646,16 +682,19 @@ Requires trait: [`Harvester`](#harvester).
 This structure can be infiltrated causing funds to be stolen.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Types</td><td></td><td>Set of String</td><td></td></tr>
 <tr><td>Percentage</td><td>100</td><td>Integer</td><td>Percentage of the victim's resources that will be stolen. </td></tr>
 <tr><td>Minimum</td><td>-1</td><td>Integer</td><td>Amount of guaranteed funds to claim when the victim does not have enough resources. When negative, the production price of the infiltrating actor will be used instead. </td></tr>
 <tr><td>Maximum</td><td>2147483647</td><td>Integer</td><td>Maximum amount of funds which will be stolen. </td></tr>
 <tr><td>Notification</td><td></td><td>String</td><td>Sound the victim will hear when they get robbed. </td></tr>
+<tr><td>ShowTicks</td><td>True</td><td>Boolean</td><td>Whether to show the cash tick indicators rising from the actor. </td></tr>
 </table>
 
 ### InfiltrateForDecoration
 Reveals a decoration sprite to the indicated players when infiltrated.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Types</td><td></td><td>Set of String</td><td></td></tr>
 <tr><td>Image</td><td></td><td>String</td><td>Image used for this decoration. Defaults to the actor's type. </td></tr>
 <tr><td>Sequence</td><td></td><td>String</td><td>Sequence used for this decoration (can be animated). </td></tr>
 <tr><td>Palette</td><td>chrome</td><td>String</td><td>Palette to render the sprite in. Reference the world actor's PaletteFrom* traits. </td></tr>
@@ -668,10 +707,15 @@ Reveals a decoration sprite to the indicated players when infiltrated.
 
 ### InfiltrateForExploration
 Steal and reset the owner's exploration.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Types</td><td></td><td>Set of String</td><td></td></tr>
+</table>
 
 ### InfiltrateForPowerOutage
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Types</td><td></td><td>Set of String</td><td></td></tr>
 <tr><td>Duration</td><td>500</td><td>Integer</td><td></td></tr>
 </table>
 
@@ -679,6 +723,7 @@ Steal and reset the owner's exploration.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Proxy</td><td><em>(required)</em></td><td>String</td><td></td></tr>
+<tr><td>Types</td><td></td><td>Set of String</td><td></td></tr>
 </table>
 
 ### Infiltrates
@@ -784,7 +829,7 @@ Requires traits: [`Building`](#building), [`RenderSprites`](#rendersprites).
 Requires trait: [`AttackBase`](#attackbase).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>ChargeTime</td><td>0</td><td>Integer</td><td>Measured in seconds. </td></tr>
+<tr><td>ChargeInterval</td><td>0</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
@@ -828,7 +873,7 @@ Requires trait: [`AttackBase`](#attackbase).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Range</td><td>1</td><td>Integer</td><td>Target actor selection radius in cells. </td></tr>
-<tr><td>Duration</td><td>30</td><td>Integer</td><td>Seconds until returning after teleportation. </td></tr>
+<tr><td>Duration</td><td>750</td><td>Integer</td><td>Ticks until returning after teleportation. </td></tr>
 <tr><td>TargetOverlayPalette</td><td>terrain</td><td>String</td><td></td></tr>
 <tr><td>OverlaySpriteGroup</td><td>overlay</td><td>String</td><td></td></tr>
 <tr><td>ValidTileSequencePrefix</td><td>target-valid-</td><td>String</td><td></td></tr>
@@ -838,7 +883,7 @@ Requires trait: [`AttackBase`](#attackbase).
 <tr><td>SelectionCursor</td><td>chrono-select</td><td>String</td><td>Cursor sequence to use when selecting targets for the chronoshift. </td></tr>
 <tr><td>TargetCursor</td><td>chrono-target</td><td>String</td><td>Cursor sequence to use when targeting an area for the chronoshift. </td></tr>
 <tr><td>TargetBlockedCursor</td><td>move-blocked</td><td>String</td><td>Cursor sequence to use when the targeted area is blocked. </td></tr>
-<tr><td>ChargeTime</td><td>0</td><td>Integer</td><td>Measured in seconds. </td></tr>
+<tr><td>ChargeInterval</td><td>0</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
@@ -882,7 +927,7 @@ Requires trait: [`AttackBase`](#attackbase).
 Requires `GpsWatcher` on the player actor.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>RevealDelay</td><td>0</td><td>Integer</td><td></td></tr>
+<tr><td>RevealDelay</td><td>0</td><td>Integer</td><td>Delay in ticks between launching and revealing the map. </td></tr>
 <tr><td>DoorImage</td><td>atek</td><td>String</td><td></td></tr>
 <tr><td>DoorSequence</td><td>active</td><td>String</td><td></td></tr>
 <tr><td>DoorPalette</td><td>player</td><td>String</td><td>Palette to use for rendering the launch animation </td></tr>
@@ -892,7 +937,7 @@ Requires `GpsWatcher` on the player actor.
 <tr><td>SatellitePalette</td><td>player</td><td>String</td><td>Palette to use for rendering the satellite projectile </td></tr>
 <tr><td>SatellitePaletteIsPlayerPalette</td><td>True</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 <tr><td>RequiresActiveRadar</td><td>True</td><td>Boolean</td><td>Requires an actor with an online `ProvidesRadar` to show GPS dots. </td></tr>
-<tr><td>ChargeTime</td><td>0</td><td>Integer</td><td>Measured in seconds. </td></tr>
+<tr><td>ChargeInterval</td><td>0</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
@@ -936,14 +981,14 @@ Requires `GpsWatcher` on the player actor.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>CameraActor</td><td></td><td>String</td><td>Actor to spawn when the attack starts </td></tr>
-<tr><td>CameraRemoveDelay</td><td>25</td><td>Integer</td><td>Amount of time to keep the camera alive </td></tr>
+<tr><td>CameraRemoveDelay</td><td>25</td><td>Integer</td><td>Number of ticks to keep the camera alive </td></tr>
 <tr><td>Effect</td><td>ionsfx</td><td>String</td><td>Effect sequence sprite image </td></tr>
 <tr><td>EffectSequence</td><td>idle</td><td>String</td><td>Effect sequence to display </td></tr>
 <tr><td>EffectPalette</td><td>effect</td><td>String</td><td></td></tr>
 <tr><td>Weapon</td><td>IonCannon</td><td>String</td><td>Which weapon to fire </td></tr>
 <tr><td>WeaponDelay</td><td>7</td><td>Integer</td><td>Apply the weapon impact this many ticks into the effect </td></tr>
 <tr><td>OnFireSound</td><td></td><td>String</td><td>Sound to instantly play at the targeted area. </td></tr>
-<tr><td>ChargeTime</td><td>0</td><td>Integer</td><td>Measured in seconds. </td></tr>
+<tr><td>ChargeInterval</td><td>0</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
@@ -981,6 +1026,14 @@ Requires `GpsWatcher` on the player actor.
 <tr><td>OrderName</td><td>IonCannonPowerInfoOrder</td><td>String</td><td></td></tr>
 <tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### TDGunboat
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Speed</td><td>28</td><td>Integer</td><td></td></tr>
+<tr><td>InitialFacing</td><td>64</td><td>Integer</td><td>Facing to use when actor spawns. Only 64 and 192 supported. </td></tr>
+<tr><td>PreviewFacing</td><td>64</td><td>Integer</td><td>Facing to use for actor previews (map editor, color picker, etc). Only 64 and 192 supported. </td></tr>
 </table>
 
 ### TSShroudPalette
@@ -1045,6 +1098,19 @@ Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rende
 <tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 </table>
 
+### WithEmbeddedTurretSpriteBody
+This actor has turret art with facings baked into the sprite.
+
+Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites), [`Turreted`](#turreted).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>StartSequence</td><td></td><td>String</td><td>Animation to play when the actor is created. </td></tr>
+<tr><td>Sequence</td><td>idle</td><td>String</td><td>Animation to play when the actor is idle. </td></tr>
+<tr><td>Name</td><td>body</td><td>String</td><td>Identifier used to assign modifying traits to this sprite body. </td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
 ### WithGunboatBody
 
 Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites), [`Turreted`](#turreted).
@@ -1057,8 +1123,8 @@ Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rende
 <tr><td>WakeRightSequence</td><td>wake-right</td><td>String</td><td></td></tr>
 <tr><td>StartSequence</td><td></td><td>String</td><td>Animation to play when the actor is created. </td></tr>
 <tr><td>Sequence</td><td>idle</td><td>String</td><td>Animation to play when the actor is idle. </td></tr>
-<tr><td>PauseAnimationWhenDisabled</td><td>False</td><td>Boolean</td><td>Pause animation when actor is disabled. </td></tr>
 <tr><td>Name</td><td>body</td><td>String</td><td>Identifier used to assign modifying traits to this sprite body. </td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -1182,6 +1248,10 @@ Requires trait: [`RenderVoxels`](#rendervoxels).
 <tr><td>RallyPointScanRadius</td><td>8</td><td>Integer</td><td>Radius in cells around a factory scanned for rally points by the AI. </td></tr>
 <tr><td>MinBaseRadius</td><td>2</td><td>Integer</td><td>Minimum distance in cells from center of the base when checking for building placement. </td></tr>
 <tr><td>MaxBaseRadius</td><td>20</td><td>Integer</td><td>Radius in cells around the center of the base to expand. </td></tr>
+<tr><td>IdleScanRadius</td><td>10</td><td>Integer</td><td>Radius in cells that squads should scan for enemies around their position while idle. </td></tr>
+<tr><td>DangerScanRadius</td><td>10</td><td>Integer</td><td>Radius in cells that squads should scan for danger around their position to make flee decisions. </td></tr>
+<tr><td>AttackScanRadius</td><td>12</td><td>Integer</td><td>Radius in cells that attack squads should scan for enemies around their position when trying to attack. </td></tr>
+<tr><td>ProtectionScanRadius</td><td>8</td><td>Integer</td><td>Radius in cells that protecting squads should scan for enemies around their position. </td></tr>
 <tr><td>RestrictMCVDeploymentFallbackToBase</td><td>True</td><td>Boolean</td><td>Should deployment of additional MCVs be restricted to MaxBaseRadius if explicit deploy locations are missing or occupied? </td></tr>
 <tr><td>CheckForWaterRadius</td><td>8</td><td>Integer</td><td>Radius in cells around each building with ProvideBuildableArea to check for a 3x3 area of water where naval structures can be built. Should match maximum adjacency of naval structures. </td></tr>
 <tr><td>WaterTerrainTypes</td><td>Water</td><td>Set of String</td><td>Terrain types which are considered water for base building purposes. </td></tr>
@@ -1208,6 +1278,9 @@ Requires trait: [`RenderVoxels`](#rendervoxels).
 ### ChatCommands
 Enables commands triggered by typing them into the chatbox. Attach this to the world actor.
 
+### DebugVisualizationCommands
+Enables visualization commands via the chatbox. Attach this to the world actor.
+
 ### DevCommands
 Enables developer cheats via the chatbox. Attach this to the world actor.
 
@@ -1216,22 +1289,6 @@ Shows a list of available commands in the chatbox. Attach this to the world acto
 
 ### PlayerCommands
 Allows the player to pause or surrender the game via the chatbox. Attach this to the world actor.
-
-## OpenRA.Mods.Common.Effects
-
-### Contrail
-Draw a colored contrail behind this actor when they move.
-
-Requires trait: [`BodyOrientation`](#bodyorientation).
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
-<tr><td>ZOffset</td><td>0</td><td>Integer</td><td>Offset for Z sorting. </td></tr>
-<tr><td>TrailLength</td><td>25</td><td>Integer</td><td>Length of the trail (in ticks). </td></tr>
-<tr><td>TrailWidth</td><td>0c64</td><td>1D World Distance</td><td>Width of the trail. </td></tr>
-<tr><td>Color</td><td>FFFFFF</td><td>Color (RRGGBB[AA] notation)</td><td>RGB color of the contrail. </td></tr>
-<tr><td>UsePlayerColor</td><td>True</td><td>Boolean</td><td>Use player remap color instead of a custom color? </td></tr>
-</table>
 
 ## OpenRA.Mods.Common.Scripting
 
@@ -1255,31 +1312,45 @@ Tag trait for actors with `DeliversCash`.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ValidTypes</td><td></td><td>Set of String</td><td>Accepted `DeliversCash` types. Leave empty to accept all types. </td></tr>
 <tr><td>ValidStances</td><td>Ally</td><td>Stance</td><td>Stance the delivering actor needs to enter. </td></tr>
+<tr><td>Sounds</td><td></td><td>Collection of String</td><td>Play a randomly selected sound from this list when accepting cash. </td></tr>
+</table>
+
+### AcceptsDeliveredExperience
+Tag trait for actors with `DeliversExperience`.
+
+Requires trait: [`GainsExperience`](#gainsexperience).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>ValidTypes</td><td></td><td>Set of String</td><td>Accepted `DeliversExperience` types. Leave empty to accept all types. </td></tr>
+<tr><td>ValidStances</td><td>Ally</td><td>Stance</td><td>Stance the delivering actor needs to enter. </td></tr>
 </table>
 
 ### Aircraft
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>CruiseAltitude</td><td>1c256</td><td>1D World Distance</td><td></td></tr>
-<tr><td>IdealSeparation</td><td>1c682</td><td>1D World Distance</td><td></td></tr>
 <tr><td>Repulsable</td><td>True</td><td>Boolean</td><td>Whether the aircraft can be repulsed. </td></tr>
+<tr><td>IdealSeparation</td><td>1c682</td><td>1D World Distance</td><td>The distance it tries to maintain from other aircraft if repulsable. </td></tr>
 <tr><td>RepulsionSpeed</td><td>-1</td><td>Integer</td><td>The speed at which the aircraft is repulsed from other aircraft. Specify -1 for normal movement speed. </td></tr>
 <tr><td>RepairBuildings</td><td></td><td>Set of String</td><td></td></tr>
 <tr><td>RearmBuildings</td><td></td><td>Set of String</td><td></td></tr>
 <tr><td>InitialFacing</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>TurnSpeed</td><td>255</td><td>Integer</td><td></td></tr>
 <tr><td>Speed</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>MinAirborneAltitude</td><td>1</td><td>Integer</td><td>Minimum altitude where this aircraft is considered airborne </td></tr>
+<tr><td>MinAirborneAltitude</td><td>1</td><td>Integer</td><td>Minimum altitude where this aircraft is considered airborne. </td></tr>
 <tr><td>LandableTerrainTypes</td><td></td><td>Set of String</td><td></td></tr>
 <tr><td>MoveIntoShroud</td><td>True</td><td>Boolean</td><td>Can the actor be ordered to move in to shroud? </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
 <tr><td>AirborneCondition</td><td></td><td>String</td><td>The condition to grant to self while airborne. </td></tr>
 <tr><td>CruisingCondition</td><td></td><td>String</td><td>The condition to grant to self while at cruise altitude. </td></tr>
 <tr><td>CanHover</td><td>False</td><td>Boolean</td><td>Can the actor hover in place mid-air? If not, then the actor will have to remain in motion (circle around). </td></tr>
+<tr><td>VTOL</td><td>False</td><td>Boolean</td><td>Does the actor land and take off vertically? </td></tr>
 <tr><td>LandWhenIdle</td><td>True</td><td>Boolean</td><td>Will this actor try to land after it has no more commands? </td></tr>
 <tr><td>TurnToLand</td><td>False</td><td>Boolean</td><td>Does this actor need to turn before landing? </td></tr>
 <tr><td>AbortOnResupply</td><td>True</td><td>Boolean</td><td>Does this actor cancel its previous activity after resupplying? </td></tr>
-<tr><td>LandAltitude</td><td>0c0</td><td>1D World Distance</td><td></td></tr>
+<tr><td>TakeOffOnResupply</td><td>False</td><td>Boolean</td><td>Does this actor automatically take off after resupplying? </td></tr>
+<tr><td>TakeOffOnCreation</td><td>True</td><td>Boolean</td><td>Does this actor automatically take off after creation? </td></tr>
+<tr><td>LandAltitude</td><td>0c0</td><td>1D World Distance</td><td>Altitude at which the aircraft considers itself landed. </td></tr>
 <tr><td>MaximumPitch</td><td>28</td><td>1D World Angle</td><td>How fast this actor ascends or descends when using horizontal take off/landing. </td></tr>
 <tr><td>AltitudeVelocity</td><td>0c43</td><td>1D World Distance</td><td>How fast this actor ascends or descends when using vertical take off/landing. </td></tr>
 <tr><td>TakeoffSound</td><td></td><td>String</td><td>Sound to play when the actor is taking off. </td></tr>
@@ -1287,6 +1358,7 @@ Tag trait for actors with `DeliversCash`.
 <tr><td>WaitDistanceFromResupplyBase</td><td>3c0</td><td>1D World Distance</td><td>The distance of the resupply base that the aircraft will wait for its turn. </td></tr>
 <tr><td>NumberOfTicksToVerifyAvailableAirport</td><td>150</td><td>Integer</td><td>The number of ticks that a airplane will wait to make a new search for an available airport. </td></tr>
 <tr><td>PreviewFacing</td><td>92</td><td>Integer</td><td>Facing to use for actor previews (map editor, color picker, etc) </td></tr>
+<tr><td>LandOnCondition</td><td></td><td>BooleanExpression</td><td>Condition when this aircraft should land as soon as possible and refuse to take off.  This only applies while the aircraft is above terrain which is listed in LandableTerrainTypes. </td></tr>
 </table>
 
 ### AttackBomber
@@ -1299,19 +1371,21 @@ Tag trait for actors with `DeliversCash`.
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### AttackHeli
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
+<tr><td>FacingTolerance</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Collection of String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -1321,13 +1395,14 @@ Requires trait: [`Aircraft`](#aircraft).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>AttackTurnDelay</td><td>50</td><td>Integer</td><td>Delay, in game ticks, before turning to attack. </td></tr>
-<tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
+<tr><td>FacingTolerance</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Collection of String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -1355,7 +1430,8 @@ Requires trait: [`Aircraft`](#aircraft).
 Actor has a limited amount of ammo, after using it all the actor must reload in some way.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Name</td><td>primary</td><td>String</td><td>Name of this ammo pool, used to link armaments to this pool. </td></tr>
+<tr><td>Name</td><td>primary</td><td>String</td><td>Name of this ammo pool, used to link reload traits to this pool. </td></tr>
+<tr><td>Armaments</td><td>primary, secondary</td><td>Collection of String</td><td>Name(s) of armament(s) that use this pool. </td></tr>
 <tr><td>Ammo</td><td>1</td><td>Integer</td><td>How much ammo does this pool contain when fully loaded. </td></tr>
 <tr><td>InitialAmmo</td><td>-1</td><td>Integer</td><td>Initial ammo the actor is created with. Defaults to Ammo. </td></tr>
 <tr><td>PipCount</td><td>-1</td><td>Integer</td><td>Defaults to value in Ammo. 0 means no visible pips. </td></tr>
@@ -1364,9 +1440,7 @@ Actor has a limited amount of ammo, after using it all the actor must reload in 
 <tr><td>ReloadCount</td><td>1</td><td>Integer</td><td>How much ammo is reloaded after a certain period. </td></tr>
 <tr><td>RearmSound</td><td></td><td>String</td><td>Sound to play for each reloaded ammo magazine. </td></tr>
 <tr><td>ReloadDelay</td><td>50</td><td>Integer</td><td>Time to reload per ReloadCount on airfield etc. </td></tr>
-<tr><td>SelfReloads</td><td>False</td><td>Boolean</td><td>Whether or not ammo is replenished on its own. </td></tr>
-<tr><td>SelfReloadDelay</td><td>50</td><td>Integer</td><td>Time to reload per ReloadCount when actor 'SelfReloads'. </td></tr>
-<tr><td>ResetOnFire</td><td>False</td><td>Boolean</td><td>Whether or not reload timer should be reset when ammo has been fired. </td></tr>
+<tr><td>AmmoCondition</td><td></td><td>String</td><td>The condition to grant to self for each ammo point in this pool. </td></tr>
 </table>
 
 ### Armament
@@ -1377,10 +1451,9 @@ Requires trait: [`AttackBase`](#attackbase).
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Name</td><td>primary</td><td>String</td><td></td></tr>
 <tr><td>Weapon</td><td><em>(required)</em></td><td>String</td><td>Has to be defined in weapons.yaml as well. </td></tr>
-<tr><td>AmmoPoolName</td><td>primary</td><td>String</td><td>Which limited ammo pool (if present) should this armament be assigned to. </td></tr>
 <tr><td>Turret</td><td>primary</td><td>String</td><td>Which turret (if present) should this armament be assigned to. </td></tr>
 <tr><td>FireDelay</td><td>0</td><td>Integer</td><td>Time (in frames) until the weapon can fire again. </td></tr>
-<tr><td>LocalOffset</td><td></td><td>Collection of 3D World Vector</td><td>Muzzle position relative to turret or body. (forward, right, up) triples </td></tr>
+<tr><td>LocalOffset</td><td></td><td>Collection of 3D World Vector</td><td>Muzzle position relative to turret or body, (forward, right, up) triples. If weapon Burst = 1, it cycles through all listed offsets, otherwise the offset corresponding to current burst is used. </td></tr>
 <tr><td>LocalYaw</td><td></td><td>Collection of 1D World Angle</td><td>Muzzle yaw relative to turret or body. </td></tr>
 <tr><td>Recoil</td><td>0c0</td><td>1D World Distance</td><td>Move the turret backwards when firing. </td></tr>
 <tr><td>RecoilRecovery</td><td>0c9</td><td>1D World Distance</td><td>Recoil recovery per-frame </td></tr>
@@ -1391,6 +1464,7 @@ Requires trait: [`AttackBase`](#attackbase).
 <tr><td>ForceTargetStances</td><td>Enemy, Neutral, Ally</td><td>Stance</td><td></td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td>attackoutsiderange</td><td>String</td><td></td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -1416,6 +1490,7 @@ Actor must charge up its armaments before firing.
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -1429,6 +1504,7 @@ Actor will follow units until in range to attack them.
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -1436,13 +1512,14 @@ Actor will follow units until in range to attack them.
 Unit got to face the target
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
+<tr><td>FacingTolerance</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Collection of String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -1462,6 +1539,7 @@ Requires trait: [`Cargo`](#cargo).
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -1474,6 +1552,7 @@ Requires trait: [`Cargo`](#cargo).
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -1490,12 +1569,14 @@ Actor has a visual turret used to attack.
 Requires trait: [`Turreted`](#turreted).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Turrets</td><td>primary</td><td>Collection of String</td><td>Turret names </td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Collection of String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -1506,6 +1587,7 @@ Provides access to the attack-move command, which will make the actor automatica
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
 <tr><td>AttackMoveScanCondition</td><td></td><td>String</td><td>The condition to grant to self while scanning for targets during an attack-move. </td></tr>
 <tr><td>AssaultMoveScanCondition</td><td></td><td>String</td><td>The condition to grant to self while scanning for targets during an assault-move. </td></tr>
+<tr><td>MoveIntoShroud</td><td>True</td><td>Boolean</td><td>Can the actor be ordered to move in to shroud? </td></tr>
 </table>
 
 ### AttackWander
@@ -1662,14 +1744,10 @@ Placeholder actor used for dead segments and bridge end ramps.
 <tr><td>NeighbourOffsets</td><td></td><td>Collection of 2D Cell Vector</td><td></td></tr>
 </table>
 
-### GivesBuildableArea
-Remove this trait to limit base-walking by cheap or defensive buildings.
-
 ### Building
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>TerrainTypes</td><td></td><td>Set of String</td><td>Where you are allowed to place the building (Water, Clear, ...) </td></tr>
-<tr><td>Adjacent</td><td>2</td><td>Integer</td><td>The range to the next building it can be constructed. Set it higher for walls. </td></tr>
 <tr><td>Footprint</td><td></td><td>Mapping of 2D Cell Vector to FootprintCellType</td><td>x means cell is blocked, capital X means blocked but not counting as targetable,  = means part of the footprint but passable, _ means completely empty. </td></tr>
 <tr><td>Dimensions</td><td>1,1</td><td>2D Cell Vector</td><td></td></tr>
 <tr><td>LocalCenterOffset</td><td>0,0,0</td><td>3D World Vector</td><td>Shift center of the actor by this offset. </td></tr>
@@ -1692,6 +1770,7 @@ Where the unit should leave the building. Multiples are allowed if IDs are added
 <tr><td>SpawnOffset</td><td>0,0,0</td><td>3D World Vector</td><td>Offset at which that the exiting actor is spawned relative to the center of the producing actor. </td></tr>
 <tr><td>ExitCell</td><td>0,0</td><td>2D Cell Vector</td><td>Cell offset where the exiting actor enters the ActorMap relative to the topleft cell of the producing actor. </td></tr>
 <tr><td>Facing</td><td>-1</td><td>Integer</td><td></td></tr>
+<tr><td>ProductionTypes</td><td></td><td>Set of String</td><td>Type tags on this exit. </td></tr>
 <tr><td>MoveIntoWorld</td><td>True</td><td>Boolean</td><td>AttackMove to a RallyPoint or stay where you are spawned. </td></tr>
 <tr><td>ExitDelay</td><td>0</td><td>Integer</td><td>Number of ticks to wait before moving into the world. </td></tr>
 </table>
@@ -1721,6 +1800,8 @@ If you want more than one unit to be delivered, copy this section and assign IDs
 
 ### Gate
 Will open and be passable for actors that appear friendly when there are no enemies in range.
+
+Requires trait: [`Building`](#building).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>OpeningSound</td><td></td><td>String</td><td></td></tr>
@@ -1728,18 +1809,16 @@ Will open and be passable for actors that appear friendly when there are no enem
 <tr><td>CloseDelay</td><td>150</td><td>Integer</td><td>Ticks until the gate closes. </td></tr>
 <tr><td>TransitionDelay</td><td>33</td><td>Integer</td><td>Ticks until the gate is considered open. </td></tr>
 <tr><td>BlocksProjectilesHeight</td><td>0c640</td><td>1D World Distance</td><td>Blocks bullets scaled to open value. </td></tr>
-<tr><td>TerrainTypes</td><td></td><td>Set of String</td><td>Where you are allowed to place the building (Water, Clear, ...) </td></tr>
-<tr><td>Adjacent</td><td>2</td><td>Integer</td><td>The range to the next building it can be constructed. Set it higher for walls. </td></tr>
-<tr><td>Footprint</td><td></td><td>Mapping of 2D Cell Vector to FootprintCellType</td><td>x means cell is blocked, capital X means blocked but not counting as targetable,  = means part of the footprint but passable, _ means completely empty. </td></tr>
-<tr><td>Dimensions</td><td>1,1</td><td>2D Cell Vector</td><td></td></tr>
-<tr><td>LocalCenterOffset</td><td>0,0,0</td><td>3D World Vector</td><td>Shift center of the actor by this offset. </td></tr>
-<tr><td>RequiresBaseProvider</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>AllowInvalidPlacement</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>RemoveSmudgesOnBuild</td><td>True</td><td>Boolean</td><td>Clear smudges from underneath the building footprint. </td></tr>
-<tr><td>RemoveSmudgesOnSell</td><td>True</td><td>Boolean</td><td>Clear smudges from underneath the building footprint on sell. </td></tr>
-<tr><td>RemoveSmudgesOnTransform</td><td>True</td><td>Boolean</td><td>Clear smudges from underneath the building footprint on transform. </td></tr>
-<tr><td>BuildSounds</td><td>placbldg.aud, build5.aud</td><td>Collection of String</td><td></td></tr>
-<tr><td>UndeploySounds</td><td>cashturn.aud</td><td>Collection of String</td><td></td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### GivesBuildableArea
+This actor allows placement of other actors with 'RequiresBuildableArea' trait around it.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>AreaTypes</td><td><em>(required)</em></td><td>Set of String</td><td>Types of buildable area this actor gives. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### GroundLevelBridge
@@ -1781,6 +1860,8 @@ Used together with ClassicProductionQueue.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>PrimaryCondition</td><td></td><td>String</td><td>The condition to grant to self while this is the primary building. </td></tr>
 <tr><td>SelectionNotification</td><td>PrimaryBuildingSelected</td><td>String</td><td>The speech notification to play when selecting a primary building. </td></tr>
+<tr><td>ProductionQueues</td><td></td><td>Collection of String</td><td>List of production queues for which the primary flag should be set. If empty, the list given in the `Produces` property of the `Production` trait will be used. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### RallyPoint
@@ -1790,6 +1871,7 @@ Used to waypoint units after production or repair is finished.
 <tr><td>Image</td><td>rallypoint</td><td>String</td><td></td></tr>
 <tr><td>FlagSequence</td><td>flag</td><td>String</td><td></td></tr>
 <tr><td>CirclesSequence</td><td>circles</td><td>String</td><td></td></tr>
+<tr><td>Cursor</td><td>ability</td><td>String</td><td></td></tr>
 <tr><td>Palette</td><td>player</td><td>String</td><td>Custom indicator palette name </td></tr>
 <tr><td>IsPlayerPalette</td><td>True</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 <tr><td>Offset</td><td>1,3</td><td>2D Cell Vector</td><td></td></tr>
@@ -1804,6 +1886,7 @@ Requires trait: [`WithSpriteBody`](#withspritebody).
 <tr><td>IsDragRequired</td><td>False</td><td>Boolean</td><td>Does the refinery require the harvester to be dragged in? </td></tr>
 <tr><td>DragOffset</td><td>0,0,0</td><td>3D World Vector</td><td>Vector by which the harvester will be dragged when docking. </td></tr>
 <tr><td>DragLength</td><td>0</td><td>Integer</td><td>In how many steps to perform the dragging? </td></tr>
+<tr><td>UseStorage</td><td>True</td><td>Boolean</td><td>Store resources in silos. Adds cash directly without storing if set to false. </td></tr>
 <tr><td>DiscardExcessResources</td><td>False</td><td>Boolean</td><td>Discard resources once silo capacity has been reached. </td></tr>
 <tr><td>ShowTicks</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>TickLifetime</td><td>30</td><td>Integer</td><td></td></tr>
@@ -1843,6 +1926,16 @@ Requires trait: [`Health`](#health).
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
+### RequiresBuildableArea
+This actor requires another actor with 'GivesBuildableArea' trait around to be placed.
+
+Requires trait: [`Building`](#building).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>AreaTypes</td><td><em>(required)</em></td><td>Set of String</td><td>Types of buildable are this actor requires. </td></tr>
+<tr><td>Adjacent</td><td>2</td><td>Integer</td><td>Maximum range from the actor with 'GivesBuildableArea' this can be placed at. </td></tr>
+</table>
+
 ### Reservable
 Reserve landing places for aircraft.
 
@@ -1861,12 +1954,11 @@ Requires trait: [`RenderSprites`](#rendersprites).
 This actor can be captured by a unit with Captures: trait.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Type</td><td>building</td><td>String</td><td>Type listed under Types in Captures: trait of actors that can capture this). </td></tr>
-<tr><td>AllowAllies</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>AllowNeutral</td><td>True</td><td>Boolean</td><td></td></tr>
-<tr><td>AllowEnemies</td><td>True</td><td>Boolean</td><td></td></tr>
+<tr><td>Types</td><td>building</td><td>Set of String</td><td>CaptureTypes (from the Captures trait) that are able to capture this. </td></tr>
+<tr><td>ValidStances</td><td>Enemy, Neutral</td><td>Stance</td><td>What diplomatic stances can be captured by this actor. </td></tr>
 <tr><td>CaptureThreshold</td><td>50</td><td>Integer</td><td>Health percentage the target must be at (or below) before it can be captured. </td></tr>
 <tr><td>CancelActivity</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### Captures
@@ -1882,6 +1974,7 @@ This actor can capture other actors which have the Capturable: trait.
 <tr><td>EnterCursor</td><td>enter</td><td>String</td><td></td></tr>
 <tr><td>EnterBlockedCursor</td><td>enter-blocked</td><td>String</td><td></td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### Cargo
@@ -1932,9 +2025,11 @@ Lets the actor generate cash in a set periodic time.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Interval</td><td>50</td><td>Integer</td><td>Number of ticks to wait between giving money. </td></tr>
+<tr><td>InitialDelay</td><td>0</td><td>Integer</td><td>Number of ticks to wait before giving first money. </td></tr>
 <tr><td>Amount</td><td>15</td><td>Integer</td><td>Amount of money to give each time. </td></tr>
 <tr><td>ShowTicks</td><td>True</td><td>Boolean</td><td>Whether to show the cash tick indicators rising from the actor. </td></tr>
 <tr><td>DisplayDuration</td><td>30</td><td>Integer</td><td>How long to show the cash tick indicator when enabled. </td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -1977,13 +2072,6 @@ Blacklist certain order types to disable on the command bar when this unit is se
 ### ConditionManager
 Attach this to a unit to enable dynamic conditions by warheads, experience, crates, support powers, etc.
 
-### DisableOnCondition
-Disable the actor when this trait is enabled by a condition.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
-</table>
-
 ### ExternalCondition
 Allows a condition to be granted from an external source (Lua, warheads, etc).
 
@@ -2001,6 +2089,19 @@ Grants a condition while the trait is active.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Condition</td><td><em>(required)</em></td><td>String</td><td>Condition to grant. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### GrantConditionOnAttack
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Condition</td><td><em>(required)</em></td><td>String</td><td>The condition type to grant. </td></tr>
+<tr><td>ArmamentNames</td><td>primary</td><td>Set of String</td><td>Name of the armaments that grant this condition. </td></tr>
+<tr><td>RequiredShotsPerInstance</td><td>1</td><td>Collection of Integer</td><td>Shots required to apply an instance of the condition. If there are more instances of the condition granted than values listed, the last value is used for all following instances beyond the defined range. </td></tr>
+<tr><td>MaximumInstances</td><td>1</td><td>Integer</td><td>Maximum instances of the condition to grant. </td></tr>
+<tr><td>IsCyclic</td><td>False</td><td>Boolean</td><td>Should all instances reset if the actor passes the final stage? </td></tr>
+<tr><td>RevokeDelay</td><td>15</td><td>Integer</td><td>Amount of ticks required to pass without firing to revoke an instance. </td></tr>
+<tr><td>RevokeOnNewTarget</td><td>False</td><td>Boolean</td><td>Should an instance be revoked if the actor changes target? </td></tr>
+<tr><td>RevokeAll</td><td>False</td><td>Boolean</td><td>Should all instances be revoked instead of only one? </td></tr>
 </table>
 
 ### GrantConditionOnBotOwner
@@ -2040,12 +2141,14 @@ Requires trait: [`Health`](#health).
 <tr><td>SkipMakeAnimation</td><td>False</td><td>Boolean</td><td>Skip make/deploy animation? </td></tr>
 </table>
 
-### GrantConditionOnDisabled
-Applies a condition to the actor when it is disabled.
-This is a temporary shim to help migration away from the legacy IDisable code
+### GrantConditionOnFaction
+Grants a condition while the trait is active.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Condition</td><td><em>(required)</em></td><td>String</td><td>Condition to grant. </td></tr>
+<tr><td>Factions</td><td></td><td>Set of String</td><td>Only grant this condition for certain factions. </td></tr>
+<tr><td>ResetOnOwnerChange</td><td>False</td><td>Boolean</td><td>Should it recheck everything when it is captured? </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### GrantConditionOnLineBuildDirection
@@ -2061,6 +2164,15 @@ Requires trait: [`LineBuild`](#linebuild).
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Condition</td><td><em>(required)</em></td><td>String</td><td>Condition to grant. </td></tr>
 <tr><td>ConsiderVerticalMovement</td><td>False</td><td>Boolean</td><td>Apply condition on straight vertical movement as well. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### GrantConditionOnPowerState
+Grants condition as long as a valid power state is maintained.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Condition</td><td><em>(required)</em></td><td>String</td><td>Condition to grant. </td></tr>
+<tr><td>ValidPowerStates</td><td><em>(required)</em></td><td>PowerState</td><td>PowerStates at which the condition is granted. Options are Normal, Low and Critical. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -2101,6 +2213,34 @@ Applies a condition to actors within a specified range.
 <tr><td>EnableSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>DisableSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### ToggleConditionOnOrder
+Toggles a condition on and off when a specified order type is received.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Condition</td><td><em>(required)</em></td><td>String</td><td>Condition to grant. </td></tr>
+<tr><td>OrderName</td><td><em>(required)</em></td><td>String</td><td>Order name that toggles the condition. </td></tr>
+<tr><td>EnabledSound</td><td></td><td>String</td><td></td></tr>
+<tr><td>EnabledSpeech</td><td></td><td>String</td><td></td></tr>
+<tr><td>DisabledSound</td><td></td><td>String</td><td></td></tr>
+<tr><td>DisabledSpeech</td><td></td><td>String</td><td></td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### Contrail
+Draw a colored contrail behind this actor when they move.
+
+Requires trait: [`BodyOrientation`](#bodyorientation).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
+<tr><td>ZOffset</td><td>0</td><td>Integer</td><td>Offset for Z sorting. </td></tr>
+<tr><td>TrailLength</td><td>25</td><td>Integer</td><td>Length of the trail (in ticks). </td></tr>
+<tr><td>TrailWidth</td><td>0c64</td><td>1D World Distance</td><td>Width of the trail. </td></tr>
+<tr><td>Color</td><td>FFFFFF</td><td>Color (RRGGBB[AA] notation)</td><td>RGB color of the contrail. </td></tr>
+<tr><td>UsePlayerColor</td><td>True</td><td>Boolean</td><td>Use player remap color instead of a custom color? </td></tr>
 </table>
 
 ### Crate
@@ -2313,13 +2453,7 @@ This actor is crushable.
 <tr><td>CrushClasses</td><td>infantry</td><td>Set of String</td><td>Which crush classes does this actor belong to. </td></tr>
 <tr><td>WarnProbability</td><td>75</td><td>Integer</td><td>Probability of mobile actors noticing and evading a crush attempt. </td></tr>
 <tr><td>CrushedByFriendlies</td><td>False</td><td>Boolean</td><td>Will friendly units just crush me instead of pathing around. </td></tr>
-</table>
-
-### CustomSelectionSize
-Special case trait for actors that need to define targetable area and screen map bounds manually.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>CustomBounds</td><td><em>(required)</em></td><td>Collection of Integer</td><td></td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### CustomSellValue
@@ -2351,6 +2485,18 @@ Donate money to actors with the `AcceptsDeliveredCash` trait.
 <tr><td>Payload</td><td>500</td><td>Integer</td><td>The amount of cash the owner receives. </td></tr>
 <tr><td>PlayerExperience</td><td>0</td><td>Integer</td><td>The amount of experience the donating player receives. </td></tr>
 <tr><td>Type</td><td></td><td>String</td><td>Identifier checked against AcceptsDeliveredCash.ValidTypes. Only needed if the latter is not empty. </td></tr>
+<tr><td>Sounds</td><td></td><td>Collection of String</td><td>Sound to play when delivering cash </td></tr>
+<tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+</table>
+
+### DeliversExperience
+This actor can grant experience levels equal to it's own current level via entering to other actors with the `AcceptsDeliveredExperience` trait.
+
+Requires trait: [`GainsExperience`](#gainsexperience).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>PlayerExperience</td><td>0</td><td>Integer</td><td>The amount of experience the donating player receives. </td></tr>
+<tr><td>Type</td><td></td><td>String</td><td>Identifier checked against AcceptsDeliveredExperience.ValidTypes. Only needed if the latter is not empty. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
 </table>
 
@@ -2476,12 +2622,11 @@ Requires trait: [`Health`](#health).
 This actor can be captured by a unit with ExternalCaptures: trait.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Type</td><td>building</td><td>String</td><td>Type of actor (the ExternalCaptures: trait defines what Types it can capture). </td></tr>
-<tr><td>AllowAllies</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>AllowNeutral</td><td>True</td><td>Boolean</td><td></td></tr>
-<tr><td>AllowEnemies</td><td>True</td><td>Boolean</td><td></td></tr>
+<tr><td>Types</td><td>building</td><td>Set of String</td><td>CaptureTypes (from the ExternalCaptures trait) that are able to capture this. </td></tr>
+<tr><td>ValidStances</td><td>Enemy, Neutral</td><td>Stance</td><td>What diplomatic stances can be captured by this actor. </td></tr>
 <tr><td>CaptureCompleteTime</td><td>15</td><td>Integer</td><td>Seconds it takes to change the owner. You might want to add a ExternalCapturableBar: trait, too. </td></tr>
 <tr><td>PreventsAutoTarget</td><td>True</td><td>Boolean</td><td>Whether to prevent autotargeting this actor while it is being captured by an ally. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### ExternalCapturableBar
@@ -2498,6 +2643,7 @@ This actor can capture other actors which have the ExternalCapturable: trait.
 <tr><td>PlayerExperience</td><td>0</td><td>Integer</td><td>Experience granted to the capturing player. </td></tr>
 <tr><td>PlayerExperienceStances</td><td>Enemy</td><td>Stance</td><td>Stance that the structure's previous owner needs to have for the capturing player to receive Experience. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>CapturingCondition</td><td></td><td>String</td><td>Condition granted when capturing. </td></tr>
 <tr><td>CaptureCursor</td><td>ability</td><td>String</td><td></td></tr>
 <tr><td>CaptureBlockedCursor</td><td>move-blocked</td><td>String</td><td></td></tr>
 </table>
@@ -2522,6 +2668,7 @@ When killed, this actor causes the attacking player to receive money.
 <tr><td>ValidStances</td><td>Enemy, Neutral</td><td>Stance</td><td>Stance the attacking player needs to receive the bounty. </td></tr>
 <tr><td>ShowBounty</td><td>True</td><td>Boolean</td><td>Whether to show a floating text announcing the won bounty. </td></tr>
 <tr><td>DeathTypes</td><td></td><td>Set of String</td><td>DeathTypes for which a bounty should be granted. Use an empty list (the default) to allow all DeathTypes. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### GivesCashOnCapture
@@ -2678,6 +2825,7 @@ This actor deflects missiles.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>RemoveInstead</td><td>False</td><td>Boolean</td><td>Remove the actor from the world (and destroy it) instead of killing it. </td></tr>
 <tr><td>Delay</td><td>0</td><td>Collection of Integer</td><td>The amount of time (in ticks) before the actor dies. Two values indicate a range between which a random value is chosen. </td></tr>
+<tr><td>GrantsCondition</td><td></td><td>String</td><td>The condition to grant moments before suiciding. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -2692,7 +2840,6 @@ Unit is able to move.
 <tr><td>InitialFacing</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>TurnSpeed</td><td>255</td><td>Integer</td><td>Speed at which the actor turns. </td></tr>
 <tr><td>Speed</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>OnRails</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>SharesCell</td><td>False</td><td>Boolean</td><td>Allow multiple (infantry) units in one cell. </td></tr>
 <tr><td>MoveIntoShroud</td><td>True</td><td>Boolean</td><td>Can the actor be ordered to move in to shroud? </td></tr>
 <tr><td>Cursor</td><td>move</td><td>String</td><td></td></tr>
@@ -2969,6 +3116,26 @@ Requires trait: [`MissionObjectives`](#missionobjectives).
 <tr><td>SuppressNotifications</td><td>False</td><td>Boolean</td><td>Disable the win/loss messages and audio notifications? </td></tr>
 </table>
 
+### DeveloperMode
+Attach this to the player actor.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>CheckboxLabel</td><td>Debug Menu</td><td>String</td><td>Descriptive label for the developer mode checkbox in the lobby. </td></tr>
+<tr><td>CheckboxDescription</td><td>Enables cheats and developer commands</td><td>String</td><td>Tooltip description for the developer mode checkbox in the lobby. </td></tr>
+<tr><td>CheckboxEnabled</td><td>False</td><td>Boolean</td><td>Default value of the developer mode checkbox in the lobby. </td></tr>
+<tr><td>CheckboxLocked</td><td>False</td><td>Boolean</td><td>Prevent the developer mode state from being changed in the lobby. </td></tr>
+<tr><td>CheckboxVisible</td><td>True</td><td>Boolean</td><td>Whether to display the developer mode checkbox in the lobby. </td></tr>
+<tr><td>CheckboxDisplayOrder</td><td>0</td><td>Integer</td><td>Display order for the developer mode checkbox in the lobby. </td></tr>
+<tr><td>Cash</td><td>20000</td><td>Integer</td><td>Default cash bonus granted by the give cash cheat. </td></tr>
+<tr><td>ResourceGrowth</td><td>100</td><td>Integer</td><td>Growth steps triggered by the grow resources button. </td></tr>
+<tr><td>FastBuild</td><td>False</td><td>Boolean</td><td>Enable the fast build cheat by default. </td></tr>
+<tr><td>FastCharge</td><td>False</td><td>Boolean</td><td>Enable the fast support powers cheat by default. </td></tr>
+<tr><td>DisableShroud</td><td>False</td><td>Boolean</td><td>Enable the disable visibility cheat by default. </td></tr>
+<tr><td>UnlimitedPower</td><td>False</td><td>Boolean</td><td>Enable the unlimited power cheat by default. </td></tr>
+<tr><td>BuildAnywhere</td><td>False</td><td>Boolean</td><td>Enable the build anywhere cheat by default. </td></tr>
+<tr><td>PathDebug</td><td>False</td><td>Boolean</td><td>Enable the path debug overlay by default. </td></tr>
+</table>
+
 ### EnemyWatcher
 Tracks neutral and enemy actors' visibility and notifies the player.
 Attach this to the player actor.
@@ -3074,6 +3241,7 @@ at the same time. Will only work together with the Production: trait.
 <tr><td>RequiresPrerequisites</td><td></td><td>Collection of String</td><td>Only grant this prerequisite when you have these prerequisites. </td></tr>
 <tr><td>Factions</td><td></td><td>Set of String</td><td>Only grant this prerequisite for certain factions. </td></tr>
 <tr><td>ResetOnOwnerChange</td><td>False</td><td>Boolean</td><td>Should it recheck everything when it is captured? </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### ProvidesTechPrerequisite
@@ -3138,23 +3306,6 @@ Disables the actor when a power outage is triggered (see `InfiltrateForPowerOuta
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
-### CanPowerDown
-The player can disable the power individually on this actor.
-
-Requires trait: [`Power`](#power).
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>CancelWhenDisabled</td><td>False</td><td>Boolean</td><td>Restore power when this trait is disabled. </td></tr>
-<tr><td>IndicatorImage</td><td>poweroff</td><td>String</td><td></td></tr>
-<tr><td>IndicatorSequence</td><td>offline</td><td>String</td><td></td></tr>
-<tr><td>IndicatorPalette</td><td>chrome</td><td>String</td><td></td></tr>
-<tr><td>PowerupSound</td><td></td><td>String</td><td></td></tr>
-<tr><td>PowerdownSound</td><td></td><td>String</td><td></td></tr>
-<tr><td>PowerupSpeech</td><td></td><td>String</td><td></td></tr>
-<tr><td>PowerdownSpeech</td><td></td><td>String</td><td></td></tr>
-<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
-</table>
-
 ### PowerManager
 Attach this to the player actor.
 
@@ -3169,13 +3320,6 @@ Requires trait: [`DeveloperMode`](#developermode).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Amount</td><td>0</td><td>Integer</td><td>If negative, it will drain power. If positive, it will provide power. </td></tr>
-<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
-</table>
-
-### RequiresPower
-Needs power to operate.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -3205,6 +3349,8 @@ This unit has access to build queues.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Produces</td><td><em>(required)</em></td><td>Collection of String</td><td>e.g. Infantry, Vehicles, Aircraft, Buildings </td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### ProductionFromMapEdge
@@ -3212,6 +3358,8 @@ Produce a unit on the closest map edge cell and move into the world.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Produces</td><td><em>(required)</em></td><td>Collection of String</td><td>e.g. Infantry, Vehicles, Aircraft, Buildings </td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### ProductionParadrop
@@ -3224,6 +3372,8 @@ Requires trait: [`Exit`](#exit).
 <tr><td>ChuteSound</td><td>chute1.aud</td><td>String</td><td>Sound to play when dropping the unit. </td></tr>
 <tr><td>ReadyAudio</td><td></td><td>String</td><td>Notification to play when dropping the unit. </td></tr>
 <tr><td>Produces</td><td><em>(required)</em></td><td>Collection of String</td><td>e.g. Infantry, Vehicles, Aircraft, Buildings </td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### ProductionQueueFromSelection
@@ -3267,6 +3417,19 @@ Can be used to make a unit partly uncontrollable by the player.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Reject</td><td></td><td>Set of String</td><td>Explicit list of rejected orders. Leave empty to reject all minus those listed under Except. </td></tr>
 <tr><td>Except</td><td></td><td>Set of String</td><td>List of orders that should *not* be rejected. Also overrides other instances of this trait's Reject fields. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### ReloadAmmoPool
+Reloads an ammo pool.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>AmmoPool</td><td>primary</td><td>String</td><td>Reload ammo pool with this name. </td></tr>
+<tr><td>Delay</td><td>50</td><td>Integer</td><td>Reload time in ticks per Count. </td></tr>
+<tr><td>Count</td><td>1</td><td>Integer</td><td>How much ammo is reloaded after Delay. </td></tr>
+<tr><td>ResetOnFire</td><td>False</td><td>Boolean</td><td>Whether or not reload timer should be reset when ammo has been fired. </td></tr>
+<tr><td>Sound</td><td></td><td>String</td><td>Play this sound each time ammo is reloaded. </td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -3382,7 +3545,9 @@ Actor can be sold
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>RefundPercent</td><td>50</td><td>Integer</td><td></td></tr>
 <tr><td>SellSounds</td><td></td><td>Collection of String</td><td></td></tr>
+<tr><td>ShowTicks</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>SkipMakeAnimation</td><td>False</td><td>Boolean</td><td>Skip playing (reversed) make animation. </td></tr>
+<tr><td>Cursor</td><td>sell</td><td>String</td><td>Cursor type to use when the sell order generator hovers over this actor. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -3410,12 +3575,14 @@ Spawn another actor immediately upon death.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Actor</td><td><em>(required)</em></td><td>String</td><td>Actor to spawn on death. </td></tr>
 <tr><td>Probability</td><td>100</td><td>Integer</td><td>Probability the actor spawns. </td></tr>
-<tr><td>OwnerType</td><td>Victim</td><td>OwnerType</td><td>Owner of the spawned actor. Allowed keywords:'Victim', 'Killer' and 'InternalName'. </td></tr>
-<tr><td>InternalOwner</td><td></td><td>String</td><td>Map player to use when 'InternalName' is defined on 'OwnerType'. </td></tr>
+<tr><td>OwnerType</td><td>Victim</td><td>OwnerType</td><td>Owner of the spawned actor. Allowed keywords:'Victim', 'Killer' and 'InternalName'. Falls back to 'InternalName' if 'Victim' is used and the victim is defeated (see 'SpawnAfterDefeat'). </td></tr>
+<tr><td>InternalOwner</td><td>Neutral</td><td>String</td><td>Map player to use when 'InternalName' is defined on 'OwnerType'. </td></tr>
+<tr><td>EffectiveOwnerFromOwner</td><td>False</td><td>Boolean</td><td>Changes the effective (displayed) owner of the spawned actor to the old owner (victim). </td></tr>
 <tr><td>DeathType</td><td></td><td>String</td><td>DeathType that triggers the actor spawn. Leave empty to spawn an actor ignoring the DeathTypes. </td></tr>
 <tr><td>SkipMakeAnimations</td><td>True</td><td>Boolean</td><td>Skips the spawned actor's make animations if true. </td></tr>
 <tr><td>RequiresLobbyCreeps</td><td>False</td><td>Boolean</td><td>Should an actor only be spawned when the 'Creeps' setting is true? </td></tr>
 <tr><td>Offset</td><td>0,0</td><td>2D Cell Vector</td><td>Offset of the spawned actor relative to the dying actor's position. Warning: Spawning an actor outside the parent actor's footprint/influence might lead to unexpected behaviour. </td></tr>
+<tr><td>SpawnAfterDefeat</td><td>True</td><td>Boolean</td><td>Should an actor spawn after the player has been defeated (e.g. after surrendering)? </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -3439,7 +3606,7 @@ Adds capacity to a player's harvested resource limit.
 <tr><td>CameraActor</td><td></td><td>String</td><td>Actor to spawn when the aircraft start attacking </td></tr>
 <tr><td>CameraRemoveDelay</td><td>25</td><td>Integer</td><td>Amount of time to keep the camera alive after the aircraft have finished attacking </td></tr>
 <tr><td>BeaconDistanceOffset</td><td>6c0</td><td>1D World Distance</td><td>Weapon range offset to apply during the beacon clock calculation </td></tr>
-<tr><td>ChargeTime</td><td>0</td><td>Integer</td><td>Measured in seconds. </td></tr>
+<tr><td>ChargeInterval</td><td>0</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
@@ -3487,7 +3654,7 @@ Adds capacity to a player's harvested resource limit.
 <tr><td>Range</td><td>1</td><td>Integer</td><td>Cells - affects whole cells only </td></tr>
 <tr><td>OnFireSound</td><td></td><td>String</td><td>Sound to instantly play at the targeted area. </td></tr>
 <tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence to play for granting actor when activated. This requires the actor to have the WithSpriteBody trait or one of its derivatives. </td></tr>
-<tr><td>ChargeTime</td><td>0</td><td>Integer</td><td>Measured in seconds. </td></tr>
+<tr><td>ChargeInterval</td><td>0</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
@@ -3532,6 +3699,7 @@ Requires trait: [`BodyOrientation`](#bodyorientation).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>MissileWeapon</td><td><em>(required)</em></td><td>String</td><td>Weapon to use for the impact. Also image to use for the missile. </td></tr>
+<tr><td>MissileDelay</td><td>0</td><td>Integer</td><td>Delay (in ticks) after launch until the missile is spawned. </td></tr>
 <tr><td>MissileUp</td><td>up</td><td>String</td><td>Sprite sequence for the ascending missile. </td></tr>
 <tr><td>MissileDown</td><td>down</td><td>String</td><td>Sprite sequence for the descending missile. </td></tr>
 <tr><td>SpawnOffset</td><td>0,0,0</td><td>3D World Vector</td><td>Offset from the actor the missile spawns on. </td></tr>
@@ -3547,8 +3715,7 @@ Requires trait: [`BodyOrientation`](#bodyorientation).
 <tr><td>CameraSpawnAdvance</td><td>25</td><td>Integer</td><td>Amount of time before detonation to spawn the camera. </td></tr>
 <tr><td>CameraRemoveDelay</td><td>25</td><td>Integer</td><td>Amount of time after detonation to remove the camera. </td></tr>
 <tr><td>FlashType</td><td></td><td>String</td><td>Corresponds to `Type` from `FlashPaletteEffect` on the world actor. </td></tr>
-<tr><td>ActivationSequence</td><td>active</td><td>String</td><td>Sequence the launching actor should play when activating this power. </td></tr>
-<tr><td>ChargeTime</td><td>0</td><td>Integer</td><td>Measured in seconds. </td></tr>
+<tr><td>ChargeInterval</td><td>0</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
@@ -3594,6 +3761,7 @@ Requires trait: [`BodyOrientation`](#bodyorientation).
 <tr><td>UnitType</td><td>badr</td><td>String</td><td></td></tr>
 <tr><td>SquadSize</td><td>1</td><td>Integer</td><td></td></tr>
 <tr><td>SquadOffset</td><td>-1536,1536,0</td><td>3D World Vector</td><td></td></tr>
+<tr><td>ReinforcementsArrivedSpeechNotification</td><td></td><td>String</td><td>Notification to play when entering the drop zone. </td></tr>
 <tr><td>QuantizedFacings</td><td>32</td><td>Integer</td><td>Number of facings that the delivery aircraft may approach from. </td></tr>
 <tr><td>Cordon</td><td>5c0</td><td>1D World Distance</td><td>Spawn and remove the plane this far outside the map. </td></tr>
 <tr><td>DropItems</td><td></td><td>Collection of String</td><td>Troops to be delivered.  They will be distributed between the planes if SquadSize > 1. </td></tr>
@@ -3601,7 +3769,7 @@ Requires trait: [`BodyOrientation`](#bodyorientation).
 <tr><td>CameraActor</td><td></td><td>String</td><td>Actor to spawn when the paradrop starts. </td></tr>
 <tr><td>CameraRemoveDelay</td><td>85</td><td>Integer</td><td>Amount of time (in ticks) to keep the camera alive while the passengers drop. </td></tr>
 <tr><td>BeaconDistanceOffset</td><td>4c0</td><td>1D World Distance</td><td>Weapon range offset to apply during the beacon clock calculation. </td></tr>
-<tr><td>ChargeTime</td><td>0</td><td>Integer</td><td>Measured in seconds. </td></tr>
+<tr><td>ChargeInterval</td><td>0</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
@@ -3649,7 +3817,7 @@ Produces an actor without using the standard production queue.
 <tr><td>Type</td><td><em>(required)</em></td><td>String</td><td>Production queue type to use </td></tr>
 <tr><td>ReadyAudio</td><td></td><td>String</td><td>Notification played when production is activated. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
 <tr><td>BlockedAudio</td><td></td><td>String</td><td>Notification played when the exit is jammed. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
-<tr><td>ChargeTime</td><td>0</td><td>Integer</td><td>Measured in seconds. </td></tr>
+<tr><td>ChargeInterval</td><td>0</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
@@ -3699,7 +3867,7 @@ Spawns an actor that stays for a limited amount of time.
 <tr><td>EffectImage</td><td></td><td>String</td><td></td></tr>
 <tr><td>EffectSequence</td><td>idle</td><td>String</td><td></td></tr>
 <tr><td>EffectPalette</td><td></td><td>String</td><td></td></tr>
-<tr><td>ChargeTime</td><td>0</td><td>Integer</td><td>Measured in seconds. </td></tr>
+<tr><td>ChargeInterval</td><td>0</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
 <tr><td>LongDesc</td><td></td><td>String</td><td></td></tr>
@@ -3789,7 +3957,10 @@ Shown in the build palette widget.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>GenericName</td><td></td><td>String</td><td>An optional generic name (i.e. "Soldier" or "Structure")to be shown to chosen players. </td></tr>
-<tr><td>GenericStancePrefix</td><td>True</td><td>Boolean</td><td>Prefix generic tooltip name with 'Enemy' or 'Allied'. </td></tr>
+<tr><td>GenericStancePrefix</td><td>True</td><td>Boolean</td><td>Prefix generic tooltip name with 'Ally/Neutral/EnemyPrefix'. </td></tr>
+<tr><td>AllyPrefix</td><td>Allied</td><td>String</td><td>Prefix to display in the tooltip for allied units. </td></tr>
+<tr><td>NeutralPrefix</td><td></td><td>String</td><td>Prefix to display in the tooltip for neutral units. </td></tr>
+<tr><td>EnemyPrefix</td><td>Enemy</td><td>String</td><td>Prefix to display in the tooltip for enemy units. </td></tr>
 <tr><td>GenericVisibility</td><td>None</td><td>Stance</td><td>Player stances that the generic name should be shown to. </td></tr>
 <tr><td>ShowOwnerRow</td><td>True</td><td>Boolean</td><td>Show the actor's owner and their faction flag </td></tr>
 <tr><td>Name</td><td></td><td>String</td><td></td></tr>
@@ -3802,6 +3973,7 @@ Shown in the build palette widget.
 <tr><td>IntoActor</td><td></td><td>String</td><td></td></tr>
 <tr><td>ForceHealthPercentage</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>SkipMakeAnims</td><td>True</td><td>Boolean</td><td></td></tr>
+<tr><td>CaptureTypes</td><td></td><td>Set of String</td><td>Transform only if the capturer's CaptureTypes overlap with these types. Leave empty to allow all types. </td></tr>
 </table>
 
 ### Transforms
@@ -3818,6 +3990,8 @@ Actor becomes a specified actor type when this trait is triggered.
 <tr><td>DeployCursor</td><td>deploy</td><td>String</td><td>Cursor to display when able to (un)deploy the actor. </td></tr>
 <tr><td>DeployBlockedCursor</td><td>deploy-blocked</td><td>String</td><td>Cursor to display when unable to (un)deploy the actor. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### TunnelEntrance
@@ -3887,8 +4061,12 @@ This trait replicates the default CliffBackImpassability=2 behaviour from the TS
 ### CrateSpawner
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Enabled</td><td>True</td><td>Boolean</td><td>Default value of the crates checkbox in the lobby. </td></tr>
-<tr><td>Locked</td><td>False</td><td>Boolean</td><td>Prevent the crates state from being changed in the lobby. </td></tr>
+<tr><td>CheckboxLabel</td><td>Crates</td><td>String</td><td>Descriptive label for the crates checkbox in the lobby. </td></tr>
+<tr><td>CheckboxDescription</td><td>Collect crates with units to recieve random bonuses or penalties</td><td>String</td><td>Tooltip description for the crates checkbox in the lobby. </td></tr>
+<tr><td>CheckboxEnabled</td><td>True</td><td>Boolean</td><td>Default value of the crates checkbox in the lobby. </td></tr>
+<tr><td>CheckboxLocked</td><td>False</td><td>Boolean</td><td>Prevent the crates state from being changed in the lobby. </td></tr>
+<tr><td>CheckboxVisible</td><td>True</td><td>Boolean</td><td>Whether to display the crates checkbox in the lobby. </td></tr>
+<tr><td>CheckboxDisplayOrder</td><td>0</td><td>Integer</td><td>Display order for the crates checkbox in the lobby. </td></tr>
 <tr><td>Minimum</td><td>1</td><td>Integer</td><td>Minimum number of crates. </td></tr>
 <tr><td>Maximum</td><td>255</td><td>Integer</td><td>Maximum number of crates. </td></tr>
 <tr><td>SpawnInterval</td><td>4500</td><td>Integer</td><td>Average time (ticks) between crate spawn. </td></tr>
@@ -3982,6 +4160,20 @@ Requires trait: [`ElevatedBridgeLayer`](#elevatedbridgelayer).
 <tr><td>ClearRoot</td><td>True</td><td>Boolean</td><td>Remove any existing UI when a map is loaded. </td></tr>
 </table>
 
+### LobbyPrerequisiteCheckbox
+Enables defined prerequisites at game start for all players if the checkbox is enabled.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>ID</td><td><em>(required)</em></td><td>String</td><td>Internal id for this checkbox. </td></tr>
+<tr><td>Label</td><td><em>(required)</em></td><td>String</td><td>Display name for this checkbox. </td></tr>
+<tr><td>Description</td><td></td><td>String</td><td>Description name for this checkbox. </td></tr>
+<tr><td>Enabled</td><td>False</td><td>Boolean</td><td>Default value of the checkbox in the lobby. </td></tr>
+<tr><td>Locked</td><td>False</td><td>Boolean</td><td>Prevent the checkbox from being changed from its default value. </td></tr>
+<tr><td>Visible</td><td>True</td><td>Boolean</td><td>Display the checkbox in the lobby. </td></tr>
+<tr><td>DisplayOrder</td><td>0</td><td>Integer</td><td>Display order for the checkbox in the lobby. </td></tr>
+<tr><td>Prerequisites</td><td><em>(required)</em></td><td>Set of String</td><td>Prerequisites to grant when this checkbox is enabled. </td></tr>
+</table>
+
 ### MPStartLocations
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
@@ -4007,28 +4199,54 @@ Used by SpawnMPUnits. Attach these to the world actor. You can have multiple var
 Controls the build radius checkboxes in the lobby options.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>AllyBuildRadiusEnabled</td><td>True</td><td>Boolean</td><td>Default value of the ally build radius checkbox in the lobby. </td></tr>
-<tr><td>AllyBuildRadiusLocked</td><td>False</td><td>Boolean</td><td>Prevent the ally build radius state from being changed in the lobby. </td></tr>
+<tr><td>AllyBuildRadiusCheckboxLabel</td><td>Build off Allies</td><td>String</td><td>Descriptive label for the ally build radius checkbox in the lobby. </td></tr>
+<tr><td>AllyBuildRadiusCheckboxDescription</td><td>Allow allies to place structures inside your build area</td><td>String</td><td>Tooltip description for the ally build radius checkbox in the lobby. </td></tr>
+<tr><td>AllyBuildRadiusCheckboxEnabled</td><td>True</td><td>Boolean</td><td>Default value of the ally build radius checkbox in the lobby. </td></tr>
+<tr><td>AllyBuildRadiusCheckboxLocked</td><td>False</td><td>Boolean</td><td>Prevent the ally build radius state from being changed in the lobby. </td></tr>
+<tr><td>AllyBuildRadiusCheckboxVisible</td><td>True</td><td>Boolean</td><td>Whether to display the ally build radius checkbox in the lobby. </td></tr>
+<tr><td>AllyBuildRadiusCheckboxDisplayOrder</td><td>0</td><td>Integer</td><td>Display order for the ally build radius checkbox in the lobby. </td></tr>
+<tr><td>BuildRadiusCheckboxLabel</td><td>Limit Build Area</td><td>String</td><td>Tooltip description for the build radius checkbox in the lobby. </td></tr>
+<tr><td>BuildRadiusCheckboxDescription</td><td>Limits structure placement to areas around Construction Yards</td><td>String</td><td>Tooltip description for the build radius checkbox in the lobby. </td></tr>
+<tr><td>BuildRadiusCheckboxEnabled</td><td>True</td><td>Boolean</td><td>Default value of the build radius checkbox in the lobby. </td></tr>
+<tr><td>BuildRadiusCheckboxLocked</td><td>False</td><td>Boolean</td><td>Prevent the build radius state from being changed in the lobby. </td></tr>
+<tr><td>BuildRadiusCheckboxVisible</td><td>True</td><td>Boolean</td><td>Display the build radius checkbox in the lobby. </td></tr>
+<tr><td>BuildRadiusCheckboxDisplayOrder</td><td>0</td><td>Integer</td><td>Display order for the build radius checkbox in the lobby. </td></tr>
 </table>
 
 ### MapCreeps
 Controls the 'Creeps' checkbox in the lobby options.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Enabled</td><td>True</td><td>Boolean</td><td>Default value of the creeps checkbox in the lobby. </td></tr>
-<tr><td>Locked</td><td>False</td><td>Boolean</td><td>Prevent the creeps state from being changed in the lobby. </td></tr>
+<tr><td>CheckboxLabel</td><td>Creep Actors</td><td>String</td><td>Descriptive label for the creeps checkbox in the lobby. </td></tr>
+<tr><td>CheckboxDescription</td><td>Hostile forces spawn on the battlefield</td><td>String</td><td>Tooltip description for the creeps checkbox in the lobby. </td></tr>
+<tr><td>CheckboxEnabled</td><td>True</td><td>Boolean</td><td>Default value of the creeps checkbox in the lobby. </td></tr>
+<tr><td>CheckboxLocked</td><td>False</td><td>Boolean</td><td>Prevent the creeps state from being changed in the lobby. </td></tr>
+<tr><td>CheckboxVisible</td><td>True</td><td>Boolean</td><td>Whether to display the creeps checkbox in the lobby. </td></tr>
+<tr><td>CheckboxDisplayOrder</td><td>0</td><td>Integer</td><td>Display order for the creeps checkbox in the lobby. </td></tr>
 </table>
 
 ### MapOptions
 Controls the game speed, tech level, and short game lobby options.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>ShortGameEnabled</td><td>True</td><td>Boolean</td><td>Default value of the short game checkbox in the lobby. </td></tr>
-<tr><td>ShortGameLocked</td><td>False</td><td>Boolean</td><td>Prevent the short game enabled state from being changed in the lobby. </td></tr>
+<tr><td>ShortGameCheckboxLabel</td><td>Short Game</td><td>String</td><td>Descriptive label for the short game checkbox in the lobby. </td></tr>
+<tr><td>ShortGameCheckboxDescription</td><td>Players are defeated when their bases are destroyed</td><td>String</td><td>Tooltip description for the short game checkbox in the lobby. </td></tr>
+<tr><td>ShortGameCheckboxEnabled</td><td>True</td><td>Boolean</td><td>Default value of the short game checkbox in the lobby. </td></tr>
+<tr><td>ShortGameCheckboxLocked</td><td>False</td><td>Boolean</td><td>Prevent the short game enabled state from being changed in the lobby. </td></tr>
+<tr><td>ShortGameCheckboxVisible</td><td>True</td><td>Boolean</td><td>Whether to display the short game checkbox in the lobby. </td></tr>
+<tr><td>ShortGameCheckboxDisplayOrder</td><td>0</td><td>Integer</td><td>Display order for the short game checkbox in the lobby. </td></tr>
+<tr><td>TechLevelDropdownLabel</td><td>Tech Level</td><td>String</td><td>Descriptive label for the tech level option in the lobby. </td></tr>
+<tr><td>TechLevelDropdownDescription</td><td>Change the units and abilities at your disposal</td><td>String</td><td>Tooltip description for the tech level option in the lobby. </td></tr>
 <tr><td>TechLevel</td><td>unrestricted</td><td>String</td><td>Default tech level. </td></tr>
-<tr><td>TechLevelLocked</td><td>False</td><td>Boolean</td><td>Prevent the tech level from being changed in the lobby. </td></tr>
+<tr><td>TechLevelDropdownLocked</td><td>False</td><td>Boolean</td><td>Prevent the tech level from being changed in the lobby. </td></tr>
+<tr><td>TechLevelDropdownVisible</td><td>True</td><td>Boolean</td><td>Display the tech level option in the lobby. </td></tr>
+<tr><td>TechLevelDropdownDisplayOrder</td><td>0</td><td>Integer</td><td>Display order for the tech level option in the lobby. </td></tr>
+<tr><td>GameSpeedDropdownLabel</td><td>Game Speed</td><td>String</td><td>Tooltip description for the game speed option in the lobby. </td></tr>
+<tr><td>GameSpeedDropdownDescription</td><td>Change the rate at which time passes</td><td>String</td><td>Description of the game speed option in the lobby. </td></tr>
 <tr><td>GameSpeed</td><td>default</td><td>String</td><td>Default game speed. </td></tr>
-<tr><td>GameSpeedLocked</td><td>False</td><td>Boolean</td><td>Prevent the game speed from being changed in the lobby. </td></tr>
+<tr><td>GameSpeedDropdownLocked</td><td>False</td><td>Boolean</td><td>Prevent the game speed from being changed in the lobby. </td></tr>
+<tr><td>GameSpeedDropdownVisible</td><td>True</td><td>Boolean</td><td>Display the game speed option in the lobby. </td></tr>
+<tr><td>GameSpeedDropdownDisplayOrder</td><td>0</td><td>Integer</td><td>Display order for the game speed option in the lobby. </td></tr>
 </table>
 
 ### MissionData
@@ -4112,14 +4330,6 @@ Creates a single color palette without any base palette file.
 Calculates routes for mobile units based on the A* search algorithm.
  Attach this to the world actor.
 
-### PlayerPaletteFromCurrentTileset
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Name</td><td><em>(required)</em></td><td>String</td><td>internal palette name </td></tr>
-<tr><td>ShadowIndex</td><td></td><td>Collection of Integer</td><td>Map listed indices to shadow. </td></tr>
-<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td>Apply palette rotators or not. </td></tr>
-</table>
-
 ### RadarPings
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
@@ -4143,10 +4353,13 @@ Controls the map difficulty, tech level, and short game lobby options.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ID</td><td><em>(required)</em></td><td>String</td><td>Internal id for this option. </td></tr>
-<tr><td>Label</td><td><em>(required)</em></td><td>String</td><td>Display name for this option. </td></tr>
+<tr><td>Label</td><td><em>(required)</em></td><td>String</td><td>Descriptive label for this option. </td></tr>
+<tr><td>Description</td><td></td><td>String</td><td>Tooltip description for this option. </td></tr>
 <tr><td>Default</td><td><em>(required)</em></td><td>String</td><td>Default option key in the `Values` list. </td></tr>
 <tr><td>Values</td><td><em>(required)</em></td><td>Mapping of String to String</td><td>Difficulty levels supported by the map. </td></tr>
 <tr><td>Locked</td><td>False</td><td>Boolean</td><td>Prevent the option from being changed from its default value. </td></tr>
+<tr><td>Visible</td><td>True</td><td>Boolean</td><td>Whether to display the option in the lobby. </td></tr>
+<tr><td>DisplayOrder</td><td>0</td><td>Integer</td><td>Display order for the option in the lobby. </td></tr>
 </table>
 
 ### ShroudPalette
@@ -4196,7 +4409,11 @@ Requires traits: [`MPStartLocations`](#mpstartlocations), [`MPStartUnits`](#mpst
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>StartingUnitsClass</td><td>none</td><td>String</td><td></td></tr>
-<tr><td>Locked</td><td>False</td><td>Boolean</td><td>Prevent the starting units option from being changed in the lobby. </td></tr>
+<tr><td>DropdownLabel</td><td>Starting Units</td><td>String</td><td>Descriptive label for the starting units option in the lobby. </td></tr>
+<tr><td>DropdownDescription</td><td>Change the units that you start the game with</td><td>String</td><td>Tooltip description for the starting units option in the lobby. </td></tr>
+<tr><td>DropdownLocked</td><td>False</td><td>Boolean</td><td>Prevent the starting units option from being changed in the lobby. </td></tr>
+<tr><td>DropdownVisible</td><td>True</td><td>Boolean</td><td>Whether to display the starting units option in the lobby. </td></tr>
+<tr><td>DropdownDisplayOrder</td><td>0</td><td>Integer</td><td>Display order for the starting units option in the lobby. </td></tr>
 </table>
 
 ### SpawnMapActors
@@ -4273,6 +4490,8 @@ Adds a particle-based overlay.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>UseLocation</td><td>False</td><td>Boolean</td><td></td></tr>
+<tr><td>ValidStances</td><td>Enemy, Neutral, Ally</td><td>Stance</td><td>Player stances who can view this actor on radar. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### ProvidesRadar
@@ -4290,10 +4509,15 @@ This actor enables the radar minimap.
 
 ## OpenRA.Mods.Common.Traits.Render
 
-### AutoSelectionSize
-Automatically calculates the targetable area and screen map boundaries from the sprite size.
+### CashTricklerBar
+Display the time remaining until the next cash is given by actor's CashTrickler trait.
 
-Requires trait: [`RenderSprites`](#rendersprites).
+Requires trait: [`CashTrickler`](#cashtrickler).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>DisplayStances</td><td>Ally</td><td>Stance</td><td>Defines to which players the bar is to be shown. </td></tr>
+<tr><td>Color</td><td>FF00FF</td><td>Color (RRGGBB[AA] notation)</td><td></td></tr>
+</table>
 
 ### Hovers
 Changes the visual Z position periodically.
@@ -4422,7 +4646,6 @@ Requires trait: [`BodyOrientation`](#bodyorientation).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Palette</td><td>chrome</td><td>String</td><td></td></tr>
-<tr><td>VisualBounds</td><td></td><td>Collection of Integer</td><td>Visual bounds for selection box. If null, it uses AutoSelectionSize. The first two values define the bounds' size, the optional third and fourth values specify the position relative to the actors' center. Defaults to selectable bounds. </td></tr>
 <tr><td>RenderSelectionBars</td><td>True</td><td>Boolean</td><td>Health bar, production progress bar etc. </td></tr>
 <tr><td>RenderSelectionBox</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>SelectionBoxColor</td><td>FFFFFF</td><td>Color (RRGGBB[AA] notation)</td><td></td></tr>
@@ -4435,6 +4658,7 @@ Display the time remaining until the super weapon attached to the actor is ready
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>DisplayStances</td><td>Ally</td><td>Stance</td><td>Defines to which players the bar is to be shown. </td></tr>
 <tr><td>Color</td><td>FF00FF</td><td>Color (RRGGBB[AA] notation)</td><td></td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### TimedConditionBar
@@ -4459,6 +4683,15 @@ Requires trait: [`TechTree`](#techtree).
 <tr><td>Sequence</td><td></td><td>String</td><td>Sequence used for the overlay (cannot be animated). </td></tr>
 <tr><td>Palette</td><td>chrome</td><td>String</td><td>Palette to render the sprite in. Reference the world actor's PaletteFrom* traits. </td></tr>
 <tr><td>ReferencePoint</td><td>Top, Left</td><td>ReferencePoints</td><td>Point on the production icon's used as reference for offsetting the overlay.  Possible values are combinations of Center, Top, Bottom, Left, Right. </td></tr>
+</table>
+
+### WithAcceptDeliveredCashAnimation
+Replaces the building animation when it accepts a cash delivery unit.
+
+Requires trait: [`WithSpriteBody`](#withspritebody).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
 </table>
 
 ### WithAttackAnimation
@@ -4502,8 +4735,8 @@ Requires trait: [`RenderSprites`](#rendersprites).
 <tr><td>ABDestroyedSequences</td><td>abdestroyed</td><td>Collection of String</td><td></td></tr>
 <tr><td>StartSequence</td><td></td><td>String</td><td>Animation to play when the actor is created. </td></tr>
 <tr><td>Sequence</td><td>idle</td><td>String</td><td>Animation to play when the actor is idle. </td></tr>
-<tr><td>PauseAnimationWhenDisabled</td><td>False</td><td>Boolean</td><td>Pause animation when actor is disabled. </td></tr>
 <tr><td>Name</td><td>body</td><td>String</td><td>Identifier used to assign modifying traits to this sprite body. </td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -4591,8 +4824,8 @@ Requires trait: [`RenderSprites`](#rendersprites).
 <tr><td>EditorPalette</td><td>terrainalpha</td><td>String</td><td>Palette to use for the editor placeholder. </td></tr>
 <tr><td>StartSequence</td><td></td><td>String</td><td>Animation to play when the actor is created. </td></tr>
 <tr><td>Sequence</td><td>idle</td><td>String</td><td>Animation to play when the actor is idle. </td></tr>
-<tr><td>PauseAnimationWhenDisabled</td><td>False</td><td>Boolean</td><td>Pause animation when actor is disabled. </td></tr>
 <tr><td>Name</td><td>body</td><td>String</td><td>Identifier used to assign modifying traits to this sprite body. </td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -4615,7 +4848,7 @@ Requires trait: [`RenderSprites`](#rendersprites).
 </table>
 
 ### WithDecoration
-Displays a custom UI overlay relative to the selection box.
+Displays a custom UI overlay relative to the actor's mouseover bounds.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Image</td><td></td><td>String</td><td>Image used for this decoration. Defaults to the actor's type. </td></tr>
@@ -4655,8 +4888,8 @@ Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rende
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>StartSequence</td><td></td><td>String</td><td>Animation to play when the actor is created. </td></tr>
 <tr><td>Sequence</td><td>idle</td><td>String</td><td>Animation to play when the actor is idle. </td></tr>
-<tr><td>PauseAnimationWhenDisabled</td><td>False</td><td>Boolean</td><td>Pause animation when actor is disabled. </td></tr>
 <tr><td>Name</td><td>body</td><td>String</td><td>Identifier used to assign modifying traits to this sprite body. </td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -4670,8 +4903,8 @@ Requires traits: [`Gate`](#gate), [`RenderSprites`](#rendersprites).
 <tr><td>OpenSequence</td><td></td><td>String</td><td>Override sequence to use when fully open. </td></tr>
 <tr><td>StartSequence</td><td></td><td>String</td><td>Animation to play when the actor is created. </td></tr>
 <tr><td>Sequence</td><td>idle</td><td>String</td><td>Animation to play when the actor is idle. </td></tr>
-<tr><td>PauseAnimationWhenDisabled</td><td>False</td><td>Boolean</td><td>Pause animation when actor is disabled. </td></tr>
 <tr><td>Name</td><td>body</td><td>String</td><td>Identifier used to assign modifying traits to this sprite body. </td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -4716,6 +4949,7 @@ Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rende
 <tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
 <tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
 <tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
+<tr><td>RenderBeforeBuildComplete</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
@@ -4761,6 +4995,29 @@ Requires traits: [`Armament`](#armament), [`AttackBase`](#attackbase), [`RenderS
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>IgnoreOffset</td><td>False</td><td>Boolean</td><td>Ignore the weapon position, and always draw relative to the center of the actor </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### WithNukeLaunchAnimation
+Replaces the building animation when `NukePower` is triggered.
+
+Requires trait: [`WithSpriteBody`](#withspritebody).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### WithNukeLaunchOverlay
+Displays an overlay when `NukePower` is triggered.
+
+Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
+<tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
+<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -4845,7 +5102,9 @@ Displays an overlay when the building is being repaired by the player.
 Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>StartSequence</td><td></td><td>String</td><td>Sequence to use upon repair beginning. </td></tr>
+<tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to play once during repair intervals or repeatedly if a start sequence is set. </td></tr>
+<tr><td>EndSequence</td><td></td><td>String</td><td>Sequence to use after repairing has finished. </td></tr>
 <tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
 <tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
 <tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
@@ -4902,8 +5161,8 @@ Requires trait: [`RenderSprites`](#rendersprites).
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>StartSequence</td><td></td><td>String</td><td>Animation to play when the actor is created. </td></tr>
 <tr><td>Sequence</td><td>idle</td><td>String</td><td>Animation to play when the actor is idle. </td></tr>
-<tr><td>PauseAnimationWhenDisabled</td><td>False</td><td>Boolean</td><td>Pause animation when actor is disabled. </td></tr>
 <tr><td>Name</td><td>body</td><td>String</td><td>Identifier used to assign modifying traits to this sprite body. </td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -4957,7 +5216,7 @@ Displays a text overlay relative to the selection box.
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
-### WithTurretedAttackAnimation
+### WithTurretAttackAnimation
 Requires traits: [`Armament`](#armament), [`AttackBase`](#attackbase), [`WithSpriteTurret`](#withspriteturret).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
@@ -4968,19 +5227,6 @@ Requires traits: [`Armament`](#armament), [`AttackBase`](#attackbase), [`WithSpr
 <tr><td>ReloadPrefix</td><td></td><td>String</td><td>Shown while reloading. </td></tr>
 <tr><td>Delay</td><td>0</td><td>Integer</td><td>Delay in ticks before animation starts, either relative to attack preparation or attack. </td></tr>
 <tr><td>DelayRelativeTo</td><td>Preparation</td><td>AttackDelayType</td><td>Should the animation be delayed relative to preparation or actual attack? </td></tr>
-</table>
-
-### WithTurretedSpriteBody
-This actor has turret art with facings baked into the sprite.
-
-Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites), [`Turreted`](#turreted).
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>StartSequence</td><td></td><td>String</td><td>Animation to play when the actor is created. </td></tr>
-<tr><td>Sequence</td><td>idle</td><td>String</td><td>Animation to play when the actor is idle. </td></tr>
-<tr><td>PauseAnimationWhenDisabled</td><td>False</td><td>Boolean</td><td>Pause animation when actor is disabled. </td></tr>
-<tr><td>Name</td><td>body</td><td>String</td><td>Identifier used to assign modifying traits to this sprite body. </td></tr>
-<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### WithVoxelBarrel
@@ -5025,8 +5271,8 @@ Requires traits: [`Building`](#building), [`RenderSprites`](#rendersprites).
 <tr><td>Type</td><td>wall</td><td>String</td><td></td></tr>
 <tr><td>StartSequence</td><td></td><td>String</td><td>Animation to play when the actor is created. </td></tr>
 <tr><td>Sequence</td><td>idle</td><td>String</td><td>Animation to play when the actor is idle. </td></tr>
-<tr><td>PauseAnimationWhenDisabled</td><td>False</td><td>Boolean</td><td>Pause animation when actor is disabled. </td></tr>
 <tr><td>Name</td><td>body</td><td>String</td><td>Identifier used to assign modifying traits to this sprite body. </td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -5120,13 +5366,14 @@ Sandworms use this attack model.
 <tr><td>AttackingCondition</td><td></td><td>String</td><td>The condition to grant to self while attacking. </td></tr>
 <tr><td>WormAttackSound</td><td>WORM.WAV</td><td>String</td><td></td></tr>
 <tr><td>WormAttackNotification</td><td>WormAttack</td><td>String</td><td></td></tr>
-<tr><td>FacingTolerance</td><td>1</td><td>Integer</td><td></td></tr>
+<tr><td>FacingTolerance</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Collection of String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>OutsideRangeCursor</td><td></td><td>String</td><td></td></tr>
 <tr><td>AttackRequiresEnteringCell</td><td>False</td><td>Boolean</td><td>Does the attack type require the attacker to enter the target's cell? </td></tr>
 <tr><td>IgnoresVisibility</td><td>False</td><td>Boolean</td><td>Does not care about shroud or fog. Enables the actor to launch an attack against a target even if he has no visibility of it. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -5281,4 +5528,157 @@ Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rende
 <tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
 <tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
 <tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
+</table>
+
+## OpenRA.Traits
+
+### DebugPauseState
+Checks for pause related desyncs. Attach this to the world actor.
+
+### Interactable
+Used to enable mouse interaction on actors that are not Selectable.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Bounds</td><td></td><td>Collection of Integer</td><td>Defines a custom rectangle for mouse interaction with the actor. If null, the engine will guess an appropriate size based on the With*Body trait. The first two numbers define the width and height of the rectangle. The (optional) second two numbers define an x and y offset from the actor center. </td></tr>
+<tr><td>DecorationBounds</td><td></td><td>Collection of Integer</td><td>Defines a custom rectangle for Decorations (e.g. the selection box). If null, Bounds will be used instead </td></tr>
+</table>
+
+### FixedColorPalette
+Add this to the World actor definition.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Base</td><td>terrain</td><td>String</td><td>The name of the palette to base off. </td></tr>
+<tr><td>Name</td><td>resources</td><td>String</td><td>The name of the resulting palette </td></tr>
+<tr><td>RemapIndex</td><td></td><td>Collection of Integer</td><td>Remap these indices to pre-defined colors. </td></tr>
+<tr><td>Color</td><td>00000000</td><td>Color (RRGGBB[AA] notation)</td><td>The fixed color to remap. </td></tr>
+<tr><td>Ramp</td><td>0.05</td><td>Real Number</td><td>Luminosity range to span. </td></tr>
+<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td>Allow palette modifiers to change the palette. </td></tr>
+</table>
+
+### FrozenActorLayer
+Required for FrozenUnderFog to work. Attach this to the player actor.
+
+Requires trait: [`Shroud`](#shroud).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>BinSize</td><td>10</td><td>Integer</td><td>Size of partition bins (cells) </td></tr>
+</table>
+
+### IndexedPlayerPalette
+Define a player palette by swapping palette indices.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>BasePalette</td><td></td><td>String</td><td>The name of the palette to base off. </td></tr>
+<tr><td>BaseName</td><td>player</td><td>String</td><td>The prefix for the resulting player palettes </td></tr>
+<tr><td>RemapIndex</td><td></td><td>Collection of Integer</td><td>Remap these indices to player colors. </td></tr>
+<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td>Allow palette modifiers to change the palette. </td></tr>
+<tr><td>PlayerIndex</td><td></td><td>Mapping of String to Collection of Integer</td><td></td></tr>
+</table>
+
+### PlayerColorPalette
+Add this to the Player actor definition.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>BasePalette</td><td></td><td>String</td><td>The name of the palette to base off. </td></tr>
+<tr><td>BaseName</td><td>player</td><td>String</td><td>The prefix for the resulting player palettes </td></tr>
+<tr><td>RemapIndex</td><td></td><td>Collection of Integer</td><td>Remap these indices to player colors. </td></tr>
+<tr><td>Ramp</td><td>0.05</td><td>Real Number</td><td>Luminosity range to span. </td></tr>
+<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td>Allow palette modifiers to change the palette. </td></tr>
+</table>
+
+### PlayerHighlightPalette
+Add this to the Player actor definition.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>BaseName</td><td>highlight</td><td>String</td><td>The prefix for the resulting player palettes </td></tr>
+</table>
+
+### PlayerResources
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>DefaultCashDropdownLabel</td><td>Starting Cash</td><td>String</td><td>Descriptive label for the starting cash option in the lobby. </td></tr>
+<tr><td>DefaultCashDropdownDescription</td><td>Change the amount of cash that players start with</td><td>String</td><td>Tooltip description for the starting cash option in the lobby. </td></tr>
+<tr><td>SelectableCash</td><td>2500, 5000, 10000, 20000</td><td>Collection of Integer</td><td>Starting cash options that are available in the lobby options. </td></tr>
+<tr><td>DefaultCash</td><td>5000</td><td>Integer</td><td>Default starting cash option: should be one of the SelectableCash options. </td></tr>
+<tr><td>DefaultCashDropdownLocked</td><td>False</td><td>Boolean</td><td>Force the DefaultCash option by disabling changes in the lobby. </td></tr>
+<tr><td>DefaultCashDropdownVisible</td><td>True</td><td>Boolean</td><td>Whether to display the DefaultCash option in the lobby. </td></tr>
+<tr><td>DefaultCashDropdownDisplayOrder</td><td>0</td><td>Integer</td><td>Display order for the DefaultCash option. </td></tr>
+<tr><td>InsufficientFundsNotification</td><td></td><td>String</td><td>Speech notification to play when the player does not have any funds. </td></tr>
+<tr><td>InsufficientFundsNotificationDelay</td><td>750</td><td>Integer</td><td>Delay (in ticks) during which warnings will be muted. </td></tr>
+</table>
+
+### Shroud
+Required for shroud and fog visibility checks. Add this to the player actor.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>FogCheckboxLabel</td><td>Fog of War</td><td>String</td><td>Descriptive label for the fog checkbox in the lobby. </td></tr>
+<tr><td>FogCheckboxDescription</td><td>Line of sight is required to view enemy forces</td><td>String</td><td>Tooltip description for the fog checkbox in the lobby. </td></tr>
+<tr><td>FogCheckboxEnabled</td><td>True</td><td>Boolean</td><td>Default value of the fog checkbox in the lobby. </td></tr>
+<tr><td>FogCheckboxLocked</td><td>False</td><td>Boolean</td><td>Prevent the fog enabled state from being changed in the lobby. </td></tr>
+<tr><td>FogCheckboxVisible</td><td>True</td><td>Boolean</td><td>Whether to display the fog checkbox in the lobby. </td></tr>
+<tr><td>FogCheckboxDisplayOrder</td><td>0</td><td>Integer</td><td>Display order for the fog checkbox in the lobby. </td></tr>
+<tr><td>ExploredMapCheckboxLabel</td><td>Explored Map</td><td>String</td><td>Descriptive label for the explored map checkbox in the lobby. </td></tr>
+<tr><td>ExploredMapCheckboxDescription</td><td>Initial map shroud is revealed</td><td>String</td><td>Tooltip description for the explored map checkbox in the lobby. </td></tr>
+<tr><td>ExploredMapCheckboxEnabled</td><td>False</td><td>Boolean</td><td>Default value of the explore map checkbox in the lobby. </td></tr>
+<tr><td>ExploredMapCheckboxLocked</td><td>False</td><td>Boolean</td><td>Prevent the explore map enabled state from being changed in the lobby. </td></tr>
+<tr><td>ExploredMapCheckboxVisible</td><td>True</td><td>Boolean</td><td>Whether to display the explore map checkbox in the lobby. </td></tr>
+<tr><td>ExploredMapCheckboxDisplayOrder</td><td>0</td><td>Integer</td><td>Display order for the explore map checkbox in the lobby. </td></tr>
+</table>
+
+### Selectable
+This actor is selectable. Defines bounds of selectable area, selection class and selection priority.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Priority</td><td>10</td><td>Integer</td><td></td></tr>
+<tr><td>Class</td><td></td><td>String</td><td>All units having the same selection class specified will be selected with select-by-type commands (e.g. double-click). Defaults to the actor name when not defined or inherited. </td></tr>
+<tr><td>Voice</td><td>Select</td><td>String</td><td></td></tr>
+<tr><td>Bounds</td><td></td><td>Collection of Integer</td><td>Defines a custom rectangle for mouse interaction with the actor. If null, the engine will guess an appropriate size based on the With*Body trait. The first two numbers define the width and height of the rectangle. The (optional) second two numbers define an x and y offset from the actor center. </td></tr>
+<tr><td>DecorationBounds</td><td></td><td>Collection of Integer</td><td>Defines a custom rectangle for Decorations (e.g. the selection box). If null, Bounds will be used instead </td></tr>
+</table>
+
+### DebugVisualizations
+Enables visualization commands. Attach this to the world actor.
+
+### Faction
+Attach this to the `World` actor.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Name</td><td></td><td>String</td><td>This is the name exposed to the players. </td></tr>
+<tr><td>InternalName</td><td></td><td>String</td><td>This is the internal name for owner checks. </td></tr>
+<tr><td>RandomFactionMembers</td><td></td><td>Set of String</td><td>Pick a random faction as the player's faction out of this list. </td></tr>
+<tr><td>Side</td><td></td><td>String</td><td>The side that the faction belongs to. For example, England belongs to the 'Allies' side. </td></tr>
+<tr><td>Description</td><td></td><td>String</td><td></td></tr>
+<tr><td>Selectable</td><td>True</td><td>Boolean</td><td></td></tr>
+</table>
+
+### ResourceType
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Image</td><td>resources</td><td>String</td><td>Sequence image that holds the different variants. </td></tr>
+<tr><td>Sequences</td><td><em>(required)</em></td><td>Collection of String</td><td>Randomly chosen image sequences. </td></tr>
+<tr><td>Palette</td><td>terrain</td><td>String</td><td>Palette used for rendering the resource sprites. </td></tr>
+<tr><td>ResourceType</td><td>1</td><td>Integer</td><td>Resource index used in the binary map data. </td></tr>
+<tr><td>ValuePerUnit</td><td>0</td><td>Integer</td><td>Credit value of a single resource unit. </td></tr>
+<tr><td>MaxDensity</td><td>10</td><td>Integer</td><td>Maximum number of resource units allowed in a single cell. </td></tr>
+<tr><td>Type</td><td><em>(required)</em></td><td>String</td><td>Resource identifier used by other traits. </td></tr>
+<tr><td>Name</td><td><em>(required)</em></td><td>String</td><td>Resource name used by tooltips. </td></tr>
+<tr><td>TerrainType</td><td><em>(required)</em></td><td>String</td><td>Terrain type used to determine unit movement and minimap colors. </td></tr>
+<tr><td>AllowedTerrainTypes</td><td></td><td>Set of String</td><td>Terrain types that this resource can spawn on. </td></tr>
+<tr><td>AllowUnderActors</td><td>False</td><td>Boolean</td><td>Allow resource to spawn under Mobile actors. </td></tr>
+<tr><td>AllowUnderBuildings</td><td>False</td><td>Boolean</td><td>Allow resource to spawn under Buildings. </td></tr>
+<tr><td>AllowOnRamps</td><td>False</td><td>Boolean</td><td>Allow resource to spawn on ramp tiles. </td></tr>
+<tr><td>PipColor</td><td>Yellow</td><td>PipType</td><td>Harvester content pip color. </td></tr>
+</table>
+
+### ScreenMap
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>BinSize</td><td>250</td><td>Integer</td><td>Size of partition bins (world pixels) </td></tr>
+</table>
+
+### ScreenShaker
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>MinMultiplier</td><td>-3,-3</td><td>2D Real Number</td><td></td></tr>
+<tr><td>MaxMultiplier</td><td>3,3</td><td>2D Real Number</td><td></td></tr>
 </table>
