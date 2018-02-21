@@ -23,7 +23,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Engine/Modding**
 -------
 * Added `IsPlayerPalette` support to `Bullet`, `Missile` and `GravityBomb`. [[#14818](https://github.com/OpenRA/OpenRA/pull/14818)]
-* Added lua functions for `DeliverCash` and `DeliverExperience`. [[#14818](https://github.com/OpenRA/OpenRA/pull/14818)]
+* Added lua functions for `DeliverCash` and `DeliverExperience`. [[#14791](https://github.com/OpenRA/OpenRA/pull/14791)]
 * Unhardcoded `GrantExternalConditionPower` cursors. [[#14757](https://github.com/OpenRA/OpenRA/pull/14757)]
 * Improved/de-duplicated some code in `HackyAI`. [[#14685](https://github.com/OpenRA/OpenRA/pull/14685)]
 * Made `AttackSuicides` conditional. [[#14759](https://github.com/OpenRA/OpenRA/pull/14759)]
