@@ -12,6 +12,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Red Alert**
 -------
+* Made Oil Pump and some other map decoration available on desert tileset. [[#14815](https://github.com/OpenRA/OpenRA/pull/14815)]
 
 **Tiberian Dawn**
 -------
