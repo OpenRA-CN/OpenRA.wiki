@@ -1,6 +1,6 @@
 **Frequently Asked Questions**
 
-# My game just crashed!
+## My game just crashed!
 We're sorry to hear that. Please have a look at the crash logs to collect the basic information we need to help you. Depending on your operating system, this will be in a different location:
 
 * Windows: `%USERPROFILE%\Documents\OpenRA\Logs\` or `OpenRA\Support\Logs\` (portable installation)
@@ -12,8 +12,12 @@ Before you post this information on the forum or IRC, please **read the first li
 
 If the exception mentions an **out of sync** error, please also post `syncreport.log`, which you will find in the same directory and get everyone else who was playing the game to post it, too. The sync log is only useful if we have multiple players submit their log. You can use, for example, [diffchecker.com](http://www.diffchecker.com/) to find and post the trait that caused the desync exception.
 
-## Exception of type `System.Reflection.ReflectionTypeLoadException`
-You need to install the [.NET Framework version 4.5](https://www.microsoft.com/de-de/download/details.aspx?id=30653) or above.
+
+## "Failed to query server list."
+
+Mono versions older than 3.12 on Linux do not support the https protocol.  You can add the [official upstream Mono package repository](http://www.mono-project.com/download/stable/#download-lin) to upgrade to a modern version of Mono.
+
+Otherwise, the OpenRA Master Server might be down. Check the [master.openra.net uptime monitoring](http://stats.pingdom.com/syygqlg6525r/1950600). You can report problems at [its bug tracker](https://github.com/OpenRA/OpenRAMasterServer/issues).
 
 ## Pinwheel of death when starting on OS X for the first time
 
@@ -48,9 +52,6 @@ For others to join your game, you must forward a port in your router for them to
 This can be be configured in the _Create Server_ dialog. If you have a router that supports Universal Plug and Play, go to _Settings_ - _Advanced_ and tick the **Enable Network Discovery (UPnP)**  checkbox. Restart the game and tick the **Automatic port forwarding** checkbox in the _Create Server_ dialog.
 
 Please keep in mind that you also need to allow connections in your software firewall.
-
-# I can't see any available servers!
-The OpenRA Master Server might be down. Check the [master.openra.net uptime monitoring](http://stats.pingdom.com/syygqlg6525r/1950600). You can report problems at [its bug tracker](https://github.com/OpenRA/OpenRAMasterServer/issues).
 
 # Can the server and clients be running different versions?
 No. While there are currently no checks in place for this except comparing version strings, it is advised that you only run identical versions of the game when playing multi-player games. While the network protocol may not change, differences in unit behavior between versions can cause desynchronization between clients.
