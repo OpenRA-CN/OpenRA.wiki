@@ -75,7 +75,7 @@ If you want to actually play with this self-compiled version, run **make.cmd** w
 ### Linux/Mac
 OpenRA uses several external libraries to provide low-level functionality.  Most systems will already include these, but if OpenRA fails to compile or run then you should make sure that these are available:
 
-* [Mono framework](http://www.mono-project.com/download/) (macOS: **Do not** install `mono` via `brew`. This will compile a 64bit-only version of mono but OpenRA needs 32bit mono)
+* [Mono framework](http://www.mono-project.com/download/)
 * [SDL 2](http://www.libsdl.org/download-2.0.php) (Linux only: OpenRA includes a custom macOS dylib)
 * [Lua 5.1](http://www.lua.org/) (Linux only: OpenRA includes a custom macOS dylib)
 * [NuGet](http://www.nuget.org/) (not required: OpenRA includes a custom fallback if not available)
