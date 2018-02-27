@@ -9,6 +9,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **AI Improvements**
 -------
+* Improved excess power management. [[#14594](https://github.com/OpenRA/OpenRA/pull/14594)]
 
 **Red Alert**
 -------
