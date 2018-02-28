@@ -5,6 +5,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **General Improvements**
 -------
+* Added a "Slowest" gamespeed. [[#14861](https://github.com/OpenRA/OpenRA/pull/14861)]
 * Performance and memory optimizations. [[#14754](https://github.com/OpenRA/OpenRA/pull/14754)]
 
 **AI Improvements**
