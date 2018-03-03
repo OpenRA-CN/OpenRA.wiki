@@ -1,5 +1,18 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+**Upcoming Hotfix Release**
+-------------------------
+
+**General Improvements**
+-------
+
+* Fixed an issue that could cause excessive debug log file sizes. [[#14754](https://github.com/OpenRA/OpenRA/pull/14754)]
+
+
+**Packaging**
+-------
+* Fixed Windows build scripts to account for [GitHub API changes](https://blog.github.com/2018-02-23-weak-cryptographic-standards-removed/). [[#14855](https://github.com/OpenRA/OpenRA/pull/14855)]
+
 **Release 20180218**
 -------------------------
 
