@@ -50,6 +50,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 
 * **[[Development Goals]]** - An description of our philosophy and long term goals
 * **[[Contributing]]** - Detailed guide on how to contribute to the project
+  * [[Reviewing]]
 * **[[Compiling]]** - How to setup your development environment
 * [[Hacking]] - Understand the organisation of the source code
 * [[Branches and Releases]] - Source code organisation and schedules
