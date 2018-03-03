@@ -7,6 +7,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 -------
 
 * Fixed an issue that could cause excessive debug log file sizes. [[#14754](https://github.com/OpenRA/OpenRA/pull/14754)]
+* Fixed a compatibility issue with mono 5.8 and newer. [[#14871](https://github.com/OpenRA/OpenRA/pull/14871)]
 
 
 **Packaging**
