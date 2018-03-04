@@ -2,7 +2,7 @@ OpenRA requires at least two approvals from reviewers before a pull request is m
 
 Reviewers make sure that:
 1. The code works as advertised
-2. [Code style](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard) violations are addressed
+2. [Code style](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard) violations are addressed and fixup commits are squashed
 3. Potential bugs are found and addressed
 4. The code doesn’t have a design problem for later use
 5. The branch is up to date (Does it require a rebase?)
