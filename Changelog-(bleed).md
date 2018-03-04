@@ -18,6 +18,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Tiberian Dawn**
 -------
 * Added more difficulty settings to mission Nod06a. [[#14842](https://github.com/OpenRA/OpenRA/pull/14842)]
+* Added more difficulty settings to mission Nod06b. [[#14854](https://github.com/OpenRA/OpenRA/pull/14854)]
 * Fixed being able to build and block bridges. [[#14844](https://github.com/OpenRA/OpenRA/pull/14844)]
 
 **Dune 2000**
