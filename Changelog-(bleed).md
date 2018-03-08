@@ -35,4 +35,5 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved/de-duplicated some code in `HackyAI`. [[#14685](https://github.com/OpenRA/OpenRA/pull/14685)]
 * Made `AttackSuicides` conditional. [[#14759](https://github.com/OpenRA/OpenRA/pull/14759)]
 * Made `ThrowsShrapnel` conditional. [[#14817](https://github.com/OpenRA/OpenRA/pull/14817)]
+* Moved `WormManager` from Mods.D2k to Mods.Common as `ActorSpawnManager`. [[#14349](https://github.com/OpenRA/OpenRA/pull/14349)]
 * Removed the unused `IsWater` flag. [[#14839](https://github.com/OpenRA/OpenRA/pull/14839)]
