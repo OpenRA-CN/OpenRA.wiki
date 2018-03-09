@@ -41,6 +41,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Made `ThrowsShrapnel` conditional. [[#14817](https://github.com/OpenRA/OpenRA/pull/14817)]
 * Made `BaseProvider` pausable-conditional. [[#14738](https://github.com/OpenRA/OpenRA/pull/14738)]
 * Moved `WormManager` from Mods.D2k to Mods.Common as `ActorSpawnManager`. [[#14349](https://github.com/OpenRA/OpenRA/pull/14349)]
+* Replaced `WithSpriteTurret.AimSequence` with `WithTurretAimAnimation`. [[#14846](https://github.com/OpenRA/OpenRA/pull/14846)]
 * Removed the unused `IsWater` flag. [[#14839](https://github.com/OpenRA/OpenRA/pull/14839)]
 * Removed `WithReloadingSpriteTurret` (use conditions instead). [[#14845](https://github.com/OpenRA/OpenRA/pull/14845)]
 * Removed all remaining internal `.aud` sound defaults from Mods.Common. [[#14892](https://github.com/OpenRA/OpenRA/pull/14892)]
