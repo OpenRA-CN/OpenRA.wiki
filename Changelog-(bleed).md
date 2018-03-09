@@ -40,6 +40,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Made `AttackSuicides` conditional. [[#14759](https://github.com/OpenRA/OpenRA/pull/14759)]
 * Made `ThrowsShrapnel` conditional. [[#14817](https://github.com/OpenRA/OpenRA/pull/14817)]
 * Made `BaseProvider` pausable-conditional. [[#14738](https://github.com/OpenRA/OpenRA/pull/14738)]
+* Made `WithTurretAttackAnimation` and `WithTurretAimAnimation` conditional. [[#14895](https://github.com/OpenRA/OpenRA/pull/14895)]
 * Moved `WormManager` from Mods.D2k to Mods.Common as `ActorSpawnManager`. [[#14349](https://github.com/OpenRA/OpenRA/pull/14349)]
 * Replaced `WithSpriteTurret.AimSequence` with `WithTurretAimAnimation`. [[#14846](https://github.com/OpenRA/OpenRA/pull/14846)]
 * Removed the unused `IsWater` flag. [[#14839](https://github.com/OpenRA/OpenRA/pull/14839)]
