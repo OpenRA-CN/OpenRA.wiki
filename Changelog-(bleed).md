@@ -6,7 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **General Improvements**
 -------
 * Added a "Slowest" gamespeed. [[#14861](https://github.com/OpenRA/OpenRA/pull/14861)]
-* Fixed harvesters not always going for closest resource patch after refinery deploy. [[#14861](https://github.com/OpenRA/OpenRA/pull/14861)]
+* Fixed harvesters not always going for closest resource patch after refinery deploy. [[#14874](https://github.com/OpenRA/OpenRA/pull/14874)]
 
 
 **AI Improvements**
