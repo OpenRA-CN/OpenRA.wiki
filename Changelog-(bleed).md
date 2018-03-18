@@ -20,6 +20,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 * Made Oil Pump and some other map decoration available on desert tileset. [[#14815](https://github.com/OpenRA/OpenRA/pull/14815)]
 * Made Service Depot and Fake Service Depot hitboxes better match their sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
+* Fixed V2 launcher not scanning for targets when reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
 * Changed Silo to not require destruction to defeat players in Short Game. [[#14941](https://github.com/OpenRA/OpenRA/pull/14941)]
 * Updated the maps Pitfight and Ascent. [[#14888](https://github.com/OpenRA/OpenRA/pull/14888)]
 
@@ -28,6 +29,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added more difficulty settings to mission Nod06a. [[#14842](https://github.com/OpenRA/OpenRA/pull/14842)]
 * Added more difficulty settings to mission Nod06b. [[#14854](https://github.com/OpenRA/OpenRA/pull/14854)]
 * Made Service Depot hitbox better match its sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
+* Fixed Orca and Apache not scanning for targets when reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
 * Fixed being able to build and block bridges. [[#14844](https://github.com/OpenRA/OpenRA/pull/14844)]
 
 **Dune 2000**
