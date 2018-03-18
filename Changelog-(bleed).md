@@ -6,6 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **General Improvements**
 -------
 * Added a "Slowest" gamespeed. [[#14861](https://github.com/OpenRA/OpenRA/pull/14861)]
+* Fixed crash when invalid or not yet created LAN games are discovered. [[#14929](https://github.com/OpenRA/OpenRA/pull/14929)]
 * Fixed harvesters not always going for closest resource patch after refinery deploy. [[#14874](https://github.com/OpenRA/OpenRA/pull/14874)]
 * Fixed missions not always showing in their correct campaign category on Windows systems. [[#14868](https://github.com/OpenRA/OpenRA/pull/14868)]
 * Disabled replay map preview when no replay is selected (to avoid crash when clicked on). [[#14899](https://github.com/OpenRA/OpenRA/pull/14899)]
