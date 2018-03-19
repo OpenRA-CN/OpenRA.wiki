@@ -62,3 +62,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed the unused `IsWater` flag. [[#14839](https://github.com/OpenRA/OpenRA/pull/14839)]
 * Removed `WithReloadingSpriteTurret` (use conditions instead). [[#14845](https://github.com/OpenRA/OpenRA/pull/14845)]
 * Removed all remaining internal `.aud` sound defaults from Mods.Common. [[#14892](https://github.com/OpenRA/OpenRA/pull/14892)]
+* Removed pre-20171014 upgrade rules. [[#14949](https://github.com/OpenRA/OpenRA/pull/14949)]
