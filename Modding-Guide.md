@@ -4,24 +4,11 @@ Read the [Trait Documentation](Traits) to see what game rules are available and 
 
 ## Running the game with a mod
 
-By default, the game runs the mods listed in [settings.yaml](Settings), under `Game: Mod:`. If this doesn't exist, the default is "modchooser"(which lets you choose which mod to play and install assets for it). You can override the settings and run with specific mods by listing them on the command line, or by changing the arguments in the launcher shortcuts.
-
-Under Windows, you can do this by creating a new shortcut to `C:\Program Files\OpenRA\OpenRA.Game.exe`.
-Right click on the shortcut, select properties and go to the Shortcut tab.
-Go to the target box and type a space at the end, then type: `Game.Mod=`
-
-The target box should now read:
-```text
-C:\Program Files\OpenRA\OpenRA.Game.exe Game.Mod=	
-```
-
-After the `Game.Mod=` you should declare which mod you want to load. To run the Tiberian Dawn mod, you would use `Game.Mod=cnc`.
+Get started with a fresh mod template by downloading the [Mod SDK](https://github.com/OpenRA/OpenRAModSDK) and following the [getting started](https://github.com/OpenRA/OpenRAModSDK/wiki/Getting-Started) guide to create a copy of one of the default mods.  Use the scripts in the SDK to launch your mod, OpenRA.Utility, or the dedicated server.
 
 ## Mod Directory Layout
 
-The game root is located at `C:\Program Files (x86)\OpenRA\` on Windows and at `/usr/lib/openra` on Linux. *Important*: Do not edit those files directly! Otherwise you won't be able to play online anymore.
-
-Each mod has a directory inside the `mods` directory in the game root. It is the name of this directory which is used when naming mods to load. Everything related to a particular mod is contained within this directory (with the possible exception of user maps, which can be loaded from other locations too.)
+Each mod has a directory inside the `mods` directory in the SDK (or game) root. It is the name of this directory which is used when naming mods to load. Everything related to a particular mod is contained within this directory (with the possible exception of user maps, which can be loaded from other locations too.)
 
 The only file which is _absolutely required_ for a mod is `mod.yaml`. This contains the manifest for the mod, which the engine will use to load all the other pieces you need. By convention, other things are placed in subdirectories of the mod directory:
 
