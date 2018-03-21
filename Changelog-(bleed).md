@@ -10,6 +10,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed harvesters not always going for closest resource patch after refinery deploy. [[#14874](https://github.com/OpenRA/OpenRA/pull/14874)]
 * Fixed missions not always showing in their correct campaign category on Windows systems. [[#14868](https://github.com/OpenRA/OpenRA/pull/14868)]
 * Fixed the rendering of production icon overlays in the spectator UI. [[#14915](https://github.com/OpenRA/OpenRA/pull/14915)]
+* Fixed a regression that allowed the starting cash to be configured on maps where it should be disabled [[#14950](https://github.com/OpenRA/OpenRA/pull/14950)].
 * Added color presets and the ability to save custom colors. [[#14853](https://github.com/OpenRA/OpenRA/pull/14853), [#14947](https://github.com/OpenRA/OpenRA/pull/14947)]
 * Disabled replay map preview when no replay is selected (to avoid crash when clicked on). [[#14899](https://github.com/OpenRA/OpenRA/pull/14899)]
 * Improved performance and memory usage. [[#14935](https://github.com/OpenRA/OpenRA/pull/14935), [#14932](https://github.com/OpenRA/OpenRA/pull/14932), [#14917](https://github.com/OpenRA/OpenRA/pull/14917), [#14934](https://github.com/OpenRA/OpenRA/pull/14934), [#14930](https://github.com/OpenRA/OpenRA/pull/14930)]
