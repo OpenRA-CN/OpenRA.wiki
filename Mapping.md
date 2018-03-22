@@ -61,6 +61,7 @@ Singleplayer missions should include a custom map preview by including a 360 x 2
 * Export the preview to png, and save the source file (with layers for the background and arrows) in the artsrc directory.
 
 #### See also
+* [[Map Options]]
 * [[Map scripting]]
  - [[Custom Paradrops on a Map]]
  - [[Triggers]]
