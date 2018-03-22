@@ -10,12 +10,12 @@ Example:
 Rules:
 	Player:
 		Shroud:
-			ExploredMap: true
+			ExploredMapCheckboxEnabled: true
 ```
 sets the map shroud to _off_ while
 ```yaml
 Rules:
-			ExploredMap: true
+			ExploredMapCheckboxEnabled: true
 ```
 is not correct and causes an error ("_This map is not compatible with this version of OpenRA._").
 
