@@ -47,6 +47,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed abstract actors not being filtered out properly. [[#14859](https://github.com/OpenRA/OpenRA/pull/14859)]
 * Fixed the utility crashing while updating maps with invalid rules. [[#14948](https://github.com/OpenRA/OpenRA/pull/14948)]
 * Fixed AI interaction with custom layers. [[#14974](https://github.com/OpenRA/OpenRA/pull/14974)]
+* Fixed an infinite loop in `HeliAttack`/`HeliReturnToBase`. [[#14946](https://github.com/OpenRA/OpenRA/pull/14946)]
 * Refactored handling of hit radii in projectiles and warheads. [[#14742](https://github.com/OpenRA/OpenRA/pull/14742)]
 * Added logic to disallowing "On Hold" on a queue. [[#14916](https://github.com/OpenRA/OpenRA/pull/14916)]
 * Added `DamageTypes` to `Kill()` and made some traits use it. [[#14777](https://github.com/OpenRA/OpenRA/pull/14777)]
