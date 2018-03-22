@@ -22,6 +22,7 @@
  - **[[Lua-API]]** :clipboard:
 * **[[Actor-Upgrades]]** :new:
 * [[Mapping]] :construction: 
+ - [[Map Options]]
  - [[Map Format]]
  - [[D2k Map Tilesets]]
 * [[Modding Guide]]
