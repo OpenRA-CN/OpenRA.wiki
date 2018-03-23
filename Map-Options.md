@@ -2,25 +2,28 @@ For custom maps there is the possibility to set lobby options like fog of war or
 This article shows how to **set default options** and **lock options** (option can't be changed by players in the lobby). Adding custom options important for singleplayer missions is covered in the "Advanced" section.
 ## Simple
 To set map options open your maps `.oramap` file and edit the `map.yaml`.<br>
-Add a line starting with `Rules:` at the end of the map file and copy-paste the appropriate options you want. Make sure the indentation is right (only tabs on line starts) and that the **file tree** is complete!
+Add a line starting with `Rules:` at the end of the map file and copy-paste the appropriate options you want and set them to `true` or `false`. <br>Make sure the indentation is right (only **tabs **on line starts) and that the **hierarchy** is complete and every entry is **unique**!
 
 
 Example:
-```yaml
+```salt
 Rules:
 	Player:
 		Shroud:
 			ExploredMapCheckboxEnabled: true
 ```
 sets the map shroud to _off_ while
-```yaml
+```salt
 Rules:
-			ExploredMapCheckboxEnabled: true
+Player: # 1) wrong indentation
+		Shroud:
+		Shroud: # 2) same entry twice
+			ExploredMapCheckboxEnabled: true #hierarchy not complete, because of 1) and 2)
 ```
 is not correct and causes an error ("_This map is not compatible with this version of OpenRA._").
 
 **AVAILABLE OPTIONS**
-```yaml
+```salt
 Rules: 
 	World:
 		MapOptions:
@@ -69,7 +72,7 @@ Rules:
 ```
 ## Advanced
 In missions often the multiplayer starting units, starting spawn points or defeating players with no units on the map is not wanted. Remove those rules with:
-```yaml
+```salt
 Rules:
 	World:
 		-MPStartLocations:
@@ -80,14 +83,14 @@ Rules:
 					#This has nothing to do with the short game lobby option.
 ``` 
 Add a mission script lua file to your map to actually defeat someone if something happens. See Lua API for more information.
-```yaml
+```salt
 Rules:
 	World:
 		LuaScript:
 			Scripts: Your_Mission_Script_file.lua
 ```
 You can define new dropdowns which you then can use in your mission script. Also custom checkboxes are possible and can be used in yaml files like any other prerequisites.
-``` yaml
+``` salt
 Rules:
 	World:
 		ScriptLobbyDropdown@Your_custom_dropdown: #do not use the same name twice after @
@@ -113,7 +116,7 @@ Rules:
 			DisplayOrder: 	20
 			Prerequisites: custom_enabled
 ```
-this short lua script shows how to use the prerequisites of the checkbox ad the selected entry of the dropdown in your mission script:
+This short lua script shows how to use the prerequisites of the checkbox and the selected entry of the dropdown in your mission script:
 ```lua
 WorldLoaded = function() 
 	--print "The host has selected <option>" to the global ingame chat
@@ -134,7 +137,7 @@ To get more space for your own options you can hide the default ones like "Fog",
 
 Finally, also very helpful for missions is the option to keep a custom map preview after editing a map and the option to show the map in the mission browser instead of the multiplayer lobby.<br>
 Unlike the other options, those must not be preceded by `Rules:`, just paste them directly into the `map.yaml`
-```yaml
+```salt
 LockPreview: true #keep map preview
 Visibility: MissionSelector #show only in the missions menu
 ```
