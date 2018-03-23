@@ -1,8 +1,9 @@
+![Teaser_Image](https://s7.postimg.org/ipnk7z4l7/Options_teaser.png)<br>
 For custom maps there is the possibility to set lobby options like fog of war or shroud to be on or off.<br>
 This article shows how to **set default options** and **lock options** (option can't be changed by players in the lobby). Adding custom options important for singleplayer missions is covered in the "Advanced" section.
 ## Simple
 To set map options open your maps `.oramap` file and edit the `map.yaml`.<br>
-Add a line starting with `Rules:` at the end of the map file and copy-paste the appropriate options you want and set them to `true` or `false`. <br>Make sure the indentation is right (only **tabs **on line starts) and that the **hierarchy** is complete and every entry is **unique**!
+Add a line starting with `Rules:` at the end of the map file and copy-paste the appropriate options you want and set them to `true` or `false`. <br>Make sure the indentation is right (only **tabs** on line starts) and that the **hierarchy** is complete and every entry is **unique**!
 
 
 Example:
@@ -89,6 +90,13 @@ Rules:
 		LuaScript:
 			Scripts: Your_Mission_Script_file.lua
 ```
+Add a mission briefing which can be read in the mission browser (singleplayer) or in the lobby chat (multiplayer) and ingame in the briefing tab.
+```salt
+Rules:
+	World:
+		MissionData:
+			Briefing: \nThis is your mission!\n  * Go defeat our enemies!
+```
 You can define new dropdowns which you then can use in your mission script. Also custom checkboxes are possible and can be used in yaml files like any other prerequisites.
 ``` salt
 Rules:
@@ -135,6 +143,15 @@ end
 ```
 To get more space for your own options you can hide the default ones like "Fog", "Shroud" or "Game Speed". Just add an entry called `Visible: false` or `CheckboxVisible: false` or `<option>CheckBoxVisible: false`. Test it out or see the traits wiki which one is correct.
 
+For developing and testing your map faster, condsider enabling cheats by default:
+```salt
+Rules:
+	Player:
+		DeveloperMode:
+			CheckboxEnabled: true 
+			CheckboxLocked: true #these two are enough. Write /all ingame to activate all cheats.
+```
+
 Finally, also very helpful for missions is the option to keep a custom map preview after editing a map and the option to show the map in the mission browser instead of the multiplayer lobby.<br>
 Unlike the other options, those must not be preceded by `Rules:`, just paste them directly into the `map.yaml`
 ```salt
@@ -143,5 +160,6 @@ Visibility: MissionSelector #show only in the missions menu
 ```
 
 ## Useful Links:
-* [Lua API](Lua-API)
-* [Full Traits Documentation](Traits)
+* [[Copy-Paste Every Option Setting At Once]]
+* [[Lua API]]
+* [[Traits]]
