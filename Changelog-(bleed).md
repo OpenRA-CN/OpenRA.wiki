@@ -40,6 +40,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Dune 2000**
 -------
 * Added Ordos mission 5. [[#14798](https://github.com/OpenRA/OpenRA/pull/14798)]
+* Add vision and VTOL husk to the carryall while in process of lifting harvesters. [[#14956](https://github.com/OpenRA/OpenRA/pull/14956)]
 
 **Engine/Modding**
 -------
