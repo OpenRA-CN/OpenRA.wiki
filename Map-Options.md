@@ -132,7 +132,7 @@ WorldLoaded = function()
 	
  	mp0=Player.GetPlayer("Multi0")
 	
-	if mp0.HasPrerequisites({custom_enabled})
+	if mp0.HasPrerequisites({"custom_enabled"})
 	then Media.Debug("Custom checkbox set") --print "Custom checkbox set" to the global ingame chat
 	else Media.Debug("Custom checkbox NOT set")
 	end
