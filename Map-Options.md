@@ -103,25 +103,25 @@ Rules:
 	World:
 		ScriptLobbyDropdown@Your_custom_dropdown: #do not use the same name twice after @
 			ID: CustomDropdown
-			Label :	Cust. Drop
+			Label: Cust. Drop
 			Description: Select some custom option by dropdown!
-			Default:	entry_1
+			Default: entry_1
 			Values:
 				entry_1: First #doesn't have to be called entry_1 or First.
 				entry_2: Second
 				entry_3: Third
-			Locked:	false
+			Locked: false
 			Visible: true 	
 			DisplayOrder: 30
 	Player:
 		LobbyPrerequisiteCheckbox@Your_custom_checkbox: #do not use the same name twice after @
-			ID: 	CustomCheckbox
-			Label: 	Cust. Check
+			ID: CustomCheckbox
+			Label: Cust. Check
 			Description: This is a custom option!
-			Enabled: 	true
-			Locked: 	true
-			Visible: 	true
-			DisplayOrder: 	20
+			Enabled: true
+			Locked: true
+			Visible: true
+			DisplayOrder: 20
 			Prerequisites: custom_enabled
 ```
 This short lua script shows how to use the prerequisites of the checkbox and the selected entry of the dropdown in your mission script:
