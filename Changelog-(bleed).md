@@ -49,6 +49,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed launch-game.cmd accepting wrong mod IDs. [[#14831](https://github.com/OpenRA/OpenRA/pull/14831)]
 * Fixed abstract actors not being filtered out properly. [[#14859](https://github.com/OpenRA/OpenRA/pull/14859)]
 * Fixed the utility crashing while updating maps with invalid rules. [[#14948](https://github.com/OpenRA/OpenRA/pull/14948)]
+* Fixed Asset Browser not handling multiple files with same name correctly. [[#14249](https://github.com/OpenRA/OpenRA/pull/14249)]
 * Fixed AI interaction with custom layers. [[#14974](https://github.com/OpenRA/OpenRA/pull/14974)]
 * Fixed an infinite loop in `HeliAttack`/`HeliReturnToBase`. [[#14946](https://github.com/OpenRA/OpenRA/pull/14946)]
 * Refactored handling of hit radii in projectiles and warheads. [[#14742](https://github.com/OpenRA/OpenRA/pull/14742)]
