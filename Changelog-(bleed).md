@@ -66,7 +66,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for GIMP and JASC palettes with per-color alpha. [[#14851](https://github.com/OpenRA/OpenRA/pull/14851)]
 * Add make.ps1 command shortcuts [[#14882](https://github.com/OpenRA/OpenRA/pull/14882)] 
 * Unhardcoded `GrantExternalConditionPower` cursors. [[#14757](https://github.com/OpenRA/OpenRA/pull/14757)]
-* Improved/de-duplicated some code in `HackyAI`. [[#14685](https://github.com/OpenRA/OpenRA/pull/14685)]
+* Improved/de-duplicated/modularized some code in `HackyAI`. [[#14685](https://github.com/OpenRA/OpenRA/pull/14685), [#14889](https://github.com/OpenRA/OpenRA/pull/14889)]
 * Made `AttackSuicides` conditional. [[#14759](https://github.com/OpenRA/OpenRA/pull/14759)]
 * Made `ThrowsShrapnel` conditional. [[#14817](https://github.com/OpenRA/OpenRA/pull/14817)]
 * Made `BaseProvider` pausable-conditional. [[#14738](https://github.com/OpenRA/OpenRA/pull/14738)]
