@@ -60,6 +60,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `IsPlayerPalette` support to `WithDecoration`. [[#14760](https://github.com/OpenRA/OpenRA/pull/14760)]
 * Added `GrantRandomCondition` trait. [[#14216](https://github.com/OpenRA/OpenRA/pull/14216)]
 * Added `TooltipDescription` trait. [[#14890](https://github.com/OpenRA/OpenRA/pull/14890)]
+* Added `Replaceable` and `Replacement` traits. [[#14862](https://github.com/OpenRA/OpenRA/pull/14862)]
 * Added `Polygon` HitShape. [[#14840](https://github.com/OpenRA/OpenRA/pull/14840)]
 * Added `IsPlayerPalette` support to `Bullet`, `Missile` and `GravityBomb`. [[#14818](https://github.com/OpenRA/OpenRA/pull/14818)]
 * Added lua functions for `DeliverCash` and `DeliverExperience`. [[#14791](https://github.com/OpenRA/OpenRA/pull/14791)]
