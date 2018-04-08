@@ -6,6 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **General Improvements**
 -------
 * Added a "Slowest" gamespeed. [[#14861](https://github.com/OpenRA/OpenRA/pull/14861)]
+* Added text selection and modification support to text fields. [[#14980](https://github.com/OpenRA/OpenRA/pull/14980)]
 * Fixed crash when invalid or not yet created LAN games are discovered. [[#14929](https://github.com/OpenRA/OpenRA/pull/14929)]
 * Fixed attack move crashing if selected actors die. [[#14976](https://github.com/OpenRA/OpenRA/pull/14976)]
 * Fixed harvesters not always going for closest resource patch after refinery deploy. [[#14874](https://github.com/OpenRA/OpenRA/pull/14874)]
