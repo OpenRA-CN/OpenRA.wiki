@@ -59,6 +59,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added logic to disallowing "On Hold" on a queue. [[#14916](https://github.com/OpenRA/OpenRA/pull/14916)]
 * Added `DamageTypes` to `Kill()` and made some traits use it. [[#14777](https://github.com/OpenRA/OpenRA/pull/14777)]
 * Added `IsPlayerPalette` support to `WithDecoration`. [[#14760](https://github.com/OpenRA/OpenRA/pull/14760)]
+* Added `GrantExternalConditionToCrusher` trait. [[#15022](https://github.com/OpenRA/OpenRA/pull/15022)]
 * Added `GrantRandomCondition` trait. [[#14216](https://github.com/OpenRA/OpenRA/pull/14216)]
 * Added `TooltipDescription` trait. [[#14890](https://github.com/OpenRA/OpenRA/pull/14890)]
 * Added `Replaceable` and `Replacement` traits. [[#14862](https://github.com/OpenRA/OpenRA/pull/14862)]
