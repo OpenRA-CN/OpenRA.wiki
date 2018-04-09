@@ -41,6 +41,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Made Service Depot hitbox better match its sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
 * Fixed Orca and Apache not scanning for targets when reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
 * Fixed being able to build and block bridges. [[#14844](https://github.com/OpenRA/OpenRA/pull/14844)]
+* Changed water crossings to Rough terrain. [[#14909](https://github.com/OpenRA/OpenRA/pull/14909)]
 
 **Dune 2000**
 -------
