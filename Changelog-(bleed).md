@@ -14,6 +14,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the rendering of production icon overlays in the spectator UI. [[#14915](https://github.com/OpenRA/OpenRA/pull/14915)]
 * Fixed that starting cash could be configured on maps where it should be disabled. [[#14950](https://github.com/OpenRA/OpenRA/pull/14950)]
 * Fixed multi-turreted actors not appearing in the map editor. [[#14975](https://github.com/OpenRA/OpenRA/pull/14975)]
+* Fixed spurious unit deaths during bridge transitions. [[#15025](https://github.com/OpenRA/OpenRA/pull/15025)]
 * Added color presets and the ability to save custom colors. [[#14853](https://github.com/OpenRA/OpenRA/pull/14853), [#14947](https://github.com/OpenRA/OpenRA/pull/14947)]
 * Added support for edge scrolling while an "inverted" drag scroll movement is in progress. [[#14597](https://github.com/OpenRA/OpenRA/pull/14597)]
 * Disabled replay map preview when no replay is selected to avoid a crash. [[#14899](https://github.com/OpenRA/OpenRA/pull/14899)]
