@@ -59,6 +59,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed AI interaction with custom layers. [[#14974](https://github.com/OpenRA/OpenRA/pull/14974)]
 * Fixed an infinite loop in `HeliAttack`/`HeliReturnToBase`. [[#14946](https://github.com/OpenRA/OpenRA/pull/14946)]
 * Fixed empty MissionGroups being displayed. [[#15031](https://github.com/OpenRA/OpenRA/pull/15031)]
+* Fixed carried units not being killed properly when the Carryall is killed. [[#15030](https://github.com/OpenRA/OpenRA/pull/15030)]
 * Refactored handling of hit radii in projectiles and warheads. [[#14742](https://github.com/OpenRA/OpenRA/pull/14742)]
 * Added logic to disallowing "On Hold" on a queue. [[#14916](https://github.com/OpenRA/OpenRA/pull/14916)]
 * Added `DamageTypes` to `Kill()` and made some traits use it. [[#14777](https://github.com/OpenRA/OpenRA/pull/14777)]
