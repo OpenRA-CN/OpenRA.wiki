@@ -58,7 +58,7 @@ Now test that it still works. If so publish your changes:
 
 ### Windows
 
-Before compiling, run **make.cmd** in the main OpenRA directory, and then type `dependencies` at the prompt.  This will copy the windows-specific dlls from the thirdparty directory into the game root.
+Before compiling, run **make.cmd** in the main OpenRA directory, and then type `dependencies` at the prompt.  This will copy the windows-specific dlls from the thirdparty directory into the game root.  Do note that our make script requires a PowerShell version greater than 2.0.  Users on Windows 7 might be required to install the Windows Management Framework 4.0 to update PowerShell.
 
 Using Visual Studio:
 
