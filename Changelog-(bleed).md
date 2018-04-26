@@ -9,7 +9,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added text selection and modification support to text fields. [[#14980](https://github.com/OpenRA/OpenRA/pull/14980)]
 * Added 999 per-actor production queue limit. [[#15006](https://github.com/OpenRA/OpenRA/pull/15006)]
 * Added color presets and the ability to save custom colors. [[#14853](https://github.com/OpenRA/OpenRA/pull/14853), [#14947](https://github.com/OpenRA/OpenRA/pull/14947)]
-* Added support for edge scrolling while an "inverted" drag scroll movement is in progress. [[#14597](https://github.com/OpenRA/OpenRA/pull/14597)]
+* Added support for edge scrolling during an "inverted" drag scroll movement. [[#14597](https://github.com/OpenRA/OpenRA/pull/14597)]
 * Fixed movie playing in radar crashing for spectators. [[#15057](https://github.com/OpenRA/OpenRA/pull/15057)]
 * Fixed crash when invalid or not yet created LAN games are discovered. [[#14929](https://github.com/OpenRA/OpenRA/pull/14929)]
 * Fixed attack move crashing if selected actors die. [[#14976](https://github.com/OpenRA/OpenRA/pull/14976)]
