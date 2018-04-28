@@ -88,6 +88,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Made `ThrowsShrapnel` conditional. [[#14817](https://github.com/OpenRA/OpenRA/pull/14817)]
 * Made `BaseProvider` pausable-conditional. [[#14738](https://github.com/OpenRA/OpenRA/pull/14738)]
 * Made `WithTurretAttackAnimation` and `WithTurretAimAnimation` conditional. [[#14895](https://github.com/OpenRA/OpenRA/pull/14895), [#14896](https://github.com/OpenRA/OpenRA/pull/14896)]
+* Made PowerShell version 3 or higher mandatory for our windows makefile. [[#15088](https://github.com/OpenRA/OpenRA/pull/15088)]
 * Moved `WormManager` from Mods.D2k to Mods.Common as `ActorSpawnManager`. [[#14349](https://github.com/OpenRA/OpenRA/pull/14349)]
 * Changed map editor to load an `EditorPlayer` to avoid loading unnecessary traits. [[#14997](https://github.com/OpenRA/OpenRA/pull/14997)]
 * Replaced `WithSpriteTurret.AimSequence` with `WithTurretAimAnimation`. [[#14846](https://github.com/OpenRA/OpenRA/pull/14846)]
