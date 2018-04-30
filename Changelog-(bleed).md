@@ -69,6 +69,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixes for WavReader to explictly handle "LIST" and "cue " chunks (RA2) [[#15007](https://github.com/OpenRA/OpenRA/pull/15007)]
 * Fixed beacon and reveal times of `NukePower` when `SkipAscent` is true. [[#14286](https://github.com/OpenRA/OpenRA/pull/14286)]
 * Refactored handling of hit radii in projectiles and warheads. [[#14742](https://github.com/OpenRA/OpenRA/pull/14742)]
+* Added --dump-sequence-sheets Utility command. [[#15094](https://github.com/OpenRA/OpenRA/pull/15094)]
 * Added logic to disallowing "On Hold" on a queue. [[#14916](https://github.com/OpenRA/OpenRA/pull/14916)]
 * Added `DamageTypes` to `Kill()` and made some traits use it. [[#14777](https://github.com/OpenRA/OpenRA/pull/14777)]
 * Added `IsPlayerPalette` support to `WithDecoration`. [[#14760](https://github.com/OpenRA/OpenRA/pull/14760)]
