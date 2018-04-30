@@ -62,6 +62,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed abstract actors not being filtered out properly. [[#14859](https://github.com/OpenRA/OpenRA/pull/14859), [#15001](https://github.com/OpenRA/OpenRA/pull/15001)]
 * Fixed the utility crashing while updating maps with invalid rules. [[#14948](https://github.com/OpenRA/OpenRA/pull/14948)]
 * Fixed Asset Browser not handling multiple files with same name correctly. [[#14249](https://github.com/OpenRA/OpenRA/pull/14249)]
+* Fixed projectiles not using IRulesetLoaded properly. [[#15064](https://github.com/OpenRA/OpenRA/pull/15064)]
 * Fixed AI interaction with custom layers. [[#14974](https://github.com/OpenRA/OpenRA/pull/14974)]
 * Fixed an infinite loop in `HeliAttack`/`HeliReturnToBase`. [[#14946](https://github.com/OpenRA/OpenRA/pull/14946)]
 * Fixed empty MissionGroups being displayed. [[#15031](https://github.com/OpenRA/OpenRA/pull/15031)]
