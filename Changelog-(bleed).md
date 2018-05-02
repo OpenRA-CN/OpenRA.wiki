@@ -69,6 +69,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed carried units not being killed properly when the Carryall is killed. [[#15030](https://github.com/OpenRA/OpenRA/pull/15030)]
 * Fixes for WavReader to explictly handle "LIST" and "cue " chunks (RA2) [[#15007](https://github.com/OpenRA/OpenRA/pull/15007)]
 * Fixed beacon and reveal times of `NukePower` when `SkipAscent` is true. [[#14286](https://github.com/OpenRA/OpenRA/pull/14286)]
+* Fixed the passing of arguments in linux server scripts. [[#15103](https://github.com/OpenRA/OpenRA/pull/15103)]
 * Refactored handling of hit radii in projectiles and warheads. [[#14742](https://github.com/OpenRA/OpenRA/pull/14742)]
 * Added --dump-sequence-sheets Utility command. [[#15094](https://github.com/OpenRA/OpenRA/pull/15094)]
 * Added logic to disallowing "On Hold" on a queue. [[#14916](https://github.com/OpenRA/OpenRA/pull/14916)]
