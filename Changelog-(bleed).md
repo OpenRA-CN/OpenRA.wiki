@@ -95,6 +95,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Moved `WormManager` from Mods.D2k to Mods.Common as `ActorSpawnManager`. [[#14349](https://github.com/OpenRA/OpenRA/pull/14349)]
 * Changed map editor to load an `EditorPlayer` to avoid loading unnecessary traits. [[#14997](https://github.com/OpenRA/OpenRA/pull/14997)]
 * Replaced `WithSpriteTurret.AimSequence` with `WithTurretAimAnimation`. [[#14846](https://github.com/OpenRA/OpenRA/pull/14846)]
+* Split a `Locomotor` trait from `Mobile`. [[#14893](https://github.com/OpenRA/OpenRA/pull/14893)]
 * Removed TileSet.Palette and PaletteFromCurrentTileset. [[#15028](https://github.com/OpenRA/OpenRA/pull/15028)]
 * Removed the unused `IsWater` flag. [[#14839](https://github.com/OpenRA/OpenRA/pull/14839)]
 * Removed the deprecated `Difficulty` member from MapGlobal (lua). [[#14978](https://github.com/OpenRA/OpenRA/pull/14978)]
