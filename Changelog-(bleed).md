@@ -31,6 +31,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Red Alert**
 -------
+* Added parachuting sequences to parachutable infantry. [[#15106](https://github.com/OpenRA/OpenRA/pull/15106)]
 * Made Oil Pump and some other map decoration available on desert tileset. [[#14815](https://github.com/OpenRA/OpenRA/pull/14815)]
 * Made Service Depot and Fake Service Depot hitboxes better match their sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
 * Fixed V2 launcher not scanning for targets when reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
