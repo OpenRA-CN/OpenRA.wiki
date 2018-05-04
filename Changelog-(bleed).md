@@ -7,6 +7,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 * Added a "Slowest" gamespeed. [[#14861](https://github.com/OpenRA/OpenRA/pull/14861)]
 * Added text selection and modification support to text fields. [[#14980](https://github.com/OpenRA/OpenRA/pull/14980)]
+* Added safeguard against invalid input for filename and integer fields. [[#15089](https://github.com/OpenRA/OpenRA/pull/15089)]
 * Added 999 per-actor production queue limit. [[#15006](https://github.com/OpenRA/OpenRA/pull/15006)]
 * Added color presets and the ability to save custom colors. [[#14853](https://github.com/OpenRA/OpenRA/pull/14853), [#14947](https://github.com/OpenRA/OpenRA/pull/14947)]
 * Added support for edge scrolling during an "inverted" drag scroll movement. [[#14597](https://github.com/OpenRA/OpenRA/pull/14597)]
