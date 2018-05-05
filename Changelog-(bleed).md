@@ -40,6 +40,23 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Updated the maps Pitfight and Ascent. [[#14888](https://github.com/OpenRA/OpenRA/pull/14888)]
 * Tweaked Cruiser and Destroyer turret offsets. [[#14945](https://github.com/OpenRA/OpenRA/pull/14945)]
 * Removed gates. [[#15069](https://github.com/OpenRA/OpenRA/pull/15069)]
+* Balance changes [[#15091](https://github.com/OpenRA/OpenRA/pull/15091)]
+  * AA Gun inter-shot delay increased by 20%
+  * Sam Site Vision increased from 6 to 8 cells
+  * Added 2nd passenger slot to Ranger
+  * Added 10 cell Submarine detection radius to Subpen and Naval Yard
+  * Shock Trooper price increased from 300 to 350
+  * Tesla Tank speed decreased by 12%
+  * Missile Sub vision increased from 6c0 to 8c0, damage vs wood armor doubled
+  * Lowered selection priority of Minelayers
+  * Artillery cost increased to 850 from 800
+  * Phase Transport and Mobile Gap Generator swapped between England and France
+  * Phase Transport Cloaking speed reduced from 9 seconds to 6.
+  * Chrono Tank Chronoshift charge time reduced to ~9 seconds
+  * Unified base structure sight ranges to 5 cells
+  * Unified tech structure sight ranges to 4 cells
+  * Reduced fake structure sight ranges to 1 cell
+  * Allow fake structures to build off other fake structures
 
 **Tiberian Dawn**
 -------
