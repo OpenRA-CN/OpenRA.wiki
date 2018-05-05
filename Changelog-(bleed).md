@@ -122,3 +122,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed all remaining internal `.aud` sound defaults from Mods.Common. [[#14892](https://github.com/OpenRA/OpenRA/pull/14892)]
 * Removed pre-20171014 upgrade rules. [[#14949](https://github.com/OpenRA/OpenRA/pull/14949)]
 * Removed support for the RA2 .bag file. [[#15037](https://github.com/OpenRA/OpenRA/pull/15037)]
+
+**Packaging**
+-------
+* Replaceed deb packaging with AppImages. [[#15086](https://github.com/OpenRA/OpenRA/pull/15086)]
