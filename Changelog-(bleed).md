@@ -106,6 +106,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for GIMP and JASC palettes with per-color alpha. [[#14851](https://github.com/OpenRA/OpenRA/pull/14851)]
 * Added make.ps1 command shortcuts. [[#14882](https://github.com/OpenRA/OpenRA/pull/14882)]
 * Added `CaptureTypes` to `GiveCashOnCapture`. [[#15072](https://github.com/OpenRA/OpenRA/pull/15072)]
+* Added `CargoConditions` support to `Passenger` to grant a condition to actors inside transports. [[#15066](https://github.com/OpenRA/OpenRA/pull/15066)]
 * Unhardcoded `GrantExternalConditionPower` cursors. [[#14757](https://github.com/OpenRA/OpenRA/pull/14757)]
 * Improved/de-duplicated/modularized some code in `HackyAI`. [[#14685](https://github.com/OpenRA/OpenRA/pull/14685), [#14889](https://github.com/OpenRA/OpenRA/pull/14889)]
 * Made `AttackSuicides` conditional. [[#14759](https://github.com/OpenRA/OpenRA/pull/14759)]
