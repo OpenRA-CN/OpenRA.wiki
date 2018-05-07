@@ -78,13 +78,11 @@ OpenRA uses several external libraries to provide low-level functionality.  Most
 * [Mono framework](http://www.mono-project.com/download/) (macOS: **Do not** install `mono` via `brew`. This installs libraries to the wrong location for OpenRA)
 * [SDL 2](http://www.libsdl.org/download-2.0.php) (Linux only: OpenRA includes a custom macOS dylib)
 * [Lua 5.1](http://www.lua.org/) (Linux only: OpenRA includes a custom macOS dylib)
-* [NuGet](http://www.nuget.org/) (not required: OpenRA includes a custom fallback if not available)
 * FreeType
 * OpenAL
 * curl
 * unzip
 * xdg-utils (Linux only)
-* zenity (Linux only)
 
 Check INSTALL.md for the exact package names on a variety of distros.
 
