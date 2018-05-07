@@ -20,6 +20,7 @@ For your convenience this repository supports [EditorConfig](http://editorconfig
 * Do not explicitly declare `private` methods. Methods are private by default in C#.
 * Don't use excessive xml documentation. A short `/// <summary />` is usually sufficient.  If you find that you need to explain what each of your parameters does, then you should consider renaming the parameters or splitting the function into smaller chunks.
 * Comments go on the line above what you want to comment on.
+* Comments start with an upper-case letter and end with a period.
 
 ## Additional Details
 
