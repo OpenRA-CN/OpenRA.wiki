@@ -84,6 +84,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the utility crashing while updating maps with invalid rules. [[#14948](https://github.com/OpenRA/OpenRA/pull/14948)]
 * Fixed Asset Browser not handling multiple files with same name correctly. [[#14249](https://github.com/OpenRA/OpenRA/pull/14249)]
 * Fixed projectiles not using IRulesetLoaded properly. [[#15064](https://github.com/OpenRA/OpenRA/pull/15064)]
+* Fixed `GrantConditionOnTerrain` not accounting for custom layers. [[#14684](https://github.com/OpenRA/OpenRA/pull/14684)]
 * Fixed `ShakesOnDeath.Intensity` being used for duration and added `Duration`. [[#15108](https://github.com/OpenRA/OpenRA/pull/15108)]
 * Fixed AI interaction with custom layers. [[#14974](https://github.com/OpenRA/OpenRA/pull/14974)]
 * Fixed an infinite loop in `HeliAttack`/`HeliReturnToBase`. [[#14946](https://github.com/OpenRA/OpenRA/pull/14946)]
