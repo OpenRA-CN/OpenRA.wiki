@@ -43,7 +43,7 @@ git config --global user.email you@example.com
 ### **Cloning**
 To get the source code on your machine and change to that directory, type these two commands: 
 ```bash
-git clone http://github.com/$YOU/OpenRA.git
+git clone https://github.com/$YOU/OpenRA.git
 cd OpenRA
 ```
 > TIP: the code will be in the current directory + `/OpenRA/`
@@ -51,7 +51,7 @@ cd OpenRA
 ### **Remotes** 
 Add a remote for the main OpenRA repository, named `upstream`. Type this command:
 ```
-git remote add upstream http://github.com/OpenRA/OpenRA.git
+git remote add upstream https://github.com/OpenRA/OpenRA.git
 ```
 Another remote named `origin` was added when you performed the clone, which points to your own repository.
 > TIP: Git can interact with other GitHub repositories by providing either a path to the repository, or the remote name. The `upstream` remote that was just set up points to the `http://github.com/OpenRA/OpenRA.git` path. Both could be used interchangeably. You can also add remotes for other developers' repositories as well if desired. 
