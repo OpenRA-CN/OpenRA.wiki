@@ -65,6 +65,7 @@ Using Visual Studio:
 * Open **OpenRA.sln** with Visual Studio 2013/2012 (Community/Express). Then Build → Build Solution (F6).
 * Right click on the OpenRA project (Solution 'OpenRA') in Solution Explorer → Properties. Change Single startup project into "OpenRA.Game".
 * Start the game by going to Debug → Start Without Debugging / Start Debugging. (F5)
+* To start a specific default mod in the Windows version, you have to right click on the OpenRA project (Solution 'OpenRA') in Solution Explorer → Properties again, open the configuration manager by clicking the button in the top right, select the dropdown ("Release") in the top left and click <New...>. Add a name for your configuration, select to copy the settings from debug and make sure to check create a new configuration. After that, open in the main menu bar Debugging → "Properties of OpenRA.Game", select the configuration you created and set Game.Mod=ra to the default mod you want to start, for example Game.Mod=td or Game.Mod=ts. Save the file, close it and start the mod by going to Debug.
 
 Using the PowerShell script (**make.cmd**):
 * Run **make.cmd** and choose the `all` option.
