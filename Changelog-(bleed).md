@@ -97,7 +97,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Refactored handling of hit radii in projectiles and warheads. [[#14742](https://github.com/OpenRA/OpenRA/pull/14742)]
 * Added --dump-sequence-sheets Utility command. [[#15094](https://github.com/OpenRA/OpenRA/pull/15094)]
 * Added logic to disallowing "On Hold" on a queue. [[#14916](https://github.com/OpenRA/OpenRA/pull/14916)]
-* Added `HpPerStep` override to `Repairable`. [[#14916](https://github.com/OpenRA/OpenRA/pull/14916)]
+* Added `HpPerStep` override to `Repairable`. [[#15111](https://github.com/OpenRA/OpenRA/pull/15111)]
 * Added `DamageTypes` to `Kill()` and made some traits use it. [[#14777](https://github.com/OpenRA/OpenRA/pull/14777)]
 * Added `IsPlayerPalette` support to `WithDecoration`. [[#14760](https://github.com/OpenRA/OpenRA/pull/14760)]
 * Added `GrantExternalConditionToCrusher` trait. [[#15022](https://github.com/OpenRA/OpenRA/pull/15022)]
