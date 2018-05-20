@@ -115,6 +115,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `CaptureTypes` to `GiveCashOnCapture`. [[#15072](https://github.com/OpenRA/OpenRA/pull/15072)]
 * Added `CargoConditions` support to `Passenger` to grant a condition to actors inside transports. [[#15066](https://github.com/OpenRA/OpenRA/pull/15066)]
 * Added a stance filter to `TooltipDescription`. [[#15144](https://github.com/OpenRA/OpenRA/pull/15144)]
+* Added mirroring for the updater messages to an `update.log` file in the working directory. [[#15128](https://github.com/OpenRA/OpenRA/pull/15128)]
 * Unhardcoded `GrantExternalConditionPower` cursors. [[#14757](https://github.com/OpenRA/OpenRA/pull/14757)]
 * Improved/de-duplicated/modularized some code in `HackyAI`. [[#14685](https://github.com/OpenRA/OpenRA/pull/14685), [#14889](https://github.com/OpenRA/OpenRA/pull/14889)]
 * Made `AttackSuicides` conditional. [[#14759](https://github.com/OpenRA/OpenRA/pull/14759)]
