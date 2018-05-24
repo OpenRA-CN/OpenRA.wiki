@@ -71,6 +71,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed Orca and Apache not scanning for targets when reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
 * Fixed being able to build on and block bridges. [[#14844](https://github.com/OpenRA/OpenRA/pull/14844)]
 * Changed water crossings to Rough terrain. [[#14909](https://github.com/OpenRA/OpenRA/pull/14909)]
+* Balance changes:
+  * Changed repair speed of all vehicles to 55% of build speed. [[#15163](https://github.com/OpenRA/OpenRA/pull/15163)]
 
 **Dune 2000**
 -------
