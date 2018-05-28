@@ -74,10 +74,28 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed Orca and Apache not scanning for targets when reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
 * Fixed being able to build on and block bridges. [[#14844](https://github.com/OpenRA/OpenRA/pull/14844)]
 * Changed water crossings to Rough terrain. [[#14909](https://github.com/OpenRA/OpenRA/pull/14909)]
-* Balance changes:
-  * Changed repair speed of all vehicles to 55% of build speed. [[#15163](https://github.com/OpenRA/OpenRA/pull/15163)]
-  * Walls remain on the map after their owner is defeated [[#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
-  * Tech structures revert to neutral after their owner is defeated [[#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
+* Balance changes: [[#14982](https://github.com/OpenRA/OpenRA/pull/14982), [#15163](https://github.com/OpenRA/OpenRA/pull/15163), [#15150](https://github.com/OpenRA/OpenRA/pull/15150)]
+  * Walls remain on the map after their owner is defeated 
+  * Tech structures revert to neutral after their owner is defeated
+  * Apache damage vs prone infantry increased from 50% to 80%
+  * MCV price reduced from 4000 to 3500
+  * Repair pad full-repair time has been improved and standardized to 55% of each vehicles build time 
+  * APC effectiveness has been comprehensively reduced:
+    * Price increased from 550 to 600
+    * Build duration increased by 5%
+    * HP decreased by 10%
+    * Turn speed reduced by 40%
+    * Vision range reduced from 7 cells to 6
+    * Anti-air range reduced from 7 cells to 5
+    * Ant-ground projectile speed reduced by 60%
+  * Power changes:
+    * Power plant health increased by 10%, build time reduced by 30%
+    * Airstrip, War Factor, Refinery power usage standardized to 40
+    * Repair pad power usage reduced from 30 to 20
+  * Rocket Launcher price reduced from 1000 to 900.
+  * Significantly decreased destroyed wreckage lifetime for Jeep, Bike, Buggy, APC
+  * Oil Derrick health decreased by 20%
+  * Engineer capture threshold increased by 5%.
 
 **Dune 2000**
 -------
