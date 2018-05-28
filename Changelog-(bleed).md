@@ -41,11 +41,12 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Made desert bridges destructible. [[#15159](https://github.com/OpenRA/OpenRA/pull/15159)]
 * Fixed V2 launcher not scanning for targets when reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
 * Fixed Mechanic not auto-repairing ships. [[#14951](https://github.com/OpenRA/OpenRA/pull/14951)]
+* Fixed several issues related to aircraft crashes. [[#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
 * Changed Silo to not require destruction to defeat players in Short Game. [[#14941](https://github.com/OpenRA/OpenRA/pull/14941)]
 * Updated the maps Pitfight and Ascent. [[#14888](https://github.com/OpenRA/OpenRA/pull/14888)]
 * Tweaked Cruiser and Destroyer turret offsets. [[#14945](https://github.com/OpenRA/OpenRA/pull/14945)]
 * Removed gates. [[#15069](https://github.com/OpenRA/OpenRA/pull/15069)]
-* Balance changes [[#15091](https://github.com/OpenRA/OpenRA/pull/15091)]
+* Balance changes [[#15091](https://github.com/OpenRA/OpenRA/pull/15091), [#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
   * AA Gun inter-shot delay increased by 20%
   * Sam Site Vision increased from 6 to 8 cells
   * Added 2nd passenger slot to Ranger
@@ -62,6 +63,8 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Unified tech structure sight ranges to 4 cells
   * Reduced fake structure sight ranges to 1 cell
   * Allow fake structures to build off other fake structures
+  * Walls remain on the map after their owner is defeated
+  * Tech structures revert to neutral after their owner is defeated
 
 **Tiberian Dawn**
 -------
@@ -73,6 +76,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed water crossings to Rough terrain. [[#14909](https://github.com/OpenRA/OpenRA/pull/14909)]
 * Balance changes:
   * Changed repair speed of all vehicles to 55% of build speed. [[#15163](https://github.com/OpenRA/OpenRA/pull/15163)]
+  * Walls remain on the map after their owner is defeated [[#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
+  * Tech structures revert to neutral after their owner is defeated [[#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
 
 **Dune 2000**
 -------
@@ -80,6 +85,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added ability to place turrets on top of walls. [[#14862](https://github.com/OpenRA/OpenRA/pull/14862)]
 * Added Ordos mission 5. [[#14798](https://github.com/OpenRA/OpenRA/pull/14798)]
 * Added vision and VTOL husk to the carryall while in process of lifting harvesters. [[#14956](https://github.com/OpenRA/OpenRA/pull/14956)]
+* Walls remain on the map after their owner is defeated [[#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
+* Tech structures revert to neutral after their owner is defeated [[#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
 
 **Engine/Modding**
 -------
