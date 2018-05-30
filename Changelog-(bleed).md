@@ -13,6 +13,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for edge scrolling during an "inverted" drag scroll movement. [[#14597](https://github.com/OpenRA/OpenRA/pull/14597)]
 * Added tooltip descriptions to neutral buildings. [[#15144](https://github.com/OpenRA/OpenRA/pull/15144)]
 * Fixed various potential crashes and other bugs related to orders. [[#15176](https://github.com/OpenRA/OpenRA/pull/15176)]
+* Fixed that loss of rearm structure while rearming would break actor's ability to rearm elsewhere. [[#15178](https://github.com/OpenRA/OpenRA/pull/15178)]
 * Fixed movie playing in radar crashing for spectators. [[#15057](https://github.com/OpenRA/OpenRA/pull/15057)]
 * Fixed crash when invalid or not yet created LAN games are discovered. [[#14929](https://github.com/OpenRA/OpenRA/pull/14929)]
 * Fixed attack move crashing if selected actors die. [[#14976](https://github.com/OpenRA/OpenRA/pull/14976)]
