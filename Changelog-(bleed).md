@@ -21,6 +21,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed crash when invalid or not yet created LAN games are discovered. [[#14929](https://github.com/OpenRA/OpenRA/pull/14929)]
 * Fixed attack move crashing if selected actors die. [[#14976](https://github.com/OpenRA/OpenRA/pull/14976)]
 * Fixed crash when ordering an actor to guard a dying actor. [[#15122](https://github.com/OpenRA/OpenRA/pull/15122)]
+* Fixed overlapping infantry and building decorations (veterancy, repair and similar symbols). [[#15147](https://github.com/OpenRA/OpenRA/pull/15147)]
 * Fixed harvesters not always going for closest resource patch after refinery deploy. [[#14874](https://github.com/OpenRA/OpenRA/pull/14874)]
 * Fixed that player cash could go negative under certain circumstances. [[#14424](https://github.com/OpenRA/OpenRA/pull/14424)]
 * Fixed missions not always showing in their correct campaign category on Windows. [[#14868](https://github.com/OpenRA/OpenRA/pull/14868)]
@@ -41,6 +42,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Red Alert**
 -------
 * Added parachuting sequences to parachutable infantry. [[#15106](https://github.com/OpenRA/OpenRA/pull/15106)]
+* Added heal symbol to infantry while healing via captured Hospital. [[#15147](https://github.com/OpenRA/OpenRA/pull/15147)]
 * Made Oil Pump and some other map decoration available on desert tileset. [[#14815](https://github.com/OpenRA/OpenRA/pull/14815)]
 * Made Service Depot and Fake Service Depot hitboxes better match their sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
 * Made desert bridges destructible. [[#15159](https://github.com/OpenRA/OpenRA/pull/15159)]
