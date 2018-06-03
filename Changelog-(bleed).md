@@ -55,6 +55,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Tweaked Cruiser and Destroyer turret offsets. [[#14945](https://github.com/OpenRA/OpenRA/pull/14945)]
 * Disabled bounties by default. [[#15180](https://github.com/OpenRA/OpenRA/pull/15180)]
 * Removed gates. [[#15069](https://github.com/OpenRA/OpenRA/pull/15069)]
+* Removed the "Training Camp" minigame map. [[#15206](https://github.com/OpenRA/OpenRA/pull/15206)]
 * Balance changes [[#15091](https://github.com/OpenRA/OpenRA/pull/15091), [#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
   * AA Gun inter-shot delay increased by 20%
   * Sam Site Vision increased from 6 to 8 cells
