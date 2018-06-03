@@ -54,7 +54,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Updated the maps Pitfight and Ascent. [[#14888](https://github.com/OpenRA/OpenRA/pull/14888)]
 * Tweaked Cruiser and Destroyer turret offsets. [[#14945](https://github.com/OpenRA/OpenRA/pull/14945)]
 * Disabled bounties by default. [[#15180](https://github.com/OpenRA/OpenRA/pull/15180)]
-* Removed gates. [[#15069](https://github.com/OpenRA/OpenRA/pull/15069)]
+* Removed gates. [[#15069](https://github.com/OpenRA/OpenRA/pull/15069), [#15205](https://github.com/OpenRA/OpenRA/pull/15205)]
 * Removed the "Training Camp" minigame map. [[#15206](https://github.com/OpenRA/OpenRA/pull/15206)]
 * Balance changes [[#15091](https://github.com/OpenRA/OpenRA/pull/15091), [#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
   * AA Gun inter-shot delay increased by 20%
