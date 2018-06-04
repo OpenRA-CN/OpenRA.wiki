@@ -4,7 +4,7 @@ You can download the OpenRA source code either from the Releases page (we sugges
 
 ### Windows
 
-OpenRA's includes a helper script called `make.cmd` that can automatically configure and build the source code without requiring external tools.
+OpenRA includes a helper script called `make.cmd` that can automatically configure and build the source code without requiring external tools.
 
 The first step to compiling OpenRA, even if you plan to use Visual Studio, is to run `make.cmd` and select the `dependencies` option at the prompt.  This command will automatically download the thirdparty libraries that are needed from nuget.
 
