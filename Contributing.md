@@ -95,7 +95,7 @@ git rebase upstream/bleed
 > TIP: You may run into a merge conflict, which means that your committed code has a conflicting change with other code that has changed in `upstream`. Unfortunately at this time we do not have documentation on how to solve merge conflicts, but the internet does - feel free to ask via IRC for help.
 
 ## **Compiling**
-Please see the [Compiling -> Test your changes](https://github.com/OpenRA/OpenRA/wiki/Compiling#test-your-changes) wiki page for how to build.
+Please see the [Compiling](https://github.com/OpenRA/OpenRA/wiki/Compiling) wiki page for how to build.
 
 ## **Creating a commit**
 ### **Branching**
