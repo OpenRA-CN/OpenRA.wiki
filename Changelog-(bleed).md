@@ -164,7 +164,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved MiniYaml nunit tests. [[#15157](https://github.com/OpenRA/OpenRA/pull/15157)]
 * Moved `WormManager` from Mods.D2k to Mods.Common as `ActorSpawnManager`. [[#14349](https://github.com/OpenRA/OpenRA/pull/14349)]
 * Moved `AimSequence` from `WithAttackAnimation` to a new `WithAimAnimation`. [[#15140](https://github.com/OpenRA/OpenRA/pull/15140)]
-* Changed map editor to load an `EditorPlayer` to avoid loading unnecessary traits. [[#14997](https://github.com/OpenRA/OpenRA/pull/14997)]
+* Changed map editor to load an `EditorPlayer` to avoid loading unnecessary traits. [[#14997](https://github.com/OpenRA/OpenRA/pull/14997), [#15209](https://github.com/OpenRA/OpenRA/pull/15209)]
 * Raised `Locomotor` `WaitAverage` and `WaitSpread`. [[#15129](https://github.com/OpenRA/OpenRA/pull/15129)]
 * Replaced `WithSpriteTurret.AimSequence` with `WithTurretAimAnimation`. [[#14846](https://github.com/OpenRA/OpenRA/pull/14846)]
 * Renamed `EmitInfantryOnSell` to `SpawnActorsOnSell` and removed the internal `e1` default. [[#15161](https://github.com/OpenRA/OpenRA/pull/15161), [#15171](https://github.com/OpenRA/OpenRA/pull/15171)]
