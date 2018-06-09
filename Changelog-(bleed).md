@@ -6,6 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **General Improvements**
 -------
 * Added a "Slowest" gamespeed. [[#14861](https://github.com/OpenRA/OpenRA/pull/14861)]
+* Added FPS counter to to the performance debug text. [[#15222](https://github.com/OpenRA/OpenRA/pull/15222)]
 * Added blinking to color picker Palette tab when Store button is pressed. [[#15197](https://github.com/OpenRA/OpenRA/pull/15197)]
 * Added text selection and modification support to text fields. [[#14980](https://github.com/OpenRA/OpenRA/pull/14980)]
 * Added safeguard against invalid input for filename and integer fields. [[#15089](https://github.com/OpenRA/OpenRA/pull/15089)]
