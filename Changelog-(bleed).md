@@ -137,6 +137,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the passing of arguments in linux server scripts. [[#15103](https://github.com/OpenRA/OpenRA/pull/15103)]
 * Improved support for actors with multiple `AutoCarryable` traits. [[#14837](https://github.com/OpenRA/OpenRA/pull/14837)]
 * Refactored handling of hit radii in projectiles and warheads. [[#14742](https://github.com/OpenRA/OpenRA/pull/14742)]
+* Added support for mod-specific ingame credits tab. [[#15204](https://github.com/OpenRA/OpenRA/pull/15204)]
 * Added --dump-sequence-sheets Utility command. [[#15094](https://github.com/OpenRA/OpenRA/pull/15094)]
 * Added logic to disallowing "On Hold" on a queue. [[#14916](https://github.com/OpenRA/OpenRA/pull/14916)]
 * Added `HpPerStep` override to `Repairable`. [[#15111](https://github.com/OpenRA/OpenRA/pull/15111)]
