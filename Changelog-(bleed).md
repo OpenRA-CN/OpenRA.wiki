@@ -84,6 +84,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Made Service Depot hitbox better match its sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
 * Fixed Orca and Apache not scanning for targets when reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
 * Fixed being able to build on and block bridges. [[#14844](https://github.com/OpenRA/OpenRA/pull/14844)]
+* Fixed production queue numbering not accounting for destroyed/sold structures. [[#15217](https://github.com/OpenRA/OpenRA/pull/15217)]
 * Changed water crossings to Rough terrain. [[#14909](https://github.com/OpenRA/OpenRA/pull/14909)]
 * Balance changes: [[#14982](https://github.com/OpenRA/OpenRA/pull/14982), [#15163](https://github.com/OpenRA/OpenRA/pull/15163), [#15150](https://github.com/OpenRA/OpenRA/pull/15150)]
   * Walls remain on the map after their owner is defeated 
