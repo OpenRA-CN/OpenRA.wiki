@@ -35,6 +35,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Disabled replay map preview when no replay is selected to avoid a crash. [[#14899](https://github.com/OpenRA/OpenRA/pull/14899)]
 * Disabled negative prerequisites being shown in tooltip. [[#15065](https://github.com/OpenRA/OpenRA/pull/15065)]
 * Removed broken Server.ExternalPort setting. [[#15003](https://github.com/OpenRA/OpenRA/pull/15003)]
+* Removed various bogus/outdated yaml entries across all mods. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253)]
 * Improved performance and memory usage. [[#14913](https://github.com/OpenRA/OpenRA/pull/14913), [#14928](https://github.com/OpenRA/OpenRA/pull/14928), [#14935](https://github.com/OpenRA/OpenRA/pull/14935), [#14932](https://github.com/OpenRA/OpenRA/pull/14932), [#14917](https://github.com/OpenRA/OpenRA/pull/14917), [#14934](https://github.com/OpenRA/OpenRA/pull/14934), [#14930](https://github.com/OpenRA/OpenRA/pull/14930), [#14931](https://github.com/OpenRA/OpenRA/pull/14931), [#14933](https://github.com/OpenRA/OpenRA/pull/14933), [#14900](https://github.com/OpenRA/OpenRA/pull/14900), [#14943](https://github.com/OpenRA/OpenRA/pull/14943), [#14940](https://github.com/OpenRA/OpenRA/pull/14940). [#14977](https://github.com/OpenRA/OpenRA/pull/14977), [#15036](https://github.com/OpenRA/OpenRA/pull/15036), [#15034](https://github.com/OpenRA/OpenRA/pull/15034), [#15069](https://github.com/OpenRA/OpenRA/pull/15069), [#14984](https://github.com/OpenRA/OpenRA/pull/14984), [#15098](https://github.com/OpenRA/OpenRA/pull/15098), [#15109](https://github.com/OpenRA/OpenRA/pull/15109), [#15121](https://github.com/OpenRA/OpenRA/pull/15121), [#15148](https://github.com/OpenRA/OpenRA/pull/15148), [#15129](https://github.com/OpenRA/OpenRA/pull/15129), [#15149](https://github.com/OpenRA/OpenRA/pull/15149), [#15182](https://github.com/OpenRA/OpenRA/pull/15182), [#15194](https://github.com/OpenRA/OpenRA/pull/15194)]
 
 **AI Improvements**
@@ -51,6 +52,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed V2 launcher not scanning for targets when reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
 * Fixed Mechanic not auto-repairing ships. [[#14951](https://github.com/OpenRA/OpenRA/pull/14951)]
 * Fixed several issues related to aircraft crashes. [[#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
+* Fixed "full" harvester husk never being used. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253)]
+* Fixed BOXES01 showing in tree category in map editor. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253)]
 * Changed Silo to not require destruction to defeat players in Short Game. [[#14941](https://github.com/OpenRA/OpenRA/pull/14941)]
 * Updated the maps Pitfight and Ascent. [[#14888](https://github.com/OpenRA/OpenRA/pull/14888)]
 * Tweaked Cruiser and Destroyer turret offsets. [[#14945](https://github.com/OpenRA/OpenRA/pull/14945)]
@@ -81,10 +84,11 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 * Added more difficulty settings to mission Nod06a. [[#14842](https://github.com/OpenRA/OpenRA/pull/14842)]
 * Added more difficulty settings to mission Nod06b. [[#14854](https://github.com/OpenRA/OpenRA/pull/14854)]
-* Made Service Depot hitbox better match its sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
+* Fixed comm center tooltip in Nod03b. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253)]
 * Fixed Orca and Apache not scanning for targets when reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
 * Fixed being able to build on and block bridges. [[#14844](https://github.com/OpenRA/OpenRA/pull/14844)]
 * Fixed production queue numbering not accounting for destroyed/sold structures. [[#15217](https://github.com/OpenRA/OpenRA/pull/15217)]
+* Made Service Depot hitbox better match its sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
 * Changed water crossings to Rough terrain. [[#14909](https://github.com/OpenRA/OpenRA/pull/14909)]
 * Balance changes: [[#14982](https://github.com/OpenRA/OpenRA/pull/14982), [#15163](https://github.com/OpenRA/OpenRA/pull/15163), [#15150](https://github.com/OpenRA/OpenRA/pull/15150)]
   * Walls remain on the map after their owner is defeated 
@@ -112,6 +116,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Dune 2000**
 -------
 * Fixed crash in Atreides mission 5. [[#15032](https://github.com/OpenRA/OpenRA/pull/15032)]
+* Fixed Death Hand missile missing notification. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253)]
 * Added ability to place turrets on top of walls. [[#14862](https://github.com/OpenRA/OpenRA/pull/14862)]
 * Added Ordos mission 5. [[#14798](https://github.com/OpenRA/OpenRA/pull/14798)]
 * Added vision and VTOL husk to the carryall while in process of lifting harvesters. [[#14956](https://github.com/OpenRA/OpenRA/pull/14956)]
