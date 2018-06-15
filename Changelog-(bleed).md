@@ -178,7 +178,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Raised `Locomotor` `WaitAverage` and `WaitSpread`. [[#15129](https://github.com/OpenRA/OpenRA/pull/15129)]
 * Replaced `WithSpriteTurret.AimSequence` with `WithTurretAimAnimation`. [[#14846](https://github.com/OpenRA/OpenRA/pull/14846)]
 * Renamed `EmitInfantryOnSell` to `SpawnActorsOnSell` and removed the internal `e1` default. [[#15161](https://github.com/OpenRA/OpenRA/pull/15161), [#15171](https://github.com/OpenRA/OpenRA/pull/15171)]
-* Split a `Locomotor` trait from `Mobile`. [[#14893](https://github.com/OpenRA/OpenRA/pull/14893), [#15115](https://github.com/OpenRA/OpenRA/pull/15115)]
+* Split a `Locomotor` trait from `Mobile`. [[#14893](https://github.com/OpenRA/OpenRA/pull/14893), [#15115](https://github.com/OpenRA/OpenRA/pull/15115), [#15262](https://github.com/OpenRA/OpenRA/pull/15262)]
 * Removed TileSet.Palette and PaletteFromCurrentTileset. [[#15028](https://github.com/OpenRA/OpenRA/pull/15028)]
 * Removed the unused `IsWater` flag. [[#14839](https://github.com/OpenRA/OpenRA/pull/14839)]
 * Removed the deprecated `Difficulty` member from MapGlobal (lua). [[#14978](https://github.com/OpenRA/OpenRA/pull/14978)]
