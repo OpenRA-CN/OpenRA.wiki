@@ -52,6 +52,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Made Service Depot and Fake Service Depot hitboxes better match their sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
 * Made desert bridges destructible. [[#15159](https://github.com/OpenRA/OpenRA/pull/15159)]
 * Fixed V2 launcher not scanning for targets when reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
+* Fixed that one of the transport helicopters on the shellmap was 'wobbling'. [[#15270](https://github.com/OpenRA/OpenRA/pull/15270)]
 * Fixed Mechanic not auto-repairing ships. [[#14951](https://github.com/OpenRA/OpenRA/pull/14951)]
 * Fixed several issues related to aircraft crashes. [[#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
 * Fixed "full" harvester husk never being used. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253)]
