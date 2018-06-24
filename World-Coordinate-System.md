@@ -39,7 +39,7 @@ Location on a map.
 ---
 
 ## Images
-Courtesy of [Phrohdoh](https://github.com/Phrohdoh)
+Courtesy of [Phrohdoh](https://github.com/Phrohdoh), [FRenzy](https://github.com/FRenzy-OpenRA)
 ### Various
 ![Various demonstrated](http://i.imgur.com/nWJZO8x.png)
 ### MPos
