@@ -12,3 +12,22 @@ $ ./OpenRA-*-x86_64.AppImage
 
 By default, OpenRA will not attempt to integrate with your operating system (aside from storing data in the `~/.openra` directory).  If you would like to install launcher shortcuts, icons, and MIME types (the `openra-*://` protocol that lets you join a server directly from your web browser) then you must install [appimaged](https://github.com/AppImage/appimaged), provided by the AppImage team.  OpenRA also integrates with AppImageUpdate (described on the appimaged page) to enable simple updates through your software launcher.
 
+### Dependencies
+
+OpenRA requires version 4.2 or later of the Mono runtime, which cannot be packaged inside the AppImage. Most recent Linux distributions include Mono in their default repositories that can be installed using your usual package manager.  For example:
+
+| Distribution | Package name |
+| ------------ | ------------ |
+| Debian or Ubuntu-based                     | `mono-complete` |
+| Fedora or Red Hat based (including CentOS) | `mono-devel`    |
+| Arch Linux                                 | `mono`          |
+| Gentoo                                     | `dev-lang/mono` |
+
+Other distributions, or older releases that include Mono < 4.2 can install or update from the [upstream Mono repository](http://www.mono-project.com/download/stable/#download-lin).
+
+### Dedicated Server
+
+A [dedicated server](https://github.com/OpenRA/OpenRA/wiki/Dedicated) instance can be started by running the AppImage with the `--server` argument. For example:
+```
+./OpenRA-Red-Alert-x86_64.AppImage --server Server.Name="My Server" Server.ListenPort=1234 Server.AdvertiseOnline=True
+```
