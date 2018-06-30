@@ -36,6 +36,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed new player notification being reported to the joining player. [[#15152](https://github.com/OpenRA/OpenRA/pull/15152)]
 * Disabled replay map preview when no replay is selected to avoid a crash. [[#14899](https://github.com/OpenRA/OpenRA/pull/14899)]
 * Disabled negative prerequisites being shown in tooltip. [[#15065](https://github.com/OpenRA/OpenRA/pull/15065)]
+* Removed some redundant yaml overrides. [[#15269](https://github.com/OpenRA/OpenRA/pull/15269)]
 * Removed broken Server.ExternalPort setting. [[#15003](https://github.com/OpenRA/OpenRA/pull/15003)]
 * Removed various bogus/outdated yaml entries across all mods. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253), [#15258](https://github.com/OpenRA/OpenRA/pull/15258)]
 * Moved SupportPowerDecisions to a single parent node. [[#15263](https://github.com/OpenRA/OpenRA/pull/15263)]
