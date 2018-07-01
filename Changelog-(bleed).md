@@ -196,6 +196,9 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed pre-20171014 upgrade rules. [[#14949](https://github.com/OpenRA/OpenRA/pull/14949)]
 * Removed support for the RA2 .bag file. [[#15037](https://github.com/OpenRA/OpenRA/pull/15037)]
 * Removed obsolete CheckDeathTypes lint rule. [[#15210](https://github.com/OpenRA/OpenRA/pull/15210)]
+* `LaserZap` beam source point now follows the source offset instead of being static. [[#14988](https://github.com/OpenRA/OpenRA/pull/14988)]
+* Added `DamageInterval` and `DamageDuration` for continous-damage support. [[#14988](https://github.com/OpenRA/OpenRA/pull/14988)]
+* Added `LaunchEffect*` as a more flexible alternative to than `WithMuzzleFlash`. [[#14988](https://github.com/OpenRA/OpenRA/pull/14988)]
 
 **Dedicated**
 -------
