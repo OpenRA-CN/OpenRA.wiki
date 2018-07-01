@@ -147,6 +147,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed beacon and reveal times of `NukePower` when `SkipAscent` is true. [[#14286](https://github.com/OpenRA/OpenRA/pull/14286)]
 * Fixed the passing of arguments in linux server scripts. [[#15103](https://github.com/OpenRA/OpenRA/pull/15103)]
 * Fixed the lint error reporting for maps with custom rules. [[#15252](https://github.com/OpenRA/OpenRA/pull/15252)]
+* Fixed units losing their "Moving" status (e.g. for `GrantConditionOnMovement`, animations) under certain conditions. [[#15224](https://github.com/OpenRA/OpenRA/pull/15224)]
 * Improved support for actors with multiple `AutoCarryable` traits. [[#14837](https://github.com/OpenRA/OpenRA/pull/14837)]
 * Refactored handling of hit radii in projectiles and warheads. [[#14742](https://github.com/OpenRA/OpenRA/pull/14742)]
 * Added support for mod-specific ingame credits tab. [[#15204](https://github.com/OpenRA/OpenRA/pull/15204)]
