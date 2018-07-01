@@ -199,6 +199,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * `LaserZap` beam source point now follows the source offset instead of being static. [[#14988](https://github.com/OpenRA/OpenRA/pull/14988)]
 * Added `DamageInterval` and `DamageDuration` for continous-damage support. [[#14988](https://github.com/OpenRA/OpenRA/pull/14988)]
 * Added `LaunchEffect*` as a more flexible alternative to than `WithMuzzleFlash`. [[#14988](https://github.com/OpenRA/OpenRA/pull/14988)]
+* Fixed `With*Animation` traits crashing if the actor has more than one `With*SpriteBody` trait. [[#15145](https://github.com/OpenRA/OpenRA/pull/15145)]
 
 **Dedicated**
 -------
