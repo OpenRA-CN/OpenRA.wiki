@@ -201,6 +201,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `DamageInterval` and `DamageDuration` for continous-damage support. [[#14988](https://github.com/OpenRA/OpenRA/pull/14988)]
 * Added `LaunchEffect*` as a more flexible alternative to than `WithMuzzleFlash`. [[#14988](https://github.com/OpenRA/OpenRA/pull/14988)]
 * Fixed `With*Animation` traits crashing if the actor has more than one `With*SpriteBody` trait. [[#15145](https://github.com/OpenRA/OpenRA/pull/15145)]
+* Added Lua wrappers for the Nuke and Ion Cannon. [[#14790](https://github.com/OpenRA/OpenRA/pull/14790)]
 
 **Dedicated**
 -------
