@@ -123,6 +123,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 * Fixed crash in Atreides mission 5. [[#15032](https://github.com/OpenRA/OpenRA/pull/15032)]
 * Fixed Death Hand missile missing notification. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253)]
+* Fixed some reveal ranges that weren't matching the original. [[#15319](https://github.com/OpenRA/OpenRA/pull/15319)]
 * Added ability to place turrets on top of walls. [[#14862](https://github.com/OpenRA/OpenRA/pull/14862)]
 * Added Ordos mission 5. [[#14798](https://github.com/OpenRA/OpenRA/pull/14798)]
 * Added vision and VTOL husk to the carryall while in process of lifting harvesters. [[#14956](https://github.com/OpenRA/OpenRA/pull/14956)]
