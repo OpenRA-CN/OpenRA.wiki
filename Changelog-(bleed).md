@@ -93,6 +93,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added more difficulty settings to mission Nod06b. [[#14854](https://github.com/OpenRA/OpenRA/pull/14854)]
 * Fixed comm center tooltip in Nod03b. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253)]
 * Fixed Orca and Apache not scanning for targets when reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
+* Fixed infantry using wrong death animations in some situations. [[#15260](https://github.com/OpenRA/OpenRA/pull/15260)]
 * Fixed being able to build on and block bridges. [[#14844](https://github.com/OpenRA/OpenRA/pull/14844)]
 * Fixed production queue numbering not accounting for destroyed/sold structures. [[#15217](https://github.com/OpenRA/OpenRA/pull/15217)]
 * Made Service Depot hitbox better match its sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
