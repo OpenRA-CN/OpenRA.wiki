@@ -209,5 +209,5 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Packaging**
 -------
-* Replaceed deb packaging with AppImages. [[#15086](https://github.com/OpenRA/OpenRA/pull/15086), [#15299](https://github.com/OpenRA/OpenRA/pull/15299), [#15316](https://github.com/OpenRA/OpenRA/pull/15316)]
+* Replaced deb packaging with AppImages. [[#15086](https://github.com/OpenRA/OpenRA/pull/15086), [#15299](https://github.com/OpenRA/OpenRA/pull/15299), [#15316](https://github.com/OpenRA/OpenRA/pull/15316)]
 * Added an AppImage workaround to import SSL certs. [[#15291](https://github.com/OpenRA/OpenRA/pull/15291)]
