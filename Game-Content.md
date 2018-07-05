@@ -5,7 +5,7 @@ OpenRA will prompt you to install the original game content the first time that 
 
 -----
 
-On the first run the game will ask whether you want to download a stripped down version automatically as both the full motion video :clapper: and music soundtrack :musical_score: are optional. For a wholesome multimedia experience you should copy the complete *.MIX content from the original game CD. Red Alert and Tiberian Dawn have been released by EA Games as freeware. You can download the :cd: CD-Images:
+On the first run the game will ask whether you want to download a stripped down version automatically as both the full motion video :clapper: and music soundtrack :musical_score: are optional. For the full experience you should install the complete asset set from the original game CD. Red Alert and Tiberian Dawn have been released by EA Games as freeware. You can download the :cd: CD-Images:
 
 * [CNCNZ.com: Freeware Classic Command & Conquer Games](http://www.cncnz.com/features/freeware-classic-command-conquer-games/)
 
