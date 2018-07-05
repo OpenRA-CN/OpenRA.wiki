@@ -19,7 +19,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a "Separate Team Spawns" game option to configure random spawn locations. [[#15137](https://github.com/OpenRA/OpenRA/pull/15137), [#15287](https://github.com/OpenRA/OpenRA/pull/15287)]
 * Added death animations to units and vehicles that die when a player surrenders or loses a match. [[#15279](https://github.com/OpenRA/OpenRA/pull/15279)]
 * Fixed a shroud-related exploit. [[#15179](https://github.com/OpenRA/OpenRA/pull/15179)]
-* Fixed continued HTTP requests being sent when news feed is disabled. [[#15324](https://github.com/OpenRA/OpenRA/pull/15324)]
+* Fixed news-feed to not send HTTP requests when disabled. [[#15324](https://github.com/OpenRA/OpenRA/pull/15324)]
 * Fixed various potential crashes and other bugs related to orders. [[#15176](https://github.com/OpenRA/OpenRA/pull/15176)]
 * Fixed that loss of rearm structure while rearming would break actor's ability to rearm elsewhere. [[#15178](https://github.com/OpenRA/OpenRA/pull/15178)]
 * Fixed movie playing in radar crashing for spectators. [[#15057](https://github.com/OpenRA/OpenRA/pull/15057)]
