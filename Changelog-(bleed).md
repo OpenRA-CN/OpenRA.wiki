@@ -34,27 +34,26 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the news-feed querying the web when the Fetch News option is disabled. [[#15324](https://github.com/OpenRA/OpenRA/pull/15324)]
 * Improved performance and memory usage. [[#14913](https://github.com/OpenRA/OpenRA/pull/14913), [#14928](https://github.com/OpenRA/OpenRA/pull/14928), [#14935](https://github.com/OpenRA/OpenRA/pull/14935), [#14932](https://github.com/OpenRA/OpenRA/pull/14932), [#14917](https://github.com/OpenRA/OpenRA/pull/14917), [#14934](https://github.com/OpenRA/OpenRA/pull/14934), [#14930](https://github.com/OpenRA/OpenRA/pull/14930), [#14931](https://github.com/OpenRA/OpenRA/pull/14931), [#14933](https://github.com/OpenRA/OpenRA/pull/14933), [#14900](https://github.com/OpenRA/OpenRA/pull/14900), [#14943](https://github.com/OpenRA/OpenRA/pull/14943), [#14940](https://github.com/OpenRA/OpenRA/pull/14940). [#14977](https://github.com/OpenRA/OpenRA/pull/14977), [#15036](https://github.com/OpenRA/OpenRA/pull/15036), [#15034](https://github.com/OpenRA/OpenRA/pull/15034), [#15069](https://github.com/OpenRA/OpenRA/pull/15069), [#14984](https://github.com/OpenRA/OpenRA/pull/14984), [#15098](https://github.com/OpenRA/OpenRA/pull/15098), [#15109](https://github.com/OpenRA/OpenRA/pull/15109), [#15121](https://github.com/OpenRA/OpenRA/pull/15121), [#15148](https://github.com/OpenRA/OpenRA/pull/15148), [#15129](https://github.com/OpenRA/OpenRA/pull/15129), [#15149](https://github.com/OpenRA/OpenRA/pull/15149), [#15182](https://github.com/OpenRA/OpenRA/pull/15182), [#15194](https://github.com/OpenRA/OpenRA/pull/15194), [#15198](https://github.com/OpenRA/OpenRA/pull/15198), [#15290](https://github.com/OpenRA/OpenRA/pull/15290)]
 
-
 **Red Alert**
 -------
 * Added parachuting sequences to parachutable infantry. [[#15106](https://github.com/OpenRA/OpenRA/pull/15106)]
 * Added heal symbol to infantry while healing via captured Hospital. [[#15147](https://github.com/OpenRA/OpenRA/pull/15147)]
-* Made Oil Pump and some other map decoration available on desert tileset. [[#14815](https://github.com/OpenRA/OpenRA/pull/14815)]
-* Made Service Depot and Fake Service Depot hitboxes better match their sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
-* Made desert bridges destructible. [[#15159](https://github.com/OpenRA/OpenRA/pull/15159)]
-* Fixed V2 launcher not scanning for targets when reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
-* Fixed that one of the transport helicopters on the shellmap was 'wobbling'. [[#15270](https://github.com/OpenRA/OpenRA/pull/15270)]
-* Fixed infantry using wrong death animations in some situations. [[#15260](https://github.com/OpenRA/OpenRA/pull/15260)]
+* Added Oil Pump and some other map decoration to the desert tileset. [[#14815](https://github.com/OpenRA/OpenRA/pull/14815)]
+* Fixed desert bridges not being destroyable. [[#15159](https://github.com/OpenRA/OpenRA/pull/15159)]
+* Fixed V2 launcher losing the ability to target while reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
 * Fixed Mechanic not auto-repairing ships. [[#14951](https://github.com/OpenRA/OpenRA/pull/14951)]
 * Fixed several issues related to aircraft crashes. [[#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
-* Fixed "full" harvester husk never being used. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253)]
-* Fixed BOXES01 showing in tree category in map editor. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253)]
-* Fixed starting cash being configurable on several minigame maps. [[#14950](https://github.com/OpenRA/OpenRA/pull/14950)]
-* Changed Silo to not require destruction to defeat players in Short Game. [[#14941](https://github.com/OpenRA/OpenRA/pull/14941)]
-* Updated the maps Pitfight and Ascent. [[#14888](https://github.com/OpenRA/OpenRA/pull/14888)]
-* Tweaked Cruiser and Destroyer turret offsets. [[#14945](https://github.com/OpenRA/OpenRA/pull/14945)]
-* Disabled bounties by default. [[#15180](https://github.com/OpenRA/OpenRA/pull/15180)]
-* Removed gates. [[#15069](https://github.com/OpenRA/OpenRA/pull/15069), [#15205](https://github.com/OpenRA/OpenRA/pull/15205)]
+* Fixed infantry using wrong death animations in some situations. [[#15260](https://github.com/OpenRA/OpenRA/pull/15260)]
+* Fixed "full" harvester artwork not being used. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253)]
+* Fixed BOXES01 appearing in the wrong category in the map editor. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253)]
+* Fixed "wobbling" transport helicopter on the shellmap. [[#15270](https://github.com/OpenRA/OpenRA/pull/15270)]
+* Fixed starting cash being configurable on several minigame maps where it does not make sense. [[#14950](https://github.com/OpenRA/OpenRA/pull/14950)]
+* Fixed incorrect Cruiser and Destroyer turret offsets. [[#14945](https://github.com/OpenRA/OpenRA/pull/14945)]
+* Updated the maps Pitfight and Ascent to their latest versions. [[#14888](https://github.com/OpenRA/OpenRA/pull/14888)]
+* Changed Short Game defeat condition to not count Silos. [[#14941](https://github.com/OpenRA/OpenRA/pull/14941)]
+* Changed Service Depot and Fake Service Depot hitboxes better match their sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
+* Changed Kill Bounties game option to be disabled by default (and removed from campaigns). [[#15180](https://github.com/OpenRA/OpenRA/pull/15180)]
+* Removed unused gate actors. [[#15069](https://github.com/OpenRA/OpenRA/pull/15069), [#15205](https://github.com/OpenRA/OpenRA/pull/15205)]
 * Removed the "Training Camp" minigame map. [[#15206](https://github.com/OpenRA/OpenRA/pull/15206)]
 * Balance changes [[#15091](https://github.com/OpenRA/OpenRA/pull/15091), [#14982](https://github.com/OpenRA/OpenRA/pull/14982), [#15302](https://github.com/OpenRA/OpenRA/pull/15302)]
   * AA Gun inter-shot delay increased by 20%
@@ -79,14 +78,13 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Tiberian Dawn**
 -------
-* Added more difficulty settings to mission Nod06a. [[#14842](https://github.com/OpenRA/OpenRA/pull/14842)]
-* Added more difficulty settings to mission Nod06b. [[#14854](https://github.com/OpenRA/OpenRA/pull/14854)]
-* Fixed comm center tooltip in Nod03b. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253)]
-* Fixed Orca and Apache not scanning for targets when reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
+* Added more difficulty settings to missions Nod06a, Nod06b. [[#14842](https://github.com/OpenRA/OpenRA/pull/14842), [#14854](https://github.com/OpenRA/OpenRA/pull/14854)]
+* Fixed production tab numbering increasing indefinitely as structures are destroyed or sold. [[#15217](https://github.com/OpenRA/OpenRA/pull/15217)]
+* Fixed Orca and Apache losing the ability to target while reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
 * Fixed infantry using wrong death animations in some situations. [[#15260](https://github.com/OpenRA/OpenRA/pull/15260)]
-* Fixed being able to build on and block bridges. [[#14844](https://github.com/OpenRA/OpenRA/pull/14844)]
-* Fixed production queue numbering not accounting for destroyed/sold structures. [[#15217](https://github.com/OpenRA/OpenRA/pull/15217)]
-* Made Service Depot hitbox better match its sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
+* Fixed buildings being able to be placed on and block bridges. [[#14844](https://github.com/OpenRA/OpenRA/pull/14844)]
+* Fixed incorrect Communications Center tooltip in Nod03b. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253)]
+* Changed Service Depot hitbox better match its sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
 * Changed water crossings to Rough terrain. [[#14909](https://github.com/OpenRA/OpenRA/pull/14909)]
 * Balance changes: [[#14982](https://github.com/OpenRA/OpenRA/pull/14982), [#15163](https://github.com/OpenRA/OpenRA/pull/15163), [#15150](https://github.com/OpenRA/OpenRA/pull/15150)]
   * Walls remain on the map after their owner is defeated 
@@ -113,14 +111,15 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Dune 2000**
 -------
-* Fixed crash in Atreides mission 5. [[#15032](https://github.com/OpenRA/OpenRA/pull/15032)]
-* Fixed Death Hand missile missing notification. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253)]
-* Fixed some reveal ranges that weren't matching the original. [[#15319](https://github.com/OpenRA/OpenRA/pull/15319)]
 * Added ability to place turrets on top of walls. [[#14862](https://github.com/OpenRA/OpenRA/pull/14862)]
 * Added Ordos mission 5. [[#14798](https://github.com/OpenRA/OpenRA/pull/14798)]
-* Added vision and VTOL husk to the carryall while in process of lifting harvesters. [[#14956](https://github.com/OpenRA/OpenRA/pull/14956)]
-* Walls remain on the map after their owner is defeated [[#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
-* Tech structures revert to neutral after their owner is defeated [[#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
+* Fixed crash in Atreides mission 5. [[#15032](https://github.com/OpenRA/OpenRA/pull/15032)]
+* Fixed missing Death Hand missile launched audio notification. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253)]
+* Balance changes:
+   * Changed building sight ranges to better match the original game. [[#15319](https://github.com/OpenRA/OpenRA/pull/15319)]
+   * Walls remain on the map after their owner is defeated [[#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
+   * Tech structures revert to neutral after their owner is defeated [[#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
+   * Added vision and VTOL husk to the carryall while in process of lifting harvesters. [[#14956](https://github.com/OpenRA/OpenRA/pull/14956)]
 
 **Engine/Modding**
 -------
