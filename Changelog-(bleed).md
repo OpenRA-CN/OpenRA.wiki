@@ -55,7 +55,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed Kill Bounties game option to be disabled by default (and removed from campaigns). [[#15180](https://github.com/OpenRA/OpenRA/pull/15180)]
 * Removed unused gate actors. [[#15069](https://github.com/OpenRA/OpenRA/pull/15069), [#15205](https://github.com/OpenRA/OpenRA/pull/15205)]
 * Removed the "Training Camp" minigame map. [[#15206](https://github.com/OpenRA/OpenRA/pull/15206)]
-* Balance changes[ ](#ra-balance-changes)[[#15091](https://github.com/OpenRA/OpenRA/pull/15091), [#14982](https://github.com/OpenRA/OpenRA/pull/14982), [#15302](https://github.com/OpenRA/OpenRA/pull/15302)]
+* <a name="ra-balance-changes"></a>Balance changes [[#15091](https://github.com/OpenRA/OpenRA/pull/15091), [#14982](https://github.com/OpenRA/OpenRA/pull/14982), [#15302](https://github.com/OpenRA/OpenRA/pull/15302)]
   * AA Gun inter-shot delay increased by 20%
   * Sam Site Vision increased from 6 to 8 cells
   * Added 2nd passenger slot to Ranger
