@@ -15,6 +15,8 @@ If the exception mentions an **out of sync** error, please also post `syncreport
 
 ## "Failed to query server list."
 
+Three known possibilities:
+
 Mono versions older than 3.12 on Linux do not support the https protocol.  You can add the [official upstream Mono package repository](http://www.mono-project.com/download/stable/#download-lin) to upgrade to a modern version of Mono.  
 
 If you are running Fedora or a self-compiled version of Mono then you will need to manually configure the certificates used for https.  See [this link](http://www.mono-project.com/docs/about-mono/releases/3.12.0/#cert-sync) for more information.
