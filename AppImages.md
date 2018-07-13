@@ -31,3 +31,5 @@ A [dedicated server](https://github.com/OpenRA/OpenRA/wiki/Dedicated) instance c
 ```
 ./OpenRA-Red-Alert-x86_64.AppImage --server Server.Name="My Server" Server.ListenPort=1234 Server.AdvertiseOnline=True
 ```
+
+If you want to run a server from a container that does not include `libfuse` then you can execute the AppImage with the `--appimage-extract` command to extract the filesystem contents into a `squashfs-root` directory.  You may then launch the `AppRun` script with the same arguments as above.
