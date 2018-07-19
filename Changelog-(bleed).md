@@ -76,6 +76,7 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Walls remain on the map after their owner is defeated
   * Tech structures revert to neutral after their owner is defeated
   * Increased the build speed of tier 3 units by 20%.
+  * Decreased the Refinery sell value to 300
 
 **Tiberian Dawn**
 -------
