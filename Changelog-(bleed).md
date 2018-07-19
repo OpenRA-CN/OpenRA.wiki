@@ -121,7 +121,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Balance changes:
    * Changed building sight ranges to better match the original game. [[#15319](https://github.com/OpenRA/OpenRA/pull/15319)]
    * Walls remain on the map after their owner is defeated [[#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
-   * Tech structures revert to neutral after their owner is defeated [[#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
    * Added vision and VTOL husk to the carryall while in process of lifting harvesters. [[#14956](https://github.com/OpenRA/OpenRA/pull/14956)]
 
 **Engine/Modding**
