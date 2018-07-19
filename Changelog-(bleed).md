@@ -155,7 +155,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for multiple `AutoCarryable` traits on an actor. [[#14837](https://github.com/OpenRA/OpenRA/pull/14837)]
 * Added condition support to `BaseProvider`, `AttackSuicides`, `ThrowsShrapnel`, `WithTurretAttackAnimation`, `WithTurretAimAnimation`, `FreeActor`. [[#14738](https://github.com/OpenRA/OpenRA/pull/14738), [#14759](https://github.com/OpenRA/OpenRA/pull/14759), [#14817](https://github.com/OpenRA/OpenRA/pull/14817), [#14895](https://github.com/OpenRA/OpenRA/pull/14895), [#14896](https://github.com/OpenRA/OpenRA/pull/14896), [#15043](https://github.com/OpenRA/OpenRA/pull/15043)]
 * Added `DamageInterval` and `DamageDuration` for continous-damage support. [[#14988](https://github.com/OpenRA/OpenRA/pull/14988)]
-* Added `LaunchEffect*` as a more flexible alternative to than `WithMuzzleFlash`. [[#14988](https://github.com/OpenRA/OpenRA/pull/14988)]
+* Added `LaunchEffect*` as a more flexible alternative to `WithMuzzleFlash`. [[#14988](https://github.com/OpenRA/OpenRA/pull/14988)]
 * Added Lua wrappers for the Nuke and Ion Cannon. [[#14790](https://github.com/OpenRA/OpenRA/pull/14790)]
 * Added additional unit tests for the MiniYaml parser. [[#15157](https://github.com/OpenRA/OpenRA/pull/15157)]
 * Fixed launch-game.cmd accepting wrong mod IDs. [[#14831](https://github.com/OpenRA/OpenRA/pull/14831)]
