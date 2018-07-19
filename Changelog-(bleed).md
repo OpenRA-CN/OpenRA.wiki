@@ -88,6 +88,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed incorrect Communications Center tooltip in Nod03b. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253)]
 * Changed Service Depot hitbox better match its sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
 * Changed water crossings to Rough terrain. [[#14909](https://github.com/OpenRA/OpenRA/pull/14909)]
+* Changed civilian Crop Fields to be targetable and leave destroyed variant when killed. [[#15331](https://github.com/OpenRA/OpenRA/pull/15331)]
 * <a name="cnc-balance-changes"></a>Balance changes: [[#14982](https://github.com/OpenRA/OpenRA/pull/14982), [#15163](https://github.com/OpenRA/OpenRA/pull/15163), [#15150](https://github.com/OpenRA/OpenRA/pull/15150)]
   * Walls remain on the map after their owner is defeated 
   * Tech structures revert to neutral after their owner is defeated
