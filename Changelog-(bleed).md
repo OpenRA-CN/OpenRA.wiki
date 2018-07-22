@@ -50,6 +50,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed "wobbling" transport helicopter on the shellmap. [[#15270](https://github.com/OpenRA/OpenRA/pull/15270)]
 * Fixed starting cash being configurable on several minigame maps where it does not make sense. [[#14950](https://github.com/OpenRA/OpenRA/pull/14950)]
 * Fixed incorrect Cruiser and Destroyer turret offsets. [[#14945](https://github.com/OpenRA/OpenRA/pull/14945)]
+* Fixed Chronoshift and Iron Curtain timers being cleared when a MCV/Construction yard deploys. [[#15300](https://github.com/OpenRA/OpenRA/pull/15300)]
 * Updated the maps Pitfight and Ascent to their latest versions. [[#14888](https://github.com/OpenRA/OpenRA/pull/14888)]
 * Changed Short Game defeat condition to not count Silos. [[#14941](https://github.com/OpenRA/OpenRA/pull/14941)]
 * Changed Service Depot and Fake Service Depot hitboxes better match their sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
@@ -77,6 +78,7 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Tech structures revert to neutral after their owner is defeated
   * Increased the build speed of tier 3 units by 20%.
   * Decreased the Refinery sell value to 300
+  * Construction yards deployed from a Chronoshifted MCV receive a 50% damage penalty when the timer elapses.
 
 **Tiberian Dawn**
 -------
