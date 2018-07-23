@@ -15,6 +15,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for edge scrolling during an "inverted" drag scroll movement. [[#14597](https://github.com/OpenRA/OpenRA/pull/14597)]
 * Added a "Separate Team Spawns" game option to configure random spawn locations. [[#15137](https://github.com/OpenRA/OpenRA/pull/15137), [#15287](https://github.com/OpenRA/OpenRA/pull/15287)]
 * Added death animations to units and vehicles that die when a player surrenders or loses a match. [[#15279](https://github.com/OpenRA/OpenRA/pull/15279)]
+* Added support for the dark mode of macOS 10.14. [[#15379](https://github.com/OpenRA/OpenRA/pull/15379)]
 * Fixed a shroud-related exploit. [[#15179](https://github.com/OpenRA/OpenRA/pull/15179)]
 * Fixed a crash when clicking on empty replay map previews. [[#14899](https://github.com/OpenRA/OpenRA/pull/14899)]
 * Fixed a crash when spectating a map that plays a movie in the Radar panel. [[#15057](https://github.com/OpenRA/OpenRA/pull/15057)]
