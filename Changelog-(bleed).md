@@ -211,4 +211,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Packaging**
 -------
-* Replaced deb packaging with improved cross-distribution AppImages. [[#15086](https://github.com/OpenRA/OpenRA/pull/15086), [#15291](https://github.com/OpenRA/OpenRA/pull/15291), [#15299](https://github.com/OpenRA/OpenRA/pull/15299), [#15316](https://github.com/OpenRA/OpenRA/pull/15316)]
+* Replaced deb packaging with improved cross-distribution AppImages. [[#15086](https://github.com/OpenRA/OpenRA/pull/15086), [#15291](https://github.com/OpenRA/OpenRA/pull/15291), [#15299](https://github.com/OpenRA/OpenRA/pull/15299), [#15316](https://github.com/OpenRA/OpenRA/pull/15316), [#15374](https://github.com/OpenRA/OpenRA/pull/15374)]
