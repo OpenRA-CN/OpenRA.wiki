@@ -204,6 +204,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed `WithReloadingSpriteTurret` (use conditions instead). [[#14845](https://github.com/OpenRA/OpenRA/pull/14845)]
 * Removed hardcoded screen shaking from bridge traits (use `ShakesOnDeath` instead). [[#15108](https://github.com/OpenRA/OpenRA/pull/15108)]
 * Removed all remaining internal `.aud` sound defaults from Mods.Common. [[#14892](https://github.com/OpenRA/OpenRA/pull/14892)]
+* Removed default corpse sequences from `Parachutable`. [[#15326](https://github.com/OpenRA/OpenRA/pull/15326)]
 * Removed pre-20171014 upgrade rules. [[#14949](https://github.com/OpenRA/OpenRA/pull/14949)]
 * Removed support for the RA2 .bag file. [[#15037](https://github.com/OpenRA/OpenRA/pull/15037)]
 * Removed obsolete CheckDeathTypes lint rule. [[#15210](https://github.com/OpenRA/OpenRA/pull/15210)]
