@@ -187,6 +187,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed `With*Animation` traits crashing if the actor has more than one `With*SpriteBody` trait. [[#15145](https://github.com/OpenRA/OpenRA/pull/15145)]
 * Fixed `LaserZap` beam source not tracking the source muzzle. [[#14988](https://github.com/OpenRA/OpenRA/pull/14988)]
 * Fixed the requirement for mods to define a `MapBuildRadius` trait. [[#15366](https://github.com/OpenRA/OpenRA/pull/15366)]
+* Fixed the requirement for mods to define a `PowerManager` trait if they don't use power. [[#15365](https://github.com/OpenRA/OpenRA/pull/15365)]
 * Fixed the prerequisite lint test not accounting for `LobbyPrerequisiteCheckbox` and other custom traits. [[#15344](https://github.com/OpenRA/OpenRA/pull/15344)]
 * Fixed `Explodes` ignoring `DeathTypes` when damaged below the trigger threshold. [[#15382](https://github.com/OpenRA/OpenRA/pull/15382)]
 * Moved `WormManager` from Mods.D2k to Mods.Common as `ActorSpawnManager`. [[#14349](https://github.com/OpenRA/OpenRA/pull/14349)]
