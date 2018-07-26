@@ -6,7 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **General Improvements**
 -------
 * Added preset colors and the ability to save custom colors to the color chooser. [[#14853](https://github.com/OpenRA/OpenRA/pull/14853), [#14947](https://github.com/OpenRA/OpenRA/pull/14947), [#15197](https://github.com/OpenRA/OpenRA/pull/15197)]
-* Added options for game admins to move players to spectators and transfer Admin to other players. [[#15307](https://github.com/OpenRA/OpenRA/pull/15307)]
+* Added options for game admins to move players to spectators and transfer Admin to other players. [[#15307](https://github.com/OpenRA/OpenRA/pull/15307), [#15353](https://github.com/OpenRA/OpenRA/pull/15353)]
 * Added text selection and modification support to text fields. [[#14980](https://github.com/OpenRA/OpenRA/pull/14980)]
 * Added a "Slowest" gamespeed. [[#14861](https://github.com/OpenRA/OpenRA/pull/14861)]
 * Added "Restart" button for multiplayer replays. [[#15216](https://github.com/OpenRA/OpenRA/pull/15216)]
