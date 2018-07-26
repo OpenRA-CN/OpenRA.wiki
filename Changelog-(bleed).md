@@ -167,6 +167,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added Lua wrappers for the Nuke and Ion Cannon. [[#14790](https://github.com/OpenRA/OpenRA/pull/14790)]
 * Added additional unit tests for the MiniYaml parser. [[#15157](https://github.com/OpenRA/OpenRA/pull/15157)]
 * Added `Radar.Ping` Lua API for scripted maps to trigger radar pings. [[#15359](https://github.com/OpenRA/OpenRA/pull/15359)]
+* Added support for `wget` as a fallback for `curl` in the build scripts. [[#15351](https://github.com/OpenRA/OpenRA/pull/15351)]
 * Fixed launch-game.cmd accepting wrong mod IDs. [[#14831](https://github.com/OpenRA/OpenRA/pull/14831)]
 * Fixed crashes caused by partial abstract actor definitions. [[#14859](https://github.com/OpenRA/OpenRA/pull/14859), [#15001](https://github.com/OpenRA/OpenRA/pull/15001)]
 * Fixed the utility crashing while updating maps with invalid rules. [[#14948](https://github.com/OpenRA/OpenRA/pull/14948)]
