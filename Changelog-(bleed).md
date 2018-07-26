@@ -195,6 +195,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Moved `WithSpriteTurret.AimSequence` to a dedicated `WithTurretAimAnimation` trait. [[#14846](https://github.com/OpenRA/OpenRA/pull/14846)]
 * Changed map editor to load an `EditorPlayer` to avoid loading unnecessary traits. [[#14997](https://github.com/OpenRA/OpenRA/pull/14997), [#15209](https://github.com/OpenRA/OpenRA/pull/15209)]
 * Changed `EmitInfantryOnSell` to `SpawnActorsOnSell` and removed the internal `e1` default. [[#15161](https://github.com/OpenRA/OpenRA/pull/15161), [#15171](https://github.com/OpenRA/OpenRA/pull/15171)]
+* Changed default damage source on Explodes to the actor being destroyed. [[#15304](https://github.com/OpenRA/OpenRA/pull/15304)]
 * Changed PowerShell requirement to version 3 or higher. [[#15088](https://github.com/OpenRA/OpenRA/pull/15088)]
 * Removed some redundant yaml overrides. [[#15269](https://github.com/OpenRA/OpenRA/pull/15269)]
 * Removed various bogus/outdated yaml entries across all mods. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253), [#15258](https://github.com/OpenRA/OpenRA/pull/15258)]
