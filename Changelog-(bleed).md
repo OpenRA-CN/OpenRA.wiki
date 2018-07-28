@@ -156,7 +156,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `CaptureTypes` to `GiveCashOnCapture`. [[#15072](https://github.com/OpenRA/OpenRA/pull/15072)]
 * Added `CargoConditions` support to `Passenger` to grant a condition to actors inside transports. [[#15066](https://github.com/OpenRA/OpenRA/pull/15066)]
 * Added custom cursor support to `GrantExternalConditionPower`. [[#14757](https://github.com/OpenRA/OpenRA/pull/14757)]
-* Added a stance filter to `TooltipDescription`. [[#15144](https://github.com/OpenRA/OpenRA/pull/15144)]
+* Added a stance filter to `TooltipDescription`. [[#15144](https://github.com/OpenRA/OpenRA/pull/15144), [#15203](https://github.com/OpenRA/OpenRA/pull/15203)]
 * Added `ReloadingCondition` to grant a condition from an `Armament`. [[#15140](https://github.com/OpenRA/OpenRA/pull/15140)]
 * Added some additional mod metadata in master server game advertisements. [[#15185](https://github.com/OpenRA/OpenRA/pull/15185)]
 * Added make.ps1 command shortcuts. [[#14882](https://github.com/OpenRA/OpenRA/pull/14882)]
