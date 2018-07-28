@@ -195,6 +195,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the requirement for mods to define a `PowerManager` trait if they don't use power. [[#15365](https://github.com/OpenRA/OpenRA/pull/15365)]
 * Fixed the prerequisite lint test not accounting for `LobbyPrerequisiteCheckbox` and other custom traits. [[#15344](https://github.com/OpenRA/OpenRA/pull/15344)]
 * Fixed `Explodes` ignoring `DeathTypes` when damaged below the trigger threshold. [[#15382](https://github.com/OpenRA/OpenRA/pull/15382)]
+* Fixed `GrantConditionOnBotOwner` not working on player actors. [[#15272](https://github.com/OpenRA/OpenRA/pull/15272)]
 * Moved `WormManager` from Mods.D2k to Mods.Common as `ActorSpawnManager`. [[#14349](https://github.com/OpenRA/OpenRA/pull/14349)]
 * Moved `AimSequence` from `WithAttackAnimation` to a new `WithAimAnimation`. [[#15140](https://github.com/OpenRA/OpenRA/pull/15140)]
 * Moved most of the movement parameters from `Mobile` to new shared `Locomotor` traits on the world actor. [[#14893](https://github.com/OpenRA/OpenRA/pull/14893), [#15115](https://github.com/OpenRA/OpenRA/pull/15115), [#15262](https://github.com/OpenRA/OpenRA/pull/15262)]
