@@ -43,6 +43,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 * Added parachuting artwork for infantry. [[#15106](https://github.com/OpenRA/OpenRA/pull/15106)]
 * Added a heal indicator to infantry while healing via a captured Hospital. [[#15147](https://github.com/OpenRA/OpenRA/pull/15147)]
+* Added a hijacker idle sequence. [[#15408](https://github.com/OpenRA/OpenRA/pull/15408)]
 * Enabled Oil Pumps and some other map decorations on the desert tileset. [[#14815](https://github.com/OpenRA/OpenRA/pull/14815)]
 * Fixed desert bridges not being destroyable. [[#15159](https://github.com/OpenRA/OpenRA/pull/15159)]
 * Fixed V2 launcher losing the ability to target while reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
