@@ -40,9 +40,9 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Red Alert**
 -------
-* Added parachuting sequences to parachutable infantry. [[#15106](https://github.com/OpenRA/OpenRA/pull/15106)]
-* Added heal symbol to infantry while healing via captured Hospital. [[#15147](https://github.com/OpenRA/OpenRA/pull/15147)]
-* Added Oil Pump and some other map decoration to the desert tileset. [[#14815](https://github.com/OpenRA/OpenRA/pull/14815)]
+* Added parachuting artwork for infantry. [[#15106](https://github.com/OpenRA/OpenRA/pull/15106)]
+* Added a heal indicator to infantry while healing via a captured Hospital. [[#15147](https://github.com/OpenRA/OpenRA/pull/15147)]
+* Enabled Oil Pumps and some other map decorations on the desert tileset. [[#14815](https://github.com/OpenRA/OpenRA/pull/14815)]
 * Fixed desert bridges not being destroyable. [[#15159](https://github.com/OpenRA/OpenRA/pull/15159)]
 * Fixed V2 launcher losing the ability to target while reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
 * Fixed Mechanic not auto-repairing ships. [[#14951](https://github.com/OpenRA/OpenRA/pull/14951)]
@@ -57,8 +57,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed incorrect Medic and Mechanic idle animations. [[#15402](https://github.com/OpenRA/OpenRA/pull/15402)]
 * Updated the maps Pitfight and Ascent to their latest versions. [[#14888](https://github.com/OpenRA/OpenRA/pull/14888)]
 * Changed Short Game defeat condition to not count Silos. [[#14941](https://github.com/OpenRA/OpenRA/pull/14941)]
-* Changed Service Depot and Fake Service Depot hitboxes better match their sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
-* Changed pip color to gray for civs and blue for Thief, Medic, Mechanic, Spy. [[#15354](https://github.com/OpenRA/OpenRA/pull/15354)]
+* Changed Service Depot and Fake Service Depot hit-boxes to better match their sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
+* Changed pip color to gray for Civilians and blue for Thief, Medic, Mechanic, Spy. [[#15354](https://github.com/OpenRA/OpenRA/pull/15354)]
 * Changed Kill Bounties game option to be disabled by default (and removed from campaigns). [[#15180](https://github.com/OpenRA/OpenRA/pull/15180)]
 * Removed Kill Bounty value scaling based on unit veterancy. [[#15342](https://github.com/OpenRA/OpenRA/pull/15342)]
 * Removed unused gate actors. [[#15069](https://github.com/OpenRA/OpenRA/pull/15069), [#15205](https://github.com/OpenRA/OpenRA/pull/15205)]
@@ -74,7 +74,7 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Lowered selection priority of Minelayers
   * Artillery cost increased to 850 from 800
   * Phase Transport and Mobile Gap Generator swapped between England and France
-  * Phase Transport Cloaking speed reduced from 9 seconds to 6.
+  * Phase Transport Cloaking speed reduced from 9 seconds to 6
   * Chrono Tank Chronoshift charge time reduced to ~9 seconds
   * Unified base structure sight ranges to 5 cells
   * Unified tech structure sight ranges to 4 cells
@@ -82,23 +82,23 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Allow fake structures to build off other fake structures
   * Walls remain on the map after their owner is defeated
   * Tech structures revert to neutral after their owner is defeated
-  * Increased the build speed of tier 3 units by 20%.
+  * Increased the build speed of tier 3 units by 20%
   * Decreased the Refinery sell value to 300
-  * Construction yards deployed from a Chronoshifted MCV receive a 50% damage penalty when the timer elapses.
+  * Construction yards deployed from a Chronoshifted MCV receive a 50% damage penalty when the timer elapses
 
 **Tiberian Dawn**
 -------
-* Added more difficulty settings to missions Nod06a, Nod06b. [[#14842](https://github.com/OpenRA/OpenRA/pull/14842), [#14854](https://github.com/OpenRA/OpenRA/pull/14854)]
+* Added more difficulty settings to missions Nod06a and Nod06b. [[#14842](https://github.com/OpenRA/OpenRA/pull/14842), [#14854](https://github.com/OpenRA/OpenRA/pull/14854)]
 * Fixed production tab numbering increasing indefinitely as structures are destroyed or sold. [[#15217](https://github.com/OpenRA/OpenRA/pull/15217)]
 * Fixed Orca and Apache losing the ability to target while reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
 * Fixed infantry using wrong death animations in some situations. [[#15260](https://github.com/OpenRA/OpenRA/pull/15260)]
 * Fixed buildings being able to be placed on and block bridges. [[#14844](https://github.com/OpenRA/OpenRA/pull/14844)]
 * Fixed incorrect Communications Center tooltip in Nod03b. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253)]
 * Fixed incorrect explosion effects on AA weapons. [[#15348](https://github.com/OpenRA/OpenRA/pull/15348)]
-* Changed Service Depot hitbox better match its sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
-* Changed pip color to gray for civilians. [[#15354](https://github.com/OpenRA/OpenRA/pull/15354)]
+* Changed Service Depot hit-box better match its sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
+* Changed pip color to gray for Civilians. [[#15354](https://github.com/OpenRA/OpenRA/pull/15354)]
 * Changed water crossings to Rough terrain. [[#14909](https://github.com/OpenRA/OpenRA/pull/14909)]
-* Changed civilian Crop Fields to be targetable and leave destroyed variant when killed. [[#15331](https://github.com/OpenRA/OpenRA/pull/15331)]
+* Changed civilian Crop Fields to be targetable and destroyable. [[#15331](https://github.com/OpenRA/OpenRA/pull/15331)]
 * <a name="cnc-balance-changes"></a>Balance changes: [[#14982](https://github.com/OpenRA/OpenRA/pull/14982), [#15163](https://github.com/OpenRA/OpenRA/pull/15163), [#15150](https://github.com/OpenRA/OpenRA/pull/15150)]
   * Walls remain on the map after their owner is defeated 
   * Tech structures revert to neutral after their owner is defeated
@@ -120,7 +120,7 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Rocket Launcher price reduced from 1000 to 900.
   * Significantly decreased destroyed wreckage lifetime for Jeep, Bike, Buggy, APC
   * Oil Derrick health decreased by 20%
-  * Engineer capture threshold increased by 5%.
+  * Engineer capture threshold increased to 55%
 
 **Dune 2000**
 -------
@@ -132,7 +132,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Balance changes:
    * Changed building sight ranges to better match the original game. [[#15319](https://github.com/OpenRA/OpenRA/pull/15319)]
    * Walls remain on the map after their owner is defeated [[#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
-   * Added vision and VTOL husk to the carryall while in process of lifting harvesters. [[#14956](https://github.com/OpenRA/OpenRA/pull/14956)]
+   * Added vision and VTOL husk to the carryall while in process of lifting harvesters [[#14956](https://github.com/OpenRA/OpenRA/pull/14956)]
 
 **Engine/Modding**
 -------
