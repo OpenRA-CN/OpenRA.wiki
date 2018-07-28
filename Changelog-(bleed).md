@@ -127,6 +127,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added Ordos mission 5. [[#14798](https://github.com/OpenRA/OpenRA/pull/14798)]
 * Fixed crash in Atreides mission 5. [[#15032](https://github.com/OpenRA/OpenRA/pull/15032)]
 * Fixed missing Death Hand missile launched audio notification. [[#15253](https://github.com/OpenRA/OpenRA/pull/15253)]
+* Fixed upgrade research triggering production animations on structures. [[#15391](https://github.com/OpenRA/OpenRA/pull/15391)]
 * Balance changes:
    * Changed building sight ranges to better match the original game. [[#15319](https://github.com/OpenRA/OpenRA/pull/15319)]
    * Walls remain on the map after their owner is defeated [[#14982](https://github.com/OpenRA/OpenRA/pull/14982)]
