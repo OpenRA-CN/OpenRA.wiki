@@ -108,7 +108,7 @@ git fetch upstream
 git checkout -b myfeature upstream/bleed
 ```
 This will create the branch `myfeature`, which will be based on `upstream/bleed`, and check it out.
-> TIP: This branch won't be visible on GitHub until you push it (mentioned later on).
+> TIP: This branch won't be visible on GitHub until you push it (mentioned later on). Also, do not use an Issue number in your branch name. Github will spam that issue with an update every time you push a fix to the branch.
 
 ### **Committing**
 
@@ -171,7 +171,7 @@ Ensure the base refers to OpenRA's bleed branch, while the head refers to your o
 > Example pull request by user `cjshmyr` for their `returntobase` branch
 > ![](http://i.imgur.com/vbst99q.png)
 
-**Once you've done either 1 or 2 above**, you can fill in details about your pull request. The *title* should briefly describe what your fix is, and the *description* should give a detailed information about what your patches do.
+**Once you've done either 1 or 2 above**, you can fill in details about your pull request. The *title* should briefly describe what your fix is, and the *description* should give a detailed information about what your patches do. If your pull request fixes an [issue](https://github.com/OpenRA/OpenRA/issues), type Fixes (#Issue) or Closes (#Issue) in the description. This tells github to close the issue upon merging.
 
 > Example pull request by user `cjshmyr` for their `returntobase` branch
 > ![](http://i.imgur.com/d9yWwZa.png)
@@ -198,7 +198,7 @@ Your pull request will have tags associated with it. These tags can only be adde
 
 **Reviewing**
 
-Your pull request also requires that it will be reviewed by at least 2 separate reviewers, who will:
+Your pull request also requires that it will be [reviewed](https://github.com/OpenRA/OpenRA/wiki/Reviewing) by at least 2 separate reviewers, who will:
 - Test your code to ensure it works
 - Review your code to ensure it follows OpenRA's standards
 
@@ -209,7 +209,9 @@ You may be asked to update your pull request if:
 2. [Code style violations](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard) were found during review
 3. Bugs were found during testing
 4. Code has a design problem
-5. Your branch is no longer up to date with OpenRA's `bleed` branch
+5. Fixup commits need to be squashed
+6. Your branch is no longer up to date with OpenRA's `bleed` branch
+
 
 **1. Code does not compile** - OpenRA's repository is set up to automatically compile pull requests, using a utility named [Travis CI](https://travis-ci.org/OpenRA/OpenRA). This ensures that your code actually builds, and it passes automated tests that are put in place. 
 
@@ -224,7 +226,9 @@ If this occurs, a reviewer may leave a message on your pull request about what t
 
 **4. Code design problem** - Your patch may work but it might not be in the best interest of the engine in the long run. You may be asked to change your code to work a bit differently. Work with the reviewer on the pull request (or even better in IRC) if you have questions.
 
-**5. Rebase required** - You can be asked to rebase your changes. If a rebase is required, on your pull request page you will see: 
+**5. Fixup commits need to be squashed** - A fixup is a change that would normally fit under an existing commit. These new commits need to be squashed into the commit they would natrually fit under.
+
+**6. Rebase required** - You can be asked to rebase your changes. If a rebase is required, on your pull request page you will see: 
 
 > ![](http://i.imgur.com/OHsaGTg.png)
 
