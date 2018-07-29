@@ -1,4 +1,4 @@
-This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version {DEV_VERSION} of OpenRA.
+This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20180729 of OpenRA.
 
 ## OpenRA.Mods.Cnc.Traits
 
@@ -21,6 +21,7 @@ Dogs use this attack model.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Speed</td><td>0c426</td><td>1D World Distance</td><td>Leap speed (in units/tick). </td></tr>
 <tr><td>Angle</td><td>56</td><td>1D World Angle</td><td></td></tr>
+<tr><td>DamageTypes</td><td></td><td>Collection of DamageType</td><td>Types of damage that this trait causes. Leave empty for no damage types. </td></tr>
 <tr><td>FacingTolerance</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Collection of String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
@@ -44,6 +45,7 @@ Requires traits: [`Building`](#building), [`Turreted`](#turreted), [`WithEmbedde
 <tr><td>OpeningSequence</td><td>opening</td><td>String</td><td>Sequence to play when opening. </td></tr>
 <tr><td>ClosingSequence</td><td>closing</td><td>String</td><td>Sequence to play when closing. </td></tr>
 <tr><td>ClosedIdleSequence</td><td>closed-idle</td><td>String</td><td>Idle sequence to play when closed. </td></tr>
+<tr><td>Body</td><td>body</td><td>String</td><td>Which sprite body to play the animation on. </td></tr>
 <tr><td>Turrets</td><td>primary</td><td>Collection of String</td><td>Turret names </td></tr>
 <tr><td>Armaments</td><td>primary, secondary</td><td>Collection of String</td><td>Armament names </td></tr>
 <tr><td>Cursor</td><td></td><td>String</td><td></td></tr>
@@ -133,6 +135,7 @@ Can be teleported via Chronoshift power.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ExplodeInstead</td><td>False</td><td>Boolean</td><td>Should the actor die instead of being teleported? </td></tr>
+<tr><td>DamageTypes</td><td></td><td>Collection of DamageType</td><td>Types of damage that this trait causes to self when 'ExplodeInstead' is true. Leave empty for no damage types. </td></tr>
 <tr><td>ChronoshiftSound</td><td>chrono2.aud</td><td>String</td><td></td></tr>
 <tr><td>ReturnToOrigin</td><td>True</td><td>Boolean</td><td>Should the actor return to its previous location after the chronoshift wore out? </td></tr>
 <tr><td>TimeBarColor</td><td>FFFFFF</td><td>Color (RRGGBB[AA] notation)</td><td>The color the bar of the 'return-to-origin' logic has. </td></tr>
@@ -143,6 +146,25 @@ Actors with the "ClonesProducedUnits" trait will produce a free duplicate of me.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Types</td><td><em>(required)</em></td><td>Set of String</td><td>This unit's cloneable type is: </td></tr>
+</table>
+
+### ConyardChronoReturn
+Implements the special case handling for the Chronoshiftable return on a construction yard.
+Actors that are actively (un)deploying will be returned to the origin as the original actor.
+Otherwise, a vortex animation is played and damage is dealt each tick, ignoring modifiers.
+
+Requires traits: [`Health`](#health), [`WithSpriteBody`](#withspritebody).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Sequence</td><td>pdox</td><td>String</td><td>Sequence name with the baked-in vortex animation </td></tr>
+<tr><td>Body</td><td>body</td><td>String</td><td>Sprite body to play the vortex animation on. </td></tr>
+<tr><td>Condition</td><td></td><td>String</td><td>Condition to grant while the vortex animation plays. </td></tr>
+<tr><td>Damage</td><td>1000</td><td>Integer</td><td>Amount of damage to apply each tick while the vortex animation plays. </td></tr>
+<tr><td>DamageTypes</td><td></td><td>Collection of DamageType</td><td>Apply the damage using these damagetypes. </td></tr>
+<tr><td>OriginalActor</td><td>mcv</td><td>String</td><td>Actor to transform into when the timer expires during (un)deploy. </td></tr>
+<tr><td>Facing</td><td>96</td><td>Integer</td><td>Facing of the returned actor. </td></tr>
+<tr><td>ChronoshiftSound</td><td>chrono2.aud</td><td>String</td><td></td></tr>
+<tr><td>TimeBarColor</td><td>FFFFFF</td><td>Color (RRGGBB[AA] notation)</td><td>The color the bar of the 'return-to-origin' logic has. </td></tr>
 </table>
 
 ### DisguiseTooltip
@@ -169,7 +191,7 @@ Provides access to the disguise command, which makes the actor appear to be anot
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
 <tr><td>DisguisedCondition</td><td></td><td>String</td><td>The condition to grant to self while disguised. </td></tr>
 <tr><td>ValidStances</td><td>Enemy, Neutral, Ally</td><td>Stance</td><td>What diplomatic stances can this actor disguise as. </td></tr>
-<tr><td>TargetTypes</td><td>Disguise</td><td>Set of String</td><td>Target types of actors that this actor disguise as. </td></tr>
+<tr><td>TargetTypes</td><td>Disguise</td><td>Collection of TargetableType</td><td>Target types of actors that this actor disguise as. </td></tr>
 <tr><td>RevealDisguiseOn</td><td>Attack</td><td>RevealDisguiseType</td><td>Triggers which cause the actor to drop it's disguise. Possible values: None, Attack, Damaged, Unload, Infiltrate, Demolish, Move. </td></tr>
 <tr><td>DisguisedAsConditions</td><td></td><td>Mapping of String to String</td><td>Conditions to grant when disguised as specified actor. A dictionary of [actor id]: [condition]. </td></tr>
 </table>
@@ -189,8 +211,8 @@ Will open and be passable for actors that appear friendly when there are no enem
 <tr><td>RemoveSmudgesOnBuild</td><td>True</td><td>Boolean</td><td>Clear smudges from underneath the building footprint. </td></tr>
 <tr><td>RemoveSmudgesOnSell</td><td>True</td><td>Boolean</td><td>Clear smudges from underneath the building footprint on sell. </td></tr>
 <tr><td>RemoveSmudgesOnTransform</td><td>True</td><td>Boolean</td><td>Clear smudges from underneath the building footprint on transform. </td></tr>
-<tr><td>BuildSounds</td><td>placbldg.aud, build5.aud</td><td>Collection of String</td><td></td></tr>
-<tr><td>UndeploySounds</td><td>cashturn.aud</td><td>Collection of String</td><td></td></tr>
+<tr><td>BuildSounds</td><td></td><td>Collection of String</td><td></td></tr>
+<tr><td>UndeploySounds</td><td></td><td>Collection of String</td><td></td></tr>
 </table>
 
 ### FrozenUnderFogUpdatedByGps
@@ -222,7 +244,7 @@ Requires trait: [`Harvester`](#harvester).
 This structure can be infiltrated causing funds to be stolen.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Types</td><td></td><td>Set of String</td><td></td></tr>
+<tr><td>Types</td><td></td><td>Collection of TargetableType</td><td></td></tr>
 <tr><td>Percentage</td><td>100</td><td>Integer</td><td>Percentage of the victim's resources that will be stolen. </td></tr>
 <tr><td>Minimum</td><td>-1</td><td>Integer</td><td>Amount of guaranteed funds to claim when the victim does not have enough resources. When negative, the production price of the infiltrating actor will be used instead. </td></tr>
 <tr><td>Maximum</td><td>2147483647</td><td>Integer</td><td>Maximum amount of funds which will be stolen. </td></tr>
@@ -234,14 +256,19 @@ This structure can be infiltrated causing funds to be stolen.
 Reveals a decoration sprite to the indicated players when infiltrated.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Types</td><td></td><td>Set of String</td><td></td></tr>
+<tr><td>Types</td><td></td><td>Collection of TargetableType</td><td></td></tr>
 <tr><td>Image</td><td></td><td>String</td><td>Image used for this decoration. Defaults to the actor's type. </td></tr>
 <tr><td>Sequence</td><td></td><td>String</td><td>Sequence used for this decoration (can be animated). </td></tr>
 <tr><td>Palette</td><td>chrome</td><td>String</td><td>Palette to render the sprite in. Reference the world actor's PaletteFrom* traits. </td></tr>
+<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 <tr><td>ReferencePoint</td><td>Top, Left</td><td>ReferencePoints</td><td>Point in the actor's selection box used as reference for offsetting the decoration image. Possible values are combinations of Center, Top, Bottom, Left, Right. </td></tr>
 <tr><td>ZOffset</td><td>1</td><td>Integer</td><td>The Z offset to apply when rendering this decoration. </td></tr>
 <tr><td>ValidStances</td><td>Ally</td><td>Stance</td><td>Player stances who can view the decoration. </td></tr>
 <tr><td>RequiresSelection</td><td>False</td><td>Boolean</td><td>Should this be visible only when selected? </td></tr>
+<tr><td>Offsets</td><td></td><td>Mapping of BooleanExpression to 2D Integer</td><td>Screen-space offsets to apply when defined conditions are enabled. A dictionary of [condition string]: [x, y offset]. </td></tr>
+<tr><td>BlinkInterval</td><td>5</td><td>Integer</td><td>The number of ticks that each step in the blink pattern in active. </td></tr>
+<tr><td>BlinkPattern</td><td></td><td>Collection of BlinkState</td><td>A pattern of ticks (BlinkInterval long) where the decoration is visible or hidden. </td></tr>
+<tr><td>BlinkPatterns</td><td></td><td>Mapping of BooleanExpression to Collection of BlinkState</td><td>Override blink conditions to use when defined conditions are enabled. A dictionary of [condition string]: [pattern]. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -249,13 +276,13 @@ Reveals a decoration sprite to the indicated players when infiltrated.
 Steal and reset the owner's exploration.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Types</td><td></td><td>Set of String</td><td></td></tr>
+<tr><td>Types</td><td></td><td>Collection of TargetableType</td><td></td></tr>
 </table>
 
 ### InfiltrateForPowerOutage
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Types</td><td></td><td>Set of String</td><td></td></tr>
+<tr><td>Types</td><td></td><td>Collection of TargetableType</td><td></td></tr>
 <tr><td>Duration</td><td>500</td><td>Integer</td><td></td></tr>
 </table>
 
@@ -263,13 +290,13 @@ Steal and reset the owner's exploration.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Proxy</td><td><em>(required)</em></td><td>String</td><td></td></tr>
-<tr><td>Types</td><td></td><td>Set of String</td><td></td></tr>
+<tr><td>Types</td><td></td><td>Collection of TargetableType</td><td></td></tr>
 </table>
 
 ### Infiltrates
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Types</td><td></td><td>Set of String</td><td></td></tr>
+<tr><td>Types</td><td></td><td>Collection of TargetableType</td><td></td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
 <tr><td>ValidStances</td><td>Enemy, Neutral</td><td>Stance</td><td>What diplomatic stances can be infiltrated by this actor. </td></tr>
 <tr><td>EnterBehaviour</td><td>Dispose</td><td>EnterBehaviour</td><td>Behaviour when entering the structure. Possible values are Exit, Suicide, Dispose. </td></tr>
@@ -295,15 +322,16 @@ Requires traits: [`Explodes`](#explodes), [`WithFacingSpriteBody`](#withfacingsp
 <tr><td>DetonationWeapon</td><td>MADTankDetonate</td><td>String</td><td></td></tr>
 <tr><td>DriverActor</td><td>e1</td><td>String</td><td></td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>DamageTypes</td><td></td><td>Collection of DamageType</td><td>Types of damage that this trait causes to self while self-destructing. Leave empty for no damage types. </td></tr>
 </table>
 
 ### Mine
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>CrushClasses</td><td></td><td>Set of String</td><td></td></tr>
+<tr><td>CrushClasses</td><td></td><td>Collection of CrushClass</td><td></td></tr>
 <tr><td>AvoidFriendly</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>BlockFriendly</td><td>True</td><td>Boolean</td><td></td></tr>
-<tr><td>DetonateClasses</td><td></td><td>Set of String</td><td></td></tr>
+<tr><td>DetonateClasses</td><td></td><td>Collection of CrushClass</td><td></td></tr>
 </table>
 
 ### MineImmune
@@ -576,6 +604,17 @@ Requires `GpsWatcher` on the player actor.
 <tr><td>PreviewFacing</td><td>64</td><td>Integer</td><td>Facing to use for actor previews (map editor, color picker, etc). Only 64 and 192 supported. </td></tr>
 </table>
 
+### TransferTimedExternalConditionOnTransform
+A special case trait that re-grants a timed external condition when this actor transforms.
+This trait does not work with permanently granted external conditions.
+This trait changes the external condition source, so cannot be used for conditions that may later be revoked
+
+Requires trait: [`Transforms`](#transforms).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Condition</td><td><em>(required)</em></td><td>String</td><td>External condition to transfer </td></tr>
+</table>
+
 ### TSShroudPalette
 Adds the hard-coded shroud palette to the game
 <table>
@@ -610,6 +649,7 @@ Requires trait: [`WithSpriteBody`](#withspritebody).
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ActiveSequence</td><td>active</td><td>String</td><td></td></tr>
 <tr><td>IdleSequence</td><td>idle</td><td>String</td><td></td></tr>
+<tr><td>Body</td><td>body</td><td>String</td><td>Which sprite body to play the animation on. </td></tr>
 </table>
 
 ### WithDisguisingInfantryBody
@@ -676,6 +716,7 @@ Requires traits: [`Cargo`](#cargo), [`WithSpriteBody`](#withspritebody).
 <tr><td>OpenSequence</td><td>open</td><td>String</td><td></td></tr>
 <tr><td>CloseSequence</td><td>close</td><td>String</td><td></td></tr>
 <tr><td>UnloadSequence</td><td>unload</td><td>String</td><td></td></tr>
+<tr><td>Body</td><td>body</td><td>String</td><td>Which sprite body to play the animation on. </td></tr>
 </table>
 
 ### WithPermanentInjury
@@ -684,21 +725,6 @@ Change the sprite after a certain amount of damage is taken, even when the hitpo
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>TriggeringDamageStage</td><td>Critical</td><td>DamageState</td><td></td></tr>
 <tr><td>InjuredSequencePrefix</td><td>crippled-</td><td>String</td><td></td></tr>
-</table>
-
-### WithReloadingSpriteTurret
-Renders ammo-dependent turret graphics for units with the Turreted trait.
-
-Requires traits: [`AmmoPool`](#ammopool), [`Armament`](#armament), [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites), [`Turreted`](#turreted).
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>AmmoPoolName</td><td></td><td>String</td><td>AmmoPool to use for ammo-dependent sequences. </td></tr>
-<tr><td>ReloadStages</td><td>-1</td><td>Integer</td><td>How many reload stages does this turret have. Defaults to AmmoPool's Ammo. Adds current reload stage to Sequence as suffix when a matching AmmoPool is present. </td></tr>
-<tr><td>Sequence</td><td>turret</td><td>String</td><td>Sequence name to use </td></tr>
-<tr><td>AimSequence</td><td></td><td>String</td><td>Sequence name to use when prepared to fire </td></tr>
-<tr><td>Turret</td><td>primary</td><td>String</td><td>Turreted 'Turret' key to display </td></tr>
-<tr><td>Recoils</td><td>True</td><td>Boolean</td><td>Render recoil </td></tr>
-<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### WithRoof
@@ -717,6 +743,7 @@ Requires traits: [`RenderSprites`](#rendersprites), [`WithSpriteBody`](#withspri
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ChargeSequence</td><td>active</td><td>String</td><td>Sequence to use for charge animation. </td></tr>
+<tr><td>Body</td><td>body</td><td>String</td><td>Which sprite body to play the animation on. </td></tr>
 </table>
 
 ### WithTeslaChargeOverlay
@@ -772,6 +799,9 @@ Requires trait: [`RenderVoxels`](#rendervoxels).
 <tr><td>MinimumAttackForceDelay</td><td>0</td><td>Integer</td><td>Minimum delay (in ticks) between creating squads. </td></tr>
 <tr><td>MinOrderQuotientPerTick</td><td>5</td><td>Integer</td><td>Minimum portion of pending orders to issue each tick (e.g. 5 issues at least 1/5th of all pending orders). Excess orders remain queued for subsequent ticks. </td></tr>
 <tr><td>MinimumExcessPower</td><td>0</td><td>Integer</td><td>Minimum excess power the AI should try to maintain. </td></tr>
+<tr><td>ExcessPowerIncrement</td><td>0</td><td>Integer</td><td>Increase maintained excess power by this amount for every ExcessPowerIncreaseThreshold of base buildings. </td></tr>
+<tr><td>ExcessPowerIncreaseThreshold</td><td>1</td><td>Integer</td><td>Increase maintained excess power by ExcessPowerIncrement for every N base buildings. </td></tr>
+<tr><td>MaximumExcessPower</td><td>0</td><td>Integer</td><td>The targeted excess power the AI tries to maintain cannot rise above this. </td></tr>
 <tr><td>StructureProductionInactiveDelay</td><td>125</td><td>Integer</td><td>Additional delay (in ticks) between structure production checks when there is no active production. StructureProductionRandomBonusDelay is added to this. </td></tr>
 <tr><td>StructureProductionActiveDelay</td><td>0</td><td>Integer</td><td>Additional delay (in ticks) added between structure production checks when actively building things. Note: The total delay is gamespeed OrderLatency x 4 + this + StructureProductionRandomBonusDelay. </td></tr>
 <tr><td>StructureProductionRandomBonusDelay</td><td>10</td><td>Integer</td><td>A random delay (in ticks) of up to this is added to active/inactive production delays. </td></tr>
@@ -802,9 +832,9 @@ Requires trait: [`RenderVoxels`](#rendervoxels).
 <tr><td>UnitLimits</td><td></td><td>Mapping of String to Integer</td><td>What units should the AI have a maximum limit to train. </td></tr>
 <tr><td>BuildingFractions</td><td></td><td>Mapping of String to Real Number</td><td>What buildings to the AI should build. What % of the total base must be this type of building. </td></tr>
 <tr><td>UnitsCommonNames</td><td><em>(required)</em></td><td>UnitCategories</td><td>Tells the AI what unit types fall under the same common name. Supported entries are Mcv and ExcludeFromSquads. </td></tr>
-<tr><td>BuildingCommonNames</td><td><em>(required)</em></td><td>BuildingCategories</td><td>Tells the AI what building types fall under the same common name. Possible keys are ConstructionYard, Power, Refinery, Silo , Barracks, Production, VehiclesFactory, NavalProduction. </td></tr>
+<tr><td>BuildingCommonNames</td><td><em>(required)</em></td><td>BuildingCategories</td><td>Tells the AI what building types fall under the same common name. Possible keys are ConstructionYard, Power, Refinery, Silo, Barracks, Production, VehiclesFactory, NavalProduction. </td></tr>
 <tr><td>BuildingLimits</td><td></td><td>Mapping of String to Integer</td><td>What buildings should the AI have a maximum limit to build. </td></tr>
-<tr><td>PowerDecisions</td><td>(Collection)</td><td>Collection of SupportPowerDecision</td><td>Tells the AI how to use its support powers. </td></tr>
+<tr><td>SupportPowerDecisions</td><td>(Collection)</td><td>Collection of SupportPowerDecision</td><td>Tells the AI how to use its support powers. </td></tr>
 <tr><td>CapturingActorTypes</td><td></td><td>Set of String</td><td>Actor types that can capture other actors (via `Captures` or `ExternalCaptures`). Leave this empty to disable capturing. </td></tr>
 <tr><td>CapturableActorTypes</td><td></td><td>Set of String</td><td>Actor types that can be targeted for capturing. Leave this empty to include all actors. </td></tr>
 <tr><td>MinimumCaptureDelay</td><td>375</td><td>Integer</td><td>Minimum delay (in ticks) between trying to capture with CapturingActorTypes. </td></tr>
@@ -863,6 +893,14 @@ Requires trait: [`GainsExperience`](#gainsexperience).
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ValidTypes</td><td></td><td>Set of String</td><td>Accepted `DeliversExperience` types. Leave empty to accept all types. </td></tr>
 <tr><td>ValidStances</td><td>Ally</td><td>Stance</td><td>Stance the delivering actor needs to enter. </td></tr>
+</table>
+
+### ActorSpawner
+An actor with this trait indicates a valid spawn point for actors of ActorSpawnManager.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Types</td><td></td><td>Set of String</td><td>Type of ActorSpawner with which it connects. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### Aircraft
@@ -1000,6 +1038,7 @@ Requires trait: [`AttackBase`](#attackbase).
 <tr><td>MuzzleSequence</td><td></td><td>String</td><td>Muzzle flash sequence to render </td></tr>
 <tr><td>MuzzlePalette</td><td>effect</td><td>String</td><td>Palette to render Muzzle flash sequence in </td></tr>
 <tr><td>MuzzleSplitFacings</td><td>0</td><td>Integer</td><td>Use multiple muzzle images if non-zero </td></tr>
+<tr><td>ReloadingCondition</td><td></td><td>String</td><td>Condition to grant while reloading. </td></tr>
 <tr><td>TargetStances</td><td>Enemy</td><td>Stance</td><td></td></tr>
 <tr><td>ForceTargetStances</td><td>Enemy, Neutral, Ally</td><td>Stance</td><td></td></tr>
 <tr><td>Cursor</td><td>attack</td><td>String</td><td></td></tr>
@@ -1100,7 +1139,9 @@ Requires trait: [`Cargo`](#cargo).
 Does a suicide attack where it moves next to the target when used in combination with `Explodes`.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>DamageTypes</td><td></td><td>Collection of DamageType</td><td>Types of damage that this trait causes to self while suiciding. Leave empty for no damage types. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### AttackTurreted
@@ -1194,8 +1235,8 @@ Specifies the target types and relative priority used by AutoTarget to decide wh
 Requires trait: [`AutoTarget`](#autotarget).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>ValidTargets</td><td>Ground, Water, Air</td><td>Set of String</td><td>Target types that can be AutoTargeted. </td></tr>
-<tr><td>InvalidTargets</td><td></td><td>Set of String</td><td>Target types that can't be AutoTargeted. Overrules ValidTargets. </td></tr>
+<tr><td>ValidTargets</td><td>Ground, Water, Air</td><td>Collection of TargetableType</td><td>Target types that can be AutoTargeted. </td></tr>
+<tr><td>InvalidTargets</td><td></td><td>Collection of TargetableType</td><td>Target types that can't be AutoTargeted. Overrules ValidTargets. </td></tr>
 <tr><td>Priority</td><td>1</td><td>Integer</td><td>ValidTargets with larger priorities will be AutoTargeted before lower priorities. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
@@ -1243,6 +1284,8 @@ Limits the zone where buildings can be constructed to a radius around this actor
 <tr><td>Range</td><td>10c0</td><td>1D World Distance</td><td></td></tr>
 <tr><td>Cooldown</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>InitialDelay</td><td>0</td><td>Integer</td><td></td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### Bridge
@@ -1261,6 +1304,7 @@ Requires traits: [`Building`](#building), [`Health`](#health).
 <tr><td>NorthOffset</td><td></td><td>Collection of Integer</td><td></td></tr>
 <tr><td>SouthOffset</td><td></td><td>Collection of Integer</td><td></td></tr>
 <tr><td>DemolishWeapon</td><td>Demolish</td><td>String</td><td>The name of the weapon to use when demolishing the bridge </td></tr>
+<tr><td>DamageTypes</td><td></td><td>Collection of DamageType</td><td>Types of damage that this bridge causes to units over/in path of it while being destroyed/repaired. Leave empty for no damage types. </td></tr>
 </table>
 
 ### BridgeHut
@@ -1296,8 +1340,8 @@ Placeholder actor used for dead segments and bridge end ramps.
 <tr><td>RemoveSmudgesOnBuild</td><td>True</td><td>Boolean</td><td>Clear smudges from underneath the building footprint. </td></tr>
 <tr><td>RemoveSmudgesOnSell</td><td>True</td><td>Boolean</td><td>Clear smudges from underneath the building footprint on sell. </td></tr>
 <tr><td>RemoveSmudgesOnTransform</td><td>True</td><td>Boolean</td><td>Clear smudges from underneath the building footprint on transform. </td></tr>
-<tr><td>BuildSounds</td><td>placbldg.aud, build5.aud</td><td>Collection of String</td><td></td></tr>
-<tr><td>UndeploySounds</td><td>cashturn.aud</td><td>Collection of String</td><td></td></tr>
+<tr><td>BuildSounds</td><td></td><td>Collection of String</td><td></td></tr>
+<tr><td>UndeploySounds</td><td></td><td>Collection of String</td><td></td></tr>
 </table>
 
 ### BuildingInfluence
@@ -1323,6 +1367,8 @@ If you want more than one unit to appear copy this section and assign IDs like F
 <tr><td>Actor</td><td><em>(required)</em></td><td>String</td><td>Name of the actor. </td></tr>
 <tr><td>SpawnOffset</td><td>0,0</td><td>2D Cell Vector</td><td>Offset relative to the top-left cell of the building. </td></tr>
 <tr><td>Facing</td><td>0</td><td>Integer</td><td>Which direction the unit should face. </td></tr>
+<tr><td>AllowRespawn</td><td>False</td><td>Boolean</td><td>Whether another actor should spawn upon re-enabling the trait. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### FreeActorWithDelivery
@@ -1336,6 +1382,8 @@ If you want more than one unit to be delivered, copy this section and assign IDs
 <tr><td>Actor</td><td><em>(required)</em></td><td>String</td><td>Name of the actor. </td></tr>
 <tr><td>SpawnOffset</td><td>0,0</td><td>2D Cell Vector</td><td>Offset relative to the top-left cell of the building. </td></tr>
 <tr><td>Facing</td><td>0</td><td>Integer</td><td>Which direction the unit should face. </td></tr>
+<tr><td>AllowRespawn</td><td>False</td><td>Boolean</td><td>Whether another actor should spawn upon re-enabling the trait. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### Gate
@@ -1371,6 +1419,7 @@ Requires traits: [`Building`](#building), [`Health`](#health).
 <tr><td>Type</td><td>GroundLevelBridge</td><td>String</td><td></td></tr>
 <tr><td>NeighbourOffsets</td><td></td><td>Collection of 2D Cell Vector</td><td></td></tr>
 <tr><td>DemolishWeapon</td><td>Demolish</td><td>String</td><td>The name of the weapon to use when demolishing the bridge </td></tr>
+<tr><td>DamageTypes</td><td></td><td>Collection of DamageType</td><td>Types of damage that this bridge causes to units over/in path of it while being destroyed/repaired. Leave empty for no damage types. </td></tr>
 </table>
 
 ### LegacyBridgeHut
@@ -1400,6 +1449,8 @@ Used together with ClassicProductionQueue.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>PrimaryCondition</td><td></td><td>String</td><td>The condition to grant to self while this is the primary building. </td></tr>
 <tr><td>SelectionNotification</td><td>PrimaryBuildingSelected</td><td>String</td><td>The speech notification to play when selecting a primary building. </td></tr>
+<tr><td>ProductionQueues</td><td></td><td>Collection of String</td><td>List of production queues for which the primary flag should be set. If empty, the list given in the `Produces` property of the `Production` trait will be used. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### RallyPoint
@@ -1438,16 +1489,13 @@ Building can be repaired by the repair button.
 Requires trait: [`Health`](#health).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>RepairPercent</td><td>20</td><td>Integer</td><td></td></tr>
-<tr><td>RepairInterval</td><td>24</td><td>Integer</td><td></td></tr>
-<tr><td>RepairStep</td><td>7</td><td>Integer</td><td></td></tr>
-<tr><td>RepairBonuses</td><td>100, 150, 175, 200, 220, 240, 260, 280, 300</td><td>Collection of Integer</td><td></td></tr>
-<tr><td>CancelWhenDisabled</td><td>False</td><td>Boolean</td><td></td></tr>
-<tr><td>IndicatorImage</td><td>allyrepair</td><td>String</td><td></td></tr>
-<tr><td>IndicatorSequence</td><td>repair</td><td>String</td><td></td></tr>
-<tr><td>IndicatorPalette</td><td></td><td>String</td><td>Overrides the IndicatorPalettePrefix. </td></tr>
-<tr><td>IndicatorPalettePrefix</td><td>player</td><td>String</td><td>Suffixed by the internal repairing player name. </td></tr>
+<tr><td>RepairPercent</td><td>20</td><td>Integer</td><td>Cost to fully repair the actor as a percent of its value. </td></tr>
+<tr><td>RepairInterval</td><td>24</td><td>Integer</td><td>Number of ticks between each repair step. </td></tr>
+<tr><td>RepairStep</td><td>7</td><td>Integer</td><td>The maximum amount of HP to repair each step. </td></tr>
+<tr><td>RepairBonuses</td><td>100, 150, 175, 200, 220, 240, 260, 280, 300</td><td>Collection of Integer</td><td>The percentage repair bonus applied with increasing numbers of repairers. </td></tr>
+<tr><td>CancelWhenDisabled</td><td>False</td><td>Boolean</td><td>Cancel the repair state when the trait is disabled. </td></tr>
 <tr><td>PlayerExperience</td><td>0</td><td>Integer</td><td>Experience gained by a player for repairing structures of allied players. </td></tr>
+<tr><td>RepairCondition</td><td></td><td>String</td><td>The condition to grant to self while being repaired. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -1664,6 +1712,7 @@ Requires trait: [`Health`](#health).
 </table>
 
 ### GrantConditionOnDeploy
+Grants a condition when a deploy order is issued.Can be paused with the granted condition to disable undeploying.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>UndeployedCondition</td><td></td><td>String</td><td>The condition to grant while the actor is undeployed. </td></tr>
@@ -1675,8 +1724,26 @@ Requires trait: [`Health`](#health).
 <tr><td>Facing</td><td>-1</td><td>Integer</td><td>Facing that the actor must face before deploying. Set to -1 to deploy regardless of facing. </td></tr>
 <tr><td>DeploySound</td><td></td><td>String</td><td>Sound to play when deploying. </td></tr>
 <tr><td>UndeploySound</td><td></td><td>String</td><td>Sound to play when undeploying. </td></tr>
-<tr><td>CanUndeploy</td><td>True</td><td>Boolean</td><td>Can this actor undeploy? </td></tr>
 <tr><td>SkipMakeAnimation</td><td>False</td><td>Boolean</td><td>Skip make/deploy animation? </td></tr>
+<tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### GrantConditionOnFaction
+Grants a condition while the trait is active.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Condition</td><td><em>(required)</em></td><td>String</td><td>Condition to grant. </td></tr>
+<tr><td>Factions</td><td></td><td>Set of String</td><td>Only grant this condition for certain factions. </td></tr>
+<tr><td>ResetOnOwnerChange</td><td>False</td><td>Boolean</td><td>Should it recheck everything when it is captured? </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### GrantConditionOnJumpjetLayer
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Condition</td><td><em>(required)</em></td><td>String</td><td>The condition to grant to self when changing to specific custom layer. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### GrantConditionOnLineBuildDirection
@@ -1712,11 +1779,40 @@ Grants a condition to the actor this is attached to when prerequisites are avail
 <tr><td>Prerequisites</td><td><em>(required)</em></td><td>Collection of String</td><td>List of required prerequisites. </td></tr>
 </table>
 
+### GrantConditionOnSubterraneanLayer
+Grants Condition on subterranean layer. Also plays transition audio-visuals.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>SubterraneanTransitionImage</td><td></td><td>String</td><td>Dig animation image to play when transitioning. </td></tr>
+<tr><td>SubterraneanTransitionSequence</td><td></td><td>String</td><td>Dig animation sequence to play when transitioning. </td></tr>
+<tr><td>SubterraneanTransitionPalette</td><td>effect</td><td>String</td><td></td></tr>
+<tr><td>SubterraneanTransitionSound</td><td></td><td>String</td><td>Dig sound to play when transitioning. </td></tr>
+<tr><td>Condition</td><td><em>(required)</em></td><td>String</td><td>The condition to grant to self when changing to specific custom layer. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
 ### GrantConditionOnTerrain
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Condition</td><td><em>(required)</em></td><td>String</td><td>Condition to grant. </td></tr>
 <tr><td>TerrainTypes</td><td><em>(required)</em></td><td>Collection of String</td><td>Terrain names to trigger the condition. </td></tr>
+</table>
+
+### GrantConditionOnTunnelLayer
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Condition</td><td><em>(required)</em></td><td>String</td><td>The condition to grant to self when changing to specific custom layer. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### GrantExternalConditionToCrusher
+Grant a condition to the crushing actor.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>WarnCrushCondition</td><td></td><td>String</td><td>The condition to apply on a crush attempt. Must be included among the crusher actor's ExternalCondition traits. </td></tr>
+<tr><td>WarnCrushDuration</td><td>0</td><td>Integer</td><td>Duration of the condition applied on a crush attempt (in ticks). Set to 0 for a permanent condition. </td></tr>
+<tr><td>OnCrushCondition</td><td></td><td>String</td><td>The condition to apply on a successful crush. Must be included among the crusher actor's ExternalCondition traits. </td></tr>
+<tr><td>OnCrushDuration</td><td>0</td><td>Integer</td><td>Duration of the condition applied on a successful crush (in ticks). Set to 0 for a permanent condition. </td></tr>
 </table>
 
 ### LineBuildSegmentExternalCondition
@@ -1800,7 +1896,7 @@ Creates duplicates of the actor that collects the crate.
 <tr><td>MinAmount</td><td>1</td><td>Integer</td><td>The minimum number of duplicates to make. Overrules MaxDuplicatesWorth. </td></tr>
 <tr><td>MaxDuplicateValue</td><td>-1</td><td>Integer</td><td>The maximum total value allowed for the duplicates. Duplication stops if the total worth will exceed this number. -1 = no limit </td></tr>
 <tr><td>MaxRadius</td><td>4</td><td>Integer</td><td>The maximum radius (in cells) that duplicates can be spawned. </td></tr>
-<tr><td>ValidTargets</td><td>Ground, Water</td><td>Set of String</td><td>The list of unit target types we are allowed to duplicate. </td></tr>
+<tr><td>ValidTargets</td><td>Ground, Water</td><td>Collection of TargetableType</td><td>The list of unit target types we are allowed to duplicate. </td></tr>
 <tr><td>ValidFactions</td><td></td><td>Set of String</td><td>Which factions this crate action can occur for. </td></tr>
 <tr><td>Owner</td><td></td><td>String</td><td>Is the new duplicates given to a specific owner, regardless of whom collected it? </td></tr>
 <tr><td>SelectionShares</td><td>10</td><td>Integer</td><td>Chance of getting this crate, assuming the collector is compatible. </td></tr>
@@ -1978,7 +2074,7 @@ This actor is crushable.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>CrushSound</td><td></td><td>String</td><td>Sound to play when being crushed. </td></tr>
-<tr><td>CrushClasses</td><td>infantry</td><td>Set of String</td><td>Which crush classes does this actor belong to. </td></tr>
+<tr><td>CrushClasses</td><td>infantry</td><td>Collection of CrushClass</td><td>Which crush classes does this actor belong to. </td></tr>
 <tr><td>WarnProbability</td><td>75</td><td>Integer</td><td>Probability of mobile actors noticing and evading a crush attempt. </td></tr>
 <tr><td>CrushedByFriendlies</td><td>False</td><td>Boolean</td><td>Will friendly units just crush me instead of pathing around. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
@@ -1999,7 +2095,7 @@ Requires trait: [`Health`](#health).
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Damage</td><td><em>(required)</em></td><td>Integer</td><td>Amount of damage received per DamageInterval ticks. </td></tr>
 <tr><td>DamageInterval</td><td>0</td><td>Integer</td><td>Delay between receiving damage. </td></tr>
-<tr><td>DamageTypes</td><td></td><td>Set of String</td><td>Apply the damage using these damagetypes. </td></tr>
+<tr><td>DamageTypes</td><td></td><td>Collection of DamageType</td><td>Apply the damage using these damagetypes. </td></tr>
 <tr><td>Terrain</td><td><em>(required)</em></td><td>Collection of String</td><td>Terrain types where the actor will take damage. </td></tr>
 <tr><td>DamageThreshold</td><td>0</td><td>Integer</td><td>Percentage health below which the actor will not receive further damage. </td></tr>
 <tr><td>StartOnThreshold</td><td>False</td><td>Boolean</td><td>Inflict damage down to the DamageThreshold when the actor gets created on damaging terrain. </td></tr>
@@ -2071,20 +2167,11 @@ Eject a ground soldier or a paratrooper while in the air.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>PilotActor</td><td>E1</td><td>String</td><td>Name of the unit to eject. This actor type needs to have the Parachutable trait defined. </td></tr>
 <tr><td>SuccessRate</td><td>50</td><td>Integer</td><td>Probability that the aircraft's pilot gets ejected once the aircraft is destroyed. </td></tr>
-<tr><td>ChuteSound</td><td>chute1.aud</td><td>String</td><td>Sound to play when ejecting the pilot from the aircraft. </td></tr>
+<tr><td>ChuteSound</td><td></td><td>String</td><td>Sound to play when ejecting the pilot from the aircraft. </td></tr>
 <tr><td>EjectInAir</td><td>False</td><td>Boolean</td><td>Can a destroyed aircraft eject its pilot while it has not yet fallen to ground level? </td></tr>
 <tr><td>EjectOnGround</td><td>False</td><td>Boolean</td><td>Can a destroyed aircraft eject its pilot when it falls to ground level? </td></tr>
 <tr><td>AllowUnsuitableCell</td><td>False</td><td>Boolean</td><td>Risks stuck units when they don't have the Paratrooper trait. </td></tr>
-</table>
-
-### EmitInfantryOnSell
-Spawn new actors when sold.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>ValuePercent</td><td>40</td><td>Integer</td><td></td></tr>
-<tr><td>MinHpPercent</td><td>30</td><td>Integer</td><td></td></tr>
-<tr><td>ActorTypes</td><td>e1</td><td>Collection of String</td><td>Be sure to use lowercase. Default value is "e1". </td></tr>
-<tr><td>Factions</td><td></td><td>Set of String</td><td>Spawns actors only if the selling player's faction is in this list. Leave empty to allow all factions by default. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### EngineerRepair
@@ -2130,7 +2217,8 @@ Requires trait: [`Health`](#health).
 <tr><td>LoadedChance</td><td>100</td><td>Integer</td><td>Chance that the explosion will use Weapon instead of EmptyWeapon when exploding, provided the actor has ammo/payload. </td></tr>
 <tr><td>Chance</td><td>100</td><td>Integer</td><td>Chance that this actor will explode at all. </td></tr>
 <tr><td>DamageThreshold</td><td>0</td><td>Integer</td><td>Health level at which actor will explode. </td></tr>
-<tr><td>DeathTypes</td><td></td><td>Set of String</td><td>DeathType(s) that trigger the explosion. Leave empty to always trigger an explosion. </td></tr>
+<tr><td>DeathTypes</td><td></td><td>Collection of DamageType</td><td>DeathType(s) that trigger the explosion. Leave empty to always trigger an explosion. </td></tr>
+<tr><td>DamageSource</td><td>Self</td><td>DamageSource</td><td>Who is counted as source of damage for explosion. Possible values are Self and Killer. </td></tr>
 <tr><td>Type</td><td>CenterPosition</td><td>ExplosionType</td><td>Possible values are CenterPosition (explosion at the actors' center) and  Footprint (explosion on each occupied cell). </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
@@ -2192,10 +2280,9 @@ When killed, this actor causes the attacking player to receive money.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Percentage</td><td>10</td><td>Integer</td><td>Percentage of the killed actor's Cost or CustomSellValue to be given. </td></tr>
-<tr><td>LevelMod</td><td>125</td><td>Integer</td><td>Scale bounty based on the veterancy of the killed unit. The value is given in percent. </td></tr>
 <tr><td>ValidStances</td><td>Enemy, Neutral</td><td>Stance</td><td>Stance the attacking player needs to receive the bounty. </td></tr>
 <tr><td>ShowBounty</td><td>True</td><td>Boolean</td><td>Whether to show a floating text announcing the won bounty. </td></tr>
-<tr><td>DeathTypes</td><td></td><td>Set of String</td><td>DeathTypes for which a bounty should be granted. Use an empty list (the default) to allow all DeathTypes. </td></tr>
+<tr><td>DeathTypes</td><td></td><td>Collection of DamageType</td><td>DeathTypes for which a bounty should be granted. Use an empty list (the default) to allow all DeathTypes. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -2206,6 +2293,7 @@ Lets the actor grant cash when captured.
 <tr><td>ShowTicks</td><td>True</td><td>Boolean</td><td>Whether to show the cash tick indicators rising from the actor. </td></tr>
 <tr><td>DisplayDuration</td><td>30</td><td>Integer</td><td>How long to show the Amount tick indicator when enabled. </td></tr>
 <tr><td>Amount</td><td>0</td><td>Integer</td><td>Amount of money awarded for capturing the actor. </td></tr>
+<tr><td>CaptureTypes</td><td></td><td>Set of String</td><td>Award cash only if the capturer's CaptureTypes overlap with these types. Leave empty to allow all types. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -2320,7 +2408,7 @@ Requires trait: [`BodyOrientation`](#bodyorientation).
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ProneTime</td><td>100</td><td>Integer</td><td>How long (in ticks) the actor remains prone. </td></tr>
 <tr><td>SpeedModifier</td><td>50</td><td>Integer</td><td>Prone movement speed as a percentage of the normal speed. </td></tr>
-<tr><td>DamageTriggers</td><td><em>(required)</em></td><td>Set of String</td><td>Damage types that trigger prone state. Defined on the warheads. </td></tr>
+<tr><td>DamageTriggers</td><td><em>(required)</em></td><td>Collection of DamageType</td><td>Damage types that trigger prone state. Defined on the warheads. </td></tr>
 <tr><td>DamageModifiers</td><td></td><td>Mapping of String to Integer</td><td>Damage modifiers for each damage type (defined on the warheads) while the unit is prone. </td></tr>
 <tr><td>ProneOffset</td><td>500,0,0</td><td>3D World Vector</td><td></td></tr>
 <tr><td>ProneSequencePrefix</td><td>prone-</td><td>String</td><td></td></tr>
@@ -2353,6 +2441,7 @@ This actor deflects missiles.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>RemoveInstead</td><td>False</td><td>Boolean</td><td>Remove the actor from the world (and destroy it) instead of killing it. </td></tr>
 <tr><td>Delay</td><td>0</td><td>Collection of Integer</td><td>The amount of time (in ticks) before the actor dies. Two values indicate a range between which a random value is chosen. </td></tr>
+<tr><td>DamageTypes</td><td></td><td>Collection of DamageType</td><td>Types of damage that this trait causes. Leave empty for no damage types. </td></tr>
 <tr><td>GrantsCondition</td><td></td><td>String</td><td>The condition to grant moments before suiciding. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
@@ -2361,37 +2450,15 @@ This actor deflects missiles.
 Unit is able to move.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>TerrainSpeeds</td><td><em>(required)</em></td><td>Mapping of String to TerrainInfo</td><td>Set Water: 0 for ground units and lower the value on rough terrain. </td></tr>
-<tr><td>Crushes</td><td></td><td>Set of String</td><td>e.g. crate, wall, infantry </td></tr>
-<tr><td>WaitAverage</td><td>5</td><td>Integer</td><td></td></tr>
-<tr><td>WaitSpread</td><td>2</td><td>Integer</td><td></td></tr>
+<tr><td>Locomotor</td><td><em>(required)</em></td><td>String</td><td>Which Locomotor does this trait use. Must be defined on the World actor. </td></tr>
 <tr><td>InitialFacing</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>TurnSpeed</td><td>255</td><td>Integer</td><td>Speed at which the actor turns. </td></tr>
+<tr><td>AlwaysConsiderTurnAsMove</td><td>False</td><td>Boolean</td><td>Should turning always be considering as moving (instead of only turning while moving forward). </td></tr>
 <tr><td>Speed</td><td>1</td><td>Integer</td><td></td></tr>
-<tr><td>SharesCell</td><td>False</td><td>Boolean</td><td>Allow multiple (infantry) units in one cell. </td></tr>
-<tr><td>MoveIntoShroud</td><td>True</td><td>Boolean</td><td>Can the actor be ordered to move in to shroud? </td></tr>
 <tr><td>Cursor</td><td>move</td><td>String</td><td></td></tr>
 <tr><td>BlockedCursor</td><td>move-blocked</td><td>String</td><td></td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
-<tr><td>TunnelCondition</td><td></td><td>String</td><td>The condition to grant to self while inside a tunnel. </td></tr>
-<tr><td>Subterranean</td><td>False</td><td>Boolean</td><td>Can this unit move underground? </td></tr>
-<tr><td>SubterraneanCondition</td><td></td><td>String</td><td>The condition to grant to self while underground. </td></tr>
-<tr><td>SubterraneanTransitionCost</td><td>0</td><td>Integer</td><td>Pathfinding cost for submerging or reemerging. </td></tr>
-<tr><td>SubterraneanTransitionTerrainTypes</td><td></td><td>Set of String</td><td>The terrain types that this actor can transition on. Leave empty to allow any. </td></tr>
-<tr><td>SubterraneanTransitionOnRamps</td><td>False</td><td>Boolean</td><td>Can this actor transition on slopes? </td></tr>
-<tr><td>SubterraneanTransitionDepth</td><td>-1c0</td><td>1D World Distance</td><td>Depth at which the subterranian condition is applied. </td></tr>
-<tr><td>SubterraneanTransitionImage</td><td></td><td>String</td><td>Dig animation image to play when transitioning. </td></tr>
-<tr><td>SubterraneanTransitionSequence</td><td></td><td>String</td><td>Dig animation image to play when transitioning. </td></tr>
-<tr><td>SubterraneanTransitionPalette</td><td>effect</td><td>String</td><td></td></tr>
-<tr><td>SubterraneanTransitionSound</td><td></td><td>String</td><td></td></tr>
-<tr><td>Jumpjet</td><td>False</td><td>Boolean</td><td>Can this unit fly over obstacles? </td></tr>
-<tr><td>JumpjetCondition</td><td></td><td>String</td><td>The condition to grant to self while flying. </td></tr>
-<tr><td>JumpjetTransitionCost</td><td>0</td><td>Integer</td><td>Pathfinding cost for taking off or landing. </td></tr>
-<tr><td>JumpjetTransitionTerrainTypes</td><td></td><td>Set of String</td><td>The terrain types that this actor can transition on. Leave empty to allow any. </td></tr>
-<tr><td>JumpjetTransitionOnRamps</td><td>True</td><td>Boolean</td><td>Can this actor transition on slopes? </td></tr>
 <tr><td>PreviewFacing</td><td>92</td><td>Integer</td><td>Facing to use for actor previews (map editor, color picker, etc) </td></tr>
-<tr><td>TilesetTerrainInfo</td><td></td><td>Collection of TileSet</td><td></td></tr>
-<tr><td>TilesetMovementClass</td><td></td><td>Collection of TileSet</td><td></td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -2428,6 +2495,16 @@ Display a colored overlay when a timed condition is active.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Palette</td><td>invuln</td><td>String</td><td>Palette to use when rendering the overlay </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### CashTricklerMultiplier
+Modifies the cash given by cash tricker traits of this actor.
+
+Requires trait: [`CashTrickler`](#cashtrickler).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Modifier</td><td><em>(required)</em></td><td>Integer</td><td>Percentage modifier to apply. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -2511,6 +2588,16 @@ Actors with this trait must be destroyed for a game to end.
 <tr><td>RequiredForShortGame</td><td>False</td><td>Boolean</td><td>In a short game only actors that have this value set to true need to be destroyed. </td></tr>
 </table>
 
+### OwnerLostAction
+Perform an action when the actor's owner is defeated.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Action</td><td><em>(required)</em></td><td>OwnerLostActionType</td><td>What does this unit do when its owner loses. Allowed values are 'ChangeOwner', 'Dispose', 'Kill' </td></tr>
+<tr><td>Owner</td><td>Neutral</td><td>String</td><td>Map player to use when 'Action' is 'ChangeOwner'. </td></tr>
+<tr><td>DeathTypes</td><td></td><td>Collection of DamageType</td><td>The deathtypes used when 'Action' is 'Kill'. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
 ### CloakPaletteEffect
 
 ### FlashPaletteEffect
@@ -2564,7 +2651,7 @@ Requires trait: [`Cargo`](#cargo).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>DropRange</td><td>4c0</td><td>1D World Distance</td><td>Distance around the drop-point to unload troops. </td></tr>
-<tr><td>ChuteSound</td><td>chute1.aud</td><td>String</td><td>Sound to play when dropping. </td></tr>
+<tr><td>ChuteSound</td><td></td><td>String</td><td>Sound to play when dropping. </td></tr>
 </table>
 
 ### Parachutable
@@ -2572,14 +2659,15 @@ Can be paradropped by a ParaDrop actor.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>KilledOnImpassableTerrain</td><td>True</td><td>Boolean</td><td>If we land on invalid terrain for my actor type should we be killed? </td></tr>
+<tr><td>DamageTypes</td><td></td><td>Collection of DamageType</td><td>Types of damage that this trait causes to self when 'KilledOnImpassableTerrain' is true. Leave empty for no damage types. </td></tr>
 <tr><td>Image</td><td>explosion</td><td>String</td><td>Image where Ground/WaterCorpseSequence is looked up. </td></tr>
-<tr><td>GroundImpactSound</td><td></td><td>String</td><td></td></tr>
-<tr><td>GroundCorpseSequence</td><td>corpse</td><td>String</td><td></td></tr>
+<tr><td>GroundCorpseSequence</td><td></td><td>String</td><td></td></tr>
 <tr><td>GroundCorpsePalette</td><td>effect</td><td>String</td><td></td></tr>
-<tr><td>WaterImpactSound</td><td></td><td>String</td><td></td></tr>
+<tr><td>GroundImpactSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>WaterCorpseSequence</td><td></td><td>String</td><td></td></tr>
 <tr><td>WaterCorpsePalette</td><td>effect</td><td>String</td><td></td></tr>
 <tr><td>WaterTerrainTypes</td><td>Water</td><td>Set of String</td><td>Terrain types on which to display WaterCorpseSequence. </td></tr>
+<tr><td>WaterImpactSound</td><td></td><td>String</td><td></td></tr>
 <tr><td>FallRate</td><td>13</td><td>Integer</td><td></td></tr>
 <tr><td>ParachutingCondition</td><td></td><td>String</td><td>The condition to grant to self while parachuting. </td></tr>
 </table>
@@ -2594,6 +2682,8 @@ This actor can enter Cargo actors.
 <tr><td>AlternateTransportsMode</td><td>Force</td><td>AlternateTransportsMode</td><td>Use to set when to use alternate transports (Never, Force, Default, Always). Force - use force move modifier (Alt) to enable. Default - use force move modifier (Alt) to disable. </td></tr>
 <tr><td>MaxAlternateTransportAttempts</td><td>1</td><td>Integer</td><td>Number of retries using alternate transports. </td></tr>
 <tr><td>AlternateTransportScanRange</td><td>5c512</td><td>1D World Distance</td><td>Range from self for looking for an alternate transport (default: 5.5 cells). </td></tr>
+<tr><td>CargoCondition</td><td></td><td>String</td><td>The condition to grant to when this actor is loaded inside any transport. </td></tr>
+<tr><td>CargoConditions</td><td></td><td>Mapping of String to String</td><td>Conditions to grant when this actor is loaded inside specified transport. A dictionary of [actor id]: [condition]. </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
 </table>
 
@@ -2617,7 +2707,7 @@ Attach this to the player actor (not a building!) to define a new shared build q
 Will only work together with the Production: trait on the actor that actually does the production.
 You will also want to add PrimaryBuildings: to let the user choose where new units should exit.
 
-Requires traits: [`PlayerResources`](#playerresources), [`PowerManager`](#powermanager), [`TechTree`](#techtree).
+Requires traits: [`PlayerResources`](#playerresources), [`TechTree`](#techtree).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>SpeedUp</td><td>False</td><td>Boolean</td><td>If you build more actors of the same type, the same queue will get its build time lowered for every actor produced there. </td></tr>
@@ -2626,10 +2716,14 @@ Requires traits: [`PlayerResources`](#playerresources), [`PowerManager`](#powerm
 <tr><td>Group</td><td></td><td>String</td><td>Group queues from separate buildings together into the same tab. </td></tr>
 <tr><td>Factions</td><td></td><td>Set of String</td><td>Only enable this queue for certain factions. </td></tr>
 <tr><td>Sticky</td><td>True</td><td>Boolean</td><td>Should the prerequisite remain enabled if the owner changes? </td></tr>
+<tr><td>DisallowPaused</td><td>False</td><td>Boolean</td><td>Should right clicking on the icon instantly cancel the production instead of putting it on hold? </td></tr>
 <tr><td>BuildDurationModifier</td><td>100</td><td>Integer</td><td>This percentage value is multiplied with actor cost to translate into build time (lower means faster). </td></tr>
+<tr><td>ItemLimit</td><td>999</td><td>Integer</td><td>Maximum number of a single actor type that can be queued (0 = infinite). </td></tr>
+<tr><td>QueueLimit</td><td>0</td><td>Integer</td><td>Maximum number of items that can be queued across all actor types (0 = infinite). </td></tr>
 <tr><td>LowPowerSlowdown</td><td>3</td><td>Integer</td><td>The build time is multiplied with this value on low power. </td></tr>
 <tr><td>ReadyAudio</td><td>UnitReady</td><td>String</td><td>Notification played when production is complete. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
-<tr><td>BlockedAudio</td><td>NoBuild</td><td>String</td><td>Notification played when you can't train another unit when the build limit exceeded or the exit is jammed. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
+<tr><td>BlockedAudio</td><td>NoBuild</td><td>String</td><td>Notification played when you can't train another actor when the build limit exceeded or the exit is jammed. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
+<tr><td>LimitedAudio</td><td></td><td>String</td><td>Notification played when you can't queue another actor when the queue length limit is exceeded. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
 <tr><td>QueuedAudio</td><td>Training</td><td>String</td><td>Notification played when user clicks on the build palette icon. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
 <tr><td>OnHoldAudio</td><td>OnHold</td><td>String</td><td>Notification played when player right-clicks on the build palette icon. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
 <tr><td>CancelledAudio</td><td>Cancelled</td><td>String</td><td>Notification played when player right-clicks on a build palette icon that is already on hold. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
@@ -2737,6 +2831,20 @@ This trait can be used to track player experience based on units killed with the
 It can also be used as a point score system in scripted maps, for example.
 Attach this to the player actor.
 
+### PlayerResources
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>DefaultCashDropdownLabel</td><td>Starting Cash</td><td>String</td><td>Descriptive label for the starting cash option in the lobby. </td></tr>
+<tr><td>DefaultCashDropdownDescription</td><td>Change the amount of cash that players start with</td><td>String</td><td>Tooltip description for the starting cash option in the lobby. </td></tr>
+<tr><td>SelectableCash</td><td>2500, 5000, 10000, 20000</td><td>Collection of Integer</td><td>Starting cash options that are available in the lobby options. </td></tr>
+<tr><td>DefaultCash</td><td>5000</td><td>Integer</td><td>Default starting cash option: should be one of the SelectableCash options. </td></tr>
+<tr><td>DefaultCashDropdownLocked</td><td>False</td><td>Boolean</td><td>Force the DefaultCash option by disabling changes in the lobby. </td></tr>
+<tr><td>DefaultCashDropdownVisible</td><td>True</td><td>Boolean</td><td>Whether to display the DefaultCash option in the lobby. </td></tr>
+<tr><td>DefaultCashDropdownDisplayOrder</td><td>0</td><td>Integer</td><td>Display order for the DefaultCash option. </td></tr>
+<tr><td>InsufficientFundsNotification</td><td></td><td>String</td><td>Speech notification to play when the player does not have any funds. </td></tr>
+<tr><td>InsufficientFundsNotificationDelay</td><td>750</td><td>Integer</td><td>Delay (in ticks) during which warnings will be muted. </td></tr>
+</table>
+
 ### PlayerStatistics
 Attach this to the player actor to collect observer stats.
 
@@ -2753,10 +2861,14 @@ at the same time. Will only work together with the Production: trait.
 <tr><td>Group</td><td></td><td>String</td><td>Group queues from separate buildings together into the same tab. </td></tr>
 <tr><td>Factions</td><td></td><td>Set of String</td><td>Only enable this queue for certain factions. </td></tr>
 <tr><td>Sticky</td><td>True</td><td>Boolean</td><td>Should the prerequisite remain enabled if the owner changes? </td></tr>
+<tr><td>DisallowPaused</td><td>False</td><td>Boolean</td><td>Should right clicking on the icon instantly cancel the production instead of putting it on hold? </td></tr>
 <tr><td>BuildDurationModifier</td><td>100</td><td>Integer</td><td>This percentage value is multiplied with actor cost to translate into build time (lower means faster). </td></tr>
+<tr><td>ItemLimit</td><td>999</td><td>Integer</td><td>Maximum number of a single actor type that can be queued (0 = infinite). </td></tr>
+<tr><td>QueueLimit</td><td>0</td><td>Integer</td><td>Maximum number of items that can be queued across all actor types (0 = infinite). </td></tr>
 <tr><td>LowPowerSlowdown</td><td>3</td><td>Integer</td><td>The build time is multiplied with this value on low power. </td></tr>
 <tr><td>ReadyAudio</td><td>UnitReady</td><td>String</td><td>Notification played when production is complete. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
-<tr><td>BlockedAudio</td><td>NoBuild</td><td>String</td><td>Notification played when you can't train another unit when the build limit exceeded or the exit is jammed. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
+<tr><td>BlockedAudio</td><td>NoBuild</td><td>String</td><td>Notification played when you can't train another actor when the build limit exceeded or the exit is jammed. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
+<tr><td>LimitedAudio</td><td></td><td>String</td><td>Notification played when you can't queue another actor when the queue length limit is exceeded. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
 <tr><td>QueuedAudio</td><td>Training</td><td>String</td><td>Notification played when user clicks on the build palette icon. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
 <tr><td>OnHoldAudio</td><td>OnHold</td><td>String</td><td>Notification played when player right-clicks on the build palette icon. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
 <tr><td>CancelledAudio</td><td>Cancelled</td><td>String</td><td>Notification played when player right-clicks on a build palette icon that is already on hold. The filename of the audio is defined per faction in notifications.yaml. </td></tr>
@@ -2897,7 +3009,7 @@ Requires trait: [`Exit`](#exit).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>ActorType</td><td>badr</td><td>String</td><td>Cargo aircraft used. Must have Aircraft trait. </td></tr>
-<tr><td>ChuteSound</td><td>chute1.aud</td><td>String</td><td>Sound to play when dropping the unit. </td></tr>
+<tr><td>ChuteSound</td><td></td><td>String</td><td>Sound to play when dropping the unit. </td></tr>
 <tr><td>ReadyAudio</td><td></td><td>String</td><td>Notification to play when dropping the unit. </td></tr>
 <tr><td>Produces</td><td><em>(required)</em></td><td>Collection of String</td><td>e.g. Infantry, Vehicles, Aircraft, Buildings </td></tr>
 <tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
@@ -2982,6 +3094,7 @@ Requires trait: [`Health`](#health).
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>RepairBuildings</td><td>fix</td><td>Set of String</td><td></td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
+<tr><td>HpPerStep</td><td>-1</td><td>Integer</td><td>The amount the unit will be repaired at each step. Use -1 for fallback behavior where HpPerStep from RepairUnit trait will be used. </td></tr>
 </table>
 
 ### RepairableNear
@@ -3004,6 +3117,19 @@ Can enter a BridgeHut or LegacyBridgeHut to trigger a repair.
 <tr><td>RepairNotification</td><td></td><td>String</td><td>Speech notification to play when a bridge is repaired. </td></tr>
 </table>
 
+### Replaceable
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Types</td><td><em>(required)</em></td><td>Set of String</td><td>Replacement types this Relpaceable actor accepts. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### Replacement
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>ReplaceableTypes</td><td><em>(required)</em></td><td>Set of String</td><td>Replacement type (matched against Conditions in Replaceable). </td></tr>
+</table>
+
 ### RevealOnDeath
 Reveal this actor's last position when killed.
 <table>
@@ -3012,7 +3138,7 @@ Reveal this actor's last position when killed.
 <tr><td>Duration</td><td>25</td><td>Integer</td><td>Duration of the reveal. </td></tr>
 <tr><td>Radius</td><td>1c512</td><td>1D World Distance</td><td>Radius of the reveal around this actor. </td></tr>
 <tr><td>RevealGeneratedShroud</td><td>True</td><td>Boolean</td><td>Can this actor be revealed through shroud generated by the GeneratesShroud trait? </td></tr>
-<tr><td>DeathTypes</td><td></td><td>Set of String</td><td>DeathTypes for which shroud will be revealed. Use an empty list (the default) to allow all DeathTypes. </td></tr>
+<tr><td>DeathTypes</td><td></td><td>Collection of DamageType</td><td>DeathTypes for which shroud will be revealed. Use an empty list (the default) to allow all DeathTypes. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -3063,7 +3189,7 @@ Requires trait: [`Health`](#health).
 <tr><td>Delay</td><td>5</td><td>Integer</td><td></td></tr>
 <tr><td>HealIfBelow</td><td>50</td><td>Integer</td><td>Heal if current health is below this percentage of full health. </td></tr>
 <tr><td>DamageCooldown</td><td>0</td><td>Integer</td><td></td></tr>
-<tr><td>DamageTypes</td><td></td><td>Set of String</td><td>Apply the selfhealing using these damagetypes. </td></tr>
+<tr><td>DamageTypes</td><td></td><td>Collection of DamageType</td><td>Apply the selfhealing using these damagetypes. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -3082,7 +3208,8 @@ Actor can be sold
 ### ShakeOnDeath
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Intensity</td><td>10</td><td>Integer</td><td></td></tr>
+<tr><td>Duration</td><td>10</td><td>Integer</td><td></td></tr>
+<tr><td>Intensity</td><td>1</td><td>Integer</td><td></td></tr>
 </table>
 
 ### SmokeTrailWhenDamaged
@@ -3111,6 +3238,17 @@ Spawn another actor immediately upon death.
 <tr><td>RequiresLobbyCreeps</td><td>False</td><td>Boolean</td><td>Should an actor only be spawned when the 'Creeps' setting is true? </td></tr>
 <tr><td>Offset</td><td>0,0</td><td>2D Cell Vector</td><td>Offset of the spawned actor relative to the dying actor's position. Warning: Spawning an actor outside the parent actor's footprint/influence might lead to unexpected behaviour. </td></tr>
 <tr><td>SpawnAfterDefeat</td><td>True</td><td>Boolean</td><td>Should an actor spawn after the player has been defeated (e.g. after surrendering)? </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### SpawnActorsOnSell
+Spawn new actors when sold.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>ValuePercent</td><td>40</td><td>Integer</td><td></td></tr>
+<tr><td>MinHpPercent</td><td>30</td><td>Integer</td><td></td></tr>
+<tr><td>ActorTypes</td><td><em>(required)</em></td><td>Collection of String</td><td>Actor types to spawn on sell. Be sure to use lowercase. </td></tr>
+<tr><td>Factions</td><td></td><td>Set of String</td><td>Spawns actors only if the selling player's faction is in this list. Leave empty to allow all factions by default. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -3182,6 +3320,7 @@ Adds capacity to a player's harvested resource limit.
 <tr><td>Range</td><td>1</td><td>Integer</td><td>Cells - affects whole cells only </td></tr>
 <tr><td>OnFireSound</td><td></td><td>String</td><td>Sound to instantly play at the targeted area. </td></tr>
 <tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence to play for granting actor when activated. This requires the actor to have the WithSpriteBody trait or one of its derivatives. </td></tr>
+<tr><td>BlockedCursor</td><td>move-blocked</td><td>String</td><td>Cursor to display when there are no units to apply the condition in range. </td></tr>
 <tr><td>ChargeInterval</td><td>0</td><td>Integer</td><td>Measured in ticks. </td></tr>
 <tr><td>Icon</td><td></td><td>String</td><td></td></tr>
 <tr><td>Description</td><td></td><td>String</td><td></td></tr>
@@ -3235,7 +3374,7 @@ Requires trait: [`BodyOrientation`](#bodyorientation).
 <tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName. </td></tr>
 <tr><td>FlightDelay</td><td>400</td><td>Integer</td><td>Travel time - split equally between ascent and descent. </td></tr>
 <tr><td>FlightVelocity</td><td>0c512</td><td>1D World Distance</td><td>Visual ascent velocity in WDist / tick. </td></tr>
-<tr><td>SkipAscent</td><td>False</td><td>Boolean</td><td>Descend immediately on the target, with half the FlightDelay. </td></tr>
+<tr><td>SkipAscent</td><td>False</td><td>Boolean</td><td>Descend immediately on the target. </td></tr>
 <tr><td>BeaconRemoveAdvance</td><td>25</td><td>Integer</td><td>Amount of time before detonation to remove the beacon. </td></tr>
 <tr><td>CameraRange</td><td>0c0</td><td>1D World Distance</td><td>Range of cells the camera should reveal around target cell. </td></tr>
 <tr><td>RevealGeneratedShroud</td><td>True</td><td>Boolean</td><td>Can the camera reveal shroud generated by the GeneratesShroud trait? </td></tr>
@@ -3444,9 +3583,17 @@ Requires traits: [`DeveloperMode`](#developermode), [`TechTree`](#techtree).
 Actor can be targeted.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>TargetTypes</td><td></td><td>Set of String</td><td>Target type. Used for filtering (in)valid targets. </td></tr>
+<tr><td>TargetTypes</td><td></td><td>Collection of TargetableType</td><td>Target type. Used for filtering (in)valid targets. </td></tr>
 <tr><td>RequiresForceFire</td><td>False</td><td>Boolean</td><td></td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### TemporaryOwnerManager
+Interacts with the ChangeOwner warhead.
+Displays a bar how long this actor is affected and reverts back to the old owner on temporary changes.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>BarColor</td><td>FFA500</td><td>Color (RRGGBB[AA] notation)</td><td></td></tr>
 </table>
 
 ### ThrowsParticle
@@ -3470,6 +3617,7 @@ Throws particles when the actor is destroyed that do damage on impact.
 <tr><td>Weapons</td><td><em>(required)</em></td><td>Collection of String</td><td>The weapons used for shrapnel. </td></tr>
 <tr><td>Pieces</td><td>3, 10</td><td>Collection of Integer</td><td>The amount of pieces of shrapnel to expel. Two values indicate a range. </td></tr>
 <tr><td>Range</td><td>2c0, 5c0</td><td>Collection of 1D World Distance</td><td>The minimum and maximum distances the shrapnel may travel. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### EditorOnlyTooltip
@@ -3495,10 +3643,29 @@ Shown in the build palette widget.
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
-### TransformOnCapture
+### TooltipDescription
+Additional info shown in the battlefield tooltip.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>IntoActor</td><td></td><td>String</td><td></td></tr>
+<tr><td>Description</td><td></td><td>String</td><td>Text shown in tooltip. </td></tr>
+<tr><td>ValidStances</td><td>Enemy, Neutral, Ally</td><td>Stance</td><td>Player stances who can view the description. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### TransformCrusherOnCrush
+Put this on the actor that gets crushed to replace the crusher with a new actor.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>IntoActor</td><td><em>(required)</em></td><td>String</td><td></td></tr>
+<tr><td>SkipMakeAnims</td><td>True</td><td>Boolean</td><td></td></tr>
+<tr><td>CrushClasses</td><td></td><td>Collection of CrushClass</td><td></td></tr>
+</table>
+
+### TransformOnCapture
+Replaces the captured actor with a new one.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>IntoActor</td><td><em>(required)</em></td><td>String</td><td></td></tr>
 <tr><td>ForceHealthPercentage</td><td>0</td><td>Integer</td><td></td></tr>
 <tr><td>SkipMakeAnims</td><td>True</td><td>Boolean</td><td></td></tr>
 <tr><td>CaptureTypes</td><td></td><td>Set of String</td><td>Transform only if the capturer's CaptureTypes overlap with these types. Leave empty to allow all types. </td></tr>
@@ -3574,6 +3741,21 @@ Wanders around aimlessly while idle.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>BinSize</td><td>10</td><td>Integer</td><td>Size of partition bins (cells) </td></tr>
+</table>
+
+### ActorSpawnManager
+Controls the spawning of specified actor types. Attach this to the world actor.
+
+Requires trait: [`MapCreeps`](#mapcreeps).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Minimum</td><td>0</td><td>Integer</td><td>Minimum number of actors. </td></tr>
+<tr><td>Maximum</td><td>4</td><td>Integer</td><td>Maximum number of actors. </td></tr>
+<tr><td>SpawnInterval</td><td>6000</td><td>Integer</td><td>Time (in ticks) between actor spawn. </td></tr>
+<tr><td>Actors</td><td><em>(required)</em></td><td>Collection of String</td><td>Name of the actor that will be randomly picked to spawn. </td></tr>
+<tr><td>Owner</td><td>Creeps</td><td>String</td><td></td></tr>
+<tr><td>Types</td><td></td><td>Set of String</td><td>Type of ActorSpawner with which it connects. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### BridgeLayer
@@ -3673,6 +3855,25 @@ Requires trait: [`ElevatedBridgeLayer`](#elevatedbridgelayer).
 <tr><td>SmoothingRadius</td><td>2</td><td>Integer</td><td>Cell radius for smoothing adjacent cell heights. </td></tr>
 </table>
 
+### JumpjetLocomotor
+Used by Mobile. Required for jumpjet actors. Attach these to the world actor. You can have multiple variants by adding @suffixes.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>JumpjetTransitionCost</td><td>0</td><td>Integer</td><td>Pathfinding cost for taking off or landing. </td></tr>
+<tr><td>JumpjetTransitionTerrainTypes</td><td></td><td>Set of String</td><td>The terrain types that this actor can transition on. Leave empty to allow any. </td></tr>
+<tr><td>JumpjetTransitionOnRamps</td><td>True</td><td>Boolean</td><td>Can this actor transition on slopes? </td></tr>
+<tr><td>Name</td><td>default</td><td>String</td><td>Locomotor ID. </td></tr>
+<tr><td>WaitAverage</td><td>40</td><td>Integer</td><td></td></tr>
+<tr><td>WaitSpread</td><td>10</td><td>Integer</td><td></td></tr>
+<tr><td>SharesCell</td><td>False</td><td>Boolean</td><td>Allow multiple (infantry) units in one cell. </td></tr>
+<tr><td>MoveIntoShroud</td><td>True</td><td>Boolean</td><td>Can the actor be ordered to move in to shroud? </td></tr>
+<tr><td>Crushes</td><td></td><td>Collection of CrushClass</td><td>e.g. crate, wall, infantry </td></tr>
+<tr><td>CrushDamageTypes</td><td></td><td>Collection of DamageType</td><td>Types of damage that are caused while crushing. Leave empty for no damage types. </td></tr>
+<tr><td>TerrainSpeeds</td><td><em>(required)</em></td><td>Mapping of String to TerrainInfo</td><td>Set Water: 0 for ground units and lower the value on rough terrain. </td></tr>
+<tr><td>TilesetTerrainInfo</td><td></td><td>Collection of TileSet</td><td></td></tr>
+<tr><td>TilesetMovementClass</td><td></td><td>Collection of TileSet</td><td></td></tr>
+</table>
+
 ### LegacyBridgeLayer
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
@@ -3702,10 +3903,33 @@ Enables defined prerequisites at game start for all players if the checkbox is e
 <tr><td>Prerequisites</td><td><em>(required)</em></td><td>Set of String</td><td>Prerequisites to grant when this checkbox is enabled. </td></tr>
 </table>
 
+### Locomotor
+Used by Mobile. Attach these to the world actor. You can have multiple variants by adding @suffixes.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Name</td><td>default</td><td>String</td><td>Locomotor ID. </td></tr>
+<tr><td>WaitAverage</td><td>40</td><td>Integer</td><td></td></tr>
+<tr><td>WaitSpread</td><td>10</td><td>Integer</td><td></td></tr>
+<tr><td>SharesCell</td><td>False</td><td>Boolean</td><td>Allow multiple (infantry) units in one cell. </td></tr>
+<tr><td>MoveIntoShroud</td><td>True</td><td>Boolean</td><td>Can the actor be ordered to move in to shroud? </td></tr>
+<tr><td>Crushes</td><td></td><td>Collection of CrushClass</td><td>e.g. crate, wall, infantry </td></tr>
+<tr><td>CrushDamageTypes</td><td></td><td>Collection of DamageType</td><td>Types of damage that are caused while crushing. Leave empty for no damage types. </td></tr>
+<tr><td>TerrainSpeeds</td><td><em>(required)</em></td><td>Mapping of String to TerrainInfo</td><td>Set Water: 0 for ground units and lower the value on rough terrain. </td></tr>
+<tr><td>TilesetTerrainInfo</td><td></td><td>Collection of TileSet</td><td></td></tr>
+<tr><td>TilesetMovementClass</td><td></td><td>Collection of TileSet</td><td></td></tr>
+</table>
+
 ### MPStartLocations
+Allows the map to have working spawnpoints. Also controls the 'Separate Team Spawns' checkbox in the lobby options.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>InitialExploreRange</td><td>5c0</td><td>1D World Distance</td><td></td></tr>
+<tr><td>SeparateTeamSpawnsCheckboxLabel</td><td>Separate Team Spawns</td><td>String</td><td>Descriptive label for the spawn positions checkbox in the lobby. </td></tr>
+<tr><td>SeparateTeamSpawnsCheckboxDescription</td><td>Players without assigned spawn points will start as far as possible from enemy players.</td><td>String</td><td>Tooltip description for the spawn positions checkbox in the lobby. </td></tr>
+<tr><td>SeparateTeamSpawnsCheckboxEnabled</td><td>True</td><td>Boolean</td><td>Default value of the spawn positions checkbox in the lobby. </td></tr>
+<tr><td>SeparateTeamSpawnsCheckboxLocked</td><td>False</td><td>Boolean</td><td>Prevent the spawn positions state from being changed in the lobby. </td></tr>
+<tr><td>SeparateTeamSpawnsCheckboxVisible</td><td>True</td><td>Boolean</td><td>Whether to display the spawn positions checkbox in the lobby. </td></tr>
+<tr><td>SeparateTeamSpawnsCheckboxDisplayOrder</td><td>0</td><td>Integer</td><td>Display order for the spawn positions checkbox in the lobby. </td></tr>
 </table>
 
 ### MPStartUnits
@@ -3800,22 +4024,26 @@ Trait for music handling. Attach this to the world actor.
 <tr><td>DisableWorldSounds</td><td>False</td><td>Boolean</td><td>Disable all world sounds (combat etc). </td></tr>
 </table>
 
-### PaletteFromCurrentTileset
-Loads the palette specified in the tileset definition
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Name</td><td><em>(required)</em></td><td>String</td><td>internal palette name </td></tr>
-<tr><td>ShadowIndex</td><td></td><td>Collection of Integer</td><td>Map listed indices to shadow. Ignores previous color. </td></tr>
-<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td></td></tr>
-</table>
-
 ### PaletteFromFile
+Load VGA palette (.pal) registers.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Name</td><td><em>(required)</em></td><td>String</td><td>internal palette name </td></tr>
 <tr><td>Tileset</td><td></td><td>String</td><td>If defined, load the palette only for this tileset. </td></tr>
 <tr><td>Filename</td><td><em>(required)</em></td><td>String</td><td>filename to load </td></tr>
 <tr><td>ShadowIndex</td><td></td><td>Collection of Integer</td><td>Map listed indices to shadow. Ignores previous color. </td></tr>
+<tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td></td></tr>
+</table>
+
+### PaletteFromGimpOrJascFile
+Load a GIMP .gpl or JASC .pal palette file. Supports per-color alpha. Index 0 is hardcoded to be fully transparent/invisible.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Name</td><td><em>(required)</em></td><td>String</td><td>Palette name used internally. </td></tr>
+<tr><td>Tilesets</td><td></td><td>Set of String</td><td>Defines for which tileset IDs this palette should be loaded. If none specified, it applies to all tileset IDs not explicitly excluded. </td></tr>
+<tr><td>ExcludeTilesets</td><td></td><td>Set of String</td><td>Don't load palette for these tileset IDs. </td></tr>
+<tr><td>Filename</td><td><em>(required)</em></td><td>String</td><td>Name of the file to load. </td></tr>
+<tr><td>Premultiply</td><td>True</td><td>Boolean</td><td>Premultiply colors with their alpha values. </td></tr>
 <tr><td>AllowModifiers</td><td>True</td><td>Boolean</td><td></td></tr>
 </table>
 
@@ -3857,6 +4085,8 @@ Creates a single color palette without any base palette file.
 ### PathFinder
 Calculates routes for mobile units based on the A* search algorithm.
  Attach this to the world actor.
+
+Requires trait: [`Locomotor`](#locomotor).
 
 ### RadarPings
 <table>
@@ -3961,6 +4191,26 @@ Spawns the initial units for each player upon game start.
 <tr><td>SmoothingRadius</td><td>2</td><td>Integer</td><td>Cell radius for smoothing adjacent cell heights. </td></tr>
 </table>
 
+### SubterraneanLocomotor
+Used by Mobile. Required for subterranean actors. Attach these to the world actor. You can have multiple variants by adding @suffixes.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>SubterraneanTransitionCost</td><td>0</td><td>Integer</td><td>Pathfinding cost for submerging or reemerging. </td></tr>
+<tr><td>SubterraneanTransitionTerrainTypes</td><td></td><td>Set of String</td><td>The terrain types that this actor can transition on. Leave empty to allow any. </td></tr>
+<tr><td>SubterraneanTransitionOnRamps</td><td>False</td><td>Boolean</td><td>Can this actor transition on slopes? </td></tr>
+<tr><td>SubterraneanTransitionDepth</td><td>-1c0</td><td>1D World Distance</td><td>Depth at which the subterranian condition is applied. </td></tr>
+<tr><td>Name</td><td>default</td><td>String</td><td>Locomotor ID. </td></tr>
+<tr><td>WaitAverage</td><td>40</td><td>Integer</td><td></td></tr>
+<tr><td>WaitSpread</td><td>10</td><td>Integer</td><td></td></tr>
+<tr><td>SharesCell</td><td>False</td><td>Boolean</td><td>Allow multiple (infantry) units in one cell. </td></tr>
+<tr><td>MoveIntoShroud</td><td>True</td><td>Boolean</td><td>Can the actor be ordered to move in to shroud? </td></tr>
+<tr><td>Crushes</td><td></td><td>Collection of CrushClass</td><td>e.g. crate, wall, infantry </td></tr>
+<tr><td>CrushDamageTypes</td><td></td><td>Collection of DamageType</td><td>Types of damage that are caused while crushing. Leave empty for no damage types. </td></tr>
+<tr><td>TerrainSpeeds</td><td><em>(required)</em></td><td>Mapping of String to TerrainInfo</td><td>Set Water: 0 for ground units and lower the value on rough terrain. </td></tr>
+<tr><td>TilesetTerrainInfo</td><td></td><td>Collection of TileSet</td><td></td></tr>
+<tr><td>TilesetMovementClass</td><td></td><td>Collection of TileSet</td><td></td></tr>
+</table>
+
 ### TerrainGeometryOverlay
 Renders a debug overlay showing the terrain cells. Attach this to the world actor.
 
@@ -4010,6 +4260,15 @@ Adds a particle-based overlay.
 <tr><td>SwingAmplitude</td><td>1, 1.5</td><td>Collection of Real Number</td><td>The value range that can be swung to the left or right. SwingAmplitude min. and max. value in px/tick. </td></tr>
 <tr><td>ParticleColors</td><td>ECECEC, E4E4E4, D0D0D0, BCBCBC</td><td>Collection of Color (RRGGBB[AA] notation)</td><td>The randomly selected rgb(a) hex colors for the particles. Use this order: rrggbb[aa], rrggbb[aa], ... </td></tr>
 <tr><td>LineTailAlphaValue</td><td>200</td><td>Byte</td><td>Works only with line enabled and can be used to fade out the tail of the line like a contrail. </td></tr>
+</table>
+
+## OpenRA.Mods.Common.Traits.Conditions
+
+### GrantRandomCondition
+Grants a random condition from a predefined list to the actor when created.
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Conditions</td><td><em>(required)</em></td><td>Collection of String</td><td>List of conditions to grant from. </td></tr>
 </table>
 
 ## OpenRA.Mods.Common.Traits.Radar
@@ -4186,6 +4445,7 @@ Display the time remaining until the super weapon attached to the actor is ready
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>DisplayStances</td><td>Ally</td><td>Stance</td><td>Defines to which players the bar is to be shown. </td></tr>
 <tr><td>Color</td><td>FF00FF</td><td>Color (RRGGBB[AA] notation)</td><td></td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### TimedConditionBar
@@ -4219,6 +4479,17 @@ Requires trait: [`WithSpriteBody`](#withspritebody).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Body</td><td>body</td><td>String</td><td>Which sprite body to play the animation on. </td></tr>
+</table>
+
+### WithAimAnimation
+Requires traits: [`AttackBase`](#attackbase), [`WithSpriteBody`](#withspritebody).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Armament</td><td>primary</td><td>String</td><td>Armament name </td></tr>
+<tr><td>Sequence</td><td><em>(required)</em></td><td>String</td><td>Displayed while targeting. </td></tr>
+<tr><td>Body</td><td>body</td><td>String</td><td>Which sprite body to modify. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### WithAttackAnimation
@@ -4226,9 +4497,7 @@ Requires traits: [`Armament`](#armament), [`AttackBase`](#attackbase), [`WithSpr
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Armament</td><td>primary</td><td>String</td><td>Armament name </td></tr>
-<tr><td>AttackSequence</td><td></td><td>String</td><td>Displayed while attacking. </td></tr>
-<tr><td>AimSequence</td><td></td><td>String</td><td>Displayed while targeting. </td></tr>
-<tr><td>ReloadPrefix</td><td></td><td>String</td><td>Shown while reloading. </td></tr>
+<tr><td>Sequence</td><td></td><td>String</td><td>Displayed while attacking. </td></tr>
 <tr><td>Delay</td><td>0</td><td>Integer</td><td>Delay in ticks before animation starts, either relative to attack preparation or attack. </td></tr>
 <tr><td>DelayRelativeTo</td><td>Preparation</td><td>AttackDelayType</td><td>Should the animation be delayed relative to preparation or actual attack? </td></tr>
 <tr><td>Body</td><td>body</td><td>String</td><td>Which sprite body to modify. </td></tr>
@@ -4274,6 +4543,7 @@ Requires trait: [`WithSpriteBody`](#withspritebody).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>build</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Body</td><td>body</td><td>String</td><td>Which sprite body to play the animation on. </td></tr>
 </table>
 
 ### WithBuildingPlacedOverlay
@@ -4288,6 +4558,27 @@ Requires traits: [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rende
 <tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 </table>
 
+### WithBuildingRepairDecoration
+Displays a custom UI overlay relative to the actor's mouseover bounds.
+
+Requires trait: [`RepairableBuilding`](#repairablebuilding).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Image</td><td></td><td>String</td><td>Image used for this decoration. Defaults to the actor's type. </td></tr>
+<tr><td>Sequence</td><td></td><td>String</td><td>Sequence used for this decoration (can be animated). </td></tr>
+<tr><td>Palette</td><td>chrome</td><td>String</td><td>Palette to render the sprite in. Reference the world actor's PaletteFrom* traits. </td></tr>
+<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
+<tr><td>ReferencePoint</td><td>Top, Left</td><td>ReferencePoints</td><td>Point in the actor's selection box used as reference for offsetting the decoration image. Possible values are combinations of Center, Top, Bottom, Left, Right. </td></tr>
+<tr><td>ZOffset</td><td>1</td><td>Integer</td><td>The Z offset to apply when rendering this decoration. </td></tr>
+<tr><td>ValidStances</td><td>Ally</td><td>Stance</td><td>Player stances who can view the decoration. </td></tr>
+<tr><td>RequiresSelection</td><td>False</td><td>Boolean</td><td>Should this be visible only when selected? </td></tr>
+<tr><td>Offsets</td><td></td><td>Mapping of BooleanExpression to 2D Integer</td><td>Screen-space offsets to apply when defined conditions are enabled. A dictionary of [condition string]: [x, y offset]. </td></tr>
+<tr><td>BlinkInterval</td><td>5</td><td>Integer</td><td>The number of ticks that each step in the blink pattern in active. </td></tr>
+<tr><td>BlinkPattern</td><td></td><td>Collection of BlinkState</td><td>A pattern of ticks (BlinkInterval long) where the decoration is visible or hidden. </td></tr>
+<tr><td>BlinkPatterns</td><td></td><td>Mapping of BooleanExpression to Collection of BlinkState</td><td>Override blink conditions to use when defined conditions are enabled. A dictionary of [condition string]: [pattern]. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
 ### WithChargeAnimation
 Render trait that varies the animation frame based on the AttackCharges trait's charge level.
 
@@ -4295,6 +4586,7 @@ Requires traits: [`AttackCharges`](#attackcharges), [`WithSpriteBody`](#withspri
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence to use for the charge levels. </td></tr>
+<tr><td>Body</td><td>body</td><td>String</td><td>Which sprite body to play the animation on. </td></tr>
 </table>
 
 ### WithChargeOverlay
@@ -4331,7 +4623,7 @@ Requires trait: [`RenderSprites`](#rendersprites).
 <tr><td>IdleSequence</td><td>idle</td><td>String</td><td></td></tr>
 <tr><td>LoopSequence</td><td>loop</td><td>String</td><td></td></tr>
 <tr><td>EndSequence</td><td>end</td><td>String</td><td></td></tr>
-<tr><td>DamageTypes</td><td></td><td>Set of String</td><td>Damage types that this should be used for (defined on the warheads). Leave empty to disable all filtering. </td></tr>
+<tr><td>DamageTypes</td><td></td><td>Collection of DamageType</td><td>Damage types that this should be used for (defined on the warheads). Leave empty to disable all filtering. </td></tr>
 <tr><td>MinimumDamageState</td><td>Heavy</td><td>DamageState</td><td>Trigger when Undamaged, Light, Medium, Heavy, Critical or Dead. </td></tr>
 <tr><td>MaximumDamageState</td><td>Dead</td><td>DamageState</td><td></td></tr>
 </table>
@@ -4381,10 +4673,15 @@ Displays a custom UI overlay relative to the actor's mouseover bounds.
 <tr><td>Image</td><td></td><td>String</td><td>Image used for this decoration. Defaults to the actor's type. </td></tr>
 <tr><td>Sequence</td><td></td><td>String</td><td>Sequence used for this decoration (can be animated). </td></tr>
 <tr><td>Palette</td><td>chrome</td><td>String</td><td>Palette to render the sprite in. Reference the world actor's PaletteFrom* traits. </td></tr>
+<tr><td>IsPlayerPalette</td><td>False</td><td>Boolean</td><td>Custom palette is a player palette BaseName </td></tr>
 <tr><td>ReferencePoint</td><td>Top, Left</td><td>ReferencePoints</td><td>Point in the actor's selection box used as reference for offsetting the decoration image. Possible values are combinations of Center, Top, Bottom, Left, Right. </td></tr>
 <tr><td>ZOffset</td><td>1</td><td>Integer</td><td>The Z offset to apply when rendering this decoration. </td></tr>
 <tr><td>ValidStances</td><td>Ally</td><td>Stance</td><td>Player stances who can view the decoration. </td></tr>
 <tr><td>RequiresSelection</td><td>False</td><td>Boolean</td><td>Should this be visible only when selected? </td></tr>
+<tr><td>Offsets</td><td></td><td>Mapping of BooleanExpression to 2D Integer</td><td>Screen-space offsets to apply when defined conditions are enabled. A dictionary of [condition string]: [x, y offset]. </td></tr>
+<tr><td>BlinkInterval</td><td>5</td><td>Integer</td><td>The number of ticks that each step in the blink pattern in active. </td></tr>
+<tr><td>BlinkPattern</td><td></td><td>Collection of BlinkState</td><td>A pattern of ticks (BlinkInterval long) where the decoration is visible or hidden. </td></tr>
+<tr><td>BlinkPatterns</td><td></td><td>Mapping of BooleanExpression to Collection of BlinkState</td><td>Override blink conditions to use when defined conditions are enabled. A dictionary of [condition string]: [pattern]. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -4441,6 +4738,7 @@ Requires traits: [`Harvester`](#harvester), [`WithSpriteBody`](#withspritebody).
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>PrefixByFullness</td><td></td><td>Collection of String</td><td>Prefix added to idle and harvest sequences depending on fullness of harvester. </td></tr>
 <tr><td>HarvestSequence</td><td>harvest</td><td>String</td><td>Displayed while harvesting. </td></tr>
+<tr><td>Body</td><td>body</td><td>String</td><td>Which sprite body to play the animation on. </td></tr>
 </table>
 
 ### WithHarvestOverlay
@@ -4462,6 +4760,7 @@ Requires trait: [`WithSpriteBody`](#withspritebody).
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequences</td><td>active</td><td>Collection of String</td><td>Sequence names to use. </td></tr>
 <tr><td>Interval</td><td>750</td><td>Integer</td><td></td></tr>
+<tr><td>Body</td><td>body</td><td>String</td><td>Which sprite body to play the animation on. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -4532,6 +4831,7 @@ Requires trait: [`WithSpriteBody`](#withspritebody).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Body</td><td>body</td><td>String</td><td>Which sprite body to play the animation on. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -4585,6 +4885,7 @@ Works both with per player ClassicProductionQueue and per building ProductionQue
 Requires traits: [`BodyOrientation`](#bodyorientation), [`Production`](#production), [`RenderSprites`](#rendersprites).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Queues</td><td></td><td>Set of String</td><td>Queues that should be producing for this overlay to render. </td></tr>
 <tr><td>Sequence</td><td>production-overlay</td><td>String</td><td>Sequence name to use </td></tr>
 <tr><td>Offset</td><td>0,0,0</td><td>3D World Vector</td><td>Position relative to body </td></tr>
 <tr><td>Palette</td><td></td><td>String</td><td>Custom palette name </td></tr>
@@ -4610,6 +4911,7 @@ Requires trait: [`WithSpriteBody`](#withspritebody).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Body</td><td>body</td><td>String</td><td>Which sprite body to play the animation on. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -4620,6 +4922,7 @@ Requires trait: [`WithSpriteBody`](#withspritebody).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>active</td><td>String</td><td>Sequence name to use </td></tr>
+<tr><td>Body</td><td>body</td><td>String</td><td>Which sprite body to play the animation on. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -4666,6 +4969,7 @@ Requires traits: [`RenderSprites`](#rendersprites), [`WithSpriteBody`](#withspri
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>stages</td><td>String</td><td>Sequence to use for resources-dependent 'stages'. </td></tr>
 <tr><td>Stages</td><td>10</td><td>Integer</td><td>Internal resource stages. Does not have to match number of sequence frames. </td></tr>
+<tr><td>Body</td><td>body</td><td>String</td><td>Which sprite body to play the animation on. </td></tr>
 </table>
 
 ### WithSpriteBarrel
@@ -4710,7 +5014,6 @@ Requires traits: [`Armament`](#armament), [`BodyOrientation`](#bodyorientation),
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Sequence</td><td>turret</td><td>String</td><td>Sequence name to use </td></tr>
-<tr><td>AimSequence</td><td></td><td>String</td><td>Sequence name to use when prepared to fire </td></tr>
 <tr><td>Turret</td><td>primary</td><td>String</td><td>Turreted 'Turret' key to display </td></tr>
 <tr><td>Recoils</td><td>True</td><td>Boolean</td><td>Render recoil </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
@@ -4743,17 +5046,26 @@ Displays a text overlay relative to the selection box.
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
-### WithTurretAttackAnimation
-Requires traits: [`Armament`](#armament), [`AttackBase`](#attackbase), [`WithSpriteTurret`](#withspriteturret).
+### WithTurretAimAnimation
+Requires traits: [`AttackBase`](#attackbase), [`WithSpriteTurret`](#withspriteturret).
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Armament</td><td>primary</td><td>String</td><td>Armament name </td></tr>
 <tr><td>Turret</td><td>primary</td><td>String</td><td>Turret name </td></tr>
-<tr><td>AttackSequence</td><td></td><td>String</td><td>Displayed while attacking. </td></tr>
-<tr><td>AimSequence</td><td></td><td>String</td><td>Displayed while targeting. </td></tr>
-<tr><td>ReloadPrefix</td><td></td><td>String</td><td>Shown while reloading. </td></tr>
+<tr><td>Sequence</td><td><em>(required)</em></td><td>String</td><td>Displayed while targeting. </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
+</table>
+
+### WithTurretAttackAnimation
+Requires traits: [`Armament`](#armament), [`WithSpriteTurret`](#withspriteturret).
+<table>
+<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
+<tr><td>Armament</td><td>primary</td><td>String</td><td>Armament name </td></tr>
+<tr><td>Turret</td><td>primary</td><td>String</td><td>Turret name </td></tr>
+<tr><td>Sequence</td><td></td><td>String</td><td>Displayed while attacking. </td></tr>
 <tr><td>Delay</td><td>0</td><td>Integer</td><td>Delay in ticks before animation starts, either relative to attack preparation or attack. </td></tr>
 <tr><td>DelayRelativeTo</td><td>Preparation</td><td>AttackDelayType</td><td>Should the animation be delayed relative to preparation or actual attack? </td></tr>
+<tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
 ### WithVoxelBarrel
@@ -4871,7 +5183,7 @@ Sounds to play when killed.
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>Voice</td><td>Die</td><td>String</td><td>Death notification voice. </td></tr>
 <tr><td>VolumeMultiplier</td><td>1</td><td>Real Number</td><td>Multiply volume with this factor. </td></tr>
-<tr><td>DeathTypes</td><td></td><td>Set of String</td><td>Damage types that this should be used for (defined on the warheads). If empty, this will be used as the default sound for all death types. </td></tr>
+<tr><td>DeathTypes</td><td></td><td>Collection of DamageType</td><td>Damage types that this should be used for (defined on the warheads). If empty, this will be used as the default sound for all death types. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
 
@@ -4959,14 +5271,6 @@ Requires trait: [`RenderSprites`](#rendersprites).
 <tr><td>Range</td><td>5</td><td>Integer</td><td>The maximum distance in cells that spice may be expelled. </td></tr>
 </table>
 
-### TemporaryOwnerManager
-Interacts with the ChangeOwner warhead.
-Displays a bar how long this actor is affected and reverts back to the old owner on temporary changes.
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>BarColor</td><td>FFA500</td><td>Color (RRGGBB[AA] notation)</td><td></td></tr>
-</table>
-
 ### BuildableTerrainLayer
 Attach this to the world actor. Required for LaysTerrain to work.
 <table>
@@ -5014,23 +5318,6 @@ Create a palette by applying a scale and offset to the colors in another palette
 <tr><td>Scale</td><td>1</td><td>Real Number</td><td>Amount to scale the base palette colors by. </td></tr>
 <tr><td>Offset</td><td>0</td><td>Integer</td><td>Amount to offset the base palette colors by. </td></tr>
 </table>
-
-### WormManager
-Controls the spawning of sandworms. Attach this to the world actor.
-
-Requires trait: [`MapCreeps`](#mapcreeps).
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>Minimum</td><td>0</td><td>Integer</td><td>Minimum number of worms </td></tr>
-<tr><td>Maximum</td><td>4</td><td>Integer</td><td>Maximum number of worms </td></tr>
-<tr><td>SpawnInterval</td><td>6000</td><td>Integer</td><td>Time (in ticks) between worm spawn. </td></tr>
-<tr><td>WormSignature</td><td>sandworm</td><td>String</td><td>Name of the actor that will be spawned. </td></tr>
-<tr><td>WormSignNotification</td><td>WormSign</td><td>String</td><td></td></tr>
-<tr><td>WormOwnerPlayer</td><td>Creeps</td><td>String</td><td></td></tr>
-</table>
-
-### WormSpawner
-An actor with this trait indicates a valid spawn point for sandworms.
 
 ## OpenRA.Mods.D2k.Traits.Render
 
@@ -5118,20 +5405,6 @@ Add this to the Player actor definition.
 <table>
 <tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
 <tr><td>BaseName</td><td>highlight</td><td>String</td><td>The prefix for the resulting player palettes </td></tr>
-</table>
-
-### PlayerResources
-<table>
-<tr><th>Property</th><th>Default Value</th><th>Type</th><th>Description</th></tr>
-<tr><td>DefaultCashDropdownLabel</td><td>Starting Cash</td><td>String</td><td>Descriptive label for the starting cash option in the lobby. </td></tr>
-<tr><td>DefaultCashDropdownDescription</td><td>Change the amount of cash that players start with</td><td>String</td><td>Tooltip description for the starting cash option in the lobby. </td></tr>
-<tr><td>SelectableCash</td><td>2500, 5000, 10000, 20000</td><td>Collection of Integer</td><td>Starting cash options that are available in the lobby options. </td></tr>
-<tr><td>DefaultCash</td><td>5000</td><td>Integer</td><td>Default starting cash option: should be one of the SelectableCash options. </td></tr>
-<tr><td>DefaultCashDropdownLocked</td><td>False</td><td>Boolean</td><td>Force the DefaultCash option by disabling changes in the lobby. </td></tr>
-<tr><td>DefaultCashDropdownVisible</td><td>True</td><td>Boolean</td><td>Whether to display the DefaultCash option in the lobby. </td></tr>
-<tr><td>DefaultCashDropdownDisplayOrder</td><td>0</td><td>Integer</td><td>Display order for the DefaultCash option. </td></tr>
-<tr><td>InsufficientFundsNotification</td><td></td><td>String</td><td>Speech notification to play when the player does not have any funds. </td></tr>
-<tr><td>InsufficientFundsNotificationDelay</td><td>750</td><td>Integer</td><td>Delay (in ticks) during which warnings will be muted. </td></tr>
 </table>
 
 ### Shroud
