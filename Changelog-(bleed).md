@@ -43,8 +43,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 * Added parachuting artwork for infantry. [[#15106](https://github.com/OpenRA/OpenRA/pull/15106)]
 * Added a heal indicator to infantry while healing via a captured Hospital. [[#15147](https://github.com/OpenRA/OpenRA/pull/15147)]
-* Added a hijacker idle sequence. [[#15408](https://github.com/OpenRA/OpenRA/pull/15408)]
-* Enabled Oil Pumps and some other map decorations on the desert tileset. [[#14815](https://github.com/OpenRA/OpenRA/pull/14815)]
+* Added Oil Pumps and some other map decorations for the desert tileset. [[#14815](https://github.com/OpenRA/OpenRA/pull/14815)]
 * Fixed desert bridges not being destroyable. [[#15159](https://github.com/OpenRA/OpenRA/pull/15159)]
 * Fixed V2 launcher losing the ability to target while reloading. [[#14926](https://github.com/OpenRA/OpenRA/pull/14926)]
 * Fixed Mechanic not auto-repairing ships. [[#14951](https://github.com/OpenRA/OpenRA/pull/14951)]
@@ -57,6 +56,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed incorrect Cruiser and Destroyer turret offsets. [[#14945](https://github.com/OpenRA/OpenRA/pull/14945)]
 * Fixed Chronoshift and Iron Curtain timers being cleared when a MCV/Construction yard deploys. [[#15300](https://github.com/OpenRA/OpenRA/pull/15300)]
 * Fixed incorrect Medic and Mechanic idle animations. [[#15402](https://github.com/OpenRA/OpenRA/pull/15402)]
+* Fixed missing hijacker idle animation. [[#15408](https://github.com/OpenRA/OpenRA/pull/15408)]
 * Updated the maps Pitfight and Ascent to their latest versions. [[#14888](https://github.com/OpenRA/OpenRA/pull/14888)]
 * Changed Short Game defeat condition to not count Silos. [[#14941](https://github.com/OpenRA/OpenRA/pull/14941)]
 * Changed Service Depot and Fake Service Depot hit-boxes to better match their sprite. [[#14897](https://github.com/OpenRA/OpenRA/pull/14897)]
