@@ -7,6 +7,9 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ------------------------
 * Fixed a regression in CloakTypes handling [[#15417](https://github.com/OpenRA/OpenRA/pull/15417)]
 
+**Red Alert**
+* Fixed several map tiling errors [[#15409](https://github.com/OpenRA/OpenRA/pull/15409)]
+
 
 **Playtest 20180729**
 -------------------------
