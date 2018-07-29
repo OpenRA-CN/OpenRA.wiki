@@ -1,5 +1,13 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+**Next Playtest**
+-----------------
+
+**General Improvements**
+------------------------
+* Fixed a regression in CloakTypes handling [[#15417](https://github.com/OpenRA/OpenRA/pull/15417)]
+
+
 **Playtest 20180729**
 -------------------------
 
