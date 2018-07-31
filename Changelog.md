@@ -6,6 +6,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **General Improvements**
 ------------------------
 * Fixed a regression in CloakTypes handling [[#15417](https://github.com/OpenRA/OpenRA/pull/15417)]
+* Removed creation of unused irc.log. [[#15428](https://github.com/OpenRA/OpenRA/pull/15428)]
 
 **Red Alert**
 * Fixed several map tiling errors [[#15409](https://github.com/OpenRA/OpenRA/pull/15409)]
