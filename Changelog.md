@@ -11,6 +11,9 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Red Alert**
 * Fixed several map tiling errors [[#15409](https://github.com/OpenRA/OpenRA/pull/15409)]
 
+**Engine/Modding**
+* Fixed typo in `DefineGroundCorpseDefault` update rule. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409)]
+
 
 **Playtest 20180729**
 -------------------------
