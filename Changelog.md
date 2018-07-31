@@ -11,6 +11,9 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Red Alert**
 * Fixed several map tiling errors [[#15409](https://github.com/OpenRA/OpenRA/pull/15409)]
 
+**Dune 2000**
+* Fixed one of Fremen's death animations displaying Sardaukar run frames. [[#15418](https://github.com/OpenRA/OpenRA/pull/15418)]
+
 **Engine/Modding**
 * Fixed typo in `DefineGroundCorpseDefault` update rule. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409)]
 
