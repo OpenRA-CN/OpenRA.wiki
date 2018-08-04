@@ -7,6 +7,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ------------------------
 * Fixed a regression in CloakTypes handling. [[#15417](https://github.com/OpenRA/OpenRA/pull/15417)]
 * Removed creation of unused irc.log. [[#15428](https://github.com/OpenRA/OpenRA/pull/15428)]
+* Reverted RA/TD sprite format memory optimization due to visual glitches. [[#15470](https://github.com/OpenRA/OpenRA/pull/15470)]
 
 **Red Alert**
 * Fixed tiling and decoration owner on several maps. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409), [#15457](https://github.com/OpenRA/OpenRA/pull/15457)]
