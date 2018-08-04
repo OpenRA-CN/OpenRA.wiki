@@ -14,8 +14,9 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Dune 2000**
 * Fixed one of Fremen's death animations displaying Sardaukar run frames. [[#15418](https://github.com/OpenRA/OpenRA/pull/15418)]
 
-**Engine/Modding**
+**Engine/Modding/Utility/Scripts**
 * Fixed typo in `DefineGroundCorpseDefault` update rule. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409)]
+* Removed leftover references to removed ExternalPort from scripts. [[#15458](https://github.com/OpenRA/OpenRA/pull/15458)]
 
 
 **Playtest 20180729**
