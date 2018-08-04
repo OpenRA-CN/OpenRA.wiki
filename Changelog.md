@@ -6,6 +6,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **General Improvements**
 ------------------------
 * Fixed a regression in CloakTypes handling. [[#15417](https://github.com/OpenRA/OpenRA/pull/15417)]
+* Fixed glitch with Ready checkbox when spectator transfers away admin. [[#15469](https://github.com/OpenRA/OpenRA/pull/15469)]
 * Fixed missing profile indicator for spectators. [[#15467](https://github.com/OpenRA/OpenRA/pull/15467)]
 * Fixed chat causing a crash under certain circumstances. [[#15466](https://github.com/OpenRA/OpenRA/pull/15466)]
 * Removed creation of unused irc.log. [[#15428](https://github.com/OpenRA/OpenRA/pull/15428)]
