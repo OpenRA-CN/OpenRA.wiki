@@ -18,4 +18,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Engine/Modding**
 -------
-
+* Added `player.GetActorsByTypes` lua function. [[#15446](https://github.com/OpenRA/OpenRA/pull/15446)]
