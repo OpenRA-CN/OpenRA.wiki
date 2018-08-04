@@ -9,10 +9,13 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Removed creation of unused irc.log. [[#15428](https://github.com/OpenRA/OpenRA/pull/15428)]
 
 **Red Alert**
-* Fixed several map tiling errors. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409)]
+* Fixed tiling and decoration owner on several maps. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409), [#15457](https://github.com/OpenRA/OpenRA/pull/15457)]
 
 **Dune 2000**
 * Fixed one of Fremen's death animations displaying Sardaukar run frames. [[#15418](https://github.com/OpenRA/OpenRA/pull/15418)]
+
+**Tiberian Dawn**
+* Fixed decoration owner on several maps. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409), [#15457](https://github.com/OpenRA/OpenRA/pull/15457)]
 
 **Engine/Modding/Utility/Scripts**
 * Fixed typo in `DefineGroundCorpseDefault` update rule. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409)]
