@@ -8,6 +8,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Red Alert**
 -------
+* Removed a redundant yaml line. [[#15429](https://github.com/OpenRA/OpenRA/pull/15429)]
 
 **Tiberian Dawn**
 -------
