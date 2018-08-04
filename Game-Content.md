@@ -17,3 +17,6 @@ On the first run the game will ask whether you want to download a stripped down 
 * [ppmsite.com C&C Gold mirror](http://www.ppmsite.com/forum/viewtopic.php?t=36407)
 
 Please keep in mind that the CD extracting algorithm is hard-coded to those CD-Images. Localized installation CDs and expansion packs will not work. The BitLocker drive encryption feature has been reported to cause issues with the CD detection, so try removing any encrypted external drives if you encounter problems.
+
+### Manual installation (not recommended)
+An unofficial guide to installing the files by hand can be found [here](https://gist.github.com/abcdefg30/a4fe1110c2727c3960e340ae2ce45bc0).
