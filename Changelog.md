@@ -7,6 +7,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ------------------------
 * Fixed a regression in CloakTypes handling. [[#15417](https://github.com/OpenRA/OpenRA/pull/15417)]
 * Fixed missing profile indicator for spectators. [[#15467](https://github.com/OpenRA/OpenRA/pull/15467)]
+* Fixed chat causing a crash under certain circumstances. [[#15466](https://github.com/OpenRA/OpenRA/pull/15466)]
 * Removed creation of unused irc.log. [[#15428](https://github.com/OpenRA/OpenRA/pull/15428)]
 * Disabled render threading on Windows machines due to taskbar issues. [[#15465](https://github.com/OpenRA/OpenRA/pull/15465)]
 * Reverted RA/TD sprite format memory optimization due to visual glitches. [[#15470](https://github.com/OpenRA/OpenRA/pull/15470)]
