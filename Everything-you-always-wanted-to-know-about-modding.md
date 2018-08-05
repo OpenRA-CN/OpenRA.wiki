@@ -30,7 +30,7 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 
 **OpenRA TileSet Builder**
 > This tool allows you to edit/create Tilesets.
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
+>- https://forum.openra.net/viewtopic.php?f=83&p=280882
 >- https://github.com/OpenRA/OpenRA/wiki/Pixelart#how-to-create-a-new-tileset-using-openra-tilesetbuilder
 
 **SHP Viewer**
@@ -43,7 +43,7 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 > Description goes here
 >- http://www.ppmsite.com/?go=shpbuilderinfo (download page)
 >- http://www.ppmsite.com/forum/index.php?f=121 (support forum)
->- http://www.sleipnirstuff.com/forum/viewtopic.php?t=15980&highlight=shp (not compatible with RA1/TD)
+>- https://forum.openra.net/viewtopic.php?t=15980&highlight=shp (not compatible with RA1/TD)
 
 **XCC Mixer**
 >Many tools used to view/edit/convert game files.
@@ -85,7 +85,7 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 > `
 
 > **3. If you want to create a new tileset, check these pages:**
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=280882
+>- https://forum.openra.net/viewtopic.php?f=83&p=280882
 
 **How to convert SHP to PNG files (for example, to edit units)?**
 >To do this, you need OpenRA.Utility (command line only).
@@ -111,7 +111,7 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 **How to set up the camera angle view correctly in 3DS MAX?**
 >You can simply use one of these default .MAX scenes:
 >- http://www.4shared.com/zip/msOdKEh1/aircraft_carrier.html
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=15123 (Raminator's default scene)
+>- https://forum.openra.net/viewtopic.php?f=83&t=15123 (Raminator's default scene)
 
 >Or you can also use this maxscript file (not tested):
 >- http://www.2shared.com/file/NwbTyGSf/TDRA_SHP_TOOLS_0042ms.html
@@ -144,8 +144,8 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 >- http://www.4shared.com/zip/42F3dCpn/RA_palette_files.html
 
 **I need help editing the yaml file of my new vehicle**
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=278149#278149 (tank)
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16262 (aircraft carrier)
+>- https://forum.openra.net/viewtopic.php?f=83&p=278149#278149 (tank)
+>- https://forum.openra.net/viewtopic.php?f=83&t=16262 (aircraft carrier)
 >- https://github.com/OpenRA/OpenRA/wiki/Traits (complete documentation about Traits)
 
 **Isn't there a tutorial for all the Photoshop steps?**
@@ -153,11 +153,11 @@ IMPORTANT: Once you have installed OpenRA, make sure to install games contents t
 >- https://github.com/OpenRA/OpenRA/wiki/Creation-of-a-new-unit-for-OpenRA-%28step-by-step%29
 
 **How to import RA2 units (Voxel) to openra?**
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&p=281901#281901
+>- https://forum.openra.net/viewtopic.php?f=82&p=281901#281901
 >- http://openra-modding.tumblr.com/
 
 **How can I change sound effects?**
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16196
+>- https://forum.openra.net/viewtopic.php?f=83&t=16196
 
 
 
@@ -169,7 +169,7 @@ Before starting to create your mod, there are file formats you should know:
 **AUD**
 > AUD is a file extension for an audio file using AUD compression. AUD compression was created by Westwood Studios and is used in several computer games, including Command and Conquer and Red Alert. 
 >- http://vladan.bato.net/cnc/aud3.txt (Audio file format)
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16196 (how to change sound effects)
+>- https://forum.openra.net/viewtopic.php?f=83&t=16196 (how to change sound effects)
 
 **BIN**
 > Contains graphics for a map.
@@ -197,8 +197,8 @@ Before starting to create your mod, there are file formats you should know:
 > OpenRA loads native RA/CnC palettes (.pal files) which are a list of 256 colors in the Westwood PAL format. If you plan to create new units, you will have to use the RA color palette in your Photo/Drawing Editing software.
 >- https://github.com/OpenRA/OpenRA/wiki/Palettes-and-Remaps
 >- http://freecnc.org/dev/pal-format/
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=279185 (palettes and Photoshop)
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16176 (Tiberian Dawn and Red Alert Palette Files)
+>- https://forum.openra.net/viewtopic.php?f=83&p=279185 (palettes and Photoshop)
+>- https://forum.openra.net/viewtopic.php?f=83&t=16176 (Tiberian Dawn and Red Alert Palette Files)
 >- http://cnc-comm.com/community/index.php?action=downloads;sa=view;down=27 (useful palette files)
 
 **R8, R16**
@@ -214,7 +214,7 @@ Before starting to create your mod, there are file formats you should know:
 >The .SHP files contain almost all the graphics : units, structures, trees, etc.
 >- http://xhp.xwis.net/documents/ccfiles4.txt
 >- https://raw.github.com/OpenRA/OpenRA/master/doc/shp%20dune%202.txt (Dune 2000 SHP file format)
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=15123 (SHP tools)
+>- https://forum.openra.net/viewtopic.php?f=83&t=15123 (SHP tools)
 
 **TEM**
 >It seems to be a file format that stores terrain images (not sure) 
@@ -223,8 +223,8 @@ Before starting to create your mod, there are file formats you should know:
 **VXL**
 > Tiberian Sun Voxel Animation Format
 >- http://xhp.xwis.net/documents/VXL_Format.txt (Tiberian Sun voxel animation)
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&p=281901#281901 (Adding voxel support)
->- http://www.sleipnirstuff.com/forum/viewtopic.php?t=15327&highlight=isometry (Adding isometry)
+>- https://forum.openra.net/viewtopic.php?f=82&p=281901#281901 (Adding voxel support)
+>- https://forum.openra.net/viewtopic.php?t=15327&highlight=isometry (Adding isometry)
 >- [How to: import units from Red Alert 2 / TS to OpenRA](http://openra-modding.tumblr.com/)
 
 **YAML**
@@ -237,8 +237,8 @@ Before starting to create your mod, there are file formats you should know:
 
 ***
 # Resources (Graphics)
->- http://www.sleipnirstuff.com/forum/viewtopic.php?t=7114&highlight=explosion
->- http://www.sleipnirstuff.com/forum/viewtopic.php?t=7482&highlight=explosion
+>- https://forum.openra.net/viewtopic.php?t=7114&highlight=explosion
+>- https://forum.openra.net/viewtopic.php?t=7482&highlight=explosion
 >- http://tinyurl.com/opengameart-org
 >- http://www.reinerstilesets.de/2d-grafiken/2d-environment/
 

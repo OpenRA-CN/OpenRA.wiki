@@ -1,14 +1,14 @@
 This step-by-step tutorial explains the creation of a new unit for OpenRA.
 It assumes that you have 3DSMAX and Photoshop (but the steps can be done with Blender and Gimp). 3DSMAX is available in a student version and Photoshop with an evaluation version during 30 days. 
 
-In this tutorial, I will show you what I did to create the SHP file of my Aircraft Carrier: http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16262
+In this tutorial, I will show you what I did to create the SHP file of my Aircraft Carrier: https://forum.openra.net/viewtopic.php?f=83&t=16262
 
 
 ***
 # 3DSMAX
 
 1) Open this 3DS MAX default scene and start modeling:
->- http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=15123 (Raminator's default scene)
+>- https://forum.openra.net/viewtopic.php?f=83&t=15123 (Raminator's default scene)
 
 2) Once your unit/vehicle is finished, make sure that these checkboxes are enabled:
 

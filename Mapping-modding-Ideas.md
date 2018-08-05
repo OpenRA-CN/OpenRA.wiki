@@ -109,7 +109,7 @@ Ideas and brainstorming:
 * Exterminators: Using a small team of infantry, everyone competes to kill the most Giant Ants within the time limit, without getting killed themselves.
 * campaign : As the war progresses, civilians start rising up. A campaign ensues for up to 4 players in 2 teams.rewards for side goals carry over to next levels, the losing side plays a different role in the next round (like some of the baseless options listed above)
 * Book burning : raid civilian homes for books, burn them with flamethrowers. Builds op story during campaign.
-* http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&t=16504
+* https://forum.openra.net/viewtopic.php?f=83&t=16504
 * Death metal: Burn churces with the molotov guy from micro while death metal plays in the background
 * Hunger games; one send crates
 
