@@ -18,12 +18,14 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Red Alert**
 * Fixed tiling and decoration owner on several maps. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409), [#15457](https://github.com/OpenRA/OpenRA/pull/15457)]
 * Fixed death animations of Einstein, Delphi and Dr. Chan. [[#15473](https://github.com/OpenRA/OpenRA/pull/15473)]
+* Fixed mission crashes due to name clashes between actor names and Lua API namespace. [[#15481](https://github.com/OpenRA/OpenRA/pull/15481)]
 
 **Dune 2000**
 * Fixed one of Fremen's death animations displaying Sardaukar run frames. [[#15418](https://github.com/OpenRA/OpenRA/pull/15418)]
 
 **Tiberian Dawn**
 * Fixed decoration owner on several maps. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409), [#15457](https://github.com/OpenRA/OpenRA/pull/15457), [#15463](https://github.com/OpenRA/OpenRA/pull/15463)]
+* Fixed mission crashes due to name clashes between actor names and Lua API namespace. [[#15481](https://github.com/OpenRA/OpenRA/pull/15481)]
 
 **Engine/Modding/Utility/Scripts**
 * Fixed typo in `DefineGroundCorpseDefault` update rule. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409)]
