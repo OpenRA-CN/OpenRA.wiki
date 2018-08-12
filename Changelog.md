@@ -5,9 +5,9 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 **General Improvements**
 ------------------------
-* Fixed a regression in CloakTypes handling. [[#15417](https://github.com/OpenRA/OpenRA/pull/15417)]
-* Fixed a regression in AI harvester handling. [[#15440](https://github.com/OpenRA/OpenRA/pull/15440)]
-* Fixed glitch with infantry sprites in map editor. [[#15495](https://github.com/OpenRA/OpenRA/pull/15495)]
+* Fixed infantry not using the correct death voices. [[#15417](https://github.com/OpenRA/OpenRA/pull/15417)]
+* Fixed the AI not recovering idle harvesters. [[#15440](https://github.com/OpenRA/OpenRA/pull/15440)]
+* Fixed infantry showing multiple overlapping sprites in the map editor. [[#15495](https://github.com/OpenRA/OpenRA/pull/15495)]
 * Fixed badge label padding. [[#15499](https://github.com/OpenRA/OpenRA/pull/15499)]
 * Fixed glitch with Ready checkbox when spectator transfers away admin. [[#15469](https://github.com/OpenRA/OpenRA/pull/15469)]
 * Fixed missing profile indicator for spectators. [[#15467](https://github.com/OpenRA/OpenRA/pull/15467)]
