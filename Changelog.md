@@ -23,7 +23,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed death animations of Einstein, Delphi and Dr. Chan. [[#15473](https://github.com/OpenRA/OpenRA/pull/15473)]
 * Fixed mission crashes due to name clashes between actor names and Lua API namespace. [[#15481](https://github.com/OpenRA/OpenRA/pull/15481)]
 * Fixed issue with asset installation from Origin version of 'The Ultimate Collection'. [[#15488](https://github.com/OpenRA/OpenRA/pull/15488)]
-* Fixed vehicle husk positions not correctly updating when chronoshifted. [[#15505](https://github.com/OpenRA/OpenRA/pull/15505)]
+* Fixed vehicle husk positions not correctly updating when Chronoshifted. [[#15505](https://github.com/OpenRA/OpenRA/pull/15505)]
+* Fixed vehicles not returning after the Chronoshift duration has elapsed. [[#15509](https://github.com/OpenRA/OpenRA/pull/15509)]
 * <a name="ra-balance-changes"></a>Balance changes [[#15500](https://github.com/OpenRA/OpenRA/pull/15500)]
   * Reduced Missile Sub damage buff vs. Wood to 10%
   * Removed 2nd passenger slot from Ranger
