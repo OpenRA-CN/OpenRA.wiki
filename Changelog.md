@@ -41,6 +41,9 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed typo in `DefineGroundCorpseDefault` update rule. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409)]
 * Removed leftover references to removed ExternalPort from scripts. [[#15458](https://github.com/OpenRA/OpenRA/pull/15458)]
 
+**Packaging**
+-------
+* Fixed AppImage compatibility problems with Linux Mint. [[#15496](https://github.com/OpenRA/OpenRA/pull/15496)]
 
 **Playtest 20180729**
 -------------------------
