@@ -20,6 +20,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Engine/Modding**
 -------
 * Fixed glitch when a sequence with Start frame higher than 0 is played backwards. [[#15451](https://github.com/OpenRA/OpenRA/pull/15451)]
+* Fixed crash when `RallyPoint` doesn't define a Palette (even though it's unused when Image is disabled). [[#15530](https://github.com/OpenRA/OpenRA/pull/15530)]
 * Fixed aircraft landing issue on elevated terrain. [[#15459](https://github.com/OpenRA/OpenRA/pull/15459)]
 * Fixed a crash when multipile `INotifyBlockingMove` interfaces were used with the `EjectOnDeath` property of `Cargo`. [[#15510](https://github.com/OpenRA/OpenRA/pull/15510)]
 * Added `player.GetActorsByTypes` lua function. [[#15446](https://github.com/OpenRA/OpenRA/pull/15446)]
