@@ -13,6 +13,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed missing profile indicator for spectators. [[#15467](https://github.com/OpenRA/OpenRA/pull/15467)]
 * Fixed chat causing a crash under certain circumstances. [[#15466](https://github.com/OpenRA/OpenRA/pull/15466)]
 * Fixed "Invalid configuration command" message when starting a singleplayer mission. [[#15483](https://github.com/OpenRA/OpenRA/pull/15483)]
+* Fixed potential download issues on Windows systems. [[#15519](https://github.com/OpenRA/OpenRA/pull/15519)]
 * Removed creation of unused irc.log. [[#15428](https://github.com/OpenRA/OpenRA/pull/15428)]
 * Disabled render threading on Windows machines due to taskbar issues. [[#15465](https://github.com/OpenRA/OpenRA/pull/15465)]
 * Reverted addition of Restart button for multiplayer replays due to crashes. [[#15506](https://github.com/OpenRA/OpenRA/pull/15506)]
