@@ -39,6 +39,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed issue with asset installation from Origin version of 'The Ultimate Collection'. [[#15488](https://github.com/OpenRA/OpenRA/pull/15488)]
 
 **Engine/Modding/Utility/Scripts**
+* Added Engine.SupportDir argument. [[#15514](https://github.com/OpenRA/OpenRA/pull/15514)]
 * Fixed `GivesExperienceModifier` not working. [[#15528](https://github.com/OpenRA/OpenRA/pull/15528)]
 * Fixed typo in `DefineGroundCorpseDefault` update rule. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409)]
 * Removed leftover references to removed ExternalPort from scripts. [[#15458](https://github.com/OpenRA/OpenRA/pull/15458)]
