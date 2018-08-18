@@ -19,6 +19,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Disabled render threading on Windows machines due to taskbar issues. [[#15465](https://github.com/OpenRA/OpenRA/pull/15465)]
 * Reverted addition of Restart button for multiplayer replays due to crashes. [[#15506](https://github.com/OpenRA/OpenRA/pull/15506)]
 * Reverted RA/TD sprite format memory optimization due to visual glitches. [[#15470](https://github.com/OpenRA/OpenRA/pull/15470)]
+* Reverted support for edge scrolling while an "inverted" drag scroll movement is in progress. [[#15535](https://github.com/OpenRA/OpenRA/pull/15535)]
 
 **Red Alert**
 * Fixed tiling and decoration owner on several maps. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409), [#15457](https://github.com/OpenRA/OpenRA/pull/15457)]
