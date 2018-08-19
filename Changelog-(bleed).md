@@ -6,6 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **General Improvements**
 -------
 * Fixed that aircraft pause rearming when given a stop order. [[#15363](https://github.com/OpenRA/OpenRA/pull/15363)]
+* Improved performance. [[#15413](https://github.com/OpenRA/OpenRA/pull/15413)]
 
 **Red Alert**
 -------
