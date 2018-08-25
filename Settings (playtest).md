@@ -111,6 +111,15 @@ Disable high resolution DPI scaling on Windows operating systems.
 Graphics: 
 	DisableWindowsDPIScaling: True
 ```
+### DisableWindowsRenderThread
+Disable separate OpenGL render thread on Windows operating systems.
+
+**Default Value:** True
+
+```yaml
+Graphics: 
+	DisableWindowsRenderThread: True
+```
 ## Player
 ### Name
 Sets the player nickname for in-game and IRC chat.
@@ -184,8 +193,21 @@ Starts the game with a default map. Input as hash that can be obtained by the ut
 Takes a comma separated list of IP addresses that are not allowed to join.
 
 
-### RequireAuthIDs
-If non-empty, only allow authenticated players with these user IDs to join.
+### RequireAuthentication
+For dedicated servers only, allow anonymous clients to join.
+
+**Default Value:** False
+
+```yaml
+Server: 
+	RequireAuthentication: False
+```
+### ProfileIDWhitelist
+For dedicated servers only, if non-empty, only allow authenticated players with these profile IDs to join.
+
+
+### ProfileIDBlacklist
+For dedicated servers only, if non-empty, always reject players with these user IDs from joining.
 
 
 ### EnableSingleplayer
