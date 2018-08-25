@@ -9,7 +9,8 @@
  - [[Local Competition]]
 * [[Settings]] :wrench: 
 * [[Dedicated]] :black_medium_small_square: 
- - [RaspberryPi](https://github.com/OpenRA/OpenRA/wiki/OpenRA-on-RaspberryPi) :strawberry: 
+ - [RaspberryPi](https://github.com/OpenRA/OpenRA/wiki/OpenRA-on-RaspberryPi) :strawberry:
+* [[Badges & Icons]] :1st_place_medal:  
 * [[Changelog]] :notebook:
 
 **Modders** :pencil2: 
