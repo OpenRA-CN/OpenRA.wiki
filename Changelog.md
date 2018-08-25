@@ -6,6 +6,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **General Improvements**
 ------------------------
 * Generalized dedicated server auth settings and added a glyph to the server list. [[#15504](https://github.com/OpenRA/OpenRA/pull/15504)]
+* Fixed crash when a non-admin player mouses over a bot in the lobby. [[#15557](https://github.com/OpenRA/OpenRA/pull/15557)]
 * Fixed infantry not using the correct death voices. [[#15417](https://github.com/OpenRA/OpenRA/pull/15417)]
 * Fixed the AI not recovering idle harvesters. [[#15440](https://github.com/OpenRA/OpenRA/pull/15440)]
 * Fixed infantry showing multiple overlapping sprites in the map editor. [[#15495](https://github.com/OpenRA/OpenRA/pull/15495)]
