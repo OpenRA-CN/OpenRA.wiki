@@ -2,7 +2,7 @@
 
 1. [Register](https://forum.openra.net/ucp.php?mode=register) an account on https://forum.openra.net
 2. Login
-3. Go to "User Control Panel" (Click on the little dropdown-arrow next to Privat Messages and your Username)
+3. Go to "[User Control Panel](https://forum.openra.net/ucp.php)" (Click on the little dropdown-arrow next to Privat Messages and your Username)
 4. Click on the "OpenRA Profile"-tab (comes after the Privacy-Tab)
 5. Here you see the "Add authentication key"-Section (you have to copy paste the authentication key that you can obtain when starting Openra and trying to login ingame.
 Just paste the Key right into this section and click submit.
