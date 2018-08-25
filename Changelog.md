@@ -5,7 +5,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 **General Improvements**
 ------------------------
-* Generalized dedicated server auth settings and added a glyph to the server list. [[#15504](https://github.com/OpenRA/OpenRA/pull/15504)]
+* Added a visual indicator for authenticated servers. [[#15504](https://github.com/OpenRA/OpenRA/pull/15504)]
 * Fixed crash when a non-admin player mouses over a bot in the lobby. [[#15557](https://github.com/OpenRA/OpenRA/pull/15557)]
 * Fixed infantry not using the correct death voices. [[#15417](https://github.com/OpenRA/OpenRA/pull/15417)]
 * Fixed the AI not recovering idle harvesters. [[#15440](https://github.com/OpenRA/OpenRA/pull/15440)]
@@ -17,18 +17,16 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed "Invalid configuration command" message when starting a singleplayer mission. [[#15483](https://github.com/OpenRA/OpenRA/pull/15483)]
 * Fixed potential download issues on Windows systems. [[#15519](https://github.com/OpenRA/OpenRA/pull/15519)]
 * Fixed server list not updating when a game starts or finishes. [[#15498](https://github.com/OpenRA/OpenRA/pull/15498)]
-* Changed malformed orders to be ignored and trigger debug notice instead of crashing. [[#15554](https://github.com/OpenRA/OpenRA/pull/15554)]
-* Removed creation of unused irc.log. [[#15428](https://github.com/OpenRA/OpenRA/pull/15428)]
 * Disabled render threading on Windows machines due to taskbar issues. [[#15465](https://github.com/OpenRA/OpenRA/pull/15465), [#15550](https://github.com/OpenRA/OpenRA/pull/15550)]
 * Reverted addition of Restart button for multiplayer replays due to crashes. [[#15506](https://github.com/OpenRA/OpenRA/pull/15506)]
 * Reverted RA/TD sprite format memory optimization due to visual glitches. [[#15470](https://github.com/OpenRA/OpenRA/pull/15470)]
 * Reverted support for edge scrolling while an "inverted" drag scroll movement is in progress. [[#15535](https://github.com/OpenRA/OpenRA/pull/15535)]
 
 **Red Alert**
+* Added support for installing assets from community-patched Origin versions of 'The Ultimate Collection'. [[#15488](https://github.com/OpenRA/OpenRA/pull/15488)]
 * Fixed tiling and decoration owner on several maps. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409), [#15457](https://github.com/OpenRA/OpenRA/pull/15457)]
 * Fixed death animations of Einstein, Delphi and Dr. Chan. [[#15473](https://github.com/OpenRA/OpenRA/pull/15473)]
 * Fixed mission crashes due to name clashes between actor names and Lua API namespace. [[#15481](https://github.com/OpenRA/OpenRA/pull/15481)]
-* Fixed issue with asset installation from Origin version of 'The Ultimate Collection'. [[#15488](https://github.com/OpenRA/OpenRA/pull/15488)]
 * Fixed vehicle husk positions not correctly updating when Chronoshifted. [[#15505](https://github.com/OpenRA/OpenRA/pull/15505)]
 * Fixed vehicles not returning after the Chronoshift duration has elapsed. [[#15509](https://github.com/OpenRA/OpenRA/pull/15509)]
 * <a name="ra-balance-changes"></a>Balance changes [[#15500](https://github.com/OpenRA/OpenRA/pull/15500)]
@@ -39,15 +37,18 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed one of Fremen's death animations displaying Sardaukar run frames. [[#15418](https://github.com/OpenRA/OpenRA/pull/15418)]
 
 **Tiberian Dawn**
-* Fixed decoration owner on several maps. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409), [#15457](https://github.com/OpenRA/OpenRA/pull/15457), [#15463](https://github.com/OpenRA/OpenRA/pull/15463)]
+* Added support for installing assets from community-patched Origin versions of 'The Ultimate Collection'. [[#15488](https://github.com/OpenRA/OpenRA/pull/15488)]
+* Fixed several map issues. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409), [#15457](https://github.com/OpenRA/OpenRA/pull/15457), [#15463](https://github.com/OpenRA/OpenRA/pull/15463)]
 * Fixed mission crashes due to name clashes between actor names and Lua API namespace. [[#15481](https://github.com/OpenRA/OpenRA/pull/15481)]
-* Fixed issue with asset installation from Origin version of 'The Ultimate Collection'. [[#15488](https://github.com/OpenRA/OpenRA/pull/15488)]
 
 **Engine/Modding/Utility/Scripts**
 * Added Engine.SupportDir argument. [[#15514](https://github.com/OpenRA/OpenRA/pull/15514)]
-* Fixed compiler warnings on linux. [[#15558](https://github.com/OpenRA/OpenRA/pull/15558)]
+* Improved server support for black- and white-listing player accounts. [[#15504](https://github.com/OpenRA/OpenRA/pull/15504)]
+* Fixed several compiler warnings on linux. [[#15558](https://github.com/OpenRA/OpenRA/pull/15558)]
 * Fixed `GivesExperienceModifier` not working. [[#15528](https://github.com/OpenRA/OpenRA/pull/15528)]
-* Fixed typo in `DefineGroundCorpseDefault` update rule. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409)]
+* Fixed a typo in `DefineGroundCorpseDefault` update rule. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409)]
+* Fixed a crash and added a warning on truncated orders. [[#15554](https://github.com/OpenRA/OpenRA/pull/15554)]
+* Removed creation of unused irc.log. [[#15428](https://github.com/OpenRA/OpenRA/pull/15428)]
 * Removed leftover references to removed ExternalPort from scripts. [[#15458](https://github.com/OpenRA/OpenRA/pull/15458)]
 
 **Packaging**
