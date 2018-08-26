@@ -31,6 +31,13 @@
 * ![gold](http://i.imgur.com/P1sxEnN.png) ![netherland](http://i.imgur.com/qfjyKAh.png
 ) Gatekeeper
 
+**[RA - Oct 21st 2017, Kochevnik's RA Cup](https://forum.openra.net/viewtopic.php?f=82&t=20274&hilit=russian+Cup)**
+* Version: release-20171014
+* Players: 7
+* Prizes: 2070 R
+* Bracket: https://goodgame.ru/cup/5992/grid/winners/
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![uk](http://i.imgur.com/Puzr2vd.png) Happy
+
 **[RA - March-June 2017, 1v1 Red Alert Global League (RAGL) Season 4](https://forum.openra.net/viewtopic.php?f=82&t=20271)**
 * Support: Blackened, .1, netnazgul
 * Version: release-20170527, release-20171014
