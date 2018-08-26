@@ -1,8 +1,8 @@
 
 **[RA - April-June 2018, 1v1 Red Alert Global League (RAGL) Season 5](http://ragl.org/glforum/topic/the-official-rulebook-season-5/#postid-22)**
 * Support: Blackened, .1, netnazgul
-* Version: release-20171014
-* Players: 25
+* Version: release-20180307
+* Players: 48
 * Prizes: $350
 * ![master](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Barf
 
