@@ -1,3 +1,11 @@
+
+**[RA - April-June 2018, 1v1 Red Alert Global League (RAGL) Season 5](http://ragl.org/glforum/topic/the-official-rulebook-season-5/#postid-22)**
+* Support: Blackened, .1, netnazgul
+* Version: release-20171014
+* Players: 25
+* Prizes: $350
+* ![master](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Barf
+
 **[RA - Feb 10 2018 - Foretaste Tournament](https://forum.openra.net/viewtopic.php?f=82&t=20424)**
 * Version: playtest-20180208
 * Cast: [Lorrydriver](https://www.twitch.tv/lorrydriverora), [FiveAces](https://www.youtube.com/user/CovertFlobert)
