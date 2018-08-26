@@ -17,7 +17,7 @@
 * Version: release-20171014
 * Cast: [Netnazgul](https://www.twitch.tv/videos/220643521)
 * Players: 8
-* Bracket (https://challonge.com/UOE_S)
+* Bracket: https://challonge.com/UOE_S
 * Prizes: $90
 * ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) ZXGanon
 
