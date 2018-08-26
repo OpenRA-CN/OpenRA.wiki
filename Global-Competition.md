@@ -13,10 +13,20 @@
 * Prizes: $325
 * ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Smitty
 
+**[RA - Jan 20 2018 - SirCakealot's UOE Tournament
+(https://forum.openra.net/viewtopic.phpf=82&t=20393&hilit=UOE+tournament)**
+* Version: release-20171014
+* Cast: [Netnazgul](https://www.twitch.tv/videos/220643521)
+* Players: 8
+* Bracket (https://challonge.com/UOE_S)
+* Prizes: $90
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) ZXGanon
+
 **[TD - Jan 15th 2018 - 1v1 League](https://forum.openra.net/viewtopic.php?f=82&t=20371)**
 * Version: release-20171014
 * Cast: [ZxGanon](https://www.twitch.tv/zxganon_)
 * Co-casters: Borgmo
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) ZXGanon
 
 **[RA - Nov 18th 2017, NoobMapMaker's The Dark Tournament](https://forum.openra.net/viewtopic.php?f=82&t=20354)**
 * [Mirror (contains all maps, replays and forum thread copies)](http://openra.mine.nu/mIRROR/ora_replays/The_Dark_Tournament/)
