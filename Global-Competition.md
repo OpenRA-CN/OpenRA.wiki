@@ -21,10 +21,11 @@
 * Prizes: $90
 * ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) ZXGanon
 
-**[TD - Jan 15th 2018 - 1v1 League](https://forum.openra.net/viewtopic.php?f=82&t=20371)**
-* Version: release-20171014
-* Cast: [ZxGanon](https://www.twitch.tv/zxganon_)
-* Co-casters: Borgmo
+**[TD - Jan 15th - May 14th 2018 - Tiberian Dawn Global League (TDGL)](https://forum.openra.net/viewtopic.php?f=82&t=20371)**
+* Version: release-20171014 (Finals used customized maps to balance APC´s)
+* Cast: [SoScared](https://www.twitch.tv/soscared), [ZxGanon](https://www.twitch.tv/zxganon_)
+* Players: 24
+* Prizes: $70
 * ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) ZXGanon
 
 **[RA - Nov 18th 2017, NoobMapMaker's The Dark Tournament](https://forum.openra.net/viewtopic.php?f=82&t=20354)**
