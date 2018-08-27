@@ -48,6 +48,14 @@
 * Bracket: https://goodgame.ru/cup/5992/grid/winners/
 * ![gold](http://i.imgur.com/P1sxEnN.png) ![uk](http://i.imgur.com/Puzr2vd.png) Happy
 
+**[TD - July 10th 2018 - TD Prototype Swiss Tournament](https://forum.openra.net/viewtopic.php?f=82&t=20188&p=303293&hilit=doomsday#p303293)**
+* Version: release-20170527
+* Cast: [ZxGanon](https://www.twitch.tv/zxganon_)
+* Players: 11
+* Bracket: https://challonge.com/UOE_S
+* Prizes: Honor
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Borgmo
+
 **[RA - March-June 2017, 1v1 Red Alert Global League (RAGL) Season 4](https://forum.openra.net/viewtopic.php?f=82&t=20271)**
 * Support: Blackened, .1, netnazgul
 * Version: release-20170527, release-20171014
