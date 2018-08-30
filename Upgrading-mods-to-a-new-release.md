@@ -1,3 +1,5 @@
+Please consult our [ModSDK wiki](https://github.com/OpenRA/OpenRAModSDK/wiki/Updating-to-a-new-SDK-or-Engine-version) for the most recent set of instructions. The list below will not be updated anymore.
+
 ## release-20151224 to release-20160508
 
 **Note:** The last parameter (20151224 in this case) is the old version you want to upgrade *from*. It can be any date in between, but not earlier than 20151224.
