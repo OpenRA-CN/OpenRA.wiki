@@ -43,3 +43,6 @@ Create the file `motd.txt` in the OpenRA Support Directory:
 
 ### Problems
 Search for dedicated server related [bug reports](https://github.com/OpenRA/OpenRA/labels/Dedicated).
+
+### AWS EC2 server
+https://gist.github.com/bryanwieger/eeba368453ffd6a67eb8aca43a696f2c
