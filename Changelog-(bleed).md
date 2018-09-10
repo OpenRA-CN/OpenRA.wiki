@@ -24,6 +24,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed crash when `RallyPoint` doesn't define a Palette (even though it's unused when Image is disabled). [[#15530](https://github.com/OpenRA/OpenRA/pull/15530)]
 * Fixed aircraft landing issue on elevated terrain. [[#15459](https://github.com/OpenRA/OpenRA/pull/15459)]
 * Fixed a crash when multipile `INotifyBlockingMove` interfaces were used with the `EjectOnDeath` property of `Cargo`. [[#15510](https://github.com/OpenRA/OpenRA/pull/15510)]
+* Fixed `LeavesTrails` being disabled when no `TerrainTypes` are defined. [[#15601](https://github.com/OpenRA/OpenRA/pull/15601)]
 * Added `player.GetActorsByTypes` lua function. [[#15446](https://github.com/OpenRA/OpenRA/pull/15446)]
 * Added support for horizontally aligning SupportPowersWidget. [[#15471](https://github.com/OpenRA/OpenRA/pull/15471)]
 * Added a description for `Buildable.BuildPaletteOrder`. [[#15599](https://github.com/OpenRA/OpenRA/pull/15599)]
