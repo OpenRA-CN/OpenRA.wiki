@@ -1,10 +1,17 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+**Next Release**
+-----------------
+
+**Red Alert**
+-------
+* Fixed the AI not building airfields as Ukraine. [[#15598](https://github.com/OpenRA/OpenRA/pull/15598)]
+
 **Playtest 20180825**
 -----------------
 
 **General Improvements**
-------------------------
+-------
 * Added a visual indicator for authenticated servers. [[#15504](https://github.com/OpenRA/OpenRA/pull/15504)]
 * Fixed crash when a non-admin player mouses over a bot in the lobby. [[#15557](https://github.com/OpenRA/OpenRA/pull/15557)]
 * Fixed infantry not using the correct death voices. [[#15417](https://github.com/OpenRA/OpenRA/pull/15417)]
@@ -23,6 +30,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Reverted support for edge scrolling while an "inverted" drag scroll movement is in progress. [[#15535](https://github.com/OpenRA/OpenRA/pull/15535)]
 
 **Red Alert**
+-------
 * Added support for installing assets from community-patched Origin versions of 'The Ultimate Collection'. [[#15488](https://github.com/OpenRA/OpenRA/pull/15488)]
 * Fixed tiling and decoration owner on several maps. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409), [#15457](https://github.com/OpenRA/OpenRA/pull/15457)]
 * Fixed death animations of Einstein, Delphi and Dr. Chan. [[#15473](https://github.com/OpenRA/OpenRA/pull/15473)]
@@ -34,14 +42,17 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * Removed 2nd passenger slot from Ranger
 
 **Dune 2000**
+-------
 * Fixed one of Fremen's death animations displaying Sardaukar run frames. [[#15418](https://github.com/OpenRA/OpenRA/pull/15418)]
 
 **Tiberian Dawn**
+-------
 * Added support for installing assets from community-patched Origin versions of 'The Ultimate Collection'. [[#15488](https://github.com/OpenRA/OpenRA/pull/15488)]
 * Fixed several map issues. [[#15409](https://github.com/OpenRA/OpenRA/pull/15409), [#15457](https://github.com/OpenRA/OpenRA/pull/15457), [#15463](https://github.com/OpenRA/OpenRA/pull/15463)]
 * Fixed mission crashes due to name clashes between actor names and Lua API namespace. [[#15481](https://github.com/OpenRA/OpenRA/pull/15481)]
 
 **Engine/Modding/Utility/Scripts**
+-------
 * Added Engine.SupportDir argument. [[#15514](https://github.com/OpenRA/OpenRA/pull/15514)]
 * Improved server support for black- and white-listing player accounts. [[#15504](https://github.com/OpenRA/OpenRA/pull/15504)]
 * Fixed several compiler warnings on linux. [[#15558](https://github.com/OpenRA/OpenRA/pull/15558)]
