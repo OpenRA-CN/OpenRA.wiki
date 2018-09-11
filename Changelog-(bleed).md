@@ -15,6 +15,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Tiberian Dawn**
 -------
+* Fixed the menu/exit fade effect for paused replays. [[#15597](https://github.com/OpenRA/OpenRA/pull/15597)]
 
 **Dune 2000**
 -------
