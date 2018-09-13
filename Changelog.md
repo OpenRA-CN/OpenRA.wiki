@@ -6,6 +6,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Red Alert**
 -------
 * Fixed the AI not building airfields as Ukraine. [[#15598](https://github.com/OpenRA/OpenRA/pull/15598)]
+* Fixed dogs dieing due to grenadier explosion. [[#15594](https://github.com/OpenRA/OpenRA/pull/15594)]
 
 **Playtest 20180825**
 -----------------
