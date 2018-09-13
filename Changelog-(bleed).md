@@ -6,6 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **General Improvements**
 -------
 * Fixed that aircraft pause rearming when given a stop order. [[#15363](https://github.com/OpenRA/OpenRA/pull/15363)]
+* Fixed progress message when download size is missing. [[#15588](https://github.com/OpenRA/OpenRA/pull/15588)]
 * Added support for queuing deploy orders from the command bar. [[#15596](https://github.com/OpenRA/OpenRA/pull/15596)]
 * Improved performance. [[#15413](https://github.com/OpenRA/OpenRA/pull/15413)]
 
