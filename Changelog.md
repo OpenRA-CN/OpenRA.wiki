@@ -286,7 +286,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Removed support for the RA2 .bag file. [[#15037](https://github.com/OpenRA/OpenRA/pull/15037)]
 * Removed obsolete `CheckDeathTypes` lint rule. [[#15210](https://github.com/OpenRA/OpenRA/pull/15210)]
 * Removed redundant explicit `ScanRadius` parameters. [[#14742](https://github.com/OpenRA/OpenRA/pull/14742)]
-* Improved/de-duplicated/modularized some code in `HackyAI` in preparation for future improvements. [[#14685](https://github.com/OpenRA/OpenRA/pull/14685), [#14889](https://github.com/OpenRA/OpenRA/pull/14889)]
+* Improved/de-duplicated/modularized some code in `HackyAI` in preparation for future improvements. [[#14685](https://github.com/OpenRA/OpenRA/pull/14685), [#14889](https://github.com/OpenRA/OpenRA/pull/14889), [#15607](https://github.com/OpenRA/OpenRA/pull/15607)]
 
 **Dedicated Server**
 -------
