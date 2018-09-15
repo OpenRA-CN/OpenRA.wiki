@@ -21,6 +21,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Dune 2000**
 -------
+* Made concrete destructible. [[#15610](https://github.com/OpenRA/OpenRA/pull/15610)]
 
 **Engine/Modding**
 -------
