@@ -1,4 +1,4 @@
-OpenRA loads native RA/CnC palettes which are a list of 256 colors in the [Westwood PAL format](http://freecnc.org/dev/pal-format/).
+OpenRA loads native RA/CnC palettes which are a list of 256 colors in the [Westwood PAL format](https://web.archive.org/web/20070831084023/http://freecnc.org/dev/pal-format/).
 
 Certain color indices have hard-coded meanings as transparent or shadow colors. Index 0 is always mapped to transparent. The color (index) that is mapped to transparency can be custom defined in `system.yaml`.
 
