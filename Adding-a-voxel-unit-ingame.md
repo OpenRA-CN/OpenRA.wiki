@@ -1,48 +1,58 @@
-This guide was created 2013-09-09 and works for the 2013-0908 release.
+This guide was created 2013-09-09 and works for the 20180307 release.
 
-This will be a step by step in depth guide on how to add a voxel unit to your game. As with all my guides i recommend using Notepad++ to edit the yaml file. I will not write a guide how you make a voxel, just how you add a finished voxel into the game. In this guide i will add a voxel Apache helicopter and we will add it to a mod based on Red Alert.
+This will be a step by step in depth guide on how to add a voxel unit to your game. As with all my guides I recommend using Notepad++ to edit the yaml file. I will not write a guide how you make a voxel, just how you add a finished voxel into the game. In this guide, I will add a voxel Apache helicopter and we will add it to a mod based on Red Alert.
 
 The files we will edit are.
 
 * A unit yaml file (i.ex. rules/aircraft.yaml)
 * A Sequence yaml file (i.ex. sequences/aircraft.yaml)
 * voxels.yaml (i.ex. sequences/voxels.yaml)
-* system.yaml
+* palettes.yaml
 * mod.yaml
 
 All these files should be added to the mod.yaml file. Otherwise our game will crash when we try out the unit.
 
-# unit.yaml
-Before we start editing our unit (i.ex. our helicopter) we need to add the voxel to the game. Put the finished vxl into the bits folder. we also need a cameo (icon) for our unit, it should be named the same as the unit with icon writen at the end.
+# Unit Files
+Before we start editing our unit (i.ex. our helicopter) we need to add the voxel to the game. Put the finished vxl into the bits folder. We also need a cameo (icon) for our unit, it should be named the same as the unit with icon writen at the end.  Finally, we need color palette files so the unit and cameo can be colored properly.
 
 Example:
-* Apache.vxl
-* Apache.hva
-* Apacheicon.shp
+* apache.vxl
+* apache.hva
+* apchicon.shp
+* unittem.pal
+* cameo.pal
 
-Lets start with the code for the unit. Open up our unit yaml file, in this example we would open the aircraft.yaml inside the rules folder. For simplicity you can just add this code at the bottom of the file, The most important part is that the name APACHE is the same name as the voxel.
+All of the above files can be found in the Tiberian Sun content files.  You will need to place these in the bits/ directory of your RA installation so the game can load them.
+
+# Unit YAML
+Lets start with the code for the unit. Open up our unit yaml file, in this example we would open the aircraft.yaml inside the rules folder. For simplicity you can just add this code at the bottom of the file. The most important part is that the name APACHE is the same name as the voxel.
 
 ```yaml
 APACHE:
 	Inherits: ^Helicopter
+	-SpawnActorOnDeath:
+	-WithShadow:
+	-WithFacingSpriteBody:
 	Valued:
 		Cost: 2000
 	Tooltip:
 		Name: Apache Longbow
-		Description: Gunship armed with Missiles.\n  Strong vs Tanks\n  Weak vs Infantry
 	Buildable:
-		Queue: Air
+		Queue: Aircraft
+		BuildAtProductionType: Helicopter
 		BuildPaletteOrder: 20
+		IconPalette: tscameo
 		Prerequisites: hpad, atek
+		Description: Helicopter gunship armed\nwith dual chainguns.\n  Strong vs Infantry, Light armor\n  Weak vs Tanks, Aircraft
 		Owner: allies
 	Selectable:
 		Bounds: 30,24
-	Helicopter:
+	Aircraft:
 		RearmBuildings: hpad
 		LandWhenIdle: false
-		InitialFacing: 20
-		ROT: 4
-		Speed: 16
+		InitialFacing: 224
+		TurnSpeed: 4
+		Speed: 112
 	Health:
 		HP: 200
 	Armor:
@@ -57,15 +67,20 @@ APACHE:
 		LocalOffset: 0,213,-85
 	AttackHeli:
 		FacingTolerance: 20
-	LimitedAmmo:
-		Ammo: 12
-		PipCount: 4
+	AmmoPool:
+		Ammo: 24
+		PipCount: 6
+		ReloadDelay: 8
+		AmmoCondition: ammo
 	AutoTarget:
-	WithRotor:
+	WithIdleOverlay@ROTORAIR:
+		Sequence: rotor
 		Offset: 85,0,384
+	BodyOrientation:
+		QuantizedFacings: 0
 	RenderSprites:
 	RenderVoxels:
-		PlayerPalette:tibsun
+		PlayerPalette: tibsun
 		Scale: 8
 		LightAmbientColor: 0.2, 0.2, 0.2
 		LightDiffuseColor: 0.6, 0.6, 0.6
@@ -75,7 +90,7 @@ APACHE:
 It's important that the code name of the unit is the same name as the voxel. Thats it for the unit, you might need to play around with the Scale trait to get your unit in the right size, and play around with the rotor offset to get the rotor(s) in the correct position. Everything else here should be straight forward. If something is unclear you can always check my [creating a new unit guide here](https://github.com/OpenRA/OpenRA/wiki/Creating-a-new-unit).
 
 ### What have we accomplished?
-Added the base code for the unit. What building does ited, how much should it cost, what weapon to use et.c.
+Added the base code for the unit. Which building does it come from, how much should it cost, what weapon to use et.c.  We also disabled some inherited traits (WithShadow, WithFacingSpriteBody) that expect the unit to use sprites.
 
 Save the file and close it down. Time to move on.
 
@@ -86,7 +101,7 @@ We need to add this line of code inside the aircraft.yaml (at the top, bottom or
 
 ```yaml
 apache:
-	icon: apacheicon
+	icon: apchicon
 		Start: 0
 	rotor: lrotor
 		Start: 0
@@ -97,7 +112,7 @@ apache:
 ```
 
 ### What have we accomplished?
-Added the icon (cameo) for our unit and gaved it a rotor so it wont look stupid when it flies. :)
+Added the icon (cameo) for our unit and gave it a rotor so it wont look stupid when it flies. :)
 
 Save the aircraft.yaml file in sequences and close it down. Lets head on.
 
@@ -127,67 +142,60 @@ We just made the game understand that our helicopter is a voxel and not a shp. I
 
 Save and close `voxels.yaml` down. It's time to move on.
 
-# System YAML
-The absolute first thing we will do is to insert the palette under the player: trait. Right after Player: insert this code:
+# Palettes YAML
+The absolute first thing we will do is to insert the palette under the ^Palettes: trait. Insert this code:
 
 ```yaml
+PaletteFromFile@tibsun:
+	Name: tibsun
+	Filename: unittem.pal
+	ShadowIndex: 4
+	AllowModifiers: false
+VoxelNormalsPalette@normals:
+	Name: normals
+	Type: TiberianSun
+PaletteFromFile@tscameo:
+	Name: tscameo
+	Filename: cameo.pal
+	AllowModifiers: false
 PlayerColorPalette@tibsun:
 	BasePalette: tibsun
 	BaseName: tibsun
 	RemapIndex: 16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31
 ```
 
-Your code should look something like something like this in system.yaml (From the beginning of the file):
+Your code should look something like this in palettes.yaml (From the beginning of the file):
 
 ```yaml
-Player:
+^Palettes:
+	PaletteFromFile@tibsun:
+		Name: tibsun
+		Filename: unittem.pal
+		ShadowIndex: 4
+		AllowModifiers: false
+	VoxelNormalsPalette@normals:
+		Name: normals
+		Type: TiberianSun
+	PaletteFromFile@tscameo:
+		Name: tscameo
+		Filename: cameo.pal
+		AllowModifiers: false
 	PlayerColorPalette@tibsun:
 		BasePalette: tibsun
 		BaseName: tibsun
 		RemapIndex: 16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31
-	TechTree:
-	ClassicProductionQueue@Building:
-		Type: Building
+	PaletteFromFile@player:
+		Name: player
+		Filename: temperat.pal
+		ShadowIndex: 4
 ```
-
-Okay, open up system.yaml inside the rules folder. inside this file search for "Country@0". Depending on what game the first country will be diffrent for RA it would be Allies. Above this post this little bit of code in.
-
-```yaml
-PaletteFromFile@tibsun:
-	Name: tibsun
-	Filename: unittem.pal
-	ShadowIndex: 4
-	AllowModifiers: false
-VoxelNormalsPalette@normals:
-	Name: normals
-	Type: TiberianSun
-```
-
-Your code should look like this when its done.
-
-```yaml
-PaletteFromFile@tibsun:
-	Name: tibsun
-	Filename: unittem.pal
-	ShadowIndex: 4
-	AllowModifiers: false
-VoxelNormalsPalette@normals:
-	Name: normals
-	Type: TiberianSun
-Country@0:
-	Name: Allies
-	Race: allies
-Country@1:
-	Name: Soviet
-	Race: soviet
-```
-
-As long as this code is under the world: trait you should be good, by putting the code right above the first country it will be in the very end of the palette code under the world: trait.
 
 ### What have we accomplished?
-We fixed the normals palette so your voxel unit wont turn up colored like a rainbow... And thats a good thing.
+We added the unit color palette from Tiberan Sun and fixed the normals palette so your voxel unit wont turn up colored like a rainbow... And thats a good thing.  
 
-Lets save the system.yaml file and close it down. Almost done here.
+We also added the cameo color palette from Tiberian Sun so that the unit cameo would be colored properly.  You can read more about palettes [here](https://github.com/OpenRA/OpenRA/wiki/Palettes-and-Remaps).
+
+Lets save the palettes.yaml file and close it down. Almost done here.
 
 # Mod.yaml
 The Mod.yaml file is a very important file, the game reads this and the file tells the game what files to read, so you need to add all the files that are new. Search after sequences, something like this should pop up:
@@ -208,6 +216,11 @@ Create this under sequences but above cursors:
 ```yaml
 VoxelSequences:
 	mods/yormod/sequences/voxels.yaml
+```
+You will also need to change ModelSequenceFormat to support voxels.
+
+```yaml
+ModelSequenceFormat: VoxelModelSequence
 ```
 
 ### What have we accomplished?
