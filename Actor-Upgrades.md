@@ -4,130 +4,158 @@ The actor upgrades system is a collection of traits and other objects that can b
 * Upgrade sources that can send messages to an actor in order to activate or deactivate upgrades.  Upgrade levels can be permanent, timed, or added/removed based on a specific event.
 Existing upgrade sources include:
   * Veterancy, via the `GainsExperience` trait.
-  * Global prerequisites, via the `GlobalUpgradable` trait.
-  * Support powers, via the `GrantUpgradePower` power.
-  * Crates, via the `GrantUpgradeCrateEffect` crate effect.
-  * Proximity to another actor, via the `UpgradeActorsNear` trait on the source actor.
-  * Deploying, via the `DeployToUpgrade` trait.
-* The `UpgradeManager` trait on each actor tracks these upgrade events and then notifies the upgrade consuming traits.  There is also a `GlobalUpgradeManager` trait that must be included on the player actor if you wish to use `GlobalUpgradable` sources.
-* Upgrade consumers respond to these events and activate additional functionality or apply attribute modifiers.  Traits that define a `UpgradeTypes` property (see [full traits list](https://github.com/OpenRA/OpenRA/wiki/Traits)) can consume upgrade events. The `UpgradeMinEnabledLevel` defines the minimum aggregate upgrade level of the upgrades in the `UpgradeTypes` property for the trait to be enabled. The `UpgradeMaxEnabledLevel` defines the maximum aggregate upgrade level of the upgrades in the `UpgradeTypes` property that enables the trait with higher levels disabling it if they are accepted. The `UpgradeMaxAcceptedLevel` defines the maximum aggregate upgrade level of the upgrades in the `UpgradeTypes` property accepted by the trait with higher levels ignored.
+  * Global prerequisites, via the `GrantConditionOnPrerequisite` trait.
+  * Support powers, via the `GrantExternalConditionPower` power.
+  * Crates, via the `GrantExternalConditionCrateAction` crate effect.
+  * Proximity to another actor, via the `ProximityExternalCondition` trait on the source actor.
+  * Deploying, via the `GrantConditionOnDeploy` trait.
+* The `ConditionManager` trait on each actor tracks these upgrade events and then notifies the upgrade consuming traits.  There is also a `GrantConditionOnPrerequisiteManager` trait that must be included on the player actor if you wish to use `GrantConditionOnPrerequisite` sources.
+* Upgrade consumers respond to these events and activate additional functionality or apply attribute modifiers.  Traits that define a `RequiresCondition` property (see [full traits list](https://github.com/OpenRA/OpenRA/wiki/Traits)) can consume upgrade events.
 
 ### Examples
-> Note: These examples are outdated and do not work with release-20160508.
+> Note: These examples work with release-20180307
 
 #### Iron Curtain
 The Iron Curtain in the Red Alert mod is now implemented using upgrades.
 
 The Iron Curtain structure (`IRON` in mods/ra/rules/structures.yaml) defines an upgrade source that activates the `invulnerability` upgrade on targeted actors:
 ```yaml
-GrantUpgradePower@IRONCURTAIN:
+GrantExternalConditionPower@IRONCURTAIN:
+	PauseOnCondition: disabled
 	Icon: invuln
-	ChargeTime: 120
+	ChargeInterval: 3000
 	Description: Invulnerability
 	LongDesc: Makes a group of units invulnerable\nfor 20 seconds.
 	Duration: 500
-	SelectTargetSound: slcttgt1.aud
-	InsufficientPowerSound: nopowr1.aud
-	BeginChargeSound: ironchg1.aud
-	EndChargeSound: ironrdy1.aud
+	SelectTargetSpeechNotification: SelectTarget
+	InsufficientPowerSpeechNotification: InsufficientPower
+	BeginChargeSpeechNotification: IronCurtainCharging
+	EndChargeSpeechNotification: IronCurtainReady
 	DisplayRadarPing: True
-	Upgrades: invulnerability
+	Condition: invulnerability
+	OnFireSound: ironcur9.aud
 ```
 
-The invulnerability effect is implemented using three upgrade consumers defined on the `^Vehicle`, `^Tank`, and `^Building` defaults (in mods/ra/rules/defaults.yaml).
+The invulnerability effect is implemented using an upgrade consumer defined on the `^IronCurtainable` default (in mods/ra/rules/defaults.yaml).
 ```yaml
-UpgradeOverlay@IRONCURTAIN:
-	UpgradeTypes: invulnerability
-	UpgradeMinEnabledLevel: 1
-InvulnerabilityUpgrade@IRONCURTAIN:
-	UpgradeTypes: invulnerability
-	UpgradeMinEnabledLevel: 1
-TimedUpgradeBar:
-	Upgrade: invulnerability
+^IronCurtainable:
+	WithColoredOverlay@IRONCURTAIN:
+		RequiresCondition: invulnerability
+	DamageMultiplier@IRONCURTAIN:
+		RequiresCondition: invulnerability
+		Modifier: 0
+	TimedConditionBar:
+		Condition: invulnerability
+	ExternalCondition@INVULNERABILITY:
+		Condition: invulnerability
 ```
 
-The `UpgradeOverlay` trait produces the red overlay color for invulnerable units.  A different overlay color can be used by adding a `Palette: mypalettename` propery and defining a new palette type in world.yaml.
+The `WithColoredOverlay` trait produces the red overlay color for invulnerable units.  A different overlay color can be used by adding a `Palette: mypalettename` propery and defining a new palette type in palettes.yaml.
 
-The `InvulnerabilityUpgrade` trait grants the actual invulnerability effect.  This trait is also used in the Red Alert shellmap to prevent the Allied base from being destroyed.
+The `DamageMultiplier` trait grants the actual invulnerability effect.  This trait is also used in the Red Alert shellmap to prevent the Allied base from being destroyed.
 
-The `TimedUpgradeBar` trait displays the bar that shows the remaining effect time.  The color of the bar can be changed by defining a `Color` property.
+The `TimedConditionBar` trait displays the bar that shows the remaining effect time.  The color of the bar can be changed by defining a `Color` property.
 
 #### Stealth Generator
 
 The Stealth Generator in the Tiberian Sun mod (`NASTLH` in mods/ts/rules/structures.yaml) defines a proximity upgrade source that activates the `cloakgenerator` upgrade on actors within a range of 12 cells:
 ```yaml
-UpgradeActorsNear:
-	Upgrades: cloakgenerator
-	Range: 12c0
-	EnableSound: cloak5.aud
-	DisableSound: cloak5.aud
-	AffectsParent: true
 WithRangeCircle:
 	Range: 12c0
 	Type: cloakgenerator
 ```
 
+```yaml
+ProximityExternalCondition:
+	RequiresCondition: !disabled
+	Condition: cloakgenerator
+	Range: 12c0
+	EnableSound: cloak5.aud
+	DisableSound: cloak5.aud
+	AffectsParent: true
+```
+
 The `AffectsParent` property allows the upgrade to be granted to the stealth generator actor itself.
 The `WithRangeCircle` trait draws the range circle around the actor.
 
-Each of the base default types in mods/ts/rules/defaults.yaml includes a cloak trait definition:
+Each of the base default type `^Cloakable` in mods/ts/rules/defaults.yaml includes a cloak trait definition:
 ```yaml
-Cloak@CLOAKGENERATOR:
-	UpgradeTypes: cloakgenerator
-	UpgradeMinEnabledLevel: 1
-	InitialDelay: 0
-	CloakDelay: 90
+^Cloakable:
+	Cloak@EXTERNALCLOAK:
+		RequiresCondition: cloakgenerator || crate-cloak
+		InitialDelay: 0
+		CloakDelay: 90
+		IsPlayerPalette: true
+		CloakSound: cloak5.aud
+		UncloakSound: cloak5.aud
+		UncloakOn: Attack, Unload, Infiltrate, Demolish, Damage, Heal
+	ExternalCondition@CLOAKGENERATOR:
+		Condition: cloakgenerator
+	ExternalCondition@CRATE-CLOAK:
+		Condition: crate-cloak
 ```
+
+All cloakable actors inherit this base type.
 
 #### EMP Weapons
 
-The EMP weapons in the Tiberian Sun mod are implemented using a warhead upgrade source.  The `EMPulseCannon` weapon in mods/ts/weapons.yaml defines:
+The EMP weapons in the Tiberian Sun mod are implemented using a warhead upgrade source.  The `EMPulseCannon` weapon in mods/ts/superweapons.yaml defines:
 ```yaml
 EMPulseCannon:
 	ReloadDelay: 100
-	Range: 10c0
-	Report: PLSECAN2.AUD
+	Range: 40c0
+	Report: plsecan2.aud
 	Projectile: Bullet
 		Speed: 425
-		High: yes
+		Blockable: false
 		Shadow: true
-		Angle: 62
+		LaunchAngle: 62
 		Image: pulsball
-	Warhead@2Eff: CreateEffect
-		Explosion: pulse_explosion
-# Dummy warhead to allow targeting
-	Warhead@target: SpreadDamage
-		Spread: 0
-		Damage: 0
-		ValidTargets: Vehicle
-	Warhead@emp: GrantUpgrade
-		Range: 3c0
+	Warhead@1Eff: CreateEffect
+		Explosions: pulse_explosion
+		ExplosionPalette: effect-ignore-lighting-alpha75
+		VictimScanRadius: 0
+	Warhead@emp: GrantExternalCondition
+		Range: 4c0
 		Duration: 250
-		Upgrades: empdisable
-		ValidTargets: Vehicle
+		Condition: empdisable
 ```
 
-The `GrantUpgrade` warhead enables the `empdisable` upgrade for 250 ticks (10 seconds) on any actor that defines the `Vehicle` target type within its impact range.  The `SpreadDamage` warhead is currently required for targeting purposes, but does no damage of its own.
+The `GrantExternalCondition` warhead enables the `empdisable` upgrade for 250 ticks (10 seconds) on any actor within its impact range.
 
-The `^Vehicle` and `^Tank` defaults in mods/ts/rules/defaults.yaml then define traits that implement the disabling effect:
+The `^EmpDisable:` default in mods/ts/rules/defaults.yaml then defines traits that implement the disabling effect:
 ```yaml
-UpgradeOverlay@EMPDISABLE:
-	UpgradeTypes: empdisable
-	UpgradeMinEnabledLevel: 1
-	Palette: disabled
-DisableUpgrade@EMPDISABLE:
-	UpgradeTypes: empdisable
-	UpgradeMinEnabledLevel: 1
-TimedUpgradeBar@EMPDISABLE:
-	Upgrade: empdisable
-	Color: 255,255,255
+^EmpDisable:
+	WithColoredOverlay@EMPDISABLE:
+		RequiresCondition: empdisable
+		Palette: disabled
+	TimedConditionBar@EMPDISABLE:
+		Condition: empdisable
+		Color: FFFFFF
+	WithIdleOverlay@EMPDISABLE:
+		Sequence: emp-overlay
+		Palette: effect
+		RequiresCondition: empdisable
+		ShowToEnemies: true
+		ZOffset: 512
+	PowerMultiplier@EMPDISABLE:
+		RequiresCondition: empdisable
+		Modifier: 0
+	ExternalCondition@EMPDISABLE:
+		Condition: empdisable
 ```
 
-The `UpgradeOverlay` trait produces the disabled overlay effect by changing the default palette.
-The `DisableUpgrade` trait prevents the actor from being able to move or attack.
-The `TimedUpgradeBar` trait displays the remaining duration as a white bar.
+The `WithColoredOverlay` trait produces the disabled overlay effect by changing the default palette.
+The `TimedConditionBar` trait displays the remaining duration as a white bar.
+The `empdisable` condition is used to conditionally disable the `Mobile` and `Attack*` traits in various actors.  For example in the `^Cyborg` base trait:
+```yaml
+Mobile:
+	RequiresCondition: !empdisable
+```
 
 #### Switching Weapons / Purchasable upgrades
+
+> Note: This example is outdated and needs to be reworked.
 
 The ability to purchase upgrades and switch weapons is illustrated by adding an upgrade to the Tiberian Dawn mod that replaces the Light Tank's gun with the Obelisk laser.  This is not likely to be implemented in the default mod.
 
@@ -183,7 +211,7 @@ Armament@laser:
 	LocalOffset: 720,0,90
 ```
 
-The `GlobalUpgradable` trait acts to bridge the (global) prerequisite provided by the `ProvidesPrerequisite` trait to a (local) upgrade on the actor.
+The `GrantConditionOnPrerequisite` trait acts to bridge the (global) prerequisite provided by the `ProvidesPrerequisite` trait to a (local) upgrade on the actor.
 
 Because we are now specifying multiple `Armament`s we must distinguish them by adding different suffixes after the `@`.  These have the sole purpose of making the definitions unique (like the ModuleTag strings in the C&C Generals rules), but the game attributes no other meaning to them.
 
