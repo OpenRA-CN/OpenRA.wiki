@@ -1,7 +1,7 @@
 ### Introduction
-The actor upgrades system is a collection of traits and other objects that can be used to apply leveled modifiers to individual actors.  There are three parts to the upgrade system:
+The condition system is a collection of traits and other objects that can be used to apply modifiers to individual actors.  There are three parts to the condition system:
 
-* Upgrade sources that can send messages to an actor in order to activate or deactivate upgrades.  Upgrade levels can be permanent, timed, or added/removed based on a specific event.
+* Sources that can activate or deactivate conditions on actors.  Conditions can be permanent, timed, or added/removed based on a specific event.
 Existing upgrade sources include:
   * Veterancy, via the `GainsExperience` trait.
   * Global prerequisites, via the `GrantConditionOnPrerequisite` trait.
@@ -9,16 +9,16 @@ Existing upgrade sources include:
   * Crates, via the `GrantExternalConditionCrateAction` crate effect.
   * Proximity to another actor, via the `ProximityExternalCondition` trait on the source actor.
   * Deploying, via the `GrantConditionOnDeploy` trait.
-* The `ConditionManager` trait on each actor tracks these upgrade events and then notifies the upgrade consuming traits.  There is also a `GrantConditionOnPrerequisiteManager` trait that must be included on the player actor if you wish to use `GrantConditionOnPrerequisite` sources.
-* Upgrade consumers respond to these events and activate additional functionality or apply attribute modifiers.  Traits that define a `RequiresCondition` property (see [full traits list](https://github.com/OpenRA/OpenRA/wiki/Traits)) can consume upgrade events.
+* The `ConditionManager` trait on each actor tracks these events and then notifies the traits consuming conditions.  There is also a `GrantConditionOnPrerequisiteManager` trait that must be included on the player actor if you wish to use `GrantConditionOnPrerequisite` sources.
+* Consumers respond to these events and activate additional functionality or apply attribute modifiers.  Traits that define a `RequiresCondition` property (see [full traits list](https://github.com/OpenRA/OpenRA/wiki/Traits)) can consume conditions.
 
 ### Examples
 > Note: These examples work with release-20180307
 
 #### Iron Curtain
-The Iron Curtain in the Red Alert mod is now implemented using upgrades.
+The Iron Curtain in the Red Alert mod is now implemented using conditions.
 
-The Iron Curtain structure (`IRON` in mods/ra/rules/structures.yaml) defines an upgrade source that activates the `invulnerability` upgrade on targeted actors:
+The Iron Curtain structure (`IRON` in mods/ra/rules/structures.yaml) defines a condition source that activates the `invulnerability` condition on targeted actors:
 ```yaml
 GrantExternalConditionPower@IRONCURTAIN:
 	PauseOnCondition: disabled
@@ -36,7 +36,7 @@ GrantExternalConditionPower@IRONCURTAIN:
 	OnFireSound: ironcur9.aud
 ```
 
-The invulnerability effect is implemented using an upgrade consumer defined on the `^IronCurtainable` default (in mods/ra/rules/defaults.yaml).
+The invulnerability effect is implemented using consumers defined on the `^IronCurtainable` default (in mods/ra/rules/defaults.yaml).
 ```yaml
 ^IronCurtainable:
 	WithColoredOverlay@IRONCURTAIN:
@@ -58,12 +58,7 @@ The `TimedConditionBar` trait displays the bar that shows the remaining effect t
 
 #### Stealth Generator
 
-The Stealth Generator in the Tiberian Sun mod (`NASTLH` in mods/ts/rules/structures.yaml) defines a proximity upgrade source that activates the `cloakgenerator` upgrade on actors within a range of 12 cells:
-```yaml
-WithRangeCircle:
-	Range: 12c0
-	Type: cloakgenerator
-```
+The Stealth Generator in the Tiberian Sun mod (`NASTLH` in mods/ts/rules/structures.yaml) defines a proximity condition source that activates the `cloakgenerator` upgrade on actors within a range of 12 cells:
 
 ```yaml
 ProximityExternalCondition:
@@ -76,7 +71,6 @@ ProximityExternalCondition:
 ```
 
 The `AffectsParent` property allows the upgrade to be granted to the stealth generator actor itself.
-The `WithRangeCircle` trait draws the range circle around the actor.
 
 Each of the base default type `^Cloakable` in mods/ts/rules/defaults.yaml includes a cloak trait definition:
 ```yaml
@@ -99,7 +93,7 @@ All cloakable actors inherit this base type.
 
 #### EMP Weapons
 
-The EMP weapons in the Tiberian Sun mod are implemented using a warhead upgrade source.  The `EMPulseCannon` weapon in mods/ts/superweapons.yaml defines:
+The EMP weapons in the Tiberian Sun mod are implemented using a warhead as source.  The `EMPulseCannon` weapon in mods/ts/superweapons.yaml defines:
 ```yaml
 EMPulseCannon:
 	ReloadDelay: 100
@@ -121,7 +115,7 @@ EMPulseCannon:
 		Condition: empdisable
 ```
 
-The `GrantExternalCondition` warhead enables the `empdisable` upgrade for 250 ticks (10 seconds) on any actor within its impact range.
+The `GrantExternalCondition` warhead enables the `empdisable` condition for 250 ticks (10 seconds) on any actor within its impact range.
 
 The `^EmpDisable:` default in mods/ts/rules/defaults.yaml then defines traits that implement the disabling effect:
 ```yaml
