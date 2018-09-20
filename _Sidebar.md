@@ -21,7 +21,7 @@
 * [[World Coordinate System]] :globe_with_meridians: 
 * [[Map scripting]]
  - **[[Lua-API]]** :clipboard:
-* **[[Actor-Upgrades]]** :new:
+* **[[Conditions]]** :new:
 * [[Mapping]] :construction: 
  - [[Map Options]]
  - [[Map Format]]
