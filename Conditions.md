@@ -1,6 +1,9 @@
 ### Introduction
-The condition system is a collection of traits and other objects that can be used to apply modifiers to individual actors.  There are three parts to the condition system:
+Trait conditions were first implemented in `playtest-20170303` as a replacement for the older actor upgrades system.  It provides a way for certain traits to activate or deactivate other traits in order to build more complicated actor behaviours.
 
+If a trait accepts the `RequiresCondition` field (see [Trait Documentation](https://github.com/OpenRA/OpenRA/wiki/Traits)) then it can be enabled or disabled using a condition expression.  The simplest condition expressions are boolean equations that combine condition variables with `&&` (and) or `||` (or).
+
+There are three parts to the condition system:
 * Sources that can activate or deactivate conditions on actors.  Conditions can be permanent, timed, or added/removed based on a specific event.
 Existing upgrade sources include:
   * Veterancy, via the `GainsExperience` trait.
@@ -55,6 +58,39 @@ The `WithColoredOverlay` trait produces the red overlay color for invulnerable u
 The `DamageMultiplier` trait grants the actual invulnerability effect.  This trait is also used in the Red Alert shellmap to prevent the Allied base from being destroyed.
 
 The `TimedConditionBar` trait displays the bar that shows the remaining effect time.  The color of the bar can be changed by defining a `Color` property.
+
+Conditions accepted from external sources (e.g. map scripts, warheads, or other actors) need an `ExternalCondition` on the consuming actor.
+
+### Thumpers
+
+Another example of this is the Thumper infantry in Dune 2000, which includes the following yaml (in mods/d2k/rules/infantry.yaml):
+```yaml
+	GrantConditionOnDeploy:
+		DeployedCondition: deployed
+		Facing: 128
+		AllowedTerrainTypes: Sand, Spice, Dune, SpiceSand
+	Mobile:
+		Speed: 43
+		RequiresCondition: !deployed
+	WithInfantryBody:
+		RequiresCondition: !deployed
+	WithSpriteBody@DEPLOYED:
+		Sequence: thump
+		RequiresCondition: deployed
+	WithIdleOverlay@DEPLOYED:
+		Sequence: thump-sand
+		RequiresCondition: deployed
+	AmbientSound:
+		SoundFile: THUMPER1.WAV
+		Interval: 60
+		RequiresCondition: deployed
+	AttractsWorms:
+		Intensity: 1000
+		Falloff: 0, 0, 0, 100, 100, 100, 25, 11, 6, 4, 3, 2, 1, 0
+		RequiresCondition: deployed
+```
+
+The `GrantConditionOnDeploy` trait grants a condition named `deployed` when the player clicks or uses a hotkey to deploy the actor.  This condition is then used to disable `Mobile` (to stop the actor from moving), `WithInfantryBody`, `WithSpriteBody`, and `WithIdleOverlay` to switch the normal infantry artwork with the stationary thumping artwork, `AmbientSound` to enable the "thumping" sound, and finally `AttractsWorms` to attract worms to the area.
 
 #### Stealth Generator
 
