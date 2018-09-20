@@ -155,8 +155,6 @@ Mobile:
 
 #### Switching Weapons / Purchasable upgrades
 
-> Note: This example is outdated and needs to be reworked.
-
 The ability to purchase upgrades and switch weapons is illustrated by adding an upgrade to the Tiberian Dawn mod that replaces the Light Tank's gun with the Obelisk laser.  This is not likely to be implemented in the default mod.
 
 First check that the `Player` actor (mods/cnc/rules/player.yaml) defines the `GlobalUpgradeManager` trait.  The Tiberian Dawn mod already includes this, so we can move to the next step.
@@ -166,19 +164,22 @@ Next, we define a system actor that allows the upgrade to be purchased.  In mods
 upgrade.lasertanks:
 	Tooltip:
 		Name: Light Tank Lasers
-		Description: Upgrade Light Tanks with a laser turret
 	Buildable:
 		BuildPaletteOrder: 50
 		Prerequisites: tmpl, ~techlevel.high
 		Queue: Defence.Nod
 		BuildLimit: 1
+		Description: Upgrade Light Tanks with a laser turret
 	Valued:
 		Cost: 1000
 	RenderSprites:
 		Image: ltnk
 	ProvidesPrerequisite:
 		Prerequisite: ltnklaser
+	Interactable:
+	AlwaysVisible:
 ```
+(`RenderSprites` is needed to get the icon of `ltnk` to display for our upgrade.)
 
 We must now tweak the construction yard rules so that it can produce the upgrade actor.  Change the `FACT` definition in mods/cnc/rules/structures.yaml to specify:
 ```yaml
@@ -191,28 +192,26 @@ The combination of `MoveIntoWorld: false` and the empty `Exit` trait allows the 
 
 Finally, we can modify the `ltnk` definition (in mods/cnc/rules/vehicles.yaml) to enable the upgrade.  Replace the existing armament definition with:
 ```yaml
-GlobalUpgradable:
-	Upgrades: ltnklaser
-	Prerequisites: ltnklaser
-Armament@gun:
-	Weapon: 70mm
-	UpgradeTypes: ltnklaser
-	UpgradeMaxEnabledLevel: 0
-	Recoil: 85
-	RecoilRecovery: 17
-	LocalOffset: 720,0,90
-	MuzzleSequence: muzzle
-Armament@laser:
-	Weapon: Laser
-	UpgradeTypes: ltnklaser
-	UpgradeMinEnabledLevel: 1
-	Recoil: 85
-	RecoilRecovery: 17
-	LocalOffset: 720,0,90
+	GrantConditionOnPrerequisite:
+		Condition: ltnklaser
+		Prerequisites: ltnklaser
+	Armament@gun:
+		Weapon: 70mm
+		RequiresCondition: !ltnklaser
+		Recoil: 85
+		RecoilRecovery: 17
+		LocalOffset: 720,0,90
+		MuzzleSequence: muzzle
+	Armament@laser:
+		Weapon: Laser
+		RequiresCondition: ltnklaser
+		Recoil: 85
+		RecoilRecovery: 17
+		LocalOffset: 720,0,90
 ```
 
 The `GrantConditionOnPrerequisite` trait acts to bridge the (global) prerequisite provided by the `ProvidesPrerequisite` trait to a (local) upgrade on the actor.
 
 Because we are now specifying multiple `Armament`s we must distinguish them by adding different suffixes after the `@`.  These have the sole purpose of making the definitions unique (like the ModuleTag strings in the C&C Generals rules), but the game attributes no other meaning to them.
 
-The `UpgradeTypes: ltnklaser` with `UpgradeMaxEnabledLevel: 0` on the original `Armament` will cause the gun to be disabled when the `ltnklaser` upgrade is activated.  This is paired with our new laser `Armament` that becomes enabled with the upgrade.  This has the effect of switching the weapons.
+The `RequiresCondition: !ltnklaser` on the original `Armament` will cause the gun to be disabled when the `ltnklaser` condition is activated.  This is paired with our new laser `Armament` that becomes enabled with the condition.  This has the effect of switching the weapons.
