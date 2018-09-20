@@ -1,8 +1,6 @@
 ### Introduction
 Trait conditions were first implemented in `playtest-20170303` as a replacement for the older actor upgrades system.  It provides a way for certain traits to activate or deactivate other traits in order to build more complicated actor behaviours.
 
-If a trait accepts the `RequiresCondition` field (see [Trait Documentation](https://github.com/OpenRA/OpenRA/wiki/Traits)) then it can be enabled or disabled using a condition expression.  The simplest condition expressions are boolean equations that combine condition variables with `&&` (and) or `||` (or).
-
 There are three parts to the condition system:
 * Sources that can activate or deactivate conditions on actors.  Conditions can be permanent, timed, or added/removed based on a specific event.
 Existing upgrade sources include:
@@ -13,7 +11,7 @@ Existing upgrade sources include:
   * Proximity to another actor, via the `ProximityExternalCondition` trait on the source actor.
   * Deploying, via the `GrantConditionOnDeploy` trait.
 * The `ConditionManager` trait on each actor tracks these events and then notifies the traits consuming conditions.  There is also a `GrantConditionOnPrerequisiteManager` trait that must be included on the player actor if you wish to use `GrantConditionOnPrerequisite` sources.
-* Consumers respond to these events and activate additional functionality or apply attribute modifiers.  Traits that define a `RequiresCondition` property (see [full traits list](https://github.com/OpenRA/OpenRA/wiki/Traits)) can consume conditions.
+* Consumers respond to these events and activate additional functionality or apply attribute modifiers.  Traits that define a `RequiresCondition` property (see our [Trait Documentation](https://github.com/OpenRA/OpenRA/wiki/Traits)) can can be enabled or disabled using a condition expression.  The simplest condition expressions are boolean equations that combine condition variables with `&&` (and) or `||` (or).
 
 ### Examples
 > Note: These examples work with release-20180307
