@@ -14,7 +14,6 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Added tooltip descriptions to tech structures. [[#14890](https://github.com/OpenRA/OpenRA/pull/14890), [#15144](https://github.com/OpenRA/OpenRA/pull/15144)]
 * Added a "Separate Team Spawns" game option to enable truly random spawn locations. [[#15137](https://github.com/OpenRA/OpenRA/pull/15137), [#15287](https://github.com/OpenRA/OpenRA/pull/15287)]
 * Added death animations to units and vehicles that die when a player surrenders or loses a match. [[#15279](https://github.com/OpenRA/OpenRA/pull/15279)]
-* Added support for the dark mode of macOS 10.14. [[#15379](https://github.com/OpenRA/OpenRA/pull/15379)]
 * Fixed a shroud-related game exploit. [[#15179](https://github.com/OpenRA/OpenRA/pull/15179)]
 * Fixed a crash when clicking on empty replay map previews. [[#14899](https://github.com/OpenRA/OpenRA/pull/14899)]
 * Fixed a crash when spectating a map that plays a movie in the radar panel. [[#15057](https://github.com/OpenRA/OpenRA/pull/15057)]
