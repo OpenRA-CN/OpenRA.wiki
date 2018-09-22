@@ -56,7 +56,7 @@
 * Prizes: Honor
 * ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Borgmo
 
-**[RA - March-June 2017, 1v1 Red Alert Global League (RAGL) Season 4](https://forum.openra.net/viewtopic.php?f=82&t=20271)**
+**[RA - September-December 2017, 1v1 Red Alert Global League (RAGL) Season 4](https://forum.openra.net/viewtopic.php?f=82&t=20271)**
 * Support: Blackened, .1, netnazgul
 * Version: release-20170527, release-20171014
 * Players: 67
