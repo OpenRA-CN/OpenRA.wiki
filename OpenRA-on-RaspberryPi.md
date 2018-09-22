@@ -22,11 +22,11 @@ sudo apt-get install mono-runtime libmono2.0-cil libsdl2-2.0 \
 	libmono-system-numerics4.0-cil libmono-system-runtime-serialization4.0-cil \
 	libmono-system-xml-linq4.0-cil libgl1-mesa-dri liblua5.1-0
 
-wget https://github.com/OpenRA/OpenRA/releases/download/release-20171014/openra_release.20171014_all.deb
-sudo dpkg -i openra_release.20171014_all.deb
+wget https://github.com/OpenRA/OpenRA/releases/download/release-20180307/openra_release.20180307_all.deb
 
 sudo cp /usr/lib/openra/launch-dedicated.sh /usr/lib/openra/my-dedicated.sh
 ```
+Note: replace the release-verion with the current openRA version if a later one exists.
 
 Now edit `/usr/lib/openra/my-dedicated.sh` server settings as explained at [installation steps](https://github.com/OpenRA/OpenRA/wiki/Dedicated).
 
