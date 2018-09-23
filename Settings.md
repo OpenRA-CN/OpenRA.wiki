@@ -46,7 +46,16 @@ Allow the collection of anonymous data such as Operating System, .NET runtime, O
 Debug: 
 	SendSystemInformation: True
 ```
+## Game
+### AuthProfile
+Filename of the authentication profile to use.
 
+**Default Value:** player.oraid
+
+```yaml
+Game: 
+	AuthProfile: player.oraid
+```
 ## Graphics
 ### Mode
 This can be set to Windowed, Fullscreen or PseudoFullscreen.
@@ -102,6 +111,15 @@ Disable high resolution DPI scaling on Windows operating systems.
 Graphics: 
 	DisableWindowsDPIScaling: True
 ```
+### DisableWindowsRenderThread
+Disable separate OpenGL render thread on Windows operating systems.
+
+**Default Value:** True
+
+```yaml
+Graphics: 
+	DisableWindowsRenderThread: True
+```
 ## Player
 ### Name
 Sets the player nickname for in-game and IRC chat.
@@ -130,15 +148,6 @@ Sets the internal port.
 ```yaml
 Server: 
 	ListenPort: 1234
-```
-### ExternalPort
-Sets the port advertised to the master server.
-
-**Default Value:** 1234
-
-```yaml
-Server: 
-	ExternalPort: 1234
 ```
 ### AdvertiseOnline
 Reports the game to the master server list.
@@ -182,6 +191,23 @@ Starts the game with a default map. Input as hash that can be obtained by the ut
 
 ### Ban
 Takes a comma separated list of IP addresses that are not allowed to join.
+
+
+### RequireAuthentication
+For dedicated servers only, allow anonymous clients to join.
+
+**Default Value:** False
+
+```yaml
+Server: 
+	RequireAuthentication: False
+```
+### ProfileIDWhitelist
+For dedicated servers only, if non-empty, only allow authenticated players with these profile IDs to join.
+
+
+### ProfileIDBlacklist
+For dedicated servers only, if non-empty, always reject players with these user IDs from joining.
 
 
 ### EnableSingleplayer

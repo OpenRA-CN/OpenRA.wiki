@@ -118,7 +118,6 @@ An optional second value can be used to exactly specify the producing queue type
 <tr><td align="right" width="50%"><strong>CPos ClosestEdgeCell(CPos givenCell)</strong></td><td>Returns the closest cell on the visible border of the map from the given cell.</td></tr>
 <tr><td align="right" width="50%"><strong>CPos ClosestMatchingEdgeCell(CPos givenCell, LuaFunction filter)</strong></td><td>Returns the first cell on the visible border of the map from the given cell,
 matching the filter function called as function(CPos cell).</td></tr>
-<tr><td align="right" width="50%"><strong>string Difficulty { get; }</strong></td><td>Returns the difficulty selected by the player before starting the mission.</td></tr>
 <tr><td align="right" width="50%"><strong>bool IsNamedActor(Actor actor)</strong></td><td>Returns true if actor was originally specified in the map file.</td></tr>
 <tr><td align="right" width="50%"><strong>bool IsSinglePlayer { get; }</strong></td><td>Returns true if there is only one human player.</td></tr>
 <tr><td align="right" width="50%"><strong>LuaValue LobbyOption(string id)</strong></td><td>Returns the value of a `ScriptLobbyDropdown` selected in the game lobby.</td></tr>
@@ -145,6 +144,9 @@ matching the filter function called as function(CPos cell).</td></tr>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Player</th></tr>
 <tr><td align="right" width="50%"><strong>Player GetPlayer(string name)</strong></td><td>Returns the player with the specified internal name, or nil if a match is not found.</td></tr>
 <tr><td align="right" width="50%"><strong>Player[] GetPlayers(LuaFunction filter)</strong></td><td>Returns a table of players filtered by the specified function.</td></tr>
+</table>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">Radar</th></tr>
+<tr><td align="right" width="50%"><strong>void Ping(Player player, WPos position, HSLColor color, int duration = 750)</strong></td><td>Creates a new radar ping that stays for the specified time at the specified WPos.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Reinforcements</th></tr>
 <tr><td align="right" width="50%"><strong>Actor[] Reinforce(Player owner, String[] actorTypes, CPos[] entryPath, int interval = 25, LuaFunction actionFunc = nil)</strong></td><td>Send reinforcements consisting of multiple units. Supports ground-based, naval and air units. The first member of the entryPath array will be the units' spawnpoint, while the last one will be their destination. If actionFunc is given, it will be executed once a unit has reached its destination. actionFunc will be called as actionFunc(Actor actor). Returns a table containing the deployed units.</td></tr>
@@ -216,6 +218,20 @@ matching the filter function called as function(CPos cell).</td></tr>
 <tr><td width="50%" align="right"><strong>void Capture(Actor target)</strong>
 </td><td>
 Captures the target actor.
+</td></tr>
+<tr><td width="50%" align="right"><strong>void DeliverCash(Actor target)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Deliver cash to the target actor.
+<br />
+<b>Requires Traits:</b> DeliversCash, IMove
+</td></tr>
+<tr><td width="50%" align="right"><strong>void DeliverExperience(Actor target)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Deliver experience to the target actor.
+<br />
+<b>Requires Traits:</b> DeliversExperience, IMove
 </td></tr>
 <tr><td width="50%" align="right"><strong>void DisguiseAs(Actor target)</strong>
 </td><td>
@@ -612,6 +628,18 @@ Query or set a factory's rally point.
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Support Powers</th></tr>
+<tr><td width="50%" align="right"><strong>void ActivateIonCannon(CPos target)</strong>
+</td><td>
+Activate the actor's IonCannonPower.
+<br />
+<b>Requires Trait:</b> IonCannonPower
+</td></tr>
+<tr><td width="50%" align="right"><strong>void ActivateNukePower(CPos target)</strong>
+</td><td>
+Activate the actor's NukePower.
+<br />
+<b>Requires Trait:</b> NukePower
+</td></tr>
 <tr><td width="50%" align="right"><strong>void Chronoshift(LuaTable unitLocationPairs, int duration = 0, bool killCargo = False)</strong>
 </td><td>
 Chronoshift a group of actors. A duration of 0 will teleport the actors permanently.
