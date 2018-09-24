@@ -39,6 +39,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a description for `Buildable.BuildPaletteOrder`. [[#15599](https://github.com/OpenRA/OpenRA/pull/15599)]
 * Added plumbing for performing custom activity code on actor disposal. [[#15622](https://github.com/OpenRA/OpenRA/pull/15622)]
 * Changed placement preview overlay to accept `build-valid` without tileset suffix. [[#15452](https://github.com/OpenRA/OpenRA/pull/15452)]
+* Changed hardcoded notification sounds to be configurable and optional. [[#15357](https://github.com/OpenRA/OpenRA/pull/15357)]
 * Generalized variable and method names in aircraft activities. [[#15475](https://github.com/OpenRA/OpenRA/pull/15475)]
 * Renamed `EditorTilesetFilter` to `MapEditorData`. [[#15630](https://github.com/OpenRA/OpenRA/pull/15630)]
 * Disabled sync reports for replays and single-player games. [[#15593](https://github.com/OpenRA/OpenRA/pull/15593)]
