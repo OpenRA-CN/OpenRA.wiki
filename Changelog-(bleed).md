@@ -36,6 +36,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `player.GetActorsByTypes` lua function. [[#15446](https://github.com/OpenRA/OpenRA/pull/15446)]
 * Added support for horizontally aligning SupportPowersWidget. [[#15471](https://github.com/OpenRA/OpenRA/pull/15471)]
 * Added a description for `Buildable.BuildPaletteOrder`. [[#15599](https://github.com/OpenRA/OpenRA/pull/15599)]
+* Added plumbing for performing custom activity code on actor disposal. [[#15622](https://github.com/OpenRA/OpenRA/pull/15622)]
 * Changed placement preview overlay to accept `build-valid` without tileset suffix. [[#15452](https://github.com/OpenRA/OpenRA/pull/15452)]
 * Generalized variable and method names in aircraft activities. [[#15475](https://github.com/OpenRA/OpenRA/pull/15475)]
 * Renamed `EditorTilesetFilter` to `MapEditorData`. [[#15630](https://github.com/OpenRA/OpenRA/pull/15630)]
