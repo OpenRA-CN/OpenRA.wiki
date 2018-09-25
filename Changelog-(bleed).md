@@ -12,14 +12,14 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Red Alert**
 -------
-* Fixed waypoints amd removed unused actors outside map bounds from several missions. [[#15429](https://github.com/OpenRA/OpenRA/pull/15429)]
+* Fixed waypoints amd removed unused actors outside map bounds from several missions. [[#15584](https://github.com/OpenRA/OpenRA/pull/15584)]
 * Removed a redundant yaml line. [[#15429](https://github.com/OpenRA/OpenRA/pull/15429)]
 * Improved the AI unit composition and avoid low power situations better. [[#15607](https://github.com/OpenRA/OpenRA/pull/15607)]
 
 **Tiberian Dawn**
 -------
 * Fixed the menu/exit fade effect for paused replays. [[#15597](https://github.com/OpenRA/OpenRA/pull/15597)]
-* Fixed waypoints amd removed unused actors outside map bounds from several missions. [[#15429](https://github.com/OpenRA/OpenRA/pull/15429)]
+* Fixed waypoints amd removed unused actors outside map bounds from several missions. [[#15584](https://github.com/OpenRA/OpenRA/pull/15584)]
 
 **Dune 2000**
 -------
