@@ -18,10 +18,12 @@ OpenRA requires version 4.2 or later of the Mono runtime, which cannot be packag
 
 | Distribution | Package name |
 | ------------ | ------------ |
-| Debian or Ubuntu-based                     | `mono-complete` |
-| Fedora or Red Hat based (including CentOS) | `mono-devel`    |
-| Arch Linux                                 | `mono`          |
-| Gentoo                                     | `dev-lang/mono` |
+| Debian or Ubuntu-based                     | `mono-complete`   |
+| RPM-based (e.g. Fedora, Mageia, openSUSE)  | `pkgconfig(mono)` |
+| Solus                                      | `pkgconfig(mono)` |
+| Void Linux                                 | `mono`            |
+| Arch Linux and derivatives (e.g. Manjaro)  | `mono`            |
+| Gentoo and derivatives (e.g. Sabayon)      | `dev-lang/mono`   |
 
 Other distributions, or older releases that include Mono < 4.2 can install or update from the [upstream Mono repository](http://www.mono-project.com/download/stable/#download-lin).
 
