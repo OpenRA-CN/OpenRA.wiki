@@ -19,8 +19,8 @@ OpenRA requires version 4.2 or later of the Mono runtime, which cannot be packag
 | Distribution | Package name |
 | ------------ | ------------ |
 | Debian or Ubuntu-based                     | `mono-complete`   |
-| RPM-based (e.g. Fedora, Mageia, openSUSE)  | `pkgconfig(mono)` |
-| Solus                                      | `pkgconfig(mono)` |
+| RPM-based (e.g. Fedora, Mageia, openSUSE)  | `mono-devel`      |
+| Solus                                      | `mono-devel`      |
 | Void Linux                                 | `mono`            |
 | Arch Linux and derivatives (e.g. Manjaro)  | `mono`            |
 | Gentoo and derivatives (e.g. Sabayon)      | `dev-lang/mono`   |
