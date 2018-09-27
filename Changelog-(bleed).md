@@ -46,4 +46,5 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed hardcoded notification sounds to be configurable and optional. [[#15357](https://github.com/OpenRA/OpenRA/pull/15357)]
 * Generalized variable and method names in aircraft activities. [[#15475](https://github.com/OpenRA/OpenRA/pull/15475)]
 * Renamed `EditorTilesetFilter` to `MapEditorData`. [[#15630](https://github.com/OpenRA/OpenRA/pull/15630)]
+* Merged `WithRearmAnimation` and `WithRepairAnimation` into `WithResupplyAnimation`. [[#15543](https://github.com/OpenRA/OpenRA/pull/15543)]
 * Disabled sync reports for replays and single-player games. [[#15593](https://github.com/OpenRA/OpenRA/pull/15593)]
