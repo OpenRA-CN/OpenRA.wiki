@@ -37,6 +37,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed `CustomTerrainDebugOverlay` not being rendered in isometric mods. [[#15626](https://github.com/OpenRA/OpenRA/pull/15626)]
 * Fixed custom looping animations in `WithSpriteBody` not being played in sync with other animation traits. [[#15600](https://github.com/OpenRA/OpenRA/pull/15600)]
 * Fixed `CrateSpawner` sometimes spawning one crate too much if Maximum equalled Minimum. [[#15587](https://github.com/OpenRA/OpenRA/pull/15587)]
+* Fixed several traits having hardcoded dependencies on the `Valued` trait. [[#15367](https://github.com/OpenRA/OpenRA/pull/15367]
 * Added `player.GetActorsByTypes` lua function. [[#15446](https://github.com/OpenRA/OpenRA/pull/15446)]
 * Added support for horizontally aligning SupportPowersWidget. [[#15471](https://github.com/OpenRA/OpenRA/pull/15471)]
 * Added a description for `Buildable.BuildPaletteOrder`. [[#15599](https://github.com/OpenRA/OpenRA/pull/15599)]
