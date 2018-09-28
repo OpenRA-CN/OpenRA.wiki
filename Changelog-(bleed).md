@@ -8,6 +8,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed that aircraft pause rearming when given a stop order. [[#15363](https://github.com/OpenRA/OpenRA/pull/15363)]
 * Improved content download display for servers that do not report the total file size. [[#15588](https://github.com/OpenRA/OpenRA/pull/15588), [#15611](https://github.com/OpenRA/OpenRA/pull/15611), [#15614](https://github.com/OpenRA/OpenRA/pull/15614)]
 * Added support for queuing deploy orders from the command bar. [[#15596](https://github.com/OpenRA/OpenRA/pull/15596)]
+* Changed "Cancel" buttons in map chooser and replay browser to "Back". [[#15410](https://github.com/OpenRA/OpenRA/pull/15410)]
 * Improved performance. [[#15413](https://github.com/OpenRA/OpenRA/pull/15413)]
 
 **Red Alert**
