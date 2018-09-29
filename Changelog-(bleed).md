@@ -39,6 +39,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed custom looping animations in `WithSpriteBody` not being played in sync with other animation traits. [[#15600](https://github.com/OpenRA/OpenRA/pull/15600)]
 * Fixed `CrateSpawner` sometimes spawning one crate too much if Maximum equalled Minimum. [[#15587](https://github.com/OpenRA/OpenRA/pull/15587)]
 * Fixed several traits having hardcoded dependencies on the `Valued` trait. [[#15367](https://github.com/OpenRA/OpenRA/pull/15367]
+* Added support for PNG sprite sheets and `PaletteFromPng`. [[#15336](https://github.com/OpenRA/OpenRA/pull/15336)]
 * Added `player.GetActorsByTypes` lua function. [[#15446](https://github.com/OpenRA/OpenRA/pull/15446)]
 * Added support for custom palette on `WithSpriteTurret`. [[#15525](https://github.com/OpenRA/OpenRA/pull/15525)]
 * Added support for horizontally aligning SupportPowersWidget. [[#15471](https://github.com/OpenRA/OpenRA/pull/15471)]
