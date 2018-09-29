@@ -45,6 +45,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added plumbing for performing custom activity code on actor disposal. [[#15622](https://github.com/OpenRA/OpenRA/pull/15622)]
 * Added a lint test for audio notifications. [[#15646](https://github.com/OpenRA/OpenRA/pull/15646)]
 * Added dynamic `LaunchEffect` facing support to `LaserZap`. [[#15173](https://github.com/OpenRA/OpenRA/pull/15173)]
+* Added `GrantConditionOnProduction` trait. [[#15303](https://github.com/OpenRA/OpenRA/pull/15303)]
 * Changed placement preview overlay to accept `build-valid` without tileset suffix. [[#15452](https://github.com/OpenRA/OpenRA/pull/15452)]
 * Changed hardcoded notification sounds to be configurable and optional. [[#15357](https://github.com/OpenRA/OpenRA/pull/15357)]
 * Generalized variable and method names in aircraft activities. [[#15475](https://github.com/OpenRA/OpenRA/pull/15475)]
