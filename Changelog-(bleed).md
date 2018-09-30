@@ -9,7 +9,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved content download display for servers that do not report the total file size. [[#15588](https://github.com/OpenRA/OpenRA/pull/15588), [#15611](https://github.com/OpenRA/OpenRA/pull/15611), [#15614](https://github.com/OpenRA/OpenRA/pull/15614)]
 * Added support for queuing deploy orders from the command bar. [[#15596](https://github.com/OpenRA/OpenRA/pull/15596)]
 * Changed "Cancel" buttons in map chooser and replay browser to "Back". [[#15410](https://github.com/OpenRA/OpenRA/pull/15410)]
-* Improved performance. [[#15413](https://github.com/OpenRA/OpenRA/pull/15413), [#15629](https://github.com/OpenRA/OpenRA/pull/15629), [#15503](https://github.com/OpenRA/OpenRA/pull/15629)]
+* Improved performance. [[#15413](https://github.com/OpenRA/OpenRA/pull/15413), [#15479](https://github.com/OpenRA/OpenRA/pull/15479), [#15629](https://github.com/OpenRA/OpenRA/pull/15629), [#15503](https://github.com/OpenRA/OpenRA/pull/15503)]
 
 **Red Alert**
 -------
