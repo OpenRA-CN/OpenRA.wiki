@@ -1,4 +1,4 @@
-This guide was created 2013-09-09 and works for the 20180307 release.
+This guide was created 2013-09-09 and works for the 20180923 release.
 
 This will be a step by step in depth guide on how to add a voxel unit to your game. As with all my guides I recommend using Notepad++ to edit the yaml file. I will not write a guide how you make a voxel, just how you add a finished voxel into the game. In this guide, I will add a voxel Apache helicopter and we will add it to a mod based on Red Alert.
 
@@ -214,7 +214,7 @@ Sequences:
 Create this under sequences but above cursors:
 
 ```yaml
-VoxelSequences:
+ModelSequences:
 	mods/yormod/sequences/voxels.yaml
 ```
 You will also need to change ModelSequenceFormat to support voxels.
