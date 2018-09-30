@@ -49,6 +49,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added dynamic `LaunchEffect` facing support to `LaserZap`. [[#15173](https://github.com/OpenRA/OpenRA/pull/15173)]
 * Added `GrantConditionOnProduction` trait. [[#15303](https://github.com/OpenRA/OpenRA/pull/15303)]
 * Added `TargetTypes` to `AttackSuicides`. [[#15660](https://github.com/OpenRA/OpenRA/pull/15660)]
+* Added `ParallelProductionQueue`s. [[#15018](https://github.com/OpenRA/OpenRA/pull/15018)]
 * Changed `Health` look-ups to use `IHealth`. [[#15378](https://github.com/OpenRA/OpenRA/pull/15378)]
 * Changed placement preview overlay to accept `build-valid` without tileset suffix. [[#15452](https://github.com/OpenRA/OpenRA/pull/15452)]
 * Changed hardcoded notification sounds to be configurable and optional. [[#15357](https://github.com/OpenRA/OpenRA/pull/15357)]
