@@ -12,6 +12,9 @@ Before you post this information on the forum or IRC, please **read the first li
 
 If the exception mentions an **out of sync** error, please also post `syncreport.log`, which you will find in the same directory and get everyone else who was playing the game to post it, too. The sync log is only useful if we have multiple players submit their log. You can use, for example, [diffchecker.com](http://www.diffchecker.com/) to find and post the trait that caused the desync exception.
 
+## How can I connect OpenRA to my forum account?
+
+You can find an in-depth tutorial [on our forum](https://forum.openra.net/viewtopic.php?f=82&t=20637). If you still need help, feel free to contact us on IRC or open a thread on the forum.
 
 ## "Failed to query server list."
 
