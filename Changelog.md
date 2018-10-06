@@ -8,6 +8,11 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed a crash when using the `/levelup` cheat. [[#15639](https://github.com/OpenRA/OpenRA/pull/15639)]
 * Fixed servers that have already started being listed as "Waiting" in the server list. [[#15498](https://github.com/OpenRA/OpenRA/pull/15498)]
 
+
+**Red Alert**
+-------
+* Fixed Constrution yards being killed if a building is placed while a Chrono-vortex is active. [[#15658](https://github.com/OpenRA/OpenRA/pull/15658)]
+
 **Release 20180923**
 -----------------
 
