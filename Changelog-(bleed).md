@@ -17,6 +17,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added the missions Allies07 and 'Volkov & Chitzkoi'. [[#15542](https://github.com/OpenRA/OpenRA/pull/15542), [#15549](https://github.com/OpenRA/OpenRA/pull/15549)]
 * Polished the Evacuation mission. [[#15673](https://github.com/OpenRA/OpenRA/pull/15673)]
 * Removed a redundant yaml line. [[#15429](https://github.com/OpenRA/OpenRA/pull/15429)]
+* Improved faction colors used for GPS indicators. [[#15659](https://github.com/OpenRA/OpenRA/pull/15659)]
 * Improved the AI unit composition and avoid low power situations better. [[#15607](https://github.com/OpenRA/OpenRA/pull/15607)]
 
 **Tiberian Dawn**
