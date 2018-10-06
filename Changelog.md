@@ -12,6 +12,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Red Alert**
 -------
 * Fixed Constrution yards being killed if a building is placed while a Chrono-vortex is active. [[#15658](https://github.com/OpenRA/OpenRA/pull/15658)]
+* Fixed tech structure capturing not ending if the original owner surrenders during the capture. [[#15643](https://github.com/OpenRA/OpenRA/pull/15643)]
 
 **Release 20180923**
 -----------------
