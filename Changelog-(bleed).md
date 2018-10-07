@@ -20,6 +20,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed a redundant yaml line. [[#15429](https://github.com/OpenRA/OpenRA/pull/15429)]
 * Improved faction colors used for GPS indicators. [[#15659](https://github.com/OpenRA/OpenRA/pull/15659)]
 * Improved the AI unit composition and avoid low power situations better. [[#15607](https://github.com/OpenRA/OpenRA/pull/15607)]
+* Restored original $2000 money-crate value on allies-03 missions. [[#15666](https://github.com/OpenRA/OpenRA/pull/15666)]
 * Changed balance:
   * Engineers are consumed after a delay by default. [[#15661](https://github.com/OpenRA/OpenRA/pull/15661)]
 
