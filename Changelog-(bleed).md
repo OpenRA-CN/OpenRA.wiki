@@ -7,6 +7,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 -------
 * Fixed that aircraft pause rearming when given a stop order. [[#15363](https://github.com/OpenRA/OpenRA/pull/15363)]
 * Fixed several problems with capturing/salvaging/hijacking units and husks. [[#15661](https://github.com/OpenRA/OpenRA/pull/15661)]
+* Fixed a game crash when adding a unit in the map editor with a removed owner selected. [[#15628](https://github.com/OpenRA/OpenRA/pull/15628)]
 * Improved content download display for servers that do not report the total file size. [[#15588](https://github.com/OpenRA/OpenRA/pull/15588), [#15611](https://github.com/OpenRA/OpenRA/pull/15611), [#15614](https://github.com/OpenRA/OpenRA/pull/15614)]
 * Added support for queuing deploy orders from the command bar. [[#15596](https://github.com/OpenRA/OpenRA/pull/15596)]
 * Changed "Cancel" buttons in map chooser and replay browser to "Back". [[#15410](https://github.com/OpenRA/OpenRA/pull/15410)]
