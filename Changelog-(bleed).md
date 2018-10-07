@@ -6,6 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **General Improvements**
 -------
 * Fixed that aircraft pause rearming when given a stop order. [[#15363](https://github.com/OpenRA/OpenRA/pull/15363)]
+* Fixed several problems with capturing/salvaging/hijacking units and husks. [[#15661](https://github.com/OpenRA/OpenRA/pull/15661)]
 * Improved content download display for servers that do not report the total file size. [[#15588](https://github.com/OpenRA/OpenRA/pull/15588), [#15611](https://github.com/OpenRA/OpenRA/pull/15611), [#15614](https://github.com/OpenRA/OpenRA/pull/15614)]
 * Added support for queuing deploy orders from the command bar. [[#15596](https://github.com/OpenRA/OpenRA/pull/15596)]
 * Changed "Cancel" buttons in map chooser and replay browser to "Back". [[#15410](https://github.com/OpenRA/OpenRA/pull/15410)]
@@ -19,6 +20,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed a redundant yaml line. [[#15429](https://github.com/OpenRA/OpenRA/pull/15429)]
 * Improved faction colors used for GPS indicators. [[#15659](https://github.com/OpenRA/OpenRA/pull/15659)]
 * Improved the AI unit composition and avoid low power situations better. [[#15607](https://github.com/OpenRA/OpenRA/pull/15607)]
+* Changed balance:
+  * Engineers are consumed after a delay by default. [[#15661](https://github.com/OpenRA/OpenRA/pull/15661)]
 
 **Tiberian Dawn**
 -------
