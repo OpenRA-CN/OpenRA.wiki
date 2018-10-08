@@ -23,7 +23,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved the AI unit composition and avoid low power situations better. [[#15607](https://github.com/OpenRA/OpenRA/pull/15607)]
 * Restored original $2000 money-crate value on allies-03 missions. [[#15666](https://github.com/OpenRA/OpenRA/pull/15666)]
 * Changed balance:
-  * Engineers are consumed after a delay by default. [[#15661](https://github.com/OpenRA/OpenRA/pull/15661)]
+  * Engineers are consumed after a delay by default. [[#15661](https://github.com/OpenRA/OpenRA/pull/15661), [#15058](https://github.com/OpenRA/OpenRA/pull/15058)]
 
 **Tiberian Dawn**
 -------
@@ -59,6 +59,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `TargetTypes` to `AttackSuicides`. [[#15660](https://github.com/OpenRA/OpenRA/pull/15660)]
 * Added `ParallelProductionQueue`s. [[#15018](https://github.com/OpenRA/OpenRA/pull/15018)]
 * Added a specific lua error for using `Actor.Create()` with no or invalid owner. [[#15679](https://github.com/OpenRA/OpenRA/pull/15679)]
+* Added condition support to `Exit`. [[#15058](https://github.com/OpenRA/OpenRA/pull/15058)]
 * Changed `Health` look-ups to use `IHealth`. [[#15378](https://github.com/OpenRA/OpenRA/pull/15378)]
 * Changed placement preview overlay to accept `build-valid` without tileset suffix. [[#15452](https://github.com/OpenRA/OpenRA/pull/15452)]
 * Changed hardcoded notification sounds to be configurable and optional. [[#15357](https://github.com/OpenRA/OpenRA/pull/15357)]
