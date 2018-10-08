@@ -64,6 +64,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed hardcoded notification sounds to be configurable and optional. [[#15357](https://github.com/OpenRA/OpenRA/pull/15357)]
 * Changed UI sounds `ClickSound`, `ClickDisabledSound` and `ChatLine` to be configurable and optional. [[#15390](https://github.com/OpenRA/OpenRA/pull/15390)]
 * Changed `Armaments` to call `PreparingAttack` before calculating `Muzzle`. [[#15656](https://github.com/OpenRA/OpenRA/pull/15656)]
+* Changed `LowPowerSlowdown` to a more general modifier. [[#14664](https://github.com/OpenRA/OpenRA/pull/14664)]
 * Generalized variable and method names in aircraft activities. [[#15475](https://github.com/OpenRA/OpenRA/pull/15475)]
 * Renamed `EditorTilesetFilter` to `MapEditorData`. [[#15630](https://github.com/OpenRA/OpenRA/pull/15630)]
 * Replaced legacy locking code by conditions for Gates. [[#15676](https://github.com/OpenRA/OpenRA/pull/15676)]
