@@ -16,7 +16,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Red Alert**
 -------
 * Fixed waypoints amd removed unused actors outside map bounds from several missions. [[#15584](https://github.com/OpenRA/OpenRA/pull/15584)]
-* Added the missions Allies07, Allies08a and 'Volkov & Chitzkoi'. [[#15542](https://github.com/OpenRA/OpenRA/pull/15542), [#15582](https://github.com/OpenRA/OpenRA/pull/15582), [#15549](https://github.com/OpenRA/OpenRA/pull/15549)]
+* Added the missions Allies07, Allies08a and 'Volkov & Chitzkoi'. [[#15542](https://github.com/OpenRA/OpenRA/pull/15542), [#15582](https://github.com/OpenRA/OpenRA/pull/15582), [#15693](https://github.com/OpenRA/OpenRA/pull/15693), [#15549](https://github.com/OpenRA/OpenRA/pull/15549)]
 * Polished the Evacuation mission. [[#15673](https://github.com/OpenRA/OpenRA/pull/15673)]
 * Removed a redundant yaml line. [[#15429](https://github.com/OpenRA/OpenRA/pull/15429)]
 * Improved faction colors used for GPS indicators. [[#15659](https://github.com/OpenRA/OpenRA/pull/15659)]
