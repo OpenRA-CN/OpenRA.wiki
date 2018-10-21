@@ -1,4 +1,4 @@
-**[TD - October 20 2018 - 1v1 Tiberian Dawn Rush Tournament] (https://forum.openra.net/viewtopic.php?f=85&t=20779)**
+**[TD - October 20 2018 - 1v1 Tiberian Dawn Rush Tournament](https://forum.openra.net/viewtopic.php?f=85&t=20779)**
 * Support: Orb
 * Version: release-20180307
 * Cast: [SoScared](https://www.twitch.tv/soscared)
