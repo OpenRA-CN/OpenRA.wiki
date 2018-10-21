@@ -1,10 +1,10 @@
-**[TD - October 20 2018 - 1v1 Tiberian Dawn Rush Tournament (https://forum.openra.net/viewtopic.php?f=85&t=20779)**
+**[TD - October 20 2018 - 1v1 Tiberian Dawn Rush Tournament (https://forum.openra.net/viewtopic.php?f=85&t=20779)]**
 * Support: Orb
-* Cast: [SoScared](https://www.twitch.tv/soscared)
 * Version: release-20180307
+* Cast: [SoScared](https://www.twitch.tv/soscared)
 * Players: 14/16
 * Prizes: 100$
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) ZXGanon
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) ZxGanon
 
 **[RA - April-June 2018, 1v1 Red Alert Global League (RAGL) Season 5](http://ragl.org/glforum/topic/the-official-rulebook-season-5/#postid-22)**
 * Support: Blackened, .1, netnazgul
@@ -26,14 +26,14 @@
 * Players: 8
 * Bracket: https://challonge.com/UOE_S
 * Prizes: $90
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) ZXGanon
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) ZxGanon
 
 **[TD - Jan 15th - May 14th 2018 - Tiberian Dawn Global League (TDGL)](https://forum.openra.net/viewtopic.php?f=82&t=20371)**
 * Version: release-20171014 (Finals used customized maps to balance APC´s)
 * Cast: [SoScared](https://www.twitch.tv/soscared), [ZxGanon](https://www.twitch.tv/zxganon_)
 * Players: 24
 * Prizes: $70
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) ZXGanon
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) ZxGanon
 
 **[RA - Nov 18th 2017, NoobMapMaker's The Dark Tournament](https://forum.openra.net/viewtopic.php?f=82&t=20354)**
 * [Mirror (contains all maps, replays and forum thread copies)](http://openra.mine.nu/mIRROR/ora_replays/The_Dark_Tournament/)
