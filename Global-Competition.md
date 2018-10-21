@@ -1,3 +1,10 @@
+**[TD - October 20 2018 - 1v1 Tiberian Dawn Rush Tournament (https://forum.openra.net/viewtopic.php?f=85&t=20779)**
+* Support: Orb
+* Cast: [SoScared](https://www.twitch.tv/soscared)
+* Version: release-20180307
+* Players: 14/16
+* Prizes: 100$
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) ZXGanon
 
 **[RA - April-June 2018, 1v1 Red Alert Global League (RAGL) Season 5](http://ragl.org/glforum/topic/the-official-rulebook-season-5/#postid-22)**
 * Support: Blackened, .1, netnazgul
