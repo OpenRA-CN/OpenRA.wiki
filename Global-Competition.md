@@ -2,7 +2,7 @@
 * Support: Orb
 * Version: release-20180307
 * Cast: [SoScared](https://www.twitch.tv/soscared)
-* Players: 14/16
+* Players: 14
 * Prizes: 100$
 * ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) ZxGanon
 
