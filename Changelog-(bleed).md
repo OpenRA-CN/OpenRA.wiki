@@ -61,6 +61,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `ParallelProductionQueue`s. [[#15018](https://github.com/OpenRA/OpenRA/pull/15018)]
 * Added a specific lua error for using `Actor.Create()` with no or invalid owner. [[#15679](https://github.com/OpenRA/OpenRA/pull/15679)]
 * Added condition support to `Exit`. [[#15058](https://github.com/OpenRA/OpenRA/pull/15058)]
+* Added condition support to `CreateAction`s [[#15723](https://github.com/OpenRA/OpenRA/pull/15723)]
 * Changed `Health` look-ups to use `IHealth`. [[#15378](https://github.com/OpenRA/OpenRA/pull/15378)]
 * Changed `Aircraft` `Takeoff-/LandingSounds` to support random sounds and work on non-VTOL aircraft. [[#15624](https://github.com/OpenRA/OpenRA/pull/15624)]
 * Changed placement preview overlay to accept `build-valid` without tileset suffix. [[#15452](https://github.com/OpenRA/OpenRA/pull/15452)]
