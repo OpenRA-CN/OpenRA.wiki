@@ -6,6 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **General Improvements**
 -------
 * Fixed that aircraft pause rearming when given a stop order. [[#15363](https://github.com/OpenRA/OpenRA/pull/15363)]
+* Fixed potential crash related to planes returning to base. [[#15681](https://github.com/OpenRA/OpenRA/pull/15681)]
 * Fixed that infantry animation sometimes got stuck after shooting. [[#15701](https://github.com/OpenRA/OpenRA/pull/15701)]
 * Fixed several problems with capturing/salvaging/hijacking units and husks. [[#15661](https://github.com/OpenRA/OpenRA/pull/15661), [#15696](https://github.com/OpenRA/OpenRA/pull/15696)]
 * Fixed a game crash when adding a unit in the map editor with a removed owner selected. [[#15628](https://github.com/OpenRA/OpenRA/pull/15628)]
