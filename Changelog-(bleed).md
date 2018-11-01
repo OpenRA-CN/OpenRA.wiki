@@ -56,6 +56,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for linking `Armor` traits to specific `HitShape`s, refactored damage warheads. [[#14991](https://github.com/OpenRA/OpenRA/pull/14991)]
 * Added support for PNG sprite sheets and `PaletteFromPng`. [[#15336](https://github.com/OpenRA/OpenRA/pull/15336)]
 * Added `player.GetActorsByTypes` lua function. [[#15446](https://github.com/OpenRA/OpenRA/pull/15446)]
+* Added `BaseActorOffset` to `MPSpawnUnits`. [[#15753](https://github.com/OpenRA/OpenRA/pull/15753)]
 * Added support for custom palette on `WithSpriteTurret`. [[#15525](https://github.com/OpenRA/OpenRA/pull/15525)]
 * Added support for horizontally aligning SupportPowersWidget. [[#15471](https://github.com/OpenRA/OpenRA/pull/15471)]
 * Added a description for `Buildable.BuildPaletteOrder`. [[#15599](https://github.com/OpenRA/OpenRA/pull/15599)]
