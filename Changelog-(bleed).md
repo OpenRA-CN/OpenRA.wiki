@@ -54,6 +54,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed several traits having hardcoded dependencies on the `Valued` trait. [[#15367](https://github.com/OpenRA/OpenRA/pull/15367)]
 * Fixed `GrantConditionOnDeploy` not waiting for turrets to align before undeploying. [[#15485](https://github.com/OpenRA/OpenRA/pull/15485)]
 * Fixed `*CrateAction` traits' `Notification` field playing sounds instead of notifications. [[#15699](https://github.com/OpenRA/OpenRA/pull/15699), [#15747](https://github.com/OpenRA/OpenRA/pull/15747)]
+* Fixed support for GPUs that only support 8 texture units. [[#15754](https://github.com/OpenRA/OpenRA/pull/15754)]
 * Added support for linking `Armor` traits to specific `HitShape`s, refactored damage warheads. [[#14991](https://github.com/OpenRA/OpenRA/pull/14991)]
 * Added support for PNG sprite sheets and `PaletteFromPng`. [[#15336](https://github.com/OpenRA/OpenRA/pull/15336)]
 * Added `player.GetActorsByTypes` lua function. [[#15446](https://github.com/OpenRA/OpenRA/pull/15446)]
