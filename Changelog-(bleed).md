@@ -40,6 +40,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Engine/Modding**
 -------
+* Fixed compilation on the Raspberry Pi and other ARM-based systems. [[#15755](https://github.com/OpenRA/OpenRA/pull/15755)]
 * Fixed glitch when a sequence with Start frame higher than 0 is played backwards. [[#15451](https://github.com/OpenRA/OpenRA/pull/15451)]
 * Fixed crash on setting a terrain speed to 0 on `Locomotor.TerrainSpeeds` and updated description. [[#15709](https://github.com/OpenRA/OpenRA/pull/15709)]
 * Fixed crash when `RallyPoint` doesn't define a Palette (even though it's unused when Image is disabled). [[#15530](https://github.com/OpenRA/OpenRA/pull/15530)]
