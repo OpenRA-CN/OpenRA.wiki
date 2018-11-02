@@ -73,6 +73,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added condition support to `CreateAction`s [[#15723](https://github.com/OpenRA/OpenRA/pull/15723)]
 * Added a `PlayToOwner` property to `AnnounceOnBuildInfo`. [[#15523](https://github.com/OpenRA/OpenRA/pull/15523)]
 * Added support for parsing custom metadata from sprite files. [[#15668](https://github.com/OpenRA/OpenRA/pull/15668)]
+* Added support for displaying different actor types in the color picker for each faction. [[#15735](https://github.com/OpenRA/OpenRA/pull/15735)]
 * Changed `Health` look-ups to use `IHealth`. [[#15378](https://github.com/OpenRA/OpenRA/pull/15378), [#15757](https://github.com/OpenRA/OpenRA/pull/15757)]
 * Changed `Aircraft` `Takeoff-/LandingSounds` to support random sounds and work on non-VTOL aircraft. [[#15624](https://github.com/OpenRA/OpenRA/pull/15624)]
 * Changed placement preview overlay to accept `build-valid` without tileset suffix. [[#15452](https://github.com/OpenRA/OpenRA/pull/15452)]
