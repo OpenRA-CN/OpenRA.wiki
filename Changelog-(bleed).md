@@ -13,6 +13,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a game crash when adding a unit in the map editor with a removed owner selected. [[#15628](https://github.com/OpenRA/OpenRA/pull/15628)]
 * Improved content download display for servers that do not report the total file size. [[#15588](https://github.com/OpenRA/OpenRA/pull/15588), [#15611](https://github.com/OpenRA/OpenRA/pull/15611), [#15614](https://github.com/OpenRA/OpenRA/pull/15614)]
 * Added support for queuing deploy orders from the command bar. [[#15596](https://github.com/OpenRA/OpenRA/pull/15596)]
+* Added support for inserting units into the build queue right after the currently produced unit. [[#15764](https://github.com/OpenRA/OpenRA/pull/15764)]
 * Changed "Cancel" buttons in map chooser and replay browser to "Back". [[#15410](https://github.com/OpenRA/OpenRA/pull/15410)]
 * Improved performance. [[#15413](https://github.com/OpenRA/OpenRA/pull/15413), [#15464](https://github.com/OpenRA/OpenRA/pull/15464), [#15479](https://github.com/OpenRA/OpenRA/pull/15479), [#15629](https://github.com/OpenRA/OpenRA/pull/15629), [#15503](https://github.com/OpenRA/OpenRA/pull/15503), [#15671](https://github.com/OpenRA/OpenRA/pull/15671)]
 
