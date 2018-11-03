@@ -17,6 +17,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Engine/Modding**
 -------
 * Fixed support for GPUs that only support 8 texture units. [[#15754](https://github.com/OpenRA/OpenRA/pull/15754)]
+* Fixed a race condition between server join and auth validation. [[#15756](https://github.com/OpenRA/OpenRA/pull/15756)]
 
 **Release 20180923**
 -----------------
