@@ -88,6 +88,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed UI sounds `ClickSound`, `ClickDisabledSound` and `ChatLine` to be configurable and optional. [[#15390](https://github.com/OpenRA/OpenRA/pull/15390)]
 * Changed `Armaments` to call `PreparingAttack` before calculating `Muzzle`. [[#15656](https://github.com/OpenRA/OpenRA/pull/15656)]
 * Changed `LowPowerSlowdown` to a more general modifier. [[#14664](https://github.com/OpenRA/OpenRA/pull/14664)]
+* Changed `Cloak` to reset the cloak timeout when disabled. A new Paused status is introduced to maintain the previous behaviour. [[#15711](https://github.com/OpenRA/OpenRA/pull/15711)]
 * Generalized variable and method names in aircraft activities. [[#15475](https://github.com/OpenRA/OpenRA/pull/15475)]
 * Moved `TerrainRenderer` to a mod-defined trait. [[#15669](https://github.com/OpenRA/OpenRA/pull/15669)]
 * Renamed `EditorTilesetFilter` to `MapEditorData`. [[#15630](https://github.com/OpenRA/OpenRA/pull/15630)]
