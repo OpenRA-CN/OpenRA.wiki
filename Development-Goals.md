@@ -16,7 +16,7 @@ The following list is a work in progress, and may be out of date.
 
 These mods are now essentially feature-complete for multiplayer gaming.  The focus for these mods is now:
 
-- Implementing the singleplayer campaigns [[#5490](https://github.com/OpenRA/OpenRA/issues/5490)].
+- Implementing the singleplayer campaigns [[#4988](https://github.com/OpenRA/OpenRA/issues/4988) and [#4989](https://github.com/OpenRA/OpenRA/issues/4989)].
 - Adjusting the multiplayer balance based on player feedback.
 - Improving polish and moving closer to the original game's feel, without regressing the intentional changes/improvements.
 
