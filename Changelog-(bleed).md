@@ -84,7 +84,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for displaying different actor types in the color picker for each faction. [[#15735](https://github.com/OpenRA/OpenRA/pull/15735)]
 * Added a dedicated `Rearmable` trait to manage unit rearming behaviour. [[#14357](https://github.com/OpenRA/OpenRA/pull/14357)]
 * Added a `TurnToDock` property to `Aircraft`. [[#15724](https://github.com/OpenRA/OpenRA/pull/15724)]
-* Added `IBotModule` plumbing and converted `HarvesterManager`. [[#15750](https://github.com/OpenRA/OpenRA/pull/15750), [#15791](https://github.com/OpenRA/OpenRA/pull/15791)]
+* Added `IBotModule` plumbing and converted `HarvesterManager`. [[#15750](https://github.com/OpenRA/OpenRA/pull/15750), [#15791](https://github.com/OpenRA/OpenRA/pull/15791), [#15802](https://github.com/OpenRA/OpenRA/pull/15802)]
 * Changed `Health` look-ups to use `IHealth`. [[#15378](https://github.com/OpenRA/OpenRA/pull/15378), [#15757](https://github.com/OpenRA/OpenRA/pull/15757)]
 * Changed `Aircraft` `Takeoff-/LandingSounds` to support random sounds and work on non-VTOL aircraft. [[#15624](https://github.com/OpenRA/OpenRA/pull/15624)]
 * Changed placement preview overlay to accept `build-valid` without tileset suffix. [[#15452](https://github.com/OpenRA/OpenRA/pull/15452)]
