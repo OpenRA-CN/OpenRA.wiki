@@ -1,5 +1,32 @@
 This is intended to help the new user get a quick rundown of the game, Tiberian Dawn (TD). It presumes you have a basic familiarity with the units described.
 
+## OpenRA TD mod newbie tips:
+ 
+1. Every game you play is being recorded. That way you can check later, what other players did and try to copy tactics that worked well. To Access replays, go to Main Menu->Extras->Replays
+ 
+2. In TD (short for Tiberian Dawn - this mod) every factory has its own building queue. That means, that you can build units from every factory at the same time. To access the different queues, click the numbers in the building menu. Or just click the different factories. This means, that expanding to get more money is very important, to increase your output of tanks.
+ 
+3. Never, NEVER build silos, for the above reason. Saving money does not win games. Building tanks does. Ignore the "Silos needed" sound - you do not lose money, by not being able to process tiberium. Harvesters only unload, when you have storage for the tiberium.
+ 
+4. Build Refineries as close to Tiberium as possible. Time spent driving, is time spent not making money.
+ 
+5. Press B+Click to place beacons. They make a PING sound. In addition, you can press Space to get to beacons instantly - for example to see, what your teammate wants you to see.
+ 
+6. You can help repair buildings of your allies. Do that to keep your allies buildings alive.
+ 
+7. One blossom tree produces enough tiberium for one harvester, long-term. However, you can have multiple harvesters around, as long as there is still enough tiberium left. Also, you should try to keep no more than 3 Harvesters per refinery. 2 Harvesters per refinery is even better.
+ 
+8. Spamming tanks is usually the most standard way of playing. You usually can't do too much wrong with that.
+ 
+9. Don't turtle. It doesn't work. Static defense is only useful in limited circumstances and mostly on chokey maps. Also, don't just build a barracks first and waste your money on infantry spam. Infantry supports tanks, but is bad as a main force. That being said, going aircraft is also not a good choice for your main force.
+ 
+10. Press A+Click to order your units to attack-move. This is better than just move, because they will shoot at enemies they encounter, making them less vulnerable.
+ 
+11. You can assign unit groups, by selecting units and pressing CRTL+Number. Double-Tapping said number will also automatically center your camera on the group, making managing multiple unit groups easier.
+ 
+12. Have some patience. TD waiting times can be quite long, depending on the time of the day and other factors. If you have no patience and want "games nao" then you'll probably prefer the RA mod. However this does not mean, you should simply go afk. If you leave for a bit, tell others beforehand. Also, if you're using windows, you can just use Alt+Tab to switch windows and do something else for a while, until a game starts. You'll probably hear lots of beeping, if the people in the chat want your attention.
+
+
 ## 1. Economy
 You want to have at least 2 refineries (or 2 harvesters) early in the game in order to be competitive. If you have more money, you can beat your opponent by overwhelming them with units. Generally, at any point in the game, there is a trade-off between expanding your economy, building more units or increasing your tech level. 
 
