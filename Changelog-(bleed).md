@@ -90,6 +90,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `TargetStances` and `ForceTargetStances` to `Demolition`. [[#15702](https://github.com/OpenRA/OpenRA/pull/15702)]
 * Added `CreatesShroudMultiplier` and `RevealsShroudMultiplier`. [[#15707](https://github.com/OpenRA/OpenRA/pull/15707)]
 * Added a world-specific random number source to replace the existing `CosmeticRandom` in the long term. [[15788](https://github.com/OpenRA/OpenRA/pull/15788)]
+* Added `InfiniteBuildLimit` to `ProductionQueue`. [[#15021](https://github.com/OpenRA/OpenRA/pull/15021)]
 * Changed `Health` look-ups to use `IHealth`. [[#15378](https://github.com/OpenRA/OpenRA/pull/15378), [#15757](https://github.com/OpenRA/OpenRA/pull/15757)]
 * Changed `Aircraft` `Takeoff-/LandingSounds` to support random sounds and work on non-VTOL aircraft. [[#15624](https://github.com/OpenRA/OpenRA/pull/15624)]
 * Changed placement preview overlay to accept `build-valid` without tileset suffix. [[#15452](https://github.com/OpenRA/OpenRA/pull/15452)]
