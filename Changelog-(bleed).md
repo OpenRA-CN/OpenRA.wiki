@@ -17,6 +17,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed "Cancel" buttons in map chooser and replay browser to "Back". [[#15410](https://github.com/OpenRA/OpenRA/pull/15410)]
 * Changed target lines to show for allies and observers. [[#15782](https://github.com/OpenRA/OpenRA/pull/15782)]
 * Improved performance. [[#15413](https://github.com/OpenRA/OpenRA/pull/15413), [#15464](https://github.com/OpenRA/OpenRA/pull/15464), [#15479](https://github.com/OpenRA/OpenRA/pull/15479), [#15787](https://github.com/OpenRA/OpenRA/pull/15787), [#15629](https://github.com/OpenRA/OpenRA/pull/15629), [#15503](https://github.com/OpenRA/OpenRA/pull/15503), [#15671](https://github.com/OpenRA/OpenRA/pull/15671)]
+* Disabled sync reports for replays and single-player games. [[#15593](https://github.com/OpenRA/OpenRA/pull/15593)]
 
 **Red Alert**
 -------
@@ -99,13 +100,12 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed `Armaments` to call `PreparingAttack` before calculating `Muzzle`. [[#15656](https://github.com/OpenRA/OpenRA/pull/15656)]
 * Changed `LowPowerSlowdown` to a more general modifier. [[#14664](https://github.com/OpenRA/OpenRA/pull/14664)]
 * Changed `Cloak` to reset the cloak timeout when disabled. A new Paused status is introduced to maintain the previous behaviour. [[#15711](https://github.com/OpenRA/OpenRA/pull/15711)]
+* Changed cursors.yaml to use palettes from rules. [[#15652](https://github.com/OpenRA/OpenRA/pull/15652)]
 * Generalized variable and method names in aircraft activities. [[#15475](https://github.com/OpenRA/OpenRA/pull/15475)]
 * Moved `TerrainRenderer` to a mod-defined trait. [[#15669](https://github.com/OpenRA/OpenRA/pull/15669)]
 * Renamed `EditorTilesetFilter` to `MapEditorData`. [[#15630](https://github.com/OpenRA/OpenRA/pull/15630)]
 * Replaced legacy locking code by conditions for Gates. [[#15676](https://github.com/OpenRA/OpenRA/pull/15676)]
-* Refactored cursors.yaml to use palettes from rules. [[#15652](https://github.com/OpenRA/OpenRA/pull/15652)]
 * Removed `INotifyBuildComplete`. [[#15682](https://github.com/OpenRA/OpenRA/pull/15682), [#15743](https://github.com/OpenRA/OpenRA/pull/15743)]
 * Removed `--fix-classic-tilesets` utility command along with its obsolete code. [[#15828](https://github.com/OpenRA/OpenRA/pull/15828)]
 * Merged `WithRearmAnimation` and `WithRepairAnimation` into `WithResupplyAnimation`. [[#15543](https://github.com/OpenRA/OpenRA/pull/15543)]
 * Merged `AttackPlane` and `AttackHeli` into `AttackAircraft`. [[#15781](https://github.com/OpenRA/OpenRA/pull/15781)]
-* Disabled sync reports for replays and single-player games. [[#15593](https://github.com/OpenRA/OpenRA/pull/15593)]
