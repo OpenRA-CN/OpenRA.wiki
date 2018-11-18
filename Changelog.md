@@ -8,6 +8,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed a crash when using the `/levelup` cheat. [[#15639](https://github.com/OpenRA/OpenRA/pull/15639)]
 * Fixed servers that have already started being listed as "Waiting" in the server list. [[#15498](https://github.com/OpenRA/OpenRA/pull/15498)]
 * Fixed rendering artifacts that occur with certain GPUs. [[#15677](https://github.com/OpenRA/OpenRA/pull/15677)]
+* Fixed team and spawn lobby widgets not being visible after yielding admin rights to another player. [[#15818](https://github.com/OpenRA/OpenRA/pull/15818)]
 
 **Red Alert**
 -------
