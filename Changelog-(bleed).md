@@ -105,6 +105,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Replaced legacy locking code by conditions for Gates. [[#15676](https://github.com/OpenRA/OpenRA/pull/15676)]
 * Refactored cursors.yaml to use palettes from rules. [[#15652](https://github.com/OpenRA/OpenRA/pull/15652)]
 * Removed `INotifyBuildComplete`. [[#15682](https://github.com/OpenRA/OpenRA/pull/15682), [#15743](https://github.com/OpenRA/OpenRA/pull/15743)]
+* Removed `--fix-classic-tilesets` utility command along with its obsolete code. [[#15828](https://github.com/OpenRA/OpenRA/pull/15828)]
 * Merged `WithRearmAnimation` and `WithRepairAnimation` into `WithResupplyAnimation`. [[#15543](https://github.com/OpenRA/OpenRA/pull/15543)]
 * Merged `AttackPlane` and `AttackHeli` into `AttackAircraft`. [[#15781](https://github.com/OpenRA/OpenRA/pull/15781)]
 * Disabled sync reports for replays and single-player games. [[#15593](https://github.com/OpenRA/OpenRA/pull/15593)]
