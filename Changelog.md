@@ -10,6 +10,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed rendering artifacts that occur with certain GPUs. [[#15677](https://github.com/OpenRA/OpenRA/pull/15677)]
 * Fixed team and spawn lobby widgets not being visible after yielding admin rights to another player. [[#15818](https://github.com/OpenRA/OpenRA/pull/15818)]
 * Fixed a crash when a player switches slot in the lobby while another player is joining. [[#13915](https://github.com/OpenRA/OpenRA/issues/13915)]
+* Fixed a crash when all selected actors die while ordering an attack-move. [[#15838](https://github.com/OpenRA/OpenRA/pull/15838)]
+
 **Red Alert**
 -------
 * Fixed Constrution yards being killed if a building is placed while a Chrono-vortex is active. [[#15658](https://github.com/OpenRA/OpenRA/pull/15658)]
