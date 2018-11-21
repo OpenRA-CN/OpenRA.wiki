@@ -41,6 +41,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the menu/exit fade effect for paused replays. [[#15597](https://github.com/OpenRA/OpenRA/pull/15597)]
 * Fixed waypoints and removed unused actors outside map bounds from several missions. [[#15584](https://github.com/OpenRA/OpenRA/pull/15584)]
 * Fixed repair cursor not working with aircraft. [[#15543](https://github.com/OpenRA/OpenRA/pull/15543), [#15822](https://github.com/OpenRA/OpenRA/pull/15822)]
+
 **Dune 2000**
 -------
 * Fixed a rare game freeze. [[#14838](https://github.com/OpenRA/OpenRA/pull/14838)]
@@ -84,7 +85,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `ParallelProductionQueue`s. [[#15018](https://github.com/OpenRA/OpenRA/pull/15018)]
 * Added a specific lua error for using `Actor.Create()` with no or invalid owner. [[#15679](https://github.com/OpenRA/OpenRA/pull/15679)]
 * Added condition support to `Exit`. [[#15058](https://github.com/OpenRA/OpenRA/pull/15058)]
-* Added condition support to `CreateAction`s [[#15723](https://github.com/OpenRA/OpenRA/pull/15723)]
+* Added condition support to `CrateAction`s. [[#15723](https://github.com/OpenRA/OpenRA/pull/15723)]
 * Added a `PlayToOwner` property to `AnnounceOnBuildInfo`. [[#15523](https://github.com/OpenRA/OpenRA/pull/15523)]
 * Added support for parsing custom metadata from sprite files. [[#15668](https://github.com/OpenRA/OpenRA/pull/15668)]
 * Added support for displaying different actor types in the color picker for each faction. [[#15735](https://github.com/OpenRA/OpenRA/pull/15735)]
