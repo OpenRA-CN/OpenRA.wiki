@@ -69,6 +69,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a linter crash when `Inherits` has child nodes. [[#15763](https://github.com/OpenRA/OpenRA/pull/15763)]
 * Fixed VGA palettes not making use of the full color range. [[#15745](https://github.com/OpenRA/OpenRA/pull/15745)]
 * Fixed a crash when an actor with both `TakeCover` and `GrantConditionOnDeploy` traits undeploys. [[#15806](https://github.com/OpenRA/OpenRA/pull/15806)]
+* Fixed a Lua error when attempting to use the `Attack` API on actors that have multiple `Attack*` traits. [[#15603](https://github.com/OpenRA/OpenRA/pull/15603)]
 * Added support for linking `Armor` traits to specific `HitShape`s, refactored damage warheads. [[#14991](https://github.com/OpenRA/OpenRA/pull/14991)]
 * Added `Chance` to `LeaveSmudgeWarhead`. [[#15815](https://github.com/OpenRA/OpenRA/pull/15815)]
 * Added support for PNG sprite sheets and `PaletteFromPng`. [[#15336](https://github.com/OpenRA/OpenRA/pull/15336)]
