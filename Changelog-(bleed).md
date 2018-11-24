@@ -14,6 +14,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved content download display for servers that do not report the total file size. [[#15588](https://github.com/OpenRA/OpenRA/pull/15588), [#15611](https://github.com/OpenRA/OpenRA/pull/15611), [#15614](https://github.com/OpenRA/OpenRA/pull/15614)]
 * Added support for queuing deploy orders from the command bar. [[#15596](https://github.com/OpenRA/OpenRA/pull/15596)]
 * Added support for inserting units into the build queue right after the currently produced unit. [[#15764](https://github.com/OpenRA/OpenRA/pull/15764)]
+* Added an actor property editor to the map editor. [[#15551](https://github.com/OpenRA/OpenRA/pull/15551)]
 * Changed "Cancel" buttons in map chooser and replay browser to "Back". [[#15410](https://github.com/OpenRA/OpenRA/pull/15410)]
 * Changed target lines to show for allies and observers. [[#15782](https://github.com/OpenRA/OpenRA/pull/15782)]
 * Changed the `Return Fire` stance so that attacked units will no longer follow their attackers. [[#15567](https://github.com/OpenRA/OpenRA/pull/15567)]
