@@ -93,7 +93,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for displaying different actor types in the color picker for each faction. [[#15735](https://github.com/OpenRA/OpenRA/pull/15735)]
 * Added a dedicated `Rearmable` trait to manage unit rearming behaviour. [[#14357](https://github.com/OpenRA/OpenRA/pull/14357)]
 * Added a `TurnToDock` property to `Aircraft`. [[#15724](https://github.com/OpenRA/OpenRA/pull/15724)]
-* Added `IBotModule` plumbing and converted `HarvesterManager`. [[#15750](https://github.com/OpenRA/OpenRA/pull/15750), [#15791](https://github.com/OpenRA/OpenRA/pull/15791), [#15802](https://github.com/OpenRA/OpenRA/pull/15802)]
+* Added `IBotModule` plumbing and converted `HarvesterManager`. [[#15750](https://github.com/OpenRA/OpenRA/pull/15750), [#15791](https://github.com/OpenRA/OpenRA/pull/15791), [#15802](https://github.com/OpenRA/OpenRA/pull/15802), [#15830](https://github.com/OpenRA/OpenRA/pull/15830)]
 * Added `TargetStances` and `ForceTargetStances` to `Demolition`. [[#15702](https://github.com/OpenRA/OpenRA/pull/15702)]
 * Added `CreatesShroudMultiplier` and `RevealsShroudMultiplier`. [[#15707](https://github.com/OpenRA/OpenRA/pull/15707)]
 * Added a world-specific random number source to replace the existing `CosmeticRandom` in the long term. [[15788](https://github.com/OpenRA/OpenRA/pull/15788)]
