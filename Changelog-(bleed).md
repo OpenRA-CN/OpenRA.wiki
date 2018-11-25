@@ -18,6 +18,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed "Cancel" buttons in map chooser and replay browser to "Back". [[#15410](https://github.com/OpenRA/OpenRA/pull/15410)]
 * Changed target lines to show for allies and observers. [[#15782](https://github.com/OpenRA/OpenRA/pull/15782)]
 * Changed the `Return Fire` stance so that attacked units will no longer follow their attackers. [[#15567](https://github.com/OpenRA/OpenRA/pull/15567)]
+* Changed volume sliders to use exponential scaling. [[#14875](https://github.com/OpenRA/OpenRA/pull/14875)]
 * Improved performance. [[#15413](https://github.com/OpenRA/OpenRA/pull/15413), [#15464](https://github.com/OpenRA/OpenRA/pull/15464), [#15479](https://github.com/OpenRA/OpenRA/pull/15479), [#15787](https://github.com/OpenRA/OpenRA/pull/15787), [#15629](https://github.com/OpenRA/OpenRA/pull/15629), [#15503](https://github.com/OpenRA/OpenRA/pull/15503), [#15671](https://github.com/OpenRA/OpenRA/pull/15671)]
 * Disabled sync reports for replays and single-player games. [[#15593](https://github.com/OpenRA/OpenRA/pull/15593)]
 
