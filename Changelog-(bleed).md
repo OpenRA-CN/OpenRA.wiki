@@ -47,7 +47,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Dune 2000**
 -------
-* Fixed a rare game freeze. [[#14838](https://github.com/OpenRA/OpenRA/pull/14838)]
+* Fixed a rare game freeze. [[#14838](https://github.com/OpenRA/OpenRA/pull/14838), [#15856](https://github.com/OpenRA/OpenRA/pull/15856)]
 * Made concrete destructible. [[#15610](https://github.com/OpenRA/OpenRA/pull/15610), [#15784](https://github.com/OpenRA/OpenRA/pull/15784)]
 
 **Engine/Modding**
