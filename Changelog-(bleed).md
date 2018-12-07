@@ -39,6 +39,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved the AI unit composition and avoid low power situations better. [[#15607](https://github.com/OpenRA/OpenRA/pull/15607)]
 * Restored original $2000 money-crate value on allies-03 missions. [[#15666](https://github.com/OpenRA/OpenRA/pull/15666)]
 * Changed balance:
+  * Changed hijacker to thief. [[#15875](https://github.com/OpenRA/OpenRA/pull/15875)]
+  * Moved cash stealing from spy to thief. [[#15875](https://github.com/OpenRA/OpenRA/pull/15875)]
   * Engineers are consumed after a delay by default. [[#15661](https://github.com/OpenRA/OpenRA/pull/15661), [#15058](https://github.com/OpenRA/OpenRA/pull/15058)]
 
 **Tiberian Dawn**
