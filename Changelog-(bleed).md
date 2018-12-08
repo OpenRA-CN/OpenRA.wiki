@@ -12,6 +12,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed several problems with capturing/salvaging/hijacking units and husks. [[#15661](https://github.com/OpenRA/OpenRA/pull/15661), [#15696](https://github.com/OpenRA/OpenRA/pull/15696), [#15737](https://github.com/OpenRA/OpenRA/pull/15737), [#15810](https://github.com/OpenRA/OpenRA/pull/15810)]
 * Fixed a game crash when adding a unit in the map editor with a removed owner selected. [[#15628](https://github.com/OpenRA/OpenRA/pull/15628)]
 * Improved content download display for servers that do not report the total file size. [[#15588](https://github.com/OpenRA/OpenRA/pull/15588), [#15611](https://github.com/OpenRA/OpenRA/pull/15611), [#15614](https://github.com/OpenRA/OpenRA/pull/15614)]
+* Fixed production tooltip canvas not correctly scaling with description size. [[#15890](https://github.com/OpenRA/OpenRA/pull/15890)]
 * Added support for queuing deploy orders from the command bar. [[#15596](https://github.com/OpenRA/OpenRA/pull/15596)]
 * Added support for inserting units into the build queue right after the currently produced unit. [[#15764](https://github.com/OpenRA/OpenRA/pull/15764)]
 * Added an actor property editor to the map editor. [[#15551](https://github.com/OpenRA/OpenRA/pull/15551)]
