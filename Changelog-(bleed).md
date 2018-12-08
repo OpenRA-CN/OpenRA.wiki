@@ -16,7 +16,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed production tooltip canvas not correctly scaling with description size. [[#15890](https://github.com/OpenRA/OpenRA/pull/15890)]
 * Added support for queuing deploy orders from the command bar. [[#15596](https://github.com/OpenRA/OpenRA/pull/15596)]
 * Added support for inserting units into the build queue right after the currently produced unit. [[#15764](https://github.com/OpenRA/OpenRA/pull/15764)]
-* Added an actor property editor to the map editor. [[#15551](https://github.com/OpenRA/OpenRA/pull/15551)]
+* Added an actor property editor to the map editor. [[#15551](https://github.com/OpenRA/OpenRA/pull/15551), [#15881](https://github.com/OpenRA/OpenRA/pull/15881)]
 * Changed "Cancel" buttons in map chooser and replay browser to "Back". [[#15410](https://github.com/OpenRA/OpenRA/pull/15410)]
 * Changed target lines to show for allies and observers. [[#15782](https://github.com/OpenRA/OpenRA/pull/15782)]
 * Changed the `Return Fire` stance so that attacked units will no longer follow their attackers. [[#15567](https://github.com/OpenRA/OpenRA/pull/15567)]
