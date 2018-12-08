@@ -6,6 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **General Improvements**
 -------
 * Fixed target lines still being visible after an owner change. [[#15742](https://github.com/OpenRA/OpenRA/pull/15742)]
+* Fixed airstrike/paradrop beacons disappearing after first plane was shot down. [[#15835](https://github.com/OpenRA/OpenRA/pull/15835)]
 * Fixed that aircraft pause rearming when given a stop order. [[#15363](https://github.com/OpenRA/OpenRA/pull/15363)]
 * Fixed potential crash related to planes returning to base. [[#15681](https://github.com/OpenRA/OpenRA/pull/15681)]
 * Fixed that infantry animation sometimes got stuck after shooting. [[#15701](https://github.com/OpenRA/OpenRA/pull/15701)]
