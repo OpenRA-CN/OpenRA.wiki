@@ -5,26 +5,23 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 **General Improvements**
 -------
-* Fixed a crash when using the `/levelup` cheat. [[#15639](https://github.com/OpenRA/OpenRA/pull/15639)]
-* Fixed potential crash related to planes returning to base. [[#15681](https://github.com/OpenRA/OpenRA/pull/15681)]
-* Fixed servers that have already started being listed as "Waiting" in the server list. [[#15498](https://github.com/OpenRA/OpenRA/pull/15498)]
-* Fixed rendering artifacts that occur with certain GPUs. [[#15677](https://github.com/OpenRA/OpenRA/pull/15677)]
-* Fixed team and spawn lobby widgets not being visible after yielding admin rights to another player. [[#15818](https://github.com/OpenRA/OpenRA/pull/15818)]
+* Fixed servers showing as "Waiting" in the server list after their game has started. [[#15498](https://github.com/OpenRA/OpenRA/pull/15498)]
+* Fixed a rare crash when aircraft are ordered to land on an airfield. [[#15681](https://github.com/OpenRA/OpenRA/pull/15681)]
+* Fixed a crash when the `/levelup` cheat is used multiple times. [[#15639](https://github.com/OpenRA/OpenRA/pull/15639)]
 * Fixed a crash when a player switches slot in the lobby while another player is joining. [[#13915](https://github.com/OpenRA/OpenRA/issues/13915)]
 * Fixed a crash when all selected actors die while ordering an attack-move. [[#15838](https://github.com/OpenRA/OpenRA/pull/15838)]
-* Fixed that transported actors could become temporarily uncontrollable after unload. [[#15885](https://github.com/OpenRA/OpenRA/pull/15885)]
+* Fixed players appearing as "Anonymous" in a lobby after switching from another mod. [[#15756](https://github.com/OpenRA/OpenRA/pull/15756)]
+* Fixed compatibility with certain GPUs. [[#15677](https://github.com/OpenRA/OpenRA/pull/15677), [#15754](https://github.com/OpenRA/OpenRA/pull/15754)]
+* Fixed parts of the lobby UI disappearing after transferring admin to another player. [[#15818](https://github.com/OpenRA/OpenRA/pull/15818)]
+* Fixed a rare bug where actors can become temporarily uncontrollable after unloading from a transport. [[#15885](https://github.com/OpenRA/OpenRA/pull/15885)]
 
 **Red Alert**
 -------
 * Fixed Construction yards being killed if a building is placed while a Chrono-vortex is active. [[#15658](https://github.com/OpenRA/OpenRA/pull/15658)]
-* Fixed undeploying a chrono'd MCV at the right moment duplicating it. [[#15889](https://github.com/OpenRA/OpenRA/pull/15889)]
+* Fixed MCVs being duplicated if undeployed exactly when the Chronoshift timer expires. [[#15889](https://github.com/OpenRA/OpenRA/pull/15889)]
 * Fixed tech structure capturing not ending if the original owner surrenders during the capture. [[#15643](https://github.com/OpenRA/OpenRA/pull/15643)]
 * Fixed campaign-specific buildings (Bio-labs, Technology Centers) inheriting tech-structure abilities. [[#15665](https://github.com/OpenRA/OpenRA/pull/15665)]
 
-**Engine/Modding**
--------
-* Fixed support for GPUs that only support 8 texture units. [[#15754](https://github.com/OpenRA/OpenRA/pull/15754)]
-* Fixed a race condition between server join and auth validation. [[#15756](https://github.com/OpenRA/OpenRA/pull/15756)]
 
 **Release 20180923**
 -----------------
