@@ -8,7 +8,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed target lines still being visible after an owner change. [[#15742](https://github.com/OpenRA/OpenRA/pull/15742)]
 * Fixed airstrike/paradrop beacons disappearing after first plane was shot down. [[#15835](https://github.com/OpenRA/OpenRA/pull/15835)]
 * Fixed that aircraft pause rearming when given a stop order. [[#15363](https://github.com/OpenRA/OpenRA/pull/15363)]
-* Fixed potential crash related to planes returning to base. [[#15681](https://github.com/OpenRA/OpenRA/pull/15681)]
 * Fixed that infantry animation sometimes got stuck after shooting. [[#15701](https://github.com/OpenRA/OpenRA/pull/15701)]
 * Fixed several problems with capturing/salvaging/hijacking units and husks. [[#15661](https://github.com/OpenRA/OpenRA/pull/15661), [#15696](https://github.com/OpenRA/OpenRA/pull/15696), [#15737](https://github.com/OpenRA/OpenRA/pull/15737), [#15810](https://github.com/OpenRA/OpenRA/pull/15810)]
 * Fixed a game crash when adding a unit in the map editor with a removed owner selected. [[#15628](https://github.com/OpenRA/OpenRA/pull/15628)]
