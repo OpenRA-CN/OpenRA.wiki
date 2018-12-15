@@ -23,6 +23,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed volume sliders to use exponential scaling. [[#14875](https://github.com/OpenRA/OpenRA/pull/14875)]
 * Made the lobby teamchat selector match the in-game selector. [[#15595](https://github.com/OpenRA/OpenRA/pull/15595)]
 * Improved performance. [[#15413](https://github.com/OpenRA/OpenRA/pull/15413), [#15464](https://github.com/OpenRA/OpenRA/pull/15464), [#15479](https://github.com/OpenRA/OpenRA/pull/15479), [#15787](https://github.com/OpenRA/OpenRA/pull/15787), [#15629](https://github.com/OpenRA/OpenRA/pull/15629), [#15503](https://github.com/OpenRA/OpenRA/pull/15503), [#15671](https://github.com/OpenRA/OpenRA/pull/15671)]
+* Removed legacy Mono workaround that crashes modern Mono. [[#15892](https://github.com/OpenRA/OpenRA/pull/15892)]
 * Disabled sync reports:
   * Always disabled for replays and single-player games. [[#15593](https://github.com/OpenRA/OpenRA/pull/15593)]
   * Disabled by default for multi-player games. [[#15859](https://github.com/OpenRA/OpenRA/pull/15859)]
