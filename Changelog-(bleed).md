@@ -67,7 +67,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed crash on setting a terrain speed to 0 on `Locomotor.TerrainSpeeds` and updated description. [[#15709](https://github.com/OpenRA/OpenRA/pull/15709)]
 * Fixed crash when `RallyPoint` doesn't define a Palette (even though it's unused when Image is disabled). [[#15530](https://github.com/OpenRA/OpenRA/pull/15530)]
 * Fixed aircraft landing issue on elevated terrain. [[#15459](https://github.com/OpenRA/OpenRA/pull/15459)]
-* Fixed a crash when multipile `INotifyBlockingMove` interfaces were used with the `EjectOnDeath` property of `Cargo`. [[#15510](https://github.com/OpenRA/OpenRA/pull/15510)]
+* Fixed a crash when multiple `INotifyBlockingMove` interfaces were used with the `EjectOnDeath` property of `Cargo`. [[#15510](https://github.com/OpenRA/OpenRA/pull/15510)]
 * Fixed `LeavesTrails` being disabled when no `TerrainTypes` are defined. [[#15601](https://github.com/OpenRA/OpenRA/pull/15601)]
 * Fixed game crashes when no maps are available to load. [[#15565](https://github.com/OpenRA/OpenRA/pull/15565)]
 * Fixed `CustomTerrainDebugOverlay` not being rendered in isometric mods. [[#15626](https://github.com/OpenRA/OpenRA/pull/15626)]
