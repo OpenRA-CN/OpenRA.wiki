@@ -50,6 +50,7 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Changed hijacker to thief. [[#15875](https://github.com/OpenRA/OpenRA/pull/15875)]
   * Moved cash stealing from spy to thief. [[#15875](https://github.com/OpenRA/OpenRA/pull/15875)]
   * Engineers are consumed after a delay by default. [[#15661](https://github.com/OpenRA/OpenRA/pull/15661), [#15058](https://github.com/OpenRA/OpenRA/pull/15058)]
+  * Infantry in pillboxes no longer gain experience. [#15907](https://github.com/OpenRA/OpenRA/pull/15907)
 
 **Tiberian Dawn**
 -------
