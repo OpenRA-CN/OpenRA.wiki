@@ -39,7 +39,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed Mad Tank detonate order to be queueable. [[#15893](https://github.com/OpenRA/OpenRA/pull/15893)]
 * Added the missions Allies07, Allies08a, Allies08b, Soviet8a, and 'Volkov & Chitzkoi'. [[#15542](https://github.com/OpenRA/OpenRA/pull/15542), [#15582](https://github.com/OpenRA/OpenRA/pull/15582), [#15693](https://github.com/OpenRA/OpenRA/pull/15693), [#15549](https://github.com/OpenRA/OpenRA/pull/15549), [#15694](https://github.com/OpenRA/OpenRA/pull/15694), [#14972](https://github.com/OpenRA/OpenRA/pull/14972), [#15583](https://github.com/OpenRA/OpenRA/pull/15583)]
 * Polished the Evacuation mission. [[#15673](https://github.com/OpenRA/OpenRA/pull/15673)]
-* Changed mechanics to repair allied husks instead of taking them over. [[#15851](https://github.com/OpenRA/OpenRA/pull/15851)]
+* Changed mechanics to repair allied husks instead of taking them over. [[#15851](https://github.com/OpenRA/OpenRA/pull/15851), [#15935](https://github.com/OpenRA/OpenRA/pull/15935)]
 * Moved the `Moneycrate` override from individual missions to `campaign-rules.yaml`. [[#15730](https://github.com/OpenRA/OpenRA/pull/15730)]
 * Removed a redundant yaml line. [[#15429](https://github.com/OpenRA/OpenRA/pull/15429)]
 * Improved faction colors used for GPS indicators. [[#15659](https://github.com/OpenRA/OpenRA/pull/15659)]
