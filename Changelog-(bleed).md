@@ -120,6 +120,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a `RequiresSpecificOwners` trait that can be used to generate warnings when map-placed actors use incorrect owners. [[#15461](https://github.com/OpenRA/OpenRA/pull/15461), [#15861](https://github.com/OpenRA/OpenRA/pull/15861)]
 * Added support for disabling level-up trigger artwork. [[#15690](https://github.com/OpenRA/OpenRA/pull/15690)]
 * Added `ForceToGround` option to `WithSpriteBody`. [[#15844](https://github.com/OpenRA/OpenRA/pull/15844)]
+* Added facing support to `GravityBomb`. [[#15895](https://github.com/OpenRA/OpenRA/pull/15895)]
 * Improved `RenderShroudCircle` code and unhardcoded colors. [[#15419](https://github.com/OpenRA/OpenRA/pull/15419)]
 * Improved behavior of `Production` when disabled or paused by condition. [[#15045](https://github.com/OpenRA/OpenRA/pull/15045)]
 * Improved customization options for the `Aircraft` trait. [ [#15475](https://github.com/OpenRA/OpenRA/pull/15475), [#15624](https://github.com/OpenRA/OpenRA/pull/15624), [#15724](https://github.com/OpenRA/OpenRA/pull/15724), [#15848](https://github.com/OpenRA/OpenRA/pull/15848)]
