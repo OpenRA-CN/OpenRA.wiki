@@ -133,6 +133,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed cursors.yaml to use palettes from rules. [[#15652](https://github.com/OpenRA/OpenRA/pull/15652)]
 * Moved `TerrainRenderer` to a mod-defined trait. [[#15669](https://github.com/OpenRA/OpenRA/pull/15669)]
 * Renamed `EditorTilesetFilter` to `MapEditorData`. [[#15630](https://github.com/OpenRA/OpenRA/pull/15630)]
+* Renamed `WithResources` to `WithResourceLevelOverlay`. [[#15906](https://github.com/OpenRA/OpenRA/pull/15906)]
+* Replaced `WithSiloAnimation` with `WithResourceLevelSpriteBody`. [[#15906](https://github.com/OpenRA/OpenRA/pull/15906)]
 * Replaced legacy locking code by conditions for Gates. [[#15676](https://github.com/OpenRA/OpenRA/pull/15676)]
 * Removed `INotifyBuildComplete`. [[#15682](https://github.com/OpenRA/OpenRA/pull/15682), [#15743](https://github.com/OpenRA/OpenRA/pull/15743), [#15884](https://github.com/OpenRA/OpenRA/pull/15884)]
 * Removed the `IExplodeModifier` interface and replaced its functionality with conditions. [[#15825](https://github.com/OpenRA/OpenRA/pull/15825)]
