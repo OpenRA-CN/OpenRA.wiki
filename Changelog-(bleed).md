@@ -81,7 +81,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed custom looping animations in `WithSpriteBody` not being played in sync with other animation traits. [[#15600](https://github.com/OpenRA/OpenRA/pull/15600)]
 * Fixed `CrateSpawner` sometimes spawning one crate too much if Maximum equalled Minimum. [[#15587](https://github.com/OpenRA/OpenRA/pull/15587)]
 * Fixed several traits having hardcoded dependencies on the `Valued` trait. [[#15367](https://github.com/OpenRA/OpenRA/pull/15367)]
-* Fixed `GrantConditionOnDeploy` not waiting for turrets to align before undeploying. [[#15485](https://github.com/OpenRA/OpenRA/pull/15485)]
 * Fixed `*CrateAction` traits' `Notification` field playing sounds instead of notifications. [[#15699](https://github.com/OpenRA/OpenRA/pull/15699), [#15747](https://github.com/OpenRA/OpenRA/pull/15747)]
 * Fixed a crash when mods/maps use invalid SubCell references. [[#15770](https://github.com/OpenRA/OpenRA/pull/15770)]
 * Fixed the condition of `WithMakeAnimation` not being revoked at the end of the tick. [[#15748](https://github.com/OpenRA/OpenRA/pull/15748)]
