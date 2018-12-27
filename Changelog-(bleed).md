@@ -6,6 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **General Improvements**
 -------
 * Fixed player score not updating while game info screen is visible. [[#15915](https://github.com/OpenRA/OpenRA/pull/15915)]
+* Fixed typo in `Crates` checkbox tooltip. [[#15953](https://github.com/OpenRA/OpenRA/pull/15953)]
 * Fixed target lines still being visible after an owner change. [[#15742](https://github.com/OpenRA/OpenRA/pull/15742)]
 * Fixed airstrike/paradrop beacons disappearing after first plane was shot down. [[#15835](https://github.com/OpenRA/OpenRA/pull/15835)]
 * Fixed that aircraft pause rearming when given a stop order. [[#15363](https://github.com/OpenRA/OpenRA/pull/15363)]
