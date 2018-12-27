@@ -63,6 +63,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed repair cursor not working with aircraft. [[#15543](https://github.com/OpenRA/OpenRA/pull/15543), [#15822](https://github.com/OpenRA/OpenRA/pull/15822)]
 * Fixed music tracks being hidden/having a wrong name. [[#15909](https://github.com/OpenRA/OpenRA/pull/15909)]
 * Added missions:
+  * Nod 10a [[#15870](https://github.com/OpenRA/OpenRA/pull/15870)]
   * Nod 10b [[#15902](https://github.com/OpenRA/OpenRA/pull/15902)]
 
 **Dune 2000**
