@@ -23,6 +23,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added an actor property editor to the map editor. [[#15551](https://github.com/OpenRA/OpenRA/pull/15551), [#15881](https://github.com/OpenRA/OpenRA/pull/15881)]
 * Added support for asset installation from hard-coded mountpoints on Linux: `/mnt/openra`, `/media/openra`, and `/media/$USERNAME/openra`. [[15883](https://github.com/OpenRA/OpenRA/pull/15883)]
 * Added a "--utility" argument to the Linux AppImages to allow calling the OpenRA Utility. [[#15894](https://github.com/OpenRA/OpenRA/pull/15894)]
+* Added support for the dark mode of macOS 10.14. [[#15914](https://github.com/OpenRA/OpenRA/pull/15914)]
 * Changed "Cancel" buttons in map chooser and replay browser to "Back". [[#15410](https://github.com/OpenRA/OpenRA/pull/15410)]
 * Changed target lines to show for allies and observers. [[#15782](https://github.com/OpenRA/OpenRA/pull/15782)]
 * Changed the `Return Fire` stance so that attacked units will no longer follow their attackers. [[#15567](https://github.com/OpenRA/OpenRA/pull/15567)]
