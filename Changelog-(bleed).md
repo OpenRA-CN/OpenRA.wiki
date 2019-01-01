@@ -8,6 +8,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added Ctrl modifier to queue units at the front of the production queue instead of the end. [[#15764](https://github.com/OpenRA/OpenRA/pull/15764)]
 * Added support for asset installation from hard-coded mountpoints on Linux: `/mnt/openra`, `/media/openra`, and `/media/$USERNAME/openra`. [[15883](https://github.com/OpenRA/OpenRA/pull/15883)]
 * Added target-line display for allied units and for spectators. [[#15782](https://github.com/OpenRA/OpenRA/pull/15782)]
+* Added an Army Value graph and column to the spectator UI. [[#15767](https://github.com/OpenRA/OpenRA/pull/15767)]
 * Added support for the dark mode of macOS 10.14. [[#15914](https://github.com/OpenRA/OpenRA/pull/15914)]
 * Added a Developer section to the advanced game options. [[#15942](https://github.com/OpenRA/OpenRA/pull/15942)]
 * Fixed several issues related to targeting (targeting buildings under the fog of war, losing targets when an MCV/Conyard transforms, turrets tracking units below the fog, etc.). [[#15866](https://github.com/OpenRA/OpenRA/pull/15866)]
