@@ -5,58 +5,59 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **General Improvements**
 -------
-* Fixed player score not updating while game info screen is visible. [[#15915](https://github.com/OpenRA/OpenRA/pull/15915)]
-* Fixed typo in `Crates` checkbox tooltip. [[#15953](https://github.com/OpenRA/OpenRA/pull/15953)]
-* Fixed target lines still being visible after an owner change. [[#15742](https://github.com/OpenRA/OpenRA/pull/15742)]
-* Fixed airstrike/paradrop beacons disappearing after first plane was shot down. [[#15835](https://github.com/OpenRA/OpenRA/pull/15835)]
-* Fixed that aircraft pause rearming when given a stop order. [[#15363](https://github.com/OpenRA/OpenRA/pull/15363)]
-* Fixed that infantry animation sometimes got stuck after shooting. [[#15701](https://github.com/OpenRA/OpenRA/pull/15701)]
-* Fixed several problems with capturing/salvaging/hijacking units and husks. [[#15661](https://github.com/OpenRA/OpenRA/pull/15661), [#15696](https://github.com/OpenRA/OpenRA/pull/15696), [#15737](https://github.com/OpenRA/OpenRA/pull/15737), [#15810](https://github.com/OpenRA/OpenRA/pull/15810)]
-* Fixed a game crash when adding a unit in the map editor with a removed owner selected. [[#15628](https://github.com/OpenRA/OpenRA/pull/15628)]
-* Improved content download display for servers that do not report the total file size. [[#15588](https://github.com/OpenRA/OpenRA/pull/15588), [#15611](https://github.com/OpenRA/OpenRA/pull/15611), [#15614](https://github.com/OpenRA/OpenRA/pull/15614)]
-* Fixed production tooltip canvas not correctly scaling with description size. [[#15890](https://github.com/OpenRA/OpenRA/pull/15890)]
-* Fixed several issues related to targeting (targeting buildings under the fog of war, losing targets when an MCV/Conyard transforms, turrets tracking units below the fog, etc.). [[#15866](https://github.com/OpenRA/OpenRA/pull/15866)]
-* Fixed "Building"/"Training" and other audio notifications overlapping when ordered in quick succession. [[#15360](https://github.com/OpenRA/OpenRA/pull/15360)]
-* Fixed replay timer tooltip showing the wrong percentage. [[#15704](https://github.com/OpenRA/OpenRA/pull/15704)]
-* Added support for queuing deploy orders from the command bar. [[#15596](https://github.com/OpenRA/OpenRA/pull/15596)]
-* Added support for inserting units into the build queue right after the currently produced unit. [[#15764](https://github.com/OpenRA/OpenRA/pull/15764)]
-* Added an actor property editor to the map editor. [[#15551](https://github.com/OpenRA/OpenRA/pull/15551), [#15881](https://github.com/OpenRA/OpenRA/pull/15881)]
+* Added Ctrl modifier to queue units at the front of the production queue instead of the end. [[#15764](https://github.com/OpenRA/OpenRA/pull/15764)]
 * Added support for asset installation from hard-coded mountpoints on Linux: `/mnt/openra`, `/media/openra`, and `/media/$USERNAME/openra`. [[15883](https://github.com/OpenRA/OpenRA/pull/15883)]
+* Added target-line display for allied units and for spectators. [[#15782](https://github.com/OpenRA/OpenRA/pull/15782)]
 * Added a "--utility" argument to the Linux AppImages to allow calling the OpenRA Utility. [[#15894](https://github.com/OpenRA/OpenRA/pull/15894)]
 * Added support for the dark mode of macOS 10.14. [[#15914](https://github.com/OpenRA/OpenRA/pull/15914)]
+* Fixed several issues related to targeting (targeting buildings under the fog of war, losing targets when an MCV/Conyard transforms, turrets tracking units below the fog, etc.). [[#15866](https://github.com/OpenRA/OpenRA/pull/15866)]
+* Fixed download progress display for servers that do not report the total file size. [[#15588](https://github.com/OpenRA/OpenRA/pull/15588), [#15611](https://github.com/OpenRA/OpenRA/pull/15611), [#15614](https://github.com/OpenRA/OpenRA/pull/15614)]
+* Fixed deploy orders not being queuable from the command bar. [[#15596](https://github.com/OpenRA/OpenRA/pull/15596)]
+* Fixed "Building"/"Training" and other audio notifications overlapping when ordered in quick succession. [[#15360](https://github.com/OpenRA/OpenRA/pull/15360)]
+* Fixed incorrect production tooltip background sizes. [[#15890](https://github.com/OpenRA/OpenRA/pull/15890)]
+* Fixed volume slider sensitivity (now uses logarithmic scaling). [[#14875](https://github.com/OpenRA/OpenRA/pull/14875)]
+* Fixed player score not updating while game info screen is visible. [[#15915](https://github.com/OpenRA/OpenRA/pull/15915)]
+* Fixed target lines showing the wrong location for newly-captured units. [[#15742](https://github.com/OpenRA/OpenRA/pull/15742)]
+* Fixed a typo in lobby tooltip for the Crates checkbox. [[#15953](https://github.com/OpenRA/OpenRA/pull/15953)]
+* Fixed infantry animations sometimes remaining in the last shooting frame instead of changing to stand. [[#15701](https://github.com/OpenRA/OpenRA/pull/15701)]
 * Changed "Cancel" buttons in map chooser and replay browser to "Back". [[#15410](https://github.com/OpenRA/OpenRA/pull/15410)]
-* Changed target lines to show for allies and observers. [[#15782](https://github.com/OpenRA/OpenRA/pull/15782)]
 * Changed the `Return Fire` stance so that attacked units will no longer follow their attackers. [[#15567](https://github.com/OpenRA/OpenRA/pull/15567)]
-* Changed volume sliders to use exponential scaling. [[#14875](https://github.com/OpenRA/OpenRA/pull/14875)]
-* Made the lobby teamchat selector match the in-game selector. [[#15595](https://github.com/OpenRA/OpenRA/pull/15595)]
-* Removed legacy Mono workaround that crashes modern Mono. [[#15892](https://github.com/OpenRA/OpenRA/pull/15892)]
-* Improved performance. [[#15413](https://github.com/OpenRA/OpenRA/pull/15413), [#15464](https://github.com/OpenRA/OpenRA/pull/15464), [#15479](https://github.com/OpenRA/OpenRA/pull/15479), [#15787](https://github.com/OpenRA/OpenRA/pull/15787), [#15629](https://github.com/OpenRA/OpenRA/pull/15629), [#15503](https://github.com/OpenRA/OpenRA/pull/15503), [#15671](https://github.com/OpenRA/OpenRA/pull/15671)]
-* Disabled sync reports:
-  * Always disabled for replays and single-player games. [[#15593](https://github.com/OpenRA/OpenRA/pull/15593)]
-  * Disabled by default for multi-player games. [[#15859](https://github.com/OpenRA/OpenRA/pull/15859)]
+* Changed replay percent completion tooltip to show the game progress than the replay progress. [[#15704](https://github.com/OpenRA/OpenRA/pull/15704)]
+* Changed the lobby teamchat selector match the in-game selector. [[#15595](https://github.com/OpenRA/OpenRA/pull/15595)]
+* Improved performance. [[#15413](https://github.com/OpenRA/OpenRA/pull/15413), [#15464](https://github.com/OpenRA/OpenRA/pull/15464), [#15479](https://github.com/OpenRA/OpenRA/pull/15479), [#15593](https://github.com/OpenRA/OpenRA/pull/15593), [#15787](https://github.com/OpenRA/OpenRA/pull/15787), [#15629](https://github.com/OpenRA/OpenRA/pull/15629), [#15503](https://github.com/OpenRA/OpenRA/pull/15503), [#15671](https://github.com/OpenRA/OpenRA/pull/15671), [#15859](https://github.com/OpenRA/OpenRA/pull/15859)]
+
+**Map Editor**
+-------
+* Added an actor property editor to the map editor. [[#15551](https://github.com/OpenRA/OpenRA/pull/15551), [#15881](https://github.com/OpenRA/OpenRA/pull/15881)]
+* Fixed a crash when adding a unit while an invalid owner is selected. [[#15628](https://github.com/OpenRA/OpenRA/pull/15628)]
+* Changed trees and other decoration actors to automatically use the Neutral owner. [[#15461](https://github.com/OpenRA/OpenRA/pull/15461), [#15861](https://github.com/OpenRA/OpenRA/pull/15861)]
 
 **Red Alert**
 -------
-* Fixed waypoints and removed unused actors outside map bounds from several missions. [[#15584](https://github.com/OpenRA/OpenRA/pull/15584)]
+* Added support for using the repair cursor to order aircraft to repair. [[#15543](https://github.com/OpenRA/OpenRA/pull/15543), [#15822](https://github.com/OpenRA/OpenRA/pull/15822)]
+* Fixed Mad Tank detonate order not being queueable. [[#15893](https://github.com/OpenRA/OpenRA/pull/15893)]
 * Fixed Helipad reload animation speed. [[#15725](https://github.com/OpenRA/OpenRA/pull/15725)]
 * Fixed Refinery not using damaged art when below 50% health. [[#15821](https://github.com/OpenRA/OpenRA/pull/15821)]
-* Fixed repair cursor not working with aircraft. [[#15543](https://github.com/OpenRA/OpenRA/pull/15543), [#15822](https://github.com/OpenRA/OpenRA/pull/15822)]
-* Fixed Mad Tank detonate order to be queueable. [[#15893](https://github.com/OpenRA/OpenRA/pull/15893)]
-* Added the missions Allies07, Allies08a, Allies08b, Soviet8a, 'Volkov & Chitzkoi', 'It Came From Red Alert 1: Discovery' and 'Sarin Gas 1: Crackdown'. [[#15542](https://github.com/OpenRA/OpenRA/pull/15542), [#15582](https://github.com/OpenRA/OpenRA/pull/15582), [#15693](https://github.com/OpenRA/OpenRA/pull/15693), [#15549](https://github.com/OpenRA/OpenRA/pull/15549), [#15694](https://github.com/OpenRA/OpenRA/pull/15694), [#14972](https://github.com/OpenRA/OpenRA/pull/14972), [#15583](https://github.com/OpenRA/OpenRA/pull/15583), [#15940](https://github.com/OpenRA/OpenRA/pull/15940), [#15396](https://github.com/OpenRA/OpenRA/pull/15396), [#15898](https://github.com/OpenRA/OpenRA/pull/15898)]
-* Polished the Evacuation mission. [[#15673](https://github.com/OpenRA/OpenRA/pull/15673)]
-* Changed dog attacking to work like in the original. [[#15008](https://github.com/OpenRA/OpenRA/pull/15008)]
-* Changed mechanics to repair allied husks instead of taking them over. [[#15851](https://github.com/OpenRA/OpenRA/pull/15851), [#15935](https://github.com/OpenRA/OpenRA/pull/15935)]
-* Moved the `Moneycrate` override from individual missions to `campaign-rules.yaml`. [[#15730](https://github.com/OpenRA/OpenRA/pull/15730)]
-* Removed a redundant yaml line. [[#15429](https://github.com/OpenRA/OpenRA/pull/15429)]
-* Improved faction colors used for GPS indicators. [[#15659](https://github.com/OpenRA/OpenRA/pull/15659)]
-* Improved faction colors used by the Hind. [[#15836](https://github.com/OpenRA/OpenRA/pull/15836)]
+* Fixed aircraft reloading stopping on the airfield when given a stop order. [[#15363](https://github.com/OpenRA/OpenRA/pull/15363)]
+* Fixed paradrop/parabomb beacons disappearing if one of the planes is shot down before reaching the target. [[#15835](https://github.com/OpenRA/OpenRA/pull/15835)]
+* Improved faction colors used for GPS indicators and the Hind. [[#15659](https://github.com/OpenRA/OpenRA/pull/15659), [#15836](https://github.com/OpenRA/OpenRA/pull/15836)]
 * Improved the AI unit composition and avoid low power situations better. [[#15607](https://github.com/OpenRA/OpenRA/pull/15607)]
-* Restored original $2000 money-crate value on allies-03 missions. [[#15666](https://github.com/OpenRA/OpenRA/pull/15666)]
-* Changed balance:
-  * Changed hijacker to thief. [[#15875](https://github.com/OpenRA/OpenRA/pull/15875)]
-  * Moved cash stealing from spy to thief. [[#15875](https://github.com/OpenRA/OpenRA/pull/15875)]
-  * Engineers are consumed after a delay by default. [[#15661](https://github.com/OpenRA/OpenRA/pull/15661), [#15058](https://github.com/OpenRA/OpenRA/pull/15058)]
-  * Infantry in pillboxes no longer gain experience. [#15907](https://github.com/OpenRA/OpenRA/pull/15907)
+* Campaign/Mission Changes:
+  * Added Allies 07: Sunken Treasure. [[#15542](https://github.com/OpenRA/OpenRA/pull/15542)]
+  * Added Allies08 (a and b): Protect the Chronosphere. [[#15582](https://github.com/OpenRA/OpenRA/pull/15582), [#15693](https://github.com/OpenRA/OpenRA/pull/15693), [#15583](https://github.com/OpenRA/OpenRA/pull/15583), [#15940](https://github.com/OpenRA/OpenRA/pull/15940)]
+  * Added Soviet08a: Investigate Elba Island. [[#14972](https://github.com/OpenRA/OpenRA/pull/14972)]
+  * Added Soviet Soldier Volkov & Chitzkoi. [[#15549](https://github.com/OpenRA/OpenRA/pull/15549)]
+  * Added It Came From Red Alert 1: Discovery. [[#15396](https://github.com/OpenRA/OpenRA/pull/15396)]
+  * Added Sarin Gas 1: Crackdown. [[#15898](https://github.com/OpenRA/OpenRA/pull/15898)]
+  * Added Aftermath and Counterstrike categories to the mission selector. [[#15694](https://github.com/OpenRA/OpenRA/pull/15694)]
+  * Changed money crate value to $2000 by default in missions. [[#15666](https://github.com/OpenRA/OpenRA/pull/15666), [#15730](https://github.com/OpenRA/OpenRA/pull/15730)]
+  * Removed redundant actors and rule overrides from several missions. [[#15584](https://github.com/OpenRA/OpenRA/pull/15584), [#15673](https://github.com/OpenRA/OpenRA/pull/15673)]
+* Game Mechanic / Balance Changes:
+  * Engineers are now consumed when capturing buildings. [[#15661](https://github.com/OpenRA/OpenRA/pull/15661), [#15696](https://github.com/OpenRA/OpenRA/pull/15696), [#15737](https://github.com/OpenRA/OpenRA/pull/15737), [#15810](https://github.com/OpenRA/OpenRA/pull/15810)]
+  * Dog attack behaviour overhauled to remove bugs and work more like the original game. [[#15008](https://github.com/OpenRA/OpenRA/pull/15008)]
+  * Replaced Soviet Hijacker with Thief: improved vehicle capturing behaviour, and can now steal funds from enemy refineries. [[#15875](https://github.com/OpenRA/OpenRA/pull/15875)]
+  * Mechanics now repair husks owned by allied players instead of capturing them. [[#15851](https://github.com/OpenRA/OpenRA/pull/15851), [#15935](https://github.com/OpenRA/OpenRA/pull/15935)]
+  * Infantry in pillboxes no longer gain experience. [[#15907](https://github.com/OpenRA/OpenRA/pull/15907)]
 
 **Tiberian Dawn**
 -------
@@ -64,14 +65,14 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed waypoints and removed unused actors outside map bounds from several missions. [[#15584](https://github.com/OpenRA/OpenRA/pull/15584)]
 * Fixed repair cursor not working with aircraft. [[#15543](https://github.com/OpenRA/OpenRA/pull/15543), [#15822](https://github.com/OpenRA/OpenRA/pull/15822)]
 * Fixed music tracks being hidden/having a wrong name. [[#15909](https://github.com/OpenRA/OpenRA/pull/15909)]
-* Added missions:
-  * Nod 10a [[#15870](https://github.com/OpenRA/OpenRA/pull/15870)]
-  * Nod 10b [[#15902](https://github.com/OpenRA/OpenRA/pull/15902)]
+* Campaign/Mission Changes:
+  * Added Nod 10a: Terminate Doctor Wong. [[#15870](https://github.com/OpenRA/OpenRA/pull/15870)]
+  * Added Nod 10b: Destroy the Mammoth Tank Facility. [[#15902](https://github.com/OpenRA/OpenRA/pull/15902)]
 
 **Dune 2000**
 -------
+* Added concrete damage and destruction. [[#15610](https://github.com/OpenRA/OpenRA/pull/15610), [#15784](https://github.com/OpenRA/OpenRA/pull/15784), [#15924](https://github.com/OpenRA/OpenRA/pull/15924), [#15944](https://github.com/OpenRA/OpenRA/pull/15944)]
 * Fixed a rare game freeze. [[#14838](https://github.com/OpenRA/OpenRA/pull/14838), [#15856](https://github.com/OpenRA/OpenRA/pull/15856)]
-* Made concrete destructible. [[#15610](https://github.com/OpenRA/OpenRA/pull/15610), [#15784](https://github.com/OpenRA/OpenRA/pull/15784), [#15924](https://github.com/OpenRA/OpenRA/pull/15924), [#15944](https://github.com/OpenRA/OpenRA/pull/15944)]
 
 **Engine/Modding**
 -------
@@ -153,3 +154,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed hardcoded negative-damage check from damage warheads. [[#15751](https://github.com/OpenRA/OpenRA/pull/15751)]
 * Merged `WithRearmAnimation` and `WithRepairAnimation` into `WithResupplyAnimation`. [[#15543](https://github.com/OpenRA/OpenRA/pull/15543), [#15822](https://github.com/OpenRA/OpenRA/pull/15822)]
 * Merged `AttackPlane` and `AttackHeli` into `AttackAircraft`. [[#15781](https://github.com/OpenRA/OpenRA/pull/15781)]
+* Removed legacy Mono workaround that crashes modern Mono. [[#15892](https://github.com/OpenRA/OpenRA/pull/15892)]
+* Disabled sync reports:
+  * Always disabled for replays and single-player games. [[#15593](https://github.com/OpenRA/OpenRA/pull/15593)]
+  * Disabled by default for multi-player games. [[#15859](https://github.com/OpenRA/OpenRA/pull/15859)]
