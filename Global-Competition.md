@@ -4,7 +4,7 @@
 * Cast: [FiveAces](https://www.twitch.tv/fiveacescheckmate), ZxGanon
 * Players: 11
 * Prizes: 75$
-* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Punsho
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![lt](http://i.imgur.com/dyFFjKj.png) Punsho
 
 **[TD - October 20 2018 - 1v1 Tiberian Dawn Rush Tournament](https://forum.openra.net/viewtopic.php?f=85&t=20779)**
 * Support: Orb
