@@ -1,3 +1,11 @@
+**[SP - December 23 2018 - 1v1 FiveAces Shattered Paradise Tournament](https://forum.openra.net/viewtopic.php?f=82&t=20805)**
+* Support: FiveAces
+* Version: release-20181210
+* Cast: [FiveAces](https://www.twitch.tv/fiveacescheckmate)
+* Players: 11
+* Prizes: 75$
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Punsho
+
 **[TD - October 20 2018 - 1v1 Tiberian Dawn Rush Tournament](https://forum.openra.net/viewtopic.php?f=85&t=20779)**
 * Support: Orb
 * Version: release-20180307
