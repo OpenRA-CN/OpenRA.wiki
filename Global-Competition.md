@@ -1,5 +1,5 @@
 **[SP - December 21 2018 - 1v1 FiveAces Shattered Paradise Tournament](https://forum.openra.net/viewtopic.php?f=82&t=20805)**
-* Support: FiveAces, ZxGanon
+* Support: FiveAces
 * Version: release-20181210
 * Cast: [FiveAces](https://www.twitch.tv/fiveacescheckmate), ZxGanon
 * Players: 11
