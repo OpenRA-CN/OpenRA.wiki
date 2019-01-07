@@ -7,6 +7,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 -------
 * Fixed husks being visible below Fog of War. [[#16011](https://github.com/OpenRA/OpenRA/pull/16011)]
 
+**Red Alert**
+-------
+* Increased the turn speed of naval transports. [[#16025](https://github.com/OpenRA/OpenRA/pull/16025)]
+
 **Playtest 20190106**
 -------------------------
 
