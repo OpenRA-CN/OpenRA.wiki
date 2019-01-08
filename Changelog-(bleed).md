@@ -6,3 +6,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 ### Engine/Modding
 
 * Added `IPreventMapSpawn` interface to allow traits to prevent specific map-placed actors from spawning. [[#15929](https://github.com/OpenRA/OpenRA/pull/15929)]
+* Changed RGBA png loader to remove dependencies on the host OS. [[#15930](https://github.com/OpenRA/OpenRA/pull/15930)]
