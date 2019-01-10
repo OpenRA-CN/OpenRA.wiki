@@ -8,13 +8,10 @@ Execute OpenRA.Utility.exe to see a help windows with it's syntax: `OpenRA.Utili
 
 ```
 Run `OpenRA.Utility.exe [MOD]` to see a list of available commands.
-The available mods are: cnc, d2k, modchooser, ra
+The available mods are: all, cnc, d2k, modcontent, ra, ts
 
   --argb2hex 
   Convert a,r,g,b legacy colors into hex colors
-
-  --check-code-style DIRECTORY
-  Check the *.cs source code files in a directory for code style violations.
 
   --check-explicit-interfaces 
   Check for explicit interface implementation violations in all assemblies referenced by the specified mod.
@@ -25,8 +22,14 @@ The available mods are: cnc, d2k, modchooser, ra
   --check-yaml [MAPFILE]
   Check a mod or map for certain yaml errors.
 
+  --clear-invalid-mod-registrations (system|user|both)
+  Removes invalid metadata entries for the in-game mod switcher.
+
   --docs 
   Generate trait documentation in MarkDown format.
+
+  --dump-sequence-sheets PALETTE TILESET-OR-MAP
+  Exports sequence texture atlas as a set of png images.
 
   --extract 
   Extract files from mod packages to the current directory
@@ -34,14 +37,26 @@ The available mods are: cnc, d2k, modchooser, ra
   --extract-language-strings 
   Extract translatable strings that are not yet localized and update chrome layout.
 
-  --fix-classic-tilesets EXTENSIONS
-  Fixes missing template tile definitions and adds filename extensions.
-
   --import-ra-map FILENAME
   Convert a legacy Red Alert INI/MPR map to the OpenRA format.
 
   --import-td-map FILENAME
   Convert a legacy Tiberian Dawn INI/MPR map to the OpenRA format.
+
+  --import-ts-map FILENAME
+  Convert a Tiberian Sun map to the OpenRA format.
+
+  --list-installshield ARCHIVE.Z
+  Lists the content ranges for a InstallShield V3 file
+
+  --list-installshield-cab DATA.HDR
+  Lists the filenames contained within an Installshield CAB volume set
+
+  --list-mix ARCHIVE.MIX MIXDATABASE.DAT
+  Lists the content ranges for a mix file
+
+  --list-mscab ARCHIVE.CAB
+  Lists the filenames contained within a MSCAB file
 
   --lua-docs 
   Generate Lua API documentation in MarkDown format.
@@ -58,6 +73,15 @@ The available mods are: cnc, d2k, modchooser, ra
   --png SPRITEFILE PALETTE [--noshadow] [--nopadding]
   Convert a shp/tmp/R8 to a series of PNGs, optionally removing shadow
 
+  --png-sheet-export PNGFILE
+  Export png metadata to yaml
+
+  --png-sheet-import PNGFILE
+  Import yaml metadata to png
+
+  --register-mod LAUNCHPATH (system|user|both)
+  Generates a mod metadata entry for the in-game mod switcher.
+
   --remap SRCMOD:PAL DESTMOD:PAL SRCSHP DESTSHP
   Remap SHPs to another palette
 
@@ -67,17 +91,47 @@ The available mods are: cnc, d2k, modchooser, ra
   --resize-map MAPFILE WIDTH HEIGHT
   Resize the map at the bottom corners.
 
+  --resolved-rules ACTOR [PATH/TO/MAP]
+  Display the finalized, merged MiniYaml rules for the given actor. Input values are case-sensitive.
+
+  --resolved-sequences IMAGE-NAME [PATH/TO/MAP]
+  Display the finalized, merged MiniYaml sequence tree for the given image. Input values are case-sensitive.
+
+  --resolved-weapons WEAPON [PATH/TO/MAP]
+  Display the finalized, merged MiniYaml tree for the given weapon. Input values are case-sensitive.
+
   --rgba2hex 
   Convert r,g,b[,a] triples/quads into hex colors
+
+  --rules-import RULES.INI ART.INI
+  Convert ART.INI and RULES.INI to the OpenRA rules definition format.
+
+  --sequence-import FILENAME
+  Convert ART.INI to the OpenRA sequence definition format.
+
+  --settings-docs 
+  Generate settings documentation in markdown format.
 
   --shp PNGFILE [PNGFILE ...]
   Combine a list of PNG images into a SHP
 
-  --upgrade-map MAP CURRENTENGINE
-  Upgrade map rules to the latest engine version.
+  --tileset-import FILENAME TEMPLATEEXTENSION [TILESETNAME]
+  Convert a legacy tileset to the OpenRA format.
 
-  --upgrade-mod CURRENTENGINE
-  Upgrade mod rules to the latest engine version.
+  --unregister-mod (system|user|both)
+  Removes the mod metadata entry for the in-game mod switcher.
+
+  --update-map MAP SOURCE [--detailed] [--apply]
+  Updates a map to the latest engine version. SOURCE is either a known tag or the name of an update rule.
+
+  --update-mod SOURCE [--detailed] [--apply] [--skip-maps]
+  Updates a mod to the latest version. SOURCE is either a known tag or the name of an update rule.
+
+  --weapon-docs 
+  Generate weaponry documentation in MarkDown format.
+
+  --zbstudio-lua-api 
+  Generate ZeroBrane Studio Lua API and auto-complete descriptions.
 ```
 ## How to convert an icon with OpenRA Utility
 The procedure is not very complicated, though there are quirks due to the nature of the SHP format.
