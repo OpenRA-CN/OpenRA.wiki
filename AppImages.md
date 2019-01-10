@@ -14,7 +14,7 @@ By default, OpenRA will not attempt to integrate with your operating system (asi
 
 ### Dependencies
 
-OpenRA requires version 4.2 or later of the Mono runtime, which cannot be packaged inside the AppImage. Most recent Linux distributions include Mono in their default repositories that can be installed using your usual package manager.  For example:
+OpenRA requires version 4.2 or later of the Mono runtime, which is not currently packaged inside the AppImage (we hope to fix this in a future release). Most recent Linux distributions include Mono in their default repositories that can be installed using your usual package manager.  For example:
 
 | Distribution | Package name |
 | ------------ | ------------ |
@@ -35,3 +35,11 @@ A [dedicated server](https://github.com/OpenRA/OpenRA/wiki/Dedicated) instance c
 ```
 
 If you want to run a server from a container that does not include `libfuse` then you can execute the AppImage with the `--appimage-extract` command to extract the filesystem contents into a `squashfs-root` directory.  You may then launch the `AppRun` script with the same arguments as above.
+
+### OpenRA Utility
+
+If you want to use the [OpenRA Utility](https://github.com/OpenRA/OpenRA/wiki/Utility) modding/mapping helper tool you can run the AppImage with the `--utility` argument (requires `playtest-20190106` or later). For example, to convert an original Red Alert map to an oramap you can run
+```
+./OpenRA-Red-Alert-x86_64.AppImage --utility --import-ra-map /path/to/map.ini 
+```
+and the converted oramap will be saved in the current working directory.
