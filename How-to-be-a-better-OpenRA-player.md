@@ -32,7 +32,6 @@ Here's some general tips for base building:
 
 * Place ore refineries as close to ore as possible. The less distance harvesters have to travel the more credits you'll make.
 * Distribute your power around all of your bases
-* Don't put all of your silos in one place. Losing all of your bank at once sucks.
 * If you rely on high tech, build a second tech center.
 * Put a scattering of defenses at the rear of your base to cover sneak attacks.
 * Use natural defenses to your advantage when building base defenses.
