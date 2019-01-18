@@ -87,6 +87,13 @@ First, select `Tools` from the Visual Studio main menu, and click `Options...`.
 ![](https://github.com/LavenderMoon/Docs/raw/master/VisualStudioUseTabs.Figure2.png)  
 Next, navigate to `Text Editor` > `C#` > `Tabs` and click `Use Tabs`. Visual Studio should now use tabs when you edit C# code.
 
+### Set Visual Studio to Place ‘System’ directives first when sorting usings
+
+By default, Visual Studio will sort using statements alphabetically, instead of placing System usings first for C# code. To make sure usings are sorted correctly while writing code for OpenRA, you can set Visual Studio to place ‘System’ directives first when sorting usings.
+
+First, select `Tools` from the Visual Studio main menu, and click `Options...`.
+Next, navigate to `Text Editor` > `C#` > `Advanced` and click `Place ‘System’ directives first when sorting usings`. Visual Studio should now sort usings correctly when you edit C# code.
+
 ### Install StyleCop
 
 Your code will not be accepted if it doesn't pass StyleCop's inspections. You can install StyleCop from [its official GitHub page](https://github.com/StyleCop/StyleCop). After you restart Visual Studio, StyleCop should be available from the `Tools` menu, or by pressing `Ctrl+Shift+Y`.
