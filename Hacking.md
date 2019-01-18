@@ -8,10 +8,10 @@ and within that section we list the traits  the actor should have.
 These get looked up in the loaded mod DLLs. Each trait can contain properties, 
 which are automatically loaded into the corresponding fields on the trait's ITraitInfo.
 
-- Traits: look at TraitInterfaces.cs
+- Traits: look at TraitsInterfaces.cs
     We've tried to make individual traits implement as self-contained a unit of functionality 
     as possible - all cross-trait references should be in terms of an interface from 
-    TraitInterfaces.cs.
+    TraitsInterfaces.cs.
     
 - Things an actor can be *doing* are represented as Activity subclasses.
     Actor has a queue of these. The standard set of activities are in OpenRA.Mods.Common/Activities. Ground vehicle movement is more complex, and has bits in OpenRA.Mods.Common/Move. Aircraft use different bits again, in OpenRA.Mods.Common/Air. There are some bits elsewhere for custom infantry behaviors, etc. In some cases, a trait or activity will maintain an internal subqueue of activities. This works exactly the same way as the actor's main activity queue -- its state is evolved by Util.RunActivity().
