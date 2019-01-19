@@ -19,6 +19,10 @@ Mission Fixes:
 Balance:
   * Increased the turn speed of naval transports. [[#16025](https://github.com/OpenRA/OpenRA/pull/16025)]
 
+**Engine/Modding**
+-------
+ * Fixed mission groups not working for SDK-based mods. [[#16041](https://github.com/OpenRA/OpenRA/pull/16041)]
+
 **Playtest 20190106**
 -------------------------
 
