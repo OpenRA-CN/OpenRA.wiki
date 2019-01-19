@@ -6,6 +6,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **General Improvements**
 -------
 * Fixed husks being visible below Fog of War. [[#16011](https://github.com/OpenRA/OpenRA/pull/16011)]
+* Fixed trees disappearing completely when destroyed below the Fog of War. [[#15579](https://github.com/OpenRA/OpenRA/issues/15579)]
 
 **Red Alert**
 -------
