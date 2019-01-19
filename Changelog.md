@@ -11,6 +11,9 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Red Alert**
 -------
 
+Mission Fixes:
+ * Fixed a scripting error in Infiltration. [[#16022](https://github.com/OpenRA/OpenRA/pull/16022)]
+
 Balance:
   * Increased the turn speed of naval transports. [[#16025](https://github.com/OpenRA/OpenRA/pull/16025)]
 
