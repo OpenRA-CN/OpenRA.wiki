@@ -23,6 +23,7 @@ Balance:
 **Engine/Modding**
 -------
  * Fixed mission groups not working for SDK-based mods. [[#16041](https://github.com/OpenRA/OpenRA/pull/16041)]
+ * Fixed a crash when using chat commands in a replay where the first player to join the server left before the game started. [[#16085](https://github.com/OpenRA/OpenRA/pull/16085)]
 
 **Playtest 20190106**
 -------------------------
