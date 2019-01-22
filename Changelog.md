@@ -8,6 +8,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed a rare crash when targeting buildings under the Fog of War. [[#16051](https://github.com/OpenRA/OpenRA/pull/16051)]
 * Fixed husks being visible below Fog of War. [[#16011](https://github.com/OpenRA/OpenRA/pull/16011)]
 * Fixed trees disappearing completely when destroyed below the Fog of War. [[#15579](https://github.com/OpenRA/OpenRA/issues/15579)]
+* Fixed "ready" clients who are made a spectator by the server admin not being able to move back to a player slot. [[#16043](https://github.com/OpenRA/OpenRA/pull/16043)]
 
 **Red Alert**
 -------
