@@ -6,7 +6,6 @@ We'll assume the upstream openra repository is aliased to `upstream`.
 * `git checkout -b prep-YYMM upstream/bleed`
 * `git tag playtest-20yymmdd`
 * `git push upstream playtest-20yymmdd HEAD`
-* `git push upstream +HEAD:next`
 
 **Tagging a new playtest during stabilization**
 
@@ -14,7 +13,6 @@ We'll assume the upstream openra repository is aliased to `upstream`.
 * `git checkout -B prep-YYMM upstream/prep-YYMM`
 * `git tag playtest-20yymmdd`
 * `git push upstream playtest-20yymmdd`
-* `git push upstream +HEAD:next`
 
 **Tagging a release**
 
