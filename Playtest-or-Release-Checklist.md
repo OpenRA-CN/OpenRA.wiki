@@ -32,3 +32,6 @@ We'll assume the upstream openra repository is aliased to `upstream`.
 * Copy the announcement on [moddb](http://www.moddb.com/games/openra/) which also updates IndieDB, but not Desura.
 * Post it on [reddit](http://www.reddit.com/r/openra/)
 * Post it on [Google+](https://plus.google.com/b/100332364931123881367/+OpenRAnet/posts)
+
+### Optional
+* Send false positive reports of .exe files at https://www.microsoft.com/en-us/wdsi/filesubmission?persona=SoftwareDeveloper
