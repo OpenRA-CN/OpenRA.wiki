@@ -1,3 +1,10 @@
+**[RA - October-December 2018, 1v1 Red Alert Global League (RAGL) Season 6](https://forum.openra.net/viewtopic.php?f=85&t=20778)**
+* Support: netnazgul, .1
+* Version: release-20180923
+* Players: 27
+* Prizes: $260
+* ![master](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Barf
+
 **[SP - December 21 2018 - 1v1 FiveAces Shattered Paradise Tournament](https://forum.openra.net/viewtopic.php?f=82&t=20805)**
 * Support: FiveAces
 * Version: release-20181210
