@@ -11,6 +11,9 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Improved behaviour for the "Building"/"Training" audio changes. [[#16083](https://github.com/OpenRA/OpenRA/pull/16083)]
 * Improved performance. [[#16072](https://github.com/OpenRA/OpenRA/pull/16072)
 
+## Map Editor
+* Added a hotkey for the Copy/Paste tool. [[#16008](https://github.com/OpenRA/OpenRA/pull/16008)]
+
 ## Red Alert
 * Fixed an exploit that allowed dogs to permanently run when moving. [[#16080](https://github.com/OpenRA/OpenRA/pull/16080)]
 * Campaign/Mission Changes: 
