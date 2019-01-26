@@ -30,6 +30,9 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Lua API Changes:
   * Fixed `Trigger.OnAllRemovedFromWorld` Lua API not accounting for units being removed and then re-entering the world before the condition triggers. [[#15680](https://github.com/OpenRA/OpenRA/pull/15680)]
 
+## Packaging/Installer
+* Fixed source package creation choking on too many files. [[#16114](https://github.com/OpenRA/OpenRA/pull/16114)]
+
 # Playtest 20190106
 ## General Improvements
 * Added Ctrl modifier to queue units at the front of the production queue instead of the end. [[#15764](https://github.com/OpenRA/OpenRA/pull/15764)]
