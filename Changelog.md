@@ -8,7 +8,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed "ready" clients who are made a spectator by the server admin not being able to move back to a player slot. [[#16043](https://github.com/OpenRA/OpenRA/pull/16043)]
 * Fixed incorrect "exploit detected" warnings that occasionally occurred after capturing an enemy unit. [[#16081](https://github.com/OpenRA/OpenRA/pull/16081)]
 * Fixed actors captured by enemy players remaining in the active selection. [[#16084](https://github.com/OpenRA/OpenRA/pull/16084)]
-* Fixed several more issues related to targeting. [[#16067](https://github.com/OpenRA/OpenRA/pull/16067), [#16093](https://github.com/OpenRA/OpenRA/pull/16093)]
+* Fixed several more issues related to targeting. [[#16067](https://github.com/OpenRA/OpenRA/pull/16067), [#16093](https://github.com/OpenRA/OpenRA/pull/16093), [#16110](https://github.com/OpenRA/OpenRA/pull/16110)]
 * Improved behaviour for the "Building"/"Training" audio changes. [[#16083](https://github.com/OpenRA/OpenRA/pull/16083)]
 * Improved performance. [[#16072](https://github.com/OpenRA/OpenRA/pull/16072)]
 
