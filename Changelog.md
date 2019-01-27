@@ -10,7 +10,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed actors captured by enemy players remaining in the active selection. [[#16084](https://github.com/OpenRA/OpenRA/pull/16084)]
 * Fixed several more issues related to targeting. [[#16067](https://github.com/OpenRA/OpenRA/pull/16067), [#16093](https://github.com/OpenRA/OpenRA/pull/16093)]
 * Improved behaviour for the "Building"/"Training" audio changes. [[#16083](https://github.com/OpenRA/OpenRA/pull/16083)]
-* Improved performance. [[#16072](https://github.com/OpenRA/OpenRA/pull/16072)
+* Improved performance. [[#16072](https://github.com/OpenRA/OpenRA/pull/16072)]
 
 ## Map Editor
 * Added a hotkey for the Copy/Paste tool. [[#16008](https://github.com/OpenRA/OpenRA/pull/16008)]
