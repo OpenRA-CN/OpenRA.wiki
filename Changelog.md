@@ -17,6 +17,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ## Red Alert
 * Fixed an exploit that allowed dogs to permanently run when moving. [[#16080](https://github.com/OpenRA/OpenRA/pull/16080)]
+* Reduced volume of cash tick sounds. [[#16034](https://github.com/OpenRA/OpenRA/pull/16034)]
 * Campaign/Mission Changes: 
   * Fixed a scripting error in Infiltration. [[#16022](https://github.com/OpenRA/OpenRA/pull/16022)]
   * Fixed a scripting error in Sarin Gas 1. [[#16035](https://github.com/OpenRA/OpenRA/pull/16035)]
@@ -25,7 +26,11 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Game Mechanic / Balance Changes:
    * Increased the turn speed of naval transports. [[#16025](https://github.com/OpenRA/OpenRA/pull/16025)]
 
+## Tiberian Dawn
+* Reduced volume of cash increase tick sound. [[#16034](https://github.com/OpenRA/OpenRA/pull/16034)]
+
 ## Engine/Modding
+* Added `VolumeModifier` for custom voice/notification sound volumes. [[#16034](https://github.com/OpenRA/OpenRA/pull/16034)]
 * Fixed mission groups not working for SDK-based mods. [[#16041](https://github.com/OpenRA/OpenRA/pull/16041)]
 * Fixed a crash when using chat commands in a replay where the first player to join the server left before the game started. [[#16085](https://github.com/OpenRA/OpenRA/pull/16085)]
 * Lua API Changes:
