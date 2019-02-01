@@ -26,6 +26,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * Other minor fixes. [[#16079](https://github.com/OpenRA/OpenRA/pull/16079)]
 * Game Mechanic / Balance Changes:
    * Increased the turn speed of naval transports. [[#16025](https://github.com/OpenRA/OpenRA/pull/16025)]
+   * Decreased the speed of the Thief. [[#16130](https://github.com/OpenRA/OpenRA/pull/16130)]
+   * Decreased Engineer capture delay. [[#16130](https://github.com/OpenRA/OpenRA/pull/16130)]
 
 ## Tiberian Dawn
 * Reduced volume of cash increase tick sound. [[#16034](https://github.com/OpenRA/OpenRA/pull/16034)]
