@@ -36,6 +36,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Added `VolumeModifier` for custom voice/notification sound volumes. [[#16034](https://github.com/OpenRA/OpenRA/pull/16034)]
 * Fixed mission groups not working for SDK-based mods. [[#16041](https://github.com/OpenRA/OpenRA/pull/16041)]
 * Fixed a crash when using chat commands in a replay where the first player to join the server left before the game started. [[#16085](https://github.com/OpenRA/OpenRA/pull/16085)]
+* Added support for per-track volume modifiers for music files. [[#16138](https://github.com/OpenRA/OpenRA/pull/16138)]
 * Lua API Changes:
   * Fixed `Trigger.OnAllRemovedFromWorld` Lua API not accounting for units being removed and then re-entering the world before the condition triggers. [[#15680](https://github.com/OpenRA/OpenRA/pull/15680)]
 * Trait Changes:
