@@ -28,7 +28,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * Fixed a scripting error in Infiltration. [[#16022](https://github.com/OpenRA/OpenRA/pull/16022)]
   * Fixed a scripting error in Sarin Gas 1. [[#16035](https://github.com/OpenRA/OpenRA/pull/16035)]
   * Improved behaviour in Allies-02 when the soviet base is destroyed. [[#16030](https://github.com/OpenRA/OpenRA/pull/16030)]
-  * Added another engineer and a thief to Monster Tank Madness start units. [[#16128](https://github.com/OpenRA/OpenRA/pull/16128)]
+  * Fixed issues with Monster Tank Madness mission. [[#16128](https://github.com/OpenRA/OpenRA/pull/16128), [#16162](https://github.com/OpenRA/OpenRA/pull/16162)]
   * Other minor fixes. [[#16079](https://github.com/OpenRA/OpenRA/pull/16079)]
 * Game Mechanic / Balance Changes:
    * Increased the turn speed of naval transports. [[#16025](https://github.com/OpenRA/OpenRA/pull/16025)]
