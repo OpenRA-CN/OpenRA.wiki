@@ -37,6 +37,9 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ## Tiberian Dawn
 * Reduced volume of cash increase tick sound. [[#16034](https://github.com/OpenRA/OpenRA/pull/16034)]
 
+## Dune 2000
+* Fixed AIs wasting money on repairing buildings not placed on concrete tiles. [[#16149](https://github.com/OpenRA/OpenRA/pull/16149)]
+
 ## Engine/Modding
 * Added `VolumeModifier` for custom voice/notification sound volumes. [[#16034](https://github.com/OpenRA/OpenRA/pull/16034)]
 * Fixed mission groups not working for SDK-based mods. [[#16041](https://github.com/OpenRA/OpenRA/pull/16041)]
