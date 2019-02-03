@@ -42,6 +42,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * Fixed `Trigger.OnAllRemovedFromWorld` Lua API not accounting for units being removed and then re-entering the world before the condition triggers. [[#15680](https://github.com/OpenRA/OpenRA/pull/15680)]
 * Trait Changes:
   * `AttackSuicides`: Removed in favour of using `AttackFrontal` with a conditional `KillsSelf`. [[#16101](https://github.com/OpenRA/OpenRA/pull/16101)]
+  * `CaptureBotModule`: Fixed crash with units that define more than one `Captures` trait. [[#16125](https://github.com/OpenRA/OpenRA/pull/16125)]
 
 ## Packaging/Installer
 * Fixed source package creation choking on too many files. [[#16114](https://github.com/OpenRA/OpenRA/pull/16114)]
