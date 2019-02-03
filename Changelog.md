@@ -18,6 +18,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ## Red Alert
 * Fixed an exploit that allowed dogs to permanently run when moving. [[#16080](https://github.com/OpenRA/OpenRA/pull/16080)]
+* Fixed camera remaining on the map if paratrooper/parabomb aircraft is destroyed. [[#16155](https://github.com/OpenRA/OpenRA/pull/16155)]
 * Reduced volume of cash tick sounds. [[#16034](https://github.com/OpenRA/OpenRA/pull/16034)]
 * Campaign/Mission Changes: 
   * Fixed a scripting error in Infiltration. [[#16022](https://github.com/OpenRA/OpenRA/pull/16022)]
