@@ -23,6 +23,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed crash when C4-ing iron curtain'd buildings. [[#16158](https://github.com/OpenRA/OpenRA/pull/16158)]
 * Fixed stolen vehicles displaying wrong stance. [[#16156](https://github.com/OpenRA/OpenRA/pull/16156)]
 * Fixed camera remaining on the map if paratrooper/parabomb aircraft is destroyed. [[#16155](https://github.com/OpenRA/OpenRA/pull/16155)]
+* Fixed uneven volumes of music tracks. [[#16161](https://github.com/OpenRA/OpenRA/pull/16161)]
 * Reduced volume of cash tick sounds. [[#16034](https://github.com/OpenRA/OpenRA/pull/16034)]
 * Campaign/Mission Changes: 
   * Fixed a scripting error in Infiltration. [[#16022](https://github.com/OpenRA/OpenRA/pull/16022)]
@@ -36,6 +37,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
    * Decreased Engineer capture delay. [[#16130](https://github.com/OpenRA/OpenRA/pull/16130)]
 
 ## Tiberian Dawn
+* Fixed uneven volumes of music tracks. [[#16161](https://github.com/OpenRA/OpenRA/pull/16161)]
 * Reduced volume of cash increase tick sound. [[#16034](https://github.com/OpenRA/OpenRA/pull/16034)]
 
 ## Dune 2000
