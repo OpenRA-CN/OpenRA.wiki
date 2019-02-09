@@ -13,6 +13,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed a number of issues related to capturing and frozen actors. [[#16150](https://github.com/OpenRA/OpenRA/pull/16150)]
 * Fixed broken gate animation (regression from [#15682](https://github.com/OpenRA/OpenRA/pull/15682)). [[#16113](https://github.com/OpenRA/OpenRA/pull/16113)]
 * Fixed a crash when the calculated maximum range to a target was less than the minimum. [[#16182](https://github.com/OpenRA/OpenRA/pull/16182)]
+* Fixed a crash when calculating the bounties of passengers in a killed transport. [[#16175](https://github.com/OpenRA/OpenRA/pull/16175)]
 * Added ability of turreted units to acquire and attack targets while moving. [[#16112](https://github.com/OpenRA/OpenRA/pull/16112)]
 * Improved behaviour for the "Building"/"Training" audio changes. [[#16083](https://github.com/OpenRA/OpenRA/pull/16083)]
 * Improved performance. [[#16072](https://github.com/OpenRA/OpenRA/pull/16072)]
