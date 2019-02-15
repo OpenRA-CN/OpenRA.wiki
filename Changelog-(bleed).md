@@ -10,7 +10,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### Red Alert
 
-* Changed aircraft to not reject ReturnToBase/Enter/Repair orders if target is reserved for same aircraft. [[#16055](https://github.com/OpenRA/OpenRA/pull/16055)]
 * Clarified mission objectives on `Infiltration` mission. [[#16178](https://github.com/OpenRA/OpenRA/pull/16178)]
 
 ### Engine/Modding
