@@ -6,7 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 ### General improvements
 
 * Changed aircraft to not reject ReturnToBase/Enter/Repair orders if target is reserved for same aircraft. [[#16055](https://github.com/OpenRA/OpenRA/pull/16055)]
-* Improved performance. [[#15981](https://github.com/OpenRA/OpenRA/pull/15981)]
+* Improved performance. [[#15981](https://github.com/OpenRA/OpenRA/pull/15981), [#16064](https://github.com/OpenRA/OpenRA/pull/16064)]
 
 ### Red Alert
 
