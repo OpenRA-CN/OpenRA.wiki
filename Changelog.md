@@ -1,5 +1,9 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+# Next Playtest
+## General Improvements
+* Fixed attack/enter cursors not working for pre-placed map actors. [[#16194](https://github.com/OpenRA/OpenRA/pull/16194)]
+
 # Playtest 20190209
 ## General Improvements
 * Fixed a rare crash when targeting buildings under the Fog of War. [[#16051](https://github.com/OpenRA/OpenRA/pull/16051)]
