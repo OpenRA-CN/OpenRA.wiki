@@ -3,6 +3,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 # Next Playtest
 ## General Improvements
 * Fixed attack/enter cursors not working for pre-placed map actors. [[#16194](https://github.com/OpenRA/OpenRA/pull/16194)]
+* Fixed map editor crashing when editing actor ID of newly placed actor. [[#16221](https://github.com/OpenRA/OpenRA/pull/16221)]
 
 # Playtest 20190209
 ## General Improvements
