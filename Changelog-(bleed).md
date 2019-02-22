@@ -17,5 +17,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Fixed `make check` crash when compiled using `msbuild`-based tools on macOS/Linux. [[#16196](https://github.com/OpenRA/OpenRA/pull/16196)]
 * Added `IPreventMapSpawn` interface to allow traits to prevent specific map-placed actors from spawning. [[#15929](https://github.com/OpenRA/OpenRA/pull/15929)]
-* Updated descriptions of `EnemyWatcher` and `AnnounceOnSeen`. [[#16029](https://github.com/OpenRA/OpenRA/pull/16029)]
 * Changed RGBA png loader to remove dependencies on the host OS. [[#15930](https://github.com/OpenRA/OpenRA/pull/15930)]
+* Trait Changes:
+   * `AnnounceOnSeen`: Updated description to document the dependency on `EnemyWatcher`. [[#16029](https://github.com/OpenRA/OpenRA/pull/16029)]
+   * `JamsMissiles`: Added `RequiresCondition` support to disable jamming. [[#16225](https://github.com/OpenRA/OpenRA/pull/16225)]
