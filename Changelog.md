@@ -28,6 +28,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ## Red Alert
 * Fixed an exploit that allowed dogs to permanently run when moving. [[#16080](https://github.com/OpenRA/OpenRA/pull/16080)]
+* Fixed gps symbol remaining on the map if actor is destroyed under fog. [[#16222](https://github.com/OpenRA/OpenRA/pull/16222)]
 * Fixed crash when C4-ing iron curtain'd buildings. [[#16158](https://github.com/OpenRA/OpenRA/pull/16158)]
 * Fixed stolen vehicles displaying wrong stance. [[#16156](https://github.com/OpenRA/OpenRA/pull/16156)]
 * Fixed camera remaining on the map if paratrooper/parabomb aircraft is destroyed. [[#16155](https://github.com/OpenRA/OpenRA/pull/16155)]
