@@ -4,6 +4,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ## General Improvements
 * Fixed attack/enter cursors not working for pre-placed map actors. [[#16194](https://github.com/OpenRA/OpenRA/pull/16194)]
 * Fixed map editor crashing when editing actor ID of newly placed actor. [[#16221](https://github.com/OpenRA/OpenRA/pull/16221)]
+* Fixed AI and factions being partially truncated in their selection lists. [[#15678](https://github.com/OpenRA/OpenRA/pull/15678)]
 
 ## Red Alert
 * Fixed gps symbol remaining on the map if actor is destroyed under fog. [[#16222](https://github.com/OpenRA/OpenRA/pull/16222)]
