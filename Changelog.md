@@ -7,6 +7,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ## Red Alert
 * Fixed gps symbol remaining on the map if actor is destroyed under fog. [[#16222](https://github.com/OpenRA/OpenRA/pull/16222)]
+* Fixed gps breaking targeting of buildings under fog. [[#16219](https://github.com/OpenRA/OpenRA/pull/16219)]
 
 # Playtest 20190209
 ## General Improvements
