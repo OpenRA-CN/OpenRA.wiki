@@ -6,6 +6,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed map editor crashing when editing actor ID of newly placed actor. [[#16221](https://github.com/OpenRA/OpenRA/pull/16221)]
 * Fixed AI and factions being partially truncated in their selection lists. [[#15678](https://github.com/OpenRA/OpenRA/pull/15678)]
 * Changed fake structure prices to be consistently 10% of their real equivalent. [[#16188](https://github.com/OpenRA/OpenRA/pull/16188)]
+* Improved behaviour for the "Building"/"Training" audio changes. [[#16220](https://github.com/OpenRA/OpenRA/pull/16220)]
 
 ## Red Alert
 * Fixed gps symbol remaining on the map if actor is destroyed under fog. [[#16222](https://github.com/OpenRA/OpenRA/pull/16222)]
