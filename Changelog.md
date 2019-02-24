@@ -9,6 +9,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Improved behaviour for the "Building"/"Training" audio changes. [[#16220](https://github.com/OpenRA/OpenRA/pull/16220)]
 
 ## Red Alert
+* Fixed dogs sometimes getting stuck after friendly force-fire. [[#16236](https://github.com/OpenRA/OpenRA/pull/16236)]
 * Fixed gps symbol remaining on the map if actor is destroyed under fog. [[#16222](https://github.com/OpenRA/OpenRA/pull/16222)]
 * Fixed gps breaking targeting of buildings under fog. [[#16219](https://github.com/OpenRA/OpenRA/pull/16219)]
 * Fixed ore mine placement on 'Pitfall'. [[#16211](https://github.com/OpenRA/OpenRA/pull/16211)]
