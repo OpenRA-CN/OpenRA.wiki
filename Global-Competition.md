@@ -1,5 +1,5 @@
-**[RA - February 24 2019, Two v Two Team Tournament](https://forum.openra.net/viewtopic.php?f=85&t=20778)**
-* Support: Orb
+**[RA - February 24 2019, Two v Two Team Tournament](https://forum.openra.net/viewtopic.php?f=82&t=20883)**
+* Support: Orb, [SoScared](https://www.twitch.tv/soscared)
 * Version: playtest-20190209
 * Players: 12
 * Prizes: $150
