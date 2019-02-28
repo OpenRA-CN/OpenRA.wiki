@@ -1,4 +1,4 @@
-**[RA - February 24 2019, Two v Two Team Tournament](https://forum.openra.net/viewtopic.php?f=82&t=20883)**
+**[RA - February 24 2019, Two v Two Team Tournament (TTTT)](https://forum.openra.net/viewtopic.php?f=82&t=20883)**
 * Support: Orb
 * Version: playtest-20190209
 * Cast: [SoScared](https://www.twitch.tv/soscared), Orb
