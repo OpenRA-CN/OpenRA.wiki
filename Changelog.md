@@ -7,8 +7,6 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed AI and factions being partially truncated in their selection lists. [[#15678](https://github.com/OpenRA/OpenRA/pull/15678)]
 * Changed fake structure prices to be consistently 10% of their real equivalent. [[#16188](https://github.com/OpenRA/OpenRA/pull/16188)]
 * Improved behaviour for the "Building"/"Training" audio changes. [[#16220](https://github.com/OpenRA/OpenRA/pull/16220)]
-* Campaign/Mission Changes: 
-  * Fixed a scripting error in Soviet 05. [[#16238](https://github.com/OpenRA/OpenRA/pull/16238)]
 
 ## Red Alert
 * Fixed dogs sometimes getting stuck after friendly force-fire. [[#16236](https://github.com/OpenRA/OpenRA/pull/16236)]
@@ -16,6 +14,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed gps breaking targeting of buildings under fog. [[#16219](https://github.com/OpenRA/OpenRA/pull/16219)]
 * Fixed ore mine placement on 'Pitfall'. [[#16211](https://github.com/OpenRA/OpenRA/pull/16211)]
 * Fixed errors in the dropzone maps. [[#16247](https://github.com/OpenRA/OpenRA/pull/16247)]
+* Campaign/Mission Changes: 
+  * Fixed a scripting error in Soviet 05. [[#16238](https://github.com/OpenRA/OpenRA/pull/16238)]
 * Balancing:
   * Increased dog attack damage. [[#16247](https://github.com/OpenRA/OpenRA/pull/16247)]
 
