@@ -13,11 +13,11 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed dogs sometimes getting stuck after friendly force-fire. [[#16236](https://github.com/OpenRA/OpenRA/pull/16236)]
 * Fixed gps symbol remaining on the map if actor is destroyed under fog. [[#16222](https://github.com/OpenRA/OpenRA/pull/16222)]
 * Fixed gps breaking targeting of buildings under fog. [[#16219](https://github.com/OpenRA/OpenRA/pull/16219)]
-* Fixed ore mine placement on 'Pitfall'. [[#16211](https://github.com/OpenRA/OpenRA/pull/16211)]
-* Fixed errors in the dropzone maps. [[#16247](https://github.com/OpenRA/OpenRA/pull/16247)]
-* Campaign/Mission Changes: 
+* Mission and Map Changes: 
   * Fixed a scripting error in Soviet 05. [[#16238](https://github.com/OpenRA/OpenRA/pull/16238)]
-* Balancing:
+  * Fixed errors in the dropzone maps. [[#16247](https://github.com/OpenRA/OpenRA/pull/16247)]
+  * Fixed ore mine placement on 'Pitfall'. [[#16211](https://github.com/OpenRA/OpenRA/pull/16211)]
+* <a name="ra-balance-changes-20190302"></a>Balancing:
   * Increased dog attack damage and vision range. [[#16247](https://github.com/OpenRA/OpenRA/pull/16247), [#16244](https://github.com/OpenRA/OpenRA/pull/16244)]
   * Increased Hind cost. [[#16244](https://github.com/OpenRA/OpenRA/pull/16244)]
   * Increased Camo Pillbox cost. [[#16244](https://github.com/OpenRA/OpenRA/pull/16244)]
