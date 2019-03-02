@@ -16,7 +16,15 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Campaign/Mission Changes: 
   * Fixed a scripting error in Soviet 05. [[#16238](https://github.com/OpenRA/OpenRA/pull/16238)]
 * Balancing:
-  * Increased dog attack damage. [[#16247](https://github.com/OpenRA/OpenRA/pull/16247)]
+  * Increased dog attack damage and vision range. [[#16247](https://github.com/OpenRA/OpenRA/pull/16247), [#16244](https://github.com/OpenRA/OpenRA/pull/16244)]
+  * Increased Hind cost. [[#16244](https://github.com/OpenRA/OpenRA/pull/16244)]
+  * Increased Camo Pillbox cost. [[#16244](https://github.com/OpenRA/OpenRA/pull/16244)]
+  * Reduced Artillery effectiveness vs. infantry, improved accuracy. [[#16244](https://github.com/OpenRA/OpenRA/pull/16244)]
+  * Reduced MiG missile inaccuracy. [[#16244](https://github.com/OpenRA/OpenRA/pull/16244)]
+  * Reduced Engineer cost, inreased capture delay. [[#16244](https://github.com/OpenRA/OpenRA/pull/16244)]
+  * Reduced speed of Medic and Mechanic. [[#16244](https://github.com/OpenRA/OpenRA/pull/16244)]
+  * Reduced speed and cost of Radar Jammer. [[#16244](https://github.com/OpenRA/OpenRA/pull/16244)]
+  * Reduced Chronosphere effect duration. [[#16244](https://github.com/OpenRA/OpenRA/pull/16244)]
   * Changed fake structure prices to be consistently 10% of their real equivalent. [[#16188](https://github.com/OpenRA/OpenRA/pull/16188)]
 # Playtest 20190209
 ## General Improvements
