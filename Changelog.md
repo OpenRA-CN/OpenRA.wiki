@@ -1,6 +1,6 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
-# Next Playtest
+# Playtest 20190302
 ## General Improvements
 * Fixed attack/enter cursors not working for pre-placed map actors. [[#16194](https://github.com/OpenRA/OpenRA/pull/16194)]
 * Fixed harvesters moving to empty fields or new field when already full. [[#16253](https://github.com/OpenRA/OpenRA/pull/16253)]
@@ -29,6 +29,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * Reduced speed of Mobile Gap Generator. [[#16244](https://github.com/OpenRA/OpenRA/pull/16244)]
   * Reduced Chronosphere effect duration. [[#16244](https://github.com/OpenRA/OpenRA/pull/16244)]
   * Changed fake structure prices to be consistently 10% of their real equivalent. [[#16188](https://github.com/OpenRA/OpenRA/pull/16188)]
+
 # Playtest 20190209
 ## General Improvements
 * Fixed a rare crash when targeting buildings under the Fog of War. [[#16051](https://github.com/OpenRA/OpenRA/pull/16051)]
