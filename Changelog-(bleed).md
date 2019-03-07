@@ -26,5 +26,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Trait Changes:
    * `AnnounceOnSeen`: Updated description to document the dependency on `EnemyWatcher`. [[#16029](https://github.com/OpenRA/OpenRA/pull/16029)]
    * `JamsMissiles`: Added `RequiresCondition` support to disable jamming. [[#16225](https://github.com/OpenRA/OpenRA/pull/16225)]
+   * `Mobile`: Changed from conditional to pausable-conditional. [[#16262](https://github.com/OpenRA/OpenRA/pull/16262)]
    * `Sellable`: Added `ShowTooltipText` to hide "Refund" tooltip text. [[#16227](https://github.com/OpenRA/OpenRA/pull/16227)]
    * `TakeCover`: Changed to be conditional. [[#15809](https://github.com/OpenRA/OpenRA/pull/15809)]
