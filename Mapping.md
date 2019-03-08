@@ -18,6 +18,9 @@ where TILESET is something like `BLOXBASE.R8` (also see [D2k Mission Map Tileset
 
 The converted map will be saved in the current working directory as `filename.oramap`.
 
+Note: When you are porting a mission of the original games to OpenRA, make sure to import the original map via the utility command. This is necessary to ensure that the ported map is accurate to the original which is a requirement for approving the mission in the review process. Please report any issues with the utility import commands and don't recreate the map in the map editor instead.
+
+
 ## File Format
 Maps are created with the `.oramap` extension by default. These files basically work as a [ZIP archive](http://en.wikipedia.org/wiki/ZIP_(file_format)) with a custom file ending. You can open these files with an archive program. At minimum each map contains a `map.bin` containing the terrain and resource information in binary format as well as `map.yaml` which describes actor placement, weapon definitions, even override default game rules using all [Traits](Traits). For missions you can use [[Map scripting]] powered by Lua.
 
