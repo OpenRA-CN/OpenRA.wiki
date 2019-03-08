@@ -21,7 +21,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved reliability of NuGet dependency fetching on Windows. [[#16276](https://github.com/OpenRA/OpenRA/pull/16276)]
 * Added `IPreventMapSpawn` interface to allow traits to prevent specific map-placed actors from spawning. [[#15929](https://github.com/OpenRA/OpenRA/pull/15929)]
 * Added support for custom selection rollover effects. [[#15805](https://github.com/OpenRA/OpenRA/pull/15805)]
-* Removed System.Drawing dependency (WIP). [[#16218](https://github.com/OpenRA/OpenRA/pull/16218), [#15973](https://github.com/OpenRA/OpenRA/pull/15973)]
+* Removed System.Drawing dependency (WIP). [[#16218](https://github.com/OpenRA/OpenRA/pull/16218), [#15973](https://github.com/OpenRA/OpenRA/pull/15973), [#16281](https://github.com/OpenRA/OpenRA/pull/16281)]
 * Removed deprecated `TargetLocation` from `Order`. [[#15891](https://github.com/OpenRA/OpenRA/pull/15891)]
 * Changed RGBA png loader to remove dependencies on the host OS. [[#15930](https://github.com/OpenRA/OpenRA/pull/15930)]
 * Trait Changes:
