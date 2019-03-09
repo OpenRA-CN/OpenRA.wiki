@@ -20,6 +20,12 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Changed civilians to use the normal 'stand' animation while panicking. [[#16280](https://github.com/OpenRA/OpenRA/pull/16280)]
 
+
+### Dune 2000
+
+* Fixed a visual glitch with the Death Hand missile launch. [[#16013](https://github.com/OpenRA/OpenRA/pull/16013)]
+
+
 ### Engine/Modding
 
 * Fixed `make check` crash when compiled using `msbuild`-based tools on macOS/Linux. [[#16196](https://github.com/OpenRA/OpenRA/pull/16196), [#16248](https://github.com/OpenRA/OpenRA/pull/16248)]
