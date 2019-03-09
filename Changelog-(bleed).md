@@ -13,7 +13,12 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### Red Alert
 
+* Changed civilians to use the normal 'stand' animation while panicking. [[#16280](https://github.com/OpenRA/OpenRA/pull/16280)]
 * Clarified mission objectives on `Infiltration` mission. [[#16178](https://github.com/OpenRA/OpenRA/pull/16178)]
+
+### Tiberian Dawn
+
+* Changed civilians to use the normal 'stand' animation while panicking. [[#16280](https://github.com/OpenRA/OpenRA/pull/16280)]
 
 ### Engine/Modding
 
