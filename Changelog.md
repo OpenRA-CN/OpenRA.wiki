@@ -1,5 +1,11 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+# Next Release
+
+## Tiberian Dawn
+* Fixed incorrect cursor colors. [[#16269](https://github.com/OpenRA/OpenRA/pull/16269)]
+
+
 # Playtest 20190302
 ## General Improvements
 * Fixed attack/enter cursors not working for pre-placed map actors. [[#16194](https://github.com/OpenRA/OpenRA/pull/16194)]
