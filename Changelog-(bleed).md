@@ -42,3 +42,4 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `Mobile`: Changed from conditional to pausable-conditional. [[#16262](https://github.com/OpenRA/OpenRA/pull/16262)]
    * `Sellable`: Added `ShowTooltipText` to hide "Refund" tooltip text. [[#16227](https://github.com/OpenRA/OpenRA/pull/16227)]
    * `TakeCover`: Changed to be conditional. [[#15809](https://github.com/OpenRA/OpenRA/pull/15809)]
+   * `WithRangeCircle`: Changed to be conditional. [[#16223](https://github.com/OpenRA/OpenRA/pull/16223)]
