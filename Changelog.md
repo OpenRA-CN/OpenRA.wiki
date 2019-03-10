@@ -5,6 +5,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ## Tiberian Dawn
 * Fixed incorrect cursor colors. [[#16269](https://github.com/OpenRA/OpenRA/pull/16269)]
 
+## Red Alert
+* Added an audio notification ("Unit lost") when a player's unit gets stolen. [[#16268](https://github.com/OpenRA/OpenRA/pull/16268)]
 
 # Playtest 20190302
 ## General Improvements
