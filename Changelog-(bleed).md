@@ -29,6 +29,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 ### Engine/Modding
 
 * Fixed `make check` crash when compiled using `msbuild`-based tools on macOS/Linux. [[#16196](https://github.com/OpenRA/OpenRA/pull/16196), [#16248](https://github.com/OpenRA/OpenRA/pull/16248)]
+* Fixed that actors would not always stay on correct movement layer when stopped. [[#15949](https://github.com/OpenRA/OpenRA/pull/15949)]
 * Improved reliability of NuGet dependency fetching on Windows. [[#16276](https://github.com/OpenRA/OpenRA/pull/16276)]
 * Added `IPreventMapSpawn` interface to allow traits to prevent specific map-placed actors from spawning. [[#15929](https://github.com/OpenRA/OpenRA/pull/15929)]
 * Added support for custom selection rollover effects. [[#15805](https://github.com/OpenRA/OpenRA/pull/15805)]
