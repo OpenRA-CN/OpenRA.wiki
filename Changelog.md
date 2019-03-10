@@ -2,6 +2,9 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 # Next Release
 
+## General improvements
+* Fixed a crash when targeting invalid frozen actors. [[#16271](https://github.com/OpenRA/OpenRA/pull/16271)]
+
 ## Tiberian Dawn
 * Fixed incorrect cursor colors. [[#16269](https://github.com/OpenRA/OpenRA/pull/16269)]
 
