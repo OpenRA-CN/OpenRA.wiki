@@ -35,6 +35,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `IPreventMapSpawn` interface to allow traits to prevent specific map-placed actors from spawning. [[#15929](https://github.com/OpenRA/OpenRA/pull/15929)]
 * Added support for custom selection rollover effects. [[#15805](https://github.com/OpenRA/OpenRA/pull/15805)]
 * Added a `SpawnActorEffect`. [[#16015](https://github.com/OpenRA/OpenRA/pull/16015)]
+* Added support for 24 bit png images. [[#16264](https://github.com/OpenRA/OpenRA/pull/16015)]
 * Removed System.Drawing dependency (WIP). [[#15930](https://github.com/OpenRA/OpenRA/pull/15930), [#16218](https://github.com/OpenRA/OpenRA/pull/16218), [#15973](https://github.com/OpenRA/OpenRA/pull/15973), [#16281](https://github.com/OpenRA/OpenRA/pull/16281)]
 * Removed deprecated `TargetLocation` from `Order`. [[#15891](https://github.com/OpenRA/OpenRA/pull/15891), [#16288](https://github.com/OpenRA/OpenRA/pull/16288)]
 * Changed many Actor activities to be internally consistent and remove many bugs. [[#16206](https://github.com/OpenRA/OpenRA/pull/16206), [#16246](https://github.com/OpenRA/OpenRA/pull/16246)]
