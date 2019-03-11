@@ -10,6 +10,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ## Red Alert
 * Added an audio notification ("Unit lost") when a player's unit gets stolen. [[#16268](https://github.com/OpenRA/OpenRA/pull/16268)]
+* Fixed the repair voice of the Mechanic. [[#16299](https://github.com/OpenRA/OpenRA/pull/16299)]
 
 # Playtest 20190302
 ## General Improvements
