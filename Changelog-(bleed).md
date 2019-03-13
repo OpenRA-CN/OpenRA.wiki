@@ -44,6 +44,9 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed many Actor activities to be internally consistent and remove many bugs. [[#16206](https://github.com/OpenRA/OpenRA/pull/16206), [#16246](https://github.com/OpenRA/OpenRA/pull/16246)]
 * Trait Changes:
    * `AnnounceOnSeen`: Updated description to document the dependency on `EnemyWatcher`. [[#16029](https://github.com/OpenRA/OpenRA/pull/16029)]
+   * `CapturableProgressBar`: Fixed filename, made trait conditional. [[#16303](https://github.com/OpenRA/OpenRA/pull/16303)]
+   * `CapturableProgressBlink`: Fixed filename, made trait conditional. [[#16303](https://github.com/OpenRA/OpenRA/pull/16303)]
+   * `CaptureProgressBar`: Fixed filename, made trait conditional. [[#16303](https://github.com/OpenRA/OpenRA/pull/16303)]
    * `ExperienceTrickler`: Added trait. [[#16228](https://github.com/OpenRA/OpenRA/pull/16228)]
    * `GrantConditionOnDeploy`: Changed `DeploySound` and `UndeploySound` to `DeploySounds` and `UndeploySounds` to support random variations. [[#16255](https://github.com/OpenRA/OpenRA/pull/16255), [#16301](https://github.com/OpenRA/OpenRA/pull/16301)]
    * `Harvester`: Added `BaleUnloadAmount` to provide additional control to unload speed. [[#16226](https://github.com/OpenRA/OpenRA/pull/16226)]
