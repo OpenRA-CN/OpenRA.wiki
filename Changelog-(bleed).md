@@ -8,6 +8,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed aircraft "Return to base" order ignoring the queue modifier. [[#16207](https://github.com/OpenRA/OpenRA/pull/16207)]
 * Fixed server list map preview polish issues. [[#16237](https://github.com/OpenRA/OpenRA/pull/16237)]
 * Fixed visual glitches such as units jumping and moving on top of each other after moving to attack. [[#16217](https://github.com/OpenRA/OpenRA/pull/16217)]
+* Changed several orders to be queueable. [[#16065](https://github.com/OpenRA/OpenRA/pull/16065)]
 * Changed aircraft to not reject ReturnToBase/Enter/Repair orders if target is reserved for same aircraft. [[#16055](https://github.com/OpenRA/OpenRA/pull/16055)]
 * Changed stance hotkey order in settings to match command bar. [[#15996](https://github.com/OpenRA/OpenRA/pull/15996)]
 * Improved performance. [[#15981](https://github.com/OpenRA/OpenRA/pull/15981), [#16064](https://github.com/OpenRA/OpenRA/pull/16064)]
