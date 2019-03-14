@@ -10,23 +10,32 @@ All settings can be changed by starting the game via a command-line parameter li
 If you create the folder `Support` relative to the OpenRA main directory, everything including settings gets stored there to aid portable installations.
 
 ## Debug
-### LongTickThresholdMs
-Amount of time required for triggering perf.log output.
-
-**Default Value:** 1
-
-```yaml
-Debug: 
-	LongTickThresholdMs: 1
-```
-### IgnoreVersionMismatch
-Show incompatible games in server browser.
+### PerfText
+Display average FPS and tick/render times
 
 **Default Value:** False
 
 ```yaml
 Debug: 
-	IgnoreVersionMismatch: False
+	PerfText: False
+```
+### PerfGraph
+Display a graph with various profiling traces
+
+**Default Value:** False
+
+```yaml
+Debug: 
+	PerfGraph: False
+```
+### Samples
+Numer of samples to average over when calculating tick and render times.
+
+**Default Value:** 25
+
+```yaml
+Debug: 
+	Samples: 25
 ```
 ### CheckVersion
 Check whether a newer version is available online.
@@ -45,6 +54,96 @@ Allow the collection of anonymous data such as Operating System, .NET runtime, O
 ```yaml
 Debug: 
 	SendSystemInformation: True
+```
+### SystemInformationVersionPrompt
+Version of sysinfo that the player last opted in or out of.
+
+**Default Value:** 0
+
+```yaml
+Debug: 
+	SystemInformationVersionPrompt: 0
+```
+### UUID
+Sysinfo anonymous user identifier.
+
+**Default Value:** 348245e0-45c4-498c-99ba-e8f3356d087e
+
+```yaml
+Debug: 
+	UUID: 348245e0-45c4-498c-99ba-e8f3356d087e
+```
+### DisplayDeveloperSettings
+Enable hidden developer settings in the Advanced settings tab.
+
+**Default Value:** False
+
+```yaml
+Debug: 
+	DisplayDeveloperSettings: False
+```
+### BotDebug
+Display bot debug messages in the game chat.
+
+**Default Value:** False
+
+```yaml
+Debug: 
+	BotDebug: False
+```
+### LuaDebug
+Display Lua debug messages in the game chat.
+
+**Default Value:** False
+
+```yaml
+Debug: 
+	LuaDebug: False
+```
+### EnableDebugCommandsInReplays
+Enable the chat field during replays to allow use of console commands.
+
+**Default Value:** False
+
+```yaml
+Debug: 
+	EnableDebugCommandsInReplays: False
+```
+### LongTickThresholdMs
+Amount of time required for triggering perf.log output.
+
+**Default Value:** 1
+
+```yaml
+Debug: 
+	LongTickThresholdMs: 1
+```
+### SyncCheckUnsyncedCode
+Throw an exception if the world sync hash changes while evaluating user input.
+
+**Default Value:** False
+
+```yaml
+Debug: 
+	SyncCheckUnsyncedCode: False
+```
+### SyncCheckBotModuleCode
+Throw an exception if the world sync hash changes while evaluating BotModules.
+
+**Default Value:** False
+
+```yaml
+Debug: 
+	SyncCheckBotModuleCode: False
+```
+### StrictActivityChecking
+Throw an exception if an actor activity is ticked after it has been marked as completed.
+
+**Default Value:** False
+
+```yaml
+Debug: 
+	StrictActivityChecking: False
 ```
 ## Game
 ### AuthProfile
@@ -227,5 +326,14 @@ Query map information from the Resource Center if they are not available locally
 ```yaml
 Server: 
 	QueryMapRepository: True
+```
+### EnableSyncReports
+Enable client-side report generation to help debug desync errors.
+
+**Default Value:** False
+
+```yaml
+Server: 
+	EnableSyncReports: False
 ```
 

@@ -218,6 +218,8 @@ matching the filter function called as function(CPos cell).</td></tr>
 <tr><td width="50%" align="right"><strong>void Capture(Actor target)</strong>
 </td><td>
 Captures the target actor.
+<br />
+<b>Requires Trait:</b> CaptureManager
 </td></tr>
 <tr><td width="50%" align="right"><strong>void DeliverCash(Actor target)</strong>
 <br /><em>Queued Activity</em>
@@ -412,7 +414,7 @@ Specifies whether or not the actor has a particular tag.
 </td><td>
 Current health of the actor.
 <br />
-<b>Requires Trait:</b> Health
+<b>Requires Trait:</b> IHealth
 </td></tr>
 <tr><td width="50%" align="right"><strong>bool IsDead { get; }</strong>
 </td><td>
@@ -434,7 +436,7 @@ Specifies whether or not the actor supports 'tags'.
 </td><td>
 Kill the actor.
 <br />
-<b>Requires Trait:</b> Health
+<b>Requires Trait:</b> IHealth
 </td></tr>
 <tr><td width="50%" align="right"><strong>CPos Location { get; }</strong>
 </td><td>
@@ -444,7 +446,7 @@ The actor position in cell coordinates.
 </td><td>
 Maximum health of the actor.
 <br />
-<b>Requires Trait:</b> Health
+<b>Requires Trait:</b> IHealth
 </td></tr>
 <tr><td width="50%" align="right"><strong>Player Owner { get; set; }</strong>
 </td><td>
@@ -821,6 +823,10 @@ Returns all living actors staying inside the world for this player.
 <tr><td width="50%" align="right"><strong>Actor[] GetActorsByType(string type)</strong>
 </td><td>
 Returns all living actors of the specified type of this player.
+</td></tr>
+<tr><td width="50%" align="right"><strong>Actor[] GetActorsByTypes(String[] types)</strong>
+</td><td>
+Returns all living actors of the specified types of this player.
 </td></tr>
 <tr><td width="50%" align="right"><strong>Actor[] GetGroundAttackers()</strong>
 </td><td>
