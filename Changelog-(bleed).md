@@ -23,11 +23,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Changed civilians to use the normal 'stand' animation while panicking. [[#16280](https://github.com/OpenRA/OpenRA/pull/16280)]
 
-
 ### Dune 2000
 
 * Fixed a visual glitch with the Death Hand missile launch. [[#16013](https://github.com/OpenRA/OpenRA/pull/16013)]
-
+* Changed bots to delay C. Yard upgrade by (at least) 2.5 minutes. [[#16091](https://github.com/OpenRA/OpenRA/pull/16091)]
 
 ### Engine/Modding
 
@@ -36,6 +35,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved reliability of NuGet dependency fetching on Windows. [[#16276](https://github.com/OpenRA/OpenRA/pull/16276)]
 * Added `IPreventMapSpawn` interface to allow traits to prevent specific map-placed actors from spawning. [[#15929](https://github.com/OpenRA/OpenRA/pull/15929)]
 * Added support for custom selection rollover effects. [[#15805](https://github.com/OpenRA/OpenRA/pull/15805)]
+* Added support for delaying bots building specific buildings or units. [[#16091](https://github.com/OpenRA/OpenRA/pull/16091)]
 * Added a `SpawnActorEffect`. [[#16015](https://github.com/OpenRA/OpenRA/pull/16015)]
 * Added `OnAnyProduction` and `OnSold` lua triggers. [[#16300](https://github.com/OpenRA/OpenRA/pull/16300)]
 * Added the authentication fingerprint to replay metadata. [[#16293](https://github.com/OpenRA/OpenRA/pull/16293)]
