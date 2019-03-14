@@ -54,7 +54,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed paradrop/parabomb beacons disappearing if one of the planes is shot down before reaching the target. [[#15835](https://github.com/OpenRA/OpenRA/pull/15835)]
 * Fixed a rare crash when calculating the bounties of passengers in a killed transport. [[#16175](https://github.com/OpenRA/OpenRA/pull/16175)]
 * Fixed stolen vehicles displaying wrong stance. [[#16156](https://github.com/OpenRA/OpenRA/pull/16156)]
-* Fixed camera remaining on the map if paratrooper/parabomb aircraft is destroyed. [[#16155](https://github.com/OpenRA/OpenRA/pull/16155)]
+* Fixed camera remaining on the map if paratrooper/parabomb aircraft is destroyed. [[#16155](https://github.com/OpenRA/OpenRA/pull/16155), [#16304](https://github.com/OpenRA/OpenRA/pull/16304)]
 * Fixed an issue that could cause gps symbols to remaining on the map after a unit is destroyed. [[#16222](https://github.com/OpenRA/OpenRA/pull/16222)]
 * Fixed uneven volumes of music tracks. [[#16161](https://github.com/OpenRA/OpenRA/pull/16161)]
 * Fixed helicopters ignoring orders after reloading at the helipad. [[#16170](https://github.com/OpenRA/OpenRA/pull/16170)]
