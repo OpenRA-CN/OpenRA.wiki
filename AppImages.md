@@ -14,7 +14,7 @@ By default, OpenRA will not attempt to integrate with your operating system (asi
 
 ### Dependencies
 
-OpenRA requires version 4.2 or later of the Mono runtime, which is not currently packaged inside the AppImage (we hope to fix this in a future release). Most recent Linux distributions include Mono in their default repositories that can be installed using your usual package manager.  For example:
+OpenRA versions `20190314` and earlier require a system installation of `mono`, version 4.2 or later. Most recent Linux distributions include Mono in their default repositories that can be installed using your usual package manager.  For example:
 
 | Distribution | Package name |
 | ------------ | ------------ |
