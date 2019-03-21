@@ -51,6 +51,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `CaptureProgressBar`: Fixed filename, made trait conditional. [[#16303](https://github.com/OpenRA/OpenRA/pull/16303)]
    * `ExperienceTrickler`: Added trait. [[#16228](https://github.com/OpenRA/OpenRA/pull/16228)]
    * `GrantConditionOnDeploy`: Changed `DeploySound` and `UndeploySound` to `DeploySounds` and `UndeploySounds` to support random variations. [[#16255](https://github.com/OpenRA/OpenRA/pull/16255), [#16301](https://github.com/OpenRA/OpenRA/pull/16301)]
+   * `GrantConditionOnHealth`: Added trait. [[#16224](https://github.com/OpenRA/OpenRA/pull/16224)]
    * `Harvester`: Added `BaleUnloadAmount` to provide additional control to unload speed. [[#16226](https://github.com/OpenRA/OpenRA/pull/16226)]
    * `JamsMissiles`: Added `RequiresCondition` support to disable jamming. [[#16225](https://github.com/OpenRA/OpenRA/pull/16225)]
    * `Mobile`: Changed from conditional to pausable-conditional. [[#16262](https://github.com/OpenRA/OpenRA/pull/16262)]
