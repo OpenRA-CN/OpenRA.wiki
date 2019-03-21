@@ -18,6 +18,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Allowed Chrono Tanks to queue teleports. [[#16129](https://github.com/OpenRA/OpenRA/pull/16129)]
 * Changed civilians to use the normal 'stand' animation while panicking. [[#16280](https://github.com/OpenRA/OpenRA/pull/16280)]
 * Clarified mission objectives on `Infiltration` mission. [[#16178](https://github.com/OpenRA/OpenRA/pull/16178)]
+* Improved mission failure trigger on `Monster Tank Madness` mission. [[#16177](https://github.com/OpenRA/OpenRA/pull/16177)]
 
 ### Tiberian Dawn
 
