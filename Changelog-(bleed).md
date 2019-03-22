@@ -64,3 +64,6 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `Sellable`: Added `ShowTooltipText` to hide "Refund" tooltip text. [[#16227](https://github.com/OpenRA/OpenRA/pull/16227)]
    * `TakeCover`: Changed to be conditional. [[#15809](https://github.com/OpenRA/OpenRA/pull/15809)]
    * `WithRangeCircle`: Changed to be conditional. [[#16223](https://github.com/OpenRA/OpenRA/pull/16223)]
+
+### Packaging
+* Added a minimal mono runtime environment to the Linux Appimages. [[#16316](https://github.com/OpenRA/OpenRA/pull/16316)]
