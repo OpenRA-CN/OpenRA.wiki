@@ -67,3 +67,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### Packaging
 * Added a minimal mono runtime environment to the Linux Appimages. [[#16316](https://github.com/OpenRA/OpenRA/pull/16316)]
+
+### GitHub Wiki
+* Fixed auto-generation of wiki documents. [[#16333](https://github.com/OpenRA/OpenRA/pull/16333)]
