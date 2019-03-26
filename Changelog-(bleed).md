@@ -67,7 +67,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `WithRangeCircle`: Changed to be conditional. [[#16223](https://github.com/OpenRA/OpenRA/pull/16223)]
 
 ### Packaging
-* Added a minimal mono runtime environment to the Linux Appimages. [[#16316](https://github.com/OpenRA/OpenRA/pull/16316)]
+* Added a minimal mono runtime environment to the Linux Appimages and OS X DMG files. [[#16316](https://github.com/OpenRA/OpenRA/pull/16316), [#16319](https://github.com/OpenRA/OpenRA/pull/16319)]
 
-### GitHub Wiki
+### Documentation
 * Fixed auto-generation of wiki documents. [[#16333](https://github.com/OpenRA/OpenRA/pull/16333)]
