@@ -18,7 +18,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### Red Alert
 
-* Allowed Chrono Tanks to queue teleports. [[#16129](https://github.com/OpenRA/OpenRA/pull/16129)]
+* Fixed not being able to queue Chrono Tank teleports. [[#16129](https://github.com/OpenRA/OpenRA/pull/16129)]
 * Added new Counterstrike mission "Sarin Gas 2: Down Under". [[#15952](https://github.com/OpenRA/OpenRA/pull/15952)]
 * Changed civilians to use the normal 'stand' animation while panicking. [[#16280](https://github.com/OpenRA/OpenRA/pull/16280)]
 * Clarified mission objectives on `Infiltration` mission. [[#16178](https://github.com/OpenRA/OpenRA/pull/16178)]
