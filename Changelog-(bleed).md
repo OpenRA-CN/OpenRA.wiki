@@ -11,6 +11,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed not being able to queue attack-move commands, thereby also fixing a host of related issues. [[#16105](https://github.com/OpenRA/OpenRA/pull/16105), [#16346](https://github.com/OpenRA/OpenRA/pull/16346)]
 * Fixed a crash when an actor dies while in a transport. [[#16295](https://github.com/OpenRA/OpenRA/pull/16295)]
 * Fixed keyboard multi-tap detection ignoring modifier keys. [[#16351](https://github.com/OpenRA/OpenRA/pull/16351)]
+* Added a new hotkey - unbound by default - to quickly remove units from control groups. [[#15990](https://github.com/OpenRA/OpenRA/pull/15990)]
 * Changed several orders to be queueable. [[#16060](https://github.com/OpenRA/OpenRA/pull/16060), [#16065](https://github.com/OpenRA/OpenRA/pull/16065), [#16129](https://github.com/OpenRA/OpenRA/pull/16129), [#16313](https://github.com/OpenRA/OpenRA/pull/16313)]
 * Changed aircraft to not reject ReturnToBase/Enter/Repair orders if target is reserved for same aircraft. [[#16055](https://github.com/OpenRA/OpenRA/pull/16055)]
 * Changed stance hotkey order in settings to match command bar. [[#15996](https://github.com/OpenRA/OpenRA/pull/15996)]
