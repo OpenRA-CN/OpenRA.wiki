@@ -6,6 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 ### General improvements
 
 * Fixed aircraft "Return to base" order ignoring the queue modifier. [[#16207](https://github.com/OpenRA/OpenRA/pull/16207)]
+* Fixed aircraft reload/repair being interruptible by 'Stop' command. [[#16321](https://github.com/OpenRA/OpenRA/pull/16321)]
 * Fixed server list map preview polish issues. [[#16237](https://github.com/OpenRA/OpenRA/pull/16237)]
 * Fixed visual glitches such as units jumping and moving on top of each other after moving to attack. [[#16217](https://github.com/OpenRA/OpenRA/pull/16217)]
 * Fixed not being able to queue attack-move commands, thereby also fixing a host of related issues. [[#16105](https://github.com/OpenRA/OpenRA/pull/16105), [#16346](https://github.com/OpenRA/OpenRA/pull/16346)]
