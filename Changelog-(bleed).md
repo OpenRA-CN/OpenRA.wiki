@@ -21,6 +21,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 ### Red Alert
 
 * Fixed not being able to queue Chrono Tank teleports. [[#16129](https://github.com/OpenRA/OpenRA/pull/16129)]
+* Fixed that veterancy was visible on shellmap. [[#16314](https://github.com/OpenRA/OpenRA/pull/16314)]
 * Added new Counterstrike missions "Sarin Gas 2: Down Under" and "Top o' the World". [[#15952](https://github.com/OpenRA/OpenRA/pull/15952), [#16167](https://github.com/OpenRA/OpenRA/pull/16167)]
 * Changed civilians to use the normal 'stand' animation while panicking. [[#16280](https://github.com/OpenRA/OpenRA/pull/16280)]
 * Clarified mission objectives on `Infiltration` mission. [[#16178](https://github.com/OpenRA/OpenRA/pull/16178)]
