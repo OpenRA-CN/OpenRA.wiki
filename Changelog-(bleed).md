@@ -76,6 +76,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### Packaging
 * Added a minimal mono runtime environment to the Linux Appimages and OS X DMG files. [[#16316](https://github.com/OpenRA/OpenRA/pull/16316), [#16319](https://github.com/OpenRA/OpenRA/pull/16319)]
+* Changed compiler used to build packages to the newer Roslyn compiler. [[#16345](https://github.com/OpenRA/OpenRA/pull/16345)]
 
 ### Documentation
 * Fixed auto-generation of wiki documents. [[#16333](https://github.com/OpenRA/OpenRA/pull/16333)]
