@@ -62,7 +62,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `ExperienceTrickler`: Added trait. [[#16228](https://github.com/OpenRA/OpenRA/pull/16228)]
    * `GrantConditionOnDeploy`: Changed `DeploySound` and `UndeploySound` to `DeploySounds` and `UndeploySounds` to support random variations. [[#16255](https://github.com/OpenRA/OpenRA/pull/16255), [#16301](https://github.com/OpenRA/OpenRA/pull/16301)]
    * `GrantConditionOnHealth`: Added trait. [[#16224](https://github.com/OpenRA/OpenRA/pull/16224)]
-   * `GrantConditionOnMovement`: Replaced `ConsiderVerticalMovement` in with `ValidMovementTypes`. [[#15675](https://github.com/OpenRA/OpenRA/pull/15675)]
+   * `GrantConditionOnMovement`: Replaced `ConsiderVerticalMovement` with `ValidMovementTypes`. [[#15675](https://github.com/OpenRA/OpenRA/pull/15675)]
    * `Harvester`: Added `BaleUnloadAmount` to provide additional control to unload speed. [[#16226](https://github.com/OpenRA/OpenRA/pull/16226)]
    * `Hovers`: Polished code and added several configuration options. [[#16261](https://github.com/OpenRA/OpenRA/pull/16261)]
    * `JamsMissiles`: Added `RequiresCondition` support to disable jamming. [[#16225](https://github.com/OpenRA/OpenRA/pull/16225)]
