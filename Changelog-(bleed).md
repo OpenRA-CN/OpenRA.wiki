@@ -13,6 +13,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash when an actor dies while in a transport. [[#16295](https://github.com/OpenRA/OpenRA/pull/16295), [#16358](https://github.com/OpenRA/OpenRA/pull/16358)]
 * Fixed keyboard multi-tap detection ignoring modifier keys. [[#16351](https://github.com/OpenRA/OpenRA/pull/16351)]
 * Added a new hotkey - unbound by default - to quickly remove units from control groups. [[#15990](https://github.com/OpenRA/OpenRA/pull/15990)]
+* Fixed map actors (like trees) not appearing on map previews (only new/resaved maps). [[#15731](https://github.com/OpenRA/OpenRA/pull/15731)]
 * Changed several orders to be queueable. [[#16060](https://github.com/OpenRA/OpenRA/pull/16060), [#16065](https://github.com/OpenRA/OpenRA/pull/16065), [#16129](https://github.com/OpenRA/OpenRA/pull/16129), [#16313](https://github.com/OpenRA/OpenRA/pull/16313), [#16193](https://github.com/OpenRA/OpenRA/pull/16193)]
 * Changed aircraft to not reject ReturnToBase/Enter/Repair orders if target is reserved for same aircraft. [[#16055](https://github.com/OpenRA/OpenRA/pull/16055)]
 * Changed stance hotkey order in settings to match command bar. [[#15996](https://github.com/OpenRA/OpenRA/pull/15996)]
@@ -55,6 +56,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed many Actor activities to be internally consistent and remove many bugs. [[#16206](https://github.com/OpenRA/OpenRA/pull/16206), [#16246](https://github.com/OpenRA/OpenRA/pull/16246), [#16348](https://github.com/OpenRA/OpenRA/pull/16348), [#16349](https://github.com/OpenRA/OpenRA/pull/16349), [#16354](https://github.com/OpenRA/OpenRA/pull/16354), [#16364](https://github.com/OpenRA/OpenRA/pull/16364)]
 * Trait Changes:
    * `AnnounceOnSeen`: Updated description to document the dependency on `EnemyWatcher`. [[#16029](https://github.com/OpenRA/OpenRA/pull/16029)]
+   * `AppearsOnMapPreview `: Added trait. [[#15731](https://github.com/OpenRA/OpenRA/pull/15731)]
    * `AutoTargetPriority`: Added `ValidStances` field. [[#16343](https://github.com/OpenRA/OpenRA/pull/16343)]
    * `CapturableProgressBar`: Fixed filename, made trait conditional. [[#16303](https://github.com/OpenRA/OpenRA/pull/16303)]
    * `CapturableProgressBlink`: Fixed filename, made trait conditional. [[#16303](https://github.com/OpenRA/OpenRA/pull/16303)]
