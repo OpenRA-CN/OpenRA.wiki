@@ -53,7 +53,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a `SpawnActorEffect`. [[#16015](https://github.com/OpenRA/OpenRA/pull/16015)]
 * Added `OnAnyProduction` and `OnSold` lua triggers. [[#16300](https://github.com/OpenRA/OpenRA/pull/16300)]
 * Added the authentication fingerprint to replay metadata. [[#16293](https://github.com/OpenRA/OpenRA/pull/16293)]
-* Added `INotifyMoving` interface that allows traits to be notified about actor movement. [[#15675](https://github.com/OpenRA/OpenRA/pull/15675)]
+* Added `INotifyMoving` interface that allows traits to be notified about actor movement. [[#15675](https://github.com/OpenRA/OpenRA/pull/15675), [#16385](https://github.com/OpenRA/OpenRA/pull/16385)]
 * Added `WithHarvesterSpriteBody`. [[#16298](https://github.com/OpenRA/OpenRA/pull/16298)]
 * Merged `AnimatedBeacon` effect into `Beacon` effect. [[#16006](https://github.com/OpenRA/OpenRA/pull/16006)]
 * Changed minimum required .NET version to 4.7.2 (on Windows). [[#16324](https://github.com/OpenRA/OpenRA/pull/16324)]
