@@ -5,6 +5,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### General improvements
 
+* Added singleplayer savegame support. [[#16411](https://github.com/OpenRA/OpenRA/pull/16411)]
 * Added a new hotkey - unbound by default - to quickly remove units from control groups. [[#15990](https://github.com/OpenRA/OpenRA/pull/15990)]
 * Added ability to choose approach direction for airstrikes and paradrops via mouse drag. [[#15226](https://github.com/OpenRA/OpenRA/pull/15226)]
 * Fixed aircraft "Return to base" order ignoring the queue modifier. [[#16207](https://github.com/OpenRA/OpenRA/pull/16207)]
