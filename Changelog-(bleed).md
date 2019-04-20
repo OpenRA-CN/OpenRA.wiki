@@ -46,6 +46,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 ### Engine/Modding
 
 * Fixed that actors would not always stay on correct movement layer when stopped. [[#15949](https://github.com/OpenRA/OpenRA/pull/15949)]
+* Fixed behavior when `Attack*` trait is paused or disabled. [[#15651](https://github.com/OpenRA/OpenRA/pull/15651)]
 * Improved Lua's `Beacon` API. [[#15785](https://github.com/OpenRA/OpenRA/pull/15785)]
 * Added `IPreventMapSpawn` interface to allow traits to prevent specific map-placed actors from spawning. [[#15929](https://github.com/OpenRA/OpenRA/pull/15929)]
 * Added support for custom selection rollover effects. [[#15805](https://github.com/OpenRA/OpenRA/pull/15805)]
