@@ -5,6 +5,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### General improvements
 
+* Added a new hotkey - unbound by default - to quickly remove units from control groups. [[#15990](https://github.com/OpenRA/OpenRA/pull/15990)]
+* Added ability to choose approach direction for airstrikes and paradrops via mouse drag. [[#15226](https://github.com/OpenRA/OpenRA/pull/15226)]
 * Fixed aircraft "Return to base" order ignoring the queue modifier. [[#16207](https://github.com/OpenRA/OpenRA/pull/16207)]
 * Fixed aircraft reload/repair being interruptible by 'Stop' command. [[#16321](https://github.com/OpenRA/OpenRA/pull/16321), [#16372](https://github.com/OpenRA/OpenRA/pull/16372)]
 * Fixed server list map preview polish issues. [[#16237](https://github.com/OpenRA/OpenRA/pull/16237)]
@@ -13,8 +15,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash when an actor dies while in a transport. [[#16295](https://github.com/OpenRA/OpenRA/pull/16295), [#16358](https://github.com/OpenRA/OpenRA/pull/16358)]
 * Fixed keyboard multi-tap detection ignoring modifier keys. [[#16351](https://github.com/OpenRA/OpenRA/pull/16351)]
 * Fixed map actors (like trees) not appearing on map previews (only new/resaved maps). [[#15731](https://github.com/OpenRA/OpenRA/pull/15731)]
-* Added a new hotkey - unbound by default - to quickly remove units from control groups. [[#15990](https://github.com/OpenRA/OpenRA/pull/15990)]
-* Added ability to choose approach direction for airstrikes and paradrops via mouse drag. [[#15226](https://github.com/OpenRA/OpenRA/pull/15226)]
 * Changed several orders to be queueable. [[#16060](https://github.com/OpenRA/OpenRA/pull/16060), [#16065](https://github.com/OpenRA/OpenRA/pull/16065), [#16129](https://github.com/OpenRA/OpenRA/pull/16129), [#16313](https://github.com/OpenRA/OpenRA/pull/16313), [#16193](https://github.com/OpenRA/OpenRA/pull/16193), [#16387](https://github.com/OpenRA/OpenRA/pull/16387), [#16241](https://github.com/OpenRA/OpenRA/pull/16241)] 
 * Changed stance hotkey order in settings to match command bar. [[#15996](https://github.com/OpenRA/OpenRA/pull/15996)]
 * Improved performance. [[#15981](https://github.com/OpenRA/OpenRA/pull/15981), [#16064](https://github.com/OpenRA/OpenRA/pull/16064)]
