@@ -46,6 +46,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Fixed a visual glitch with the Death Hand missile launch. [[#16013](https://github.com/OpenRA/OpenRA/pull/16013)]
 * Changed bots to delay C. Yard upgrade by (at least) 2.5 minutes. [[#16091](https://github.com/OpenRA/OpenRA/pull/16091)]
+* Added trail to Death Hand missile. [[#16399](https://github.com/OpenRA/OpenRA/pull/16399)]
 
 ### Engine/Modding
 
@@ -83,6 +84,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `JamsMissiles`: Added `RequiresCondition` support to disable jamming. [[#16225](https://github.com/OpenRA/OpenRA/pull/16225)]
    * `Mobile`: Changed from conditional to pausable-conditional. [[#16262](https://github.com/OpenRA/OpenRA/pull/16262), [#16410](https://github.com/OpenRA/OpenRA/pull/16410)]
    * `Mobile`: Removed `AlwaysConsiderTurnAsMove` in favour of setting `ValidMovementTypes` on `WithMoveAnimation` and `GrantConditionOnMovement`. [[#15675](https://github.com/OpenRA/OpenRA/pull/15675)]
+   * `NukePower`: Added `Trail*` properties to support sprite trails. [[#16399](https://github.com/OpenRA/OpenRA/pull/16399)]
    * `PlaceSimpleBeacon`: Merged into `PlaceBeacon`. [[#16006](https://github.com/OpenRA/OpenRA/pull/16006)]
    * `Repairable`: Renamed the `RepairBuildings` field to `RepairActors`. [[#16266](https://github.com/OpenRA/OpenRA/pull/16266)]
    * `RepairableNear`: Renamed the `Buildings` field to `RepairActors`. [[#16266](https://github.com/OpenRA/OpenRA/pull/16266)]
