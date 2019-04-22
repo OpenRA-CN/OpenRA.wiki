@@ -20,6 +20,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed stance hotkey order in settings to match command bar. [[#15996](https://github.com/OpenRA/OpenRA/pull/15996)]
 * Improved performance. [[#15981](https://github.com/OpenRA/OpenRA/pull/15981), [#16064](https://github.com/OpenRA/OpenRA/pull/16064)]
 * Improved aircraft:
+  * Added support for 'Scatter' command. [[#15395](https://github.com/OpenRA/OpenRA/pull/15395)]
   * Fixed aircraft ignoring 'ReturnToBase/Enter/Repair' order if target was reserved for same aircraft. [[#16055](https://github.com/OpenRA/OpenRA/pull/16055)]
   * Fixed aircraft reload/repair being interruptible by 'Stop' command. [[#16321](https://github.com/OpenRA/OpenRA/pull/16321), [#16372](https://github.com/OpenRA/OpenRA/pull/16372), [#16241](https://github.com/OpenRA/OpenRA/pull/16241)]
   * Fixed aircraft to now ignore 'ReturnToBase' order if already landed. [[#16241](https://github.com/OpenRA/OpenRA/pull/16241)]
