@@ -90,6 +90,8 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `Mobile`: Removed `AlwaysConsiderTurnAsMove` in favour of setting `ValidMovementTypes` on `WithMoveAnimation` and `GrantConditionOnMovement`. [[#15675](https://github.com/OpenRA/OpenRA/pull/15675)]
    * `NukePower`: Added `Trail*` properties to support sprite trails. [[#16399](https://github.com/OpenRA/OpenRA/pull/16399)]
    * `PlaceSimpleBeacon`: Merged into `PlaceBeacon`. [[#16006](https://github.com/OpenRA/OpenRA/pull/16006)]
+   * `ProductionCostMultiplier`: Added trait. [[#15305](https://github.com/OpenRA/OpenRA/pull/15305)]
+   * `ProductionTimeMultiplier`: Added trait. [[#15305](https://github.com/OpenRA/OpenRA/pull/15305)]
    * `Repairable`: Renamed the `RepairBuildings` field to `RepairActors`. [[#16266](https://github.com/OpenRA/OpenRA/pull/16266)]
    * `RepairableNear`: Renamed the `Buildings` field to `RepairActors`. [[#16266](https://github.com/OpenRA/OpenRA/pull/16266)]
    * `Sellable`: Added `ShowTooltipText` to hide "Refund" tooltip text. [[#16227](https://github.com/OpenRA/OpenRA/pull/16227)]
