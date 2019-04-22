@@ -76,6 +76,8 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `CapturableProgressBlink`: Fixed filename, made trait conditional. [[#16303](https://github.com/OpenRA/OpenRA/pull/16303)]
    * `CaptureProgressBar`: Fixed filename, made trait conditional. [[#16303](https://github.com/OpenRA/OpenRA/pull/16303)]
    * `ClassicProductionQueue`: Now supports queue groups. [[#16415](https://github.com/OpenRA/OpenRA/pull/16415)]
+   * `EngineerRepair`: Fixed stances support, made trait conditional, added `Types`, `RepairSounds`, `Cursor` and `RepairBlockedCursor` properties. [[#16407](https://github.com/OpenRA/OpenRA/pull/16407)]
+   * `EngineerRepairable`: Added `Types` for matching with `EngineerRepair`. [[#16407](https://github.com/OpenRA/OpenRA/pull/16407)]
    * `ExperienceTrickler`: Added trait. [[#16228](https://github.com/OpenRA/OpenRA/pull/16228)]
    * `GrantConditionOnDeploy`: Changed `DeploySound` and `UndeploySound` to `DeploySounds` and `UndeploySounds` to support random variations. [[#16255](https://github.com/OpenRA/OpenRA/pull/16255), [#16301](https://github.com/OpenRA/OpenRA/pull/16301)]
    * `GrantConditionOnDeploy`: Added support for voice on deploy order. [[#16431](https://github.com/OpenRA/OpenRA/pull/16431)]
