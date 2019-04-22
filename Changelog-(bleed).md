@@ -7,7 +7,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Added singleplayer savegame support. [[#16411](https://github.com/OpenRA/OpenRA/pull/16411)]
 * Added a new hotkey - unbound by default - to quickly remove units from control groups. [[#15990](https://github.com/OpenRA/OpenRA/pull/15990)]
-* Added ability to choose approach direction for airstrikes and paradrops via mouse drag. [[#15226](https://github.com/OpenRA/OpenRA/pull/15226)]
+* Added ability to choose approach direction for airstrikes and paradrops via mouse drag. [[#15226](https://github.com/OpenRA/OpenRA/pull/15226), [#16414](https://github.com/OpenRA/OpenRA/pull/16414)]
 * Fixed server list map preview polish issues. [[#16237](https://github.com/OpenRA/OpenRA/pull/16237)]
 * Fixed harvesters sometimes collecting resources that should be uncollectable. [[#16430](https://github.com/OpenRA/OpenRA/pull/16430)]
 * Fixed visual glitches such as units jumping and moving on top of each other after moving to attack. [[#16217](https://github.com/OpenRA/OpenRA/pull/16217)]
