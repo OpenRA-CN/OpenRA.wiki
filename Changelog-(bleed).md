@@ -83,6 +83,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `GrantConditionOnDeploy`: Added support for voice on deploy order. [[#16431](https://github.com/OpenRA/OpenRA/pull/16431)]
    * `GrantConditionOnHealth`: Added trait. [[#16224](https://github.com/OpenRA/OpenRA/pull/16224)]
    * `GrantConditionOnMovement`: Replaced `ConsiderVerticalMovement` with `ValidMovementTypes`. [[#15675](https://github.com/OpenRA/OpenRA/pull/15675)]
+   * `GrantExternalConditionCrateAction`: Added ability to grant condition multiple times. [[#15899](https://github.com/OpenRA/OpenRA/pull/15899)]
    * `Harvester`: Added `BaleUnloadAmount` to provide additional control to unload speed. [[#16226](https://github.com/OpenRA/OpenRA/pull/16226)]
    * `Hovers`: Polished code and added several configuration options. [[#16261](https://github.com/OpenRA/OpenRA/pull/16261)]
    * `JamsMissiles`: Added `RequiresCondition` support to disable jamming. [[#16225](https://github.com/OpenRA/OpenRA/pull/16225)]
