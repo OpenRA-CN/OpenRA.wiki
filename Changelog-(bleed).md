@@ -56,6 +56,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved Lua's `Beacon` API. [[#15785](https://github.com/OpenRA/OpenRA/pull/15785)]
 * Added `IPreventMapSpawn` interface to allow traits to prevent specific map-placed actors from spawning. [[#15929](https://github.com/OpenRA/OpenRA/pull/15929)]
 * Added support for custom selection rollover effects. [[#15805](https://github.com/OpenRA/OpenRA/pull/15805)]
+* Added support for arbitrary objective type names. [[#16277](https://github.com/OpenRA/OpenRA/pull/16277)]
 * Added Sound.Play overloads that play a random sound from a list. [[#16391](https://github.com/OpenRA/OpenRA/pull/16391)]
 * Added support for delaying bots building specific buildings or units. [[#16091](https://github.com/OpenRA/OpenRA/pull/16091)]
 * Added a `SpawnActorEffect`. [[#16015](https://github.com/OpenRA/OpenRA/pull/16015)]
