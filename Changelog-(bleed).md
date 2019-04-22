@@ -15,6 +15,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash when an actor dies while in a transport. [[#16295](https://github.com/OpenRA/OpenRA/pull/16295), [#16358](https://github.com/OpenRA/OpenRA/pull/16358)]
 * Fixed keyboard multi-tap detection ignoring modifier keys. [[#16351](https://github.com/OpenRA/OpenRA/pull/16351)]
 * Fixed map actors (like trees) not appearing on map previews (only new/resaved maps). [[#15731](https://github.com/OpenRA/OpenRA/pull/15731)]
+* Fixed issues with team and spectator chat when players are killed or surrender. [[#15615](https://github.com/OpenRA/OpenRA/pull/15615)]
 * Changed several orders to be queueable. [[#16060](https://github.com/OpenRA/OpenRA/pull/16060), [#16065](https://github.com/OpenRA/OpenRA/pull/16065), [#16129](https://github.com/OpenRA/OpenRA/pull/16129), [#16313](https://github.com/OpenRA/OpenRA/pull/16313), [#16193](https://github.com/OpenRA/OpenRA/pull/16193), [#16207](https://github.com/OpenRA/OpenRA/pull/16207), [#16387](https://github.com/OpenRA/OpenRA/pull/16387), [#16241](https://github.com/OpenRA/OpenRA/pull/16241)] 
 * Changed stance hotkey order in settings to match command bar. [[#15996](https://github.com/OpenRA/OpenRA/pull/15996)]
 * Improved performance. [[#15981](https://github.com/OpenRA/OpenRA/pull/15981), [#16064](https://github.com/OpenRA/OpenRA/pull/16064)]
