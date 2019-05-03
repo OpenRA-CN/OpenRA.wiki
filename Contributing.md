@@ -30,7 +30,7 @@ The first step for new contributors is to *fork* the OpenRA repository. Forking 
 To fork, open the [OpenRA repo page](https://github.com/OpenRA/OpenRA) and press the *fork* button (![](http://i.imgur.com/yhXmnyF.png)) on the top right of the screen. 
 
 ## **Git setup**
-Git is a source control tool used by many projects (including OpenRA), while GitHub is a web interface for a Git repository. Git will allow you to manage your copy of the OpenRA source code. This guide uses the Git command-line, for beginners it can be difficult, but these commands are consistent among all Git clients. 
+Git is a source control tool used by many projects (including OpenRA), while GitHub is a web interface for a Git repository. Git and GitHub *are not the same thing*. Git will allow you to manage your copy of the OpenRA source code. This guide uses the Git command-line, for beginners it can be difficult, but these commands are consistent among all Git clients. 
 
 In the guide whenever you see `$YOU`, replace it with your GitHub username.
 
