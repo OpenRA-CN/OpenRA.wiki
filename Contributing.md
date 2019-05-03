@@ -2,6 +2,8 @@
 
 A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub, source control, or open source projects.
 
+This project adheres to the Contributor Covenant [Code of Conduct](https://github.com/OpenRA/OpenRA/blob/bleed/CODE_OF_CONDUCT.md). By participating, you are expected to uphold this code. 
+
 **TODO** :construction_worker: 
 - "make test" might not be descriptive enough (provide a link to Compiling section, which may need improving?)
 - A better explanation of pull request tags?
