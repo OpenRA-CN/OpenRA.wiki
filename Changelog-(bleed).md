@@ -120,3 +120,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### Documentation
 * Fixed auto-generation of wiki documents. [[#16333](https://github.com/OpenRA/OpenRA/pull/16333)]
+* Added references to Code of Conduct. [[#16487](https://github.com/OpenRA/OpenRA/pull/16487)]
