@@ -113,6 +113,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `WithRangeCircle`: Changed to be conditional. [[#16223](https://github.com/OpenRA/OpenRA/pull/16223)]
 
 ### Compiling
+* Refactored and unified Windows and mono build systems. [[#16451](https://github.com/OpenRA/OpenRA/pull/16451)]
 * Fixed `make check` crash when compiled using `msbuild`-based tools on macOS/Linux. [[#16196](https://github.com/OpenRA/OpenRA/pull/16196), [#16248](https://github.com/OpenRA/OpenRA/pull/16248)]
 * Improved reliability of NuGet dependency fetching on Windows. [[#16276](https://github.com/OpenRA/OpenRA/pull/16276)]
 
