@@ -1,5 +1,5 @@
 ### Introduction
-Trait conditions were first implemented in `playtest-20170303` as a replacement for the older actor upgrades system.  It provides a way for certain traits to activate or deactivate other traits in order to build more complicated actor behaviours.
+Trait conditions were first implemented in `playtest-20170303` as a replacement for the older [actor upgrades system](https://github.com/OpenRA/OpenRA/wiki/The-upgrade-system/f3138f6cbd95ecb55cc54bfda326402a593dc6df).  It provides a way for certain traits to activate or deactivate other traits in order to build more complicated actor behaviours.
 
 There are three parts to the condition system:
 * Sources that can activate or deactivate conditions on actors.  Conditions can be permanent, timed, or added/removed based on a specific event.
