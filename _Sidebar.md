@@ -42,4 +42,4 @@
 * [[Sequences]]
 * [[Glossary]]
 * [[Reverse engineering]] :lock:
-* [[License]] :copyright: 
+* [License](https://github.com/OpenRA/OpenRA/blob/bleed/COPYING) :copyright: 
