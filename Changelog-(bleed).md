@@ -46,6 +46,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### Tiberian Dawn
 
+* Improved visuals and layout of in-game UI. [[#16359](https://github.com/OpenRA/OpenRA/pull/16359)]
 * Changed civilians to use the normal 'stand' animation while panicking. [[#16280](https://github.com/OpenRA/OpenRA/pull/16280)]
 * Changed Chinook to be able to crush infantry and collect crates. [[#16315](https://github.com/OpenRA/OpenRA/pull/16315)]
 
@@ -68,6 +69,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `playerexperience` developer cheat. [[#16471](https://github.com/OpenRA/OpenRA/pull/16471)]
 * Added `IPreventMapSpawn` interface to allow traits to prevent specific map-placed actors from spawning. [[#15929](https://github.com/OpenRA/OpenRA/pull/15929)]
 * Added support for custom selection rollover effects. [[#15805](https://github.com/OpenRA/OpenRA/pull/15805)]
+* Added faction specific tooltip backgrounds. [[#16359](https://github.com/OpenRA/OpenRA/pull/16359)]
+* Added `AddFactionSuffixLogic` support for `ProductionTabsWidget` and `BackgroundWidget`. [[#16359](https://github.com/OpenRA/OpenRA/pull/16359)]
 * Added support for arbitrary objective type names. [[#16277](https://github.com/OpenRA/OpenRA/pull/16277)]
 * Added Sound.Play overloads that play a random sound from a list. [[#16391](https://github.com/OpenRA/OpenRA/pull/16391)]
 * Added support for delaying bots building specific buildings or units. [[#16091](https://github.com/OpenRA/OpenRA/pull/16091)]
