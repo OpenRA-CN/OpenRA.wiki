@@ -125,7 +125,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `WithRangeCircle`: Changed to be conditional. [[#16223](https://github.com/OpenRA/OpenRA/pull/16223)]
 
 ### Compiling
-* Refactored and unified Windows and mono build systems. [[#16451](https://github.com/OpenRA/OpenRA/pull/16451), [#16537](https://github.com/OpenRA/OpenRA/pull/16537), [#16529](https://github.com/OpenRA/OpenRA/pull/16529)]
+* Refactored and unified Windows and mono build systems. [[#16451](https://github.com/OpenRA/OpenRA/pull/16451), [#16537](https://github.com/OpenRA/OpenRA/pull/16537), [#16529](https://github.com/OpenRA/OpenRA/pull/16529), [#16345](https://github.com/OpenRA/OpenRA/pull/16345), [#16527](https://github.com/OpenRA/OpenRA/pull/16527)]
 * Fixed `make check` crash when compiled using `msbuild`-based tools on macOS/Linux. [[#16196](https://github.com/OpenRA/OpenRA/pull/16196), [#16248](https://github.com/OpenRA/OpenRA/pull/16248)]
 * Improved reliability of NuGet dependency fetching on Windows. [[#16276](https://github.com/OpenRA/OpenRA/pull/16276)]
 * Replaced legacy StyleCop(Plus) with StyleCopAnalyzers. [[#16506](https://github.com/OpenRA/OpenRA/pull/16506), [#16521](https://github.com/OpenRA/OpenRA/pull/16521)]
@@ -133,7 +133,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 ### Packaging
 * Added a minimal mono runtime environment to the Linux Appimages and OS X DMG files. [[#16316](https://github.com/OpenRA/OpenRA/pull/16316), [#16319](https://github.com/OpenRA/OpenRA/pull/16319)]
 * Added support for finding native Lua libraries on PPC64 and ARM64 architectures. [[#16329](https://github.com/OpenRA/OpenRA/pull/16329)]
-* Changed compiler used to build packages to the newer Roslyn compiler. [[#16345](https://github.com/OpenRA/OpenRA/pull/16345)]
 * Updated the bundled SharpZipLib library to version 1.1.0. [[#16366](https://github.com/OpenRA/OpenRA/pull/16366)]
 
 ### Documentation
