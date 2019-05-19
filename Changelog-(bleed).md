@@ -5,7 +5,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### General improvements
 
-* Added singleplayer and skirmish savegame support. [[#16411](https://github.com/OpenRA/OpenRA/pull/16411), [#16419](https://github.com/OpenRA/OpenRA/pull/16419)]
+* Added singleplayer and skirmish savegame support. [[#16411](https://github.com/OpenRA/OpenRA/pull/16411), [#16419](https://github.com/OpenRA/OpenRA/pull/16419), [#16563](https://github.com/OpenRA/OpenRA/pull/16563)]
 * Added a new hotkey - unbound by default - to quickly remove units from control groups. [[#15990](https://github.com/OpenRA/OpenRA/pull/15990)]
 * Added ability to choose approach direction for airstrikes and paradrops via mouse drag. [[#15226](https://github.com/OpenRA/OpenRA/pull/15226), [#16414](https://github.com/OpenRA/OpenRA/pull/16414)]
 * Added a time limit lobby option. [[#16317](https://github.com/OpenRA/OpenRA/pull/16317)]
