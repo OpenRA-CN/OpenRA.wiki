@@ -137,7 +137,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Replaced legacy StyleCop(Plus) with StyleCopAnalyzers. [[#16506](https://github.com/OpenRA/OpenRA/pull/16506), [#16521](https://github.com/OpenRA/OpenRA/pull/16521)]
 
 ### Packaging
-* Added a minimal mono runtime environment to the Linux Appimages and OS X DMG files. [[#16316](https://github.com/OpenRA/OpenRA/pull/16316), [#16319](https://github.com/OpenRA/OpenRA/pull/16319)]
+* Added a minimal mono runtime environment to the Linux Appimages and OS X DMG files. [[#16316](https://github.com/OpenRA/OpenRA/pull/16316), [#16319](https://github.com/OpenRA/OpenRA/pull/16319), [#16516](https://github.com/OpenRA/OpenRA/pull/16516)]
 * Added support for finding native Lua libraries on PPC64 and ARM64 architectures. [[#16329](https://github.com/OpenRA/OpenRA/pull/16329)]
 * Updated the bundled SharpZipLib library to version 1.1.0. [[#16366](https://github.com/OpenRA/OpenRA/pull/16366)]
 
