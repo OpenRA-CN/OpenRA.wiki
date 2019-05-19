@@ -11,6 +11,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a time limit lobby option. [[#16317](https://github.com/OpenRA/OpenRA/pull/16317)]
 * Fixed server list map preview polish issues. [[#16237](https://github.com/OpenRA/OpenRA/pull/16237)]
 * Fixed harvesters sometimes collecting resources that should be uncollectable. [[#16430](https://github.com/OpenRA/OpenRA/pull/16430)]
+* Fixed that capture could restart after capturer got killed. [[#16556](https://github.com/OpenRA/OpenRA/pull/16556)]
 * Fixed visual glitches such as units jumping and moving on top of each other after moving to attack. [[#16217](https://github.com/OpenRA/OpenRA/pull/16217)]
 * Fixed not being able to queue attack-move commands, thereby also fixing a host of related issues. [[#16105](https://github.com/OpenRA/OpenRA/pull/16105), [#16346](https://github.com/OpenRA/OpenRA/pull/16346)]
 * Fixed a crash when an actor dies while in a transport. [[#16295](https://github.com/OpenRA/OpenRA/pull/16295), [#16358](https://github.com/OpenRA/OpenRA/pull/16358)]
