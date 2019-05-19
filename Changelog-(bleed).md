@@ -39,6 +39,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed that upper corners of ore/gem mines would overlap other actors. [[#16392](https://github.com/OpenRA/OpenRA/pull/16392)]
 * Fixed that veterancy was visible on shellmap. [[#16314](https://github.com/OpenRA/OpenRA/pull/16314)]
 * Fixed some graphical glitches on desert rocks and civilian buildings. [[#16500](https://github.com/OpenRA/OpenRA/pull/16500)]
+* Fixed dogs not being buildable on Fort Lonestar. [[#16561](https://github.com/OpenRA/OpenRA/pull/16561)]
 * Fixed "Sarin Gas: Crackdown" not ending after losing all units. [[#16544](https://github.com/OpenRA/OpenRA/pull/16544)]
 * Removed unsolvable cash steal objectives from allied missions 6a/6b. [[#16426](https://github.com/OpenRA/OpenRA/pull/16426)]
 * Added new Counterstrike missions "Sarin Gas 2: Down Under" and "Top o' the World". [[#15952](https://github.com/OpenRA/OpenRA/pull/15952), [#16167](https://github.com/OpenRA/OpenRA/pull/16167)]
