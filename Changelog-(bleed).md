@@ -19,6 +19,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed map actors (like trees) not appearing on map previews. [[#15731](https://github.com/OpenRA/OpenRA/pull/15731), [#16448](https://github.com/OpenRA/OpenRA/pull/16448)]
 * Fixed issues with team and spectator chat when players are killed or surrender. [[#15615](https://github.com/OpenRA/OpenRA/pull/15615)]
 * Fixed AutoTarget overriding demoted targets. [[#16551](https://github.com/OpenRA/OpenRA/pull/16551)]
+* Fixed attack targets not being dropped when switching to a more restrictive stance. [[#16559](https://github.com/OpenRA/OpenRA/pull/16559)]
 * Changed several orders to be queueable. [[#16060](https://github.com/OpenRA/OpenRA/pull/16060), [#16065](https://github.com/OpenRA/OpenRA/pull/16065), [#16129](https://github.com/OpenRA/OpenRA/pull/16129), [#16313](https://github.com/OpenRA/OpenRA/pull/16313), [#16193](https://github.com/OpenRA/OpenRA/pull/16193), [#16207](https://github.com/OpenRA/OpenRA/pull/16207), [#16387](https://github.com/OpenRA/OpenRA/pull/16387), [#16241](https://github.com/OpenRA/OpenRA/pull/16241)] 
 * Changed stance hotkey order in settings to match command bar. [[#15996](https://github.com/OpenRA/OpenRA/pull/15996)]
 * Changed coloring of system messages to yellow. [[#16355](https://github.com/OpenRA/OpenRA/pull/16355), [#16456](https://github.com/OpenRA/OpenRA/pull/16456)]
