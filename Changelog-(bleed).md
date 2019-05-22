@@ -9,6 +9,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a new hotkey - unbound by default - to quickly remove units from control groups. [[#15990](https://github.com/OpenRA/OpenRA/pull/15990)]
 * Added ability to choose approach direction for airstrikes and paradrops via mouse drag. [[#15226](https://github.com/OpenRA/OpenRA/pull/15226), [#16414](https://github.com/OpenRA/OpenRA/pull/16414)]
 * Added a time limit lobby option. [[#16317](https://github.com/OpenRA/OpenRA/pull/16317)]
+* Added a new spectator statistics UI. [[#16406](https://github.com/OpenRA/OpenRA/pull/16406)]
 * Fixed server list map preview polish issues. [[#16237](https://github.com/OpenRA/OpenRA/pull/16237)]
 * Fixed harvesters sometimes collecting resources that should be uncollectable. [[#16430](https://github.com/OpenRA/OpenRA/pull/16430)]
 * Fixed that capture could restart after capturer got killed. [[#16556](https://github.com/OpenRA/OpenRA/pull/16556)]
