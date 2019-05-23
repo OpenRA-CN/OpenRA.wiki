@@ -96,6 +96,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added Lua API endpoints for time limits. [[#16317](https://github.com/OpenRA/OpenRA/pull/16317)]
 * Added a cell coordinate overlay to the terrain geometry debug overlay. [[#16442](https://github.com/OpenRA/OpenRA/pull/16442), [#16578](https://github.com/OpenRA/OpenRA/pull/16578)]
 * Added several resource modifiers. [[#15798](https://github.com/OpenRA/OpenRA/pull/15798)]
+* Made the `StoresResources(Info)` classes public. [[#16582](https://github.com/OpenRA/OpenRA/pull/16582)]
 * Merged `AnimatedBeacon` effect into `Beacon` effect. [[#16006](https://github.com/OpenRA/OpenRA/pull/16006)]
 * Changed minimum required .NET version to 4.7.2 (on Windows). [[#16324](https://github.com/OpenRA/OpenRA/pull/16324)]
 * Removed System.Drawing and SharpFont dependencies. [[#15930](https://github.com/OpenRA/OpenRA/pull/15930), [#16218](https://github.com/OpenRA/OpenRA/pull/16218), [#15973](https://github.com/OpenRA/OpenRA/pull/15973), [#16281](https://github.com/OpenRA/OpenRA/pull/16281), [#16264](https://github.com/OpenRA/OpenRA/pull/16015), [#16291](https://github.com/OpenRA/OpenRA/pull/16291), [#16286](https://github.com/OpenRA/OpenRA/pull/16286), [#16272](https://github.com/OpenRA/OpenRA/pull/16272), [#16279](https://github.com/OpenRA/OpenRA/pull/16279)]
