@@ -28,7 +28,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed own service depots not being referred over allies'. [[#16567](https://github.com/OpenRA/OpenRA/pull/16567)]
 * Removed periods from lobby option tooltips. [[#16452](https://github.com/OpenRA/OpenRA/pull/16452)]
 * Improved sending of immediate orders to server. [[#16052](https://github.com/OpenRA/OpenRA/pull/16052)]
-* Improved performance. [[#15981](https://github.com/OpenRA/OpenRA/pull/15981), [#16064](https://github.com/OpenRA/OpenRA/pull/16064), [#16468](https://github.com/OpenRA/OpenRA/pull/16468), [#16490](https://github.com/OpenRA/OpenRA/pull/16490), [#16536](https://github.com/OpenRA/OpenRA/pull/16536)]
+* Improved performance. [[#15981](https://github.com/OpenRA/OpenRA/pull/15981), [#16064](https://github.com/OpenRA/OpenRA/pull/16064), [#16468](https://github.com/OpenRA/OpenRA/pull/16468), [#16490](https://github.com/OpenRA/OpenRA/pull/16490), [#16536](https://github.com/OpenRA/OpenRA/pull/16536), [#16588](https://github.com/OpenRA/OpenRA/pull/16588)]
 * Improved aircraft:
   * Added support for 'Scatter' command. [[#15395](https://github.com/OpenRA/OpenRA/pull/15395)]
   * Fixed aircraft ignoring 'ReturnToBase/Enter/Repair' order if target was reserved for same aircraft. [[#16055](https://github.com/OpenRA/OpenRA/pull/16055)]
