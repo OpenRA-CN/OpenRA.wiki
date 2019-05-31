@@ -12,6 +12,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a new spectator statistics UI. [[#16406](https://github.com/OpenRA/OpenRA/pull/16406), [#16583](https://github.com/OpenRA/OpenRA/pull/16583), [#16589](https://github.com/OpenRA/OpenRA/pull/16589)]
 * Added tooltips for truncated text labels. [[#16590](https://github.com/OpenRA/OpenRA/pull/16590)]
 * Fixed server list map preview polish issues. [[#16237](https://github.com/OpenRA/OpenRA/pull/16237)]
+* Fixed loadscreen text when switching between internal mods. [[#16601](https://github.com/OpenRA/OpenRA/pull/16601)]
 * Fixed harvesters sometimes collecting resources that should be uncollectable. [[#16430](https://github.com/OpenRA/OpenRA/pull/16430)]
 * Fixed that capture could restart after capturer got killed. [[#16556](https://github.com/OpenRA/OpenRA/pull/16556)]
 * Fixed visual glitches such as units jumping and moving on top of each other after moving to attack. [[#16217](https://github.com/OpenRA/OpenRA/pull/16217)]
