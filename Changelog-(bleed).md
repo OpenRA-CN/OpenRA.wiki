@@ -141,6 +141,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `ProductionTimeMultiplier`: Added trait. [[#15305](https://github.com/OpenRA/OpenRA/pull/15305)]
    * `Repairable`: Renamed the `RepairBuildings` field to `RepairActors`. [[#16266](https://github.com/OpenRA/OpenRA/pull/16266)]
    * `RepairableNear`: Renamed the `Buildings` field to `RepairActors`. [[#16266](https://github.com/OpenRA/OpenRA/pull/16266)]
+   * `Selection`: Moved `Selection` logic to this world actor trait. [[#16547](https://github.com/OpenRA/OpenRA/pull/16547)]
    * `Sellable`: Added `ShowTooltipText` to hide "Refund" tooltip text. [[#16227](https://github.com/OpenRA/OpenRA/pull/16227)]
    * `TakeCover`: Changed to be conditional. [[#15809](https://github.com/OpenRA/OpenRA/pull/15809)]
    * `WitHarvestAnimation`: Repaced `PrefixByFullness` with a new `WithHarvesterSpriteBody` trait. [[#16298](https://github.com/OpenRA/OpenRA/pull/16298)]
