@@ -84,6 +84,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved Lua's `Beacon` API. [[#15785](https://github.com/OpenRA/OpenRA/pull/15785)]
 * Improved `ActorTags` debug option to show child activities as well. [[#16401](https://github.com/OpenRA/OpenRA/pull/16401)]
 * Improved font size calculation and use it for default LabelWidget `VAlign`. [[#16485](https://github.com/OpenRA/OpenRA/pull/16485)]
+* Improved linting of weapon and trait yaml removals. [[#16497](https://github.com/OpenRA/OpenRA/pull/16497)]
 * Added `--refresh-map` utility command. [[#16448](https://github.com/OpenRA/OpenRA/pull/16448)]
 * Added `playerexperience` developer cheat. [[#16471](https://github.com/OpenRA/OpenRA/pull/16471)]
 * Added `IPreventMapSpawn` interface to allow traits to prevent specific map-placed actors from spawning. [[#15929](https://github.com/OpenRA/OpenRA/pull/15929)]
