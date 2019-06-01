@@ -104,6 +104,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a cell coordinate overlay to the terrain geometry debug overlay. [[#16442](https://github.com/OpenRA/OpenRA/pull/16442), [#16578](https://github.com/OpenRA/OpenRA/pull/16578)]
 * Added `LockOnInaccuracy` to Missiles. [[#16535](https://github.com/OpenRA/OpenRA/pull/16535)]
 * Added several resource modifiers. [[#15798](https://github.com/OpenRA/OpenRA/pull/15798)]
+* Added support for writing benchmark data at the end of the game. [[#16328](https://github.com/OpenRA/OpenRA/pull/16328)]
+* Added support for directly launching a map. [[#16328](https://github.com/OpenRA/OpenRA/pull/16328)]
 * Made the `StoresResources(Info)` classes public. [[#16582](https://github.com/OpenRA/OpenRA/pull/16582)]
 * Merged `AnimatedBeacon` effect into `Beacon` effect. [[#16006](https://github.com/OpenRA/OpenRA/pull/16006)]
 * Changed minimum required .NET version to 4.7.2 (on Windows). [[#16324](https://github.com/OpenRA/OpenRA/pull/16324)]
