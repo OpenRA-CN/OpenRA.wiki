@@ -13,6 +13,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added tooltips for truncated text labels. [[#16590](https://github.com/OpenRA/OpenRA/pull/16590)]
 * Fixed server list map preview polish issues. [[#16237](https://github.com/OpenRA/OpenRA/pull/16237)]
 * Fixed loadscreen text when switching between internal mods. [[#16601](https://github.com/OpenRA/OpenRA/pull/16601)]
+* Fixed that MCV undeploy does not cancel capture by engineer. [[#16626](https://github.com/OpenRA/OpenRA/pull/16626)]
 * Fixed harvesters sometimes collecting resources that should be uncollectable. [[#16430](https://github.com/OpenRA/OpenRA/pull/16430)]
 * Fixed paratroops sometimes dropping in or revealing top-left map corner. [[#16564](https://github.com/OpenRA/OpenRA/pull/16564)]
 * Fixed that capture could restart after capturer got killed. [[#16556](https://github.com/OpenRA/OpenRA/pull/16556)]
