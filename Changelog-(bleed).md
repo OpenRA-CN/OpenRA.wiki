@@ -40,7 +40,7 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Fixed aircraft reload/repair being interruptible by 'Stop' command. [[#16321](https://github.com/OpenRA/OpenRA/pull/16321), [#16372](https://github.com/OpenRA/OpenRA/pull/16372), [#16241](https://github.com/OpenRA/OpenRA/pull/16241)]
   * Fixed aircraft to now ignore 'ReturnToBase' order if already landed. [[#16241](https://github.com/OpenRA/OpenRA/pull/16241)]
   * Fixed aircraft not landing at free resupplier on RTB order if ammo is full. [[#16241](https://github.com/OpenRA/OpenRA/pull/16241)]
-  * Fixed landed aircraft to block space. [[#16315](https://github.com/OpenRA/OpenRA/pull/16315)]
+  * Fixed landed aircraft to block space. [[#16315](https://github.com/OpenRA/OpenRA/pull/16315), [#16574](https://github.com/OpenRA/OpenRA/pull/16574)]
 
 ### Red Alert
 
