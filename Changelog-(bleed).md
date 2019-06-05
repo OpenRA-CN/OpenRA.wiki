@@ -45,6 +45,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 ### Red Alert
 
 * Fixed not being able to queue Chrono Tank teleports. [[#16129](https://github.com/OpenRA/OpenRA/pull/16129)]
+* Fixed that undamaged MAD tanks could be 'repaired' by Mechanic. [[#16639](https://github.com/OpenRA/OpenRA/pull/16639)]
 * Fixed that upper corners of ore/gem mines would overlap other actors. [[#16392](https://github.com/OpenRA/OpenRA/pull/16392)]
 * Fixed that veterancy was visible on shellmap. [[#16314](https://github.com/OpenRA/OpenRA/pull/16314)]
 * Fixed some graphical glitches on desert rocks and civilian buildings. [[#16500](https://github.com/OpenRA/OpenRA/pull/16500)]
