@@ -142,7 +142,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `Hovers`: Polished code and added several configuration options. [[#16261](https://github.com/OpenRA/OpenRA/pull/16261), [#16496](https://github.com/OpenRA/OpenRA/pull/16496)]
    * `JamsMissiles`: Added `RequiresCondition` support to disable jamming. [[#16225](https://github.com/OpenRA/OpenRA/pull/16225)]
    * `Mobile`: Changed from conditional to pausable-conditional. [[#16262](https://github.com/OpenRA/OpenRA/pull/16262), [#16410](https://github.com/OpenRA/OpenRA/pull/16410)]
-   * `Mobile`: Removed `AlwaysConsiderTurnAsMove` in favour of setting `ValidMovementTypes` on `WithMoveAnimation` and `GrantConditionOnMovement`. [[#15675](https://github.com/OpenRA/OpenRA/pull/15675)]
+   * `Mobile`: Removed `AlwaysConsiderTurnAsMove` in favour of setting `ValidMovementTypes` on `WithMoveAnimation` and `GrantConditionOnMovement`. [[#15675](https://github.com/OpenRA/OpenRA/pull/15675), [#16640](https://github.com/OpenRA/OpenRA/pull/16640)]
    * `NukePower`: Added `Trail*` properties to support sprite trails. [[#16399](https://github.com/OpenRA/OpenRA/pull/16399), [#16546](https://github.com/OpenRA/OpenRA/pull/16546), [#16594](https://github.com/OpenRA/OpenRA/pull/16594)]
    * `NukePower`: Added `DetonationAltitude` and `RemoveMissileOnDetonation`. [[16363](https://github.com/OpenRA/OpenRA/pull/16363)]
    * `PlaceSimpleBeacon`: Merged into `PlaceBeacon`. [[#16006](https://github.com/OpenRA/OpenRA/pull/16006)]
