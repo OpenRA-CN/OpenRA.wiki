@@ -13,6 +13,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added tooltips for truncated text labels. [[#16590](https://github.com/OpenRA/OpenRA/pull/16590)]
 * Added MCV undeploy (and move) on force-move order in official mods. [[#16607](https://github.com/OpenRA/OpenRA/pull/16607), [#16677](https://github.com/OpenRA/OpenRA/pull/16677)]
 * Added SHA1 verification to package downloads. [[#16491](https://github.com/OpenRA/OpenRA/pull/16491)]
+* Added a support power palette order [[#16645](https://github.com/OpenRA/OpenRA/pull/16645)]
 * Fixed server list map preview polish issues. [[#16237](https://github.com/OpenRA/OpenRA/pull/16237)]
 * Fixed loadscreen text when switching between internal mods. [[#16601](https://github.com/OpenRA/OpenRA/pull/16601)]
 * Fixed that MCV undeploy does not cancel capture by engineer. [[#16626](https://github.com/OpenRA/OpenRA/pull/16626)]
