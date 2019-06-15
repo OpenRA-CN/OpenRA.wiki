@@ -82,7 +82,6 @@
 * Version: release-20170527
 * Cast: [ZxGanon](https://www.twitch.tv/zxganon_)
 * Players: 11
-* Bracket: https://challonge.com/UOE_S
 * Prizes: Honor
 * ![gold](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Borgmo
 
