@@ -52,6 +52,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed that undamaged MAD tanks could be 'repaired' by Mechanic. [[#16639](https://github.com/OpenRA/OpenRA/pull/16639)]
 * Fixed that upper corners of ore/gem mines would overlap other actors. [[#16392](https://github.com/OpenRA/OpenRA/pull/16392)]
 * Fixed that veterancy was visible on shellmap. [[#16314](https://github.com/OpenRA/OpenRA/pull/16314)]
+* Fixed that crates do not spawn on water. [[#16720](https://github.com/OpenRA/OpenRA/pull/16720)]
 * Fixed some graphical glitches on desert rocks and civilian buildings. [[#16500](https://github.com/OpenRA/OpenRA/pull/16500)]
 * Fixed dogs not being buildable on Fort Lonestar. [[#16561](https://github.com/OpenRA/OpenRA/pull/16561)]
 * Fixed "Sarin Gas: Crackdown" not ending after losing all units. [[#16544](https://github.com/OpenRA/OpenRA/pull/16544)]
