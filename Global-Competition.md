@@ -1,7 +1,7 @@
-**[RA - February-Mai 2019, 1v1 Red Alert Global League (RAGL) Season 7](https://forum.openra.net/viewtopic.php?f=85&t=20869)**
+**[RA - March-Mai 2019, 1v1 Red Alert Global League (RAGL) Season 7](https://forum.openra.net/viewtopic.php?f=85&t=20869)**
 * Support: Blackened, .1, netnazgul
 * Version: release-20190314
-* Cast: [FiveAces](https://www.twitch.tv/fiveacescheckmate), [ZxGanon](https://www.twitch.tv/zxganon_)
+* Cast: [FiveAces](https://www.twitch.tv/fiveacescheckmate), [ZxGanon](https://www.twitch.tv/zxganon_), [Tailix](https://www.twitch.tv/tailix)
 * Players: 35
 * Prizes: $242
 * ![master](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) ZxGanon
