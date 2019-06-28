@@ -14,6 +14,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added MCV undeploy (and move) on force-move order in official mods. [[#16607](https://github.com/OpenRA/OpenRA/pull/16607), [#16677](https://github.com/OpenRA/OpenRA/pull/16677), [#16719](https://github.com/OpenRA/OpenRA/pull/16719), [#16723](https://github.com/OpenRA/OpenRA/pull/16723)]
 * Added SHA1 verification to package downloads. [[#16491](https://github.com/OpenRA/OpenRA/pull/16491)]
 * Added a support power palette order [[#16645](https://github.com/OpenRA/OpenRA/pull/16645)]
+* Add a hotkey settings panel with a hotkey remap dialogue. [[#16552](https://github.com/OpenRA/OpenRA/pull/16552)]
 * Fixed server list map preview polish issues. [[#16237](https://github.com/OpenRA/OpenRA/pull/16237)]
 * Fixed loadscreen text when switching between internal mods. [[#16601](https://github.com/OpenRA/OpenRA/pull/16601)]
 * Fixed that MCV undeploy does not cancel capture by engineer. [[#16626](https://github.com/OpenRA/OpenRA/pull/16626)]
