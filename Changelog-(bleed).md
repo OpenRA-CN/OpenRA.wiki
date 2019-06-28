@@ -156,6 +156,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `PlaceSimpleBeacon`: Merged into `PlaceBeacon`. [[#16006](https://github.com/OpenRA/OpenRA/pull/16006)]
    * `ProductionCostMultiplier`: Added trait. [[#15305](https://github.com/OpenRA/OpenRA/pull/15305)]
    * `ProductionTimeMultiplier`: Added trait. [[#15305](https://github.com/OpenRA/OpenRA/pull/15305)]
+   * `ReloadAmmoDelayMultiplier`: Added trait. [[#16707](https://github.com/OpenRA/OpenRA/pull/16707)]
    * `Repairable`: Renamed the `RepairBuildings` field to `RepairActors`. [[#16266](https://github.com/OpenRA/OpenRA/pull/16266)]
    * `RepairableNear`: Renamed the `Buildings` field to `RepairActors`. [[#16266](https://github.com/OpenRA/OpenRA/pull/16266)]
    * `Selection`: Moved `Selection` logic to this world actor trait. [[#16547](https://github.com/OpenRA/OpenRA/pull/16547)]
