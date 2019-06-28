@@ -4,7 +4,7 @@
 * Cast: [FiveAces](https://www.twitch.tv/fiveacescheckmate), [ZxGanon](https://www.twitch.tv/zxganon_)
 * Players: 35
 * Prizes: $242
-* ![master](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) ZxGanon
+* ![master](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) ZxGanon
 
 **[RA - February 24 2019, Two v Two Team Tournament (TTTT)](https://forum.openra.net/viewtopic.php?f=82&t=20883)**
 * Support: Orb
