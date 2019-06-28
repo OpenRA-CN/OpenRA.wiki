@@ -138,6 +138,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `ClassicProductionQueue`: Now supports queue groups. [[#16415](https://github.com/OpenRA/OpenRA/pull/16415)]
    * `ClonesProducedUnits`: Made trait conditional. [[#16504](https://github.com/OpenRA/OpenRA/pull/16504)]
    * `Crate`: Made trait public. [[#16632](https://github.com/OpenRA/OpenRA/pull/16632)]
+   * `DetectCloakedMultiplier`: Added trait. [[#16708](https://github.com/OpenRA/OpenRA/pull/16708)]
    * `EngineerRepair`: Fixed stances support, made trait conditional, added `Types`, `RepairSounds`, `Cursor` and `RepairBlockedCursor` properties. [[#16407](https://github.com/OpenRA/OpenRA/pull/16407)]
    * `EngineerRepairable`: Added `Types` for matching with `EngineerRepair`. [[#16407](https://github.com/OpenRA/OpenRA/pull/16407)]
    * `ExperienceTrickler`: Added trait. [[#16228](https://github.com/OpenRA/OpenRA/pull/16228)]
