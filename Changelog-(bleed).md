@@ -29,6 +29,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed map actors (like trees) not appearing on map previews. [[#15731](https://github.com/OpenRA/OpenRA/pull/15731), [#16448](https://github.com/OpenRA/OpenRA/pull/16448)]
 * Fixed issues with team and spectator chat when players are killed or surrender. [[#15615](https://github.com/OpenRA/OpenRA/pull/15615), [#16531](https://github.com/OpenRA/OpenRA/pull/16531)]
 * Fixed AutoTarget overriding demoted targets. [[#16551](https://github.com/OpenRA/OpenRA/pull/16551)]
+* Fixed AutoTarget not switching targets while moving around. [[#16566](https://github.com/OpenRA/OpenRA/pull/16566)]
 * Fixed attack targets not being dropped when switching to a more restrictive stance. [[#16559](https://github.com/OpenRA/OpenRA/pull/16559)]
 * Fixed multiple clients being assigned as admin. [[#16550](https://github.com/OpenRA/OpenRA/pull/16550)]
 * Fixed the RNG not being reseeded when restarting a game. [[#16653](https://github.com/OpenRA/OpenRA/pull/16653)]
