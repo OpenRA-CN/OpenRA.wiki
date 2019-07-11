@@ -81,6 +81,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 ### Dune 2000
 
 * Fixed a visual glitch with the Death Hand missile launch. [[#16013](https://github.com/OpenRA/OpenRA/pull/16013)]
+* Fixed crashes with carryalls. [[#16743](https://github.com/OpenRA/OpenRA/pull/16743)]
 * Changed bots to delay C. Yard upgrade by (at least) 2.5 minutes. [[#16091](https://github.com/OpenRA/OpenRA/pull/16091)]
 * Added original Death Hand Missile cluster logic and animations. [[16363](https://github.com/OpenRA/OpenRA/pull/16363), [#16399](https://github.com/OpenRA/OpenRA/pull/16399)]
 
