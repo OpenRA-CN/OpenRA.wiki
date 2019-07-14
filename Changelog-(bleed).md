@@ -97,6 +97,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed exceptions in `VocLoader`. [[#15975](https://github.com/OpenRA/OpenRA/pull/15975)]
 * Fixed the `givecashall` debug command. [[#15945](https://github.com/OpenRA/OpenRA/pull/15945)]
 * Fixed `StartSequence` not playing when With*SpriteBody is enabled. [[#16535](https://github.com/OpenRA/OpenRA/pull/16535), [#16610](https://github.com/OpenRA/OpenRA/pull/16610)]
+* Fix conditional traits that incorrectly override INotifyCreated. [[#16770](https://github.com/OpenRA/OpenRA/pull/16770)]
 * Improved Lua's `Beacon` API. [[#15785](https://github.com/OpenRA/OpenRA/pull/15785)]
 * Improved `ActorTags` debug option to show child activities as well. [[#16401](https://github.com/OpenRA/OpenRA/pull/16401)]
 * Improved font size calculation and use it for default LabelWidget `VAlign`. [[#16485](https://github.com/OpenRA/OpenRA/pull/16485), [#16592](https://github.com/OpenRA/OpenRA/pull/16592)]
