@@ -67,7 +67,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed civilians to use the normal 'stand' animation while panicking. [[#16280](https://github.com/OpenRA/OpenRA/pull/16280)]
 * Changed Chinook to be able to crush infantry and collect crates. [[#16315](https://github.com/OpenRA/OpenRA/pull/16315)]
 * Added Black Hawk to Allies (gameplay-wise identical to Hind), made Hind unbuildable. [[#16613](https://github.com/OpenRA/OpenRA/pull/16613), [#16777](https://github.com/OpenRA/OpenRA/pull/16777)]
-* Changed armed aircraft to be capable of opportunity fire depending on stance. [[#16369](https://github.com/OpenRA/OpenRA/pull/16369)]
+* Changed armed aircraft to be capable of opportunity fire depending on stance. [[#16369](https://github.com/OpenRA/OpenRA/pull/16369), [#16786](https://github.com/OpenRA/OpenRA/pull/16786)]
 * Clarified mission objectives on `Infiltration` mission. [[#16178](https://github.com/OpenRA/OpenRA/pull/16178)]
 * Improved mission failure trigger on `Monster Tank Madness` mission. [[#16177](https://github.com/OpenRA/OpenRA/pull/16177)]
 * Made cannon burst delay of Heavy Tank equal to Mammoth Tank. [[#16795](https://github.com/OpenRA/OpenRA/pull/16795)]
