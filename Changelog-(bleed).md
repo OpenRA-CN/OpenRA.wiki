@@ -70,6 +70,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed armed aircraft to be capable of opportunity fire depending on stance. [[#16369](https://github.com/OpenRA/OpenRA/pull/16369)]
 * Clarified mission objectives on `Infiltration` mission. [[#16178](https://github.com/OpenRA/OpenRA/pull/16178)]
 * Improved mission failure trigger on `Monster Tank Madness` mission. [[#16177](https://github.com/OpenRA/OpenRA/pull/16177)]
+* Made cannon burst delay of Heavy Tank equal to Mammoth Tank. [[#16795](https://github.com/OpenRA/OpenRA/pull/16795)]
 * Balancing:
   * Mines will no longer damage each other. [[#16514](https://github.com/OpenRA/OpenRA/pull/16514)]
   * Made Construction Yard cost equal to MCV cost. [[#16745](https://github.com/OpenRA/OpenRA/pull/16745)]
