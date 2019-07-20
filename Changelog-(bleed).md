@@ -75,6 +75,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Balancing:
   * Mines will no longer damage each other. [[#16514](https://github.com/OpenRA/OpenRA/pull/16514)]
   * Made Construction Yard cost equal to MCV cost. [[#16745](https://github.com/OpenRA/OpenRA/pull/16745)]
+  * Community-lead balance changes. [[#16803](https://github.com/OpenRA/OpenRA/pull/16803)]
 
 ### Tiberian Dawn
 
