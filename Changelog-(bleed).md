@@ -76,6 +76,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved mission failure trigger on `Monster Tank Madness` mission. [[#16177](https://github.com/OpenRA/OpenRA/pull/16177)]
 * Made cannon burst delay of Heavy Tank equal to Mammoth Tank. [[#16795](https://github.com/OpenRA/OpenRA/pull/16795)]
 * Balancing:
+  * Added Fake Allied Barracks to France. [[#16734](https://github.com/OpenRA/OpenRA/pull/16734)]
   * Mines will no longer damage each other. [[#16514](https://github.com/OpenRA/OpenRA/pull/16514)]
   * Made Construction Yard cost equal to MCV cost. [[#16745](https://github.com/OpenRA/OpenRA/pull/16745)]
   * Community-lead balance changes. [[#16803](https://github.com/OpenRA/OpenRA/pull/16803)]
