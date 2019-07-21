@@ -18,6 +18,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Add selection modes - "Select All" and "Select Low Priority" [[#15839](https://github.com/OpenRA/OpenRA/pull/15839), [#16746](https://github.com/OpenRA/OpenRA/pull/16746)]
 * Fixed server list map preview polish issues. [[#16237](https://github.com/OpenRA/OpenRA/pull/16237)]
 * Fixed loadscreen text when switching between internal mods. [[#16601](https://github.com/OpenRA/OpenRA/pull/16601)]
+* Fixed spectator view showing wrong flags under certain circumstances. [[#16749](https://github.com/OpenRA/OpenRA/pull/16749)]
 * Fixed that MCV undeploy does not cancel capture by engineer. [[#16626](https://github.com/OpenRA/OpenRA/pull/16626)]
 * Fixed harvesters sometimes collecting resources that should be uncollectable. [[#16430](https://github.com/OpenRA/OpenRA/pull/16430)]
 * Fixed paratroops sometimes dropping in or revealing top-left map corner. [[#16564](https://github.com/OpenRA/OpenRA/pull/16564)]
