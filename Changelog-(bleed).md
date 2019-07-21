@@ -152,6 +152,7 @@ This is the **changelog for the development branch**, not the [changelog for the
       * Added support for crushing and collecting crates, occupy space when landed. [[#16315](https://github.com/OpenRA/OpenRA/pull/16315)]
       * Added a `CanSlide` flag. [[#16685](https://github.com/OpenRA/OpenRA/pull/16685), [#16768](https://github.com/OpenRA/OpenRA/pull/16768)]
       * Added a `CanForceLand` flag to disable explicit landing orders. [[#16764](https://github.com/OpenRA/OpenRA/pull/16764)]
+      * Added `IdleBehavior`. [[#16695](https://github.com/OpenRA/OpenRA/pull/16695)]
    * `AnnounceOnSeen`: Updated description to document the dependency on `EnemyWatcher`. [[#16029](https://github.com/OpenRA/OpenRA/pull/16029)]
    * `AppearsOnMapPreview `: Added trait. [[#15731](https://github.com/OpenRA/OpenRA/pull/15731)]
    * `AttackAircraft`: Refactored, added opportunity fire support. [[#16369](https://github.com/OpenRA/OpenRA/pull/16369)]
