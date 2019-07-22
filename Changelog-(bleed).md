@@ -39,6 +39,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the `InstantHit` projectile crashing if it was `Blockable` and the target dead. [[#16756](https://github.com/OpenRA/OpenRA/pull/16756)]
 * Fix harvesters losing their last harvesting position when carried by carryall. [[#16778](https://github.com/OpenRA/OpenRA/pull/16778)]
 * Fixed actors resupplying even if too far from the resupplier. [[#16789](https://github.com/OpenRA/OpenRA/pull/16789)]
+* Fixed canceling carryall transport request when cancelling order. [[#16823](https://github.com/OpenRA/OpenRA/pull/16823)]
 * Changed several orders to be queueable. [[#16060](https://github.com/OpenRA/OpenRA/pull/16060), [#16065](https://github.com/OpenRA/OpenRA/pull/16065), [#16129](https://github.com/OpenRA/OpenRA/pull/16129), [#16313](https://github.com/OpenRA/OpenRA/pull/16313), [#16193](https://github.com/OpenRA/OpenRA/pull/16193), [#16207](https://github.com/OpenRA/OpenRA/pull/16207), [#16387](https://github.com/OpenRA/OpenRA/pull/16387), [#16241](https://github.com/OpenRA/OpenRA/pull/16241)] 
 * Changed stance hotkey order in settings to match command bar. [[#15996](https://github.com/OpenRA/OpenRA/pull/15996)]
 * Changed panel height of multiplayer browser to match other large panels. [[#16643](https://github.com/OpenRA/OpenRA/pull/16643)]
