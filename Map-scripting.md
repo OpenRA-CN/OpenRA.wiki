@@ -44,3 +44,4 @@ Examples
  - [[Triggers]]
  - [[Setting a patrol]]
  - [[Making Production Buildings on a Map]]
+ - [Tiberian Dawn Mission Manual](https://cnc.fandom.com/wiki/Tiberian_Dawn_Mission_Manual)
