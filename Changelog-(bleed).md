@@ -50,7 +50,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed periods from lobby option tooltips. [[#16452](https://github.com/OpenRA/OpenRA/pull/16452)]
 * Improved building placement previews. [[#16553](https://github.com/OpenRA/OpenRA/pull/16553), [#16629](https://github.com/OpenRA/OpenRA/pull/16629), [#16724](https://github.com/OpenRA/OpenRA/pull/16724)]
 * Improved sending of immediate orders to server. [[#16052](https://github.com/OpenRA/OpenRA/pull/16052)]
-* Improved performance. [[#15981](https://github.com/OpenRA/OpenRA/pull/15981), [#16064](https://github.com/OpenRA/OpenRA/pull/16064), [#16468](https://github.com/OpenRA/OpenRA/pull/16468), [#16490](https://github.com/OpenRA/OpenRA/pull/16490), [#16536](https://github.com/OpenRA/OpenRA/pull/16536), [#16588](https://github.com/OpenRA/OpenRA/pull/16588)]
+* Improved performance. [[#15981](https://github.com/OpenRA/OpenRA/pull/15981), [#16064](https://github.com/OpenRA/OpenRA/pull/16064), [#16468](https://github.com/OpenRA/OpenRA/pull/16468), [#16490](https://github.com/OpenRA/OpenRA/pull/16490), [#16536](https://github.com/OpenRA/OpenRA/pull/16536), [#16588](https://github.com/OpenRA/OpenRA/pull/16588), [#16698](https://github.com/OpenRA/OpenRA/pull/16698)]
 * Improved aircraft:
   * Added support for 'Scatter' command. [[#15395](https://github.com/OpenRA/OpenRA/pull/15395)]
   * Fixed aircraft ignoring 'ReturnToBase/Enter/Repair' order if target was reserved for same aircraft. [[#16055](https://github.com/OpenRA/OpenRA/pull/16055)]
