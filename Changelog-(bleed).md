@@ -69,6 +69,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed some graphical glitches on desert rocks and civilian buildings. [[#16500](https://github.com/OpenRA/OpenRA/pull/16500)]
 * Fixed dogs not being buildable on Fort Lonestar. [[#16561](https://github.com/OpenRA/OpenRA/pull/16561)]
 * Fixed "Sarin Gas: Crackdown" not ending after losing all units. [[#16544](https://github.com/OpenRA/OpenRA/pull/16544)]
+* Fixed boxes not being placeable in Interior maps. [[#16847](https://github.com/OpenRA/OpenRA/pull/16847)]
 * Removed unsolvable cash steal objectives from allied missions 6a/6b. [[#16426](https://github.com/OpenRA/OpenRA/pull/16426)]
 * Added new Counterstrike missions "Sarin Gas 2: Down Under" and "Top o' the World". [[#15952](https://github.com/OpenRA/OpenRA/pull/15952), [#16167](https://github.com/OpenRA/OpenRA/pull/16167)]
 * Changed civilians to use the normal 'stand' animation while panicking. [[#16280](https://github.com/OpenRA/OpenRA/pull/16280)]
