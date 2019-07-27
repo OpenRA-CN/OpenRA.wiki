@@ -142,6 +142,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a Media.DisplaySystemMessage lua function. [[#16667](https://github.com/OpenRA/OpenRA/pull/16667)]
 * Added a `PlaceAlternateBuilding` trait. [[#16510](https://github.com/OpenRA/OpenRA/pull/16510)]
 * Added an `AttackType` field to `AttackAircraft`. [[#16671](https://github.com/OpenRA/OpenRA/pull/16671)]
+* Added actor name to "Actor does not have trait of type" exception message. [[#16771](https://github.com/OpenRA/OpenRA/pull/16771)]
 * Updated the shipped `global mix database.dat`. [[#16691](https://github.com/OpenRA/OpenRA/pull/16691)]
 * Made the `StoresResources(Info)` classes public. [[#16582](https://github.com/OpenRA/OpenRA/pull/16582)]
 * Merged `AnimatedBeacon` effect into `Beacon` effect. [[#16006](https://github.com/OpenRA/OpenRA/pull/16006)]
