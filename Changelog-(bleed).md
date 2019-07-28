@@ -16,6 +16,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a support power palette order [[#16645](https://github.com/OpenRA/OpenRA/pull/16645)]
 * Add a hotkey settings panel with a hotkey remap dialogue. [[#16552](https://github.com/OpenRA/OpenRA/pull/16552), [#16744](https://github.com/OpenRA/OpenRA/pull/16744), [#16744](https://github.com/OpenRA/OpenRA/pull/16744)]
 * Add selection modes - "Select All" and "Select Low Priority" [[#15839](https://github.com/OpenRA/OpenRA/pull/15839), [#16746](https://github.com/OpenRA/OpenRA/pull/16746)]
+* Allow PBOG to nudge blocking helicopters [[ #16806](https://github.com/OpenRA/OpenRA/pull/16806)]
 * Fixed server list map preview polish issues. [[#16237](https://github.com/OpenRA/OpenRA/pull/16237)]
 * Fixed loadscreen text when switching between internal mods. [[#16601](https://github.com/OpenRA/OpenRA/pull/16601)]
 * Fixed spectator view showing wrong flags under certain circumstances. [[#16749](https://github.com/OpenRA/OpenRA/pull/16749)]
