@@ -1,4 +1,4 @@
-**[SP - July 25 2019 - Third 1v1 FiveAces Shattered Paradise Tournament](https://forum.openra.net/viewtopic.php?f=82&t=20916)**
+**[SP - July 25 2019 - Third 1v1 FiveAces Shattered Paradise Tournament](https://forum.openra.net/viewtopic.php?f=82&t=20960)**
 * Support: FiveAces
 * Cast: [FiveAces](https://www.twitch.tv/fiveacescheckmate), [JackoDerp](https://www.twitch.tv/jackoderp), [Kochevnik](https://www.twitch.tv/kochevnik/), [ZxGanon](https://www.twitch.tv/zxganon_) 
 * Players: 20
