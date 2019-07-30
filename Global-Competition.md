@@ -1,3 +1,17 @@
+**[SP - July 25 2019 - Third 1v1 FiveAces Shattered Paradise Tournament](https://forum.openra.net/viewtopic.php?f=82&t=20916)**
+* Support: FiveAces
+* Cast: [FiveAces](https://www.twitch.tv/fiveacescheckmate), [JackoDerp](https://www.twitch.tv/jackoderp), [Kochevnik](https://www.twitch.tv/kochevnik/), [ZxGanon](https://www.twitch.tv/zxganon_) 
+* Players: 20
+* Prizes: $100
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![lt](https://i.imgur.com/HT36nhQ.png) Punsho
+
+**[SP - April 22 2019 - Second 1v1 FiveAces Shattered Paradise Tournament](https://forum.openra.net/viewtopic.php?f=82&t=20916)**
+* Support: FiveAces
+* Cast: [FiveAces](https://www.twitch.tv/fiveacescheckmate), ZxGanon
+* Players: 8
+* Prizes: $62.5
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![ru](https://i.imgur.com/2nXSGYl.png) Kwendy
+
 **[RA - March-May 2019, 1v1 Red Alert Global League (RAGL) Season 7](https://forum.openra.net/viewtopic.php?f=85&t=20869)**
 * Support: Blackened, .1, netnazgul
 * Version: release-20190314
