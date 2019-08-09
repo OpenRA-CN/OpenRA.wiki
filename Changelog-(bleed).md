@@ -3,7 +3,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Development Branch**
 -------------------------
 
-### General improvements
+### General improvementsta
 
 * Added singleplayer and skirmish savegame support. [[#16411](https://github.com/OpenRA/OpenRA/pull/16411), [#16419](https://github.com/OpenRA/OpenRA/pull/16419), [#16563](https://github.com/OpenRA/OpenRA/pull/16563)]
 * Added a new hotkey - unbound by default - to quickly remove units from control groups. [[#15990](https://github.com/OpenRA/OpenRA/pull/15990)]
@@ -58,7 +58,7 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Fixed aircraft ignoring 'ReturnToBase/Enter/Repair' order if target was reserved for same aircraft. [[#16055](https://github.com/OpenRA/OpenRA/pull/16055)]
   * Fixed aircraft reload/repair being interruptible by 'Stop' command. [[#16321](https://github.com/OpenRA/OpenRA/pull/16321), [#16372](https://github.com/OpenRA/OpenRA/pull/16372), [#16241](https://github.com/OpenRA/OpenRA/pull/16241)]
   * Fixed aircraft to now ignore 'ReturnToBase' order if already landed. [[#16241](https://github.com/OpenRA/OpenRA/pull/16241)]
-  * Fixed aircraft not landing at free resupplier on RTB order if ammo is full. [[#16241](https://github.com/OpenRA/OpenRA/pull/16241)]
+  * Fixed aircraft not landing at free resupplier on RTB order if ammo is full. [[#16241](https://github.com/OpenRA/OpenRA/pull/16241), [#16909](https://github.com/OpenRA/OpenRA/pull/16909)]
   * Fixed landed aircraft to block space. [[#16315](https://github.com/OpenRA/OpenRA/pull/16315), [#16574](https://github.com/OpenRA/OpenRA/pull/16574)]
 
 ### Red Alert
