@@ -19,6 +19,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added selection modes - "Select All" and "Select Low Priority" [[#15839](https://github.com/OpenRA/OpenRA/pull/15839), [#16746](https://github.com/OpenRA/OpenRA/pull/16746)]
 * Allowed PBOG to nudge blocking helicopters [[#16806](https://github.com/OpenRA/OpenRA/pull/16806)]
 * Allowed hotkey selection for actors owned by multiple players. [[#15813](https://github.com/OpenRA/OpenRA/pull/15813)]
+* Allowed Attack Move and Guard mode to be activated while shift is held. [[#16908](https://github.com/OpenRA/OpenRA/pull/16908)]
 * Fixed server list map preview polish issues. [[#16237](https://github.com/OpenRA/OpenRA/pull/16237)]
 * Fixed loadscreen text when switching between internal mods. [[#16601](https://github.com/OpenRA/OpenRA/pull/16601)]
 * Fixed spectator view showing wrong flags under certain circumstances. [[#16749](https://github.com/OpenRA/OpenRA/pull/16749)]
