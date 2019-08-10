@@ -3,7 +3,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Development Branch**
 -------------------------
 
-### General improvementsta
+### General improvements
 
 * Added singleplayer and skirmish savegame support. [[#16411](https://github.com/OpenRA/OpenRA/pull/16411), [#16419](https://github.com/OpenRA/OpenRA/pull/16419), [#16563](https://github.com/OpenRA/OpenRA/pull/16563)]
 * Added a new hotkey - unbound by default - to quickly remove units from control groups. [[#15990](https://github.com/OpenRA/OpenRA/pull/15990)]
@@ -14,7 +14,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added MCV undeploy (and move) on force-move order in official mods. [[#16607](https://github.com/OpenRA/OpenRA/pull/16607), [#16677](https://github.com/OpenRA/OpenRA/pull/16677), [#16719](https://github.com/OpenRA/OpenRA/pull/16719), [#16723](https://github.com/OpenRA/OpenRA/pull/16723)]
 * Added SHA1 verification to package downloads. [[#16491](https://github.com/OpenRA/OpenRA/pull/16491)]
 * Added a support power palette order [[#16645](https://github.com/OpenRA/OpenRA/pull/16645)]
-* Added target line support for queued unit activities [[#16549](https://github.com/OpenRA/OpenRA/pull/16549), [#16876](https://github.com/OpenRA/OpenRA/pull/16876), [#16879](https://github.com/OpenRA/OpenRA/pull/16879)]
+* Added target line support for queued unit activities [[#16549](https://github.com/OpenRA/OpenRA/pull/16549), [#16876](https://github.com/OpenRA/OpenRA/pull/16876), [#16879](https://github.com/OpenRA/OpenRA/pull/16879), [#16903](https://github.com/OpenRA/OpenRA/pull/16903)]
 * Added a hotkey settings panel with a hotkey remap dialogue. [[#16552](https://github.com/OpenRA/OpenRA/pull/16552), [#16744](https://github.com/OpenRA/OpenRA/pull/16744), [#16744](https://github.com/OpenRA/OpenRA/pull/16744)]
 * Added selection modes - "Select All" and "Select Low Priority" [[#15839](https://github.com/OpenRA/OpenRA/pull/15839), [#16746](https://github.com/OpenRA/OpenRA/pull/16746)]
 * Allowed PBOG to nudge blocking helicopters [[#16806](https://github.com/OpenRA/OpenRA/pull/16806)]
