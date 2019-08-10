@@ -77,6 +77,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed "Sarin Gas: Crackdown" not ending after losing all units. [[#16544](https://github.com/OpenRA/OpenRA/pull/16544)]
 * Fixed boxes not being placeable in Interior maps. [[#16847](https://github.com/OpenRA/OpenRA/pull/16847)]
 * Fixed issues with queued MAD Tank deployment. [[#16805](https://github.com/OpenRA/OpenRA/pull/16805)]
+* Fixed a scripting error if Tanya is rescued without capturing the truck in allied mission 5a. [[#16859](https://github.com/OpenRA/OpenRA/pull/16859)]
 * Removed unsolvable cash steal objectives from allied missions 6a/6b. [[#16426](https://github.com/OpenRA/OpenRA/pull/16426)]
 * Added new Counterstrike missions "Sarin Gas 2: Down Under" and "Top o' the World". [[#15952](https://github.com/OpenRA/OpenRA/pull/15952), [#16167](https://github.com/OpenRA/OpenRA/pull/16167)]
 * Changed civilians to use the normal 'stand' animation while panicking. [[#16280](https://github.com/OpenRA/OpenRA/pull/16280)]
