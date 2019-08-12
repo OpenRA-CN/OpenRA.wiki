@@ -86,6 +86,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed armed aircraft to be capable of opportunity fire depending on stance. [[#16369](https://github.com/OpenRA/OpenRA/pull/16369), [#16786](https://github.com/OpenRA/OpenRA/pull/16786)]
 * Clarified mission objectives on `Infiltration` mission. [[#16178](https://github.com/OpenRA/OpenRA/pull/16178)]
 * Improved mission failure trigger on `Monster Tank Madness` mission. [[#16177](https://github.com/OpenRA/OpenRA/pull/16177)]
+* Increased the lobby option bin margins. [[#16926](https://github.com/OpenRA/OpenRA/pull/16926)]
 * Made cannon burst delay of Heavy Tank equal to Mammoth Tank. [[#16795](https://github.com/OpenRA/OpenRA/pull/16795)]
 * Balancing:
   * Added Fake Allied Barracks to France. [[#16734](https://github.com/OpenRA/OpenRA/pull/16734)]
