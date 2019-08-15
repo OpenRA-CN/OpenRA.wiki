@@ -21,6 +21,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Allowed hotkey selection for actors owned by multiple players. [[#15813](https://github.com/OpenRA/OpenRA/pull/15813)]
 * Allowed Attack Move and Guard mode to be activated while shift is held. [[#16908](https://github.com/OpenRA/OpenRA/pull/16908)]
 * Fixed server list map preview polish issues. [[#16237](https://github.com/OpenRA/OpenRA/pull/16237)]
+* Fixed long player names overflowing in the UI. They are now truncated instead. [[#16927](https://github.com/OpenRA/OpenRA/pull/16927)]
 * Fixed loadscreen text when switching between internal mods. [[#16601](https://github.com/OpenRA/OpenRA/pull/16601)]
 * Fixed spectator view showing wrong flags under certain circumstances. [[#16749](https://github.com/OpenRA/OpenRA/pull/16749)]
 * Fixed various issues and improved layout of Army/Economy spectator graphs. [[#16702](https://github.com/OpenRA/OpenRA/pull/16702)]
