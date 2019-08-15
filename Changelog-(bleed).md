@@ -50,6 +50,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed panel height of multiplayer browser to match other large panels. [[#16643](https://github.com/OpenRA/OpenRA/pull/16643)]
 * Changed coloring of system messages to yellow. [[#16355](https://github.com/OpenRA/OpenRA/pull/16355), [#16456](https://github.com/OpenRA/OpenRA/pull/16456)]
 * Changed own service depots not being preferred over allies'. [[#16567](https://github.com/OpenRA/OpenRA/pull/16567)]
+* Changed attack-moving units to not chase their targets. [[#16942](https://github.com/OpenRA/OpenRA/pull/16942)]
 * Removed periods from lobby option tooltips. [[#16452](https://github.com/OpenRA/OpenRA/pull/16452)]
 * Removed support power timers from spectator UI. [[#16939](https://github.com/OpenRA/OpenRA/pull/16939)]
 * Improved building placement previews. [[#16553](https://github.com/OpenRA/OpenRA/pull/16553), [#16629](https://github.com/OpenRA/OpenRA/pull/16629), [#16724](https://github.com/OpenRA/OpenRA/pull/16724)]
