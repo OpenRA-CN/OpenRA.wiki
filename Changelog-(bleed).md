@@ -64,6 +64,7 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Fixed aircraft not landing at free resupplier on RTB order if ammo is full. [[#16241](https://github.com/OpenRA/OpenRA/pull/16241), [#16909](https://github.com/OpenRA/OpenRA/pull/16909), [#16941](https://github.com/OpenRA/OpenRA/pull/16941)]
   * Fixed landed aircraft to block space. [[#16315](https://github.com/OpenRA/OpenRA/pull/16315), [#16574](https://github.com/OpenRA/OpenRA/pull/16574)]
   * Added support for force-landing using the force-move modifier. [[#16509](https://github.com/OpenRA/OpenRA/pull/16509), [#16915](https://github.com/OpenRA/OpenRA/pull/16915)]
+  * Improved rally point handling. [[#16931](https://github.com/OpenRA/OpenRA/pull/16931)]
 
 
 ### Red Alert
