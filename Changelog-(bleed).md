@@ -20,6 +20,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Allowed PBOG to nudge blocking helicopters [[#16806](https://github.com/OpenRA/OpenRA/pull/16806)]
 * Allowed hotkey selection for actors owned by multiple players. [[#15813](https://github.com/OpenRA/OpenRA/pull/15813)]
 * Allowed Attack Move and Guard mode to be activated while shift is held. [[#16908](https://github.com/OpenRA/OpenRA/pull/16908)]
+* Fixed potential crash related to frozen actors. [[#16929](https://github.com/OpenRA/OpenRA/pull/16929)]
 * Fixed server list map preview polish issues. [[#16237](https://github.com/OpenRA/OpenRA/pull/16237)]
 * Fixed long player names overflowing in the UI. They are now truncated instead. [[#16927](https://github.com/OpenRA/OpenRA/pull/16927)]
 * Fixed loadscreen text when switching between internal mods. [[#16601](https://github.com/OpenRA/OpenRA/pull/16601)]
