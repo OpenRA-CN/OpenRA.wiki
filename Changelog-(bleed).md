@@ -43,6 +43,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Added ability to select Parabomb and Paradrop aircraft direction (drag while selecting target). [[#15226](https://github.com/OpenRA/OpenRA/pull/15226), [#16414](https://github.com/OpenRA/OpenRA/pull/16414), [#16479](https://github.com/OpenRA/OpenRA/pull/16479)]
 * Added Black Hawk to Allies to replace the Hind. [[#16613](https://github.com/OpenRA/OpenRA/pull/16613), [#16777](https://github.com/OpenRA/OpenRA/pull/16777)]
+* Added visible range circle for MAD Tank. [[#16803](https://github.com/OpenRA/OpenRA/pull/16803)]
 * Fixed mechanics attempting to repair undamaged MAD tanks. [[#16639](https://github.com/OpenRA/OpenRA/pull/16639)]
 * Fixed visual glitch where ore/gem mines overlap other actors. [[#16392](https://github.com/OpenRA/OpenRA/pull/16392)]
 * Fixed that crates do not spawn on water. [[#16720](https://github.com/OpenRA/OpenRA/pull/16720)]
@@ -58,29 +59,50 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Removed unsolvable cash steal objectives from allied missions 6a/6b. [[#16426](https://github.com/OpenRA/OpenRA/pull/16426)]
   * Clarified mission objectives on `Infiltration` mission. [[#16178](https://github.com/OpenRA/OpenRA/pull/16178)]
   * Improved mission failure trigger on `Monster Tank Madness` mission. [[#16177](https://github.com/OpenRA/OpenRA/pull/16177)]
-* Balance changes:
+* <a name="ra-balance-changes"></a>Balance changes:  [[#16803](https://github.com/OpenRA/OpenRA/pull/16803)]
+  * Changed unit veterancy:
+    * Removed accuracy improvements
+    * Changed Elite health regeneration to 5% every 4 seconds
+    * Ranks are now visible to all players
+  * Reduced production speed bonus from high-tech units (Mammoth Tank, Tesla Tank, Mobile Gap Generator, Mobile Radar Jammer, MiG, Longbow, Missile Submarine, Cruiser)
+  * Changed cloaked units (Thief, Camo Pillbox, Phase Transport) to be detected by Infantry (1 cell radius) and defenses (6 cell radius)
+  * Phase Transport cost from 1350 to 1000, health from 30000 to 35000
+  * APC health from 30000 to 35000
+  * Mobile Flak Speed from 128 to 118, removed ability to shoot over walls at ground-based targets
+  * Tesla Tank health from 45000 to 40000
+  * Mammoth Tank missile range reduced from 8 to 6.5 cells, vision reduced from 7 to 6 cells
+  * Thief prerequisites changed from Service Depot to Radar
+  * Light Tank weapon range increased from 4 to 4.75 cells
+  * Spy regained the ability to steal money from refineries
+  * Kennel cost raised from 100 to 200
+  * Mobile Gap Generator cost from 1200 to 1000
+  * Minelayer health from 15000 to 30000
+  * Sandbag and Wire Fence cost from 50 to 30
+  * Parabomb fall speed halved to compensate for the directional targeting
   * Added Fake Allied Barracks to France. [[#16734](https://github.com/OpenRA/OpenRA/pull/16734)]
   * Changed Mines to not damage each other when detonating. [[#16514](https://github.com/OpenRA/OpenRA/pull/16514)]
   * Changed Construction Yard cost to be equal to the MCV. [[#16745](https://github.com/OpenRA/OpenRA/pull/16745)]
   * Changed Heavy Tank cannon burst delay to be equal to the Mammoth Tank. [[#16795](https://github.com/OpenRA/OpenRA/pull/16795)]
-  * Community-lead balance changes. [[#16803](https://github.com/OpenRA/OpenRA/pull/16803)]
+  * Community-lead balance changes.
 
 ### Tiberian Dawn
 
 * Added ability to select Airstrike direction (drag while selecting target). [[#15226](https://github.com/OpenRA/OpenRA/pull/15226), [#16414](https://github.com/OpenRA/OpenRA/pull/16414), [#16479](https://github.com/OpenRA/OpenRA/pull/16479)]
 * Added new side and command bar UI. [[#16359](https://github.com/OpenRA/OpenRA/pull/16359), [#16545](https://github.com/OpenRA/OpenRA/pull/16545), [#16562](https://github.com/OpenRA/OpenRA/pull/16562), [#16625](https://github.com/OpenRA/OpenRA/pull/16625), [#16644](https://github.com/OpenRA/OpenRA/pull/16644)]
 * Fixed civilian animations while panicking. [[#16280](https://github.com/OpenRA/OpenRA/pull/16280)]
-* Balance changes:
-  * Reduced AGT spread damage from 683 to 483. [[#16794](https://github.com/OpenRA/OpenRA/pull/16794)]
-  * Increased AGT infantry damage from 48 to 52. [[#16794](https://github.com/OpenRA/OpenRA/pull/16794)]
-  * Increased Refinery tiberium holding from 700 to 1000. [[#16794](https://github.com/OpenRA/OpenRA/pull/16794)]
-  * Reduced Silo cost from 300 to 100. [[#16794](https://github.com/OpenRA/OpenRA/pull/16794)]
+* <a name="td-balance-changes"></a>Balance changes: [[#16794](https://github.com/OpenRA/OpenRA/pull/16794)]
+  * Reduced AGT spread damage from 683 to 483.
+  * Increased AGT infantry damage from 48 to 52.
+  * Increased Refinery tiberium holding from 700 to 1000.
+  * Reduced Silo cost from 300 to 100.
 
 ### Dune 2000
 
 * Added original Death Hand Missile cluster logic and animations. [[#16013](https://github.com/OpenRA/OpenRA/pull/16013), [16363](https://github.com/OpenRA/OpenRA/pull/16363), [#16399](https://github.com/OpenRA/OpenRA/pull/16399)]
+* Added building placement indication for cells that will take damage on rock. [[#16553](https://github.com/OpenRA/OpenRA/pull/16553)]
 * Fixed Frigate landing animation at the Starport. [[#16685](https://github.com/OpenRA/OpenRA/pull/16685)]
-* Changed bots to delay C. Yard upgrade by (at least) 2.5 minutes. [[#16091](https://github.com/OpenRA/OpenRA/pull/16091)]
+* <a name="d2k-balance-changes"></a>Balance changes:
+  * AI delays construction yard upgrades by (at least) 2.5 minutes. [[#16091](https://github.com/OpenRA/OpenRA/pull/16091)]
 
 ### Engine and Modding
 
