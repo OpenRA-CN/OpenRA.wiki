@@ -3,108 +3,74 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Development Branch**
 -------------------------
 
-### General improvements
 
-* Added singleplayer and skirmish savegame support. [[#16411](https://github.com/OpenRA/OpenRA/pull/16411), [#16419](https://github.com/OpenRA/OpenRA/pull/16419), [#16563](https://github.com/OpenRA/OpenRA/pull/16563)]
-* Added a new hotkey - unbound by default - to quickly remove units from control groups. [[#15990](https://github.com/OpenRA/OpenRA/pull/15990)]
-* Added ability to choose approach direction for airstrikes and paradrops via mouse drag. [[#15226](https://github.com/OpenRA/OpenRA/pull/15226), [#16414](https://github.com/OpenRA/OpenRA/pull/16414), [#16479](https://github.com/OpenRA/OpenRA/pull/16479)]
-* Added a time limit lobby option. [[#16317](https://github.com/OpenRA/OpenRA/pull/16317)]
-* Added a new spectator statistics UI. [[#16406](https://github.com/OpenRA/OpenRA/pull/16406), [#16583](https://github.com/OpenRA/OpenRA/pull/16583), [#16589](https://github.com/OpenRA/OpenRA/pull/16589), [#16622](https://github.com/OpenRA/OpenRA/pull/16622), [#16832](https://github.com/OpenRA/OpenRA/pull/16832)]
-* Added tooltips for truncated text labels. [[#16590](https://github.com/OpenRA/OpenRA/pull/16590)]
-* Added MCV undeploy (and move) on force-move order in official mods. [[#16607](https://github.com/OpenRA/OpenRA/pull/16607), [#16677](https://github.com/OpenRA/OpenRA/pull/16677), [#16719](https://github.com/OpenRA/OpenRA/pull/16719), [#16723](https://github.com/OpenRA/OpenRA/pull/16723)]
-* Added SHA1 verification to package downloads. [[#16491](https://github.com/OpenRA/OpenRA/pull/16491)]
-* Added a support power palette order [[#16645](https://github.com/OpenRA/OpenRA/pull/16645)]
-* Added target line support for queued unit activities [[#16549](https://github.com/OpenRA/OpenRA/pull/16549), [#16876](https://github.com/OpenRA/OpenRA/pull/16876), [#16879](https://github.com/OpenRA/OpenRA/pull/16879), [#16903](https://github.com/OpenRA/OpenRA/pull/16903), [#16893](https://github.com/OpenRA/OpenRA/pull/16893), [#16921](https://github.com/OpenRA/OpenRA/pull/16921)]
-* Added a hotkey settings panel with a hotkey remap dialogue. [[#16552](https://github.com/OpenRA/OpenRA/pull/16552), [#16744](https://github.com/OpenRA/OpenRA/pull/16744), [#16744](https://github.com/OpenRA/OpenRA/pull/16744)]
-* Added selection modes - "Select All" and "Select Low Priority" [[#15839](https://github.com/OpenRA/OpenRA/pull/15839), [#16746](https://github.com/OpenRA/OpenRA/pull/16746)]
-* Allowed PBOG to nudge blocking helicopters [[#16806](https://github.com/OpenRA/OpenRA/pull/16806)]
-* Allowed hotkey selection for actors owned by multiple players. [[#15813](https://github.com/OpenRA/OpenRA/pull/15813)]
-* Allowed Attack Move and Guard mode to be activated while shift is held. [[#16908](https://github.com/OpenRA/OpenRA/pull/16908)]
-* Fixed potential crash related to frozen actors. [[#16929](https://github.com/OpenRA/OpenRA/pull/16929)]
-* Fixed server list map preview polish issues. [[#16237](https://github.com/OpenRA/OpenRA/pull/16237)]
-* Fixed long player names overflowing in the UI. They are now truncated instead. [[#16927](https://github.com/OpenRA/OpenRA/pull/16927)]
-* Fixed loadscreen text when switching between internal mods. [[#16601](https://github.com/OpenRA/OpenRA/pull/16601)]
-* Fixed spectator view showing wrong flags under certain circumstances. [[#16749](https://github.com/OpenRA/OpenRA/pull/16749)]
-* Fixed various issues and improved layout of Army/Economy spectator graphs. [[#16702](https://github.com/OpenRA/OpenRA/pull/16702)]
-* Fixed that MCV undeploy does not cancel capture by engineer. [[#16626](https://github.com/OpenRA/OpenRA/pull/16626)]
-* Fixed harvesters sometimes collecting resources that should be uncollectable. [[#16430](https://github.com/OpenRA/OpenRA/pull/16430)]
-* Fixed paratroops sometimes dropping in or revealing top-left map corner. [[#16564](https://github.com/OpenRA/OpenRA/pull/16564)]
-* Fixed that capture could restart after capturer got killed. [[#16556](https://github.com/OpenRA/OpenRA/pull/16556)]
-* Fixed visual glitches such as units jumping and moving on top of each other after moving to attack. [[#16217](https://github.com/OpenRA/OpenRA/pull/16217)]
-* Fixed not being able to queue attack-move commands, thereby also fixing a host of related issues. [[#16105](https://github.com/OpenRA/OpenRA/pull/16105), [#16346](https://github.com/OpenRA/OpenRA/pull/16346)]
+### UI and Gameplay Improvements
+
+* Added support for saving and loading games in missions and skirmish. [[#16411](https://github.com/OpenRA/OpenRA/pull/16411), [#16419](https://github.com/OpenRA/OpenRA/pull/16419), [#16563](https://github.com/OpenRA/OpenRA/pull/16563)]
+* Added new building placement previews. [[#16553](https://github.com/OpenRA/OpenRA/pull/16553), [#16629](https://github.com/OpenRA/OpenRA/pull/16629), [#16724](https://github.com/OpenRA/OpenRA/pull/16724)]
+* Added trees, rocks, and other map decorations to the lobby map previews. [[#15731](https://github.com/OpenRA/OpenRA/pull/15731), [#16448](https://github.com/OpenRA/OpenRA/pull/16448)]
+* Added/Fixed/Changed most of the logic that controls unit behaviour. [[#15395](https://github.com/OpenRA/OpenRA/pull/15395), [#16055](https://github.com/OpenRA/OpenRA/pull/16055), [#16060](https://github.com/OpenRA/OpenRA/pull/16060), [#16065](https://github.com/OpenRA/OpenRA/pull/16065), [#16105](https://github.com/OpenRA/OpenRA/pull/16105), [#16129](https://github.com/OpenRA/OpenRA/pull/16129), [#16217](https://github.com/OpenRA/OpenRA/pull/16217), [#16241](https://github.com/OpenRA/OpenRA/pull/16241), [#16193](https://github.com/OpenRA/OpenRA/pull/16193), [#16207](https://github.com/OpenRA/OpenRA/pull/16207), [#16241](https://github.com/OpenRA/OpenRA/pull/16241), [#16313](https://github.com/OpenRA/OpenRA/pull/16313), [#16315](https://github.com/OpenRA/OpenRA/pull/16315), [#16321](https://github.com/OpenRA/OpenRA/pull/16321), [#16346](https://github.com/OpenRA/OpenRA/pull/16346), [#16372](https://github.com/OpenRA/OpenRA/pull/16372), [#16387](https://github.com/OpenRA/OpenRA/pull/16387), [#16430](https://github.com/OpenRA/OpenRA/pull/16430), [#16509](https://github.com/OpenRA/OpenRA/pull/16509), [#16549](https://github.com/OpenRA/OpenRA/pull/16549), [#16551](https://github.com/OpenRA/OpenRA/pull/16551), [#16556](https://github.com/OpenRA/OpenRA/pull/16556), [#16559](https://github.com/OpenRA/OpenRA/pull/16559), [#16564](https://github.com/OpenRA/OpenRA/pull/16564), [#16566](https://github.com/OpenRA/OpenRA/pull/16566), [#16567](https://github.com/OpenRA/OpenRA/pull/16567), [#16574](https://github.com/OpenRA/OpenRA/pull/16574), [#16607](https://github.com/OpenRA/OpenRA/pull/16607), [#16626](https://github.com/OpenRA/OpenRA/pull/16626), [#16677](https://github.com/OpenRA/OpenRA/pull/16677), [#16719](https://github.com/OpenRA/OpenRA/pull/16719), [#16723](https://github.com/OpenRA/OpenRA/pull/16723), [#16741](https://github.com/OpenRA/OpenRA/pull/16741), [#16743](https://github.com/OpenRA/OpenRA/pull/16743), [#16778](https://github.com/OpenRA/OpenRA/pull/16778), [#16789](https://github.com/OpenRA/OpenRA/pull/16789), [#16805](https://github.com/OpenRA/OpenRA/pull/16805), [#16806](https://github.com/OpenRA/OpenRA/pull/16806), [#16823](https://github.com/OpenRA/OpenRA/pull/16823), [#16876](https://github.com/OpenRA/OpenRA/pull/16876), [#16879](https://github.com/OpenRA/OpenRA/pull/16879), [#16822](https://github.com/OpenRA/OpenRA/pull/16822), [#16893](https://github.com/OpenRA/OpenRA/pull/16893), [#16894](https://github.com/OpenRA/OpenRA/pull/16894), [#16903](https://github.com/OpenRA/OpenRA/pull/16903), [#16906](https://github.com/OpenRA/OpenRA/pull/16906), [#16908](https://github.com/OpenRA/OpenRA/pull/16908), [#16909](https://github.com/OpenRA/OpenRA/pull/16909), [#16915](https://github.com/OpenRA/OpenRA/pull/16915), [#16917](https://github.com/OpenRA/OpenRA/pull/16917), [#16918](https://github.com/OpenRA/OpenRA/pull/16918), [#16921](https://github.com/OpenRA/OpenRA/pull/16921), [#16931](https://github.com/OpenRA/OpenRA/pull/16931), [#16941](https://github.com/OpenRA/OpenRA/pull/16941), [#16942](https://github.com/OpenRA/OpenRA/pull/16942)]
+  * All unit commands can now be queued by holding the Waypoint key (Shift)
+  * Order target lines now show for all queued orders, and by default only appear while Waypoint mode is active (Shift key)
+  * Added an option to the game settings to restore previous target line behaviour
+  * Improved Harvester behaviour
+  * Improved unit targeting and Attack-move behaviour
+  * Improved aircraft / airfield / rally point interactions
+  * Improved unit repair/resupply behaviour
+  * Units drop their targets when switched to a more restrictive stance
+  * Helicopters can be ordered to land by holding the Force Move key (Alt), and can now collect crates, crush infantry, and block space
+  * Construction yards can be undeployed and moved in a single order by holding the Force Move key (Alt)
+  * Aircraft can be ordered to scatter using the Scatter hotkey (Ctrl + x)
+  * Aircraft can automatically fire on enemy units when placed in the Defend or Attack Anything stances
+  * Fixed many other long-standing bugs and glitches
+  * Units returning for repairs or reload prefer their owner's facilities over their allies'
+* Added a time limit lobby option. [[#16317](https://github.com/OpenRA/OpenRA/pull/16317), [#16926](https://github.com/OpenRA/OpenRA/pull/16926)]
+* Added a new hotkey remapping panel to the game settings. [[#15996](https://github.com/OpenRA/OpenRA/pull/15996), [#16552](https://github.com/OpenRA/OpenRA/pull/16552), [#16744](https://github.com/OpenRA/OpenRA/pull/16744), [#16744](https://github.com/OpenRA/OpenRA/pull/16744)]
+* Added unit selection hotkey (Q, W, double-click) support for spectators. [[#15813](https://github.com/OpenRA/OpenRA/pull/15813)]
+* Added new selection modifiers (Ctrl and Alt) to select all units in area and support nits in area [[#15839](https://github.com/OpenRA/OpenRA/pull/15839), [#16746](https://github.com/OpenRA/OpenRA/pull/16746)]
+* Added a new hotkey option (unbound by default) to quickly remove units from control groups. [[#15990](https://github.com/OpenRA/OpenRA/pull/15990)]
+* Added a new spectator UI. [[#16406](https://github.com/OpenRA/OpenRA/pull/16406), [#16583](https://github.com/OpenRA/OpenRA/pull/16583), [#16589](https://github.com/OpenRA/OpenRA/pull/16589), [#16622](https://github.com/OpenRA/OpenRA/pull/16622), [#16702](https://github.com/OpenRA/OpenRA/pull/16702), [#16749](https://github.com/OpenRA/OpenRA/pull/16749), [#16832](https://github.com/OpenRA/OpenRA/pull/16832), [#16939](https://github.com/OpenRA/OpenRA/pull/16939)]
 * Fixed a crash when an actor dies while in a transport. [[#16295](https://github.com/OpenRA/OpenRA/pull/16295), [#16358](https://github.com/OpenRA/OpenRA/pull/16358)]
-* Fixed keyboard multi-tap detection ignoring modifier keys. [[#16351](https://github.com/OpenRA/OpenRA/pull/16351)]
-* Fixed map actors (like trees) not appearing on map previews. [[#15731](https://github.com/OpenRA/OpenRA/pull/15731), [#16448](https://github.com/OpenRA/OpenRA/pull/16448)]
-* Fixed issues with team and spectator chat when players are killed or surrender. [[#15615](https://github.com/OpenRA/OpenRA/pull/15615), [#16531](https://github.com/OpenRA/OpenRA/pull/16531)]
-* Fixed AutoTarget overriding demoted targets. [[#16551](https://github.com/OpenRA/OpenRA/pull/16551)]
-* Fixed AutoTarget not switching targets while moving around. [[#16566](https://github.com/OpenRA/OpenRA/pull/16566)]
-* Fixed attack targets not being dropped when switching to a more restrictive stance. [[#16559](https://github.com/OpenRA/OpenRA/pull/16559)]
-* Fixed multiple clients being assigned as admin. [[#16550](https://github.com/OpenRA/OpenRA/pull/16550)]
-* Fixed the RNG not being reseeded when restarting a game. [[#16653](https://github.com/OpenRA/OpenRA/pull/16653)]
-* Fixed the `InstantHit` projectile crashing if it was `Blockable` and the target dead. [[#16756](https://github.com/OpenRA/OpenRA/pull/16756)]
-* Fixed harvesters losing their last harvesting position when carried by carryall. [[#16778](https://github.com/OpenRA/OpenRA/pull/16778)]
-* Fixed actors resupplying even if too far from the resupplier. [[#16789](https://github.com/OpenRA/OpenRA/pull/16789)]
-* Fixed cancelling carryall transport request when cancelling order. [[#16823](https://github.com/OpenRA/OpenRA/pull/16823)]
-* Fixed player colour when a client is bumped to a spectator slot. [[#16828](https://github.com/OpenRA/OpenRA/pull/16828)]
-* Changed several orders to be queueable. [[#16060](https://github.com/OpenRA/OpenRA/pull/16060), [#16065](https://github.com/OpenRA/OpenRA/pull/16065), [#16129](https://github.com/OpenRA/OpenRA/pull/16129), [#16313](https://github.com/OpenRA/OpenRA/pull/16313), [#16193](https://github.com/OpenRA/OpenRA/pull/16193), [#16207](https://github.com/OpenRA/OpenRA/pull/16207), [#16387](https://github.com/OpenRA/OpenRA/pull/16387), [#16241](https://github.com/OpenRA/OpenRA/pull/16241), [#16894](https://github.com/OpenRA/OpenRA/pull/16894), [#16906](https://github.com/OpenRA/OpenRA/pull/16906), [#16917](https://github.com/OpenRA/OpenRA/pull/16917), [#16918](https://github.com/OpenRA/OpenRA/pull/16918)] 
-* Changed stance hotkey order in settings to match command bar. [[#15996](https://github.com/OpenRA/OpenRA/pull/15996)]
-* Changed panel height of multiplayer browser to match other large panels. [[#16643](https://github.com/OpenRA/OpenRA/pull/16643)]
+* Fixed support power icons appearing based on build order. [#16645](https://github.com/OpenRA/OpenRA/pull/16645)
+* Fixed/Changed behaviour of team and spectator chat when players are killed or surrender. [[#15615](https://github.com/OpenRA/OpenRA/pull/15615), [#16531](https://github.com/OpenRA/OpenRA/pull/16531)]
+* Fixed several other minor UI polish and usability issues. [[#16237](https://github.com/OpenRA/OpenRA/pull/16237), [#16452](https://github.com/OpenRA/OpenRA/pull/16452), [#16590](https://github.com/OpenRA/OpenRA/pull/16590), [#16601](https://github.com/OpenRA/OpenRA/pull/16601), [#16643](https://github.com/OpenRA/OpenRA/pull/16643),  [#16828](https://github.com/OpenRA/OpenRA/pull/16828), [#16927](https://github.com/OpenRA/OpenRA/pull/16927)]
+* Fixed a connection bug that could cause multiple admins at the same time in a Dedicated Server. [[#16550](https://github.com/OpenRA/OpenRA/pull/16550)]
 * Changed coloring of system messages to yellow. [[#16355](https://github.com/OpenRA/OpenRA/pull/16355), [#16456](https://github.com/OpenRA/OpenRA/pull/16456)]
-* Changed own service depots not being preferred over allies'. [[#16567](https://github.com/OpenRA/OpenRA/pull/16567)]
-* Changed attack-moving units to not chase their targets. [[#16942](https://github.com/OpenRA/OpenRA/pull/16942)]
-* Removed periods from lobby option tooltips. [[#16452](https://github.com/OpenRA/OpenRA/pull/16452)]
-* Removed support power timers from spectator UI. [[#16939](https://github.com/OpenRA/OpenRA/pull/16939)]
-* Improved building placement previews. [[#16553](https://github.com/OpenRA/OpenRA/pull/16553), [#16629](https://github.com/OpenRA/OpenRA/pull/16629), [#16724](https://github.com/OpenRA/OpenRA/pull/16724)]
-* Improved sending of immediate orders to server. [[#16052](https://github.com/OpenRA/OpenRA/pull/16052)]
 * Improved performance. [[#15981](https://github.com/OpenRA/OpenRA/pull/15981), [#16064](https://github.com/OpenRA/OpenRA/pull/16064), [#16468](https://github.com/OpenRA/OpenRA/pull/16468), [#16490](https://github.com/OpenRA/OpenRA/pull/16490), [#16536](https://github.com/OpenRA/OpenRA/pull/16536), [#16588](https://github.com/OpenRA/OpenRA/pull/16588), [#16698](https://github.com/OpenRA/OpenRA/pull/16698), [#16846](https://github.com/OpenRA/OpenRA/pull/16846), [#16840](https://github.com/OpenRA/OpenRA/pull/16840), [#16861](https://github.com/OpenRA/OpenRA/pull/16861), [#16923](https://github.com/OpenRA/OpenRA/pull/16923)]
-* Improved aircraft:
-  * Added support for 'Scatter' command. [[#15395](https://github.com/OpenRA/OpenRA/pull/15395)]
-  * Fixed aircraft ignoring 'ReturnToBase/Enter/Repair' order if target was reserved for same aircraft. [[#16055](https://github.com/OpenRA/OpenRA/pull/16055)]
-  * Fixed aircraft reload/repair being interruptible by 'Stop' command. [[#16321](https://github.com/OpenRA/OpenRA/pull/16321), [#16372](https://github.com/OpenRA/OpenRA/pull/16372), [#16241](https://github.com/OpenRA/OpenRA/pull/16241)]
-  * Fixed aircraft to now ignore 'ReturnToBase' order if already landed. [[#16241](https://github.com/OpenRA/OpenRA/pull/16241)]
-  * Fixed aircraft not landing at free resupplier on RTB order if ammo is full. [[#16241](https://github.com/OpenRA/OpenRA/pull/16241), [#16909](https://github.com/OpenRA/OpenRA/pull/16909), [#16941](https://github.com/OpenRA/OpenRA/pull/16941)]
-  * Fixed landed aircraft to block space. [[#16315](https://github.com/OpenRA/OpenRA/pull/16315), [#16574](https://github.com/OpenRA/OpenRA/pull/16574)]
-  * Fixed force-landed transports taking off after (un)loading passengers. [[#16741](https://github.com/OpenRA/OpenRA/pull/16741)]
-  * Fixed that VTOLs could ignore TurnToDock/-Land. [[#16822](https://github.com/OpenRA/OpenRA/pull/16822)]
-  * Added support for force-landing using the force-move modifier. [[#16509](https://github.com/OpenRA/OpenRA/pull/16509), [#16915](https://github.com/OpenRA/OpenRA/pull/16915)]
-  * Improved rally point handling. [[#16931](https://github.com/OpenRA/OpenRA/pull/16931)]
 
 
 ### Red Alert
 
-* Fixed not being able to queue Chrono Tank teleports. [[#16129](https://github.com/OpenRA/OpenRA/pull/16129)]
-* Fixed that undamaged MAD tanks could be 'repaired' by Mechanic. [[#16639](https://github.com/OpenRA/OpenRA/pull/16639)]
-* Fixed that upper corners of ore/gem mines would overlap other actors. [[#16392](https://github.com/OpenRA/OpenRA/pull/16392)]
-* Fixed that veterancy was visible on shellmap. [[#16314](https://github.com/OpenRA/OpenRA/pull/16314)]
+* Added ability to select Parabomb and Paradrop aircraft direction (drag while selecting target). [[#15226](https://github.com/OpenRA/OpenRA/pull/15226), [#16414](https://github.com/OpenRA/OpenRA/pull/16414), [#16479](https://github.com/OpenRA/OpenRA/pull/16479)]
+* Added Black Hawk to Allies to replace the Hind. [[#16613](https://github.com/OpenRA/OpenRA/pull/16613), [#16777](https://github.com/OpenRA/OpenRA/pull/16777)]
+* Fixed mechanics attempting to repair undamaged MAD tanks. [[#16639](https://github.com/OpenRA/OpenRA/pull/16639)]
+* Fixed visual glitch where ore/gem mines overlap other actors. [[#16392](https://github.com/OpenRA/OpenRA/pull/16392)]
 * Fixed that crates do not spawn on water. [[#16720](https://github.com/OpenRA/OpenRA/pull/16720)]
-* Fixed some graphical glitches on desert rocks and civilian buildings. [[#16500](https://github.com/OpenRA/OpenRA/pull/16500)]
-* Fixed dogs not being buildable on Fort Lonestar. [[#16561](https://github.com/OpenRA/OpenRA/pull/16561)]
-* Fixed "Sarin Gas: Crackdown" not ending after losing all units. [[#16544](https://github.com/OpenRA/OpenRA/pull/16544)]
-* Fixed boxes not being placeable in Interior maps. [[#16847](https://github.com/OpenRA/OpenRA/pull/16847)]
-* Fixed issues with queued MAD Tank deployment. [[#16805](https://github.com/OpenRA/OpenRA/pull/16805)]
-* Fixed a scripting error if Tanya is rescued without capturing the truck in allied mission 5a. [[#16859](https://github.com/OpenRA/OpenRA/pull/16859)]
-* Removed unsolvable cash steal objectives from allied missions 6a/6b. [[#16426](https://github.com/OpenRA/OpenRA/pull/16426)]
-* Added new Counterstrike missions "Sarin Gas 2: Down Under" and "Top o' the World". [[#15952](https://github.com/OpenRA/OpenRA/pull/15952), [#16167](https://github.com/OpenRA/OpenRA/pull/16167)]
-* Changed civilians to use the normal 'stand' animation while panicking. [[#16280](https://github.com/OpenRA/OpenRA/pull/16280)]
-* Changed Chinook to be able to crush infantry and collect crates. [[#16315](https://github.com/OpenRA/OpenRA/pull/16315)]
-* Added Black Hawk to Allies (gameplay-wise identical to Hind), made Hind unbuildable. [[#16613](https://github.com/OpenRA/OpenRA/pull/16613), [#16777](https://github.com/OpenRA/OpenRA/pull/16777)]
-* Changed armed aircraft to be capable of opportunity fire depending on stance. [[#16369](https://github.com/OpenRA/OpenRA/pull/16369), [#16786](https://github.com/OpenRA/OpenRA/pull/16786)]
-* Clarified mission objectives on `Infiltration` mission. [[#16178](https://github.com/OpenRA/OpenRA/pull/16178)]
-* Improved mission failure trigger on `Monster Tank Madness` mission. [[#16177](https://github.com/OpenRA/OpenRA/pull/16177)]
-* Increased the lobby option bin margins. [[#16926](https://github.com/OpenRA/OpenRA/pull/16926)]
-* Made cannon burst delay of Heavy Tank equal to Mammoth Tank. [[#16795](https://github.com/OpenRA/OpenRA/pull/16795)]
-* Balancing:
+* Fixed visual glitches with incorrect/missing colour effects on desert rocks and civilian buildings. [[#16500](https://github.com/OpenRA/OpenRA/pull/16500)]
+* Fixed boxes not being placeable in Interior maps in the map editor. [[#16847](https://github.com/OpenRA/OpenRA/pull/16847)]
+* Fixed civilian animations while panicking. [[#16280](https://github.com/OpenRA/OpenRA/pull/16280)]
+* Removed veterancy symbols from the shellmap. [[#16314](https://github.com/OpenRA/OpenRA/pull/16314)]
+* Mission changes:
+  * Added new Counterstrike missions "Sarin Gas 2: Down Under" and "Top o' the World". [[#15952](https://github.com/OpenRA/OpenRA/pull/15952), [#16167](https://github.com/OpenRA/OpenRA/pull/16167)]
+  * Fixed dogs not being buildable on Fort Lonestar. [[#16561](https://github.com/OpenRA/OpenRA/pull/16561)]
+  * Fixed a scripting error if Tanya is rescued without capturing the truck in allied mission 5a. [[#16859](https://github.com/OpenRA/OpenRA/pull/16859)]
+  * Fixed "Sarin Gas: Crackdown" not ending after losing all units. [[#16544](https://github.com/OpenRA/OpenRA/pull/16544)]
+  * Removed unsolvable cash steal objectives from allied missions 6a/6b. [[#16426](https://github.com/OpenRA/OpenRA/pull/16426)]
+  * Clarified mission objectives on `Infiltration` mission. [[#16178](https://github.com/OpenRA/OpenRA/pull/16178)]
+  * Improved mission failure trigger on `Monster Tank Madness` mission. [[#16177](https://github.com/OpenRA/OpenRA/pull/16177)]
+* Balance changes:
   * Added Fake Allied Barracks to France. [[#16734](https://github.com/OpenRA/OpenRA/pull/16734)]
-  * Mines will no longer damage each other. [[#16514](https://github.com/OpenRA/OpenRA/pull/16514)]
-  * Made Construction Yard cost equal to MCV cost. [[#16745](https://github.com/OpenRA/OpenRA/pull/16745)]
+  * Changed Mines to not damage each other when detonating. [[#16514](https://github.com/OpenRA/OpenRA/pull/16514)]
+  * Changed Construction Yard cost to be equal to the MCV. [[#16745](https://github.com/OpenRA/OpenRA/pull/16745)]
+  * Changed Heavy Tank cannon burst delay to be equal to the Mammoth Tank. [[#16795](https://github.com/OpenRA/OpenRA/pull/16795)]
   * Community-lead balance changes. [[#16803](https://github.com/OpenRA/OpenRA/pull/16803)]
 
 ### Tiberian Dawn
 
-* Improved visuals and layout of in-game UI. [[#16359](https://github.com/OpenRA/OpenRA/pull/16359), [#16545](https://github.com/OpenRA/OpenRA/pull/16545), [#16562](https://github.com/OpenRA/OpenRA/pull/16562), [#16625](https://github.com/OpenRA/OpenRA/pull/16625), [#16644](https://github.com/OpenRA/OpenRA/pull/16644)]
-* Changed civilians to use the normal 'stand' animation while panicking. [[#16280](https://github.com/OpenRA/OpenRA/pull/16280)]
-* Changed Chinook to be able to crush infantry and collect crates. [[#16315](https://github.com/OpenRA/OpenRA/pull/16315)]
-* Changed balancing:
+* Added ability to select Airstrike direction (drag while selecting target). [[#15226](https://github.com/OpenRA/OpenRA/pull/15226), [#16414](https://github.com/OpenRA/OpenRA/pull/16414), [#16479](https://github.com/OpenRA/OpenRA/pull/16479)]
+* Added new side and command bar UI. [[#16359](https://github.com/OpenRA/OpenRA/pull/16359), [#16545](https://github.com/OpenRA/OpenRA/pull/16545), [#16562](https://github.com/OpenRA/OpenRA/pull/16562), [#16625](https://github.com/OpenRA/OpenRA/pull/16625), [#16644](https://github.com/OpenRA/OpenRA/pull/16644)]
+* Fixed civilian animations while panicking. [[#16280](https://github.com/OpenRA/OpenRA/pull/16280)]
+* Balance changes:
   * Reduced AGT spread damage from 683 to 483. [[#16794](https://github.com/OpenRA/OpenRA/pull/16794)]
   * Increased AGT infantry damage from 48 to 52. [[#16794](https://github.com/OpenRA/OpenRA/pull/16794)]
   * Increased Refinery tiberium holding from 700 to 1000. [[#16794](https://github.com/OpenRA/OpenRA/pull/16794)]
@@ -112,13 +78,14 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### Dune 2000
 
-* Fixed a visual glitch with the Death Hand missile launch. [[#16013](https://github.com/OpenRA/OpenRA/pull/16013)]
-* Fixed crashes with carryalls. [[#16743](https://github.com/OpenRA/OpenRA/pull/16743)]
+* Added original Death Hand Missile cluster logic and animations. [[#16013](https://github.com/OpenRA/OpenRA/pull/16013), [16363](https://github.com/OpenRA/OpenRA/pull/16363), [#16399](https://github.com/OpenRA/OpenRA/pull/16399)]
+* Fixed Frigate landing animation at the Starport. [[#16685](https://github.com/OpenRA/OpenRA/pull/16685)]
 * Changed bots to delay C. Yard upgrade by (at least) 2.5 minutes. [[#16091](https://github.com/OpenRA/OpenRA/pull/16091)]
-* Added original Death Hand Missile cluster logic and animations. [[16363](https://github.com/OpenRA/OpenRA/pull/16363), [#16399](https://github.com/OpenRA/OpenRA/pull/16399)]
 
-### Engine/Modding
+### Engine and Modding
 
+* Fixed the RNG not being reseeded when restarting a game. [[#16653](https://github.com/OpenRA/OpenRA/pull/16653)]
+* Fixed the `InstantHit` projectile crashing if it was `Blockable` and the target dead. [[#16756](https://github.com/OpenRA/OpenRA/pull/16756)]
 * Fixed that actors would not always stay on correct movement layer when stopped. [[#15949](https://github.com/OpenRA/OpenRA/pull/15949)]
 * Fixed `FrozenUnderFog` visibility calculation when fog is disabled. [[#16458](https://github.com/OpenRA/OpenRA/pull/16458)]
 * Fixed production of dummy actors from producers without Exit trait. [[#16416](https://github.com/OpenRA/OpenRA/pull/16416)]
@@ -129,10 +96,14 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed `StartSequence` not playing when With*SpriteBody is enabled. [[#16535](https://github.com/OpenRA/OpenRA/pull/16535), [#16610](https://github.com/OpenRA/OpenRA/pull/16610)]
 * Fixed conditional traits that incorrectly override INotifyCreated. [[#16770](https://github.com/OpenRA/OpenRA/pull/16770)]
 * Fixed Lua's delivery calls making target lines show. [[#16878](https://github.com/OpenRA/OpenRA/pull/16878)]
+* Fixed potential crash related to frozen actors. [[#16929](https://github.com/OpenRA/OpenRA/pull/16929)]
+* Fixed keyboard multi-tap detection ignoring modifier keys. [[#16351](https://github.com/OpenRA/OpenRA/pull/16351)]
 * Improved Lua's `Beacon` API. [[#15785](https://github.com/OpenRA/OpenRA/pull/15785)]
 * Improved `ActorTags` debug option to show child activities as well. [[#16401](https://github.com/OpenRA/OpenRA/pull/16401)]
 * Improved font size calculation and use it for default LabelWidget `VAlign`. [[#16485](https://github.com/OpenRA/OpenRA/pull/16485), [#16592](https://github.com/OpenRA/OpenRA/pull/16592)]
 * Improved linting of weapon and trait yaml removals. [[#16497](https://github.com/OpenRA/OpenRA/pull/16497)]
+* Improved sending of immediate orders to server. [[#16052](https://github.com/OpenRA/OpenRA/pull/16052)]
+* Added support for SHA1 verification on package downloads. [[#16491](https://github.com/OpenRA/OpenRA/pull/16491)]
 * Added `--refresh-map` utility command. [[#16448](https://github.com/OpenRA/OpenRA/pull/16448)]
 * Added `playerexperience` developer cheat. [[#16471](https://github.com/OpenRA/OpenRA/pull/16471)]
 * Added `IPreventMapSpawn` interface to allow traits to prevent specific map-placed actors from spawning. [[#15929](https://github.com/OpenRA/OpenRA/pull/15929)]
