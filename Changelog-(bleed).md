@@ -147,7 +147,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a `SpawnActorEffect`. [[#16015](https://github.com/OpenRA/OpenRA/pull/16015)]
 * Added `OnAnyProduction` and `OnSold` lua triggers. [[#16300](https://github.com/OpenRA/OpenRA/pull/16300)]
 * Added the authentication fingerprint to replay metadata. [[#16293](https://github.com/OpenRA/OpenRA/pull/16293)]
-* Added `INotifyMoving` interface that allows traits to be notified about actor movement. [[#15675](https://github.com/OpenRA/OpenRA/pull/15675), [#16385](https://github.com/OpenRA/OpenRA/pull/16385)]
+* Added `INotifyMoving` interface that allows traits to be notified about actor movement. [[#15675](https://github.com/OpenRA/OpenRA/pull/15675), [#16385](https://github.com/OpenRA/OpenRA/pull/16385), [#16813](https://github.com/OpenRA/OpenRA/pull/16813)]
 * Added `FireClusterWarhead` for cluster weapons. [[16363](https://github.com/OpenRA/OpenRA/pull/16363)]
 * Added Lua API endpoints for time limits. [[#16317](https://github.com/OpenRA/OpenRA/pull/16317)]
 * Added a cell coordinate overlay to the terrain geometry debug overlay. [[#16442](https://github.com/OpenRA/OpenRA/pull/16442), [#16578](https://github.com/OpenRA/OpenRA/pull/16578)]
