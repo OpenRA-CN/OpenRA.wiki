@@ -95,6 +95,7 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Increased AGT infantry damage from 48 to 52.
   * Increased Refinery tiberium holding from 700 to 1000.
   * Reduced Silo cost from 300 to 100.
+* Remove the gunboat from Lost Souls. [[#16956](https://github.com/OpenRA/OpenRA/pull/16956)] 
 
 ### Dune 2000
 
