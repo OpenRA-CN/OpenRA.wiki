@@ -212,6 +212,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a minimal mono runtime environment to the Linux Appimages and OS X DMG files. [[#16316](https://github.com/OpenRA/OpenRA/pull/16316), [#16319](https://github.com/OpenRA/OpenRA/pull/16319), [#16516](https://github.com/OpenRA/OpenRA/pull/16516), [#16593](https://github.com/OpenRA/OpenRA/pull/16593)]
 * Added support for finding native Lua libraries on PPC64 and ARM64 architectures. [[#16329](https://github.com/OpenRA/OpenRA/pull/16329)]
 * Added support to generate both x86 and x64 Windows installers. [[#16580](https://github.com/OpenRA/OpenRA/pull/16580)]
+* Added a notice about the macOS Gatekeeper to the dmg background. [[#16959](https://github.com/OpenRA/OpenRA/pull/16959)]
 * Updated the bundled SharpZipLib library to version 1.1.0. [[#16366](https://github.com/OpenRA/OpenRA/pull/16366)]
 * Changed minimum required .NET version to 4.7.2 (on Windows). [[#16324](https://github.com/OpenRA/OpenRA/pull/16324)]
 * Changed the default support directory location on Windows and Linux. [[#16587](https://github.com/OpenRA/OpenRA/pull/16587)]
