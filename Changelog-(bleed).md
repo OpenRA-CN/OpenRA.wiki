@@ -22,8 +22,8 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Construction yards can be undeployed and moved in a single order by holding the Force Move key (Alt)
   * Aircraft can be ordered to scatter using the Scatter hotkey (Ctrl + x)
   * Aircraft can automatically fire on enemy units when placed in the Defend or Attack Anything stances
-  * Fixed many other long-standing bugs and glitches
   * Units returning for repairs or reload prefer their owner's facilities over their allies'
+  * Fixed many other long-standing bugs and glitches
 * Added a time limit lobby option. [[#16317](https://github.com/OpenRA/OpenRA/pull/16317), [#16926](https://github.com/OpenRA/OpenRA/pull/16926)]
 * Added a new hotkey remapping panel to the game settings. [[#15996](https://github.com/OpenRA/OpenRA/pull/15996), [#16552](https://github.com/OpenRA/OpenRA/pull/16552), [#16744](https://github.com/OpenRA/OpenRA/pull/16744), [#16744](https://github.com/OpenRA/OpenRA/pull/16744)]
 * Added unit selection hotkey (Q, W, double-click) support for spectators. [[#15813](https://github.com/OpenRA/OpenRA/pull/15813)]
