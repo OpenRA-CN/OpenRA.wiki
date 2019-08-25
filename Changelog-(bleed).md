@@ -53,6 +53,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed boxes not being placeable in Interior maps in the map editor. [[#16847](https://github.com/OpenRA/OpenRA/pull/16847)]
 * Fixed civilian animations while panicking. [[#16280](https://github.com/OpenRA/OpenRA/pull/16280)]
 * Fixed shellmap infantry triggers. [[#16964](https://github.com/OpenRA/OpenRA/pull/16964)]
+* Fixed the flare animation. [[#16987](https://github.com/OpenRA/OpenRA/pull/16987)]
 * Removed veterancy symbols from the shellmap. [[#16314](https://github.com/OpenRA/OpenRA/pull/16314)]
 * Mission changes:
   * Added new Counterstrike missions "Sarin Gas 2: Down Under" and "Top o' the World". [[#15952](https://github.com/OpenRA/OpenRA/pull/15952), [#16167](https://github.com/OpenRA/OpenRA/pull/16167)]
@@ -93,6 +94,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added ability to select Airstrike direction (drag while selecting target). [[#15226](https://github.com/OpenRA/OpenRA/pull/15226), [#16414](https://github.com/OpenRA/OpenRA/pull/16414), [#16479](https://github.com/OpenRA/OpenRA/pull/16479)]
 * Added new side and command bar UI. [[#16359](https://github.com/OpenRA/OpenRA/pull/16359), [#16545](https://github.com/OpenRA/OpenRA/pull/16545), [#16562](https://github.com/OpenRA/OpenRA/pull/16562), [#16625](https://github.com/OpenRA/OpenRA/pull/16625), [#16644](https://github.com/OpenRA/OpenRA/pull/16644)]
 * Fixed civilian animations while panicking. [[#16280](https://github.com/OpenRA/OpenRA/pull/16280)]
+* Fixed the flare animation. [[#16987](https://github.com/OpenRA/OpenRA/pull/16987)]
 * <a name="td-balance-changes"></a>Balance changes: [[#16794](https://github.com/OpenRA/OpenRA/pull/16794)]
   * Reduced AGT spread damage from 683 to 483.
   * Increased AGT infantry damage from 48 to 52.
