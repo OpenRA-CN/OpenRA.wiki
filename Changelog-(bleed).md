@@ -136,6 +136,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a number of issues caused by conditional traits overriding INotifyCreated. [[#16770](https://github.com/OpenRA/OpenRA/pull/16770)]
 * Fixed potential crash related to frozen actors. [[#16929](https://github.com/OpenRA/OpenRA/pull/16929)]
 * Fixed keyboard multi-tap detection ignoring modifier keys. [[#16351](https://github.com/OpenRA/OpenRA/pull/16351)]
+* Fixed a memory leak in the server implementation. [[#16944](https://github.com/OpenRA/OpenRA/pull/16944)]
 * Improved font size calculation and use it for default LabelWidget `VAlign`. [[#16485](https://github.com/OpenRA/OpenRA/pull/16485), [#16592](https://github.com/OpenRA/OpenRA/pull/16592)]
 * Improved linting of weapon and trait yaml removals. [[#16497](https://github.com/OpenRA/OpenRA/pull/16497)]
 * Improved sending of immediate orders to server. [[#16052](https://github.com/OpenRA/OpenRA/pull/16052)]
