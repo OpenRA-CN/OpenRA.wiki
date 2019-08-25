@@ -31,10 +31,51 @@ An optional second value can be used to exactly specify the producing queue type
 <tr><td align="right" width="50%"><strong>int CruiseAltitude(string type)</strong></td><td>Returns the cruise altitude of the requested unit type (zero if it is ground-based).</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Beacon</th></tr>
-<tr><td align="right" width="50%"><strong>Beacon New(Player owner, WPos position, int duration = 750, bool showRadarPings = True)</strong></td><td>Creates a new beacon that stays for the specified time at the specified WPos. Does not remove player set beacons, nor gets removed by placing them.</td></tr>
+<tr><td align="right" width="50%"><strong>void New(Player owner, WPos position, int duration = 750, bool showRadarPings = True)</strong></td><td>Creates a new beacon that stays for the specified time at the specified WPos. Does not remove player set beacons, nor gets removed by placing them. Requires the 'PlaceBeacon' trait on the player actor.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Camera</th></tr>
 <tr><td align="right" width="50%"><strong>WPos Position { get; set; }</strong></td><td>The center of the visible viewport.</td></tr>
+</table>
+<table align="center" width="1024"><tr><th colspan="2" width="1024">HSLColor</th></tr>
+<tr><td align="right" width="50%"><strong>Color Aqua { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color Black { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color Blue { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color Brown { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color Cyan { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color DarkBlue { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color DarkCyan { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color DarkGray { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color DarkGreen { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color DarkOrange { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color DarkRed { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color FromHex(string value)</strong></td><td>Create a new color with the specified red/green/blue/[alpha] hex string (rrggbb[aa]).</td></tr>
+<tr><td align="right" width="50%"><strong>Color FromRGB(int red, int green, int blue, int alpha = 255)</strong></td><td>Create a new color with the specified red/green/blue/[alpha] values.</td></tr>
+<tr><td align="right" width="50%"><strong>Color Fuchsia { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color Gold { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color Gray { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color Green { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color LawnGreen { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color LightBlue { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color LightCyan { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color LightGray { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color LightGreen { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color LightYellow { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color Lime { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color LimeGreen { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color Magenta { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color Maroon { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color Navy { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color New(int hue, int saturation, int luminosity)</strong></td><td>Create a new color with the specified hue/saturation/luminosity.</td></tr>
+<tr><td align="right" width="50%"><strong>Color Olive { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color Orange { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color OrangeRed { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color Purple { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color Red { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color Salmon { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color SkyBlue { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color Teal { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color White { get; }</strong></td><td></td></tr>
+<tr><td align="right" width="50%"><strong>Color Yellow { get; }</strong></td><td></td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">CPos</th></tr>
 <tr><td align="right" width="50%"><strong>CPos New(int x, int y)</strong></td><td>Create a new CPos with the specified coordinates.</td></tr>
@@ -49,6 +90,8 @@ An optional second value can be used to exactly specify the producing queue type
 <tr><td align="right" width="50%"><strong>bool IsHalloween { get; }</strong></td><td>True on the 31st of October.</td></tr>
 <tr><td align="right" width="50%"><strong>int Minutes(int minutes)</strong></td><td>Converts the number of minutes into game time (ticks).</td></tr>
 <tr><td align="right" width="50%"><strong>int Seconds(int seconds)</strong></td><td>Converts the number of seconds into game time (ticks).</td></tr>
+<tr><td align="right" width="50%"><strong>int TimeLimit { get; set; }</strong></td><td>Return or set the time limit (in ticks). When setting, the time limit will count from now. Setting the time limit to 0 will disable it.</td></tr>
+<tr><td align="right" width="50%"><strong>string TimeLimitNotification { get; set; }</strong></td><td>The notification string used for custom time limit warnings. See the TimeLimitManager trait documentation for details.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Facing</th></tr>
 <tr><td align="right" width="50%"><strong>int East { get; }</strong></td><td></td></tr>
@@ -59,47 +102,6 @@ An optional second value can be used to exactly specify the producing queue type
 <tr><td align="right" width="50%"><strong>int SouthEast { get; }</strong></td><td></td></tr>
 <tr><td align="right" width="50%"><strong>int SouthWest { get; }</strong></td><td></td></tr>
 <tr><td align="right" width="50%"><strong>int West { get; }</strong></td><td></td></tr>
-</table>
-<table align="center" width="1024"><tr><th colspan="2" width="1024">HSLColor</th></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Aqua { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Black { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Blue { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Brown { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Cyan { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor DarkBlue { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor DarkCyan { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor DarkGray { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor DarkGreen { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor DarkOrange { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor DarkRed { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor FromHex(string value)</strong></td><td>Create a new HSL color with the specified red/green/blue/[alpha] hex string (rrggbb[aa]).</td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor FromRGB(int red, int green, int blue, int alpha = 255)</strong></td><td>Create a new HSL color with the specified red/green/blue/[alpha] values.</td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Fuchsia { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Gold { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Gray { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Green { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor LawnGreen { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor LightBlue { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor LightCyan { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor LightGray { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor LightGreen { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor LightYellow { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Lime { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor LimeGreen { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Magenta { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Maroon { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Navy { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor New(int hue, int saturation, int luminosity)</strong></td><td>Create a new HSL color with the specified hue/saturation/luminosity.</td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Olive { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Orange { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor OrangeRed { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Purple { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Red { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Salmon { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor SkyBlue { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Teal { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor White { get; }</strong></td><td></td></tr>
-<tr><td align="right" width="50%"><strong>HSLColor Yellow { get; }</strong></td><td></td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Lighting</th></tr>
 <tr><td align="right" width="50%"><strong>Double Ambient { get; set; }</strong></td><td></td></tr>
@@ -131,6 +133,7 @@ matching the filter function called as function(CPos cell).</td></tr>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Media</th></tr>
 <tr><td align="right" width="50%"><strong>void Debug(string text)</strong></td><td>Displays a debug message to the player, if "Show Map Debug Messages" is checked in the settings.</td></tr>
 <tr><td align="right" width="50%"><strong>void DisplayMessage(string text, string prefix = Mission, Nullable`1 color = nil)</strong></td><td>Display a text message to the player.</td></tr>
+<tr><td align="right" width="50%"><strong>void DisplaySystemMessage(string text, string prefix = Mission)</strong></td><td>Display a system message to the player.</td></tr>
 <tr><td align="right" width="50%"><strong>void FloatingText(string text, WPos position, int duration = 30, Nullable`1 color = nil)</strong></td><td>Display a text message at the specified location.</td></tr>
 <tr><td align="right" width="50%"><strong>void PlayMovieFullscreen(string movie, LuaFunction func = nil)</strong></td><td>Play a VQA video fullscreen. File name has to include the file extension.</td></tr>
 <tr><td align="right" width="50%"><strong>bool PlayMovieInRadar(string movie, LuaFunction playComplete = nil)</strong></td><td>Play a VQA video in the radar window. File name has to include the file extension. Returns true on success, if the movie wasn't found the function returns false and the callback is executed.</td></tr>
@@ -146,7 +149,7 @@ matching the filter function called as function(CPos cell).</td></tr>
 <tr><td align="right" width="50%"><strong>Player[] GetPlayers(LuaFunction filter)</strong></td><td>Returns a table of players filtered by the specified function.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Radar</th></tr>
-<tr><td align="right" width="50%"><strong>void Ping(Player player, WPos position, HSLColor color, int duration = 750)</strong></td><td>Creates a new radar ping that stays for the specified time at the specified WPos.</td></tr>
+<tr><td align="right" width="50%"><strong>void Ping(Player player, WPos position, Color color, int duration = 750)</strong></td><td>Creates a new radar ping that stays for the specified time at the specified WPos.</td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">Reinforcements</th></tr>
 <tr><td align="right" width="50%"><strong>Actor[] Reinforce(Player owner, String[] actorTypes, CPos[] entryPath, int interval = 25, LuaFunction actionFunc = nil)</strong></td><td>Send reinforcements consisting of multiple units. Supports ground-based, naval and air units. The first member of the entryPath array will be the units' spawnpoint, while the last one will be their destination. If actionFunc is given, it will be executed once a unit has reached its destination. actionFunc will be called as actionFunc(Actor actor). Returns a table containing the deployed units.</td></tr>
@@ -161,9 +164,10 @@ matching the filter function called as function(CPos cell).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnAllKilledOrCaptured(Actor[] actors, LuaFunction func)</strong></td><td>Call a function when all of the actors in a group have been killed or captured. The callback function will be called as func().</td></tr>
 <tr><td align="right" width="50%"><strong>void OnAllRemovedFromWorld(Actor[] actors, LuaFunction func)</strong></td><td>Call a function when all of the actors in a group have been removed from the world. The callback function will be called as func().</td></tr>
 <tr><td align="right" width="50%"><strong>void OnAnyKilled(Actor[] actors, LuaFunction func)</strong></td><td>Call a function when one of the actors in a group is killed. The callback function will be called as func(Actor killed).</td></tr>
+<tr><td align="right" width="50%"><strong>void OnAnyProduction(LuaFunction func)</strong></td><td>Call a function when any actor produces another actor. The callback function will be called as func(Actor producer, Actor produced, string productionType).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnCapture(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is captured. The callback function will be called as func(Actor self, Actor captor, Player oldOwner, Player newOwner).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnDamaged(Actor a, LuaFunction func)</strong></td><td>Call a function when the actor is damaged. The callback function will be called as func(Actor self, Actor attacker).</td></tr>
-<tr><td align="right" width="50%"><strong>void OnDiscovered(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is discovered by an enemy or a player with a Neutral stance. The callback function will be called as func(Actor discovered, Player discoverer). +The player actor needs the 'EnemyWatcher' trait.</td></tr>
+<tr><td align="right" width="50%"><strong>void OnDiscovered(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is discovered by an enemy or a player with a Neutral stance. The callback function will be called as func(Actor discovered, Player discoverer). The player actor needs the 'EnemyWatcher' trait. The actors to discover need the 'AnnounceOnSeen' trait.</td></tr>
 <tr><td align="right" width="50%"><strong>int OnEnteredFootprint(CPos[] cells, LuaFunction func)</strong></td><td>Call a function when a ground-based actor enters this cell footprint. Returns the trigger id for later removal using RemoveFootprintTrigger(int id). The callback function will be called as func(Actor a, int id).</td></tr>
 <tr><td align="right" width="50%"><strong>int OnEnteredProximityTrigger(WPos pos, WDist range, LuaFunction func)</strong></td><td>Call a function when an actor enters this range. Returns the trigger id for later removal using RemoveProximityTrigger(int id). The callback function will be called as func(Actor a, int id).</td></tr>
 <tr><td align="right" width="50%"><strong>int OnExitedFootprint(CPos[] cells, LuaFunction func)</strong></td><td>Call a function when a ground-based actor leaves this cell footprint. Returns the trigger id for later removal using RemoveFootprintTrigger(int id). The callback function will be called as func(Actor a, int id).</td></tr>
@@ -177,11 +181,13 @@ matching the filter function called as function(CPos cell).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnObjectiveFailed(Player player, LuaFunction func)</strong></td><td>Call a function when this player fails an objective. The callback function will be called as func(Player player, int objectiveID).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnPassengerEntered(Actor a, LuaFunction func)</strong></td><td>Call a function for each passenger when it enters a transport. The callback function will be called as func(Actor transport, Actor passenger).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnPassengerExited(Actor a, LuaFunction func)</strong></td><td>Call a function for each passenger when it exits a transport. The callback function will be called as func(Actor transport, Actor passenger).</td></tr>
-<tr><td align="right" width="50%"><strong>void OnPlayerDiscovered(Player discovered, LuaFunction func)</strong></td><td>Call a function when this player is discovered by an enemy or neutral player. The callback function will be called as func(Player discovered, Player discoverer, Actor discoveredActor).The player actor needs the 'EnemyWatcher' trait.</td></tr>
+<tr><td align="right" width="50%"><strong>void OnPlayerDiscovered(Player discovered, LuaFunction func)</strong></td><td>Call a function when this player is discovered by an enemy or neutral player. The callback function will be called as func(Player discovered, Player discoverer, Actor discoveredActor).The player actor needs the 'EnemyWatcher' trait. The actors to discover need the 'AnnounceOnSeen' trait.</td></tr>
 <tr><td align="right" width="50%"><strong>void OnPlayerLost(Player player, LuaFunction func)</strong></td><td>Call a function when this player fails any primary objective. The callback function will be called as func(Player player).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnPlayerWon(Player player, LuaFunction func)</strong></td><td>Call a function when this player completes all primary objectives. The callback function will be called as func(Player player).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnProduction(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor produces another actor. The callback function will be called as func(Actor producer, Actor produced).</td></tr>
 <tr><td align="right" width="50%"><strong>void OnRemovedFromWorld(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is removed from the world. The callback function will be called as func(Actor self).</td></tr>
+<tr><td align="right" width="50%"><strong>void OnSold(Actor a, LuaFunction func)</strong></td><td>Call a function when this actor is sold. The callback function will be called as func(Actor self).</td></tr>
+<tr><td align="right" width="50%"><strong>void OnTimerExpired(LuaFunction func)</strong></td><td>Call a function when the game timer expires. The callback function will be called as func().</td></tr>
 <tr><td align="right" width="50%"><strong>void RemoveFootprintTrigger(int id)</strong></td><td>Removes a previously created footprint trigger.</td></tr>
 <tr><td align="right" width="50%"><strong>void RemoveProximityTrigger(int id)</strong></td><td>Removes a previously created proximity trigger.</td></tr>
 </table>
@@ -705,7 +711,7 @@ Remove the first actor from the transport.  This actor is not added to the world
 <br />
 <b>Requires Trait:</b> Cargo
 </td></tr>
-<tr><td width="50%" align="right"><strong>void UnloadPassengers()</strong>
+<tr><td width="50%" align="right"><strong>void UnloadPassengers(Nullable`1 cell = nil, int unloadRange = 5)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
 Command transport to unload passengers.
@@ -721,6 +727,13 @@ Returns true if the player is allied with the other player.
 </td></tr>
 </table>
 <table align="center" width="1024"><tr><th colspan="2" width="1024">MissionObjectives</th></tr>
+<tr><td width="50%" align="right"><strong>int AddObjective(string description, string type = Primary, bool required = True)</strong>
+<br /><em>Queued Activity</em>
+</td><td>
+Add a mission objective for this player. The function returns the ID of the newly created objective, so that it can be referred to later.
+<br />
+<b>Requires Trait:</b> MissionObjectives
+</td></tr>
 <tr><td width="50%" align="right"><strong>int AddPrimaryObjective(string description)</strong>
 <br /><em>Queued Activity</em>
 </td><td>
@@ -798,7 +811,7 @@ The total number of buildings lost by this player.
 <br />
 <b>Requires Trait:</b> PlayerStatistics
 </td></tr>
-<tr><td width="50%" align="right"><strong>HSLColor Color { get; }</strong>
+<tr><td width="50%" align="right"><strong>Color Color { get; }</strong>
 </td><td>
 The player's color.
 </td></tr>

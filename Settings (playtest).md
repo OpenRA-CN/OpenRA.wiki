@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version {DEV_VERSION} of OpenRA.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20190825 of OpenRA.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=ra`.
 
@@ -67,11 +67,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** 045d621f-0419-4ae5-9c80-c3779dd94449
+**Default Value:** ecab6685-dea0-42f6-b251-c4ae94c3a2ea
 
 ```yaml
 Debug: 
-	UUID: 045d621f-0419-4ae5-9c80-c3779dd94449
+	UUID: ecab6685-dea0-42f6-b251-c4ae94c3a2ea
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
@@ -135,15 +135,6 @@ Throw an exception if the world sync hash changes while evaluating BotModules.
 ```yaml
 Debug: 
 	SyncCheckBotModuleCode: False
-```
-### StrictActivityChecking
-Throw an exception if an actor activity is ticked after it has been marked as completed.
-
-**Default Value:** False
-
-```yaml
-Debug: 
-	StrictActivityChecking: False
 ```
 ## Game
 ### AuthProfile
@@ -335,5 +326,14 @@ Enable client-side report generation to help debug desync errors.
 ```yaml
 Server: 
 	EnableSyncReports: False
+```
+### TimestampFormat
+Sets the timestamp format. Defaults to the ISO 8601 standard.
+
+**Default Value:** yyyy-MM-ddTHH:mm:ss
+
+```yaml
+Server: 
+	TimestampFormat: yyyy-MM-ddTHH:mm:ss
 ```
 
