@@ -3,6 +3,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Development Branch**
 -------------------------
 
+### General Improvements
+
+* Improved performance. [[#16752](https://github.com/OpenRA/OpenRA/pull/16752)]
+
 ### Engine and Modding
 
 * Fixed default preview/editor facing to be exactly south-west (96 instead of 92). [[#16754](https://github.com/OpenRA/OpenRA/pull/16754)]
