@@ -11,3 +11,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Fixed default preview/editor facing to be exactly south-west (96 instead of 92). [[#16754](https://github.com/OpenRA/OpenRA/pull/16754)]
 * Refactored internal warhead code (WIP). [[#16994](https://github.com/OpenRA/OpenRA/pull/16994)]
+* Rename FlyCircle to FlyIdle and make it tick TickIdle. [[#16797](https://github.com/OpenRA/OpenRA/pull/16797)]
