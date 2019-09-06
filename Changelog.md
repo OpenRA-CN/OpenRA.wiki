@@ -6,6 +6,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ### UI and Gameplay Improvements
 
 * Fixed that passengers could be unloaded outside the map bounds. [[#17007](https://github.com/OpenRA/OpenRA/pull/17007)]
+* Fixed that army/economy graphs could update at wrong intervals. [[#17003](https://github.com/OpenRA/OpenRA/pull/17003)]
 
 ### Red Alert
 
