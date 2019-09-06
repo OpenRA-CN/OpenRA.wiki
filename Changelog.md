@@ -3,6 +3,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Next Playtest**
 -------------------------
 
+### UI and Gameplay Improvements
+
+* Fixed that passengers could be unloaded outside the map bounds. [[#17007](https://github.com/OpenRA/OpenRA/pull/17007)]
+
 ### Red Alert
 
 * Removed duplicate `Selectable` trait on Fake Tent. [[#17035](https://github.com/OpenRA/OpenRA/pull/17035)]
