@@ -8,6 +8,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed that passengers could be unloaded outside the map bounds. [[#17007](https://github.com/OpenRA/OpenRA/pull/17007)]
 * Fixed that army/economy graphs could update at wrong intervals. [[#17003](https://github.com/OpenRA/OpenRA/pull/17003)]
 * Fixed a cutoff line appearing in the chat window. [[#17025](https://github.com/OpenRA/OpenRA/pull/17025)]
+* Fixed a harvester-related crash. [[#17045](https://github.com/OpenRA/OpenRA/pull/17045)]
 
 ### Red Alert
 
