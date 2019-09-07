@@ -1,3 +1,10 @@
+**[RA - August 31 2019 - The Dark Tournament Recursion](https://forum.openra.net/viewtopic.php?f=85&t=20972)**
+* Support: Blackened
+* Cast: [Netnazgul](https://www.twitch.tv/netnazgul), [.1](https://www.twitch.tv/openraragl)
+* Players: 12
+* Prizes: $160
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![us](http://i.imgur.com/9txp6f5.png) Orb
+
 **[SP - July 25 2019 - Third 1v1 FiveAces Shattered Paradise Tournament](https://forum.openra.net/viewtopic.php?f=82&t=20960)**
 * Support: FiveAces
 * Cast: [FiveAces](https://www.twitch.tv/fiveacescheckmate), [JackoDerp](https://www.twitch.tv/jackoderp), [Kochevnik](https://www.twitch.tv/kochevnik/), [ZxGanon](https://www.twitch.tv/zxganon_) 
