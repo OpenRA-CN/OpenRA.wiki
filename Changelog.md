@@ -10,6 +10,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed a cutoff line appearing in the chat window. [[#17025](https://github.com/OpenRA/OpenRA/pull/17025)]
 * Fixed a harvester-related crash. [[#17045](https://github.com/OpenRA/OpenRA/pull/17045)]
 * Add the Oil Derrick count to the economy statistics. [[#17022](https://github.com/OpenRA/OpenRA/pull/17022)]
+* Improved performance. [[#17032](https://github.com/OpenRA/OpenRA/pull/17032)]
 
 ### Red Alert
 
