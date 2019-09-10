@@ -35,6 +35,6 @@ After that u must command for fill out your cloned repo with:
   `</Target>`
    **to turn off code policy.**
 
-2. When u can run your Mod 
-3. When u want to add code or improve
-4. How openRA engine works (short and very important overview)
+# 2. When u can run your Mod 
+# 3. When u want to add code or improve
+# 4. How openRA engine works (short and very important overview)
