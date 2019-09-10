@@ -36,7 +36,9 @@ After that u must command for fill out your cloned repo with:
    **to turn off code policy.**
 
 # 2. When u can run your Mod 
-   When you will want to get in details:) where are from all this nice graphics and music?
+   When you will want to get in details:) 
+
+   Where are from all this nice graphics and music?
    Its mixed from original games resources and new resources (png almost)
    
 # 3. When u want to add code or improve
