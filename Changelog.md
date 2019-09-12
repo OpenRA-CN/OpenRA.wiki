@@ -21,6 +21,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed multiple `Crushable` traits on an actor not working. [[#17037](https://github.com/OpenRA/OpenRA/pull/17037)]
 
+### Packaging
+
+* Fixed issues on FreeBSD. [[#17038](https://github.com/OpenRA/OpenRA/pull/17038)]
+
 
 **Playtest 20190825**
 -------------------------
