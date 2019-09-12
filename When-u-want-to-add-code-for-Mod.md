@@ -27,12 +27,14 @@ After that u must command for fill out your cloned repo with:
     Now u can run Debug in vs2019 or vs2017  and see as Dune2 getting alive.
     But maybe u want to delete some strings in *.csproj like this 
 
-` <Target Name="DisableAnalyzers" BeforeTargets="CoreCompile">`
-   ` <!-- Disable code style analysis on Release builds to improve compile-time performance -->`
-`    <ItemGroup>`
-      `<Analyzer Remove="@(Analyzer)" />`
-    `</ItemGroup>`
-  `</Target>`
+``` <Target Name="DisableAnalyzers" BeforeTargets="CoreCompile">
+ <!-- Disable code style analysis on Release builds to improve compile-time performance -->
+   <ItemGroup>
+      <Analyzer Remove="@(Analyzer)" />
+    </ItemGroup>
+  </Target>
+```
+
    **to turn off code policy.**
 
 # 2. When u can run your Mod 
