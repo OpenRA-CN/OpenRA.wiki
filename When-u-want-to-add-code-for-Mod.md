@@ -42,6 +42,13 @@ After that u must command for fill out your cloned repo with:
 
    Where are from all this nice graphics and music?
    Its mixed from original games resources and new resources (png almost)
+   Original resources openRA gets though classes ISpriteLoader.
+   New resources openRA gets from png files with Texture Atlas format.(many pics in one)
    
+   New Resources use **Sheet class** for init Texture atlas(this is png image) 
+   then cuts subimages to Sprite class:
+```
+borderTop = new Sprite(sheet, new Rectangle(161, 128, 62, 33), TextureChannel.RGBA);
+```
 # 3. When u want to add code or improve
 # 4. How openRA engine works (short and very important overview)
