@@ -53,7 +53,12 @@ After that u must command for fill out your cloned repo with:
 ***
 
    New resources openRA gets from png files with Texture Atlas format.(many pics in one)
-   
+   ```
+using (var stream = modData.DefaultFileSystem.Open(info["Image"]))
+{
+	sheet = new Sheet(SheetType.BGRA, stream);
+}
+```
    New resources use **Sheet class** for init Texture atlas(this is png image) 
    then cuts subimages to Sprite class:
 ```
