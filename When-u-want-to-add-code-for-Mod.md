@@ -24,7 +24,7 @@ After that u must command for fill out your cloned repo with:
         `./nuget.exe install SharpZipLib -Version 1.1.0 -ExcludeVersion -Verbosity quiet-Source nuget.org`
        If u got RED ERRORS while executing make.cmd this is it. Just remove **`-Source nuget.org`** from this file totally. Re-run `make.cmd` with `clean `, re-run with `all`.
 3.  After `make.cmd` done , u must have **compiled openRA** project and **compiled D2** project.
-    Now u can in vs2019 or vs2017 run Debug and see like Dune2 getting alive.
+    Now u can run Debug in vs2019 or vs2017  and see as Dune2 getting alive.
     But maybe u want to delete some strings in *.csproj like this 
 
 ` <Target Name="DisableAnalyzers" BeforeTargets="CoreCompile">`
@@ -36,7 +36,7 @@ After that u must command for fill out your cloned repo with:
    **to turn off code policy.**
 
 # 2. When u can run your Mod 
-   When you will want to get in details:) 
+   Then you will want to get in details:) 
 
    Where are from all this nice graphics and music?
    Its mixed from original games resources and new resources (png almost)
