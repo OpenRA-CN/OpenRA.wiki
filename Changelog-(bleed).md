@@ -5,6 +5,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### General Improvements
 
+* Updated to OpenGL 3.2 / OpenGL ES 3.0 [[#17010](https://github.com/OpenRA/OpenRA/pull/17010)]
 * Improved performance. [[#16752](https://github.com/OpenRA/OpenRA/pull/16752)]
 * Changed rendering logic. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996), [#17026](https://github.com/OpenRA/OpenRA/pull/17026)]
 
