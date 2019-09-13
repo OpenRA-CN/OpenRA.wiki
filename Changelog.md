@@ -9,6 +9,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed that army/economy graphs could update at wrong intervals. [[#17003](https://github.com/OpenRA/OpenRA/pull/17003)]
 * Fixed a cutoff line appearing in the chat window. [[#17025](https://github.com/OpenRA/OpenRA/pull/17025)]
 * Fixed a harvester-related crash. [[#17045](https://github.com/OpenRA/OpenRA/pull/17045)]
+* Fixed a crash with dead cargo. [[#17016](https://github.com/OpenRA/OpenRA/pull/17016)]
 * Add the Oil Derrick count to the economy statistics. [[#17022](https://github.com/OpenRA/OpenRA/pull/17022)]
 * Improved performance. [[#17032](https://github.com/OpenRA/OpenRA/pull/17032)]
 
