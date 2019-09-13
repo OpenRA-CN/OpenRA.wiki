@@ -6,7 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 ### General Improvements
 
 * Improved performance. [[#16752](https://github.com/OpenRA/OpenRA/pull/16752)]
-* Changed rendering logic. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996)]
+* Changed rendering logic. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996), [#17026](https://github.com/OpenRA/OpenRA/pull/17026)]
 
 ### Engine and Modding
 
