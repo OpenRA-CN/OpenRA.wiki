@@ -12,6 +12,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed a crash with dead cargo. [[#17016](https://github.com/OpenRA/OpenRA/pull/17016)]
 * Add the Oil Derrick count to the economy statistics. [[#17022](https://github.com/OpenRA/OpenRA/pull/17022)]
 * Improved performance. [[#17032](https://github.com/OpenRA/OpenRA/pull/17032)]
+* Prevent users from selecting a directional target outside the map. [[#17075](https://github.com/OpenRA/OpenRA/pull/17075)]
 
 ### Red Alert
 
