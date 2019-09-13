@@ -11,6 +11,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed rendering logic. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996), [#17026](https://github.com/OpenRA/OpenRA/pull/17026)]
 * Earnings graph stops updating for dead players. [[#16858](https://github.com/OpenRA/OpenRA/pull/16858)]
 
+### Map Editor
+
+* Fix actors with no footprint not being copied and pasted. [[#16900](https://github.com/OpenRA/OpenRA/pull/16900)]
+
 ### Engine and Modding
 
 * Fixed default preview/editor facing to be exactly south-west (96 instead of 92). [[#16754](https://github.com/OpenRA/OpenRA/pull/16754)]
