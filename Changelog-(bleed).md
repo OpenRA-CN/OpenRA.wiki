@@ -22,3 +22,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fix multiple (enabled) RejectsOrders traits not working as intended [[#16737](https://github.com/OpenRA/OpenRA/pull/16737)]
 * Refactored internal warhead code (WIP). [[#16994](https://github.com/OpenRA/OpenRA/pull/16994)]
 * Rename FlyCircle to FlyIdle and make it tick TickIdle. [[#16797](https://github.com/OpenRA/OpenRA/pull/16797)]
+* Implement IEquatable on structs. [[#17088](https://github.com/OpenRA/OpenRA/pull/17088)]
