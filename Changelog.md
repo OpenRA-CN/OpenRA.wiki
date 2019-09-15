@@ -19,6 +19,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Removed duplicate `Selectable` trait on Fake Tent. [[#17035](https://github.com/OpenRA/OpenRA/pull/17035)]
 * Remove IronCurtainable from RA aircraft. [[#17061](https://github.com/OpenRA/OpenRA/pull/17061)]
 * Fixed potential crashes in some missions. [[#17065](https://github.com/OpenRA/OpenRA/pull/17065)]
+* Fixed idling MiGs on 'Intervention'. [[#17030](https://github.com/OpenRA/OpenRA/pull/17030)]
 
 ### Engine and Modding
 
