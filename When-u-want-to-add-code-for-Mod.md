@@ -66,3 +66,4 @@ borderTop = new Sprite(sheet, new Rectangle(161, 128, 62, 33), TextureChannel.RG
 ```
 # 3. When u want to add code or improve
 # 4. How openRA engine works (short and very important overview)
+# 5. HardwarePalette is a class to create Palette texture for vertex shader. it has index over Y for all palettes created in game. X is always 256 lenght. One palette loaded to that texture is 1 pixel height and 256 pixel long.
