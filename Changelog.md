@@ -25,6 +25,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed idling MiGs on 'Intervention'. [[#17030](https://github.com/OpenRA/OpenRA/pull/17030)]
 * Added the map Climax. [[#16990](https://github.com/OpenRA/OpenRA/pull/16990)]
 
+### Dune 2000
+
+* Reverted harvester search radius reduction. [[#17139](https://github.com/OpenRA/OpenRA/pull/17139)]
+
 ### Engine and Modding
 
 * Fixed multiple `Crushable` traits on an actor not working. [[#17037](https://github.com/OpenRA/OpenRA/pull/17037)]
