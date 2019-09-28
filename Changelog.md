@@ -23,6 +23,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed Chrono and Stealth tanks building faster then they should. [[#17147](https://github.com/OpenRA/OpenRA/pull/17147)]
 * Fixed potential crashes in some missions. [[#17065](https://github.com/OpenRA/OpenRA/pull/17065)]
 * Fixed idling MiGs on 'Intervention'. [[#17030](https://github.com/OpenRA/OpenRA/pull/17030)]
+* Fixed bug in Soviet05 mission. [[#17122](https://github.com/OpenRA/OpenRA/pull/17122)]
 * Added the map Climax. [[#16990](https://github.com/OpenRA/OpenRA/pull/16990)]
 
 ### Dune 2000
