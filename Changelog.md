@@ -24,9 +24,11 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Removed IronCurtainable from RA aircraft. [[#17061](https://github.com/OpenRA/OpenRA/pull/17061)]
 * Fixed mines not getting auto-targeted in Attack Anything stance. [[#17146](https://github.com/OpenRA/OpenRA/pull/17146)]
 * Fixed Chrono and Stealth tanks building faster then they should. [[#17147](https://github.com/OpenRA/OpenRA/pull/17147)]
-* Fixed potential crashes in some missions. [[#17065](https://github.com/OpenRA/OpenRA/pull/17065)]
-* Fixed idling MiGs on 'Intervention'. [[#17030](https://github.com/OpenRA/OpenRA/pull/17030)]
-* Fixed bug in Soviet05 mission. [[#17122](https://github.com/OpenRA/OpenRA/pull/17122), [#17124](https://github.com/OpenRA/OpenRA/pull/17124)]
+Mission changes: 
+  * Fixed potential crashes in some missions. [[#17065](https://github.com/OpenRA/OpenRA/pull/17065)]
+  * Fixed idling MiGs on 'Intervention'. [[#17030](https://github.com/OpenRA/OpenRA/pull/17030)]
+  * Fixed bug in Soviet05 mission. [[#17122](https://github.com/OpenRA/OpenRA/pull/17122), [#17124](https://github.com/OpenRA/OpenRA/pull/17124)]
+  * Fixed mission failure in Sarin Gas 1: Crackdown when a truck is destroyed by a mine near the exit. [[#16841](https://github.com/OpenRA/OpenRA/pull/16841)]
 * Added the map Climax. [[#16990](https://github.com/OpenRA/OpenRA/pull/16990)]
 
 ### Dune 2000
