@@ -10,6 +10,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed that army/economy graphs could update at wrong intervals. [[#17003](https://github.com/OpenRA/OpenRA/pull/17003)]
 * Fixed a cutoff line appearing in the chat window. [[#17025](https://github.com/OpenRA/OpenRA/pull/17025)]
 * Fixed a harvester-related crash. [[#17045](https://github.com/OpenRA/OpenRA/pull/17045)]
+* Fixed a veterancy-related crash. [[#17178](https://github.com/OpenRA/OpenRA/pull/17178)]
 * Fixed a crash with dead cargo. [[#17016](https://github.com/OpenRA/OpenRA/pull/17016)]
 * Fixed a crash with dead transport. [[#17143](https://github.com/OpenRA/OpenRA/pull/17143)]
 * Fixed a crash when loading a saved game. [[#17060](https://github.com/OpenRA/OpenRA/pull/17060)]
