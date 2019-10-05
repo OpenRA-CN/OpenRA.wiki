@@ -12,6 +12,9 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed rendering logic. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996), [#17026](https://github.com/OpenRA/OpenRA/pull/17026), [#17042](https://github.com/OpenRA/OpenRA/pull/17042)]
 * Earnings graph stops updating for dead players. [[#16858](https://github.com/OpenRA/OpenRA/pull/16858)]
 
+### Dune 2000
+* Restructured icon order on building tab. [[#16966](https://github.com/OpenRA/OpenRA/pull/16966)]
+
 ### Tiberian Sun
 * Fix reinforcements on the ts shellmap not attack moving. [[#17086](https://github.com/OpenRA/OpenRA/pull/17086)]
 
