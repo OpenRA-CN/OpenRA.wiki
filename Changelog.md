@@ -29,6 +29,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Mission changes: 
   * Fixed potential crashes in some missions. [[#17065](https://github.com/OpenRA/OpenRA/pull/17065)]
   * Fixed idling MiGs on 'Intervention'. [[#17030](https://github.com/OpenRA/OpenRA/pull/17030)]
+  * Fixed idling harvesters and a bug on 'Infiltration'. [[#17174](https://github.com/OpenRA/OpenRA/pull/17174)]
   * Fixed bug in Soviet05 mission. [[#17122](https://github.com/OpenRA/OpenRA/pull/17122), [#17124](https://github.com/OpenRA/OpenRA/pull/17124)]
   * Fixed mission failure in Sarin Gas 1: Crackdown when a truck is destroyed by a mine near the exit. [[#16841](https://github.com/OpenRA/OpenRA/pull/16841)]
 * Added the map Climax. [[#16990](https://github.com/OpenRA/OpenRA/pull/16990)]
