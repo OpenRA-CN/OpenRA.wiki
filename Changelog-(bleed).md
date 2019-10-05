@@ -11,7 +11,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved performance. [[#16752](https://github.com/OpenRA/OpenRA/pull/16752)]
 * Changed rendering logic. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996), [#17026](https://github.com/OpenRA/OpenRA/pull/17026), [#17042](https://github.com/OpenRA/OpenRA/pull/17042)]
 * Earnings graph stops updating for dead players. [[#16858](https://github.com/OpenRA/OpenRA/pull/16858)]
-* Fix deployed units being nudgeable. [[#17114](https://github.com/OpenRA/OpenRA/pull/17114)]
 
 ### Tiberian Sun
 * Fix reinforcements on the ts shellmap not attack moving. [[#17086](https://github.com/OpenRA/OpenRA/pull/17086)]
