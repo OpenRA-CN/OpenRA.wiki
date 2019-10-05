@@ -56,6 +56,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ### Packaging
 
 * Fixed issues on FreeBSD. [[#17038](https://github.com/OpenRA/OpenRA/pull/17038)]
+* Updated packaging to Mono 6.4.0. [[#17170](https://github.com/OpenRA/OpenRA/pull/17170)]
 
 
 **Playtest 20190825**
