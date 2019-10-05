@@ -14,7 +14,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed a crash with dead transport. [[#17143](https://github.com/OpenRA/OpenRA/pull/17143)]
 * Fixed a crash when loading a saved game. [[#17060](https://github.com/OpenRA/OpenRA/pull/17060)]
 * Fixed player viewport position saving for non-spectators. [[#17068](https://github.com/OpenRA/OpenRA/pull/17068)]
-* Added Oil Derrick count to the economy statistics. [[#17022](https://github.com/OpenRA/OpenRA/pull/17022)]
+* Fixed deployed units being nudgeable. [[#17114](https://github.com/OpenRA/OpenRA/pull/17114)]* Added Oil Derrick count to the economy statistics. [[#17022](https://github.com/OpenRA/OpenRA/pull/17022)]
 * Improved performance. [[#17032](https://github.com/OpenRA/OpenRA/pull/17032)]
 * Prevent users from selecting a directional target outside the map. [[#17075](https://github.com/OpenRA/OpenRA/pull/17075)]
 
