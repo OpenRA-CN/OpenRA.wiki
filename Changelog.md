@@ -16,6 +16,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed player viewport position saving for non-spectators. [[#17068](https://github.com/OpenRA/OpenRA/pull/17068)]
 * Fixed deployed units being nudgeable. [[#17114](https://github.com/OpenRA/OpenRA/pull/17114)]* Added Oil Derrick count to the economy statistics. [[#17022](https://github.com/OpenRA/OpenRA/pull/17022)]
 * Improved performance. [[#17032](https://github.com/OpenRA/OpenRA/pull/17032)]
+* Improved the new hotkey remapping panel in the game settings. [[#17161](https://github.com/OpenRA/OpenRA/pull/17161)]
 * Prevent users from selecting a directional target outside the map. [[#17075](https://github.com/OpenRA/OpenRA/pull/17075)]
 
 ### Red Alert
