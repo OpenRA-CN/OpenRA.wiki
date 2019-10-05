@@ -39,6 +39,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * Badger bomber speed increased from 149 to 180 
   * Mig attack-pass length reduced
 
+### Tiberian Dawn
+
+* Fixed harvesters idling in some missions. [[#17169](https://github.com/OpenRA/OpenRA/pull/17169)]
+
 ### Dune 2000
 
 * Reverted harvester search radius reduction. [[#17139](https://github.com/OpenRA/OpenRA/pull/17139)]
