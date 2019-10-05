@@ -8,6 +8,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed that passengers could be unloaded outside the map bounds. [[#17007](https://github.com/OpenRA/OpenRA/pull/17007)]
 * Fixed that aircraft would attack-move when taking off after being force-landed. [[#17017](https://github.com/OpenRA/OpenRA/pull/17017)]
 * Fixed that army/economy graphs could update at wrong intervals. [[#17003](https://github.com/OpenRA/OpenRA/pull/17003)]
+* Fixed that double-clicking a save in the save game dialogue would load it. [[#17168](https://github.com/OpenRA/OpenRA/pull/17168)]
 * Fixed a cutoff line appearing in the chat window. [[#17025](https://github.com/OpenRA/OpenRA/pull/17025)]
 * Fixed a harvester-related crash. [[#17045](https://github.com/OpenRA/OpenRA/pull/17045)]
 * Fixed a veterancy-related crash. [[#17178](https://github.com/OpenRA/OpenRA/pull/17178)]
