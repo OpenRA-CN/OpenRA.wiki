@@ -27,6 +27,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed multiple (enabled) RejectsOrders traits not working as intended. [[#16737](https://github.com/OpenRA/OpenRA/pull/16737)]
 * Refactored internal warhead code (WIP). [[#16994](https://github.com/OpenRA/OpenRA/pull/16994)]
 * Cleaned up internal usage of CancelActivity. [[#17020](https://github.com/OpenRA/OpenRA/pull/17020)]
-* Renamed FlyCircle to FlyIdle and make it tick TickIdle. [[#16797](https://github.com/OpenRA/OpenRA/pull/16797)]
+* Renamed FlyCircle to FlyIdle and made it tick TickIdle. [[#16797](https://github.com/OpenRA/OpenRA/pull/16797)]
 * Implemented IEquatable on structs. [[#17088](https://github.com/OpenRA/OpenRA/pull/17088)]
 * Added option for airlift to arrive from player baseline. [[#16595](https://github.com/OpenRA/OpenRA/pull/16595)]
