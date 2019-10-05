@@ -5,30 +5,27 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### General Improvements
 
-* Allow minefields to start and end on occupied cells. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019)]
+* Fixed earnings graph to stop updating for dead players. [[#16858](https://github.com/OpenRA/OpenRA/pull/16858)]
+* Fixed harvesters getting stuck in gridlock by allowing units to give way. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408)]
+* Allowed minefields to start and end on occupied cells. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019)]
 * Updated to OpenGL 3.2 / OpenGL ES 3.0 [[#17010](https://github.com/OpenRA/OpenRA/pull/17010)]
-* Prevent harvesters getting stuck in gridlock by allowing units to give way. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408)]
 * Improved performance. [[#16752](https://github.com/OpenRA/OpenRA/pull/16752)]
 * Changed rendering logic. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996), [#17026](https://github.com/OpenRA/OpenRA/pull/17026), [#17042](https://github.com/OpenRA/OpenRA/pull/17042)]
-* Earnings graph stops updating for dead players. [[#16858](https://github.com/OpenRA/OpenRA/pull/16858)]
 
 ### Dune 2000
 * Restructured icon order on building tab. [[#16966](https://github.com/OpenRA/OpenRA/pull/16966)]
 
-### Tiberian Sun
-* Fix reinforcements on the ts shellmap not attack moving. [[#17086](https://github.com/OpenRA/OpenRA/pull/17086)]
-
 ### Map Editor
 
-* Fix actors with no footprint not being copied and pasted. [[#16900](https://github.com/OpenRA/OpenRA/pull/16900)]
+* Fixed actors with no footprint not being copied and pasted. [[#16900](https://github.com/OpenRA/OpenRA/pull/16900)]
 * Added a history tab with undo and redo options. [[#16772](https://github.com/OpenRA/OpenRA/pull/16772)]
 
 ### Engine and Modding
 
 * Fixed default preview/editor facing to be exactly south-west (96 instead of 92). [[#16754](https://github.com/OpenRA/OpenRA/pull/16754)]
 * Fixed incorrect sequence frame amount checks when using Stride. [[#16767](https://github.com/OpenRA/OpenRA/pull/16767)]
-* Fix multiple (enabled) RejectsOrders traits not working as intended [[#16737](https://github.com/OpenRA/OpenRA/pull/16737)]
+* Fixed multiple (enabled) RejectsOrders traits not working as intended. [[#16737](https://github.com/OpenRA/OpenRA/pull/16737)]
 * Refactored internal warhead code (WIP). [[#16994](https://github.com/OpenRA/OpenRA/pull/16994)]
-* Rename FlyCircle to FlyIdle and make it tick TickIdle. [[#16797](https://github.com/OpenRA/OpenRA/pull/16797)]
-* Implement IEquatable on structs. [[#17088](https://github.com/OpenRA/OpenRA/pull/17088)]
-* Add option for airlift to arrive from player baseline. [[#16595](https://github.com/OpenRA/OpenRA/pull/16595)]
+* Renamed FlyCircle to FlyIdle and make it tick TickIdle. [[#16797](https://github.com/OpenRA/OpenRA/pull/16797)]
+* Implemented IEquatable on structs. [[#17088](https://github.com/OpenRA/OpenRA/pull/17088)]
+* Added option for airlift to arrive from player baseline. [[#16595](https://github.com/OpenRA/OpenRA/pull/16595)]
