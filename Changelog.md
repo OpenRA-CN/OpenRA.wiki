@@ -17,6 +17,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed crashes when loading a saved game. [[#17060](https://github.com/OpenRA/OpenRA/pull/17060), [#17179](https://github.com/OpenRA/OpenRA/pull/17179)]
 * Fixed player viewport position saving for non-spectators. [[#17068](https://github.com/OpenRA/OpenRA/pull/17068)]
 * Fixed deployed units being nudgeable. [[#17114](https://github.com/OpenRA/OpenRA/pull/17114)]* Added Oil Derrick count to the economy statistics. [[#17022](https://github.com/OpenRA/OpenRA/pull/17022)]
+* Fixed a crash when switching mods on Linux. [[#17167](https://github.com/OpenRA/OpenRA/pull/17167)]
 * Improved performance. [[#17032](https://github.com/OpenRA/OpenRA/pull/17032), [#17159](https://github.com/OpenRA/OpenRA/pull/17159)]
 * Improved the new hotkey remapping panel in the game settings. [[#17079](https://github.com/OpenRA/OpenRA/pull/17079), [#17161](https://github.com/OpenRA/OpenRA/pull/17161)]
 * Prevent users from selecting a directional target outside the map. [[#17075](https://github.com/OpenRA/OpenRA/pull/17075)]
