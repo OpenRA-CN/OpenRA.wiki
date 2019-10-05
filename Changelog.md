@@ -74,7 +74,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * Units returning for repairs or reload prefer their owner's facilities over their allies'
   * Fixed many other long-standing bugs and glitches
 * Added a time limit lobby option. [[#16317](https://github.com/OpenRA/OpenRA/pull/16317), [#16926](https://github.com/OpenRA/OpenRA/pull/16926)]
-* Added a new hotkey remapping panel to the game settings. [[#15996](https://github.com/OpenRA/OpenRA/pull/15996), [#16552](https://github.com/OpenRA/OpenRA/pull/16552), [#16744](https://github.com/OpenRA/OpenRA/pull/16744), [#16744](https://github.com/OpenRA/OpenRA/pull/16744), [#16816](https://github.com/OpenRA/OpenRA/pull/16816)]
+* Added a new hotkey remapping panel to the game settings. [[#15996](https://github.com/OpenRA/OpenRA/pull/15996), [#16552](https://github.com/OpenRA/OpenRA/pull/16552), [#16744](https://github.com/OpenRA/OpenRA/pull/16744), [#16744](https://github.com/OpenRA/OpenRA/pull/16744), [#16816](https://github.com/OpenRA/OpenRA/pull/16816), [#17079](https://github.com/OpenRA/OpenRA/pull/17079)]
 * Added unit selection hotkey (Q, W, double-click) support for spectators. [[#15813](https://github.com/OpenRA/OpenRA/pull/15813)]
 * Added new selection modifiers (Ctrl and Alt) to select all units in area and support nits in area [[#15839](https://github.com/OpenRA/OpenRA/pull/15839), [#16746](https://github.com/OpenRA/OpenRA/pull/16746)]
 * Added a new hotkey option (unbound by default) to quickly remove units from control groups. [[#15990](https://github.com/OpenRA/OpenRA/pull/15990)]
