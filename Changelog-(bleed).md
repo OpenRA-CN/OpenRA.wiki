@@ -18,7 +18,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 ### Map Editor
 
 * Fixed actors with no footprint not being copied and pasted. [[#16900](https://github.com/OpenRA/OpenRA/pull/16900)]
-* Added a history tab with undo and redo options. [[#16772](https://github.com/OpenRA/OpenRA/pull/16772)]
+* Added a history tab with undo and redo options. [[#16772](https://github.com/OpenRA/OpenRA/pull/16772), [#17180](https://github.com/OpenRA/OpenRA/pull/17180)]
 
 ### Engine and Modding
 
