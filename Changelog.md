@@ -29,6 +29,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Removed IronCurtainable from RA aircraft. [[#17061](https://github.com/OpenRA/OpenRA/pull/17061)]
 * Fixed mines not getting auto-targeted in Attack Anything stance. [[#17146](https://github.com/OpenRA/OpenRA/pull/17146)]
 * Fixed Chrono and Stealth tanks building faster then they should. [[#17147](https://github.com/OpenRA/OpenRA/pull/17147)]
+* Fixed Thief vehicle capturing not working correctly. [[#17189](https://github.com/OpenRA/OpenRA/pull/17189)]
 * Mission changes: 
   * Fixed potential crashes in some missions. [[#17065](https://github.com/OpenRA/OpenRA/pull/17065)]
   * Fixed idling MiGs on 'Intervention'. [[#17030](https://github.com/OpenRA/OpenRA/pull/17030)]
