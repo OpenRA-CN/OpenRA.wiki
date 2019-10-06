@@ -5,7 +5,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### General Improvements
 
-* Fixed earnings graph to stop updating for dead players. [[#16858](https://github.com/OpenRA/OpenRA/pull/16858)]
 * Fixed harvesters getting stuck in gridlock by allowing units to give way. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408)]
 * Allowed minefields to start and end on occupied cells. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019)]
 * Updated to OpenGL 3.2 / OpenGL ES 3.0 [[#17010](https://github.com/OpenRA/OpenRA/pull/17010)]
