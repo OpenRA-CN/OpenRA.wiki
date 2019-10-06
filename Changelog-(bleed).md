@@ -12,6 +12,9 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved performance. [[#16752](https://github.com/OpenRA/OpenRA/pull/16752)]
 * Changed rendering logic. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996), [#17026](https://github.com/OpenRA/OpenRA/pull/17026), [#17042](https://github.com/OpenRA/OpenRA/pull/17042), [#16984](https://github.com/OpenRA/OpenRA/pull/16984)]
 
+### Red Alert
+* Restructured icon order on building tab. [[#16958](https://github.com/OpenRA/OpenRA/pull/16958)]
+
 ### Dune 2000
 * Restructured icon order on building tab. [[#16966](https://github.com/OpenRA/OpenRA/pull/16966)]
 
