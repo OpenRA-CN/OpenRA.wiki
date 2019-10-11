@@ -18,6 +18,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed player viewport position saving for non-spectators. [[#17068](https://github.com/OpenRA/OpenRA/pull/17068)]
 * Fixed several pathfinder/movement issues. [[#17114](https://github.com/OpenRA/OpenRA/pull/17114), [#17133](https://github.com/OpenRA/OpenRA/pull/17133)]
 * Added Oil Derrick count to the economy statistics. [[#17022](https://github.com/OpenRA/OpenRA/pull/17022)]
+* Renamed $/min to Earnings and increased graph update rate. [[#17055](https://github.com/OpenRA/OpenRA/pull/17055)]
 * Fixed a crash when switching mods on Linux. [[#17167](https://github.com/OpenRA/OpenRA/pull/17167)]
 * Improved performance. [[#17032](https://github.com/OpenRA/OpenRA/pull/17032), [#17159](https://github.com/OpenRA/OpenRA/pull/17159)]
 * Improved the new hotkey remapping panel in the game settings. [[#17079](https://github.com/OpenRA/OpenRA/pull/17079), [#17161](https://github.com/OpenRA/OpenRA/pull/17161)]
