@@ -1,6 +1,6 @@
 ⇩ Download the latest installer from the [official website](http://www.openra.net/download)
 
-The installer will fetch everything else you need. If you have trouble, you meet our [system requirements](Requirements) and check our [FAQ](FAQ).
+The installer will fetch everything else you need. If you have trouble, check our [FAQ](FAQ).
 
 To play, use the start menu shortcuts placed under "OpenRA". The game will download (recommended) or extract the content files from an installation CD. Consult [Game Content](Game-Content) for further information.
 
