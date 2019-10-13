@@ -10,6 +10,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed several issues with the Spectator UI. [[#16858](https://github.com/OpenRA/OpenRA/pull/16858), [#17003](https://github.com/OpenRA/OpenRA/pull/17003), [#17182](https://github.com/OpenRA/OpenRA/pull/17182)]
 * Fixed that double-clicking a save in the save game dialogue would load it. [[#17168](https://github.com/OpenRA/OpenRA/pull/17168)]
 * Fixed a cutoff line appearing in the chat window. [[#17025](https://github.com/OpenRA/OpenRA/pull/17025)]
+* Fixed spectator UI being a few pixel too wide. [[#17188](https://github.com/OpenRA/OpenRA/pull/17188)]
 * Fixed a harvester-related crash. [[#17045](https://github.com/OpenRA/OpenRA/pull/17045)]
 * Fixed a veterancy-related crash. [[#17178](https://github.com/OpenRA/OpenRA/pull/17178)]
 * Fixed a crash with dead cargo. [[#17016](https://github.com/OpenRA/OpenRA/pull/17016)]
