@@ -17,7 +17,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed a crash with dead transport. [[#17143](https://github.com/OpenRA/OpenRA/pull/17143)]
 * Fixed crashes when loading a saved game. [[#17060](https://github.com/OpenRA/OpenRA/pull/17060), [#17179](https://github.com/OpenRA/OpenRA/pull/17179)]
 * Fixed player viewport position saving for non-spectators. [[#17068](https://github.com/OpenRA/OpenRA/pull/17068)]
-* Fixed several pathfinder/movement issues. [[#17114](https://github.com/OpenRA/OpenRA/pull/17114), [#17133](https://github.com/OpenRA/OpenRA/pull/17133)]
+* Fixed several pathfinder/movement issues. [[#17114](https://github.com/OpenRA/OpenRA/pull/17114), [#17133](https://github.com/OpenRA/OpenRA/pull/17133), [#17223](https://github.com/OpenRA/OpenRA/pull/17223)]
 * Added Oil Derrick count to the economy statistics. [[#17022](https://github.com/OpenRA/OpenRA/pull/17022)]
 * Renamed $/min to Earnings and increased graph update rate. [[#17055](https://github.com/OpenRA/OpenRA/pull/17055)]
 * Fixed a crash when switching mods on Linux. [[#17167](https://github.com/OpenRA/OpenRA/pull/17167)]
