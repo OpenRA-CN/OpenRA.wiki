@@ -61,6 +61,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ### Engine and Modding
 
 * Fixed multiple `Crushable` traits on an actor not working. [[#17037](https://github.com/OpenRA/OpenRA/pull/17037)]
+* Allow carryall pickup orders on deployed vehicles. [[#17254](https://github.com/OpenRA/OpenRA/pull/17254)]
 
 ### Packaging
 
