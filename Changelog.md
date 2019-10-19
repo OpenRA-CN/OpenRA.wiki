@@ -23,7 +23,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed a crash when switching mods on Linux. [[#17167](https://github.com/OpenRA/OpenRA/pull/17167)]
 * Improved performance. [[#17032](https://github.com/OpenRA/OpenRA/pull/17032), [#17159](https://github.com/OpenRA/OpenRA/pull/17159)]
 * Improved the new hotkey remapping panel in the game settings. [[#17079](https://github.com/OpenRA/OpenRA/pull/17079), [#17161](https://github.com/OpenRA/OpenRA/pull/17161)]
-* Improved the logic that controls unit behaviour. [[#17187](https://github.com/OpenRA/OpenRA/pull/17187), [#17235](https://github.com/OpenRA/OpenRA/pull/17235)]
+* Improved the logic that controls unit behaviour. [[#17187](https://github.com/OpenRA/OpenRA/pull/17187), [#17235](https://github.com/OpenRA/OpenRA/pull/17235), [#17257](https://github.com/OpenRA/OpenRA/pull/17257)]
 * Prevent users from selecting a directional target outside the map. [[#17075](https://github.com/OpenRA/OpenRA/pull/17075)]
 * Changed the default edge scroll speed to `medium scroll speed`. [[#17206](https://github.com/OpenRA/OpenRA/pull/17206)]
 
