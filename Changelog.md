@@ -11,6 +11,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed double-clicking a save in the save game dialogue loading instead of saving. [[#17168](https://github.com/OpenRA/OpenRA/pull/17168)]
 * Fixed a cutoff line appearing in the chat window. [[#17025](https://github.com/OpenRA/OpenRA/pull/17025)]
 * Fixed a rare crash when harvesting resources. [[#17045](https://github.com/OpenRA/OpenRA/pull/17045)]
+* Fixed a small visual glitch when infantry leaves barracks. [[#17253](https://github.com/OpenRA/OpenRA/pull/17253)]
 * Fixed a veterancy-related crash. [[#17178](https://github.com/OpenRA/OpenRA/pull/17178)]
 * Fixed crashes caused by dead units in transports. [[#17016](https://github.com/OpenRA/OpenRA/pull/17016)]
 * Fixed a crash caused by dead transports. [[#17143](https://github.com/OpenRA/OpenRA/pull/17143)]
