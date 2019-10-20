@@ -5,35 +5,29 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### UI and Gameplay Improvements
 
-* Fixed that passengers could be unloaded outside the map bounds. [[#17007](https://github.com/OpenRA/OpenRA/pull/17007)]
-* Fixed that aircraft would attack-move when taking off after being force-landed. [[#17017](https://github.com/OpenRA/OpenRA/pull/17017)]
-* Fixed that aircraft would sometimes fail to shoot and go for another pass. [[#17135](https://github.com/OpenRA/OpenRA/pull/17135)]
-* Fixed several issues with the Spectator UI. [[#16858](https://github.com/OpenRA/OpenRA/pull/16858), [#17003](https://github.com/OpenRA/OpenRA/pull/17003), [#17182](https://github.com/OpenRA/OpenRA/pull/17182), [#17188](https://github.com/OpenRA/OpenRA/pull/17188)]
-* Fixed that double-clicking a save in the save game dialogue would load it. [[#17168](https://github.com/OpenRA/OpenRA/pull/17168)]
+* Fixed transports unloading passengers outside the map bounds. [[#17007](https://github.com/OpenRA/OpenRA/pull/17007)]
+* Fixed aircraft not remaining on the airfield after force-landing. [[#17017](https://github.com/OpenRA/OpenRA/pull/17017)]
+* Fixed several issues with the Spectator UI. [[#16858](https://github.com/OpenRA/OpenRA/pull/16858), [#17003](https://github.com/OpenRA/OpenRA/pull/17003), [#17022](https://github.com/OpenRA/OpenRA/pull/17022), [#17055](https://github.com/OpenRA/OpenRA/pull/17055), [#17182](https://github.com/OpenRA/OpenRA/pull/17182), [#17188](https://github.com/OpenRA/OpenRA/pull/17188)]
+* Fixed double-clicking a save in the save game dialogue loading instead of saving. [[#17168](https://github.com/OpenRA/OpenRA/pull/17168)]
 * Fixed a cutoff line appearing in the chat window. [[#17025](https://github.com/OpenRA/OpenRA/pull/17025)]
-* Fixed a harvester-related crash. [[#17045](https://github.com/OpenRA/OpenRA/pull/17045)]
+* Fixed a rare crash when harvesting resources. [[#17045](https://github.com/OpenRA/OpenRA/pull/17045)]
 * Fixed a veterancy-related crash. [[#17178](https://github.com/OpenRA/OpenRA/pull/17178)]
-* Fixed a crash with dead cargo. [[#17016](https://github.com/OpenRA/OpenRA/pull/17016)]
-* Fixed a crash with dead transport. [[#17143](https://github.com/OpenRA/OpenRA/pull/17143)]
-* Fixed crashes when loading a saved game. [[#17060](https://github.com/OpenRA/OpenRA/pull/17060), [#17179](https://github.com/OpenRA/OpenRA/pull/17179)]
-* Fixed player viewport position saving for non-spectators. [[#17068](https://github.com/OpenRA/OpenRA/pull/17068)]
-* Fixed several pathfinder/movement issues. [[#17114](https://github.com/OpenRA/OpenRA/pull/17114), [#17133](https://github.com/OpenRA/OpenRA/pull/17133), [#17223](https://github.com/OpenRA/OpenRA/pull/17223)]
-* Added Oil Derrick count to the economy statistics. [[#17022](https://github.com/OpenRA/OpenRA/pull/17022)]
-* Renamed $/min to Earnings and increased graph update rate. [[#17055](https://github.com/OpenRA/OpenRA/pull/17055)]
+* Fixed crashes caused by dead units in transports. [[#17016](https://github.com/OpenRA/OpenRA/pull/17016)]
+* Fixed a crash caused by dead transports. [[#17143](https://github.com/OpenRA/OpenRA/pull/17143)]
+* Fixed crashes when loading saved games. [[#17060](https://github.com/OpenRA/OpenRA/pull/17060), [#17179](https://github.com/OpenRA/OpenRA/pull/17179)]
+* Fixed player viewport position not being restored when loading a saved game. [[#17068](https://github.com/OpenRA/OpenRA/pull/17068)]
+* Fixed several pathfinder/movement issues. [[#17114](https://github.com/OpenRA/OpenRA/pull/17114), [#17135](https://github.com/OpenRA/OpenRA/pull/17135), [#17133](https://github.com/OpenRA/OpenRA/pull/17133), [#17223](https://github.com/OpenRA/OpenRA/pull/17223)]
 * Fixed a crash when switching mods on Linux. [[#17167](https://github.com/OpenRA/OpenRA/pull/17167)]
 * Improved performance. [[#17032](https://github.com/OpenRA/OpenRA/pull/17032), [#17159](https://github.com/OpenRA/OpenRA/pull/17159)]
-* Improved the new hotkey remapping panel in the game settings. [[#17079](https://github.com/OpenRA/OpenRA/pull/17079), [#17161](https://github.com/OpenRA/OpenRA/pull/17161)]
 * Improved the logic that controls unit behaviour. [[#17187](https://github.com/OpenRA/OpenRA/pull/17187), [#17235](https://github.com/OpenRA/OpenRA/pull/17235), [#17257](https://github.com/OpenRA/OpenRA/pull/17257)]
 * Prevent users from selecting a directional target outside the map. [[#17075](https://github.com/OpenRA/OpenRA/pull/17075)]
 * Changed the default edge scroll speed to `medium scroll speed`. [[#17206](https://github.com/OpenRA/OpenRA/pull/17206)]
 
 ### Red Alert
 
-* Removed duplicate `Selectable` trait on Fake Tent. [[#17035](https://github.com/OpenRA/OpenRA/pull/17035)]
-* Removed IronCurtainable from RA aircraft. [[#17061](https://github.com/OpenRA/OpenRA/pull/17061)]
-* Fixed mines not getting auto-targeted in Attack Anything stance. [[#17146](https://github.com/OpenRA/OpenRA/pull/17146)]
+* Fixed aircraft being targetable with the Iron Curtain. [[#17061](https://github.com/OpenRA/OpenRA/pull/17061)]
 * Fixed Chrono and Stealth tanks building faster then they should. [[#17147](https://github.com/OpenRA/OpenRA/pull/17147)]
-* Fixed Thief vehicle capturing not working correctly. [[#17189](https://github.com/OpenRA/OpenRA/pull/17189)]
+* Fixed Thief vehicle capturing. [[#17189](https://github.com/OpenRA/OpenRA/pull/17189)]
 * Fixed errors in the zombie sequences and artwork. [[#17225](https://github.com/OpenRA/OpenRA/pull/17225)]
 * Mission changes: 
   * Fixed potential crashes and freezes in some missions. [[#17065](https://github.com/OpenRA/OpenRA/pull/17065), [#17205](https://github.com/OpenRA/OpenRA/pull/17205)]
@@ -49,7 +43,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * Tesla coil range reduced from 8.5 to 8 cells
   * Badger bomber speed increased from 149 to 180 
   * Mig attack-pass length reduced
-
+  * Allow units in Attack Anything stance to auto-target mines. [[#17146](https://github.com/OpenRA/OpenRA/pull/17146)]
 ### Tiberian Dawn
 
 * Fixed harvesters idling in some missions. [[#17169](https://github.com/OpenRA/OpenRA/pull/17169)]
@@ -60,6 +54,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### Engine and Modding
 
+* Improved the new hotkey remapping panel in the game settings. [[#17079](https://github.com/OpenRA/OpenRA/pull/17079), [#17161](https://github.com/OpenRA/OpenRA/pull/17161)]
 * Fixed multiple `Crushable` traits on an actor not working. [[#17037](https://github.com/OpenRA/OpenRA/pull/17037)]
 * Allow carryall pickup orders on deployed vehicles. [[#17254](https://github.com/OpenRA/OpenRA/pull/17254)]
 
