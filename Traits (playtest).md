@@ -1,4 +1,4 @@
-This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20190825 of OpenRA.
+This documentation is aimed at modders. It displays all traits with default values and developer commentary. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20191021 of OpenRA.
 
 * [OpenRA.Mods.Cnc.Traits](#openramodscnctraits)
   * [AttackLeap](#attackleap)
@@ -346,6 +346,7 @@ This documentation is aimed at modders. It displays all traits with default valu
   * [Transforms](#transforms)
   * [TunnelEntrance](#tunnelentrance)
   * [Turreted](#turreted)
+  * [UpdatesDerrickCount](#updatesderrickcount)
   * [Valued](#valued)
   * [Voiced](#voiced)
   * [Wanders](#wanders)
@@ -2564,6 +2565,7 @@ Grants a condition when a deploy order is issued.Can be paused with the granted 
 <tr><td>UndeploySounds</td><td></td><td>Collection of String</td><td>Play a randomly selected sound from this list when undeploying. </td></tr>
 <tr><td>SkipMakeAnimation</td><td>False</td><td>Boolean</td><td>Skip make/deploy animation? </td></tr>
 <tr><td>UndeployOnMove</td><td>False</td><td>Boolean</td><td>Undeploy before the actor tries to move? </td></tr>
+<tr><td>UndeployOnPickup</td><td>False</td><td>Boolean</td><td>Undeploy before the actor is picked up by a Carryall? </td></tr>
 <tr><td>Voice</td><td>Action</td><td>String</td><td></td></tr>
 <tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
@@ -4840,6 +4842,9 @@ Requires trait: [`BodyOrientation`](#bodyorientation).
 <tr><td>PauseOnCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to pause this trait. </td></tr>
 <tr><td>RequiresCondition</td><td></td><td>BooleanExpression</td><td>Boolean expression defining the condition to enable this trait. </td></tr>
 </table>
+
+### UpdatesDerrickCount
+Tag trait for updating the 'Oil Derrick' count economy statistic.
 
 ### Valued
 How much the unit is worth.
