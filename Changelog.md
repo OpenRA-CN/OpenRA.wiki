@@ -45,6 +45,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * Badger bomber speed increased from 149 to 180 
   * Mig attack-pass length reduced
   * Allow units in Attack Anything stance to auto-target mines. [[#17146](https://github.com/OpenRA/OpenRA/pull/17146)]
+
 ### Tiberian Dawn
 
 * Fixed harvesters idling in some missions. [[#17169](https://github.com/OpenRA/OpenRA/pull/17169)]
