@@ -37,4 +37,4 @@ From a terminal in the OpenRA source directory:
 * `make dependencies` will download and copy necessary mono/.NET libraries to the working directory.  It will also identify and configure the path to your system Lua library.
 * Build the source with `make all`
 * If you want to play online you must run `make version` to set the in-game version string.  This step is not required if you download the source tarball.
-* Run the game with `launch-game.sh`
+* Run the game with `launch-game.sh`. You can also use the [MonoDevelop IDE](https://www.monodevelop.com/) to edit, build and debug much like Visual Studio.
