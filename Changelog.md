@@ -1,5 +1,12 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+**Next Playtest**
+-------------------------
+
+### Packaging
+
+* Fixed the x64 release not being installed into the correct Program Files folder on Windows. [[#17288](https://github.com/OpenRA/OpenRA/pull/17288)]
+
 **Playtest 20191021**
 -------------------------
 
