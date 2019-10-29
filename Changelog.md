@@ -3,6 +3,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Next Playtest**
 -------------------------
 
+### Gameplay Improvements 
+
+* Fixed EjectOnDeath pilot spawning. [[#17287](https://github.com/OpenRA/OpenRA/pull/17287)]
+
 ### Packaging
 
 * Fixed the x64 release not being installed into the correct Program Files folder on Windows. [[#17288](https://github.com/OpenRA/OpenRA/pull/17288)]
