@@ -3,9 +3,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Next Playtest**
 -------------------------
 
-### Gameplay Improvements 
+### UI and Gameplay Improvements 
 
 * Fixed EjectOnDeath pilot spawning. [[#17287](https://github.com/OpenRA/OpenRA/pull/17287)]
+* Fixed several issues with left-mouse orders. [[#17291](https://github.com/OpenRA/OpenRA/pull/17291)]
 
 ### Packaging
 
