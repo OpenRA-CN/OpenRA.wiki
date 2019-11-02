@@ -1,12 +1,8 @@
-The official repository is http://github.com/OpenRA/OpenRA. It has three or four branches:
+The official repository is http://github.com/OpenRA/OpenRA. It has two or three branches:
 
-* master: Points to the most recent public release.
-
-* next: This is the integration branch that points at the latest playtest build.  This will become the next release once we are happy with it.
-
-* prep-YYMM: This is the stabilization branch used for preparing new releases. Playtests and releases will be tagged on this branch and the copied to next or master accordingly. If there is currently no stabilization happening, this branch might not exist.
-
-* bleed: This is the integration branch which will become the next playtest. Patches should be written against this branch.
+* bleed: This is the main development branch from which the next release (and playtest preceeding it) will be based. Patches should be written against this branch.
+* prep-YYMM: This is the stabilization branch used for preparing new releases. Playtests and releases will be tagged on this branch. If there is currently no stabilization happening, this branch might not exist.
+* master *(obsolete)*: Points to the most recent public release. Tags from the [releases](https://github.com/OpenRA/OpenRA/releases) page should be preferred.
 
 See the [[Development Process]] documentation for instructions.
 
