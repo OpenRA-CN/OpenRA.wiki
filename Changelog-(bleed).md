@@ -12,6 +12,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed rendering logic. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996), [#17026](https://github.com/OpenRA/OpenRA/pull/17026), [#17042](https://github.com/OpenRA/OpenRA/pull/17042), [#16984](https://github.com/OpenRA/OpenRA/pull/16984), [#17095](https://github.com/OpenRA/OpenRA/pull/17095)]
 * Make nudger and locomotor cache aware of temporary immovable units. [[#17131](https://github.com/OpenRA/OpenRA/pull/17131)]
 * Prevent showing wall connections in unexplored terrain. [[#17233](https://github.com/OpenRA/OpenRA/pull/17233)]
+* Prevent chronoshifting an empty selection. [[#17166](https://github.com/OpenRA/OpenRA/pull/17166)]
 
 ### Red Alert
 * Restructured icon order on building tab. [[#16958](https://github.com/OpenRA/OpenRA/pull/16958)]
