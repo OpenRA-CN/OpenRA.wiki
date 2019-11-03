@@ -13,6 +13,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Make nudger and locomotor cache aware of temporary immovable units. [[#17131](https://github.com/OpenRA/OpenRA/pull/17131)]
 * Prevent showing wall connections in unexplored terrain. [[#17233](https://github.com/OpenRA/OpenRA/pull/17233)]
 * Prevent chronoshifting an empty selection. [[#17166](https://github.com/OpenRA/OpenRA/pull/17166)]
+* Cache IPathFinder in Mobile at creation. [[#17281](https://github.com/OpenRA/OpenRA/pull/17281)]
 
 ### Red Alert
 * Restructured icon order on building tab. [[#16958](https://github.com/OpenRA/OpenRA/pull/16958)]
