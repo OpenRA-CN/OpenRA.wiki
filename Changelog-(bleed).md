@@ -43,3 +43,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added option for airlift to arrive from player baseline. [[#16595](https://github.com/OpenRA/OpenRA/pull/16595)]
 * Added support for placing pluggables at a free spot when clicking anywhere on the target actor. [[#17215](https://github.com/OpenRA/OpenRA/pull/17215)]
 * Added UseResourceStorage trait to CashTrickler. [[#17239](https://github.com/OpenRA/OpenRA/pull/17239)]
+* Add PlaceDefenseTowardsEnemyChance trait to BaseBuilderBotModule. [[#17236](https://github.com/OpenRA/OpenRA/pull/17236)]
