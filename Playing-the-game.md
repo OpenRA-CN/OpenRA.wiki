@@ -1,4 +1,4 @@
-The best way to learn how to play this game is by watching recorded games. Analyzing replays is a great way to analyze mistakes. There are also some basic strategy guides to get started:
+The bist way to learn how to play this game is by watching recorded games. Analyzing replays is a great way to analyze mistakes. There are also some basic strategy guides to get started:
 
 * [Red Alert mod](https://github.com/OpenRA/OpenRA/wiki/The-New-Players-Guide-to-OpenRA)
 * [Tiberian Dawn mod](https://github.com/OpenRA/OpenRA/wiki/Tiberian-Dawn-Strategy-Guide)
