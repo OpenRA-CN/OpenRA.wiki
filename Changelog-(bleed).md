@@ -40,6 +40,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Cleaned up internal usage of CancelActivity. [[#17020](https://github.com/OpenRA/OpenRA/pull/17020)]
 * Renamed FlyCircle to FlyIdle and made it tick TickIdle. [[#16797](https://github.com/OpenRA/OpenRA/pull/16797)]
 * Implemented IEquatable on structs. [[#17088](https://github.com/OpenRA/OpenRA/pull/17088)]
+* Added `GrantPermanently` option to `GrantCondition`. [[#17305](https://github.com/OpenRA/OpenRA/pull/17305)]
 * Added lua exception when setting an owner to null/nil. [[#17163](https://github.com/OpenRA/OpenRA/pull/17163)]
 * Added option for airlift to arrive from player baseline. [[#16595](https://github.com/OpenRA/OpenRA/pull/16595)]
 * Added support for placing pluggables at a free spot when clicking anywhere on the target actor. [[#17215](https://github.com/OpenRA/OpenRA/pull/17215)]
