@@ -5,8 +5,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### General Improvements
 
-* Fixed AI endlessly shooting at (dead) frozen actors. [[#17298](https://github.com/OpenRA/OpenRA/pull/17298)]
-* Fixed the AI always deploying new MCVs needlessly within build distance. [[#17276](https://github.com/OpenRA/OpenRA/pull/17276)]
 * Fixed actors returning fire at invisible attackers. [[#17150](https://github.com/OpenRA/OpenRA/pull/17150)]
 * Fixed harvesters getting stuck in gridlock by allowing units to give way. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408)]
 * Allowed minefields to start and end on occupied cells. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019)]
@@ -16,6 +14,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Prevent showing wall connections in unexplored terrain. [[#17233](https://github.com/OpenRA/OpenRA/pull/17233)]
 * Prevent chronoshifting an empty selection. [[#17166](https://github.com/OpenRA/OpenRA/pull/17166)]
 * Improved performance. [[#16752](https://github.com/OpenRA/OpenRA/pull/16752), [#17005](https://github.com/OpenRA/OpenRA/pull/17005), [#17281](https://github.com/OpenRA/OpenRA/pull/17281)]
+* AI improvements:
+  * Fixed units endlessly shooting at (dead) frozen actors. [[#17298](https://github.com/OpenRA/OpenRA/pull/17298)]
+  * Fixed new MCVs always being deploying needlessly within build distance. [[#17276](https://github.com/OpenRA/OpenRA/pull/17276)]
+  * Fixed naval units being including in ground attack forces. [[#17309](https://github.com/OpenRA/OpenRA/pull/17309)]
 
 ### Red Alert
 * Restructured icon order on building tab. [[#16958](https://github.com/OpenRA/OpenRA/pull/16958)]
