@@ -7,6 +7,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Fixed actors returning fire at invisible attackers. [[#17150](https://github.com/OpenRA/OpenRA/pull/17150)]
 * Fixed harvesters getting stuck in gridlock by allowing units to give way. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408)]
+* Added a fall-back to prevent a crash when audio (OpenAL) initialisation fails. [[#17245](https://github.com/OpenRA/OpenRA/pull/17245)]
 * Allowed minefields to start and end on occupied cells. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019)]
 * Updated to OpenGL 3.2 / OpenGL ES 3.0 [[#17010](https://github.com/OpenRA/OpenRA/pull/17010)]
 * Changed rendering logic. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996), [#17026](https://github.com/OpenRA/OpenRA/pull/17026), [#17042](https://github.com/OpenRA/OpenRA/pull/17042), [#16984](https://github.com/OpenRA/OpenRA/pull/16984), [#17095](https://github.com/OpenRA/OpenRA/pull/17095)]
