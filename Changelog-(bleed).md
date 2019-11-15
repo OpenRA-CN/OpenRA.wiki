@@ -40,6 +40,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed incorrect sequence frame amount checks when using Stride. [[#16767](https://github.com/OpenRA/OpenRA/pull/16767)]
 * Fixed multiple (enabled) RejectsOrders traits not working as intended. [[#16737](https://github.com/OpenRA/OpenRA/pull/16737)]
 * Changed boolean parsing to only accept 'true/false', not 'yes/no'. [[#17196](https://github.com/OpenRA/OpenRA/pull/17196)]
+* Removed pathfinding CellCost constants, exposed A* weight value. [[#17274](https://github.com/OpenRA/OpenRA/pull/17274)]
 * Unhardcoded targeted landing facing for non-VTOLs. [[#17231](https://github.com/OpenRA/OpenRA/pull/17231)]
 * Refactored internal warhead code (WIP). [[#16994](https://github.com/OpenRA/OpenRA/pull/16994)]
 * Cleaned up internal usage of CancelActivity. [[#17020](https://github.com/OpenRA/OpenRA/pull/17020)]
