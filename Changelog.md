@@ -5,7 +5,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### UI and Gameplay Improvements 
 
-* Fixed EjectOnDeath pilot spawning. [[#17287](https://github.com/OpenRA/OpenRA/pull/17287)]
+* Fixed EjectOnDeath pilot spawning. [[#17287](https://github.com/OpenRA/OpenRA/pull/17287), [#17342](https://github.com/OpenRA/OpenRA/pull/17342)]
 * Fixed several issues with left-mouse orders. [[#17291](https://github.com/OpenRA/OpenRA/pull/17291)]
 * Fixed infantry failing to dodge crushes. [[#17292](https://github.com/OpenRA/OpenRA/pull/17292)]
 * Changed force-moving helicopters to hovering overhead instead of landing. [[#17263](https://github.com/OpenRA/OpenRA/pull/17263)]
