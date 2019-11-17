@@ -26,7 +26,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Added a time limit lobby option. [[#16317](https://github.com/OpenRA/OpenRA/pull/16317), [#16926](https://github.com/OpenRA/OpenRA/pull/16926)]
 * Added a new hotkey remapping panel to the game settings. [[#15996](https://github.com/OpenRA/OpenRA/pull/15996), [#16552](https://github.com/OpenRA/OpenRA/pull/16552), [#16744](https://github.com/OpenRA/OpenRA/pull/16744), [#16744](https://github.com/OpenRA/OpenRA/pull/16744), [#16816](https://github.com/OpenRA/OpenRA/pull/16816), [#17079](https://github.com/OpenRA/OpenRA/pull/17079), [#17161](https://github.com/OpenRA/OpenRA/pull/17161)]
 * Added unit selection hotkey (Q, W, double-click) support for spectators. [[#15813](https://github.com/OpenRA/OpenRA/pull/15813)]
-* Added new selection modifiers (Ctrl and Alt) to select all units in area and support nits in area [[#15839](https://github.com/OpenRA/OpenRA/pull/15839), [#16746](https://github.com/OpenRA/OpenRA/pull/16746)]
+* Added new selection modifiers (Ctrl and Alt) to select all units and support units in the selected area. [[#15839](https://github.com/OpenRA/OpenRA/pull/15839), [#16746](https://github.com/OpenRA/OpenRA/pull/16746)]
 * Added a new hotkey option (unbound by default) to quickly remove units from control groups. [[#15990](https://github.com/OpenRA/OpenRA/pull/15990)]
 * Added a new spectator UI. [[#16406](https://github.com/OpenRA/OpenRA/pull/16406), [#16583](https://github.com/OpenRA/OpenRA/pull/16583), [#16589](https://github.com/OpenRA/OpenRA/pull/16589), [#16622](https://github.com/OpenRA/OpenRA/pull/16622), [#16702](https://github.com/OpenRA/OpenRA/pull/16702), [#16749](https://github.com/OpenRA/OpenRA/pull/16749), [#16832](https://github.com/OpenRA/OpenRA/pull/16832), [#16939](https://github.com/OpenRA/OpenRA/pull/16939), [#16858](https://github.com/OpenRA/OpenRA/pull/16858), [#17003](https://github.com/OpenRA/OpenRA/pull/17003), [#17022](https://github.com/OpenRA/OpenRA/pull/17022), [#17055](https://github.com/OpenRA/OpenRA/pull/17055), [#17182](https://github.com/OpenRA/OpenRA/pull/17182), [#17188](https://github.com/OpenRA/OpenRA/pull/17188)]
 * Fixed a crash when an actor dies while in a transport. [[#16295](https://github.com/OpenRA/OpenRA/pull/16295), [#16358](https://github.com/OpenRA/OpenRA/pull/16358)]
@@ -63,20 +63,20 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Removed veterancy symbols from the shellmap. [[#16314](https://github.com/OpenRA/OpenRA/pull/16314)]
 * Removed player radar/minimap color from walls. [[#16980](https://github.com/OpenRA/OpenRA/pull/16980)]
 * Mission changes:
-  * Added new Counterstrike missions "Sarin Gas 2: Down Under" and "Top o' the World". [[#15952](https://github.com/OpenRA/OpenRA/pull/15952), [#16167](https://github.com/OpenRA/OpenRA/pull/16167)]
-  * Fixed dogs not being buildable on Fort Lonestar. [[#16561](https://github.com/OpenRA/OpenRA/pull/16561)]
-  * Fixed a scripting error if Tanya is rescued without capturing the truck in allied mission 5a. [[#16859](https://github.com/OpenRA/OpenRA/pull/16859)]
-  * Fixed "Sarin Gas: Crackdown" not ending after losing all units. [[#16544](https://github.com/OpenRA/OpenRA/pull/16544)]
-  * Removed unsolvable cash steal objectives from allied missions 6a/6b. [[#16426](https://github.com/OpenRA/OpenRA/pull/16426)]
+  * Added new Counterstrike missions `Sarin Gas 2: Down Under` and `Top o' the World`. [[#15952](https://github.com/OpenRA/OpenRA/pull/15952), [#16167](https://github.com/OpenRA/OpenRA/pull/16167)]
+  * Fixed dogs not being buildable on `Fort Lonestar`. [[#16561](https://github.com/OpenRA/OpenRA/pull/16561)]
+  * Fixed a scripting error if Tanya is rescued without capturing the truck in `Tanya's Tale`. [[#16859](https://github.com/OpenRA/OpenRA/pull/16859)]
+  * Fixed `Sarin Gas: Crackdown` not ending after losing all units. [[#16544](https://github.com/OpenRA/OpenRA/pull/16544)]
+  * Removed unsolvable cash steal objectives from allied missions 6a/6b (`Cripple Iron Curtain Reasearch`). [[#16426](https://github.com/OpenRA/OpenRA/pull/16426)]
   * Clarified mission objectives on `Infiltration` mission. [[#16178](https://github.com/OpenRA/OpenRA/pull/16178)]
   * Improved mission failure trigger on `Monster Tank Madness` mission. [[#16177](https://github.com/OpenRA/OpenRA/pull/16177)]
   * Fixed potential crashes and freezes in some missions. [[#17065](https://github.com/OpenRA/OpenRA/pull/17065), [#17205](https://github.com/OpenRA/OpenRA/pull/17205)]
-  * Fixed idling MiGs on 'Intervention'. [[#17030](https://github.com/OpenRA/OpenRA/pull/17030)]
-  * Fixed idling harvesters and a bug on 'Infiltration'. [[#17174](https://github.com/OpenRA/OpenRA/pull/17174)]
-  * Fixed bug in Soviet05 mission. [[#17122](https://github.com/OpenRA/OpenRA/pull/17122), [#17124](https://github.com/OpenRA/OpenRA/pull/17124)]
-  * Fixed mission failure in Sarin Gas 1 when a truck is destroyed by a mine near the exit. [[#16841](https://github.com/OpenRA/OpenRA/pull/16841)]
-  * Changed difficulty on Allies06b. [[#17226](https://github.com/OpenRA/OpenRA/pull/17226)]
-* <a name="ra-balance-changes"></a>Balance changes:  [[#16803](https://github.com/OpenRA/OpenRA/pull/16803), [#17077](https://github.com/OpenRA/OpenRA/pull/17077), [#17147](https://github.com/OpenRA/OpenRA/pull/17147)]
+  * Fixed idling MiGs on `Intervention`. [[#17030](https://github.com/OpenRA/OpenRA/pull/17030)]
+  * Fixed idling harvesters and a bug on `Infiltration`. [[#17174](https://github.com/OpenRA/OpenRA/pull/17174)]
+  * Fixed bug in `Distant Thunder`. [[#17122](https://github.com/OpenRA/OpenRA/pull/17122), [#17124](https://github.com/OpenRA/OpenRA/pull/17124)]
+  * Fixed mission failure in `Sarin Gas 1` when a truck is destroyed by a mine near the exit. [[#16841](https://github.com/OpenRA/OpenRA/pull/16841)]
+  * Changed difficulty on Allies06b (`Cripple Iron Curtain Reasearch`). [[#17226](https://github.com/OpenRA/OpenRA/pull/17226)]
+* <a name="ra-balance-changes"></a>Balance changes:  [[#16803](https://github.com/OpenRA/OpenRA/pull/16803), [#17077](https://github.com/OpenRA/OpenRA/pull/17077), [#17147](https://github.com/OpenRA/OpenRA/pull/17147), [[#16734](https://github.com/OpenRA/OpenRA/pull/16734)], [[#17146](https://github.com/OpenRA/OpenRA/pull/17146)], [[#16514](https://github.com/OpenRA/OpenRA/pull/16514)], [[#16745](https://github.com/OpenRA/OpenRA/pull/16745)], [[#16795](https://github.com/OpenRA/OpenRA/pull/16795)]]
   * Changed unit veterancy:
     * Removed accuracy improvements
     * Changed Elite health regeneration to 5% every 4 seconds
@@ -101,11 +101,11 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * Badger bomber speed increased from 149 to 180 
   * Mig attack-pass length reduced
   * Parabomb fall speed halved to compensate for the directional targeting
-  * Added Fake Allied Barracks to France. [[#16734](https://github.com/OpenRA/OpenRA/pull/16734)]
-  * Changed units in Attack Anything stance to auto-target mines. [[#17146](https://github.com/OpenRA/OpenRA/pull/17146)]
-  * Changed Mines to not damage each other when detonating. [[#16514](https://github.com/OpenRA/OpenRA/pull/16514)]
-  * Changed Construction Yard cost to be equal to the MCV. [[#16745](https://github.com/OpenRA/OpenRA/pull/16745)]
-  * Changed Heavy Tank cannon burst delay to be equal to the Mammoth Tank. [[#16795](https://github.com/OpenRA/OpenRA/pull/16795)]
+  * Added Fake Allied Barracks to France
+  * Changed units in Attack Anything stance to auto-target mines
+  * Changed Mines to not damage each other when detonating
+  * Changed Construction Yard cost to be equal to the MCV
+  * Changed Heavy Tank cannon burst delay to be equal to the Mammoth Tank
 
 
 ### Tiberian Dawn
