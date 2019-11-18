@@ -82,16 +82,15 @@ This is the changelog for the **next stable release**. The [[changelog for the d
     * Changed Elite health regeneration to 5% every 4 seconds
     * Ranks are now visible to all players
   * Reduced production speed bonus from high-tech units (Mammoth Tank, Tesla Tank, Mobile Gap Generator, Mobile Radar Jammer, Chrono Tank, Phase Transport, MiG, Longbow, Missile Submarine, Cruiser)
-  * Changed cloaked units (Thief, Camo Pillbox, Phase Transport) to be detected by Infantry (1 cell radius) and defenses (6 cell radius)
+  * Changed cloaked units (Thief, Camo Pillbox, Phase Transport) to be detected by Infantry (1 cell radius) and anti-ground defenses (6 cell radius). Detection removed from all other units and structures
   * Phase Transport cost from 1350 to 1000, health from 30000 to 35000
   * APC health from 30000 to 35000
   * Mobile Flak Speed from 128 to 118, removed ability to shoot over walls at ground-based targets
   * Tesla Tank health from 45000 to 40000
   * Mammoth Tank missile range reduced from 8 to 6.5 cells, vision reduced from 7 to 6 cells
   * Thief prerequisites changed from Service Depot to Radar
-  * Light Tank weapon range increased from 4 to 4.75 cells
+  * Light Tank weapon range increased from 4 to 4.75 cells. Speed reduced from 128 to 118
   * Ranger light-armor damage reduced by 10%
-  * Light tank speed reduced from 128 to 118
   * Tesla coil range reduced from 8.5 to 8 cells
   * Spy regained the ability to steal money from refineries
   * Kennel cost raised from 100 to 200
@@ -102,7 +101,6 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * Mig attack-pass length reduced
   * Parabomb fall speed halved to compensate for the directional targeting
   * Added Fake Allied Barracks to France
-  * Changed units in Attack Anything stance to auto-target mines
   * Changed Mines to not damage each other when detonating
   * Changed Construction Yard cost to be equal to the MCV
   * Changed Heavy Tank cannon burst delay to be equal to the Mammoth Tank
