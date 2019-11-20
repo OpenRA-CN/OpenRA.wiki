@@ -9,6 +9,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * [[Changelog]]
   * [[development branch|Changelog (bleed)]]
   * [[historical|Historical Changelogs]]
+  * [[historical (2015 and older)|Historical Changelogs (2015 and older)]]
 
 ### Community Resources
 
