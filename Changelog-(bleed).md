@@ -8,6 +8,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed potential crash in Carryall logic. [[#17353](https://github.com/OpenRA/OpenRA/pull/17353)]
 * Fixed minimap showing resources being harvested even if not revealed. [[#17076](https://github.com/OpenRA/OpenRA/pull/17076)]
 * Fixed actors returning fire at invisible attackers. [[#17150](https://github.com/OpenRA/OpenRA/pull/17150)]
+* Fixed AI spamming deploy orders on new MCVs. [[#17321](https://github.com/OpenRA/OpenRA/pull/17321)]
 * Fixed harvesters getting stuck in gridlock by allowing units to give way. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408)]
 * Added a fall-back to prevent a crash when audio (OpenAL) initialisation fails. [[#17245](https://github.com/OpenRA/OpenRA/pull/17245)]
 * Allowed minefields to start and end on occupied cells. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019)]
