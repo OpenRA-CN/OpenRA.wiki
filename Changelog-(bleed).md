@@ -46,6 +46,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Refactored internal warhead code (WIP). [[#16994](https://github.com/OpenRA/OpenRA/pull/16994)]
 * Cleaned up internal usage of CancelActivity. [[#17020](https://github.com/OpenRA/OpenRA/pull/17020)]
 * Renamed FlyCircle to FlyIdle and made it tick TickIdle. [[#16797](https://github.com/OpenRA/OpenRA/pull/16797)]
+* Replaced look-up methods in `AmmoPool` with properties. [[#17255](https://github.com/OpenRA/OpenRA/pull/17255)]
 * Implemented IEquatable on structs. [[#17088](https://github.com/OpenRA/OpenRA/pull/17088)]
 * Implemented `GrantPrerequisiteChargeDrainPower` logic. [[#16347](https://github.com/OpenRA/OpenRA/pull/16347)]
 * Added `GrantPermanently` option to `GrantCondition`. [[#17305](https://github.com/OpenRA/OpenRA/pull/17305)]
