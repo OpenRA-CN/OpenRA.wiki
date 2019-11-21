@@ -22,6 +22,8 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Fixed units endlessly shooting at (dead) frozen actors. [[#17298](https://github.com/OpenRA/OpenRA/pull/17298)]
   * Fixed new MCVs always being deploying needlessly within build distance. [[#17276](https://github.com/OpenRA/OpenRA/pull/17276)]
   * Fixed naval units being including in ground attack forces. [[#17309](https://github.com/OpenRA/OpenRA/pull/17309)]
+* Let Mobile's CanEnterCell consider ToSubCell. [[#17222](https://github.com/OpenRA/OpenRA/pull/17222)]
+
 
 ### Red Alert
 * Restructured icon order on building tab. [[#16958](https://github.com/OpenRA/OpenRA/pull/16958)]
