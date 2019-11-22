@@ -2,7 +2,7 @@ If you just want to run a pre-built version of the code, see [[Installation]].
 
 You can download the OpenRA source code either from the Releases page (we suggest using the `-source.tar.bz2`, which are pre-configured with the correct in-game version strings), or using Git.  If you want to modify OpenRA and share your changes with others then we strongly recommend that you follow the instructions in the [contributing guide](https://github.com/OpenRA/OpenRA/wiki/Contributing) to fetch OpenRA using Git.  If you just want to play OpenRA, the tarballs provide a lower barrier to entry.
 
-If you have an old Git version downloaded and make all returns errors, execute make dependencies to fix those (#16370).
+If you have an old Git version downloaded and `make all` returns errors, execute `make clean` first to fix those ([#16370](https://github.com/OpenRA/OpenRA/issues/16370)).
 
 ### Windows
 
