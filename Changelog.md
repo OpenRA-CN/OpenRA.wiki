@@ -1,5 +1,13 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+**Next Release**
+-------------------------
+
+### Red Alert
+
+* Fixed fire on trees having the wrong palette in the desert tileset. [[#17372](https://github.com/OpenRA/OpenRA/pull/17372)]
+
+
 **Release 20191117**
 -------------------------
 
