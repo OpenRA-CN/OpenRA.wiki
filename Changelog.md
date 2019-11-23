@@ -7,6 +7,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed actors returning fire at invisible attackers. [[#17150](https://github.com/OpenRA/OpenRA/pull/17150)]
 * Prevent chronoshifting an empty selection. [[#17166](https://github.com/OpenRA/OpenRA/pull/17166)]
+* Prevent showing wall connections in unexplored terrain. [[#17233](https://github.com/OpenRA/OpenRA/pull/17233)]
 
 ### Red Alert
 
