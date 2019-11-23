@@ -14,15 +14,11 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed rendering logic. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996), [#17026](https://github.com/OpenRA/OpenRA/pull/17026), [#17042](https://github.com/OpenRA/OpenRA/pull/17042), [#16984](https://github.com/OpenRA/OpenRA/pull/16984), [#17095](https://github.com/OpenRA/OpenRA/pull/17095)]
 * Make nudger and locomotor cache aware of temporary immovable units. [[#17131](https://github.com/OpenRA/OpenRA/pull/17131)]
 * Improved performance. [[#16752](https://github.com/OpenRA/OpenRA/pull/16752), [#17005](https://github.com/OpenRA/OpenRA/pull/17005), [#17281](https://github.com/OpenRA/OpenRA/pull/17281)]
-* AI improvements:
-  * Fixed units endlessly shooting at (dead) frozen actors. [[#17298](https://github.com/OpenRA/OpenRA/pull/17298)]
-  * Fixed new MCVs always being deploying needlessly within build distance. [[#17276](https://github.com/OpenRA/OpenRA/pull/17276)]
-  * Fixed AI spamming deploy orders on new MCVs. [[#17321](https://github.com/OpenRA/OpenRA/pull/17321)]
-  * Fixed naval units being included in ground attack forces. [[#17309](https://github.com/OpenRA/OpenRA/pull/17309)]
 * Let Mobile's CanEnterCell consider ToSubCell. [[#17222](https://github.com/OpenRA/OpenRA/pull/17222)]
 
 
 ### Red Alert
+
 * Fixed idle animations of the ants. [[#17232](https://github.com/OpenRA/OpenRA/pull/17232)]
 
 ### Map Editor
