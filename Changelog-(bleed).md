@@ -23,11 +23,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 
 ### Red Alert
-* Restructured icon order on building tab. [[#16958](https://github.com/OpenRA/OpenRA/pull/16958)]
 * Fixed idle animations of the ants. [[#17232](https://github.com/OpenRA/OpenRA/pull/17232)]
-
-### Dune 2000
-* Restructured icon order on building tab. [[#16966](https://github.com/OpenRA/OpenRA/pull/16966)]
 
 ### Map Editor
 
