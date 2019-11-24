@@ -17,7 +17,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### Red Alert
 
-* Fixed idle animations of the ants. [[#17232](https://github.com/OpenRA/OpenRA/pull/17232)]
+* Removed glitchy and unused alternate ant stand animations. [[#17232](https://github.com/OpenRA/OpenRA/pull/17232)]
 
 ### Map Editor
 
