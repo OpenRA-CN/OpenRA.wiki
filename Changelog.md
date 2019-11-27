@@ -17,6 +17,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ### Red Alert
 
 * Fixed fire on trees having the wrong palette in the desert tileset. [[#17372](https://github.com/OpenRA/OpenRA/pull/17372)]
+* Fixed Forward Commands still providing building radius while being captured. [[#17364](https://github.com/OpenRA/OpenRA/pull/17364)]
 * Restructured icon order on building tab. [[#16958](https://github.com/OpenRA/OpenRA/pull/16958)]
 
 ### Dune 2000
