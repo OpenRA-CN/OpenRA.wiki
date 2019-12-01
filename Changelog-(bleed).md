@@ -47,4 +47,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for placing pluggables at a free spot when clicking anywhere on the target actor. [[#17215](https://github.com/OpenRA/OpenRA/pull/17215)]
 * Added `UseResourceStorage` property to `CashTrickler`. [[#17239](https://github.com/OpenRA/OpenRA/pull/17239)]
 * Add `PlaceDefenseTowardsEnemyChance` property to `BaseBuilderBotModule`. [[#17236](https://github.com/OpenRA/OpenRA/pull/17236)]
-* Moved mod specific code to their own projects. [[#17357](https://github.com/OpenRA/OpenRA/pull/17357)]
+* Moved mod specific code to their own projects. [[#17357](https://github.com/OpenRA/OpenRA/pull/17357), [#17358](https://github.com/OpenRA/OpenRA/pull/17358)]
