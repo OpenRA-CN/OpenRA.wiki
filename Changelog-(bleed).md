@@ -36,6 +36,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed boolean parsing to only accept 'true/false', not 'yes/no'. [[#17196](https://github.com/OpenRA/OpenRA/pull/17196)]
 * Changed the server and world order protocol (increased version) to allow to send actor IDs within an order. [[#16999](https://github.com/OpenRA/OpenRA/pull/16999)]
 * Removed pathfinding CellCost constants, exposed A* weight value. [[#17274](https://github.com/OpenRA/OpenRA/pull/17274)]
+* Made `Parachutable` class public. [[#17426](https://github.com/OpenRA/OpenRA/pull/17426)]
 * Unhardcoded targeted landing facing for non-VTOLs. [[#17231](https://github.com/OpenRA/OpenRA/pull/17231)]
 * Refactored internal warhead code (WIP). [[#16994](https://github.com/OpenRA/OpenRA/pull/16994)]
 * Cleaned up internal usage of CancelActivity. [[#17020](https://github.com/OpenRA/OpenRA/pull/17020)]
