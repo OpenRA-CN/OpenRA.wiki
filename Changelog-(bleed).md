@@ -13,7 +13,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed rendering logic. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996), [#17026](https://github.com/OpenRA/OpenRA/pull/17026), [#17042](https://github.com/OpenRA/OpenRA/pull/17042), [#16984](https://github.com/OpenRA/OpenRA/pull/16984), [#17095](https://github.com/OpenRA/OpenRA/pull/17095)]
 * Make nudger and locomotor cache aware of temporary immovable units. [[#17131](https://github.com/OpenRA/OpenRA/pull/17131)]
 * Improved performance. [[#16752](https://github.com/OpenRA/OpenRA/pull/16752), [#17005](https://github.com/OpenRA/OpenRA/pull/17005), [#17281](https://github.com/OpenRA/OpenRA/pull/17281)]
-* Add priority levels to production exits. [[#17183](https://github.com/OpenRA/OpenRA/pull/17183)]
+* Added priority levels to production exits. [[#17183](https://github.com/OpenRA/OpenRA/pull/17183)]
+
 ### Red Alert
 
 * Removed glitchy and unused alternate ant stand animations. [[#17232](https://github.com/OpenRA/OpenRA/pull/17232)]
