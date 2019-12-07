@@ -52,3 +52,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `UseResourceStorage` property to `CashTrickler`. [[#17239](https://github.com/OpenRA/OpenRA/pull/17239)]
 * Add `PlaceDefenseTowardsEnemyChance` property to `BaseBuilderBotModule`. [[#17236](https://github.com/OpenRA/OpenRA/pull/17236)]
 * Moved mod specific code to their own projects. [[#17357](https://github.com/OpenRA/OpenRA/pull/17357), [#17358](https://github.com/OpenRA/OpenRA/pull/17358)]
+* Fixed crash in `--check-yaml ` utility command. [[#17203](https://github.com/OpenRA/OpenRA/pull/17203)]
