@@ -14,6 +14,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Make nudger and locomotor cache aware of temporary immovable units. [[#17131](https://github.com/OpenRA/OpenRA/pull/17131)]
 * Improved performance. [[#16752](https://github.com/OpenRA/OpenRA/pull/16752), [#17005](https://github.com/OpenRA/OpenRA/pull/17005), [#17281](https://github.com/OpenRA/OpenRA/pull/17281)]
 * Added priority levels to production exits. [[#17183](https://github.com/OpenRA/OpenRA/pull/17183)]
+* Added selection box changing color based on selection mode. [[#17365](https://github.com/OpenRA/OpenRA/pull/17365)]
 
 ### Red Alert
 
