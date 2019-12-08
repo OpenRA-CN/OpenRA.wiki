@@ -20,6 +20,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Removed glitchy and unused alternate ant stand animations. [[#17232](https://github.com/OpenRA/OpenRA/pull/17232)]
 
+### Tiberian Dawn
+
+* Cleaned up some notification definitions. [[#16815](https://github.com/OpenRA/OpenRA/pull/16815)]
+
 ### Map Editor
 
 * Fixed actors with no footprint not being copied and pasted. [[#16900](https://github.com/OpenRA/OpenRA/pull/16900)]
