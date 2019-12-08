@@ -25,6 +25,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### Tiberian Dawn
 
+* Removed stray "Hotkeys" label in the Input Settings panel. [[#17432](https://github.com/OpenRA/OpenRA/pull/17432)]
 * Restructured selection priorities. [[#16760](https://github.com/OpenRA/OpenRA/pull/16760)]
 
 ### Dune 2000
