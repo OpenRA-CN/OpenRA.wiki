@@ -39,6 +39,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Made `Parachutable` class public. [[#17426](https://github.com/OpenRA/OpenRA/pull/17426)]
 * Unhardcoded targeted landing facing for non-VTOLs. [[#17231](https://github.com/OpenRA/OpenRA/pull/17231)]
 * Refactored internal warhead code (WIP). [[#16994](https://github.com/OpenRA/OpenRA/pull/16994)]
+* Refactored renderer (WIP). [[#17308](https://github.com/OpenRA/OpenRA/pull/17308)]
 * Cleaned up internal usage of CancelActivity. [[#17020](https://github.com/OpenRA/OpenRA/pull/17020)]
 * Renamed FlyCircle to FlyIdle and made it tick TickIdle. [[#16797](https://github.com/OpenRA/OpenRA/pull/16797)]
 * Replaced look-up methods in `AmmoPool` with properties. [[#17255](https://github.com/OpenRA/OpenRA/pull/17255)]
