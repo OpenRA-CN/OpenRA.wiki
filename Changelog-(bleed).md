@@ -53,5 +53,5 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `CashTrickler`: Added `UseResourceStorage` field. [[#17239](https://github.com/OpenRA/OpenRA/pull/17239)]
    * `GrantCondition`: Added `GrantPermanently` field. [[#17305](https://github.com/OpenRA/OpenRA/pull/17305)]
    * `Parachutable`: Now supports subclassing by mods. [[#17426](https://github.com/OpenRA/OpenRA/pull/17426)]
-   * `ProductionAirdrop`: Added `BaselineSpawn` and `Facing` fields. [[#16595](https://github.com/OpenRA/OpenRA/pull/16595)]
+   * `ProductionAirdrop`: Added `BaselineSpawn` and `Facing` fields, `ActorType` is now a required field. [[#16595](https://github.com/OpenRA/OpenRA/pull/16595), [#17406](https://github.com/OpenRA/OpenRA/pull/17406)]
    * `RejectsOrders`: Improved support for simultaneously active traits. [[#16737](https://github.com/OpenRA/OpenRA/pull/16737)]
