@@ -37,6 +37,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed bot modules querying player actor before it is assigned. [[#17303](https://github.com/OpenRA/OpenRA/pull/17303)]
 * Fixed default preview/editor facing to be exactly south-west (96 instead of 92). [[#16754](https://github.com/OpenRA/OpenRA/pull/16754)]
 * Fixed incorrect sequence frame amount checks when using Stride. [[#16767](https://github.com/OpenRA/OpenRA/pull/16767)]
+* Fixed `ClonesProducedUnits` by adding `ProductionType` field. [[#17434](https://github.com/OpenRA/OpenRA/pull/17434)]
 * Changed boolean parsing to only accept 'true/false', not 'yes/no'. [[#17196](https://github.com/OpenRA/OpenRA/pull/17196)]
 * Changed the server and world order protocol (increased version) to allow to send actor IDs within an order. [[#16999](https://github.com/OpenRA/OpenRA/pull/16999)]
 * Removed pathfinding CellCost constants, exposed A* weight value. [[#17274](https://github.com/OpenRA/OpenRA/pull/17274)]
