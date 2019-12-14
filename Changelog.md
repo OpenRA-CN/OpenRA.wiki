@@ -35,6 +35,9 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Restructured icon order on building tab. [[#16966](https://github.com/OpenRA/OpenRA/pull/16966)]
 * Restructured selection priorities. [[#16760](https://github.com/OpenRA/OpenRA/pull/16760)]
 
+### Engine and Modding
+* Fixed crash in AutoTarget.HasValidTargetPriority. [[#17415](https://github.com/OpenRA/OpenRA/pull/17415)]
+
 **Release 20191117**
 -------------------------
 
