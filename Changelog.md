@@ -10,13 +10,13 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Prevent showing wall connections in unexplored terrain. [[#17233](https://github.com/OpenRA/OpenRA/pull/17233)]
 * Added a fall-back to prevent a crash when audio (OpenAL) initialisation fails. [[#17245](https://github.com/OpenRA/OpenRA/pull/17245)]
 * Removed extensive visibility calculations for aircraft, increasing performance. [[#17397](https://github.com/OpenRA/OpenRA/pull/17397)]
+* Improved performance. [[#17449](https://github.com/OpenRA/OpenRA/pull/17449)]
 * AI improvements:
   * Fixed units endlessly shooting at (dead) frozen actors. [[#17298](https://github.com/OpenRA/OpenRA/pull/17298)]
   * Fixed new MCVs always being deploying needlessly within build distance. [[#17276](https://github.com/OpenRA/OpenRA/pull/17276)]
   * Fixed AI spamming deploy orders on new MCVs. [[#17321](https://github.com/OpenRA/OpenRA/pull/17321)]
   * Fixed naval units being included in ground attack forces. [[#17309](https://github.com/OpenRA/OpenRA/pull/17309)]
 * Fixed bug that prevented that team chat was shown in replays. [[#17381](https://github.com/OpenRA/OpenRA/pull/17381)]
-
 
 ### Red Alert
 
@@ -37,6 +37,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### Engine and Modding
 * Fixed crash in AutoTarget.HasValidTargetPriority. [[#17415](https://github.com/OpenRA/OpenRA/pull/17415)]
+* Added MinRange support to AffectsShroud. [[#17449](https://github.com/OpenRA/OpenRA/pull/17449)]
 
 **Release 20191117**
 -------------------------
