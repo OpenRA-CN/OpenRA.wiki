@@ -47,6 +47,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed the server and world order protocol (increased version) to allow to send actor IDs within an order. [[#16999](https://github.com/OpenRA/OpenRA/pull/16999)]
 * Removed pathfinding CellCost constants, exposed A* weight value. [[#17274](https://github.com/OpenRA/OpenRA/pull/17274)]
 * Unhardcoded targeted landing facing for non-VTOLs. [[#17231](https://github.com/OpenRA/OpenRA/pull/17231)]
+* Refactored part of the internal order handling code (WIP). [[#17478](https://github.com/OpenRA/OpenRA/pull/17478)]
 * Refactored internal warhead code (WIP). [[#16994](https://github.com/OpenRA/OpenRA/pull/16994)]
 * Refactored renderer (WIP). [[#17308](https://github.com/OpenRA/OpenRA/pull/17308)]
 * Cleaned up internal usage of CancelActivity. [[#17020](https://github.com/OpenRA/OpenRA/pull/17020)]
