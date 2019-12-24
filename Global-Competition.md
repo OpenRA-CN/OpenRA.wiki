@@ -1,3 +1,11 @@
+**[RA - September-December 2019, 1v1 Red Alert Global League (RAGL) Season 8](https://forum.openra.net/viewtopic.php?f=85&t=20869)**
+* Support: Blackened, .1, netnazgul
+* Version: release-20190314
+* Cast: [FiveAces](https://www.twitch.tv/fiveacescheckmate), [ZxGanon](https://www.twitch.tv/zxganon_), [Tailix](https://www.twitch.tv/tailix), [JackoDerp](https://www.twitch.tv/jackoderp)
+* Players: 33
+* Prizes: $260
+* ![master](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) ZxGanon
+
 **[RA - August 31 2019 - The Dark Tournament Recursion](https://forum.openra.net/viewtopic.php?f=85&t=20972)**
 * Support: Blackened
 * Cast: [Netnazgul](https://www.twitch.tv/netnazgul), [.1](https://www.twitch.tv/openraragl)
