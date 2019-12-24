@@ -2,9 +2,9 @@
 
 The OpenRA project has two main goals:
 
-1. Using the original 2D Command & Conquer game assets to create games that serve as a base to test and implement our own ideas and enhancements from more modern Command & Conquer games.
+1. Recreating the original 2D Command & Conquer games with enhancements inspired by more modern RTS games.  OpenRA should retain the feel and nostalgia of the older games, but remove the frustrating and dated elements.
 
-2. Create a flexible 2D RTS game engine that others can use to build their own games. The 2D C&C games were well known for being highly moddable, but this flexibility was lost in the transition to the more complicated 3D game engines.  The Tiberian Sun and Red Alert 2 modding communities have performed a commendable job at maintaining these original game engines as a platform for modders, but the lifetime and capabilities of these old engines is limited.
+2. Create a flexible 2D RTS game engine that others can use to build their own games.  The 2D C&C games were well known for being highly moddable, but this flexibility was lost in the transition to the more complicated 3D game engines.  The Tiberian Sun and Red Alert 2 modding communities have performed a commendable job at maintaining these original game engines as a platform for modders, but the lifetime and capabilities of these old engines is limited.
 
 OpenRA is developed by volunteers in their spare time, and so we do not follow a traditional development process with strictly planned milestones and assigned features (although we do make use of these, especially when preparing a new release).  Instead, specific features are worked on by individual contributors as their time and interest allows; this can lead to what appears to be piecemeal and sporadic development to an outside observer.
 
@@ -14,12 +14,11 @@ The following list is a work in progress, and may be out of date.
 
 ### Tiberian Dawn and Red Alert
 
-The focus for these mods is now:
+These mods are now essentially feature-complete for multiplayer gaming.  The focus for these mods is now:
 
 - Implementing the singleplayer campaigns [[#4988](https://github.com/OpenRA/OpenRA/issues/4988) and [#4989](https://github.com/OpenRA/OpenRA/issues/4989)].
-- Adjusting the multiplayer balance based on feedback from competitive players.
-- Incorporate and showcase new engine features provided they make sense in a competitive setting and pick up on concepts from later Command & Conquer games, namely C&C 3. 
-
+- Adjusting the multiplayer balance based on player feedback.
+- Improving polish and moving closer to the original game's feel, without regressing the intentional changes/improvements.
 
 ### Dune 2000
 
