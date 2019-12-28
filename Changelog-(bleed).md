@@ -62,6 +62,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Moved mod specific code to their own projects. [[#17357](https://github.com/OpenRA/OpenRA/pull/17357), [#17358](https://github.com/OpenRA/OpenRA/pull/17358), [#17440](https://github.com/OpenRA/OpenRA/pull/17440)]
 * Fixed crash in `--check-yaml ` utility command. [[#17203](https://github.com/OpenRA/OpenRA/pull/17203)]
 * Added missing DamageTypes parameter in `Explodes`. [[#17505](https://github.com/OpenRA/OpenRA/pull/17505)]
+* Fixed coding style issue. [[#17485](https://github.com/OpenRA/OpenRA/pull/17485)]
 * Trait changes: 
    * `BaseBuilderBotModule`: Added `PlaceDefenseTowardsEnemyChance` property. [[#17236](https://github.com/OpenRA/OpenRA/pull/17236)]
    * `CashTrickler`: Added `UseResourceStorage` field. [[#17239](https://github.com/OpenRA/OpenRA/pull/17239)]
