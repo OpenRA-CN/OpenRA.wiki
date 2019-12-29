@@ -9,7 +9,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed a crash when loading a saved game. [[#17512](https://github.com/OpenRA/OpenRA/pull/17512)]
 * Prevent chronoshifting an empty selection. [[#17166](https://github.com/OpenRA/OpenRA/pull/17166)]
 * Prevent showing wall connections in unexplored terrain. [[#17233](https://github.com/OpenRA/OpenRA/pull/17233)]
-* Added a fall-back to prevent a crash when audio (OpenAL) initialisation fails. [[#17245](https://github.com/OpenRA/OpenRA/pull/17245)]
+* Added a fall-back to prevent a crash when audio (OpenAL) initialisation fails. [[#17245](https://github.com/OpenRA/OpenRA/pull/17245), [#17470](https://github.com/OpenRA/OpenRA/pull/17470)]
 * Removed extensive visibility calculations for aircraft, increasing performance. [[#17397](https://github.com/OpenRA/OpenRA/pull/17397)]
 * Changed in-game menu button layout. [[#16672](https://github.com/OpenRA/OpenRA/pull/16672)]
 * Improved performance. [[#17449](https://github.com/OpenRA/OpenRA/pull/17449)]
