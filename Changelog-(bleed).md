@@ -5,7 +5,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### General Improvements
 
-* Fixed potential crash in Carryall logic. [[#17353](https://github.com/OpenRA/OpenRA/pull/17353)]
 * Fixed minimap showing resources being harvested even if not revealed. [[#17076](https://github.com/OpenRA/OpenRA/pull/17076)]
 * Fixed harvesters getting stuck in gridlock by allowing units to give way. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408)]
 * Allowed minefields to start and end on occupied cells. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019)]
