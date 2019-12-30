@@ -7,6 +7,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Fixed minimap showing resources being harvested even if not revealed. [[#17076](https://github.com/OpenRA/OpenRA/pull/17076)]
 * Fixed harvesters getting stuck in gridlock by allowing units to give way. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408)]
+* Fixed bots using player actor powers after being defeated. [[#17463](https://github.com/OpenRA/OpenRA/pull/17463)]
 * Allowed minefields to start and end on occupied cells. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019)]
 * Updated to OpenGL 3.2 / OpenGL ES 3.0 [[#17010](https://github.com/OpenRA/OpenRA/pull/17010)]
 * Changed mod content manager to use PNG cursor. [[#17471](https://github.com/OpenRA/OpenRA/pull/17471)]
