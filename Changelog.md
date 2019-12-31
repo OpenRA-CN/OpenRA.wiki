@@ -46,7 +46,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### Packaging
 
-* Removed the automatic GeoIP download from the build scripts. [[#17530](https://github.com/OpenRA/OpenRA/pull/17530)]
+* Removed the automatic GeoIP download from the build scripts. [[#17530](https://github.com/OpenRA/OpenRA/pull/17530), [#17535](https://github.com/OpenRA/OpenRA/pull/17535)]
 
 **Release 20191117**
 -------------------------
