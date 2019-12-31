@@ -37,7 +37,6 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * [Travis CI Build Status](https://travis-ci.org/OpenRA/OpenRA)
 * [AppVeyor CI Build Status](https://ci.appveyor.com/project/OpenRA/OpenRA)
 * [Pingdom Uptime and Latency Measurement](http://stats.pingdom.com/syygqlg6525r)
-* [Issue Stats](http://issuestats.com/github/OpenRA/OpenRA)
 
 ## Guides
 * [[Playing the game]] - Learn the basics of gameplay
