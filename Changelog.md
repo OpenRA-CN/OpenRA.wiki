@@ -40,8 +40,13 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Restructured selection priorities. [[#16760](https://github.com/OpenRA/OpenRA/pull/16760)]
 
 ### Engine and Modding
+
 * Fixed crash in AutoTarget.HasValidTargetPriority. [[#17415](https://github.com/OpenRA/OpenRA/pull/17415)]
 * Added MinRange support to AffectsShroud. [[#17449](https://github.com/OpenRA/OpenRA/pull/17449)]
+
+### Packaging
+
+* Removed the automatic GeoIP download from the build scripts. [[#17530](https://github.com/OpenRA/OpenRA/pull/17530)]
 
 **Release 20191117**
 -------------------------
