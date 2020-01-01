@@ -5,7 +5,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### Gameplay Improvements
 
-* Fixed potential crash in Carryall logic. [[#17353](https://github.com/OpenRA/OpenRA/pull/17353)]
+* Fixed potential crashes in the Carryall logic. [[#17353](https://github.com/OpenRA/OpenRA/pull/17353), [#17363](https://github.com/OpenRA/OpenRA/pull/17363)]
 * Fixed actors returning fire at invisible attackers. [[#17150](https://github.com/OpenRA/OpenRA/pull/17150)]
 * Fixed a crash when loading a saved game. [[#17512](https://github.com/OpenRA/OpenRA/pull/17512)]
 * Fixed bots using player actor powers after being defeated. [[#17463](https://github.com/OpenRA/OpenRA/pull/17463)]
