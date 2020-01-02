@@ -10,6 +10,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed a crash when loading a saved game. [[#17512](https://github.com/OpenRA/OpenRA/pull/17512)]
 * Fixed bots using player actor powers after being defeated. [[#17463](https://github.com/OpenRA/OpenRA/pull/17463)]
 * Fixed the game trying to validate fingerprints for local skirmish/mission games. [[#17542](https://github.com/OpenRA/OpenRA/pull/17542)]
+* Fixed bug that prevented that team chat was shown in replays. [[#17381](https://github.com/OpenRA/OpenRA/pull/17381)]
 * Prevent chronoshifting an empty selection. [[#17166](https://github.com/OpenRA/OpenRA/pull/17166)]
 * Prevent showing wall connections in unexplored terrain. [[#17233](https://github.com/OpenRA/OpenRA/pull/17233)]
 * Added a fall-back to prevent a crash when audio (OpenAL) initialisation fails. [[#17245](https://github.com/OpenRA/OpenRA/pull/17245), [#17470](https://github.com/OpenRA/OpenRA/pull/17470)]
@@ -21,7 +22,6 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * Fixed new MCVs always being deploying needlessly within build distance. [[#17276](https://github.com/OpenRA/OpenRA/pull/17276)]
   * Fixed AI spamming deploy orders on new MCVs. [[#17321](https://github.com/OpenRA/OpenRA/pull/17321)]
   * Fixed naval units being included in ground attack forces. [[#17309](https://github.com/OpenRA/OpenRA/pull/17309)]
-* Fixed bug that prevented that team chat was shown in replays. [[#17381](https://github.com/OpenRA/OpenRA/pull/17381)]
 
 ### Red Alert
 
