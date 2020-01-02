@@ -16,7 +16,6 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Added a fall-back to prevent a crash when audio (OpenAL) initialisation fails. [[#17245](https://github.com/OpenRA/OpenRA/pull/17245), [#17470](https://github.com/OpenRA/OpenRA/pull/17470)]
 * Removed extensive visibility calculations for aircraft, increasing performance. [[#17397](https://github.com/OpenRA/OpenRA/pull/17397)]
 * Changed in-game menu button layout. [[#16672](https://github.com/OpenRA/OpenRA/pull/16672)]
-* Improved performance. [[#17449](https://github.com/OpenRA/OpenRA/pull/17449)]
 * AI improvements:
   * Fixed units endlessly shooting at (dead) frozen actors. [[#17298](https://github.com/OpenRA/OpenRA/pull/17298)]
   * Fixed new MCVs always being deploying needlessly within build distance. [[#17276](https://github.com/OpenRA/OpenRA/pull/17276)]
@@ -25,6 +24,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### Red Alert
 
+* Fixed gap-generation-related performance issues. [[#17449](https://github.com/OpenRA/OpenRA/pull/17449)]
 * Fixed fire on trees having the wrong palette in the desert tileset. [[#17372](https://github.com/OpenRA/OpenRA/pull/17372)]
 * Fixed Forward Commands still providing building radius while being captured. [[#17364](https://github.com/OpenRA/OpenRA/pull/17364)]
 * Fixed ant spawn location in the first Ants mission. [[#17451](https://github.com/OpenRA/OpenRA/pull/17451)]
