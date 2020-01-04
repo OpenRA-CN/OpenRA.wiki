@@ -6,12 +6,13 @@ This is the **changelog for the development branch**, not the [changelog for the
 ### General Improvements
 
 * Fixed minimap showing resources being harvested even if not revealed. [[#17076](https://github.com/OpenRA/OpenRA/pull/17076)]
-* Fixed harvesters getting stuck in gridlock by allowing units to give way. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408)]
 * Allowed minefields to start and end on occupied cells. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019)]
 * Updated to OpenGL 3.2 / OpenGL ES 3.0 [[#17010](https://github.com/OpenRA/OpenRA/pull/17010)]
 * Changed mod content manager to use PNG cursor. [[#17471](https://github.com/OpenRA/OpenRA/pull/17471)]
 * Changed rendering logic. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996), [#17026](https://github.com/OpenRA/OpenRA/pull/17026), [#17042](https://github.com/OpenRA/OpenRA/pull/17042), [#16984](https://github.com/OpenRA/OpenRA/pull/16984), [#17095](https://github.com/OpenRA/OpenRA/pull/17095), [#17431](https://github.com/OpenRA/OpenRA/pull/17431), [#17435](https://github.com/OpenRA/OpenRA/pull/17435), [#17424](https://github.com/OpenRA/OpenRA/pull/17424), [#17468](https://github.com/OpenRA/OpenRA/pull/17468), [#17467](https://github.com/OpenRA/OpenRA/pull/17467), [#17465](https://github.com/OpenRA/OpenRA/pull/17465)]
-* Make nudger and locomotor cache aware of temporary immovable units. [[#17131](https://github.com/OpenRA/OpenRA/pull/17131)]
+* Improved unit pathfinding. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408), [#17131](https://github.com/OpenRA/OpenRA/pull/17131), [#17141](https://github.com/OpenRA/OpenRA/pull/17141)] 
+ * Improved behaviour when units are blocked by other units
+ * Allow units to move over empty service depots / repair pads
 * Improved performance. [[#16752](https://github.com/OpenRA/OpenRA/pull/16752), [#17005](https://github.com/OpenRA/OpenRA/pull/17005), [#17281](https://github.com/OpenRA/OpenRA/pull/17281)]
 * Added priority levels to production exits. [[#17183](https://github.com/OpenRA/OpenRA/pull/17183)]
 * Added selection box changing color based on selection mode. [[#17365](https://github.com/OpenRA/OpenRA/pull/17365)]
