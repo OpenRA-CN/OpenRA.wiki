@@ -44,6 +44,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ### Engine and Modding
 
 * Fixed crash in AutoTarget.HasValidTargetPriority. [[#17415](https://github.com/OpenRA/OpenRA/pull/17415)]
+* Overhauled cursor loading. [[#17517](https://github.com/OpenRA/OpenRA/pull/17517)]
 * Added MinRange support to AffectsShroud. [[#17449](https://github.com/OpenRA/OpenRA/pull/17449)]
 
 ### Packaging
