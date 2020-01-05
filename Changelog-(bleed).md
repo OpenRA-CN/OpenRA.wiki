@@ -74,6 +74,8 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `BaseBuilderBotModule`: Added `PlaceDefenseTowardsEnemyChance` property. [[#17236](https://github.com/OpenRA/OpenRA/pull/17236)]
    * `CashTrickler`: Added `UseResourceStorage` field. [[#17239](https://github.com/OpenRA/OpenRA/pull/17239)]
    * `GrantCondition`: Added `GrantPermanently` field. [[#17305](https://github.com/OpenRA/OpenRA/pull/17305)]
+   * `PaletteFromGimpOrJascFile`: Added `TransparentIndex` to support artwork that uses a different transparent index. [[#17538](https://github.com/OpenRA/OpenRA/pull/17538)]
+   * `PaletteFromRGBA`: Added `TransparentIndex` to support artwork that uses a different transparent index. [[#17538](https://github.com/OpenRA/OpenRA/pull/17538)]
    * `Parachutable`: Now supports subclassing by mods. [[#17426](https://github.com/OpenRA/OpenRA/pull/17426)]
    * `ProductionAirdrop`: Added `BaselineSpawn` and `Facing` fields, `ActorType` is now a required field. [[#16595](https://github.com/OpenRA/OpenRA/pull/16595), [#17406](https://github.com/OpenRA/OpenRA/pull/17406)]
    * `Rearmable`: Units can no longer move through unpassable (`x` or `X`) footprint cells on resupply actors. Use `=` or the new `+` footprint types instead. [[#17141](https://github.com/OpenRA/OpenRA/pull/17141)]
