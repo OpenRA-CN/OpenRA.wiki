@@ -42,6 +42,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 ### Engine and Modding
 
 * Fixed crash in `--extract-language-strings` utility command. [[#17224](https://github.com/OpenRA/OpenRA/pull/17224)]
+* Fixed crash when a mod attempts to use an undefined cursor type. [[#17519](https://github.com/OpenRA/OpenRA/pull/17519)]
 * Fixed bot modules querying player actor before it is assigned. [[#17303](https://github.com/OpenRA/OpenRA/pull/17303)]
 * Fixed default preview/editor facing to be exactly south-west (96 instead of 92). [[#16754](https://github.com/OpenRA/OpenRA/pull/16754)]
 * Fixed incorrect sequence frame amount checks when using Stride. [[#16767](https://github.com/OpenRA/OpenRA/pull/16767)]
