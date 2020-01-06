@@ -72,8 +72,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed coding style issue. [[#17485](https://github.com/OpenRA/OpenRA/pull/17485)]
 * Cleaned up the `Cargo` trait code. [[#17376](https://github.com/OpenRA/OpenRA/pull/17376)]
 * Trait changes: 
+   * `Aircraft`: Trait is now conditional, with a paused state replacing `LandOnCondition`. [[#17136](https://github.com/OpenRA/OpenRA/pull/17136)]
    * `BaseBuilderBotModule`: Added `PlaceDefenseTowardsEnemyChance` property. [[#17236](https://github.com/OpenRA/OpenRA/pull/17236)]
    * `CashTrickler`: Added `UseResourceStorage` field. [[#17239](https://github.com/OpenRA/OpenRA/pull/17239)]
+   * `FallsToEarth`: Added `MaximumSpinSpeed` field. [[#17136](https://github.com/OpenRA/OpenRA/pull/17136)]
    * `GrantCondition`: Added `GrantPermanently` field. [[#17305](https://github.com/OpenRA/OpenRA/pull/17305)]
    * `PaletteFromGimpOrJascFile`: Added `TransparentIndex` to support artwork that uses a different transparent index. [[#17538](https://github.com/OpenRA/OpenRA/pull/17538)]
    * `PaletteFromRGBA`: Added `TransparentIndex` to support artwork that uses a different transparent index. [[#17538](https://github.com/OpenRA/OpenRA/pull/17538)]
