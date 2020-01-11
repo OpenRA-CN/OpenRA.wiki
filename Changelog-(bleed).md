@@ -83,6 +83,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `ProductionAirdrop`: Added `BaselineSpawn` and `Facing` fields, `ActorType` is now a required field. [[#16595](https://github.com/OpenRA/OpenRA/pull/16595), [#17406](https://github.com/OpenRA/OpenRA/pull/17406)]
    * `Rearmable`: Units can no longer move through unpassable (`x` or `X`) footprint cells on resupply actors. Use `=` or the new `+` footprint types instead. [[#17141](https://github.com/OpenRA/OpenRA/pull/17141)]
    * `RejectsOrders`: Improved support for simultaneously active traits. [[#16737](https://github.com/OpenRA/OpenRA/pull/16737)]
+   * `ReloadAmmoPool`: Fixed reload time modifiers being ignored when `ResetFire: true`. [[#17454](https://github.com/OpenRA/OpenRA/pull/17454)]
    * `TakeCover` works now together with conditions and `ProneTime` was renamed to `Duration`. [[#17522](https://github.com/OpenRA/OpenRA/pull/17522)]
    * `WithDeathAnimation` Added `Delay` field. [[#16977](https://github.com/OpenRA/OpenRA/pull/16977)]
 
