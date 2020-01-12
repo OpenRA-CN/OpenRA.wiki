@@ -85,7 +85,8 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `RejectsOrders`: Improved support for simultaneously active traits. [[#16737](https://github.com/OpenRA/OpenRA/pull/16737)]
    * `ReloadAmmoPool`: Fixed reload time modifiers being ignored when `ResetFire: true`. [[#17454](https://github.com/OpenRA/OpenRA/pull/17454)]
    * `TakeCover` works now together with conditions and `ProneTime` was renamed to `Duration`. [[#17522](https://github.com/OpenRA/OpenRA/pull/17522)]
-   * `WithDeathAnimation` Added `Delay` field. [[#16977](https://github.com/OpenRA/OpenRA/pull/16977)]
+   * `WithResourceLevelOverlay`: Added `Palette` and `IsPlayerPalette` fields. [[#17338](https://github.com/OpenRA/OpenRA/pull/17338)]
+   * `WithDeathAnimation`: Added `Delay` field. [[#16977](https://github.com/OpenRA/OpenRA/pull/16977)]
 
 ### Packaging
 
