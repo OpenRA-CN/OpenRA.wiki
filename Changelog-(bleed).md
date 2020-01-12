@@ -70,7 +70,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed crash in `--check-yaml ` utility command. [[#17203](https://github.com/OpenRA/OpenRA/pull/17203)]
 * Added missing DamageTypes parameter in `Explodes`. [[#17505](https://github.com/OpenRA/OpenRA/pull/17505)]
 * Fixed coding style issue. [[#17485](https://github.com/OpenRA/OpenRA/pull/17485)]
-* Cleaned up the `Cargo` trait code. [[#17376](https://github.com/OpenRA/OpenRA/pull/17376)]
+* Cleaned up the `Cargo` trait code. [[#17376](https://github.com/OpenRA/OpenRA/pull/17376), [#17561](https://github.com/OpenRA/OpenRA/pull/17561)]
 * Trait changes: 
    * `Aircraft`: Trait is now conditional, with a paused state replacing `LandOnCondition`. [[#17136](https://github.com/OpenRA/OpenRA/pull/17136)]
    * `BaseBuilderBotModule`: Added `PlaceDefenseTowardsEnemyChance` property. [[#17236](https://github.com/OpenRA/OpenRA/pull/17236)]
