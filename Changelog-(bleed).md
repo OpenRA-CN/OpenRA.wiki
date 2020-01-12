@@ -87,6 +87,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `Rearmable`: Units can no longer move through unpassable (`x` or `X`) footprint cells on resupply actors. Use `=` or the new `+` footprint types instead. [[#17141](https://github.com/OpenRA/OpenRA/pull/17141)]
    * `RejectsOrders`: Improved support for simultaneously active traits. [[#16737](https://github.com/OpenRA/OpenRA/pull/16737)]
    * `ReloadAmmoPool`: Fixed reload time modifiers being ignored when `ResetFire: true`. [[#17454](https://github.com/OpenRA/OpenRA/pull/17454)]
+   * `ShroudPalette`: Moved from `OpenRA.Mods.Common.dll` to `OpenRA.Mods.Cnc.dll`. [[#17579](https://github.com/OpenRA/OpenRA/pull/17579)]
    * `TakeCover` works now together with conditions and `ProneTime` was renamed to `Duration`. [[#17522](https://github.com/OpenRA/OpenRA/pull/17522)]
    * `WithResourceLevelOverlay`: Added `Palette` and `IsPlayerPalette` fields. [[#17338](https://github.com/OpenRA/OpenRA/pull/17338)]
    * `WithDeathAnimation`: Added `Delay` field. [[#16977](https://github.com/OpenRA/OpenRA/pull/16977)]
