@@ -13,7 +13,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved unit pathfinding. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408), [#17131](https://github.com/OpenRA/OpenRA/pull/17131), [#17141](https://github.com/OpenRA/OpenRA/pull/17141)] 
  * Improved behaviour when units are blocked by other units
  * Allow units to move over empty service depots / repair pads
-* Improved performance. [[#16752](https://github.com/OpenRA/OpenRA/pull/16752), [#17005](https://github.com/OpenRA/OpenRA/pull/17005), [#17281](https://github.com/OpenRA/OpenRA/pull/17281)]
+* Improved performance. [[#16752](https://github.com/OpenRA/OpenRA/pull/16752), [#17005](https://github.com/OpenRA/OpenRA/pull/17005), [#17281](https://github.com/OpenRA/OpenRA/pull/17281), [#17383](https://github.com/OpenRA/OpenRA/pull/17383)]
 * Added priority levels to production exits. [[#17183](https://github.com/OpenRA/OpenRA/pull/17183)]
 * Added selection box changing color based on selection mode. [[#17365](https://github.com/OpenRA/OpenRA/pull/17365)]
 * Added support for queued structure rallypoints. [[#17021](https://github.com/OpenRA/OpenRA/pull/17021), [#17473](https://github.com/OpenRA/OpenRA/pull/17473), [#17462](https://github.com/OpenRA/OpenRA/pull/17462)]
