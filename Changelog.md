@@ -29,6 +29,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ### Red Alert
 
 * Fixed gap-generation-related performance issues. [[#17449](https://github.com/OpenRA/OpenRA/pull/17449)]
+* Fixed that planes wouldn't turn towards targets in weapon range. [[#17524](https://github.com/OpenRA/OpenRA/pull/17524)]
 * Fixed fire on trees having the wrong palette in the desert tileset. [[#17372](https://github.com/OpenRA/OpenRA/pull/17372)]
 * Fixed Forward Commands still providing building radius while being captured. [[#17364](https://github.com/OpenRA/OpenRA/pull/17364)]
 * Fixed ant spawn location in the first Ants mission. [[#17451](https://github.com/OpenRA/OpenRA/pull/17451)]
