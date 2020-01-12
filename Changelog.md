@@ -14,6 +14,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed bug that prevented that team chat was shown in replays. [[#17381](https://github.com/OpenRA/OpenRA/pull/17381)]
 * Fixed incorrect text color for (un)mute notifications. [[#17550](https://github.com/OpenRA/OpenRA/pull/17550)]
 * Fixed harvester target lines not being red for mining orders. [[#17576](https://github.com/OpenRA/OpenRA/pull/17576)]
+* Fixed attack move hotkey presses sometimes not registering. [[#17552](https://github.com/OpenRA/OpenRA/pull/17552)]
 * Prevent chronoshifting an empty selection. [[#17166](https://github.com/OpenRA/OpenRA/pull/17166)]
 * Prevent showing wall connections in unexplored terrain. [[#17233](https://github.com/OpenRA/OpenRA/pull/17233)]
 * Added a fall-back to prevent a crash when audio (OpenAL) initialisation fails. [[#17245](https://github.com/OpenRA/OpenRA/pull/17245), [#17470](https://github.com/OpenRA/OpenRA/pull/17470)]
