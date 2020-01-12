@@ -30,6 +30,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed fire on trees having the wrong palette in the desert tileset. [[#17372](https://github.com/OpenRA/OpenRA/pull/17372)]
 * Fixed Forward Commands still providing building radius while being captured. [[#17364](https://github.com/OpenRA/OpenRA/pull/17364)]
 * Fixed ant spawn location in the first Ants mission. [[#17451](https://github.com/OpenRA/OpenRA/pull/17451)]
+* Fixed that cell triggers could fire multiple times in Sarin Gas 2. [[#17420](https://github.com/OpenRA/OpenRA/pull/17420)]
 * Restructured icon order on building tab. [[#16958](https://github.com/OpenRA/OpenRA/pull/16958)]
 * Restructured selection priorities. [[#16760](https://github.com/OpenRA/OpenRA/pull/16760)]
 
