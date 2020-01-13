@@ -70,6 +70,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added Lua support for querying actor tooltips. [[#17164](https://github.com/OpenRA/OpenRA/pull/17164)]
 * Added support for placing pluggables at a free spot when clicking anywhere on the target actor. [[#17215](https://github.com/OpenRA/OpenRA/pull/17215)]
 * Moved mod specific code to their own projects. [[#17357](https://github.com/OpenRA/OpenRA/pull/17357), [#17358](https://github.com/OpenRA/OpenRA/pull/17358), [#17440](https://github.com/OpenRA/OpenRA/pull/17440)]
+* Moved the `SupportedFormats` from chrome yaml to `mod.yaml`. [[#17539](https://github.com/OpenRA/OpenRA/pull/17539)]
 * Fixed crash in `--check-yaml ` utility command. [[#17203](https://github.com/OpenRA/OpenRA/pull/17203)]
 * Added missing DamageTypes parameter in `Explodes`. [[#17505](https://github.com/OpenRA/OpenRA/pull/17505)]
 * Fixed coding style issue. [[#17485](https://github.com/OpenRA/OpenRA/pull/17485)]
