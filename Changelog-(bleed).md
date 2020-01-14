@@ -60,6 +60,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Refactored part of the internal order handling code (WIP). [[#17478](https://github.com/OpenRA/OpenRA/pull/17478), [#17479](https://github.com/OpenRA/OpenRA/pull/17479), [#17480](https://github.com/OpenRA/OpenRA/pull/17480)]
 * Refactored internal warhead code (WIP). [[#16994](https://github.com/OpenRA/OpenRA/pull/16994)]
 * Refactored renderer (WIP). [[#17308](https://github.com/OpenRA/OpenRA/pull/17308)]
+* Refactored resource rendering to use a dedicated trait. [[#16710](https://github.com/OpenRA/OpenRA/pull/16710)]
 * Cleaned up internal usage of CancelActivity. [[#17020](https://github.com/OpenRA/OpenRA/pull/17020)]
 * Renamed FlyCircle to FlyIdle and made it tick TickIdle. [[#16797](https://github.com/OpenRA/OpenRA/pull/16797)]
 * Replaced look-up methods in `AmmoPool` with properties. [[#17255](https://github.com/OpenRA/OpenRA/pull/17255)]
