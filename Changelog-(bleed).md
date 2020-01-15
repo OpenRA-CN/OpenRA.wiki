@@ -18,7 +18,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added selection box changing color based on selection mode. [[#17365](https://github.com/OpenRA/OpenRA/pull/17365)]
 * Added support for queued structure rallypoints. [[#17021](https://github.com/OpenRA/OpenRA/pull/17021), [#17473](https://github.com/OpenRA/OpenRA/pull/17473), [#17462](https://github.com/OpenRA/OpenRA/pull/17462)]
 * Added VSync and overhauled frame limiter options. [[#17439](https://github.com/OpenRA/OpenRA/pull/17439)]
-* Added a hotkey to cycle harvesters. [[#17482](https://github.com/OpenRA/OpenRA/pull/17482)] 
+* Added a hotkey to cycle harvesters. [[#17482](https://github.com/OpenRA/OpenRA/pull/17482)]
 
 ### Red Alert
 
@@ -94,6 +94,11 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `TakeCover` works now together with conditions and `ProneTime` was renamed to `Duration`. [[#17522](https://github.com/OpenRA/OpenRA/pull/17522)]
    * `WithResourceLevelOverlay`: Added `Palette` and `IsPlayerPalette` fields. [[#17338](https://github.com/OpenRA/OpenRA/pull/17338)]
    * `WithDeathAnimation`: Added `Delay` field. [[#16977](https://github.com/OpenRA/OpenRA/pull/16977)]
+
+### Server
+
+* Anonymised shared IPs and added an option to disable sharing. [[#17575](https://github.com/OpenRA/OpenRA/pull/17575)]
+* Moved GeoIP to the server-side. [[#17575](https://github.com/OpenRA/OpenRA/pull/17575)]
 
 ### Packaging
 
