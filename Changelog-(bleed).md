@@ -55,6 +55,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed boolean parsing to only accept 'true/false', not 'yes/no'. [[#17196](https://github.com/OpenRA/OpenRA/pull/17196)]
 * Changed the server and world order protocol (increased version) to allow to send actor IDs within an order. [[#16999](https://github.com/OpenRA/OpenRA/pull/16999)]
 * Removed pathfinding CellCost constants, exposed A* weight value. [[#17274](https://github.com/OpenRA/OpenRA/pull/17274)]
+* Removed `WithPermanentInjury`. [[#17264](https://github.com/OpenRA/OpenRA/pull/17264)]
 * Unhardcoded targeted landing facing for non-VTOLs. [[#17231](https://github.com/OpenRA/OpenRA/pull/17231)]
 * Refactored chrome.yaml and panel rendering. [[#17489](https://github.com/OpenRA/OpenRA/pull/17489)]
 * Refactored part of the internal order handling code (WIP). [[#17478](https://github.com/OpenRA/OpenRA/pull/17478), [#17479](https://github.com/OpenRA/OpenRA/pull/17479), [#17480](https://github.com/OpenRA/OpenRA/pull/17480)]
