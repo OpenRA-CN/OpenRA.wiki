@@ -14,6 +14,7 @@ This is the **changelog for the development branch**, not the [changelog for the
  * Improved behaviour when units are blocked by other units
  * Allow units to move over empty service depots / repair pads
 * Improved performance. [[#16752](https://github.com/OpenRA/OpenRA/pull/16752), [#17005](https://github.com/OpenRA/OpenRA/pull/17005), [#17281](https://github.com/OpenRA/OpenRA/pull/17281), [#17383](https://github.com/OpenRA/OpenRA/pull/17383)]
+* Added support for fractional UI/DPI scaling (WIP). [[#17494](https://github.com/OpenRA/OpenRA/pull/17494), [#17495](https://github.com/OpenRA/OpenRA/pull/17495), [#17587](https://github.com/OpenRA/OpenRA/pull/17587)]
 * Added priority levels to production exits. [[#17183](https://github.com/OpenRA/OpenRA/pull/17183)]
 * Added selection box changing color based on selection mode. [[#17365](https://github.com/OpenRA/OpenRA/pull/17365)]
 * Added support for queued structure rallypoints. [[#17021](https://github.com/OpenRA/OpenRA/pull/17021), [#17473](https://github.com/OpenRA/OpenRA/pull/17473), [#17462](https://github.com/OpenRA/OpenRA/pull/17462)]
@@ -67,7 +68,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Replaced look-up methods in `AmmoPool` with properties. [[#17255](https://github.com/OpenRA/OpenRA/pull/17255)]
 * Implemented IEquatable on structs. [[#17088](https://github.com/OpenRA/OpenRA/pull/17088)]
 * Implemented `GrantPrerequisiteChargeDrainPower` logic. [[#16347](https://github.com/OpenRA/OpenRA/pull/16347)]
-* Added support for fractional UI/DPI scaling (WIP). [[#17494](https://github.com/OpenRA/OpenRA/pull/17494), [#17495](https://github.com/OpenRA/OpenRA/pull/17495)]
 * Added Lua exception when setting an owner to null/nil. [[#17163](https://github.com/OpenRA/OpenRA/pull/17163)]
 * Added Lua support for querying actor tooltips. [[#17164](https://github.com/OpenRA/OpenRA/pull/17164)]
 * Added support for placing pluggables at a free spot when clicking anywhere on the target actor. [[#17215](https://github.com/OpenRA/OpenRA/pull/17215)]
