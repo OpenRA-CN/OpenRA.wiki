@@ -9,7 +9,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Allowed minefields to start and end on occupied cells. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019)]
 * Updated to OpenGL 3.2 / OpenGL ES 3.0 [[#17010](https://github.com/OpenRA/OpenRA/pull/17010)]
 * Changed mod content manager to use PNG cursor. [[#17471](https://github.com/OpenRA/OpenRA/pull/17471)]
-* Changed rendering logic. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996), [#17026](https://github.com/OpenRA/OpenRA/pull/17026), [#17042](https://github.com/OpenRA/OpenRA/pull/17042), [#16984](https://github.com/OpenRA/OpenRA/pull/16984), [#17095](https://github.com/OpenRA/OpenRA/pull/17095), [#17431](https://github.com/OpenRA/OpenRA/pull/17431), [#17435](https://github.com/OpenRA/OpenRA/pull/17435), [#17424](https://github.com/OpenRA/OpenRA/pull/17424), [#17468](https://github.com/OpenRA/OpenRA/pull/17468), [#17467](https://github.com/OpenRA/OpenRA/pull/17467), [#17465](https://github.com/OpenRA/OpenRA/pull/17465), [#17566](https://github.com/OpenRA/OpenRA/pull/17566), [#17509](https://github.com/OpenRA/OpenRA/pull/17509)]
+* Changed rendering logic. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996), [#17026](https://github.com/OpenRA/OpenRA/pull/17026), [#17042](https://github.com/OpenRA/OpenRA/pull/17042), [#16984](https://github.com/OpenRA/OpenRA/pull/16984), [#17095](https://github.com/OpenRA/OpenRA/pull/17095), [#17308](https://github.com/OpenRA/OpenRA/pull/17308), [#17431](https://github.com/OpenRA/OpenRA/pull/17431), [#17435](https://github.com/OpenRA/OpenRA/pull/17435), [#17424](https://github.com/OpenRA/OpenRA/pull/17424), [#17468](https://github.com/OpenRA/OpenRA/pull/17468), [#17467](https://github.com/OpenRA/OpenRA/pull/17467), [#17465](https://github.com/OpenRA/OpenRA/pull/17465), [#17566](https://github.com/OpenRA/OpenRA/pull/17566), [#17509](https://github.com/OpenRA/OpenRA/pull/17509)]
 * Improved unit pathfinding. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408), [#17131](https://github.com/OpenRA/OpenRA/pull/17131), [#17141](https://github.com/OpenRA/OpenRA/pull/17141)] 
  * Improved behaviour when units are blocked by other units
  * Allow units to move over empty service depots / repair pads
@@ -61,7 +61,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Refactored chrome.yaml and panel rendering. [[#17489](https://github.com/OpenRA/OpenRA/pull/17489)]
 * Refactored part of the internal order handling code (WIP). [[#17478](https://github.com/OpenRA/OpenRA/pull/17478), [#17479](https://github.com/OpenRA/OpenRA/pull/17479), [#17480](https://github.com/OpenRA/OpenRA/pull/17480)]
 * Refactored internal warhead code (WIP). [[#16994](https://github.com/OpenRA/OpenRA/pull/16994)]
-* Refactored renderer (WIP). [[#17308](https://github.com/OpenRA/OpenRA/pull/17308)]
 * Refactored resource rendering to use a dedicated trait. [[#16710](https://github.com/OpenRA/OpenRA/pull/16710)]
 * Cleaned up internal usage of CancelActivity. [[#17020](https://github.com/OpenRA/OpenRA/pull/17020)]
 * Renamed FlyCircle to FlyIdle and made it tick TickIdle. [[#16797](https://github.com/OpenRA/OpenRA/pull/16797)]
