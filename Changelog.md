@@ -11,6 +11,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed missing team chat display in replays. [[#17381](https://github.com/OpenRA/OpenRA/pull/17381)]
 * Fixed incorrect text color for (un)mute notifications. [[#17550](https://github.com/OpenRA/OpenRA/pull/17550)]
 * Fixed harvester target line colors. [[#17576](https://github.com/OpenRA/OpenRA/pull/17576)]
+* Fixed issues with aircraft targeting behaviour. [[#17524](https://github.com/OpenRA/OpenRA/pull/17524), [#17573](https://github.com/OpenRA/OpenRA/pull/17573)]
 * Fixed attack move hotkey presses sometimes not registering. [[#17552](https://github.com/OpenRA/OpenRA/pull/17552)]
 * Fixed issues with "Hardware" cursors on macOS and Windows. [[#17517](https://github.com/OpenRA/OpenRA/pull/17517)]
 * Fixed line-building mode revealing the presence of walls under the shroud / fog. [[#17233](https://github.com/OpenRA/OpenRA/pull/17233)]
@@ -24,7 +25,6 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### Red Alert
 
-* Fixed targeting behaviour for fixed-wing aircraft. [[#17524](https://github.com/OpenRA/OpenRA/pull/17524)]
 * Fixed gap-generation-related performance issues. [[#17449](https://github.com/OpenRA/OpenRA/pull/17449)]
 * Fixed a rendering glitch with burning trees on Desert maps. [[#17372](https://github.com/OpenRA/OpenRA/pull/17372)]
 * Fixed Forward Commands providing building radius while being captured. [[#17364](https://github.com/OpenRA/OpenRA/pull/17364)]
