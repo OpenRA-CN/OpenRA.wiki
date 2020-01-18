@@ -13,7 +13,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved unit pathfinding. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408), [#17131](https://github.com/OpenRA/OpenRA/pull/17131), [#17141](https://github.com/OpenRA/OpenRA/pull/17141)] 
   * Improved behaviour when units are blocked by other units
   * Allow units to move over empty service depots / repair pads
-* Improved performance. [[#16752](https://github.com/OpenRA/OpenRA/pull/16752), [#17005](https://github.com/OpenRA/OpenRA/pull/17005), [#17281](https://github.com/OpenRA/OpenRA/pull/17281), [#17383](https://github.com/OpenRA/OpenRA/pull/17383)]
+* Improved performance. [[#16752](https://github.com/OpenRA/OpenRA/pull/16752), [#17005](https://github.com/OpenRA/OpenRA/pull/17005), [#17281](https://github.com/OpenRA/OpenRA/pull/17281), [#17383](https://github.com/OpenRA/OpenRA/pull/17383), [#17585](https://github.com/OpenRA/OpenRA/pull/17585)]
 * Added support for fractional UI/DPI scaling (WIP). [[#17494](https://github.com/OpenRA/OpenRA/pull/17494), [#17495](https://github.com/OpenRA/OpenRA/pull/17495), [#17587](https://github.com/OpenRA/OpenRA/pull/17587)]
 * Added priority levels to production exits. [[#17183](https://github.com/OpenRA/OpenRA/pull/17183)]
 * Added selection box changing color based on selection mode. [[#17365](https://github.com/OpenRA/OpenRA/pull/17365)]
