@@ -5,52 +5,52 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### Gameplay Improvements
 
-* Fixed mod metadata registration. [[#17557](https://github.com/OpenRA/OpenRA/pull/17557)]
-* Fixed potential crashes in the Carryall logic. [[#17353](https://github.com/OpenRA/OpenRA/pull/17353), [#17363](https://github.com/OpenRA/OpenRA/pull/17363)]
-* Fixed actors returning fire at invisible attackers. [[#17150](https://github.com/OpenRA/OpenRA/pull/17150)]
+* Fixed an issue that could allow units to attack hidden targets. [[#17150](https://github.com/OpenRA/OpenRA/pull/17150)]
 * Fixed a crash when loading a saved game. [[#17512](https://github.com/OpenRA/OpenRA/pull/17512)]
-* Fixed bots using player actor powers after being defeated. [[#17463](https://github.com/OpenRA/OpenRA/pull/17463)]
-* Fixed the game trying to validate fingerprints for local skirmish/mission games. [[#17542](https://github.com/OpenRA/OpenRA/pull/17542)]
-* Fixed bug that prevented that team chat was shown in replays. [[#17381](https://github.com/OpenRA/OpenRA/pull/17381)]
+* Fixed Skirmish/Mission games failing to start if there are network connection issues. [[#17542](https://github.com/OpenRA/OpenRA/pull/17542)]
+* Fixed missing team chat display in replays. [[#17381](https://github.com/OpenRA/OpenRA/pull/17381)]
 * Fixed incorrect text color for (un)mute notifications. [[#17550](https://github.com/OpenRA/OpenRA/pull/17550)]
-* Fixed harvester target lines not being red for mining orders. [[#17576](https://github.com/OpenRA/OpenRA/pull/17576)]
+* Fixed harvester target line colors. [[#17576](https://github.com/OpenRA/OpenRA/pull/17576)]
 * Fixed attack move hotkey presses sometimes not registering. [[#17552](https://github.com/OpenRA/OpenRA/pull/17552)]
-* Prevent chronoshifting an empty selection. [[#17166](https://github.com/OpenRA/OpenRA/pull/17166)]
-* Prevent showing wall connections in unexplored terrain. [[#17233](https://github.com/OpenRA/OpenRA/pull/17233)]
-* Added a fall-back to prevent a crash when audio (OpenAL) initialisation fails. [[#17245](https://github.com/OpenRA/OpenRA/pull/17245), [#17470](https://github.com/OpenRA/OpenRA/pull/17470)]
-* Removed extensive visibility calculations for aircraft, increasing performance. [[#17397](https://github.com/OpenRA/OpenRA/pull/17397)]
-* Changed in-game menu button layout. [[#16672](https://github.com/OpenRA/OpenRA/pull/16672)]
+* Fixed issues with "Hardware" cursors on macOS and Windows. [[#17517](https://github.com/OpenRA/OpenRA/pull/17517)]
+* Fixed line-building mode revealing the presence of walls under the shroud / fog. [[#17233](https://github.com/OpenRA/OpenRA/pull/17233)]
+* Fixed a crash when launching the game without any sound outputs. [[#17245](https://github.com/OpenRA/OpenRA/pull/17245), [#17470](https://github.com/OpenRA/OpenRA/pull/17470)]
+* Fixed a serious performance issue related to aircraft vision. [[#17397](https://github.com/OpenRA/OpenRA/pull/17397)]
+* Improved the layout of the in-game menu. [[#16672](https://github.com/OpenRA/OpenRA/pull/16672)]
 * AI improvements:
-  * Fixed units endlessly shooting at (dead) frozen actors. [[#17298](https://github.com/OpenRA/OpenRA/pull/17298)]
-  * Fixed new MCVs always being deploying needlessly within build distance. [[#17276](https://github.com/OpenRA/OpenRA/pull/17276)]
-  * Fixed AI spamming deploy orders on new MCVs. [[#17321](https://github.com/OpenRA/OpenRA/pull/17321)]
-  * Fixed naval units being included in ground attack forces. [[#17309](https://github.com/OpenRA/OpenRA/pull/17309)]
+  * Fixed units endlessly shooting at dead buildings under the fog. [[#17298](https://github.com/OpenRA/OpenRA/pull/17298)]
+  * Improved MCV control behaviour. [[#17276](https://github.com/OpenRA/OpenRA/pull/17276), [#17321](https://github.com/OpenRA/OpenRA/pull/17321)]
+  * Improved naval unit control behaviour. [[#17309](https://github.com/OpenRA/OpenRA/pull/17309)]
 
 ### Red Alert
 
+* Fixed targeting behaviour for fixed-wing aircraft. [[#17524](https://github.com/OpenRA/OpenRA/pull/17524)]
 * Fixed gap-generation-related performance issues. [[#17449](https://github.com/OpenRA/OpenRA/pull/17449)]
-* Fixed that planes wouldn't turn towards targets in weapon range. [[#17524](https://github.com/OpenRA/OpenRA/pull/17524)]
-* Fixed fire on trees having the wrong palette in the desert tileset. [[#17372](https://github.com/OpenRA/OpenRA/pull/17372)]
-* Fixed Forward Commands still providing building radius while being captured. [[#17364](https://github.com/OpenRA/OpenRA/pull/17364)]
-* Fixed ant spawn location in the first Ants mission. [[#17451](https://github.com/OpenRA/OpenRA/pull/17451)]
-* Fixed that cell triggers could fire multiple times in Sarin Gas 2. [[#17420](https://github.com/OpenRA/OpenRA/pull/17420)]
-* Restructured icon order on building tab. [[#16958](https://github.com/OpenRA/OpenRA/pull/16958)]
-* Restructured selection priorities. [[#16760](https://github.com/OpenRA/OpenRA/pull/16760)]
+* Fixed a rendering glitch with burning trees on Desert maps. [[#17372](https://github.com/OpenRA/OpenRA/pull/17372)]
+* Fixed Forward Commands providing building radius while being captured. [[#17364](https://github.com/OpenRA/OpenRA/pull/17364)]
+* Fixed Chronoshift "misfires" when units move out of the selection area. [[#17166](https://github.com/OpenRA/OpenRA/pull/17166)]
+* Mission Fixes:
+   * Fixed ant spawn location in the first Ants mission. [[#17451](https://github.com/OpenRA/OpenRA/pull/17451)]
+   * Fixed that cell triggers could fire multiple times in Sarin Gas 2. [[#17420](https://github.com/OpenRA/OpenRA/pull/17420)]
+* Changed sidebar build icon order. [[#16958](https://github.com/OpenRA/OpenRA/pull/16958)]
+* Changed unit selection priorities. [[#16760](https://github.com/OpenRA/OpenRA/pull/16760)]
 
 ### Tiberian Dawn
 
 * Removed stray "Hotkeys" label in the Input Settings panel. [[#17432](https://github.com/OpenRA/OpenRA/pull/17432)]
-* Restructured selection priorities. [[#16760](https://github.com/OpenRA/OpenRA/pull/16760)]
+* Changed unit selection priorities. [[#16760](https://github.com/OpenRA/OpenRA/pull/16760)]
 
 ### Dune 2000
 
-* Restructured icon order on building tab. [[#16966](https://github.com/OpenRA/OpenRA/pull/16966)]
-* Restructured selection priorities. [[#16760](https://github.com/OpenRA/OpenRA/pull/16760)]
+* Changed sidebar build icon order. [[#16966](https://github.com/OpenRA/OpenRA/pull/16966)]
+* Changed unit selection priorities. [[#16760](https://github.com/OpenRA/OpenRA/pull/16760)]
 
 ### Engine and Modding
 
 * Fixed crash in AutoTarget.HasValidTargetPriority. [[#17415](https://github.com/OpenRA/OpenRA/pull/17415)]
-* Overhauled cursor loading. [[#17517](https://github.com/OpenRA/OpenRA/pull/17517)]
+* Fixed mod-switching compatibility with older releases. [[#17557](https://github.com/OpenRA/OpenRA/pull/17557)]
+* Fixed potential crashes in the Carryall logic. [[#17353](https://github.com/OpenRA/OpenRA/pull/17353), [#17363](https://github.com/OpenRA/OpenRA/pull/17363)]
+* Changed support powers to be disabled after their owner is defeated. [[#17463](https://github.com/OpenRA/OpenRA/pull/17463)]
 * Added MinRange support to AffectsShroud. [[#17449](https://github.com/OpenRA/OpenRA/pull/17449)]
 
 ### Packaging
