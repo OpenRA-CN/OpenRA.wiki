@@ -13,23 +13,24 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 
 ### Community Resources
 
-* [Serverbrowser](http://openra.net/games/) - List of current OpenRA games
-* [Master Server Stats](http://activity.openra.net/) - Player activity graphs
-* [OpenRA - Resources](http://resource.openra.net) - Exchange units, maps and replays
-* [OpenRA Charts](http://aaronfranks.com/openra_chart/) - Unit costs and tech tree
+* [Serverbrowser](https://openra.net/games/) - List of current OpenRA games
+* [Master Server Stats](https://activity.openra.net/) - Player activity graphs
+* [API Reference](https://docs.openra.net) - Documentation for modders
+* [OpenRA - Resources](https://resource.openra.net) - Exchange units, maps and replays
+* [OpenRA Charts](https://aaronfranks.com/openra_chart/) - Unit costs and tech tree
 * IRC: [#openra](irc://chat.freenode.net/openra) on freenode
-  * [webchat](http://kiwiirc.com/client/irc.freenode.org/openra/)
-  * [logs](http://logs.openra.net/)
+  * [webchat](https://kiwiirc.com/client/irc.freenode.org/openra/)
+  * [logs](https://logs.openra.net/)
 * Mumble Server:
   * Can be found in public server list under _Europe -> Germany -> [64H] Multiplayer_
   * Also under direct address: _64h.mine.nu_ or _mumble.openra.net_ (Port: 64738)
 * [Official Community Discord server](https://discord.gg/tuhp9m6)
 * [Forums](https://forum.openra.net) - Bulletin Board
-* [Game Replays](http://www.gamereplays.org/openra/)
+* [Game Replays](https://www.gamereplays.org/openra/)
 * [Tournament/League Replays](http://64h.mine.nu:5534/mIRROR/ora_replays/)
-* [OpenRA - Red Alert Wiki](http://openra-red-alert.wikia.com/wiki/OpenRA_-_Red_Alert_Wiki)
-* [PC Gaming Wiki](http://pcgamingwiki.com/wiki/OpenRA)
-* [Strategy Wiki](http://strategywiki.org/wiki/OpenRA)
+* [OpenRA - Red Alert Wiki](http://openra-red-alert.wikia.com/)
+* [PC Gaming Wiki](https://pcgamingwiki.com/wiki/OpenRA)
+* [Strategy Wiki](https://strategywiki.org/wiki/OpenRA)
 * [OpenRA Editing Forums](https://ppmforums.com/index.php?f=929) at Project Perfect Mod
 
 ### Status
