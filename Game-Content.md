@@ -25,16 +25,16 @@ After extracting the downloaded archives you end up with .ISO CD image files. Th
 Now you can allow the OpenRA Flatpak access to this path by opening a terminal, checking where the files are and typing a single instruction for the Flatpak's permission system. Let's see where the files of the RA Allied CD are made available on my Fedora system:
 
 ```
-$ mount | grep -i iso9660 | cut -d' ' -f3
+$ mount | grep iso9660 | cut -d' ' -f3
 /run/media/<username>/CD1
 ```
 
-This can be multiple paths when you mounted multiple images at once. The important part is the path they all share: `/run/media`. Let's instruct Flatpak to allow OpenRA access to that common path, in my case:
+This can be multiple paths when you mounted multiple images at once. The important part is the path they all share: `/run/media` in my case. Let's instruct Flatpak to allow OpenRA access to that path:
 ```
 $ sudo flatpak override --filesystem=/run/media net.openra.OpenRA
 ```
 
-I (re)started OpenRA after this and was able to have it automatically find and install the game content files.
+I (re)started OpenRA after this and it was now able to automatically find and install the game content files.
 
 ## Manual installation (not recommended)
 An unofficial guide to installing the files by hand can be found [here](https://gist.github.com/abcdefg30/a4fe1110c2727c3960e340ae2ce45bc0).
