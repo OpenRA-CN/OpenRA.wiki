@@ -57,6 +57,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed default LocalClientId in ReplayConnection to -1. [[#17382](https://github.com/OpenRA/OpenRA/pull/17382)]
 * Changed boolean parsing to only accept 'true/false', not 'yes/no'. [[#17196](https://github.com/OpenRA/OpenRA/pull/17196)]
 * Changed the server and world order protocol (increased version) to allow to send actor IDs within an order. [[#16999](https://github.com/OpenRA/OpenRA/pull/16999)]
+* Removed update rules of releases older than release-20190314. [[#17609](https://github.com/OpenRA/OpenRA/pull/17609)]
 * Removed pathfinding CellCost constants, exposed A* weight value. [[#17274](https://github.com/OpenRA/OpenRA/pull/17274)]
 * Removed `WithPermanentInjury`. [[#17264](https://github.com/OpenRA/OpenRA/pull/17264)]
 * Unhardcoded targeted landing facing for non-VTOLs. [[#17231](https://github.com/OpenRA/OpenRA/pull/17231)]
