@@ -53,6 +53,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed not being able to use proxy actors for `NukePower`s. [[#17457](https://github.com/OpenRA/OpenRA/pull/17457)]
 * Fixed bug in MiniYaml comment parsing. [[#17489](https://github.com/OpenRA/OpenRA/pull/17489)]
 * Fixed mod AUTHORS file overriding the OpenRA engine credits. [[#17460](https://github.com/OpenRA/OpenRA/pull/17460)]
+* Fixed `DisguiseTooltip` not being properly conditional. [[#17601](https://github.com/OpenRA/OpenRA/pull/17601)]
 * Changed default LocalClientId in ReplayConnection to -1. [[#17382](https://github.com/OpenRA/OpenRA/pull/17382)]
 * Changed boolean parsing to only accept 'true/false', not 'yes/no'. [[#17196](https://github.com/OpenRA/OpenRA/pull/17196)]
 * Changed the server and world order protocol (increased version) to allow to send actor IDs within an order. [[#16999](https://github.com/OpenRA/OpenRA/pull/16999)]
