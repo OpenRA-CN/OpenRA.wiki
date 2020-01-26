@@ -16,6 +16,7 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Improved behaviour when units are blocked by other units
   * Allow units to move over empty service depots / repair pads
 * Improved performance. [[#16752](https://github.com/OpenRA/OpenRA/pull/16752), [#17005](https://github.com/OpenRA/OpenRA/pull/17005), [#17281](https://github.com/OpenRA/OpenRA/pull/17281), [#17383](https://github.com/OpenRA/OpenRA/pull/17383), [#17585](https://github.com/OpenRA/OpenRA/pull/17585)]
+* Overhauled the input settings panel and simplified control scheme selection. [[#17586](https://github.com/OpenRA/OpenRA/pull/17586)]
 * Added support for fractional UI/DPI scaling (WIP). [[#17494](https://github.com/OpenRA/OpenRA/pull/17494), [#17495](https://github.com/OpenRA/OpenRA/pull/17495), [#17587](https://github.com/OpenRA/OpenRA/pull/17587), [#17504](https://github.com/OpenRA/OpenRA/pull/17504), [#17506](https://github.com/OpenRA/OpenRA/pull/17506), [#17604](https://github.com/OpenRA/OpenRA/pull/17604)]
 * Added priority levels to production exits. [[#17183](https://github.com/OpenRA/OpenRA/pull/17183)]
 * Added selection box changing color based on selection mode. [[#17365](https://github.com/OpenRA/OpenRA/pull/17365)]
