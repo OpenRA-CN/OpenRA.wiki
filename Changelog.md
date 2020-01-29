@@ -32,6 +32,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Mission Fixes:
    * Fixed ant spawn location in the first Ants mission. [[#17451](https://github.com/OpenRA/OpenRA/pull/17451)]
    * Fixed that cell triggers could fire multiple times in Sarin Gas 2. [[#17420](https://github.com/OpenRA/OpenRA/pull/17420)]
+   * Fixed missing prerequisites structures are captured in Allies-05 and Monster Tank Madness. [[#17626](https://github.com/OpenRA/OpenRA/pull/17626)]
 * Changed sidebar build icon order. [[#16958](https://github.com/OpenRA/OpenRA/pull/16958)]
 * Changed unit selection priorities. [[#16760](https://github.com/OpenRA/OpenRA/pull/16760)]
 
