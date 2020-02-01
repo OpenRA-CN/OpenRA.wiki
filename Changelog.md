@@ -28,11 +28,11 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed gap-generation-related performance issues. [[#17449](https://github.com/OpenRA/OpenRA/pull/17449)]
 * Fixed a rendering glitch with burning trees on Desert maps. [[#17372](https://github.com/OpenRA/OpenRA/pull/17372)]
 * Fixed Forward Commands providing building radius while being captured. [[#17364](https://github.com/OpenRA/OpenRA/pull/17364)]
-* Fixed Chronoshift "misfires" when units move out of the selection area. [[#17166](https://github.com/OpenRA/OpenRA/pull/17166)]
+* Fixed Chronoshift "misfires" when no units are in the selection area. [[#17166](https://github.com/OpenRA/OpenRA/pull/17166)]
 * Mission Fixes:
    * Fixed ant spawn location in the first Ants mission. [[#17451](https://github.com/OpenRA/OpenRA/pull/17451)]
    * Fixed that cell triggers could fire multiple times in Sarin Gas 2. [[#17420](https://github.com/OpenRA/OpenRA/pull/17420)]
-   * Fixed missing prerequisites structures are captured in Allies-05 and Monster Tank Madness. [[#17626](https://github.com/OpenRA/OpenRA/pull/17626)]
+   * Fixed structures captured in Allies-05 and Monster Tank Madness not granting prerequisites. [[#17626](https://github.com/OpenRA/OpenRA/pull/17626)]
 * Changed sidebar build icon order. [[#16958](https://github.com/OpenRA/OpenRA/pull/16958)]
 * Changed unit selection priorities. [[#16760](https://github.com/OpenRA/OpenRA/pull/16760)]
 
