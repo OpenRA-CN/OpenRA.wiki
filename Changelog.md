@@ -1,18 +1,6 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
-**Upcoming Hotfix Release**
--------------------------
-
-### Gameplay Improvements
-
-* Fixed a regression with queued deploy orders. [[#17614](https://github.com/OpenRA/OpenRA/pull/17614)]
-
-### Red Alert
-
-* Mission Fixes:
-   * Fixed missing prerequisites structures are captured in Allies-05 and Monster Tank Madness. [[#17626](https://github.com/OpenRA/OpenRA/pull/17626)]
-
-**Playtest 20200118**
+**Release 20200202**
 -------------------------
 
 ### Gameplay Improvements
@@ -22,16 +10,16 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed Skirmish/Mission games failing to start if there are network connection issues. [[#17542](https://github.com/OpenRA/OpenRA/pull/17542)]
 * Fixed missing team chat display in replays. [[#17381](https://github.com/OpenRA/OpenRA/pull/17381)]
 * Fixed incorrect text color for (un)mute notifications. [[#17550](https://github.com/OpenRA/OpenRA/pull/17550)]
-* Fixed harvester target line colors. [[#17576](https://github.com/OpenRA/OpenRA/pull/17576)]
+* Fixed incorrect harvester target line color. [[#17576](https://github.com/OpenRA/OpenRA/pull/17576)]
 * Fixed issues with aircraft targeting behaviour. [[#17524](https://github.com/OpenRA/OpenRA/pull/17524), [#17573](https://github.com/OpenRA/OpenRA/pull/17573)]
-* Fixed attack move hotkey presses sometimes not registering. [[#17552](https://github.com/OpenRA/OpenRA/pull/17552)]
+* Fixed attack move hotkey presses sometimes not registering. [[#17552](https://github.com/OpenRA/OpenRA/pull/17552), [#17614](https://github.com/OpenRA/OpenRA/pull/17614)]
 * Fixed issues with "Hardware" cursors on macOS and Windows. [[#17517](https://github.com/OpenRA/OpenRA/pull/17517)]
 * Fixed line-building mode revealing the presence of walls under the shroud / fog. [[#17233](https://github.com/OpenRA/OpenRA/pull/17233)]
 * Fixed a crash when launching the game without any sound outputs. [[#17245](https://github.com/OpenRA/OpenRA/pull/17245), [#17470](https://github.com/OpenRA/OpenRA/pull/17470)]
 * Fixed a serious performance issue related to aircraft vision. [[#17397](https://github.com/OpenRA/OpenRA/pull/17397)]
 * Improved the layout of the in-game menu. [[#16672](https://github.com/OpenRA/OpenRA/pull/16672)]
 * AI improvements:
-  * Fixed units endlessly shooting at dead buildings under the fog. [[#17298](https://github.com/OpenRA/OpenRA/pull/17298)]
+  * Fixed units continuing to target destroyed buildings under the fog. [[#17298](https://github.com/OpenRA/OpenRA/pull/17298)]
   * Improved MCV control behaviour. [[#17276](https://github.com/OpenRA/OpenRA/pull/17276), [#17321](https://github.com/OpenRA/OpenRA/pull/17321)]
   * Improved naval unit control behaviour. [[#17309](https://github.com/OpenRA/OpenRA/pull/17309)]
 
@@ -63,12 +51,9 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed crash in AutoTarget.HasValidTargetPriority. [[#17415](https://github.com/OpenRA/OpenRA/pull/17415)]
 * Fixed mod-switching compatibility with older releases. [[#17557](https://github.com/OpenRA/OpenRA/pull/17557)]
 * Fixed potential crashes in the Carryall logic. [[#17353](https://github.com/OpenRA/OpenRA/pull/17353), [#17363](https://github.com/OpenRA/OpenRA/pull/17363)]
-* Changed support powers to be disabled after their owner is defeated. [[#17463](https://github.com/OpenRA/OpenRA/pull/17463)]
 * Added MinRange support to AffectsShroud. [[#17449](https://github.com/OpenRA/OpenRA/pull/17449)]
-
-### Packaging
-
-* Removed the automatic GeoIP download from the build scripts. [[#17530](https://github.com/OpenRA/OpenRA/pull/17530), [#17535](https://github.com/OpenRA/OpenRA/pull/17535)]
+* Changed support powers to be disabled after their owner is defeated. [[#17463](https://github.com/OpenRA/OpenRA/pull/17463)]
+* Updated build scripts to mitigate upstream GeoIP database distribution changes. [[#17530](https://github.com/OpenRA/OpenRA/pull/17530), [#17535](https://github.com/OpenRA/OpenRA/pull/17535)]
 
 **Release 20191117**
 -------------------------
