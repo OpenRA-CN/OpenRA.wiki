@@ -1,9 +1,9 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version release-20191117 of OpenRA.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version release-20200202 of OpenRA.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=ra`.
 
 ## Location
-* Windows: `%APPDATA%\OpenRA\settings.yaml` or `%USERPROFILE%\Documents\OpenRA\settings.yaml` (older installations)
+* Windows: `My Documents\OpenRA\settings.yaml`
 * Mac OS X: `~/Library/Application Support/OpenRA/settings.yaml`
 * Linux `~/.openra/settings.yaml`
 
@@ -67,11 +67,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** b5f9e3fb-84c0-4df4-bd7e-5f2a49c306ee
+**Default Value:** ade6337f-3760-44c4-9d44-fa0b7527b914
 
 ```yaml
 Debug: 
-	UUID: b5f9e3fb-84c0-4df4-bd7e-5f2a49c306ee
+	UUID: ade6337f-3760-44c4-9d44-fa0b7527b914
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
