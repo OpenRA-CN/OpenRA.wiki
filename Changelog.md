@@ -3,7 +3,12 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Upcoming Hotfix Release**
 -------------------------
 
+### Gameplay Improvements
+
+* Fixed a regression with queued deploy orders. [[#17614](https://github.com/OpenRA/OpenRA/pull/17614)]
+
 ### Red Alert
+
 * Mission Fixes:
    * Fixed missing prerequisites structures are captured in Allies-05 and Monster Tank Madness. [[#17626](https://github.com/OpenRA/OpenRA/pull/17626)]
 
