@@ -109,6 +109,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### Server
 
+* Added a `SupportDir` argument to launch-dedicated scripts. [[#17642](https://github.com/OpenRA/OpenRA/pull/17642)]
 * Anonymised shared IPs and added an option to disable sharing. [[#17575](https://github.com/OpenRA/OpenRA/pull/17575)]
 * Moved GeoIP to the server-side. [[#17575](https://github.com/OpenRA/OpenRA/pull/17575)]
 
