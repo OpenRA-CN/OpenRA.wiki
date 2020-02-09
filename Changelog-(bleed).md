@@ -82,6 +82,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added Lua exception when setting an owner to null/nil. [[#17163](https://github.com/OpenRA/OpenRA/pull/17163)]
 * Added Lua support for querying actor tooltips. [[#17164](https://github.com/OpenRA/OpenRA/pull/17164)]
 * Added support for placing pluggables at a free spot when clicking anywhere on the target actor. [[#17215](https://github.com/OpenRA/OpenRA/pull/17215)]
+* Added support for launch sounds to all support powers that were missing it. [[#17636](https://github.com/OpenRA/OpenRA/pull/17636)]
 * Added cursor palette support to GIMP/Jasc palette definitions. [[#17558](https://github.com/OpenRA/OpenRA/pull/17558)]
 * Added support for 32-bit RGBA sprite sequences. [[#16885](https://github.com/OpenRA/OpenRA/pull/16885)]
 * Added a `ShakeScreenWarhead` to replace hardcoded screen shaking. [[#17283](https://github.com/OpenRA/OpenRA/pull/17283)]
