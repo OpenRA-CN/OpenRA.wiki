@@ -8,6 +8,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed minimap showing resources being harvested even if not revealed. [[#17076](https://github.com/OpenRA/OpenRA/pull/17076)]
 * Fixed horizontal positioning of dropdown arrow glyph. [[#17593](https://github.com/OpenRA/OpenRA/pull/17593), [#17616](https://github.com/OpenRA/OpenRA/pull/17616)]
 * Fixed the glyph for the in-game chat close button. [[#17611](https://github.com/OpenRA/OpenRA/pull/17611)]
+* Fixed that only one infantry at a time could enter cells with crushable actors. [[#17618](https://github.com/OpenRA/OpenRA/pull/17618)]
 * Allowed minefields to start and end on occupied cells. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019)]
 * Updated to OpenGL 3.2 / OpenGL ES 3.0 [[#17010](https://github.com/OpenRA/OpenRA/pull/17010)]
 * Changed mod content manager to use PNG cursor. [[#17471](https://github.com/OpenRA/OpenRA/pull/17471)]
