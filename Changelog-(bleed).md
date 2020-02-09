@@ -30,6 +30,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a widget showing the army for players in spectator mode. [[#16709](https://github.com/OpenRA/OpenRA/pull/16709)]
 * Allow players to adjust the size of the ingame UI. [[#17621](https://github.com/OpenRA/OpenRA/pull/17621)]
 * Let immovable actors block individual minefield cells. [[#17101](https://github.com/OpenRA/OpenRA/pull/17101)]
+* Removed the default rally point from production structures. [[#17625](https://github.com/OpenRA/OpenRA/pull/17625)]
 
 ### Red Alert
 
