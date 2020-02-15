@@ -32,6 +32,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Let immovable actors block individual minefield cells. [[#17101](https://github.com/OpenRA/OpenRA/pull/17101)]
 * Removed the default rally point from production structures. [[#17625](https://github.com/OpenRA/OpenRA/pull/17625)]
 * Fixed AttackFollow ignoring allowMove flag when auto-targeting. [[#17619](https://github.com/OpenRA/OpenRA/pull/17619)]
+* Fixed `glDebugMessageCallback` freezing on Linux with AMD cards. [[#17673](https://github.com/OpenRA/OpenRA/pull/17673)]
 
 ### Red Alert
 
