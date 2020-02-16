@@ -7,6 +7,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Fixed minimap showing resources being harvested even if not revealed. [[#17076](https://github.com/OpenRA/OpenRA/pull/17076), [#17672](https://github.com/OpenRA/OpenRA/pull/17672)]
 * Fixed horizontal positioning of dropdown arrow glyph. [[#17593](https://github.com/OpenRA/OpenRA/pull/17593), [#17616](https://github.com/OpenRA/OpenRA/pull/17616)]
+* Fixed that sometimes wrong cursor could show with left-click orders enabled. [[#17686](https://github.com/OpenRA/OpenRA/pull/17686)]
 * Fixed the glyph for the in-game chat close button. [[#17611](https://github.com/OpenRA/OpenRA/pull/17611)]
 * Fixed that only one infantry at a time could enter cells with crushable actors. [[#17618](https://github.com/OpenRA/OpenRA/pull/17618)]
 * Fixed potential crashes/unit misbehaviours under certain circumstances. [[#17653](https://github.com/OpenRA/OpenRA/pull/17653)]
