@@ -46,6 +46,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Cleaned up some notification definitions. [[#16815](https://github.com/OpenRA/OpenRA/pull/16815)]
 * Fixed AI build trigger in mission GDI 04b. [[#17569](https://github.com/OpenRA/OpenRA/pull/17569)]
+* Fixed that Nod missions 9, 10a and 10b could show GDI sidebar. [[#17693](https://github.com/OpenRA/OpenRA/pull/17693)]
 * Migrated missions to a global script and polished some mission scripts. [[#16568](https://github.com/OpenRA/OpenRA/pull/16568), [#17533](https://github.com/OpenRA/OpenRA/pull/17533)]
 
 ### Dune 2000
