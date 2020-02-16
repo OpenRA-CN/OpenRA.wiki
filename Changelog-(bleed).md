@@ -27,7 +27,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a hotkey to cycle harvesters. [[#17482](https://github.com/OpenRA/OpenRA/pull/17482)]
 * Added a confirmation prompt for the settings panel reset. [[#17617](https://github.com/OpenRA/OpenRA/pull/17617)]
 * Added an introduction dialog on first run. [[#17622](https://github.com/OpenRA/OpenRA/pull/17622)]
-* Added a widget showing the army for players in spectator mode. [[#16709](https://github.com/OpenRA/OpenRA/pull/16709)]
+* Added a widget showing the army for players in spectator mode. [[#16709](https://github.com/OpenRA/OpenRA/pull/16709), [#17692](https://github.com/OpenRA/OpenRA/pull/17692)]
 * Allow players to adjust the size of the ingame UI. [[#17621](https://github.com/OpenRA/OpenRA/pull/17621)]
 * Automatically enabled HiDPI scaling under Linux. [[#17623](https://github.com/OpenRA/OpenRA/pull/17623)]
 * Let immovable actors block individual minefield cells. [[#17101](https://github.com/OpenRA/OpenRA/pull/17101)]
