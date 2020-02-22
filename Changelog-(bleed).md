@@ -121,6 +121,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `CashTrickler`: Added `UseResourceStorage` field. [[#17239](https://github.com/OpenRA/OpenRA/pull/17239)]
    * `FallsToEarth`: Added `MaximumSpinSpeed` field. [[#17136](https://github.com/OpenRA/OpenRA/pull/17136)]
    * `GrantCondition`: Added `GrantPermanently` field. [[#17305](https://github.com/OpenRA/OpenRA/pull/17305)]
+   * `GrantConditionOnProduction`: Fixed `ShowSelectionBar` field. [[#17703](https://github.com/OpenRA/OpenRA/pull/17703)]
    * `PaletteFromGimpOrJascFile`: Added `TransparentIndex` to support artwork that uses a different transparent index. [[#17538](https://github.com/OpenRA/OpenRA/pull/17538)]
    * `PaletteFromRGBA`: Added `TransparentIndex` to support artwork that uses a different transparent index. [[#17538](https://github.com/OpenRA/OpenRA/pull/17538)]
    * `Parachutable`: Now supports subclassing by mods. [[#17426](https://github.com/OpenRA/OpenRA/pull/17426)]
