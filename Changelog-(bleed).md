@@ -56,6 +56,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed AI build trigger in mission GDI 04b. [[#17569](https://github.com/OpenRA/OpenRA/pull/17569)]
 * Fixed that Nod missions 9, 10a and 10b could show GDI sidebar. [[#17693](https://github.com/OpenRA/OpenRA/pull/17693)]
 * Migrated missions to a global script and polished some mission scripts. [[#16568](https://github.com/OpenRA/OpenRA/pull/16568), [#17533](https://github.com/OpenRA/OpenRA/pull/17533)]
+* Added missing border around the TD lobby music tab. [[#17712](https://github.com/OpenRA/OpenRA/pull/17712)]
 
 ### Dune 2000
 * Fixed minor UI bugs. [[#17489](https://github.com/OpenRA/OpenRA/pull/17489)]
