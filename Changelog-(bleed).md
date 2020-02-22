@@ -39,7 +39,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Automatically enabled HiDPI scaling under Linux. [[#17623](https://github.com/OpenRA/OpenRA/pull/17623)]
 * Let immovable actors block individual minefield cells. [[#17101](https://github.com/OpenRA/OpenRA/pull/17101)]
 * Removed the default rally point from production structures. [[#17625](https://github.com/OpenRA/OpenRA/pull/17625)]
-* Fixed AttackFollow ignoring allowMove flag when auto-targeting. [[#17619](https://github.com/OpenRA/OpenRA/pull/17619)]
+* Fixed AttackFollow ignoring allowMove flag when auto-targeting. [[#17619](https://github.com/OpenRA/OpenRA/pull/17619), [#17694](https://github.com/OpenRA/OpenRA/pull/17694)]
 * Fixed `glDebugMessageCallback` freezing on Linux with AMD cards. [[#17673](https://github.com/OpenRA/OpenRA/pull/17673)]
 * Fixed FlyAttack invalid target crash. [[#17689](https://github.com/OpenRA/OpenRA/pull/17689)]
 
