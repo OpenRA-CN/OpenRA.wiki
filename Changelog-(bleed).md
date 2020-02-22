@@ -5,16 +5,20 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### General Improvements
 
-* Fixed minimap showing resources being harvested even if not revealed. [[#17076](https://github.com/OpenRA/OpenRA/pull/17076), [#17672](https://github.com/OpenRA/OpenRA/pull/17672)]
 * Fixed horizontal positioning of dropdown arrow glyph. [[#17593](https://github.com/OpenRA/OpenRA/pull/17593), [#17616](https://github.com/OpenRA/OpenRA/pull/17616)]
-* Fixed that sometimes wrong cursor could show with left-click orders enabled. [[#17686](https://github.com/OpenRA/OpenRA/pull/17686)]
 * Fixed the glyph for the in-game chat close button. [[#17611](https://github.com/OpenRA/OpenRA/pull/17611)]
-* Fixed that only one infantry at a time could enter cells with crushable actors. [[#17618](https://github.com/OpenRA/OpenRA/pull/17618)]
-* Fixed potential crashes/unit misbehaviours under certain circumstances. [[#17653](https://github.com/OpenRA/OpenRA/pull/17653)]
 * Fixed Observer Tooltips not updating when the item changed. [[#17665](https://github.com/OpenRA/OpenRA/pull/17665)]
 * Fixed Observer Tooltips not showing when hovered over a new icon. [[#17665](https://github.com/OpenRA/OpenRA/pull/17665)]
-* Fixed hue silder not updating after picking a predefined player color. [[#17685](https://github.com/OpenRA/OpenRA/pull/17685)]
+* Fixed hue slider not updating after picking a predefined player color. [[#17685](https://github.com/OpenRA/OpenRA/pull/17685)]
+* Fixed minimap showing resources being harvested even if not revealed. [[#17076](https://github.com/OpenRA/OpenRA/pull/17076), [#17672](https://github.com/OpenRA/OpenRA/pull/17672)]
+* Fixed that sometimes wrong cursor could show with left-click orders enabled. [[#17686](https://github.com/OpenRA/OpenRA/pull/17686)]
+* Fixed potential crashes/unit misbehaviours under certain circumstances. [[#17653](https://github.com/OpenRA/OpenRA/pull/17653)]
+* Fixed that only one infantry at a time could enter cells with crushable actors. [[#17618](https://github.com/OpenRA/OpenRA/pull/17618)]
+* Fixed AttackFollow ignoring allowMove flag when auto-targeting. [[#17619](https://github.com/OpenRA/OpenRA/pull/17619), [#17694](https://github.com/OpenRA/OpenRA/pull/17694)]
+* Fixed FlyAttack invalid target crash. [[#17689](https://github.com/OpenRA/OpenRA/pull/17689)]
+* Fixed `glDebugMessageCallback` freezing on Linux with AMD cards. [[#17673](https://github.com/OpenRA/OpenRA/pull/17673)]
 * Allowed minefields to start and end on occupied cells. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019)]
+* Let immovable actors block individual minefield cells. [[#17101](https://github.com/OpenRA/OpenRA/pull/17101)]
 * Updated to OpenGL 3.2 / OpenGL ES 3.0 [[#17010](https://github.com/OpenRA/OpenRA/pull/17010)]
 * Updated SDL dependencies to 2.0.10. [[#17640](https://github.com/OpenRA/OpenRA/pull/17640)]
 * Changed mod content manager to use PNG cursor. [[#17471](https://github.com/OpenRA/OpenRA/pull/17471)]
@@ -39,11 +43,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a widget showing the army for players in spectator mode. [[#16709](https://github.com/OpenRA/OpenRA/pull/16709), [#17692](https://github.com/OpenRA/OpenRA/pull/17692)]
 * Added visual indicator when the game is muted. [[#17696](https://github.com/OpenRA/OpenRA/pull/17696)]
 * Automatically enabled HiDPI scaling under Linux. [[#17623](https://github.com/OpenRA/OpenRA/pull/17623)]
-* Let immovable actors block individual minefield cells. [[#17101](https://github.com/OpenRA/OpenRA/pull/17101)]
 * Removed the default rally point from production structures. [[#17625](https://github.com/OpenRA/OpenRA/pull/17625)]
-* Fixed AttackFollow ignoring allowMove flag when auto-targeting. [[#17619](https://github.com/OpenRA/OpenRA/pull/17619), [#17694](https://github.com/OpenRA/OpenRA/pull/17694)]
-* Fixed `glDebugMessageCallback` freezing on Linux with AMD cards. [[#17673](https://github.com/OpenRA/OpenRA/pull/17673)]
-* Fixed FlyAttack invalid target crash. [[#17689](https://github.com/OpenRA/OpenRA/pull/17689)]
 
 ### Red Alert
 
