@@ -35,6 +35,7 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Allow players to adjust the size of the ingame UI. [[#17621](https://github.com/OpenRA/OpenRA/pull/17621)]
   * Added a setting to disable the default background music in menus. [[#17682](https://github.com/OpenRA/OpenRA/pull/17682)]
 * Added a hotkey to cycle harvesters. [[#17482](https://github.com/OpenRA/OpenRA/pull/17482)]
+* Added a hotkey to select the current production structure (Tab) and moved the hotkey to select the next production structure to Ctrl + Tab. [[#17490](https://github.com/OpenRA/OpenRA/pull/17490)] 
 * Added support for fractional UI/DPI scaling (WIP). [[#17494](https://github.com/OpenRA/OpenRA/pull/17494), [#17495](https://github.com/OpenRA/OpenRA/pull/17495), [#17587](https://github.com/OpenRA/OpenRA/pull/17587), [#17504](https://github.com/OpenRA/OpenRA/pull/17504), [#17506](https://github.com/OpenRA/OpenRA/pull/17506), [#17604](https://github.com/OpenRA/OpenRA/pull/17604), [#17674](https://github.com/OpenRA/OpenRA/pull/17674), [#17715](https://github.com/OpenRA/OpenRA/pull/17715)]
 * Added priority levels to production exits. [[#17183](https://github.com/OpenRA/OpenRA/pull/17183)]
 * Added selection box changing color based on selection mode. [[#17365](https://github.com/OpenRA/OpenRA/pull/17365)]
