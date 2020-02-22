@@ -44,6 +44,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added visual indicator when the game is muted. [[#17696](https://github.com/OpenRA/OpenRA/pull/17696)]
 * Automatically enabled HiDPI scaling under Linux. [[#17623](https://github.com/OpenRA/OpenRA/pull/17623)]
 * Removed the default rally point from production structures. [[#17625](https://github.com/OpenRA/OpenRA/pull/17625)]
+* Improved player color validation checks. [[#17272](https://github.com/OpenRA/OpenRA/pull/17272)]
 
 ### Red Alert
 
