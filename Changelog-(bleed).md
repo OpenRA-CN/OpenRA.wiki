@@ -13,6 +13,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed potential crashes/unit misbehaviours under certain circumstances. [[#17653](https://github.com/OpenRA/OpenRA/pull/17653)]
 * Fixed Observer Tooltips not updating when the item changed. [[#17665](https://github.com/OpenRA/OpenRA/pull/17665)]
 * Fixed Observer Tooltips not showing when hovered over a new icon. [[#17665](https://github.com/OpenRA/OpenRA/pull/17665)]
+* Fixed hue silder not updating after picking a predefined player color. [[#17685](https://github.com/OpenRA/OpenRA/pull/17685)]
 * Allowed minefields to start and end on occupied cells. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019)]
 * Updated to OpenGL 3.2 / OpenGL ES 3.0 [[#17010](https://github.com/OpenRA/OpenRA/pull/17010)]
 * Updated SDL dependencies to 2.0.10. [[#17640](https://github.com/OpenRA/OpenRA/pull/17640)]
