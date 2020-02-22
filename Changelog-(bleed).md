@@ -93,6 +93,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Replaced look-up methods in `AmmoPool` with properties. [[#17255](https://github.com/OpenRA/OpenRA/pull/17255)]
 * Implemented IEquatable on structs. [[#17088](https://github.com/OpenRA/OpenRA/pull/17088)]
 * Implemented `GrantPrerequisiteChargeDrainPower` logic. [[#16347](https://github.com/OpenRA/OpenRA/pull/16347)]
+* Added --debug-chrome-regions utility command. [[#17624](https://github.com/OpenRA/OpenRA/pull/17624)]
 * Added Lua exception when setting an owner to null/nil. [[#17163](https://github.com/OpenRA/OpenRA/pull/17163)]
 * Added Lua support for querying actor tooltips. [[#17164](https://github.com/OpenRA/OpenRA/pull/17164)]
 * Added support for placing pluggables at a free spot when clicking anywhere on the target actor. [[#17215](https://github.com/OpenRA/OpenRA/pull/17215)]
