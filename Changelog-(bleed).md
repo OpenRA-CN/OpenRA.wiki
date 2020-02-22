@@ -101,7 +101,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for 32-bit RGBA sprite sequences. [[#16885](https://github.com/OpenRA/OpenRA/pull/16885)]
 * Added a `ShakeScreenWarhead` to replace hardcoded screen shaking. [[#17283](https://github.com/OpenRA/OpenRA/pull/17283)]
 * Add support for linking HitShapes to turrets. [[#17280](https://github.com/OpenRA/OpenRA/pull/17280)] 
-* Moved mod specific code to their own projects. [[#17357](https://github.com/OpenRA/OpenRA/pull/17357), [#17358](https://github.com/OpenRA/OpenRA/pull/17358), [#17440](https://github.com/OpenRA/OpenRA/pull/17440)]
+* Moved mod specific code to their own projects. [[#17357](https://github.com/OpenRA/OpenRA/pull/17357), [#17358](https://github.com/OpenRA/OpenRA/pull/17358), [#17440](https://github.com/OpenRA/OpenRA/pull/17440), [#17441](https://github.com/OpenRA/OpenRA/pull/17441)]
 * Moved the `SupportedFormats` from chrome yaml to `mod.yaml`. [[#17539](https://github.com/OpenRA/OpenRA/pull/17539)]
 * Made `GrantConditionOnAttack` `PausableConditional`. [[#16793](https://github.com/OpenRA/OpenRA/pull/16793)]
 * Fixed crash in `--check-yaml ` utility command. [[#17203](https://github.com/OpenRA/OpenRA/pull/17203)]
