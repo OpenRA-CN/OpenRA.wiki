@@ -142,3 +142,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Removed GeoIP from the packaging scripts. [[#17530](https://github.com/OpenRA/OpenRA/pull/17530)]
 * Overhauled macOS packaging. [[#17652](https://github.com/OpenRA/OpenRA/pull/17652)]
+* Fix linux AppImage packaging. [[#17709](https://github.com/OpenRA/OpenRA/pull/17709)]
