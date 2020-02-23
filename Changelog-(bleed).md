@@ -41,6 +41,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 ### Red Alert
 
 * Improved minefields targeting logic. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019), [#17101](https://github.com/OpenRA/OpenRA/pull/17101)]
+* Improved infantry 'zapped' death animation. [[#17627](https://github.com/OpenRA/OpenRA/pull/17627)]
 
 ### Tiberian Dawn
 
@@ -63,6 +64,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 ### Engine and Modding
 
 * Fixed crash when a mod attempts to use an undefined cursor type. [[#17519](https://github.com/OpenRA/OpenRA/pull/17519)]
+* Fixed some crashes/limitations related to `Frames` and `Reverses` sequence fields. [[#17627](https://github.com/OpenRA/OpenRA/pull/17627)]
 * Fixed crash when bot modules are enabled by default. [[#17303](https://github.com/OpenRA/OpenRA/pull/17303)]
 * Fixed incorrect sequence validation checks. [[#16767](https://github.com/OpenRA/OpenRA/pull/16767)]
 * Fixed mod AUTHORS file overriding the OpenRA engine credits. [[#17460](https://github.com/OpenRA/OpenRA/pull/17460)]
