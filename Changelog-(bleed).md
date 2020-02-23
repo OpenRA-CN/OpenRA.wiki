@@ -61,6 +61,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### Dune 2000
 * Fixed minor UI bugs. [[#17489](https://github.com/OpenRA/OpenRA/pull/17489)]
+* Fixed a script error in Ordos 05. [[#17716](https://github.com/OpenRA/OpenRA/pull/17716)]
 
 ### Map Editor
 
