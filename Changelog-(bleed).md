@@ -15,7 +15,7 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Added a confirmation prompt for the settings panel reset. [[#17617](https://github.com/OpenRA/OpenRA/pull/17617)]
   * Added a setting to disable the default background music in menus. [[#17682](https://github.com/OpenRA/OpenRA/pull/17682)]
 * Added an introduction dialog with the basic control and visual options. [[#17622](https://github.com/OpenRA/OpenRA/pull/17622)]
-* Added high resolution UI artwork for players with HiDPI displays or larger UI scales. [[#17494](https://github.com/OpenRA/OpenRA/pull/17494), [#17495](https://github.com/OpenRA/OpenRA/pull/17495), [#17587](https://github.com/OpenRA/OpenRA/pull/17587), [#17504](https://github.com/OpenRA/OpenRA/pull/17504), [#17506](https://github.com/OpenRA/OpenRA/pull/17506), [#17604](https://github.com/OpenRA/OpenRA/pull/17604), [#17674](https://github.com/OpenRA/OpenRA/pull/17674), [#17715](https://github.com/OpenRA/OpenRA/pull/17715)]
+* Added high resolution UI artwork for players with HiDPI displays or larger UI scales. [[#17494](https://github.com/OpenRA/OpenRA/pull/17494), [#17495](https://github.com/OpenRA/OpenRA/pull/17495), [#17587](https://github.com/OpenRA/OpenRA/pull/17587), [#17504](https://github.com/OpenRA/OpenRA/pull/17504), [#17506](https://github.com/OpenRA/OpenRA/pull/17506), [#17604](https://github.com/OpenRA/OpenRA/pull/17604), [#17674](https://github.com/OpenRA/OpenRA/pull/17674), [#17715](https://github.com/OpenRA/OpenRA/pull/17715), [#17712](https://github.com/OpenRA/OpenRA/pull/17712)]
 * Added automatic HiDPI detection for Linux. [[#17623](https://github.com/OpenRA/OpenRA/pull/17623)]
 * Added a hotkey to cycle harvesters. [[#17482](https://github.com/OpenRA/OpenRA/pull/17482)]
 * Added a hotkey to select the current production structure (Tab) and moved the hotkey to select the next production structure to Ctrl + Tab. [[#17490](https://github.com/OpenRA/OpenRA/pull/17490)] 
@@ -23,6 +23,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added selection box colors to indicate when the "all" or "support" selection modes are active. [[#17365](https://github.com/OpenRA/OpenRA/pull/17365)]
 * Added an "Army" tab in the spectator UI. [[#16709](https://github.com/OpenRA/OpenRA/pull/16709), [#17692](https://github.com/OpenRA/OpenRA/pull/17692)]
 * Added an "Audio Muted" indicator to the player/spectator UI. [[#17696](https://github.com/OpenRA/OpenRA/pull/17696)]
+* Added code signing and Notarization for macOS releases to fix Gatekeeper warnings. [[#17652](https://github.com/OpenRA/OpenRA/pull/17652)]
 * Fixed minimap revealing resource harvesting underneath the fog of war. [[#17076](https://github.com/OpenRA/OpenRA/pull/17076), [#17672](https://github.com/OpenRA/OpenRA/pull/17672)]
 * Fixed "select" cursor overriding attack in some unwanted case with left-click controls. [[#17686](https://github.com/OpenRA/OpenRA/pull/17686)]
 * Fixed a crash with Attack Move. [[#17653](https://github.com/OpenRA/OpenRA/pull/17653)]
@@ -30,6 +31,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed several issues with the lobby player color validation logic. [[#17272](https://github.com/OpenRA/OpenRA/pull/17272)]
 * Fixed a collection of minor UI bugs. [[#17593](https://github.com/OpenRA/OpenRA/pull/17593), [#17616](https://github.com/OpenRA/OpenRA/pull/17616), [#17611](https://github.com/OpenRA/OpenRA/pull/17611)m [#17665](https://github.com/OpenRA/OpenRA/pull/17665), [#17685](https://github.com/OpenRA/OpenRA/pull/17685)]
 * Changed rendering API from OpenGL 2.1 to OpenGL 3.2 / OpenGL ES 3.0 [[#16984](https://github.com/OpenRA/OpenRA/pull/16984), [#17042](https://github.com/OpenRA/OpenRA/pull/17042), [#17010](https://github.com/OpenRA/OpenRA/pull/17010), [#17566](https://github.com/OpenRA/OpenRA/pull/17566), [#17603](https://github.com/OpenRA/OpenRA/pull/17603), [#17673](https://github.com/OpenRA/OpenRA/pull/17673)]
+* Changed networking logic to anonymise the player IP addresses reported to other players and saved in replays. [[#17575](https://github.com/OpenRA/OpenRA/pull/17575)]
 * Improved unit pathfinding. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408), [#17131](https://github.com/OpenRA/OpenRA/pull/17131), [#17141](https://github.com/OpenRA/OpenRA/pull/17141), [#17274](https://github.com/OpenRA/OpenRA/pull/17274), [#17531](https://github.com/OpenRA/OpenRA/pull/17531), [#17541](https://github.com/OpenRA/OpenRA/pull/17541), [#17618](https://github.com/OpenRA/OpenRA/pull/17618)]
   * Improved behaviour when units are blocked by other units
   * Allow units to move over empty service depots / repair pads
@@ -38,29 +40,25 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### Red Alert
 
-* Removed glitchy and unused alternate ant stand animations. [[#17232](https://github.com/OpenRA/OpenRA/pull/17232)]
-* Allowed minefields to start and end on occupied cells. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019)]
-* Let immovable actors block individual minefield cells. [[#17101](https://github.com/OpenRA/OpenRA/pull/17101)]
+* Improved minefields targeting logic. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019), [#17101](https://github.com/OpenRA/OpenRA/pull/17101)]
 
 ### Tiberian Dawn
 
-* Cleaned up some notification definitions. [[#16815](https://github.com/OpenRA/OpenRA/pull/16815)]
 * Fixed AI build trigger in mission GDI 04b. [[#17569](https://github.com/OpenRA/OpenRA/pull/17569)]
 * Fixed that Nod missions 9, 10a and 10b could show GDI sidebar. [[#17693](https://github.com/OpenRA/OpenRA/pull/17693)]
-* Migrated missions to a global script and polished some mission scripts. [[#16568](https://github.com/OpenRA/OpenRA/pull/16568), [#17533](https://github.com/OpenRA/OpenRA/pull/17533)]
-* Added missing border around the TD lobby music tab. [[#17712](https://github.com/OpenRA/OpenRA/pull/17712)]
+* Fixed a collection of scripting issues and changed all missions to use a common template. [[#16568](https://github.com/OpenRA/OpenRA/pull/16568), [#17533](https://github.com/OpenRA/OpenRA/pull/17533)]
 
 ### Dune 2000
-* Fixed minor UI bugs. [[#17489](https://github.com/OpenRA/OpenRA/pull/17489)]
+
 * Fixed a script error in Ordos 05. [[#17716](https://github.com/OpenRA/OpenRA/pull/17716)]
 
 ### Map Editor
 
-* Fixed actors with no footprint not being copied and pasted. [[#16900](https://github.com/OpenRA/OpenRA/pull/16900)]
-* Fixed the "lose unsaved changes" dialogue appearing when there are no unsaved changes. [[#17240](https://github.com/OpenRA/OpenRA/pull/17240)]
-* Fixed default preview/editor facing to be exactly south-west (96 instead of 92). [[#16754](https://github.com/OpenRA/OpenRA/pull/16754)]
 * Added a history tab with undo and redo options. [[#16772](https://github.com/OpenRA/OpenRA/pull/16772), [#17180](https://github.com/OpenRA/OpenRA/pull/17180), [#17496](https://github.com/OpenRA/OpenRA/pull/17496)]
-* Added "Spawn Child Actor" and "Deployed" checkboxes. [[#16947](https://github.com/OpenRA/OpenRA/pull/16947)]
+* Added "Spawn Child Actor" and "Deployed" checkboxes for actors with these abilities. [[#16947](https://github.com/OpenRA/OpenRA/pull/16947)]
+* Fixed copy/paste ignoring several types of actor (e.g. flares, waypoints, cameras). [[#16900](https://github.com/OpenRA/OpenRA/pull/16900)]
+* Fixed the "lose unsaved changes" dialogue appearing when there are no unsaved changes. [[#17240](https://github.com/OpenRA/OpenRA/pull/17240)]
+* Changed default actor facing to be exactly south-west (96 instead of 92). [[#16754](https://github.com/OpenRA/OpenRA/pull/16754)]
 
 ### Engine and Modding
 
@@ -114,13 +112,13 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Fixed crash in `--check-yaml ` command. [[#17203](https://github.com/OpenRA/OpenRA/pull/17203)]
   * Added new `--debug-chrome-regions` command to help visualize and debug `chrome.yaml` entries. [[#17624](https://github.com/OpenRA/OpenRA/pull/17624)]
 * Internal engine changes:
-  * Refactored part of the internal order handling code (WIP). [[#17478](https://github.com/OpenRA/OpenRA/pull/17478), [#17479](https://github.com/OpenRA/OpenRA/pull/17479), [#17480](https://github.com/OpenRA/OpenRA/pull/17480)]
+  * Refactored part of the internal order handling code. [[#17478](https://github.com/OpenRA/OpenRA/pull/17478), [#17479](https://github.com/OpenRA/OpenRA/pull/17479), [#17480](https://github.com/OpenRA/OpenRA/pull/17480)]
   * Implemented IEquatable on structs. [[#17088](https://github.com/OpenRA/OpenRA/pull/17088)]
   * Replaced look-up methods in `AmmoPool` with properties. [[#17255](https://github.com/OpenRA/OpenRA/pull/17255)]
   * Fixed coding style issue. [[#17485](https://github.com/OpenRA/OpenRA/pull/17485)]
   * Changed the server and world order protocol (increased version) to allow to send actor IDs within an order. [[#16999](https://github.com/OpenRA/OpenRA/pull/16999)]
   * Changed default LocalClientId in ReplayConnection to -1. [[#17382](https://github.com/OpenRA/OpenRA/pull/17382)]
-  * Refactored internal warhead code (WIP). [[#16994](https://github.com/OpenRA/OpenRA/pull/16994), [#17119](https://github.com/OpenRA/OpenRA/pull/17119), [#17654](https://github.com/OpenRA/OpenRA/pull/17654)]
+  * Refactored internal warhead code. [[#16994](https://github.com/OpenRA/OpenRA/pull/16994), [#17119](https://github.com/OpenRA/OpenRA/pull/17119), [#17654](https://github.com/OpenRA/OpenRA/pull/17654)]
   * Cleaned up internal usage of CancelActivity. [[#17020](https://github.com/OpenRA/OpenRA/pull/17020)]
   * Moved mod specific code to their own projects. [[#17357](https://github.com/OpenRA/OpenRA/pull/17357), [#17358](https://github.com/OpenRA/OpenRA/pull/17358), [#17440](https://github.com/OpenRA/OpenRA/pull/17440), [#17441](https://github.com/OpenRA/OpenRA/pull/17441), [#17579](https://github.com/OpenRA/OpenRA/pull/17579)]
   * Cleaned up the `Cargo` trait code. [[#17376](https://github.com/OpenRA/OpenRA/pull/17376), [#17561](https://github.com/OpenRA/OpenRA/pull/17561)]
@@ -128,13 +126,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### Server
 
-* Added a `SupportDir` argument to launch-dedicated scripts. [[#17642](https://github.com/OpenRA/OpenRA/pull/17642)]
-* Anonymised shared IPs and added an option to disable sharing. [[#17575](https://github.com/OpenRA/OpenRA/pull/17575)]
-* Moved GeoIP to the server-side. [[#17575](https://github.com/OpenRA/OpenRA/pull/17575)]
-
-### Packaging
-
-* Removed GeoIP from the packaging scripts. [[#17530](https://github.com/OpenRA/OpenRA/pull/17530)]
-* Overhauled macOS packaging. [[#17652](https://github.com/OpenRA/OpenRA/pull/17652)]
-* Fixed linux AppImage packaging. [[#17709](https://github.com/OpenRA/OpenRA/pull/17709)]
-* Updated SDL dependencies to 2.0.10. [[#17640](https://github.com/OpenRA/OpenRA/pull/17640)]
+* Added a `SupportDir` argument to launch-dedicated scripts to support per-instance logging. [[#17642](https://github.com/OpenRA/OpenRA/pull/17642)]
+* Added a `ShareAnonymizedIPs` argument to launch-dedicated scripts to allow disabling the reporting of anonymised IPs to other players. [[#17575](https://github.com/OpenRA/OpenRA/pull/17575)]
+* Added a `GeoIPDatabase` argument to launch-dedicated scripts to specify the path to a [MaxMind GeoIP database](https://dev.maxmind.com/geoip/geoipupdate/). [Upstream license changes](https://blog.maxmind.com/2019/12/18/significant-changes-to-accessing-and-using-geolite2-databases/) mean that we can no longer ship this data with OpenRA. [[#17575](https://github.com/OpenRA/OpenRA/pull/17575)]
