@@ -5,51 +5,42 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### General Improvements
 
-* Fixed horizontal positioning of dropdown arrow glyph. [[#17593](https://github.com/OpenRA/OpenRA/pull/17593), [#17616](https://github.com/OpenRA/OpenRA/pull/17616)]
-* Fixed the glyph for the in-game chat close button. [[#17611](https://github.com/OpenRA/OpenRA/pull/17611)]
-* Fixed Observer Tooltips not updating when the item changed. [[#17665](https://github.com/OpenRA/OpenRA/pull/17665)]
-* Fixed Observer Tooltips not showing when hovered over a new icon. [[#17665](https://github.com/OpenRA/OpenRA/pull/17665)]
-* Fixed hue slider not updating after picking a predefined player color. [[#17685](https://github.com/OpenRA/OpenRA/pull/17685)]
-* Fixed minimap showing resources being harvested even if not revealed. [[#17076](https://github.com/OpenRA/OpenRA/pull/17076), [#17672](https://github.com/OpenRA/OpenRA/pull/17672)]
-* Fixed that sometimes wrong cursor could show with left-click orders enabled. [[#17686](https://github.com/OpenRA/OpenRA/pull/17686)]
-* Fixed potential crashes/unit misbehaviours under certain circumstances. [[#17653](https://github.com/OpenRA/OpenRA/pull/17653)]
-* Fixed that only one infantry at a time could enter cells with crushable actors. [[#17618](https://github.com/OpenRA/OpenRA/pull/17618)]
-* Fixed AttackFollow ignoring allowMove flag when auto-targeting. [[#17619](https://github.com/OpenRA/OpenRA/pull/17619), [#17694](https://github.com/OpenRA/OpenRA/pull/17694)]
-* Fixed FlyAttack invalid target crash. [[#17689](https://github.com/OpenRA/OpenRA/pull/17689)]
-* Fixed `glDebugMessageCallback` freezing on Linux with AMD cards. [[#17673](https://github.com/OpenRA/OpenRA/pull/17673)]
-* Allowed minefields to start and end on occupied cells. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019)]
-* Let immovable actors block individual minefield cells. [[#17101](https://github.com/OpenRA/OpenRA/pull/17101)]
-* Updated to OpenGL 3.2 / OpenGL ES 3.0 [[#17010](https://github.com/OpenRA/OpenRA/pull/17010)]
-* Updated SDL dependencies to 2.0.10. [[#17640](https://github.com/OpenRA/OpenRA/pull/17640)]
-* Changed mod content manager to use PNG cursor. [[#17471](https://github.com/OpenRA/OpenRA/pull/17471)]
-* Changed rendering logic. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996), [#17026](https://github.com/OpenRA/OpenRA/pull/17026), [#17042](https://github.com/OpenRA/OpenRA/pull/17042), [#16984](https://github.com/OpenRA/OpenRA/pull/16984), [#17095](https://github.com/OpenRA/OpenRA/pull/17095), [#17308](https://github.com/OpenRA/OpenRA/pull/17308), [#17431](https://github.com/OpenRA/OpenRA/pull/17431), [#17435](https://github.com/OpenRA/OpenRA/pull/17435), [#17424](https://github.com/OpenRA/OpenRA/pull/17424), [#17468](https://github.com/OpenRA/OpenRA/pull/17468), [#17467](https://github.com/OpenRA/OpenRA/pull/17467), [#17465](https://github.com/OpenRA/OpenRA/pull/17465), [#17566](https://github.com/OpenRA/OpenRA/pull/17566), [#17509](https://github.com/OpenRA/OpenRA/pull/17509), [#17603](https://github.com/OpenRA/OpenRA/pull/17603), [#17581](https://github.com/OpenRA/OpenRA/pull/17581), [#17511](https://github.com/OpenRA/OpenRA/pull/17511), [#17489](https://github.com/OpenRA/OpenRA/pull/17489)]
-* Improved unit pathfinding. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408), [#17131](https://github.com/OpenRA/OpenRA/pull/17131), [#17141](https://github.com/OpenRA/OpenRA/pull/17141), [#17274](https://github.com/OpenRA/OpenRA/pull/17274), [#17531](https://github.com/OpenRA/OpenRA/pull/17531), [#17541](https://github.com/OpenRA/OpenRA/pull/17541)] 
-  * Improved behaviour when units are blocked by other units
-  * Allow units to move over empty service depots / repair pads
-* Improved performance. [[#16752](https://github.com/OpenRA/OpenRA/pull/16752), [#17005](https://github.com/OpenRA/OpenRA/pull/17005), [#17281](https://github.com/OpenRA/OpenRA/pull/17281), [#17383](https://github.com/OpenRA/OpenRA/pull/17383), [#17585](https://github.com/OpenRA/OpenRA/pull/17585)]
-* Overhauled settings menu:
+* Added a "Battlefield Viewport" option to adjust the size of the gameplay viewport. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996), [#17026](https://github.com/OpenRA/OpenRA/pull/17026), [#17095](https://github.com/OpenRA/OpenRA/pull/17095), [#17308](https://github.com/OpenRA/OpenRA/pull/17308), [#17431](https://github.com/OpenRA/OpenRA/pull/17431), [#17424](https://github.com/OpenRA/OpenRA/pull/17424), [#17467](https://github.com/OpenRA/OpenRA/pull/17467), [#17468](https://github.com/OpenRA/OpenRA/pull/17468), [#17465](https://github.com/OpenRA/OpenRA/pull/17465)]
+* Added a "UI Scale option" to adjust the size of the sidebar and menu UI. [[#17509](https://github.com/OpenRA/OpenRA/pull/17509), , [#17581](https://github.com/OpenRA/OpenRA/pull/17581), [#17511](https://github.com/OpenRA/OpenRA/pull/17511), [#17489](https://github.com/OpenRA/OpenRA/pull/17489)]
+* Added/Fixed/Changed many parts of the settings menu:
   * Simplify and explain classic vs modern control schemes. [[#17586](https://github.com/OpenRA/OpenRA/pull/17586)]
+  * Added support for increasing the cursor size with hardware accelerated cursors enabled. [[#17435](https://github.com/OpenRA/OpenRA/pull/17435)]
   * Added VSync and overhauled frame limiter options. [[#17439](https://github.com/OpenRA/OpenRA/pull/17439)]
   * Added Display selector for multi-monitor setups. [[#17648](https://github.com/OpenRA/OpenRA/pull/17648)]
   * Added a confirmation prompt for the settings panel reset. [[#17617](https://github.com/OpenRA/OpenRA/pull/17617)]
-  * Allow players to adjust the size of the ingame UI. [[#17621](https://github.com/OpenRA/OpenRA/pull/17621)]
   * Added a setting to disable the default background music in menus. [[#17682](https://github.com/OpenRA/OpenRA/pull/17682)]
+* Added an introduction dialog on the first game launch with the basic control and visual options. [[#17622](https://github.com/OpenRA/OpenRA/pull/17622)]
+* Added high resolution UI artwork for players with HiDPI displays or increased UI Scale. [[#17494](https://github.com/OpenRA/OpenRA/pull/17494), [#17495](https://github.com/OpenRA/OpenRA/pull/17495), [#17587](https://github.com/OpenRA/OpenRA/pull/17587), [#17504](https://github.com/OpenRA/OpenRA/pull/17504), [#17506](https://github.com/OpenRA/OpenRA/pull/17506), [#17604](https://github.com/OpenRA/OpenRA/pull/17604), [#17674](https://github.com/OpenRA/OpenRA/pull/17674), [#17715](https://github.com/OpenRA/OpenRA/pull/17715)]
+* Added automatic HiDPI detection for Linux. [[#17623](https://github.com/OpenRA/OpenRA/pull/17623)]
 * Added a hotkey to cycle harvesters. [[#17482](https://github.com/OpenRA/OpenRA/pull/17482)]
 * Added a hotkey to select the current production structure (Tab) and moved the hotkey to select the next production structure to Ctrl + Tab. [[#17490](https://github.com/OpenRA/OpenRA/pull/17490)] 
-* Added support for fractional UI/DPI scaling (WIP). [[#17494](https://github.com/OpenRA/OpenRA/pull/17494), [#17495](https://github.com/OpenRA/OpenRA/pull/17495), [#17587](https://github.com/OpenRA/OpenRA/pull/17587), [#17504](https://github.com/OpenRA/OpenRA/pull/17504), [#17506](https://github.com/OpenRA/OpenRA/pull/17506), [#17604](https://github.com/OpenRA/OpenRA/pull/17604), [#17674](https://github.com/OpenRA/OpenRA/pull/17674), [#17715](https://github.com/OpenRA/OpenRA/pull/17715)]
-* Added priority levels to production exits. [[#17183](https://github.com/OpenRA/OpenRA/pull/17183)]
-* Added selection box changing color based on selection mode. [[#17365](https://github.com/OpenRA/OpenRA/pull/17365)]
-* Added support for queued structure rallypoints. [[#17021](https://github.com/OpenRA/OpenRA/pull/17021), [#17473](https://github.com/OpenRA/OpenRA/pull/17473), [#17462](https://github.com/OpenRA/OpenRA/pull/17462)]
-* Added an introduction dialog on first run. [[#17622](https://github.com/OpenRA/OpenRA/pull/17622)]
-* Added a widget showing the army for players in spectator mode. [[#16709](https://github.com/OpenRA/OpenRA/pull/16709), [#17692](https://github.com/OpenRA/OpenRA/pull/17692)]
-* Added visual indicator when the game is muted. [[#17696](https://github.com/OpenRA/OpenRA/pull/17696)]
-* Automatically enabled HiDPI scaling under Linux. [[#17623](https://github.com/OpenRA/OpenRA/pull/17623)]
-* Removed the default rally point from production structures. [[#17625](https://github.com/OpenRA/OpenRA/pull/17625)]
-* Improved player color validation checks. [[#17272](https://github.com/OpenRA/OpenRA/pull/17272)]
+* Added support for queuing paths on production rallypoints (hold Shift when clicking), and hide the default rallypoint. [[#17021](https://github.com/OpenRA/OpenRA/pull/17021), [#17473](https://github.com/OpenRA/OpenRA/pull/17473), [#17462](https://github.com/OpenRA/OpenRA/pull/17462), [#17625](https://github.com/OpenRA/OpenRA/pull/17625)]
+* Added selection box colors to indicate when the "all" or "support" selection modes are active. [[#17365](https://github.com/OpenRA/OpenRA/pull/17365)]
+* Added an "Army" tab in the spectator UI. [[#16709](https://github.com/OpenRA/OpenRA/pull/16709), [#17692](https://github.com/OpenRA/OpenRA/pull/17692)]
+* Added an "Audio Muted" indicator to the player/spectator UI. [#17696](https://github.com/OpenRA/OpenRA/pull/17696)
+* Fixed minimap revealing resource harvesting underneath the fog of war. [[#17076](https://github.com/OpenRA/OpenRA/pull/17076), [#17672](https://github.com/OpenRA/OpenRA/pull/17672)]
+* Fixed "select" cursor overriding attack in some unwanted case with left-click ("classic") controls. [[#17686](https://github.com/OpenRA/OpenRA/pull/17686)]
+* Fixed a crash with Attack Move. [[#17653](https://github.com/OpenRA/OpenRA/pull/17653)]
+* Fixed a crash and incorrect behaviour with aircraft targeting. [[#17619](https://github.com/OpenRA/OpenRA/pull/17619), [#17689](https://github.com/OpenRA/OpenRA/pull/17689), [#17694](https://github.com/OpenRA/OpenRA/pull/17694)]
+* Fixed several issues with the lobby player color validation logic. [[#17272](https://github.com/OpenRA/OpenRA/pull/17272)]
+* Fixed a collection of minor UI bugs. [[#17593](https://github.com/OpenRA/OpenRA/pull/17593), [#17616](https://github.com/OpenRA/OpenRA/pull/17616), [#17611](https://github.com/OpenRA/OpenRA/pull/17611)m [#17665](https://github.com/OpenRA/OpenRA/pull/17665), [#17685](https://github.com/OpenRA/OpenRA/pull/17685)]
+* Changed rendering API from OpenGL 2.1 to OpenGL 3.2 / OpenGL ES 3.0 [[#16984](https://github.com/OpenRA/OpenRA/pull/16984), [#17042](https://github.com/OpenRA/OpenRA/pull/17042), [#17010](https://github.com/OpenRA/OpenRA/pull/17010), [#17566](https://github.com/OpenRA/OpenRA/pull/17566), [#17603](https://github.com/OpenRA/OpenRA/pull/17603), [#17673](https://github.com/OpenRA/OpenRA/pull/17673)]
+* Improved unit pathfinding. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408), [#17131](https://github.com/OpenRA/OpenRA/pull/17131), [#17141](https://github.com/OpenRA/OpenRA/pull/17141), [#17274](https://github.com/OpenRA/OpenRA/pull/17274), [#17531](https://github.com/OpenRA/OpenRA/pull/17531), [#17541](https://github.com/OpenRA/OpenRA/pull/17541), [#17618](https://github.com/OpenRA/OpenRA/pull/17618)]
+  * Improved behaviour when units are blocked by other units
+  * Allow units to move over empty service depots / repair pads
+  * Fixed only one infantry at a time being able to enter cells with crates or mines.
+* Improved performance. [[#16752](https://github.com/OpenRA/OpenRA/pull/16752), [#17005](https://github.com/OpenRA/OpenRA/pull/17005), [#17281](https://github.com/OpenRA/OpenRA/pull/17281), [#17383](https://github.com/OpenRA/OpenRA/pull/17383), [#17585](https://github.com/OpenRA/OpenRA/pull/17585)]
 
 ### Red Alert
 
 * Removed glitchy and unused alternate ant stand animations. [[#17232](https://github.com/OpenRA/OpenRA/pull/17232)]
+* Allowed minefields to start and end on occupied cells. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019)]
+* Let immovable actors block individual minefield cells. [[#17101](https://github.com/OpenRA/OpenRA/pull/17101)]
 
 ### Tiberian Dawn
 
@@ -80,7 +71,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for placing pluggables at a free spot when clicking anywhere on the target actor. [[#17215](https://github.com/OpenRA/OpenRA/pull/17215)]
 * Added support for launch sounds to all support powers that were missing it. [[#17636](https://github.com/OpenRA/OpenRA/pull/17636)]
 * Added cursor palette support to GIMP/Jasc palette definitions. [[#17558](https://github.com/OpenRA/OpenRA/pull/17558)]
-* Added support for 32-bit RGBA sprite sequences. [[#16885](https://github.com/OpenRA/OpenRA/pull/16885)]
+* Added support for 32-bit RGBA cursors and sprite sequences. [[#16885](https://github.com/OpenRA/OpenRA/pull/16885), [#17471](https://github.com/OpenRA/OpenRA/pull/17471)]
 * Added a `ShakeScreenWarhead` to replace hardcoded screen shaking. [[#17283](https://github.com/OpenRA/OpenRA/pull/17283)]
 * Added support for defining Asset Browser `SupportedFormats` in `mod.yaml`. [[#17539](https://github.com/OpenRA/OpenRA/pull/17539)]
 * Removed support for `yes`/`no` strings for boolean values. Use `true`/`false` instead. [[#17196](https://github.com/OpenRA/OpenRA/pull/17196)]
@@ -92,6 +83,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `CashTrickler`: Added `UseResourceStorage` field. [[#17239](https://github.com/OpenRA/OpenRA/pull/17239)]
    * `ClonesProducedUnits`: Added `ProductionType` field. [[#17434](https://github.com/OpenRA/OpenRA/pull/17434)]
    * `DisguiseTooltip`: Trait is now properly conditional. [[#17601](https://github.com/OpenRA/OpenRA/pull/17601)]
+   * `Exit`: Added `priority` field to allow fallback exits to be defined for use when the primary exits are blocked. [[#17183](https://github.com/OpenRA/OpenRA/pull/17183)]
    * `Explodes`: The damage type of the attack is now used for death handling. [[#17505](https://github.com/OpenRA/OpenRA/pull/17505)]
    * `FallsToEarth`: Added `MaximumSpinSpeed` field. [[#17136](https://github.com/OpenRA/OpenRA/pull/17136)]
    * `GrantCondition`: Added `GrantPermanently` field. [[#17305](https://github.com/OpenRA/OpenRA/pull/17305)]
@@ -145,3 +137,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed GeoIP from the packaging scripts. [[#17530](https://github.com/OpenRA/OpenRA/pull/17530)]
 * Overhauled macOS packaging. [[#17652](https://github.com/OpenRA/OpenRA/pull/17652)]
 * Fixed linux AppImage packaging. [[#17709](https://github.com/OpenRA/OpenRA/pull/17709)]
+* Updated SDL dependencies to 2.0.10. [[#17640](https://github.com/OpenRA/OpenRA/pull/17640)]
