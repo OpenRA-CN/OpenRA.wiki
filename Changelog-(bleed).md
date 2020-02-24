@@ -20,6 +20,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a hotkey to cycle harvesters. [[#17482](https://github.com/OpenRA/OpenRA/pull/17482)]
 * Added a hotkey to select the current production structure (Tab) and moved the hotkey to select the next production structure to Ctrl + Tab. [[#17490](https://github.com/OpenRA/OpenRA/pull/17490)] 
 * Added support for queuing paths on production rallypoints (hold Shift when clicking), and hide the default rallypoint. [[#17021](https://github.com/OpenRA/OpenRA/pull/17021), [#17473](https://github.com/OpenRA/OpenRA/pull/17473), [#17462](https://github.com/OpenRA/OpenRA/pull/17462), [#17625](https://github.com/OpenRA/OpenRA/pull/17625)]
+* Added support for queued MCV redeploy. [[#17615](https://github.com/OpenRA/OpenRA/pull/17615)]
 * Added selection box colors to indicate when the "all" or "support" selection modes are active. [[#17365](https://github.com/OpenRA/OpenRA/pull/17365)]
 * Added an "Army" tab in the spectator UI. [[#16709](https://github.com/OpenRA/OpenRA/pull/16709), [#17692](https://github.com/OpenRA/OpenRA/pull/17692)]
 * Added an "Audio Muted" indicator to the player/spectator UI. [[#17696](https://github.com/OpenRA/OpenRA/pull/17696)]
