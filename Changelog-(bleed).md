@@ -44,6 +44,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Improved minefields targeting logic. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019), [#17101](https://github.com/OpenRA/OpenRA/pull/17101)]
 * Improved infantry 'zapped' death animation. [[#17627](https://github.com/OpenRA/OpenRA/pull/17627)]
+* Removed transparent pixels in the Mobile Flack icon. [[#17724](https://github.com/OpenRA/OpenRA/pull/17724)]
 
 ### Tiberian Dawn
 
