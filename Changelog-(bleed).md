@@ -29,6 +29,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed "select" cursor overriding attack in some unwanted case with left-click controls. [[#17686](https://github.com/OpenRA/OpenRA/pull/17686)]
 * Fixed a crash with Attack Move. [[#17653](https://github.com/OpenRA/OpenRA/pull/17653)]
 * Fixed a crash and incorrect behaviour with aircraft targeting. [[#17619](https://github.com/OpenRA/OpenRA/pull/17619), [#17689](https://github.com/OpenRA/OpenRA/pull/17689), [#17694](https://github.com/OpenRA/OpenRA/pull/17694)]
+* Fixed a seldom crash with production building cycling. [[#17216](https://github.com/OpenRA/OpenRA/pull/17216)]
 * Fixed several issues with the lobby player color validation logic. [[#17272](https://github.com/OpenRA/OpenRA/pull/17272)]
 * Fixed a collection of minor UI bugs. [[#17593](https://github.com/OpenRA/OpenRA/pull/17593), [#17616](https://github.com/OpenRA/OpenRA/pull/17616), [#17611](https://github.com/OpenRA/OpenRA/pull/17611), [#17665](https://github.com/OpenRA/OpenRA/pull/17665), [#17685](https://github.com/OpenRA/OpenRA/pull/17685)]
 * Changed rendering API from OpenGL 2.1 to OpenGL 3.2 / OpenGL ES 3.0 [[#16984](https://github.com/OpenRA/OpenRA/pull/16984), [#17042](https://github.com/OpenRA/OpenRA/pull/17042), [#17010](https://github.com/OpenRA/OpenRA/pull/17010), [#17566](https://github.com/OpenRA/OpenRA/pull/17566), [#17603](https://github.com/OpenRA/OpenRA/pull/17603), [#17673](https://github.com/OpenRA/OpenRA/pull/17673)]
