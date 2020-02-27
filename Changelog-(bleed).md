@@ -24,6 +24,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added selection box colors to indicate when the "all" or "support" selection modes are active. [[#17365](https://github.com/OpenRA/OpenRA/pull/17365)]
 * Added an "Army" tab in the spectator UI. [[#16709](https://github.com/OpenRA/OpenRA/pull/16709), [#17692](https://github.com/OpenRA/OpenRA/pull/17692)]
 * Added an "Audio Muted" indicator to the player/spectator UI. [[#17696](https://github.com/OpenRA/OpenRA/pull/17696)]
+* Added single `Frames` definition support to sprite sequence `Combine`. [[#17723](https://github.com/OpenRA/OpenRA/pull/17723)]
 * Fixed Gatekeeper warnings on recent macOS versions. [[#17652](https://github.com/OpenRA/OpenRA/pull/17652)]
 * Fixed minimap revealing resource harvesting underneath the fog of war. [[#17076](https://github.com/OpenRA/OpenRA/pull/17076), [#17672](https://github.com/OpenRA/OpenRA/pull/17672)]
 * Fixed "select" cursor overriding attack in some unwanted case with left-click controls. [[#17686](https://github.com/OpenRA/OpenRA/pull/17686)]
