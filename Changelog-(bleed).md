@@ -46,6 +46,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved minefields targeting logic. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019), [#17101](https://github.com/OpenRA/OpenRA/pull/17101)]
 * Improved infantry 'zapped' death animation. [[#17627](https://github.com/OpenRA/OpenRA/pull/17627)]
 * Removed transparent pixels in the Mobile Flack icon. [[#17724](https://github.com/OpenRA/OpenRA/pull/17724)]
+* Fixed infantry not being produced on the shellmap. [[#17729](https://github.com/OpenRA/OpenRA/pull/17729)]
 
 ### Tiberian Dawn
 
@@ -73,6 +74,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed incorrect sequence validation checks. [[#16767](https://github.com/OpenRA/OpenRA/pull/16767)]
 * Fixed mod AUTHORS file overriding the OpenRA engine credits. [[#17460](https://github.com/OpenRA/OpenRA/pull/17460)]
 * Fixed `FreeActorWithDelivery` not being properly conditional. [[#17643](https://github.com/OpenRA/OpenRA/pull/17643)]
+* Fixed empty production types from preventing produced units to exit. [[#17729](https://github.com/OpenRA/OpenRA/pull/17729)]
 * Added support for placing pluggables at a free spot when clicking anywhere on the target actor. [[#17215](https://github.com/OpenRA/OpenRA/pull/17215)]
 * Added support for launch sounds to all support powers that were missing it. [[#17636](https://github.com/OpenRA/OpenRA/pull/17636)]
 * Added cursor palette support to GIMP/Jasc palette definitions. [[#17558](https://github.com/OpenRA/OpenRA/pull/17558)]
