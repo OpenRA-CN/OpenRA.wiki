@@ -117,6 +117,8 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Added Lua exception when setting an owner to null/nil. [[#17163](https://github.com/OpenRA/OpenRA/pull/17163)]
   * Added Lua support for querying actor tooltips. [[#17164](https://github.com/OpenRA/OpenRA/pull/17164)]
   * Changed default message prefix for Lua `Media.DisplaySystemMessage` API to "Battlefield Control". [[#17570](https://github.com/OpenRA/OpenRA/pull/17570)]
+  * Removed `GrantUpgrade`, `RevokeUpgrade`, `GrantTimedUpgrade` and `AcceptsUpgrade`. [[#16971](https://github.com/OpenRA/OpenRA/pull/16971)]
+  * Added `ActivateParatroopers`. Deprecates `SendParatroopers`, `SendParatroopersFrom`. [[#16971](https://github.com/OpenRA/OpenRA/pull/16971)]
 * Utility Changes
   * Fixed crash in `--extract-language-strings` command. [[#17224](https://github.com/OpenRA/OpenRA/pull/17224)]
   * Fixed crash in `--check-yaml ` command. [[#17203](https://github.com/OpenRA/OpenRA/pull/17203)]
