@@ -6,7 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 ### General Improvements
 
 * Added a "Battlefield Viewport" option to adjust the size of the gameplay viewport. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996), [#17026](https://github.com/OpenRA/OpenRA/pull/17026), [#17095](https://github.com/OpenRA/OpenRA/pull/17095), [#17308](https://github.com/OpenRA/OpenRA/pull/17308), [#17431](https://github.com/OpenRA/OpenRA/pull/17431), [#17424](https://github.com/OpenRA/OpenRA/pull/17424), [#17467](https://github.com/OpenRA/OpenRA/pull/17467), [#17468](https://github.com/OpenRA/OpenRA/pull/17468), [#17465](https://github.com/OpenRA/OpenRA/pull/17465)]
-* Added a "UI Scale option" to adjust the size of the sidebar and menu UI. [[#17509](https://github.com/OpenRA/OpenRA/pull/17509), [#17581](https://github.com/OpenRA/OpenRA/pull/17581), [#17511](https://github.com/OpenRA/OpenRA/pull/17511), [#17489](https://github.com/OpenRA/OpenRA/pull/17489)]
+* Added a "UI Scale option" to adjust the size of the sidebar and menu UI. [[#17509](https://github.com/OpenRA/OpenRA/pull/17509), [#17581](https://github.com/OpenRA/OpenRA/pull/17581), [#17511](https://github.com/OpenRA/OpenRA/pull/17511), [#17489](https://github.com/OpenRA/OpenRA/pull/17489), [#17732](https://github.com/OpenRA/OpenRA/pull/17732)]
 * Added/Fixed/Changed many parts of the settings menu:
   * Simplify and explain classic vs modern control schemes. [[#17586](https://github.com/OpenRA/OpenRA/pull/17586)]
   * Fixed cursor size option with hardware accelerated cursors. [[#17435](https://github.com/OpenRA/OpenRA/pull/17435)]
@@ -30,10 +30,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed "select" cursor overriding attack in some unwanted case with left-click controls. [[#17686](https://github.com/OpenRA/OpenRA/pull/17686)]
 * Fixed a crash with Attack Move. [[#17653](https://github.com/OpenRA/OpenRA/pull/17653)]
 * Fixed a crash and incorrect behaviour with aircraft targeting. [[#17619](https://github.com/OpenRA/OpenRA/pull/17619), [#17689](https://github.com/OpenRA/OpenRA/pull/17689), [#17694](https://github.com/OpenRA/OpenRA/pull/17694)]
-* Fixed a seldom crash with production building cycling. [[#17216](https://github.com/OpenRA/OpenRA/pull/17216)]
 * Fixed several issues with the lobby player color validation logic. [[#17272](https://github.com/OpenRA/OpenRA/pull/17272)]
 * Fixed a collection of minor UI bugs. [[#17593](https://github.com/OpenRA/OpenRA/pull/17593), [#17616](https://github.com/OpenRA/OpenRA/pull/17616), [#17611](https://github.com/OpenRA/OpenRA/pull/17611), [#17665](https://github.com/OpenRA/OpenRA/pull/17665), [#17685](https://github.com/OpenRA/OpenRA/pull/17685)]
-* Fixed incorrect end point rendering in selection box rendering. [[#17732](https://github.com/OpenRA/OpenRA/pull/17732)]
 * Changed rendering API from OpenGL 2.1 to OpenGL 3.2 / OpenGL ES 3.0 [[#16984](https://github.com/OpenRA/OpenRA/pull/16984), [#17042](https://github.com/OpenRA/OpenRA/pull/17042), [#17010](https://github.com/OpenRA/OpenRA/pull/17010), [#17566](https://github.com/OpenRA/OpenRA/pull/17566), [#17603](https://github.com/OpenRA/OpenRA/pull/17603), [#17673](https://github.com/OpenRA/OpenRA/pull/17673)]
 * Changed networking logic to anonymise the player IP addresses reported to other players and saved in replays. [[#17575](https://github.com/OpenRA/OpenRA/pull/17575)]
 * Improved unit pathfinding. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408), [#17131](https://github.com/OpenRA/OpenRA/pull/17131), [#17141](https://github.com/OpenRA/OpenRA/pull/17141), [#17274](https://github.com/OpenRA/OpenRA/pull/17274), [#17531](https://github.com/OpenRA/OpenRA/pull/17531), [#17541](https://github.com/OpenRA/OpenRA/pull/17541), [#17618](https://github.com/OpenRA/OpenRA/pull/17618)]
@@ -44,10 +42,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 ### Red Alert
 
-* Improved minefields targeting logic. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019), [#17101](https://github.com/OpenRA/OpenRA/pull/17101)]
+* Fixed a crash when using the production cycling hotkey on Bomber John. [[#17216](https://github.com/OpenRA/OpenRA/pull/17216)]
+* Fixed infantry not being produced on the shellmap. [[#17729](https://github.com/OpenRA/OpenRA/pull/17729)]* Improved minefields targeting logic. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019), [#17101](https://github.com/OpenRA/OpenRA/pull/17101)]
+* Fixed transparent pixels in the Mobile Flack icon. [[#17724](https://github.com/OpenRA/OpenRA/pull/17724)]
 * Improved infantry 'zapped' death animation. [[#17627](https://github.com/OpenRA/OpenRA/pull/17627)]
-* Removed transparent pixels in the Mobile Flack icon. [[#17724](https://github.com/OpenRA/OpenRA/pull/17724)]
-* Fixed infantry not being produced on the shellmap. [[#17729](https://github.com/OpenRA/OpenRA/pull/17729)]
 
 ### Tiberian Dawn
 
@@ -74,7 +72,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed crash when bot modules are enabled by default. [[#17303](https://github.com/OpenRA/OpenRA/pull/17303)]
 * Fixed incorrect sequence validation checks. [[#16767](https://github.com/OpenRA/OpenRA/pull/16767)]
 * Fixed mod AUTHORS file overriding the OpenRA engine credits. [[#17460](https://github.com/OpenRA/OpenRA/pull/17460)]
-* Fixed `FreeActorWithDelivery` not being properly conditional. [[#17643](https://github.com/OpenRA/OpenRA/pull/17643)]
 * Fixed empty production types from preventing produced units to exit. [[#17729](https://github.com/OpenRA/OpenRA/pull/17729)]
 * Added support for placing pluggables at a free spot when clicking anywhere on the target actor. [[#17215](https://github.com/OpenRA/OpenRA/pull/17215)]
 * Added support for launch sounds to all support powers that were missing it. [[#17636](https://github.com/OpenRA/OpenRA/pull/17636)]
@@ -95,6 +92,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `Exit`: Added `priority` field to allow fallback exits to be defined for use when the primary exits are blocked. [[#17183](https://github.com/OpenRA/OpenRA/pull/17183)]
    * `Explodes`: The damage type of the attack is now used for death handling. [[#17505](https://github.com/OpenRA/OpenRA/pull/17505)]
    * `FallsToEarth`: Added `MaximumSpinSpeed` field. [[#17136](https://github.com/OpenRA/OpenRA/pull/17136)]
+   * `FreeActorWithDelivery`: Trait is now conditional. [[#17643](https://github.com/OpenRA/OpenRA/pull/17643)]
    * `GrantCondition`: Added `GrantPermanently` field. [[#17305](https://github.com/OpenRA/OpenRA/pull/17305)]
    * `GrantConditionOnAttack`: Trait is now pausable-conditional. [[#16793](https://github.com/OpenRA/OpenRA/pull/16793)]
    * `GrantConditionOnProduction`: Fixed `ShowSelectionBar` field. [[#17703](https://github.com/OpenRA/OpenRA/pull/17703)]
