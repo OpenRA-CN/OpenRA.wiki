@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20200118 of OpenRA.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20200301 of OpenRA.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=ra`.
 
@@ -67,11 +67,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** 83ba177b-d064-4154-a7a4-3460394406a8
+**Default Value:** a35de6d9-75fb-42cb-aa1a-e8ca05f98846
 
 ```yaml
 Debug: 
-	UUID: 83ba177b-d064-4154-a7a4-3460394406a8
+	UUID: a35de6d9-75fb-42cb-aa1a-e8ca05f98846
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
@@ -146,6 +146,15 @@ Filename of the authentication profile to use.
 Game: 
 	AuthProfile: player.oraid
 ```
+### IntroductionPromptVersion
+Version of introduction prompt that the player last viewed.
+
+**Default Value:** 0
+
+```yaml
+Game: 
+	IntroductionPromptVersion: 0
+```
 ## Graphics
 ### Mode
 This can be set to Windowed, Fullscreen or PseudoFullscreen.
@@ -155,6 +164,15 @@ This can be set to Windowed, Fullscreen or PseudoFullscreen.
 ```yaml
 Graphics: 
 	Mode: PseudoFullscreen
+```
+### VSync
+Enable VSync.
+
+**Default Value:** True
+
+```yaml
+Graphics: 
+	VSync: True
 ```
 ### FullscreenSize
 Screen resolution in fullscreen mode.
@@ -175,13 +193,13 @@ Graphics:
 	WindowedSize: 1024,768
 ```
 ### CapFramerate
-Add a frame rate limiter. It is recommended to not disable this.
+Add a frame rate limiter.
 
-**Default Value:** True
+**Default Value:** False
 
 ```yaml
 Graphics: 
-	CapFramerate: True
+	CapFramerate: False
 ```
 ### MaxFramerate
 At which frames per second to cap the framerate.
@@ -192,15 +210,6 @@ At which frames per second to cap the framerate.
 Graphics: 
 	MaxFramerate: 60
 ```
-### DisableWindowsDPIScaling
-Disable high resolution DPI scaling on Windows operating systems.
-
-**Default Value:** True
-
-```yaml
-Graphics: 
-	DisableWindowsDPIScaling: True
-```
 ### DisableWindowsRenderThread
 Disable separate OpenGL render thread on Windows operating systems.
 
@@ -210,15 +219,51 @@ Disable separate OpenGL render thread on Windows operating systems.
 Graphics: 
 	DisableWindowsRenderThread: True
 ```
+### DisableGLDebugMessageCallback
+Disable the OpenGL debug message callback feature.
+
+**Default Value:** False
+
+```yaml
+Graphics: 
+	DisableGLDebugMessageCallback: False
+```
+### DisableHardwareCursors
+Disable operating-system provided cursor rendering.
+
+**Default Value:** False
+
+```yaml
+Graphics: 
+	DisableHardwareCursors: False
+```
+### PreferGLES
+Use OpenGL ES if both ES and regular OpenGL are available.
+
+**Default Value:** False
+
+```yaml
+Graphics: 
+	PreferGLES: False
+```
+### VideoDisplay
+Display index to use in a multi-monitor fullscreen setup.
+
+**Default Value:** 0
+
+```yaml
+Graphics: 
+	VideoDisplay: 0
+```
 ## Player
 ### Name
-Sets the player nickname for in-game and IRC chat.
+Sets the player nickname.
 
-**Default Value:** Newbie
+**Default Value:** Commander
 
 ```yaml
 Player: 
-	Name: Newbie
+	Name: Commander
 ```
 ## Server
 ### Name
@@ -335,5 +380,20 @@ Sets the timestamp format. Defaults to the ISO 8601 standard.
 ```yaml
 Server: 
 	TimestampFormat: yyyy-MM-ddTHH:mm:ss
+```
+### GeoIPDatabase
+Path to a MaxMind GeoLite2 database to use for player geo-location.
+
+Database files can be downloaded from https://dev.maxmind.com/geoip/geoip2/geolite2/
+
+
+### ShareAnonymizedIPs
+Allow clients to see anonymised IPs for other clients.
+
+**Default Value:** True
+
+```yaml
+Server: 
+	ShareAnonymizedIPs: True
 ```
 
