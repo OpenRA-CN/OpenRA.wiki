@@ -67,11 +67,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** d0a46df3-843e-4377-ac50-191d7b736bea
+**Default Value:** 12ff247d-6fab-4b4a-9bce-2b1ae8104bd2
 
 ```yaml
 Debug: 
-	UUID: d0a46df3-843e-4377-ac50-191d7b736bea
+	UUID: 12ff247d-6fab-4b4a-9bce-2b1ae8104bd2
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
