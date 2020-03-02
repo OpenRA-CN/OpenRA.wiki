@@ -2,3 +2,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Development Branch**
 -------------------------
+* Fixed a crash when the utility cleaned up invalid mod registrations. [[#17749](https://github.com/OpenRA/OpenRA/pull/17749)]
