@@ -70,6 +70,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed crash when a mod attempts to use an undefined cursor type. [[#17519](https://github.com/OpenRA/OpenRA/pull/17519)]
 * Fixed some crashes/limitations related to `Frames` and `Reverses` sequence fields. [[#17627](https://github.com/OpenRA/OpenRA/pull/17627)]
 * Fixed crash when bot modules are enabled by default. [[#17303](https://github.com/OpenRA/OpenRA/pull/17303)]
+* Fixed crash when all `ProductionParadrop` exits are blocked. [[#17738](https://github.com/OpenRA/OpenRA/pull/17738)]
 * Fixed incorrect sequence validation checks. [[#16767](https://github.com/OpenRA/OpenRA/pull/16767)]
 * Fixed mod AUTHORS file overriding the OpenRA engine credits. [[#17460](https://github.com/OpenRA/OpenRA/pull/17460)]
 * Fixed empty production types from preventing produced units to exit. [[#17729](https://github.com/OpenRA/OpenRA/pull/17729)]
