@@ -2,3 +2,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Development Branch**
 -------------------------
+
+**Engine and Modding**
+-------------------------
+
+* Added remappable support to production icons. [[#17620](https://github.com/OpenRA/OpenRA/pull/17620)]
