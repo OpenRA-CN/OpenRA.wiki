@@ -6,6 +6,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ### General Improvements
 
 * Fixed aircraft not taking off properly without rallypoint path. [[#17776](https://github.com/OpenRA/OpenRA/pull/17776)]
+* Fixed issues with infantry movement. [[#17773](https://github.com/OpenRA/OpenRA/pull/17773)]
 
 **Playtest 20200303**
 -------------------------
