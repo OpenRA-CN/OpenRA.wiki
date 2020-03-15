@@ -12,7 +12,6 @@ On the first run the game will ask whether you want to download a stripped down 
 * [ppmsite.com RA95 mirror](http://www.ppmsite.com/forum/viewtopic.php?t=36408)
 
 * [ModDB.com: C&C: Gold Full Game](http://www.moddb.com/games/cc-gold/downloads/cc-gold-full-game)
-* [Baxxster's C&C Gold Mirror (NOD and GDI)](http://openra.baxxster.no/C&CGold/)
 * [ppmsite.com C&C Gold mirror](http://www.ppmsite.com/forum/viewtopic.php?t=36407)
 
 Please keep in mind that the CD extracting algorithm is hard-coded to those CD-Images. Localized installation CDs and expansion packs will not work. The BitLocker drive encryption feature has been reported to cause issues with the CD detection, so try removing any encrypted external drives if you encounter problems. OpenRA can also copy the assets from the games installed via EA's Origin client.
