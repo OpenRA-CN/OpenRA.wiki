@@ -129,7 +129,7 @@ At about 3 minutes, Player "Polish Army" (blue) has expanded to two different or
 All Polish Army has to do is fly his yak over and attack "British Army's" one power plant and bam! Low power for him, making him even _more_ far behind than he already was. Polish Army did a very good job of planning, placement and expanding. He ended up winning that one easy. 
 
 ## Time Zones 
-Their are certain "Time Zones" you need to recognize in-game. 
+There are certain "Time Zones" you need to recognize in-game. 
 
 "Starting" Timezone - player has just started to build his base, has very limited structures, seldom has defenses and has only a couple infantry. Starts to build economy. (0:00-1:00) 
 
