@@ -10,6 +10,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed crash dialog "View Logs" button on macOS. [[#17775](https://github.com/OpenRA/OpenRA/pull/17775)] 
 * Improved unit pathfinding. [[#17777](https://github.com/OpenRA/OpenRA/pull/17777)]
 
+### Tiberian Dawn
+
+* Added GDI 08a. [[#17085](https://github.com/OpenRA/OpenRA/pull/17085)]
+
 **Playtest 20200303**
 -------------------------
 
