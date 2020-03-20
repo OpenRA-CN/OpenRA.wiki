@@ -15,6 +15,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Added GDI 08a. [[#17085](https://github.com/OpenRA/OpenRA/pull/17085)]
 
+### Dune 2000
+
+* Fixed spiceblooms not spawning when the overlaying spice was removed. [[#17813](https://github.com/OpenRA/OpenRA/pull/17813)]
+
 **Playtest 20200303**
 -------------------------
 
