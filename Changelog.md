@@ -7,7 +7,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed aircraft not taking off properly without rallypoint path. [[#17776](https://github.com/OpenRA/OpenRA/pull/17776)]
 * Fixed issues with infantry movement. [[#17773](https://github.com/OpenRA/OpenRA/pull/17773)]
-* Fixed crash dialog "View Logs" button on macOS. [[#17775](https://github.com/OpenRA/OpenRA/pull/17775)] 
+* Fixed crash dialog "View Logs" button on macOS. [[#17775](https://github.com/OpenRA/OpenRA/pull/17775)]
+* Fixed the settings tooltip container being overwritten ingame. [[#17798](https://github.com/OpenRA/OpenRA/pull/17798)]
 * Improved unit pathfinding. [[#17777](https://github.com/OpenRA/OpenRA/pull/17777)]
 
 ### Tiberian Dawn
