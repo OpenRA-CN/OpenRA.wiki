@@ -14,6 +14,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ### Tiberian Dawn
 
 * Added GDI 08a. [[#17085](https://github.com/OpenRA/OpenRA/pull/17085)]
+* Added GDI 09. [[#17514](https://github.com/OpenRA/OpenRA/pull/17514)]
 
 ### Dune 2000
 
