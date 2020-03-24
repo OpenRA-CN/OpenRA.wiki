@@ -11,6 +11,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed the settings tooltip container being overwritten ingame. [[#17798](https://github.com/OpenRA/OpenRA/pull/17798)]
 * Fixed muting not working on macOS. [[#17807](https://github.com/OpenRA/OpenRA/pull/17807)]
 * Improved unit pathfinding. [[#17777](https://github.com/OpenRA/OpenRA/pull/17777)]
+* Improved the muted indicator glyph. [[#17806](https://github.com/OpenRA/OpenRA/pull/17806)]
 
 ### Tiberian Dawn
 
