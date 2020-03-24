@@ -15,3 +15,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Made `GlobalLightingPaletteEffect` publicly accessible. [[#17799](https://github.com/OpenRA/OpenRA/pull/17799)]
 * Added an option to allow placing buildings on resources. [[#17838](https://github.com/OpenRA/OpenRA/pull/17838)]
 * Implemented isometric selection boxes and overhauled decoration traits. [[#17808](https://github.com/OpenRA/OpenRA/pull/17808)]
+
+**Tiberian Sun**
+
+* Move TS plugs and superweapons to the Building queue [[#17828](https://github.com/OpenRA/OpenRA/pull/17828)]
