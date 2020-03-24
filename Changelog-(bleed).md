@@ -13,3 +13,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed that `JamsMissiles` could cause crash if `Chance` was set to zero. [[#17770](https://github.com/OpenRA/OpenRA/pull/17770)]
 * Added remappable support to production icons. [[#17620](https://github.com/OpenRA/OpenRA/pull/17620)]
 * Made `GlobalLightingPaletteEffect` publicly accessible. [[#17799](https://github.com/OpenRA/OpenRA/pull/17799)]
+* Added an option to allow placing buildings on resources [[#17838](https://github.com/OpenRA/OpenRA/pull/17838)]
