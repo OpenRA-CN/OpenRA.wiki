@@ -13,6 +13,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed issues with the "Battlefield Viewport" option. [[#17845](https://github.com/OpenRA/OpenRA/pull/17845)]
 * Improved unit pathfinding. [[#17777](https://github.com/OpenRA/OpenRA/pull/17777)]
 * Improved the muted indicator glyph. [[#17806](https://github.com/OpenRA/OpenRA/pull/17806)]
+* Restored ability to configure RMB orders + RMB panning. [[#17805](https://github.com/OpenRA/OpenRA/pull/17805)]
 
 ### Tiberian Dawn
 
