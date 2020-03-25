@@ -16,6 +16,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### Tiberian Dawn
 
+* Fixed misplaced version/"Loading" text on TD load screen after UI Scale change. [[#17841](https://github.com/OpenRA/OpenRA/pull/17841)]
 * Added GDI 08a. [[#17085](https://github.com/OpenRA/OpenRA/pull/17085)]
 * Added GDI 09. [[#17514](https://github.com/OpenRA/OpenRA/pull/17514)]
 
