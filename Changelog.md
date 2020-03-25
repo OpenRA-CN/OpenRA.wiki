@@ -17,15 +17,15 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### Tiberian Dawn
 
-* Fixed misplaced version/"Loading" text on TD load screen after UI Scale change. [[#17841](https://github.com/OpenRA/OpenRA/pull/17841)]
-* Fixed offsets of some player tab lobby bits. [[#17790](https://github.com/OpenRA/OpenRA/pull/17790)]
 * Added GDI 08a. [[#17085](https://github.com/OpenRA/OpenRA/pull/17085)]
 * Added GDI 09. [[#17514](https://github.com/OpenRA/OpenRA/pull/17514)]
+* Fixed misplaced version/"Loading" text on TD load screen after UI Scale change. [[#17841](https://github.com/OpenRA/OpenRA/pull/17841)]
+* Fixed offsets of some player tab lobby bits. [[#17790](https://github.com/OpenRA/OpenRA/pull/17790)]
 
 ### Dune 2000
 
-* Fixed spiceblooms not spawning when the overlaying spice was removed. [[#17813](https://github.com/OpenRA/OpenRA/pull/17813)]
 * Added Ordos 6a. [[#17580](https://github.com/OpenRA/OpenRA/pull/17580)]
+* Fixed spiceblooms not spawning when the overlaying spice was removed. [[#17813](https://github.com/OpenRA/OpenRA/pull/17813)]
 
 **Playtest 20200303**
 -------------------------
