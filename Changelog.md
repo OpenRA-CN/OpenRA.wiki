@@ -24,8 +24,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### Dune 2000
 
-* Added Ordos 6a. [[#17580](https://github.com/OpenRA/OpenRA/pull/17580)]
 * Fixed spiceblooms not spawning when the overlaying spice was removed. [[#17813](https://github.com/OpenRA/OpenRA/pull/17813)]
+* Added Ordos 6a. [[#17580](https://github.com/OpenRA/OpenRA/pull/17580)]
 
 **Playtest 20200303**
 -------------------------
