@@ -5,6 +5,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### General Improvements
 
+* Restored ability to configure RMB orders + RMB panning. [[#17805](https://github.com/OpenRA/OpenRA/pull/17805)]
 * Fixed aircraft not taking off properly without rallypoint path. [[#17776](https://github.com/OpenRA/OpenRA/pull/17776)]
 * Fixed issues with infantry movement. [[#17773](https://github.com/OpenRA/OpenRA/pull/17773)]
 * Fixed crash dialog "View Logs" button on macOS. [[#17775](https://github.com/OpenRA/OpenRA/pull/17775)]
@@ -13,7 +14,6 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed issues with the "Battlefield Viewport" option. [[#17845](https://github.com/OpenRA/OpenRA/pull/17845)]
 * Improved unit pathfinding. [[#17777](https://github.com/OpenRA/OpenRA/pull/17777)]
 * Improved the muted indicator glyph. [[#17806](https://github.com/OpenRA/OpenRA/pull/17806)]
-* Restored ability to configure RMB orders + RMB panning. [[#17805](https://github.com/OpenRA/OpenRA/pull/17805)]
 
 ### Tiberian Dawn
 
