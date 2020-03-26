@@ -16,6 +16,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added an option to allow placing buildings on resources. [[#17838](https://github.com/OpenRA/OpenRA/pull/17838)]
 * Implemented isometric selection boxes and overhauled decoration traits. [[#17808](https://github.com/OpenRA/OpenRA/pull/17808)]
 * Added a shared parallel production queue. [[#17822](https://github.com/OpenRA/OpenRA/pull/17822)]
+* Transformations keep actor experience. [[#17789](https://github.com/OpenRA/OpenRA/pull/17789)]
 
 **Red Alert**
 
