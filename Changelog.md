@@ -13,6 +13,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed several UI related issues. [[#17798](https://github.com/OpenRA/OpenRA/pull/17798), [#17848](https://github.com/OpenRA/OpenRA/pull/17848)]
 * Fixed muting not working on macOS. [[#17807](https://github.com/OpenRA/OpenRA/pull/17807)]
 * Fixed issues with the "Battlefield Viewport" option. [[#17845](https://github.com/OpenRA/OpenRA/pull/17845)]
+* Fixed minelayers leaking enemy mine positions through the fog. [[#17861](https://github.com/OpenRA/OpenRA/pull/17861)]
 * Improved unit pathfinding. [[#17777](https://github.com/OpenRA/OpenRA/pull/17777)]
 * Improved the muted indicator glyph. [[#17806](https://github.com/OpenRA/OpenRA/pull/17806)]
 
