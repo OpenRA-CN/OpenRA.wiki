@@ -18,6 +18,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Improved unit pathfinding. [[#17777](https://github.com/OpenRA/OpenRA/pull/17777)]
 * Improved the muted indicator glyph. [[#17806](https://github.com/OpenRA/OpenRA/pull/17806)]
 
+### Map Editor
+
+* Fixed visual issues with visibility and actor filter dropdowns. [[#17854](https://github.com/OpenRA/OpenRA/pull/17854)]
+
 ### Tiberian Dawn
 
 * Added GDI 08a. [[#17085](https://github.com/OpenRA/OpenRA/pull/17085)]
