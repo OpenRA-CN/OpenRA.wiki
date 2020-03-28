@@ -23,6 +23,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Added GDI 09. [[#17514](https://github.com/OpenRA/OpenRA/pull/17514)]
 * Fixed misplaced version/"Loading" text on TD load screen after UI Scale change. [[#17841](https://github.com/OpenRA/OpenRA/pull/17841)]
 * Fixed offsets of some player tab lobby bits. [[#17790](https://github.com/OpenRA/OpenRA/pull/17790)]
+* Fixed traffic jam issues with the TD Airstrip landing area. [[#17849](https://github.com/OpenRA/OpenRA/pull/17849)]
 
 ### Dune 2000
 
