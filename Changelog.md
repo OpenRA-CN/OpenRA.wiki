@@ -22,6 +22,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ### Map Editor
 
 * Fixed visual issues with visibility and actor filter dropdowns. [[#17854](https://github.com/OpenRA/OpenRA/pull/17854)]
+* Fixed actors with no footprint leaving stale data when deleted. [[#17868](https://github.com/OpenRA/OpenRA/pull/17868)]
 
 ### Tiberian Dawn
 
