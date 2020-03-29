@@ -1,6 +1,6 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
-**Next Playtest**
+**Playtest 20200329**
 -------------------------
 
 ### General Improvements
@@ -9,15 +9,12 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed Move cursor not always showing with Classic control scheme. [[#17852](https://github.com/OpenRA/OpenRA/pull/17852)]
 * Fixed aircraft not taking off properly without rallypoint path. [[#17776](https://github.com/OpenRA/OpenRA/pull/17776)]
 * Fixed issues with infantry movement. [[#17773](https://github.com/OpenRA/OpenRA/pull/17773)]
-* Fixed a bug and potential crash in sprite effect logic. [[#17851](https://github.com/OpenRA/OpenRA/pull/17851)]
 * Fixed crash dialog "View Logs" button on macOS. [[#17775](https://github.com/OpenRA/OpenRA/pull/17775)]
-* Fixed several UI related issues. [[#17798](https://github.com/OpenRA/OpenRA/pull/17798), [#17848](https://github.com/OpenRA/OpenRA/pull/17848)]
+* Fixed several UI related issues. [[#17798](https://github.com/OpenRA/OpenRA/pull/17798), [#17848](https://github.com/OpenRA/OpenRA/pull/17848), [#17806](https://github.com/OpenRA/OpenRA/pull/17806)]
 * Fixed muting not working on macOS. [[#17807](https://github.com/OpenRA/OpenRA/pull/17807)]
 * Fixed issues with the "Battlefield Viewport" option. [[#17845](https://github.com/OpenRA/OpenRA/pull/17845)]
-* Fixed minelayers leaking enemy mine positions through the fog. [[#17861](https://github.com/OpenRA/OpenRA/pull/17861)]
 * Fixed zoom related issues with the weather overlay. [[#17839](https://github.com/OpenRA/OpenRA/pull/17839)]
 * Improved unit pathfinding. [[#17777](https://github.com/OpenRA/OpenRA/pull/17777)]
-* Improved the muted indicator glyph. [[#17806](https://github.com/OpenRA/OpenRA/pull/17806)]
 
 ### Map Editor
 
@@ -39,6 +36,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### Red Alert
 
+* Fixed minelayers leaking enemy mine positions through the fog. [[#17861](https://github.com/OpenRA/OpenRA/pull/17861)]
 * Balance changes [[#17814](https://github.com/OpenRA/OpenRA/pull/17814)]:
   * Removed opportunity fire from aircraft.
   * Changed small-caliber weapons to instant hit.
@@ -57,6 +55,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * Longbow anti-ground changes:
     * Increased the burst amount from 4 to 2.
     * Decreased the burst delay from 14 to 7.
+
+### Engine and Modding
+
+* Fixed a bug and potential crash in sprite effect logic. [[#17851](https://github.com/OpenRA/OpenRA/pull/17851)]
 
 **Playtest 20200303**
 -------------------------
