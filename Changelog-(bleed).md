@@ -9,15 +9,15 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Engine and Modding**
 
-* Fixed that `ScaredyCat` could cause crash if `AttackPanicChance` was set to zero. [[#17770](https://github.com/OpenRA/OpenRA/pull/17770)]
-* Fixed that `JamsMissiles` could cause crash if `Chance` was set to zero. [[#17770](https://github.com/OpenRA/OpenRA/pull/17770)]
-* Added remappable support to production icons. [[#17620](https://github.com/OpenRA/OpenRA/pull/17620)]
-* Made `GlobalLightingPaletteEffect` publicly accessible. [[#17799](https://github.com/OpenRA/OpenRA/pull/17799)]
-* Added an option to allow placing buildings on resources. [[#17838](https://github.com/OpenRA/OpenRA/pull/17838)]
-* Implemented isometric selection boxes and overhauled decoration traits. [[#17808](https://github.com/OpenRA/OpenRA/pull/17808)]
 * Added a shared parallel production queue. [[#17822](https://github.com/OpenRA/OpenRA/pull/17822)]
-* Transformations keep actor experience. [[#17789](https://github.com/OpenRA/OpenRA/pull/17789)]
 * Added additional notification support to infiltration [[#17815](https://github.com/OpenRA/OpenRA/pull/17815)]
+* Added an option to allow placing buildings on resources. [[#17838](https://github.com/OpenRA/OpenRA/pull/17838)]
+* Added remappable support to production icons. [[#17620](https://github.com/OpenRA/OpenRA/pull/17620)]
+* Fixed that `JamsMissiles` could cause crash if `Chance` was set to zero. [[#17770](https://github.com/OpenRA/OpenRA/pull/17770)]
+* Fixed that `ScaredyCat` could cause crash if `AttackPanicChance` was set to zero. [[#17770](https://github.com/OpenRA/OpenRA/pull/17770)]
+* Implemented isometric selection boxes and overhauled decoration traits. [[#17808](https://github.com/OpenRA/OpenRA/pull/17808)]
+* Made `GlobalLightingPaletteEffect` publicly accessible. [[#17799](https://github.com/OpenRA/OpenRA/pull/17799)]
+* Transformations keep actor experience. [[#17789](https://github.com/OpenRA/OpenRA/pull/17789)]
 
 **Red Alert**
 
