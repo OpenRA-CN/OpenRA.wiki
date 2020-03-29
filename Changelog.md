@@ -37,6 +37,27 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Added Ordos 6a. [[#17580](https://github.com/OpenRA/OpenRA/pull/17580)]
 * Fixed spiceblooms not spawning when the overlaying spice was removed. [[#17813](https://github.com/OpenRA/OpenRA/pull/17813)]
 
+### Red Alert
+
+* Balance changes [[#17814](https://github.com/OpenRA/OpenRA/pull/17814)]:
+  * Removed opportunity fire from aircraft.
+  * Changed small-caliber weapons to instant hit.
+  * Changed minelayers to not receive damage from exploding mines.
+  * Increased MiG health from 7500 to 10000.
+  * Increased Chinook health from 14000 to 20000.
+  * Decreased Chrono Tank health from 45000 to 40000 and speed from 113 to 96.
+  * Increased Phase Transport passenger count from 4 to 5.
+  * Made Chrono Tank and Phase Transport weapons be the same as Rocket Soldier weapons.
+  * Increased Phase Transport reload time to 100.
+  * Longbow anti-air changes:
+    * Increased speed from 384 to 492.
+    * Increased horizontal rate of turn from 10 to 25.
+    * Increased the radius required to be entered before detonation from 0c298 to 0c596.
+    * Decreased range from 5 to 4 cells.
+  * Longbow anti-ground changes:
+    * Increased the burst amount from 4 to 2.
+    * Decreased the burst delay from 14 to 7.
+
 **Playtest 20200303**
 -------------------------
 
