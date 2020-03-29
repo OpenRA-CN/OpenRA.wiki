@@ -17,6 +17,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Implemented isometric selection boxes and overhauled decoration traits. [[#17808](https://github.com/OpenRA/OpenRA/pull/17808)]
 * Added a shared parallel production queue. [[#17822](https://github.com/OpenRA/OpenRA/pull/17822)]
 * Transformations keep actor experience. [[#17789](https://github.com/OpenRA/OpenRA/pull/17789)]
+* Added additional notification support to infiltration [[#17815](https://github.com/OpenRA/OpenRA/pull/17815)]
 
 **Red Alert**
 
