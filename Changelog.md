@@ -6,6 +6,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ### General Improvements
 
 * Restored ability to configure RMB orders + RMB panning. [[#17805](https://github.com/OpenRA/OpenRA/pull/17805)]
+* Fixed Move cursor not always showing with Classic control scheme. [[#17852](https://github.com/OpenRA/OpenRA/pull/17852)]
 * Fixed aircraft not taking off properly without rallypoint path. [[#17776](https://github.com/OpenRA/OpenRA/pull/17776)]
 * Fixed issues with infantry movement. [[#17773](https://github.com/OpenRA/OpenRA/pull/17773)]
 * Fixed a bug and potential crash in sprite effect logic. [[#17851](https://github.com/OpenRA/OpenRA/pull/17851)]
