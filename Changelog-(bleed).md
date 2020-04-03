@@ -17,6 +17,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed that `JamsMissiles` could cause crash if `Chance` was set to zero. [[#17770](https://github.com/OpenRA/OpenRA/pull/17770)]
 * Fixed that `ScaredyCat` could cause crash if `AttackPanicChance` was set to zero. [[#17770](https://github.com/OpenRA/OpenRA/pull/17770)]
 * Implemented isometric selection boxes and overhauled decoration traits. [[#17808](https://github.com/OpenRA/OpenRA/pull/17808)]
+* Made `EngineerRepairable` conditional. [[#17791](https://github.com/OpenRA/OpenRA/pull/17791)]
 * Made `GlobalLightingPaletteEffect` publicly accessible. [[#17799](https://github.com/OpenRA/OpenRA/pull/17799)]
 * Transformations keep actor experience. [[#17789](https://github.com/OpenRA/OpenRA/pull/17789)]
 
