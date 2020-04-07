@@ -15,6 +15,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added an option to allow placing buildings on resources. [[#17838](https://github.com/OpenRA/OpenRA/pull/17838)]
 * Added DamageTypes to Repairing. [[#17721](https://github.com/OpenRA/OpenRA/pull/17721)]
 * Added remappable support to production icons. [[#17620](https://github.com/OpenRA/OpenRA/pull/17620)]
+* Added blend modes `LowAdditive`, `Screen` and `Translucent`. [[#17722](https://github.com/OpenRA/OpenRA/pull/17722)]
 * Fixed that `JamsMissiles` could cause crash if `Chance` was set to zero. [[#17770](https://github.com/OpenRA/OpenRA/pull/17770)]
 * Fixed that `ScaredyCat` could cause crash if `AttackPanicChance` was set to zero. [[#17770](https://github.com/OpenRA/OpenRA/pull/17770)]
 * Implemented isometric selection boxes and overhauled decoration traits. [[#17808](https://github.com/OpenRA/OpenRA/pull/17808)]
