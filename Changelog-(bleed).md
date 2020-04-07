@@ -25,6 +25,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Made fake building tags always visible (to self and allies). [[#17812](https://github.com/OpenRA/OpenRA/pull/17812)]
 
+**Dune 2000**
+
+* Made mission AIs consider Creeps an enemy faction. [[#17809](https://github.com/OpenRA/OpenRA/pull/17809)]
+
 **Tiberian Sun**
 
 * Move TS plugs and superweapons to the Building queue. [[#17828](https://github.com/OpenRA/OpenRA/pull/17828)]
