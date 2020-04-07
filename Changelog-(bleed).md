@@ -8,6 +8,14 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed spies ignoring the target's faction. [[#17811](https://github.com/OpenRA/OpenRA/pull/17811)]
 * Improved performance. [[#17763](https://github.com/OpenRA/OpenRA/pull/17763)]
 
+**Red Alert**
+
+* Made fake building tags always visible (to self and allies). [[#17812](https://github.com/OpenRA/OpenRA/pull/17812)]
+
+**Dune 2000**
+
+* Made mission AIs consider Creeps an enemy faction. [[#17809](https://github.com/OpenRA/OpenRA/pull/17809)]
+
 **Engine and Modding**
 
 * Added a shared parallel production queue. [[#17822](https://github.com/OpenRA/OpenRA/pull/17822)]
@@ -22,11 +30,3 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Made `EngineerRepairable` conditional. [[#17791](https://github.com/OpenRA/OpenRA/pull/17791)]
 * Made `GlobalLightingPaletteEffect` publicly accessible. [[#17799](https://github.com/OpenRA/OpenRA/pull/17799)]
 * Transformations keep actor experience. [[#17789](https://github.com/OpenRA/OpenRA/pull/17789)]
-
-**Red Alert**
-
-* Made fake building tags always visible (to self and allies). [[#17812](https://github.com/OpenRA/OpenRA/pull/17812)]
-
-**Dune 2000**
-
-* Made mission AIs consider Creeps an enemy faction. [[#17809](https://github.com/OpenRA/OpenRA/pull/17809)]
