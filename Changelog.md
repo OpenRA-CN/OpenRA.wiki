@@ -7,6 +7,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed tile errors on the map "Pie of Animosity". [[#17890](https://github.com/OpenRA/OpenRA/pull/17890)]
 
+### Tiberian Dawn
+
+* Fixed yaml error in mission GDI 08a. [[#17872](https://github.com/OpenRA/OpenRA/pull/17872)]
+
 **Playtest 20200329**
 -------------------------
 
