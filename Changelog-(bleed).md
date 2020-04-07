@@ -11,9 +11,9 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Engine and Modding**
 
 * Added a shared parallel production queue. [[#17822](https://github.com/OpenRA/OpenRA/pull/17822)]
-* Added additional notification support to infiltration [[#17815](https://github.com/OpenRA/OpenRA/pull/17815)]
+* Added additional notification support to infiltration. [[#17815](https://github.com/OpenRA/OpenRA/pull/17815)]
 * Added an option to allow placing buildings on resources. [[#17838](https://github.com/OpenRA/OpenRA/pull/17838)]
-* Added DamageTypes to Repairing [[#17721](https://github.com/OpenRA/OpenRA/pull/17721)]
+* Added DamageTypes to Repairing. [[#17721](https://github.com/OpenRA/OpenRA/pull/17721)]
 * Added remappable support to production icons. [[#17620](https://github.com/OpenRA/OpenRA/pull/17620)]
 * Fixed that `JamsMissiles` could cause crash if `Chance` was set to zero. [[#17770](https://github.com/OpenRA/OpenRA/pull/17770)]
 * Fixed that `ScaredyCat` could cause crash if `AttackPanicChance` was set to zero. [[#17770](https://github.com/OpenRA/OpenRA/pull/17770)]
