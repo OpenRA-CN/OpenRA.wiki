@@ -29,4 +29,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Implemented isometric selection boxes and overhauled decoration traits. [[#17808](https://github.com/OpenRA/OpenRA/pull/17808)]
 * Made `EngineerRepairable` conditional. [[#17791](https://github.com/OpenRA/OpenRA/pull/17791)]
 * Made `GlobalLightingPaletteEffect` publicly accessible. [[#17799](https://github.com/OpenRA/OpenRA/pull/17799)]
+* Made the default player color configurable in `mod.yaml`. [[#17908](https://github.com/OpenRA/OpenRA/pull/17908)]
 * Transformations keep actor experience. [[#17789](https://github.com/OpenRA/OpenRA/pull/17789)]
+
