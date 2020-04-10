@@ -19,6 +19,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Engine and Modding**
 
 * Added a shared parallel production queue. [[#17822](https://github.com/OpenRA/OpenRA/pull/17822)]
+* Added lint testing to `WithProductionDoorOverlay`'s `Sequence`. [[#17914](https://github.com/OpenRA/OpenRA/pull/17914)]
 * Added additional notification support to infiltration. [[#17815](https://github.com/OpenRA/OpenRA/pull/17815)]
 * Added an option to allow placing buildings on resources. [[#17838](https://github.com/OpenRA/OpenRA/pull/17838)]
 * Added DamageTypes to Repairing. [[#17721](https://github.com/OpenRA/OpenRA/pull/17721)]
