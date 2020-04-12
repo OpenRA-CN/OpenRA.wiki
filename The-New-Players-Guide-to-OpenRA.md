@@ -260,8 +260,8 @@ Mines are an easy way to defend against tanks and other vehicles but you need to
 
 ![placing mines properly](http://i.imgur.com/wUUnF.jpg)
 
-### Geometry 
-Sometimes the use of a level's Geometry can help defend a player's base. If a player's base is surrounded by rivers, lakes or mountains, he can use them to his advantage. 
+### Geography 
+Sometimes the use of a level's geography can help defend a player's base. If a player's base is surrounded by rivers, lakes or mountains, he can use them to his advantage. 
 
 ### Preventing Engineers 
 Engineers can be easily prevented if a player is keen, watchful and fast to react. Firstly you could always have a defense structure Queued up to throw down at any given moment an engineer approaches via on foot, or by vehicle or Chinook. Always keep a couple of Rifle men handy and always Concrete barrier up your important structures! Remember, there is no avoiding it. You _will be_ Engineered eventually, it happens to all players, so just try to be ready for it at all times!
