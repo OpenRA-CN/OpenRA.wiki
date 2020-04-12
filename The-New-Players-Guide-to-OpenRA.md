@@ -198,7 +198,7 @@ Some players keep an eye on their friends and tend to support other team-players
 These types of players usually go for Fast and Dangerous build orders like getting out tanks and aircraft fast. These players usually need teammates to help them in case of an early attack since they do not build any defenses early game. Nuke'm Bro. and Buddha are good examples.
 
 Players will always have a distinct personality when It comes to playing. So keep that in mind. If an enemy player likes to use tanks, Build rocket troops to counter-attack. 
-If the enemy likes planes, get AA or Sam Sites. ETC. 
+If the enemy likes planes, get AA or SAM sites. ETC. 
 
 # Chapter Four: Defense Theory and Placement 
 
@@ -212,9 +212,9 @@ Always make sure you are building defenses in the paths that an enemy might come
 
 ### Air Defense 
 
-In the Expanding and Production Timezones you might be faced with Yaks or Hinds. In this case, Try to build some AA's or Sam sites. 
-When a sam Site or AA is built don't just hurry and throw it down. (unless needed) Wait till the enemy aircraft is in range of your base and then place your Sam/AA down at a spot that is in range of the enemy aircraft that way you have a better chance of shooting it down. 
-Also DO NOT place two AA's or Sam sites next to each other it is a total waste of money! Spread your Sam Sites/AA's around your base to conceal it from Aircraft attack. Make sure to also try and place AA's/Sams where they are not easily destroyed by enemy V2s/Artillery.
+In the Expanding and Production Timezones you might be faced with Yaks or Hinds. In this case, Try to build some AA's or SAM sites. 
+When a SAM site or AA is built don't just hurry and throw it down. (unless needed) Wait till the enemy aircraft is in range of your base and then place your Sam/AA down at a spot that is in range of the enemy aircraft that way you have a better chance of shooting it down. 
+Also DO NOT place two AA's or SAM sites next to each other it is a total waste of money! Spread your SAM sites/AA's around your base to conceal it from Aircraft attack. Make sure to also try and place AA's/Sams where they are not easily destroyed by enemy V2s/Artillery.
 
 ### Ground Defense 
 
