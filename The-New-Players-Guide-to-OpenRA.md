@@ -212,13 +212,13 @@ Always make sure you are building defenses in the paths that an enemy might come
 
 ### Air Defense 
 
-In the Expanding and Production Timezones you might be faced with Yaks or Hinds. In this case, Try to build some AA's or SAM sites. 
-When a SAM site or AA is built don't just hurry and throw it down. (unless needed) Wait till the enemy aircraft is in range of your base and then place your Sam/AA down at a spot that is in range of the enemy aircraft that way you have a better chance of shooting it down. 
-Also DO NOT place two AA's or SAM sites next to each other it is a total waste of money! Spread your SAM sites/AA's around your base to conceal it from Aircraft attack. Make sure to also try and place AA's/Sams where they are not easily destroyed by enemy V2s/Artillery.
+In the Expanding and Production Timezones you might be faced with Yaks or Hinds. In this case, try to build some AAs or SAM sites. 
+When it is built don't just hurry and throw it down (unless needed). Wait until the enemy aircraft is in range of your base and then place it at a spot that is in range of the enemy aircraft that way you have a better chance of shooting it down. 
+Also DO NOT place two AAs or SAM sites next to each other it is a total waste of money! Spread your SAM sites/AAs around your base to conceal it from Aircraft attack. Make sure to also try and place SAMs/AAs where they are not easily destroyed by enemy V2s/Artillery.
 
 ### Ground Defense 
 
-Flame Turrets/Pillboxes and Turrets/Teslas are good defenses in the "Starting" and "Expanding" time zones. Just like Sams/AA they should be put in places where they are not easily destroyed, and should be put down right as the enemy is attacking. Most of the time if you place a flame turret/pillbox right as Enemy infantry approach the base the player sometimes will retreat and find a different approach. When this happens, you will need to make use of the most ultimate defense in OpenRA. 
+Flame Turrets/Pillboxes and Turrets/Teslas are good defenses in the "Starting" and "Expanding" time zones. Just like SAMs/AA they should be put in places where they are not easily destroyed, and should be put down right as the enemy is attacking. Most of the time if you place a flame turret/pillbox right as Enemy infantry approach the base the player sometimes will retreat and find a different approach. When this happens, you will need to make use of the most ultimate defense in OpenRA. 
 
 ### The Almighty Concrete Barrier 
 
@@ -241,7 +241,7 @@ This way the arty will attack anything that comes it's way and won't move from i
 I've been playing for a while and there is no real "defense" against naval attacks other than getting a naval army yourself. That's basically about all you can do.
 
 ### "Turtling" Up 
-A term used by players In OpenRA. In other words, A player places concrete barriers up his base and conceals it. Then places many Sam/AAs around his base and defends with lots of Teslas/Turrets/pillboxes/flame turrets. 
+A term used by players In OpenRA. In other words, A player places concrete barriers up his base and conceals it. Then places many SAM/AAs around his base and defends with lots of Teslas/Turrets/pillboxes/flame turrets. 
 Commonly the player will also use Artillery to fire over the wall.
 It is usually very hard to attack this player, but one very well placed Nuke will usually do the trick since the base is usually compact. 
 
@@ -252,7 +252,7 @@ Although getting nuked sucks, there are preventative measures:
 * Don't put structures too close together. If you put 7 Advanced Power-plants together you are going to have a bad time.
 * Spread all your structures out when you are building.
 * Be sure to Concrete barrier up all your important structures as I said before.
-* Also, use Gap generators to hide important structures and AA/Sams, that way the enemy player has to guess at what the nukes and nearby aircraft will get shot down. 
+* Also, use Gap generators to hide important structures and AA/SAMs, that way the enemy player has to guess at what the nukes and nearby aircraft will get shot down. 
 
 ### Mines 
 
@@ -338,7 +338,7 @@ Con Yard
 
 ### MiG 
 
-Yak's bigger brother. Fastest aircraft, most dangerous and has decent amount of health, but expensive. MiGs can take a while to get used to. When attacking with MiGs notice how if you don't click anywhere else while they attack, they will just fly over and circle around still attacking the enemy until it is destroyed. This is fine, but there is a better way. Once you've gotten used to it, you can click to attack and once the missiles shoot out to attack, quickly pull your MiGs away to avoid any rocket soldiers or Sam/AA fire. This is the best and most effective way to strike with MiGs. MiGs are also risky, if you see a structure you want destroyed that is across an enemy base, be aware the enemy may throw down a Sam/AA at any time, so be careful! Always try different approaches every time with the MiGs, try not to attack the same position over and over again as the enemy will recognize this and throw up an AA/Sam. Also MiGs are _very deadly_ at taking out ore trucks! 
+Yak's bigger brother. Fastest aircraft, most dangerous and has decent amount of health, but expensive. MiGs can take a while to get used to. When attacking with MiGs notice how if you don't click anywhere else while they attack, they will just fly over and circle around still attacking the enemy until it is destroyed. This is fine, but there is a better way. Once you've gotten used to it, you can click to attack and once the missiles shoot out to attack, quickly pull your MiGs away to avoid any rocket soldiers or SAM/AA fire. This is the best and most effective way to strike with MiGs. MiGs are also risky, if you see a structure you want destroyed that is across an enemy base, be aware the enemy may throw down a SAM/AA at any time, so be careful! Always try different approaches every time with the MiGs, try not to attack the same position over and over again as the enemy will recognize this and throw up an SAM/AA. Also MiGs are _very deadly_ at taking out ore trucks! 
 
 MiG Damage Calculations 
 *Only Important Structures* 
@@ -374,5 +374,5 @@ Hind's bigger brother. These balance out the MiGs. They are moderately fast and 
 
 Slow, low health, somewhat cheap. Used to move infantry into battle, can hold up to eight infantry. Very useful for dropping Rocket soldiers, Flamethrowers, Tanya, Engineers into an enemies base. Can deliver a _lot_ of damage if micro-ed into an enemy base wisely. Notable players that use Chinooks: Hamb and WurstSalat. 
 
-Remember to always try to avoid Sam/AA as much as you can and never send Aircraft straight into rocket soldiers or Flak. Only fly-by Sam/AA when it is vital to get by or to destroy something near them. With a little experience with Aircraft you will realize they are VERY valuable in the battlefield. 
+Remember to always try to avoid SAM/AA as much as you can and never send Aircraft straight into rocket soldiers or Flak. Only fly-by SAM/AA when it is vital to get by or to destroy something near them. With a little experience with Aircraft you will realize they are VERY valuable in the battlefield. 
 *Note: Aircraft do _not_ require money to reload* 
