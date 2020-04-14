@@ -3,6 +3,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Next Playtest (or Release)**
 ------------------------------
 
+### General Improvements
+
+* Fixed some preset colors being disabled by the color validator. [[#17925](https://github.com/OpenRA/OpenRA/pull/17925)]
+
 ### Red Alert
 
 * Fixed tile errors on the map "Pie of Animosity". [[#17890](https://github.com/OpenRA/OpenRA/pull/17890)]
