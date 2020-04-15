@@ -16,6 +16,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed yaml error in mission GDI 08a. [[#17872](https://github.com/OpenRA/OpenRA/pull/17872)]
 
+### Packaging & Dedicated Server
+
+* Replaced the MaxMind GeoIP library with IP2Location. [[#17930](https://github.com/OpenRA/OpenRA/pull/17930)]
+
 **Playtest 20200329**
 -------------------------
 
