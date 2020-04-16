@@ -19,6 +19,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ### Packaging & Dedicated Server
 
 * Replaced the MaxMind GeoIP library with IP2Location. [[#17930](https://github.com/OpenRA/OpenRA/pull/17930)]
+* Fixed unauthenticated users being able to glitch into auth-only servers. [[#17944](https://github.com/OpenRA/OpenRA/pull/17944)]
 
 **Playtest 20200329**
 -------------------------
