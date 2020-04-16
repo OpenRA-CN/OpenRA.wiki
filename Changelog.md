@@ -14,7 +14,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### Tiberian Dawn
 
-* Fixed yaml error in mission GDI 08a. [[#17872](https://github.com/OpenRA/OpenRA/pull/17872)]
+* Fixed issues with GDI08a, Nod07a and Nod07b. [[#17872](https://github.com/OpenRA/OpenRA/pull/17872), [#17880](https://github.com/OpenRA/OpenRA/pull/17880)]
 
 ### Packaging & Dedicated Server
 
