@@ -6,6 +6,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ### General Improvements
 
 * Fixed some preset colors being disabled by the color validator. [[#17925](https://github.com/OpenRA/OpenRA/pull/17925)]
+* Fixed map-specific factions remaining selected when changing the map. [[#17946](https://github.com/OpenRA/OpenRA/pull/17946)]
 
 ### Red Alert
 
