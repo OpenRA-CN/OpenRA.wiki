@@ -5,6 +5,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### General Improvements
 
+* Fixed that units could get stuck on transit-only footprint cells. [[#17927](https://github.com/OpenRA/OpenRA/pull/17927)]
 * Fixed some preset colors being disabled by the color validator. [[#17925](https://github.com/OpenRA/OpenRA/pull/17925)]
 * Fixed color picker logging when there's no visible change. [[#17934](https://github.com/OpenRA/OpenRA/pull/17934)]
 * Fixed map-specific factions remaining selected when changing the map. [[#17946](https://github.com/OpenRA/OpenRA/pull/17946)]
