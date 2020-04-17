@@ -17,6 +17,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ### Tiberian Dawn
 
 * Fixed issues with GDI08a, Nod07a and Nod07b. [[#17872](https://github.com/OpenRA/OpenRA/pull/17872), [#17880](https://github.com/OpenRA/OpenRA/pull/17880)]
+* Added missing money crates to GDI05b, GDI08a, GDI09, Nod07a and Nod09. [[#17881](https://github.com/OpenRA/OpenRA/pull/17881)]
 
 ### Packaging & Dedicated Server
 
