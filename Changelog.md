@@ -5,15 +5,14 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### General Improvements
 
-* Fixed that units could get stuck on transit-only footprint cells. [[#17927](https://github.com/OpenRA/OpenRA/pull/17927)]
-* Fixed some preset colors being disabled by the color validator. [[#17925](https://github.com/OpenRA/OpenRA/pull/17925)]
-* Fixed color picker logging when there's no visible change. [[#17934](https://github.com/OpenRA/OpenRA/pull/17934)]
+* Fixed several cases where units could stop on top of service depots. [[#17927](https://github.com/OpenRA/OpenRA/pull/17927)]
+* Fixed issues with the lobby player color validation logic. [[#17925](https://github.com/OpenRA/OpenRA/pull/17925), [#17934](https://github.com/OpenRA/OpenRA/pull/17934)]
 * Fixed map-specific factions remaining selected when changing the map. [[#17946](https://github.com/OpenRA/OpenRA/pull/17946)]
 
 ### Red Alert
 
 * Fixed tile errors on the map "Pie of Animosity". [[#17890](https://github.com/OpenRA/OpenRA/pull/17890)]
-* Fixed a desync and gra[h with mine layers. [[#17921](https://github.com/OpenRA/OpenRA/pull/17921)]
+* Fixed a desync crash caused by mine layers. [[#17921](https://github.com/OpenRA/OpenRA/pull/17921)]
 * Fixed a graphical glitch with mine layers. [[#17955](https://github.com/OpenRA/OpenRA/pull/17955)]
 
 ### Tiberian Dawn
