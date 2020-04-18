@@ -13,7 +13,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 ### Red Alert
 
 * Fixed tile errors on the map "Pie of Animosity". [[#17890](https://github.com/OpenRA/OpenRA/pull/17890)]
-* Fixed a desync with mine layers. [[#17921](https://github.com/OpenRA/OpenRA/pull/17921)]
+* Fixed a desync and gra[h with mine layers. [[#17921](https://github.com/OpenRA/OpenRA/pull/17921)]
+* Fixed a graphical glitch with mine layers. [[#17955](https://github.com/OpenRA/OpenRA/pull/17955)]
 
 ### Tiberian Dawn
 
