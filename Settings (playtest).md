@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20200329 of OpenRA.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20200418 of OpenRA.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=ra`.
 
@@ -67,11 +67,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** 8c8e3d25-bfdf-42a3-bc20-532baf53274f
+**Default Value:** 9f2fdb46-664a-4da7-95e2-b50a6a640373
 
 ```yaml
 Debug: 
-	UUID: 8c8e3d25-bfdf-42a3-bc20-532baf53274f
+	UUID: 9f2fdb46-664a-4da7-95e2-b50a6a640373
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
@@ -381,12 +381,6 @@ Sets the timestamp format. Defaults to the ISO 8601 standard.
 Server: 
 	TimestampFormat: yyyy-MM-ddTHH:mm:ss
 ```
-### GeoIPDatabase
-Path to a MaxMind GeoLite2 database to use for player geo-location.
-
-Database files can be downloaded from https://dev.maxmind.com/geoip/geoip2/geolite2/
-
-
 ### ShareAnonymizedIPs
 Allow clients to see anonymised IPs for other clients.
 
@@ -395,5 +389,14 @@ Allow clients to see anonymised IPs for other clients.
 ```yaml
 Server: 
 	ShareAnonymizedIPs: True
+```
+### EnableGeoIP
+Allow clients to see the country of other clients.
+
+**Default Value:** True
+
+```yaml
+Server: 
+	EnableGeoIP: True
 ```
 
