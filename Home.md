@@ -17,9 +17,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * [Master Server Stats](https://activity.openra.net/) - Player activity graphs
 * [API Reference](https://docs.openra.net) - Documentation for modders
 * [OpenRA - Resources](https://resource.openra.net) - Exchange units, maps and replays
-* IRC: [#openra](irc://chat.freenode.net/openra) on freenode
-  * [webchat](https://kiwiirc.com/client/irc.freenode.org/openra/)
-  * [logs](https://logs.openra.net/)
+* IRC: [#openra](irc://chat.freenode.net/openra) on freenode ([webchat](https://kiwiirc.com/client/irc.freenode.org/openra/))
 * Mumble Server:
   * Can be found in public server list under _Europe -> Germany -> [64H] Multiplayer_
   * Also under direct address: _64h.mine.nu_ or _mumble.openra.net_ (Port: 64738)
