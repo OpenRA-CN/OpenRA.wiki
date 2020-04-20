@@ -78,10 +78,11 @@ Rules:
 	World:
 		-MPStartLocations:
 		-SpawnMPUnits:
-		-ConquestVictoryConditions: #disable defeating a player with no units/buildings
 		MissionObjectives: 
 			EarlyGameOver: true #this means that the game is over once one player is defeated. 
 					#This has nothing to do with the short game lobby option.
+	Player:
+		-ConquestVictoryConditions: #disable defeating a player with no units/buildings
 ``` 
 Add a mission script lua file to your map to actually defeat someone if something happens. See Lua API for more information.
 ```salt
