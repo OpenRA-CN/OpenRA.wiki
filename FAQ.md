@@ -5,7 +5,7 @@ We're sorry to hear that. Please have a look at the crash logs to collect the ba
 
 * Windows: `%APPDATA%\OpenRA\Logs\` or `%USERPROFILE%\Documents\OpenRA\Logs\` (older installations)
 * Mac OSX: `~/Library/Application Support/OpenRA/Logs/`
-* Linux: `~/.openra/Logs/`
+* Linux: `~/.config/openra/Logs` or `~/.openra/Logs/`
 
 
 Before you post this information on the forum or IRC, please **read the first line of the `exception.log`** and **check the common issues below**. If you have a problem that is not mentioned here, please let us know at [bugs.openra.net](http://bugs.openra.net).
@@ -14,41 +14,6 @@ If the exception mentions an **out of sync** error, please also post `syncreport
 
 ## How can I connect OpenRA to my forum account?
 You can find an in-depth tutorial [on our forum](https://forum.openra.net/viewtopic.php?f=82&t=20637). If you still need help, feel free to contact us on IRC or open a thread on the forum.
-
-## "Failed to query server list."
-Three known possibilities:
-
-Mono versions older than 3.12 on Linux do not support the https protocol.  You can add the [official upstream Mono package repository](http://www.mono-project.com/download/stable/#download-lin) to upgrade to a modern version of Mono.  
-
-If you are running Fedora or a self-compiled version of Mono then you will need to manually configure the certificates used for https.  See [this link](http://www.mono-project.com/docs/about-mono/releases/3.12.0/#cert-sync) for more information.
-
-Otherwise, the OpenRA Master Server might be down. Check the [master.openra.net uptime monitoring](http://stats.pingdom.com/syygqlg6525r/1950600). You can report problems at [its bug tracker](https://github.com/OpenRA/OpenRAMasterServer/issues).
-
-## Pinwheel of death when starting on OS X for the first time
-This is caused by mono insisting on reindexing all the fonts on your system. Let it run for as long as it needs **(it usually takes between 1 and 5 minutes)**, and OpenRA will then start. Just give it a bit of time.
-
-## No suitable renderers were found.
-## No Valid Techniques.
-## Unsupported GPU.
-## Unable to find an entry point named 'glGenBuffers' in DLL 'opengl32.dll'.
-These errors occur if the game cannot start OpenGL.
-This could occur for a number of reasons, depending on your operating system and graphics card
-
-* Update your graphics card driver to a recent version. In particular, the Intel drivers that are bundled with Windows ("Vendor: Microsoft Corporation") do not include *any* OpenGL support. See your graphics card manufacturer website to download the latest drivers.
-* You have an old graphics card that doesn't support OpenGL 2.0 via its drivers and chipset. Although OpenRA may look like an old game, we make use of modern hardware capabilities. Have a look at the [minimum hardware requirements](https://github.com/OpenRA/OpenRA/wiki/Requirements#hardware) page.
-
-If you are sure that none of the above issues apply, create a forum thread or see us on the IRC.
-
-## Unable to load DLL - System.DllNotFoundException
-Download the [external dependencies](Requirements) and extract them into the main OpenRA folder.
-
-## DllNotFoundException: Unable to load DLL 'freetype6.dll'
-You need to have the [Visual C++ 2010 redistributable](http://www.microsoft.com/en-us/download/details.aspx?id=5555) installed.
-
-## Unable to find a version of the runtime to run this application.
-## Fatal error: OpenRA.exe is not a valid Win32 application.
-
-You will need to install the .NET Framework on Windows. See our [Windows XP guide](https://github.com/OpenRA/OpenRA/wiki/Windows-XP) if you are still running it.
 
 ## Nobody can join my online game!
 For others to join your game, you must forward a port in your router for them to connect to. By default, OpenRA uses TCP port 1234. You can test this on sites like [canyouseeme.org](http://canyouseeme.org/) yourself.
