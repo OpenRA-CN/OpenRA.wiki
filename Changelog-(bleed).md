@@ -6,7 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **General Improvements**
 
 * Fixed spies ignoring the target's faction. [[#17811](https://github.com/OpenRA/OpenRA/pull/17811)]
-* Improved performance. [[#17763](https://github.com/OpenRA/OpenRA/pull/17763)]
+* Improved performance. [[#17763](https://github.com/OpenRA/OpenRA/pull/17763), [#17472](https://github.com/OpenRA/OpenRA/pull/17472)]
 
 **Red Alert**
 
