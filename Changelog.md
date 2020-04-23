@@ -1,5 +1,13 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+
+**Next Playtest**
+------------------------------
+
+### Red Alert
+
+* Fixed scripting issues in both allies06 missions. [[#17967](https://github.com/OpenRA/OpenRA/pull/17967)]
+
 **Playtest 20200418**
 ------------------------------
 
