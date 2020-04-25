@@ -4,6 +4,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Next Playtest**
 ------------------------------
 
+### General Improvements
+
+* Add a "OpenGL Profile" setting and restored support for GL2.1. [[#17969](https://github.com/OpenRA/OpenRA/pull/17969)]
+
 ### Red Alert
 
 * Fixed scripting issues in both allies06 missions. [[#17967](https://github.com/OpenRA/OpenRA/pull/17967)]
