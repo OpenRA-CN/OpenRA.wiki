@@ -34,7 +34,7 @@ http://resource.openra.net/ is the central repository to upload and showcase cus
 ## Location
 Custom maps are stored in the user directories with sub-directories per mod. The default location is as follows, but one can choose to move it to an arbitrary location by passing an Engine.SupportDir argument to the Game.exe
 
-Windows:      `\Users\<Username>\AppData\Roaming\OpenRA\maps\`
+Windows:      `%AppData%\Roaming\OpenRA\maps\`
 
 macOS:        `/Users/<username>/Library/Application Support/OpenRA/maps/`
 
@@ -42,9 +42,9 @@ GNU/Linux:    `~/.config/openra/maps/`
 
 Older releases (before playtest-20190825) used different locations, which newer versions may continue to use in some circumstances:
 
-Windows:      `\Users\<Username>\My Documents\OpenRA\maps\`
+Windows:      `%USERPROFILE%\Documents\OpenRA\maps\`
 
-GNU/Linux:    `/home/<username>/.openra/maps/`
+GNU/Linux:    `~/.openra/maps/`
 
 An unzipped folder containing the necessary files will also work which is useful when the terrain editing is done and the text files are tweaked manually. When contributing maps to be distributed with the main game, only zip regular maps without custom rules. Otherwise the changes won't be visible in the revision control system. It is also suggested to avoid spaces in the map filename.
 
