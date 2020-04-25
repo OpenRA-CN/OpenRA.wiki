@@ -3,7 +3,7 @@ This documentation displays annotated settings with default values and descripti
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=ra`.
 
 ## Location
-* Windows: `%APPDATA%\OpenRA\settings.yaml`
+* Windows: `%APPDATA%\Roaming\OpenRA\settings.yaml`
 * Mac OS X: `~/Library/Application Support/OpenRA/settings.yaml`
 * Linux `~/.config/openra/settings.yaml`
 
