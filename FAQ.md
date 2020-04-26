@@ -3,7 +3,7 @@
 ## My game just crashed!
 We're sorry to hear that. Please have a look at the crash logs to collect the basic information we need to help you. Depending on your operating system, this will be in a different location:
 
-* Windows: `%APPDATA%\Roaming\OpenRA\Logs\` or `%USERPROFILE%\Documents\OpenRA\Logs\` (older installations)
+* Windows: `%APPDATA%\OpenRA\Logs\` or `%USERPROFILE%\Documents\OpenRA\Logs\` (older installations)
 * Mac OSX: `~/Library/Application Support/OpenRA/Logs/`
 * Linux: `~/.config/openra/Logs` or `~/.openra/Logs/` (older installations)
 
