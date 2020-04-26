@@ -1,10 +1,14 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20200418 of OpenRA.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20200426 of OpenRA.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=ra`.
 
 ## Location
-* Windows: `My Documents\OpenRA\settings.yaml`
+* Windows: `%APPDATA%\OpenRA\settings.yaml`
 * Mac OS X: `~/Library/Application Support/OpenRA/settings.yaml`
+* Linux `~/.config/openra/settings.yaml`
+
+Older releases (before playtest-20190825) used different locations, which newer versions may continue to use in some circumstances:
+* Windows: `%USERPROFILE%\Documents\OpenRA\settings.yaml`
 * Linux `~/.openra/settings.yaml`
 
 If you create the folder `Support` relative to the OpenRA main directory, everything including settings gets stored there to aid portable installations.
@@ -67,11 +71,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** 9f2fdb46-664a-4da7-95e2-b50a6a640373
+**Default Value:** ba8e3838-5459-43d6-b7c2-a1a838838f69
 
 ```yaml
 Debug: 
-	UUID: 9f2fdb46-664a-4da7-95e2-b50a6a640373
+	UUID: ba8e3838-5459-43d6-b7c2-a1a838838f69
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
@@ -237,15 +241,6 @@ Disable operating-system provided cursor rendering.
 Graphics: 
 	DisableHardwareCursors: False
 ```
-### PreferGLES
-Use OpenGL ES if both ES and regular OpenGL are available.
-
-**Default Value:** False
-
-```yaml
-Graphics: 
-	PreferGLES: False
-```
 ### VideoDisplay
 Display index to use in a multi-monitor fullscreen setup.
 
@@ -254,6 +249,21 @@ Display index to use in a multi-monitor fullscreen setup.
 ```yaml
 Graphics: 
 	VideoDisplay: 0
+```
+### GLProfile
+Preferred OpenGL profile to use.
+
+Modern: OpenGL Core Profile 3.2 or greater.
+
+Embedded: OpenGL ES 3.0 or greater.
+
+Legacy: OpenGL 2.1 with framebuffer_object extension.
+
+**Default Value:** Modern
+
+```yaml
+Graphics: 
+	GLProfile: Modern
 ```
 ## Player
 ### Name
