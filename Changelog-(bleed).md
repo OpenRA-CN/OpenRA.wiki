@@ -11,6 +11,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Red Alert**
 
 * Made fake building tags always visible (to self and allies). [[#17812](https://github.com/OpenRA/OpenRA/pull/17812)]
+* Made the Chronosphere, Iron Curtain, Nuke Silo and Allied Tech Center infiltratable to reset the support power timer. [[#17783](https://github.com/OpenRA/OpenRA/pull/17783)]
 
 **Dune 2000**
 
@@ -27,6 +28,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added DamageTypes to Repairing. [[#17721](https://github.com/OpenRA/OpenRA/pull/17721)]
 * Added remappable support to production icons. [[#17620](https://github.com/OpenRA/OpenRA/pull/17620)]
 * Added blend modes `LowAdditive`, `Screen` and `Translucent`. [[#17722](https://github.com/OpenRA/OpenRA/pull/17722)]
+* Added `InfiltrateForSupportPowerReset`. [[#17783](https://github.com/OpenRA/OpenRA/pull/17783)]
 * Changed all the dependencies to using Nuget system. [[#17744](https://github.com/OpenRA/OpenRA/pull/17744)]
 * Fixed `LeavesTrails` when out of bounds. [[#17965](https://github.com/OpenRA/OpenRA/pull/17965)]
 * Fixed lint checks for weapons and voicesets by ignoring OS language. [[#17957](https://github.com/OpenRA/OpenRA/pull/17957)]
