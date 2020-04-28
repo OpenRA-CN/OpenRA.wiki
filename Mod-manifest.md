@@ -2,13 +2,11 @@
 
 The mod manifest is contained in a single file called `mod.yaml` in the mod's top-level directory. It contains metadata about the mod, as well as a list of files that make up the rest of the mod definitions, such as the UI chrome, actor rules and sequence definitions, to name only a few.
 
-The game will look for the `mod.yaml` files in all sub-directories or `oramod` packages found in the the system mod directory (wherever the game was installed) or the user support directory:
+The game will look for the `mod.yaml` files in all sub-directories or `oramod` packages found in the system mod directory (wherever the game was installed) or the user support directory:
 
-| OS      | Path to the support directory |
-|---------|------|
-| Windows | My Documents\OpenRA\mods\\\<mod name\> |
-| Mac OSX | ~/Library/Application Support/OpenRA/mods/\<mod name\> |
-| Linux   | ~/.openra/mods/\<mod name\> |
+* Windows: `%APPDATA%\OpenRA\Logs\` or `%USERPROFILE%\Documents\OpenRA\Logs\` (older installations)
+* Mac OSX: `~/Library/Application Support/OpenRA/Logs/`
+* Linux: `~/.config/openra/Logs` or `~/.openra/Logs/` (older installations)
 
 This article aims to explain the different entries, as well as the special syntax used to refer to files in the "virtual filesystem" used by OpenRA.
 
@@ -65,7 +63,7 @@ The `Metadata` block defines some basic properties that are shown in the mod cho
 If you don't require any mods, it is still good practice to mention the modchooser here, with the version set to whatever OpenRA version your mod works with.
 
 Example:
-```yaml
+```salt
 RequiresMods:
 	ra: playtest-20160424
 	modchooser: playtest-20160424
@@ -76,7 +74,7 @@ RequiresMods:
 The `Assemblies` block lists all the game logic .dlls that your mod needs to work, one per each line. You will very likely need at least the `OpenRA.Mods.Common.dll`, since it contains the bulk of the game logic.
 
 Example:
-```yaml
+```salt
 Assemblies:
 	common|OpenRA.Mods.Common.dll
 	ts|OpenRA.Mods.TS.dll
@@ -110,7 +108,7 @@ List of special characters:
 | \|        | Used to denote references to explicit packages (e.g. "ra\|missions.yaml") |
 
 Example for a fictional XY mod:
-```yaml
+```salt
 Packages:
 	.
 	~^Contents/xy
