@@ -22,7 +22,7 @@ The initial stance of an actortype is defined on the `AutoTarget` trait.
 You can differentiate between the initial stance a player-controlled and a bot-controlled unit has.
 The player-controlled stance is defined on the `InitialStance` property while the bot-controlled stance is customizable on the `InitialStanceAI` property.
 The following example will further explain the usage:
-```yaml
+```salt
 e1:
 	AutoTarget:
 		InitialStance: ReturnFire
@@ -33,7 +33,7 @@ e1:
 
 In `map.yaml` you can change the initial stance of single units by adding a `StanceInit` (just `Stance: <value>` in yaml).<br \>
 You do this on the actor definition in the `Actors` section:
-```yaml
+```salt
 myactor: e1
 	Location: 17,112
 	Owner: Multi0
