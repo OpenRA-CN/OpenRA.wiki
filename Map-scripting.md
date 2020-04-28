@@ -13,15 +13,6 @@ You can use any programmers text editor or [Lua supporting IDE](http://lua-users
 
 ![ZeroBrane Studio OpenRA Lua](https://i.imgur.com/wsh2oKP.png)
 
-### MonoDevelop
-A convenient way is to also use [MonoDevelop](http://monodevelop.com/) for both the C# editing and Lua scripting. Go to _Tools_ - _Add-In-Manager_ and install the [MonoDevelop Lua bindings](https://github.com/MonoDevelop/LuaBinding).
-
-![MonoDevelop Lua bindings](http://i.imgur.com/TnF5Ra4.png)
-
-You will then get syntax highlighting and templates for the .lua files referenced in the OpenRA.sln main project file.
-
-![MonoDevelop OpenRA Lua](http://i.imgur.com/S6hN2uU.png)
-
 Setting up Lua for your map
 ---------------------------
 
