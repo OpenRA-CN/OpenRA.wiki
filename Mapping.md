@@ -34,7 +34,7 @@ http://resource.openra.net/ is the central repository to upload and showcase cus
 ## Location
 Custom maps are stored in the user directories with sub-directories per mod. The default location is as follows, but one can choose to move it to an arbitrary location by passing an Engine.SupportDir argument to the Game.exe
 
-Windows:      `%AppData%\OpenRA\maps\`
+Windows:      `C:\Users\<username>\AppData\Roaming\OpenRA\maps\<modname>\<release>\`
 
 macOS:        `/Users/<username>/Library/Application Support/OpenRA/maps/`
 
