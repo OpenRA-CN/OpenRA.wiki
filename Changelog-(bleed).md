@@ -29,6 +29,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added remappable support to production icons. [[#17620](https://github.com/OpenRA/OpenRA/pull/17620)]
 * Added blend modes `LowAdditive`, `Screen` and `Translucent`. [[#17722](https://github.com/OpenRA/OpenRA/pull/17722)]
 * Added `InfiltrateForSupportPowerReset`. [[#17783](https://github.com/OpenRA/OpenRA/pull/17783)]
+* Added target checks for ChangeOwnerWarhead [[#17976](https://github.com/OpenRA/OpenRA/pull/17976)]
 * Changed all the dependencies to using Nuget system. [[#17744](https://github.com/OpenRA/OpenRA/pull/17744)]
 * Fixed `LeavesTrails` when out of bounds. [[#17965](https://github.com/OpenRA/OpenRA/pull/17965)]
 * Fixed lint checks for weapons and voicesets by ignoring OS language. [[#17957](https://github.com/OpenRA/OpenRA/pull/17957)]
