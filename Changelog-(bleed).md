@@ -38,6 +38,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed that `ScaredyCat` could cause crash if `AttackPanicChance` was set to zero. [[#17770](https://github.com/OpenRA/OpenRA/pull/17770)]
 * Fixed the `AttackPanicChance` description of `ScaredyCat` and added `PanicChance`. [[#17785](https://github.com/OpenRA/OpenRA/pull/17785)]
 * Fixed selection decorations disappearing at the screen edges prematurely (included them in ScreenMap bounds calculations). [[#17991](https://github.com/OpenRA/OpenRA/pull/17991)]
+* Fixed `LeaveSmudgeWarhead` causing a crash by querying invalid targets. [[#17966](https://github.com/OpenRA/OpenRA/pull/17966)]
 * Implemented isometric selection boxes and overhauled decoration traits. [[#17808](https://github.com/OpenRA/OpenRA/pull/17808)] [[#17862](https://github.com/OpenRA/OpenRA/pull/17862)]
 * Improved the AI squad behaviour. [[#17986](https://github.com/OpenRA/OpenRA/pull/17986)]
 * Made `EngineerRepairable` conditional. [[#17791](https://github.com/OpenRA/OpenRA/pull/17791)]
