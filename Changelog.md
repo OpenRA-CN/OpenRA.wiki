@@ -86,15 +86,16 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### Tiberian Dawn
 
-* Added GDI 08a and GDI 09. [[#17085](https://github.com/OpenRA/OpenRA/pull/17085), [#17514](https://github.com/OpenRA/OpenRA/pull/17514), [#17872](https://github.com/OpenRA/OpenRA/pull/17872)]
-* Added missing money crates to GDI05b, GDI08a, GDI09, Nod07a and Nod09. [[#17881](https://github.com/OpenRA/OpenRA/pull/17881)]
-* Fixed issues with Nod07a and Nod07b. [[#17880](https://github.com/OpenRA/OpenRA/pull/17880)]
-* Fixed AI build trigger in mission GDI 04b. [[#17569](https://github.com/OpenRA/OpenRA/pull/17569)]
-* Fixed that Nod missions 9, 10a and 10b could show GDI sidebar. [[#17693](https://github.com/OpenRA/OpenRA/pull/17693)]
-* Fixed a collection of scripting issues and changed all missions to use a common template. [[#16568](https://github.com/OpenRA/OpenRA/pull/16568), [#17533](https://github.com/OpenRA/OpenRA/pull/17533)]
 * Fixed misplaced version/"Loading" text on TD load screen after UI Scale change. [[#17841](https://github.com/OpenRA/OpenRA/pull/17841)]
 * Fixed offsets of some player tab lobby bits. [[#17790](https://github.com/OpenRA/OpenRA/pull/17790)]
 * Fixed traffic jam issues with the TD Airstrip landing area. [[#17849](https://github.com/OpenRA/OpenRA/pull/17849)]
+* Mission improvements:
+  * Added GDI 08a and GDI 09. [[#17085](https://github.com/OpenRA/OpenRA/pull/17085), [#17514](https://github.com/OpenRA/OpenRA/pull/17514), [#17872](https://github.com/OpenRA/OpenRA/pull/17872)]
+  * Added missing money crates to GDI05b, GDI08a, GDI09, Nod07a and Nod09. [[#17881](https://github.com/OpenRA/OpenRA/pull/17881)]
+  * Fixed issues with Nod07a and Nod07b. [[#17880](https://github.com/OpenRA/OpenRA/pull/17880)]
+  * Fixed AI build trigger in mission GDI 04b. [[#17569](https://github.com/OpenRA/OpenRA/pull/17569)]
+  * Fixed that Nod missions 9, 10a and 10b could show GDI sidebar. [[#17693](https://github.com/OpenRA/OpenRA/pull/17693)]
+  * Fixed a collection of scripting issues and changed all missions to use a common template. [[#16568](https://github.com/OpenRA/OpenRA/pull/16568), [#17533](https://github.com/OpenRA/OpenRA/pull/17533)]
 
 ### Dune 2000
 
