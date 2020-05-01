@@ -29,7 +29,6 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Added an "OpenGL Profile" setting. [[#17969](https://github.com/OpenRA/OpenRA/pull/17969)]
 * Changed default rendering API from OpenGL 2.1 to OpenGL 3.2 / OpenGL ES 3.0. [[#16984](https://github.com/OpenRA/OpenRA/pull/16984), [#17042](https://github.com/OpenRA/OpenRA/pull/17042), [#17010](https://github.com/OpenRA/OpenRA/pull/17010), [#17566](https://github.com/OpenRA/OpenRA/pull/17566), [#17603](https://github.com/OpenRA/OpenRA/pull/17603), [#17673](https://github.com/OpenRA/OpenRA/pull/17673), [#17969](https://github.com/OpenRA/OpenRA/pull/17969)]
 * Changed networking logic to anonymise the player IP addresses reported to other players and saved in replays. [[#17575](https://github.com/OpenRA/OpenRA/pull/17575)]
-* Fixed several cases where units could stop on top of service depots. [[#17927](https://github.com/OpenRA/OpenRA/pull/17927)]
 * Fixed issues with the lobby player color validation logic. [[#17925](https://github.com/OpenRA/OpenRA/pull/17925), [#17934](https://github.com/OpenRA/OpenRA/pull/17934)]
 * Fixed map-specific factions remaining selected when changing the map. [[#17946](https://github.com/OpenRA/OpenRA/pull/17946)]
 * Fixed Gatekeeper warnings on recent macOS versions. [[#17652](https://github.com/OpenRA/OpenRA/pull/17652)]
@@ -46,7 +45,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed muting not working on macOS. [[#17807](https://github.com/OpenRA/OpenRA/pull/17807)]
 * Fixed issues with the "Battlefield Viewport" option. [[#17845](https://github.com/OpenRA/OpenRA/pull/17845)]
 * Fixed zoom related issues with the weather overlay. [[#17839](https://github.com/OpenRA/OpenRA/pull/17839)]
-* Improved unit pathfinding. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408), [#17131](https://github.com/OpenRA/OpenRA/pull/17131), [#17141](https://github.com/OpenRA/OpenRA/pull/17141), [#17274](https://github.com/OpenRA/OpenRA/pull/17274), [#17531](https://github.com/OpenRA/OpenRA/pull/17531), [#17541](https://github.com/OpenRA/OpenRA/pull/17541), [#17618](https://github.com/OpenRA/OpenRA/pull/17618), [#17756](https://github.com/OpenRA/OpenRA/pull/17756), [#17773](https://github.com/OpenRA/OpenRA/pull/17773), [#17777](https://github.com/OpenRA/OpenRA/pull/17777)]
+* Improved unit pathfinding. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408), [#17131](https://github.com/OpenRA/OpenRA/pull/17131), [#17141](https://github.com/OpenRA/OpenRA/pull/17141), [#17274](https://github.com/OpenRA/OpenRA/pull/17274), [#17531](https://github.com/OpenRA/OpenRA/pull/17531), [#17541](https://github.com/OpenRA/OpenRA/pull/17541), [#17618](https://github.com/OpenRA/OpenRA/pull/17618), [#17756](https://github.com/OpenRA/OpenRA/pull/17756), [#17773](https://github.com/OpenRA/OpenRA/pull/17773), [#17777](https://github.com/OpenRA/OpenRA/pull/17777), [#17927](https://github.com/OpenRA/OpenRA/pull/17927)]
   * Improved behaviour when units are blocked by other units.
   * Allow units to move over empty service depots / repair pads.
   * Fixed only one infantry at a time being able to enter cells with crates or mines.
