@@ -41,13 +41,12 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed a collection of minor UI bugs. [[#17593](https://github.com/OpenRA/OpenRA/pull/17593), [#17616](https://github.com/OpenRA/OpenRA/pull/17616), [#17611](https://github.com/OpenRA/OpenRA/pull/17611), [#17665](https://github.com/OpenRA/OpenRA/pull/17665), [#17685](https://github.com/OpenRA/OpenRA/pull/17685)]
 * Fixed Move cursor not always showing with Classic control scheme. [[#17852](https://github.com/OpenRA/OpenRA/pull/17852)]
 * Fixed aircraft not taking off properly without rallypoint path. [[#17776](https://github.com/OpenRA/OpenRA/pull/17776)]
-* Fixed issues with infantry movement. [[#17773](https://github.com/OpenRA/OpenRA/pull/17773)]
 * Fixed crash dialog "View Logs" button on macOS. [[#17775](https://github.com/OpenRA/OpenRA/pull/17775)]
 * Fixed several UI related issues. [[#17798](https://github.com/OpenRA/OpenRA/pull/17798), [#17848](https://github.com/OpenRA/OpenRA/pull/17848), [#17806](https://github.com/OpenRA/OpenRA/pull/17806)]
 * Fixed muting not working on macOS. [[#17807](https://github.com/OpenRA/OpenRA/pull/17807)]
 * Fixed issues with the "Battlefield Viewport" option. [[#17845](https://github.com/OpenRA/OpenRA/pull/17845)]
 * Fixed zoom related issues with the weather overlay. [[#17839](https://github.com/OpenRA/OpenRA/pull/17839)]
-* Improved unit pathfinding. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408), [#17131](https://github.com/OpenRA/OpenRA/pull/17131), [#17141](https://github.com/OpenRA/OpenRA/pull/17141), [#17274](https://github.com/OpenRA/OpenRA/pull/17274), [#17531](https://github.com/OpenRA/OpenRA/pull/17531), [#17541](https://github.com/OpenRA/OpenRA/pull/17541), [#17618](https://github.com/OpenRA/OpenRA/pull/17618), [#17756](https://github.com/OpenRA/OpenRA/pull/17756), [#17777](https://github.com/OpenRA/OpenRA/pull/17777)]
+* Improved unit pathfinding. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408), [#17131](https://github.com/OpenRA/OpenRA/pull/17131), [#17141](https://github.com/OpenRA/OpenRA/pull/17141), [#17274](https://github.com/OpenRA/OpenRA/pull/17274), [#17531](https://github.com/OpenRA/OpenRA/pull/17531), [#17541](https://github.com/OpenRA/OpenRA/pull/17541), [#17618](https://github.com/OpenRA/OpenRA/pull/17618), [#17756](https://github.com/OpenRA/OpenRA/pull/17756), [#17773](https://github.com/OpenRA/OpenRA/pull/17773), [#17777](https://github.com/OpenRA/OpenRA/pull/17777)]
   * Improved behaviour when units are blocked by other units.
   * Allow units to move over empty service depots / repair pads.
   * Fixed only one infantry at a time being able to enter cells with crates or mines.
