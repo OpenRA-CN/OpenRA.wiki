@@ -53,14 +53,16 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### Red Alert
 
-* Fixed scripting issues in both allies06 missions. [[#17967](https://github.com/OpenRA/OpenRA/pull/17967)]
-* Fixed tile errors on the map "Pie of Animosity". [[#17890](https://github.com/OpenRA/OpenRA/pull/17890)]
-* Fixed a desync crash caused by mine layers. [[#17921](https://github.com/OpenRA/OpenRA/pull/17921)]
-* Fixed a graphical glitch with mine layers. [[#17955](https://github.com/OpenRA/OpenRA/pull/17955)]
-* Fixed a crash when using the production cycling hotkey on Bomber John. [[#17216](https://github.com/OpenRA/OpenRA/pull/17216)]
-* Fixed infantry not being produced on the shellmap. [[#17729](https://github.com/OpenRA/OpenRA/pull/17729)]
-* Improved minefields targeting logic. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019), [#17101](https://github.com/OpenRA/OpenRA/pull/17101)]
-* Fixed minelayers leaking enemy mine positions through the fog. [[#17861](https://github.com/OpenRA/OpenRA/pull/17861)]
+* Minelayer fixes:
+  * Fixed a desync crash caused by mine layers. [[#17921](https://github.com/OpenRA/OpenRA/pull/17921)]
+  * Fixed a graphical glitch with mine layers. [[#17955](https://github.com/OpenRA/OpenRA/pull/17955)]
+  * Fixed minelayers leaking enemy mine positions through the fog. [[#17861](https://github.com/OpenRA/OpenRA/pull/17861)]
+  * Improved minefields targeting logic. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019), [#17101](https://github.com/OpenRA/OpenRA/pull/17101)]
+* Map fixes:
+  * Fixed scripting issues in both allies06 missions. [[#17967](https://github.com/OpenRA/OpenRA/pull/17967)]
+  * Fixed tile errors on the map "Pie of Animosity". [[#17890](https://github.com/OpenRA/OpenRA/pull/17890)]
+  * Fixed a crash when using the production cycling hotkey on Bomber John. [[#17216](https://github.com/OpenRA/OpenRA/pull/17216)]
+  * Fixed infantry not being produced on the shellmap. [[#17729](https://github.com/OpenRA/OpenRA/pull/17729)]
 * Fixed transparent pixels in the Mobile Flack icon. [[#17724](https://github.com/OpenRA/OpenRA/pull/17724)]
 * Improved infantry 'zapped' death animation. [[#17627](https://github.com/OpenRA/OpenRA/pull/17627)]
 * Balance changes [[#17814](https://github.com/OpenRA/OpenRA/pull/17814)]:
