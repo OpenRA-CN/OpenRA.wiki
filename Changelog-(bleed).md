@@ -17,6 +17,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Dune 2000**
 
 * Added missing turret build animations. [[#17817](https://github.com/OpenRA/OpenRA/pull/17817)]
+* Changed weapon inaccuracy and spread to better match the original game. [[#18010](https://github.com/OpenRA/OpenRA/pull/18010)]
 * Made mission AIs consider Creeps an enemy faction. [[#17809](https://github.com/OpenRA/OpenRA/pull/17809)]
 
 **Engine and Modding**
