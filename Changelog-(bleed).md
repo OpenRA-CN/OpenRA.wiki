@@ -21,6 +21,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Added a map reveal trait. [#17718](https://github.com/OpenRA/OpenRA/pull/17718)
 * Added a shared parallel production queue. [[#17822](https://github.com/OpenRA/OpenRA/pull/17822)]
+* Added basic frame error handling to PNG metadata writing [[#17923](https://github.com/OpenRA/OpenRA/pull/17923)]
 * Added lint testing to `WithProductionDoorOverlay`'s `Sequence`. [[#17914](https://github.com/OpenRA/OpenRA/pull/17914)]
 * Added loadtime error message on missing production queue to `ProductionBar`. [[#17896](https://github.com/OpenRA/OpenRA/pull/17896)]
 * Added additional notification support to infiltration. [[#17815](https://github.com/OpenRA/OpenRA/pull/17815)]
