@@ -54,3 +54,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Transformations keep actor experience. [[#17789](https://github.com/OpenRA/OpenRA/pull/17789)]
 * Fixed a crash when multiple `ResourceRenderer` traits are used. [[#17902](https://github.com/OpenRA/OpenRA/pull/17902)]
 * Fixed the TS/RA2 `LegacyTilesetImporter`. [[#17720](https://github.com/OpenRA/OpenRA/pull/17720)]
+
+**Packaging**
+
+* Removed `OpenRA.PostProcess.exe`. [[#18019](https://github.com/OpenRA/OpenRA/pull/18019)]
