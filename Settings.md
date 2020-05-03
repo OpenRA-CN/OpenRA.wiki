@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version release-20200202 of OpenRA.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version release-20200503 of OpenRA.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=ra`.
 
@@ -19,7 +19,7 @@ Display average FPS and tick/render times
 
 **Default Value:** False
 
-```salt
+```yaml
 Debug: 
 	PerfText: False
 ```
@@ -28,7 +28,7 @@ Display a graph with various profiling traces
 
 **Default Value:** False
 
-```salt
+```yaml
 Debug: 
 	PerfGraph: False
 ```
@@ -37,7 +37,7 @@ Numer of samples to average over when calculating tick and render times.
 
 **Default Value:** 25
 
-```salt
+```yaml
 Debug: 
 	Samples: 25
 ```
@@ -46,7 +46,7 @@ Check whether a newer version is available online.
 
 **Default Value:** True
 
-```salt
+```yaml
 Debug: 
 	CheckVersion: True
 ```
@@ -55,7 +55,7 @@ Allow the collection of anonymous data such as Operating System, .NET runtime, O
 
 **Default Value:** True
 
-```salt
+```yaml
 Debug: 
 	SendSystemInformation: True
 ```
@@ -64,25 +64,25 @@ Version of sysinfo that the player last opted in or out of.
 
 **Default Value:** 0
 
-```salt
+```yaml
 Debug: 
 	SystemInformationVersionPrompt: 0
 ```
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** ad6158e2-4be4-4e21-b0ac-c41462bfa259
+**Default Value:** 1d585e98-883c-4ad2-94ee-e0346736d1a1
 
-```salt
+```yaml
 Debug: 
-	UUID: ad6158e2-4be4-4e21-b0ac-c41462bfa259
+	UUID: 1d585e98-883c-4ad2-94ee-e0346736d1a1
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
 
 **Default Value:** False
 
-```salt
+```yaml
 Debug: 
 	DisplayDeveloperSettings: False
 ```
@@ -91,7 +91,7 @@ Display bot debug messages in the game chat.
 
 **Default Value:** False
 
-```salt
+```yaml
 Debug: 
 	BotDebug: False
 ```
@@ -100,7 +100,7 @@ Display Lua debug messages in the game chat.
 
 **Default Value:** False
 
-```salt
+```yaml
 Debug: 
 	LuaDebug: False
 ```
@@ -109,7 +109,7 @@ Enable the chat field during replays to allow use of console commands.
 
 **Default Value:** False
 
-```salt
+```yaml
 Debug: 
 	EnableDebugCommandsInReplays: False
 ```
@@ -118,7 +118,7 @@ Amount of time required for triggering perf.log output.
 
 **Default Value:** 1
 
-```salt
+```yaml
 Debug: 
 	LongTickThresholdMs: 1
 ```
@@ -127,7 +127,7 @@ Throw an exception if the world sync hash changes while evaluating user input.
 
 **Default Value:** False
 
-```salt
+```yaml
 Debug: 
 	SyncCheckUnsyncedCode: False
 ```
@@ -136,7 +136,7 @@ Throw an exception if the world sync hash changes while evaluating BotModules.
 
 **Default Value:** False
 
-```salt
+```yaml
 Debug: 
 	SyncCheckBotModuleCode: False
 ```
@@ -146,9 +146,18 @@ Filename of the authentication profile to use.
 
 **Default Value:** player.oraid
 
-```salt
+```yaml
 Game: 
 	AuthProfile: player.oraid
+```
+### IntroductionPromptVersion
+Version of introduction prompt that the player last viewed.
+
+**Default Value:** 0
+
+```yaml
+Game: 
+	IntroductionPromptVersion: 0
 ```
 ## Graphics
 ### Mode
@@ -156,16 +165,25 @@ This can be set to Windowed, Fullscreen or PseudoFullscreen.
 
 **Default Value:** PseudoFullscreen
 
-```salt
+```yaml
 Graphics: 
 	Mode: PseudoFullscreen
+```
+### VSync
+Enable VSync.
+
+**Default Value:** True
+
+```yaml
+Graphics: 
+	VSync: True
 ```
 ### FullscreenSize
 Screen resolution in fullscreen mode.
 
 **Default Value:** 0,0
 
-```salt
+```yaml
 Graphics: 
 	FullscreenSize: 0,0
 ```
@@ -174,55 +192,88 @@ Screen resolution in windowed mode.
 
 **Default Value:** 1024,768
 
-```salt
+```yaml
 Graphics: 
 	WindowedSize: 1024,768
 ```
 ### CapFramerate
-Add a frame rate limiter. It is recommended to not disable this.
+Add a frame rate limiter.
 
-**Default Value:** True
+**Default Value:** False
 
-```salt
+```yaml
 Graphics: 
-	CapFramerate: True
+	CapFramerate: False
 ```
 ### MaxFramerate
 At which frames per second to cap the framerate.
 
 **Default Value:** 60
 
-```salt
+```yaml
 Graphics: 
 	MaxFramerate: 60
-```
-### DisableWindowsDPIScaling
-Disable high resolution DPI scaling on Windows operating systems.
-
-**Default Value:** True
-
-```salt
-Graphics: 
-	DisableWindowsDPIScaling: True
 ```
 ### DisableWindowsRenderThread
 Disable separate OpenGL render thread on Windows operating systems.
 
 **Default Value:** True
 
-```salt
+```yaml
 Graphics: 
 	DisableWindowsRenderThread: True
 ```
+### DisableGLDebugMessageCallback
+Disable the OpenGL debug message callback feature.
+
+**Default Value:** False
+
+```yaml
+Graphics: 
+	DisableGLDebugMessageCallback: False
+```
+### DisableHardwareCursors
+Disable operating-system provided cursor rendering.
+
+**Default Value:** False
+
+```yaml
+Graphics: 
+	DisableHardwareCursors: False
+```
+### VideoDisplay
+Display index to use in a multi-monitor fullscreen setup.
+
+**Default Value:** 0
+
+```yaml
+Graphics: 
+	VideoDisplay: 0
+```
+### GLProfile
+Preferred OpenGL profile to use.
+
+Modern: OpenGL Core Profile 3.2 or greater.
+
+Embedded: OpenGL ES 3.0 or greater.
+
+Legacy: OpenGL 2.1 with framebuffer_object extension.
+
+**Default Value:** Modern
+
+```yaml
+Graphics: 
+	GLProfile: Modern
+```
 ## Player
 ### Name
-Sets the player nickname for in-game and IRC chat.
+Sets the player nickname.
 
-**Default Value:** Newbie
+**Default Value:** Commander
 
-```salt
+```yaml
 Player: 
-	Name: Newbie
+	Name: Commander
 ```
 ## Server
 ### Name
@@ -230,7 +281,7 @@ Sets the server name.
 
 **Default Value:** OpenRA Game
 
-```salt
+```yaml
 Server: 
 	Name: OpenRA Game
 ```
@@ -239,7 +290,7 @@ Sets the internal port.
 
 **Default Value:** 1234
 
-```salt
+```yaml
 Server: 
 	ListenPort: 1234
 ```
@@ -248,7 +299,7 @@ Reports the game to the master server list.
 
 **Default Value:** True
 
-```salt
+```yaml
 Server: 
 	AdvertiseOnline: True
 ```
@@ -257,7 +308,7 @@ Locks the game with a password.
 
 **Default Value:** 
 
-```salt
+```yaml
 Server: 
 	Password: 
 ```
@@ -266,7 +317,7 @@ Allow users to enable NAT discovery for external IP detection and automatic port
 
 **Default Value:** False
 
-```salt
+```yaml
 Server: 
 	DiscoverNatDevices: False
 ```
@@ -275,7 +326,7 @@ Time in milliseconds to search for UPnP enabled NAT devices.
 
 **Default Value:** 1000
 
-```salt
+```yaml
 Server: 
 	NatDiscoveryTimeout: 1000
 ```
@@ -292,7 +343,7 @@ For dedicated servers only, allow anonymous clients to join.
 
 **Default Value:** False
 
-```salt
+```yaml
 Server: 
 	RequireAuthentication: False
 ```
@@ -309,7 +360,7 @@ For dedicated servers only, controls whether a game can be started with just one
 
 **Default Value:** False
 
-```salt
+```yaml
 Server: 
 	EnableSingleplayer: False
 ```
@@ -318,7 +369,7 @@ Query map information from the Resource Center if they are not available locally
 
 **Default Value:** True
 
-```salt
+```yaml
 Server: 
 	QueryMapRepository: True
 ```
@@ -327,7 +378,7 @@ Enable client-side report generation to help debug desync errors.
 
 **Default Value:** False
 
-```salt
+```yaml
 Server: 
 	EnableSyncReports: False
 ```
@@ -336,7 +387,26 @@ Sets the timestamp format. Defaults to the ISO 8601 standard.
 
 **Default Value:** yyyy-MM-ddTHH:mm:ss
 
-```salt
+```yaml
 Server: 
 	TimestampFormat: yyyy-MM-ddTHH:mm:ss
 ```
+### ShareAnonymizedIPs
+Allow clients to see anonymised IPs for other clients.
+
+**Default Value:** True
+
+```yaml
+Server: 
+	ShareAnonymizedIPs: True
+```
+### EnableGeoIP
+Allow clients to see the country of other clients.
+
+**Default Value:** True
+
+```yaml
+Server: 
+	EnableGeoIP: True
+```
+
