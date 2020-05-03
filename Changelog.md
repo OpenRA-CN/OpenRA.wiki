@@ -6,8 +6,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### General Improvements
 
-* Added a "Battlefield Viewport" option to adjust the size of the gameplay viewport. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996), [#17026](https://github.com/OpenRA/OpenRA/pull/17026), [#17095](https://github.com/OpenRA/OpenRA/pull/17095), [#17308](https://github.com/OpenRA/OpenRA/pull/17308), [#17431](https://github.com/OpenRA/OpenRA/pull/17431), [#17424](https://github.com/OpenRA/OpenRA/pull/17424), [#17467](https://github.com/OpenRA/OpenRA/pull/17467), [#17468](https://github.com/OpenRA/OpenRA/pull/17468), [#17465](https://github.com/OpenRA/OpenRA/pull/17465)]
-* Added a "UI Scale option" to adjust the size of the sidebar and menu UI. [[#17509](https://github.com/OpenRA/OpenRA/pull/17509), [#17581](https://github.com/OpenRA/OpenRA/pull/17581), [#17511](https://github.com/OpenRA/OpenRA/pull/17511), [#17489](https://github.com/OpenRA/OpenRA/pull/17489), [#17732](https://github.com/OpenRA/OpenRA/pull/17732), [#17749](https://github.com/OpenRA/OpenRA/pull/17749)]
+* Added a "Battlefield Viewport" option to adjust the size of the gameplay viewport. [[#16996](https://github.com/OpenRA/OpenRA/pull/16996), [#17026](https://github.com/OpenRA/OpenRA/pull/17026), [#17095](https://github.com/OpenRA/OpenRA/pull/17095), [#17308](https://github.com/OpenRA/OpenRA/pull/17308), [#17431](https://github.com/OpenRA/OpenRA/pull/17431), [#17424](https://github.com/OpenRA/OpenRA/pull/17424), [#17467](https://github.com/OpenRA/OpenRA/pull/17467), [#17468](https://github.com/OpenRA/OpenRA/pull/17468), [#17465](https://github.com/OpenRA/OpenRA/pull/17465), [#17839](https://github.com/OpenRA/OpenRA/pull/17839), [#17845](https://github.com/OpenRA/OpenRA/pull/17845)]
+* Added a "UI Scale option" to adjust the size of the sidebar and menu UI. [[#17509](https://github.com/OpenRA/OpenRA/pull/17509), [#17581](https://github.com/OpenRA/OpenRA/pull/17581), [#17511](https://github.com/OpenRA/OpenRA/pull/17511), [#17489](https://github.com/OpenRA/OpenRA/pull/17489), [#17732](https://github.com/OpenRA/OpenRA/pull/17732), [#17749](https://github.com/OpenRA/OpenRA/pull/17749), [#17841](https://github.com/OpenRA/OpenRA/pull/17841)]
 * Added/Fixed/Changed many parts of the settings menu:
   * Simplify and explain classic vs modern control schemes. [[#17586](https://github.com/OpenRA/OpenRA/pull/17586), [#17805](https://github.com/OpenRA/OpenRA/pull/17805)]
   * Fixed cursor size option with hardware accelerated cursors. [[#17435](https://github.com/OpenRA/OpenRA/pull/17435)]
@@ -20,15 +20,13 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Added automatic HiDPI detection for Linux. [[#17623](https://github.com/OpenRA/OpenRA/pull/17623)]
 * Added a hotkey to cycle harvesters. [[#17482](https://github.com/OpenRA/OpenRA/pull/17482)]
 * Added a hotkey to select the current production structure (Tab) and moved the hotkey to select the next production structure to Ctrl + Tab. [[#17490](https://github.com/OpenRA/OpenRA/pull/17490)] 
-* Added support for queuing paths on production rallypoints (hold Shift when clicking), and hide the default rallypoint. [[#17021](https://github.com/OpenRA/OpenRA/pull/17021), [#17473](https://github.com/OpenRA/OpenRA/pull/17473), [#17462](https://github.com/OpenRA/OpenRA/pull/17462), [#17625](https://github.com/OpenRA/OpenRA/pull/17625)]
+* Added support for queuing paths on production rallypoints (hold Shift when clicking), and hide the default rallypoint. [[#17021](https://github.com/OpenRA/OpenRA/pull/17021), [#17473](https://github.com/OpenRA/OpenRA/pull/17473), [#17462](https://github.com/OpenRA/OpenRA/pull/17462), [#17625](https://github.com/OpenRA/OpenRA/pull/17625), [#17849](https://github.com/OpenRA/OpenRA/pull/17849)]
 * Added support for queued MCV redeploy. [[#17615](https://github.com/OpenRA/OpenRA/pull/17615)]
 * Added selection box colors to indicate when the "all" or "support" selection modes are active. [[#17365](https://github.com/OpenRA/OpenRA/pull/17365)]
 * Added an "Army" tab in the spectator UI. [[#16709](https://github.com/OpenRA/OpenRA/pull/16709), [#17692](https://github.com/OpenRA/OpenRA/pull/17692)]
 * Added an "Audio Muted" indicator to the player/spectator UI. [[#17696](https://github.com/OpenRA/OpenRA/pull/17696)]
 * Added the option to kick spectators after the game has started. [[#17662](https://github.com/OpenRA/OpenRA/pull/17662)]
-* Added an "OpenGL Profile" setting. [[#17969](https://github.com/OpenRA/OpenRA/pull/17969)]
-* Changed default rendering API from OpenGL 2.1 to OpenGL 3.2 / OpenGL ES 3.0. [[#16984](https://github.com/OpenRA/OpenRA/pull/16984), [#17042](https://github.com/OpenRA/OpenRA/pull/17042), [#17010](https://github.com/OpenRA/OpenRA/pull/17010), [#17566](https://github.com/OpenRA/OpenRA/pull/17566), [#17603](https://github.com/OpenRA/OpenRA/pull/17603), [#17673](https://github.com/OpenRA/OpenRA/pull/17673), [#17969](https://github.com/OpenRA/OpenRA/pull/17969)]
-* Changed networking logic to anonymise the player IP addresses reported to other players and saved in replays. [[#17575](https://github.com/OpenRA/OpenRA/pull/17575)]
+* Added IP address anonymisation for lobby tooltips and replays. [[#17575](https://github.com/OpenRA/OpenRA/pull/17575)]
 * Fixed issues with the lobby player color validation logic. [[#17925](https://github.com/OpenRA/OpenRA/pull/17925), [#17934](https://github.com/OpenRA/OpenRA/pull/17934)]
 * Fixed map-specific factions remaining selected when changing the map. [[#17946](https://github.com/OpenRA/OpenRA/pull/17946)]
 * Fixed Gatekeeper warnings on recent macOS versions. [[#17652](https://github.com/OpenRA/OpenRA/pull/17652)]
@@ -41,10 +39,9 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed Move cursor not always showing with Classic control scheme. [[#17852](https://github.com/OpenRA/OpenRA/pull/17852)]
 * Fixed aircraft not taking off properly without rallypoint path. [[#17776](https://github.com/OpenRA/OpenRA/pull/17776)]
 * Fixed crash dialog "View Logs" button on macOS. [[#17775](https://github.com/OpenRA/OpenRA/pull/17775)]
-* Fixed several UI related issues. [[#17798](https://github.com/OpenRA/OpenRA/pull/17798), [#17848](https://github.com/OpenRA/OpenRA/pull/17848), [#17806](https://github.com/OpenRA/OpenRA/pull/17806)]
+* Fixed several UI related issues. [[#17790](https://github.com/OpenRA/OpenRA/pull/17790), [#17798](https://github.com/OpenRA/OpenRA/pull/17798), [#17848](https://github.com/OpenRA/OpenRA/pull/17848), [#17806](https://github.com/OpenRA/OpenRA/pull/17806)]
 * Fixed muting not working on macOS. [[#17807](https://github.com/OpenRA/OpenRA/pull/17807)]
-* Fixed issues with the "Battlefield Viewport" option. [[#17845](https://github.com/OpenRA/OpenRA/pull/17845)]
-* Fixed zoom related issues with the weather overlay. [[#17839](https://github.com/OpenRA/OpenRA/pull/17839)]
+* Changed default rendering API from OpenGL 2.1 to OpenGL 3.2 / OpenGL ES 3.0. [[#16984](https://github.com/OpenRA/OpenRA/pull/16984), [#17042](https://github.com/OpenRA/OpenRA/pull/17042), [#17010](https://github.com/OpenRA/OpenRA/pull/17010), [#17566](https://github.com/OpenRA/OpenRA/pull/17566), [#17603](https://github.com/OpenRA/OpenRA/pull/17603), [#17673](https://github.com/OpenRA/OpenRA/pull/17673), [#17969](https://github.com/OpenRA/OpenRA/pull/17969)]
 * Improved unit pathfinding. [[#16408](https://github.com/OpenRA/OpenRA/pull/16408), [#17131](https://github.com/OpenRA/OpenRA/pull/17131), [#17141](https://github.com/OpenRA/OpenRA/pull/17141), [#17274](https://github.com/OpenRA/OpenRA/pull/17274), [#17531](https://github.com/OpenRA/OpenRA/pull/17531), [#17541](https://github.com/OpenRA/OpenRA/pull/17541), [#17618](https://github.com/OpenRA/OpenRA/pull/17618), [#17756](https://github.com/OpenRA/OpenRA/pull/17756), [#17773](https://github.com/OpenRA/OpenRA/pull/17773), [#17777](https://github.com/OpenRA/OpenRA/pull/17777), [#17927](https://github.com/OpenRA/OpenRA/pull/17927)]
   * Improved behaviour when units are blocked by other units.
   * Allow units to move over empty service depots / repair pads.
@@ -59,8 +56,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * Fixed tile errors on the map "Pie of Animosity". [[#17890](https://github.com/OpenRA/OpenRA/pull/17890)]
   * Fixed a crash when using the production cycling hotkey on Bomber John. [[#17216](https://github.com/OpenRA/OpenRA/pull/17216)]
   * Fixed infantry not being produced on the shellmap. [[#17729](https://github.com/OpenRA/OpenRA/pull/17729)]
-* Fixed minelayers leaking enemy mine positions through the fog. [[#17861](https://github.com/OpenRA/OpenRA/pull/17861)]
-* Improved minefields targeting logic. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019), [#17101](https://github.com/OpenRA/OpenRA/pull/17101), [#17921](https://github.com/OpenRA/OpenRA/pull/17921), [#17955](https://github.com/OpenRA/OpenRA/pull/17955)]
+* Improved minelayer logic. [[#17019](https://github.com/OpenRA/OpenRA/pull/17019), [#17101](https://github.com/OpenRA/OpenRA/pull/17101), [#17861](https://github.com/OpenRA/OpenRA/pull/17861), [#17921](https://github.com/OpenRA/OpenRA/pull/17921), [#17955](https://github.com/OpenRA/OpenRA/pull/17955)]
 * Improved infantry 'zapped' death animation. [[#17627](https://github.com/OpenRA/OpenRA/pull/17627)]
 * Balance changes [[#17814](https://github.com/OpenRA/OpenRA/pull/17814)]:
   * Removed opportunity fire from aircraft.
@@ -83,9 +79,6 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### Tiberian Dawn
 
-* Fixed misplaced version/"Loading" text on TD load screen after UI Scale change. [[#17841](https://github.com/OpenRA/OpenRA/pull/17841)]
-* Fixed offsets of some player tab lobby bits. [[#17790](https://github.com/OpenRA/OpenRA/pull/17790)]
-* Fixed traffic jam issues with the TD Airstrip landing area. [[#17849](https://github.com/OpenRA/OpenRA/pull/17849)]
 * Mission improvements:
   * Added GDI 08a and GDI 09. [[#17085](https://github.com/OpenRA/OpenRA/pull/17085), [#17514](https://github.com/OpenRA/OpenRA/pull/17514), [#17872](https://github.com/OpenRA/OpenRA/pull/17872)]
   * Added missing money crates to GDI05b, GDI08a, GDI09, Nod07a and Nod09. [[#17881](https://github.com/OpenRA/OpenRA/pull/17881)]
@@ -105,8 +98,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Added a history tab with undo and redo options. [[#16772](https://github.com/OpenRA/OpenRA/pull/16772), [#17180](https://github.com/OpenRA/OpenRA/pull/17180), [#17496](https://github.com/OpenRA/OpenRA/pull/17496)]
 * Added "Spawn Child Actor" and "Deployed" checkboxes for actors with these abilities. [[#16947](https://github.com/OpenRA/OpenRA/pull/16947)]
 * Fixed visual issues with visibility and actor filter dropdowns. [[#17854](https://github.com/OpenRA/OpenRA/pull/17854)]
-* Fixed actors with no footprint leaving stale data when deleted. [[#17868](https://github.com/OpenRA/OpenRA/pull/17868)]
-* Fixed copy/paste ignoring several types of actor (e.g. flares, waypoints, cameras). [[#16900](https://github.com/OpenRA/OpenRA/pull/16900)]
+* Fixed copy/paste ignoring several types of actor (e.g. flares, waypoints, cameras). [[#16900](https://github.com/OpenRA/OpenRA/pull/16900), [#17868](https://github.com/OpenRA/OpenRA/pull/17868)]
 * Fixed the "lose unsaved changes" dialogue appearing when there are no unsaved changes. [[#17240](https://github.com/OpenRA/OpenRA/pull/17240)]
 * Changed default actor facing to be exactly south-west (96 instead of 92). [[#16754](https://github.com/OpenRA/OpenRA/pull/16754)]
 
@@ -185,7 +177,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 ### Packaging & Dedicated Server
 
-* Replaced the MaxMind GeoIP library with IP2Location. [[#17930](https://github.com/OpenRA/OpenRA/pull/17930)]
 * Fixed unauthenticated users being able to glitch into auth-only servers. [[#17944](https://github.com/OpenRA/OpenRA/pull/17944)]
-* Added a `SupportDir` argument to launch-dedicated scripts to support per-instance logging. [[#17642](https://github.com/OpenRA/OpenRA/pull/17642)]
+* Added an `EnableGeoIP` option and changed GeoIP data provider from MaxMind to IP2Location. [[#17930](https://github.com/OpenRA/OpenRA/pull/17930)]
 * Added a `ShareAnonymizedIPs` argument to launch-dedicated scripts to allow disabling the reporting of anonymised IPs to other players. [[#17575](https://github.com/OpenRA/OpenRA/pull/17575)]
+* Added a `SupportDir` argument to launch-dedicated scripts to support per-instance logging. [[#17642](https://github.com/OpenRA/OpenRA/pull/17642)]
