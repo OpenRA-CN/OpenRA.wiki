@@ -60,7 +60,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Made `EngineerRepairable` conditional. [[#17791](https://github.com/OpenRA/OpenRA/pull/17791)]
 * Made `GlobalLightingPaletteEffect` publicly accessible. [[#17799](https://github.com/OpenRA/OpenRA/pull/17799)]
 * Made the default player color configurable in `mod.yaml`. [[#17908](https://github.com/OpenRA/OpenRA/pull/17908)]
-* Made warhead classes more extensible. [[#18011](https://github.com/OpenRA/OpenRA/pull/18011)]
 * Merged `ConditionManager` into `Actor`. [[#17959](https://github.com/OpenRA/OpenRA/pull/17959)]
 * Moved 'UseClassicFacingFudge' to Mods.Cnc and its own traits. [[#17641](https://github.com/OpenRA/OpenRA/pull/17641)]
 * Moved `RenderJammerCircle` and `RenderShroudCircle` to Mods.Common. [[#17968](https://github.com/OpenRA/OpenRA/pull/17968)]
@@ -69,6 +68,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash when multiple `ResourceRenderer` traits are used. [[#17902](https://github.com/OpenRA/OpenRA/pull/17902)]
 * Fixed the TS/RA2 `LegacyTilesetImporter`. [[#17720](https://github.com/OpenRA/OpenRA/pull/17720)]
 * Removed update rules for releases older than `release-20191117`. [[#18038](https://github.com/OpenRA/OpenRA/pull/18038)]
+* Reworked the warhead classes. [[#18011](https://github.com/OpenRA/OpenRA/pull/18011), [#18059](https://github.com/OpenRA/OpenRA/pull/18059)]
 
 **Packaging**
 
