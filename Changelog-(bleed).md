@@ -68,7 +68,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash when multiple `ResourceRenderer` traits are used. [[#17902](https://github.com/OpenRA/OpenRA/pull/17902)]
 * Fixed the TS/RA2 `LegacyTilesetImporter`. [[#17720](https://github.com/OpenRA/OpenRA/pull/17720)]
 * Removed update rules for releases older than `release-20191117`. [[#18038](https://github.com/OpenRA/OpenRA/pull/18038)]
-* Reworked the warhead classes. [[#18011](https://github.com/OpenRA/OpenRA/pull/18011), [#18059](https://github.com/OpenRA/OpenRA/pull/18059)]
+* Reworked the warhead classes. [[#18011](https://github.com/OpenRA/OpenRA/pull/18011), [#18059](https://github.com/OpenRA/OpenRA/pull/18059), [#18054](https://github.com/OpenRA/OpenRA/pull/18054)]
 
 **Packaging**
 
