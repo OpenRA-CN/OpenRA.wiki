@@ -1,4 +1,3 @@
-![Teaser_Image](https://s7.postimg.org/ipnk7z4l7/Options_teaser.png)<br>
 For custom maps there is the possibility to set lobby options like fog of war or shroud to be on or off.<br>
 This article shows how to **set default options** and **lock options** (option can't be changed by players in the lobby). Adding custom options important for singleplayer missions is covered in the "Advanced" section.
 ## Simple
