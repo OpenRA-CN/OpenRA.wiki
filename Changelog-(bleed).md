@@ -6,6 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **General Improvements**
 
 * Fixed spies ignoring the target's faction. [[#17811](https://github.com/OpenRA/OpenRA/pull/17811)]
+* Fixed camera issues when jumping to control group actors that are passengers. [[#18076](https://github.com/OpenRA/OpenRA/pull/18076)]
 * Added IPv6 support for server and direct connect. [[#18026](https://github.com/OpenRA/OpenRA/pull/18026)]
 * Hide selection decorations when spectators zoom too far out. [[#17992](https://github.com/OpenRA/OpenRA/pull/17992)]
 * Improved performance. [[#17763](https://github.com/OpenRA/OpenRA/pull/17763), [#17472](https://github.com/OpenRA/OpenRA/pull/17472)]
