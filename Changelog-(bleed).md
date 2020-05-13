@@ -46,6 +46,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added target checks for ChangeOwnerWarhead [[#17976](https://github.com/OpenRA/OpenRA/pull/17976)]
 * Changed all the dependencies to using Nuget system. [[#17744](https://github.com/OpenRA/OpenRA/pull/17744)]
 * Changed the default value of `SpawnActorPower.EffectSequence` from "idle" to unset. [[#17953](https://github.com/OpenRA/OpenRA/pull/17953)]
+* Converted support power actor selection ranges to footprints. [[#17786](https://github.com/OpenRA/OpenRA/pull/17786)]
 * Fixed `LeavesTrails` when out of bounds. [[#17965](https://github.com/OpenRA/OpenRA/pull/17965)]
 * Fixed lint checks for weapons and voicesets by ignoring OS language. [[#17957](https://github.com/OpenRA/OpenRA/pull/17957)]
 * Fixed support power icons not being exposed to documentation and tests. [[#17826](https://github.com/OpenRA/OpenRA/pull/17826)]
