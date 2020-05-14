@@ -8,6 +8,10 @@ This is the changelog for the **current stable release**. The [[changelog for th
 
 * Fixed a crash with attempted out-of-bounds movement. [[#18083](https://github.com/OpenRA/OpenRA/pull/18083)]
 
+### Tiberian Dawn
+
+* Fixed a scripting bug in nod04b. [[#18070](https://github.com/OpenRA/OpenRA/pull/18070)]
+
 **Release 20200503**
 ------------------------------
 
