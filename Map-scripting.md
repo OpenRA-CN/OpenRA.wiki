@@ -35,4 +35,4 @@ Examples
  - [[Triggers]]
  - [[Setting a patrol]]
  - [[Making Production Buildings on a Map]]
- - [Tiberian Dawn Mission Manual](https://cnc.fandom.com/wiki/Tiberian_Dawn_Mission_Manual) with Details on Westwood Missions (explaining Triggers, Teamtypes, ...)
+ - [[Tiberian Dawn Mission Manual]] and [[The Red Alert Single Player Mission Creation Guide]] for Details on the original ini Missions (explaining Triggers, Teamtypes, ...)
