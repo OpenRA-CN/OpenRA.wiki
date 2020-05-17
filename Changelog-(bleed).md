@@ -24,7 +24,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Tiberian Dawn**
 
 * Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020)]
-* Fixed that some weapons couldn't force-fire on water. [[#18066](https://github.com/OpenRA/OpenRA/pull/18066)]
+* Fixed that some weapons couldn't force-fire on water. [[#18066](https://github.com/OpenRA/OpenRA/pull/18066), [#18128](https://github.com/OpenRA/OpenRA/pull/18128)]
 
 **Dune 2000**
 
