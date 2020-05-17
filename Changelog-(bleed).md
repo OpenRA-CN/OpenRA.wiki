@@ -6,6 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **General Improvements**
 
 * Fixed spies ignoring the target's faction. [[#17811](https://github.com/OpenRA/OpenRA/pull/17811)]
+* Fixed aircraft not correctly staying on/re-entering map. [[#18108](https://github.com/OpenRA/OpenRA/pull/18108)]
 * Fixed camera issues when jumping to control group actors that are passengers. [[#18076](https://github.com/OpenRA/OpenRA/pull/18076)]
 * Fixed filters in the editor not being reset after selected text was removed. [[#18037](https://github.com/OpenRA/OpenRA/pull/18037)]
 * Added IPv6 support for server and direct connect. [[#18026](https://github.com/OpenRA/OpenRA/pull/18026)]
