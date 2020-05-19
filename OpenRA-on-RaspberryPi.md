@@ -1,11 +1,24 @@
 ![OpenRABerry](http://i.imgur.com/NqncNp3.png)
-### Playing OpenRA on a RaspberryPi
+### Playing OpenRA on a Raspberry Pi
 
-OpenRA is at this point "unplayable" on a RaspberryPi-3 (tested with gpu-mem = 512) but you can actually run it.
-The [heat-indicator](https://s9.postimg.org/phynua5tn/over_temperature_85.png) will get triggered on the top-right, warning you that your RaspberryPi is getting hot (80-85+'C)
+OpenRA is now playable on an unmodified Raspberry Pi 4.  Improved performance is achievable by overclocking and adjusting graphics settings.  Until an official release is made for the Pi, you will need to compile from source:
 
+1. Install the Raspbian Buster (version 10) or later.
+1. Install the latest Mono per [these instructions](https://mono-project.com/download/stable/#download-lin-raspbian)
+1. Install required packages per [INSTALL.md](https://github.com/OpenRA/OpenRA/blob/bleed/INSTALL.md#debianubuntu)
+1. Following the [compiling instructions](https://github.com/OpenRA/OpenRA/wiki/Compiling), focusing on the Linux/Mac section or use this quick-start:
+    1. Download the latest release source tarball (*.tar.bz2) from [here](https://github.com/OpenRA/OpenRA/releases)
+    1. `mkdir ~/OpenRA`
+    1. `tar xvjf ~/Downloads/OpenRA-release-YYYYMMDD-source.tar.bz2 -C ~/OpenRA`
+    1. `cd ~/OpenRA`
+    1. `make`
+    1. `./launch-game.sh`
 
-* [Suggestion: OpenRA on Raspberry Pi 3](https://github.com/OpenRA/OpenRA/issues/12231)
+OpenRA is "unplayable" on a Raspberry Pi-3 (tested with gpu-mem = 512) but you can actually run it.
+The [heat-indicator](https://s9.postimg.org/phynua5tn/over_temperature_85.png) will get triggered on the top-right, warning you that your RaspberryPi is getting hot (80-85+'C).
+
+See Also:
+* [Suggestion: OpenRA on Raspberry Pi 4](https://github.com/OpenRA/OpenRA/issues/12231)
 * [RaspberryPi Forum Discussion](https://www.raspberrypi.org/forums/viewtopic.php?f=78&t=62527)
 
 ### How to Set up a Dedicated Server
