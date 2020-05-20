@@ -12,7 +12,7 @@ OpenRA is now playable on an unmodified Raspberry Pi 4.  Improved performance is
     1. `tar xvjf ~/Downloads/OpenRA-release-YYYYMMDD-source.tar.bz2 -C ~/OpenRA`
     1. `cd ~/OpenRA`
     1. `make`
-    1. `./launch-game.sh`
+    1. `./launch-game.sh` if in desktop environment, otherwise `xinit ./launch-game.sh Game.Mod=ra -- :0 vt$XDG_VTNR` (where `ra`=Red Alert)
 
 OpenRA is "unplayable" on a Raspberry Pi-3 (tested with gpu-mem = 512) but you can actually run it.
 The [heat-indicator](https://s9.postimg.org/phynua5tn/over_temperature_85.png) will get triggered on the top-right, warning you that your RaspberryPi is getting hot (80-85+'C).
