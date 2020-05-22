@@ -21,7 +21,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * Mumble Server:
   * Can be found in public server list under _Europe -> Germany -> [64H] Multiplayer_
   * Also under direct address: _64h.mine.nu_ or _mumble.openra.net_ (Port: 64738)
-* [Official Community Discord server](https://discord.openra.net)
+* [Official Community Discord server](https://discord.openra.net) ![Discord Badge](https://discordapp.com/api/guilds/153649279762694144/widget.png)
 * [Forums](https://forum.openra.net) - Bulletin Board
 * [Game Replays](https://www.gamereplays.org/openra/)
 * [Tournament/League Replays](http://64h.mine.nu:5534/mIRROR/ora_replays/)
@@ -31,9 +31,10 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * [OpenRA Editing Forums](https://ppmforums.com/index.php?f=929) at Project Perfect Mod
 
 ### Status
-* [OpenHub Code Metrics](https://www.openhub.net/p/openra)
-* [Travis CI Build Status](https://travis-ci.org/OpenRA/OpenRA)
-* [AppVeyor CI Build Status](https://ci.appveyor.com/project/OpenRA/OpenRA)
+* [OpenHub Code Metrics](https://www.openhub.net/p/openra) ![OpenHub badge](https://www.openhub.net/p/openra/widgets/project_thin_badge?format=gif&ref=Thin+badge)
+* [Travis CI Build Status](https://travis-ci.org/OpenRA/OpenRA) ![Travis CI build status](https://travis-ci.org/OpenRA/OpenRA.svg?branch=bleed)
+* [AppVeyor CI Build Status](https://ci.appveyor.com/project/OpenRA/OpenRA) ![AppVeyor build status](https://ci.appveyor.com/api/projects/status/axc9k6jd25ej2o4w?svg=true)
+* [Coverity Scan](https://scan.coverity.com/projects/3650) ![Coverity Scan Build Status](https://scan.coverity.com/projects/3650/badge.svg)
 
 ## Guides
 * [[Playing the game]] - Learn the basics of gameplay
