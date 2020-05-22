@@ -26,9 +26,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020)]
 * Fixed that some weapons couldn't force-fire on water. [[#18066](https://github.com/OpenRA/OpenRA/pull/18066), [#18128](https://github.com/OpenRA/OpenRA/pull/18128)]
-* N64 Special Ops - GDI 1
-  * Fixed a crash when a harvester is rebuilt by the AI. [[#18152](https://github.com/OpenRA/OpenRA/pull/18152)]
-  * Fixed not all harvesters being rebuilt. [[#18152](https://github.com/OpenRA/OpenRA/pull/18152)]
 
 **Dune 2000**
 
