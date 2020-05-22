@@ -33,6 +33,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed weapon inaccuracy and spread to better match the original game. [[#18010](https://github.com/OpenRA/OpenRA/pull/18010)]
 * Changed Bots to no longer hunt down Worms. [[#17835](https://github.com/OpenRA/OpenRA/pull/17835)]
 * Made mission AIs consider Creeps an enemy faction. [[#17809](https://github.com/OpenRA/OpenRA/pull/17809)]
+* Fixed AI auto-targetting focussing on sandworms. [[#17829](https://github.com/OpenRA/OpenRA/pull/17829)]
 
 **Engine and Modding**
 
