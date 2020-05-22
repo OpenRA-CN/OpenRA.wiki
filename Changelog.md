@@ -11,6 +11,9 @@ This is the changelog for the **current stable release**. The [[changelog for th
 ### Tiberian Dawn
 
 * Fixed a scripting bug in nod04b. [[#18070](https://github.com/OpenRA/OpenRA/pull/18070)]
+* N64 Special Ops - GDI 1
+  * Fixed a crash when a harvester is rebuilt by the AI. [[#18152](https://github.com/OpenRA/OpenRA/pull/18152)]
+  * Fixed not all harvesters being rebuilt. [[#18152](https://github.com/OpenRA/OpenRA/pull/18152)]
 
 **Release 20200503**
 ------------------------------
