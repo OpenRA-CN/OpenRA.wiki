@@ -17,9 +17,14 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Red Alert**
 
 * Cleaned up shellmap rules. [[#18049](https://github.com/OpenRA/OpenRA/pull/18049)]
+* Cleaned up target types, separated terrain and actors. [[#18068](https://github.com/OpenRA/OpenRA/pull/18068)]
 * Made fake building tags always visible (to self and allies). [[#17812](https://github.com/OpenRA/OpenRA/pull/17812)]
 * Made the Chronosphere, Iron Curtain, Nuke Silo and Allied Tech Center infiltratable to reset the support power timer. [[#17783](https://github.com/OpenRA/OpenRA/pull/17783)]
 * Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020)]
+* Changed dying ships to show both an explosion and a splash (implying sinking). [[#18068](https://github.com/OpenRA/OpenRA/pull/18068)]
+* Changed DepthCharge effects: [[#18068](https://github.com/OpenRA/OpenRA/pull/18068)]
+  * Shows slightly larger explosion when hitting a surfaced sub.
+  * Only plays h2obomb sound when hitting submerged sub, plays normal splash on empty water.
 * Use a modular AI in Soviet campaign mission number 5. [[#17129](https://github.com/OpenRA/OpenRA/pull/17129)]
 
 **Tiberian Dawn**
