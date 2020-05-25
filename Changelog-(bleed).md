@@ -56,6 +56,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `InfiltrateForSupportPowerReset`. [[#17783](https://github.com/OpenRA/OpenRA/pull/17783), [#18031](https://github.com/OpenRA/OpenRA/pull/18031)]
 * Added target checks for ChangeOwnerWarhead. [[#17976](https://github.com/OpenRA/OpenRA/pull/17976)]
 * Added `BounceSound` support to `Bullet` projectile. [[#18133](https://github.com/OpenRA/OpenRA/pull/18133)]
+* Added a `TurnOnIdle` trait. [[#17758](https://github.com/OpenRA/OpenRA/pull/17758)]
 * Changed all the dependencies to using Nuget system. [[#17744](https://github.com/OpenRA/OpenRA/pull/17744)]
 * Changed the default value of `SpawnActorPower.EffectSequence` from "idle" to unset. [[#17953](https://github.com/OpenRA/OpenRA/pull/17953)]
 * Converted support power actor selection ranges to footprints. [[#17786](https://github.com/OpenRA/OpenRA/pull/17786)]
