@@ -12,7 +12,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed filters in the editor not being reset after selected text was removed. [[#18037](https://github.com/OpenRA/OpenRA/pull/18037)]
 * Added IPv6 support for server and direct connect. [[#18026](https://github.com/OpenRA/OpenRA/pull/18026)]
 * Hide selection decorations when spectators zoom too far out. [[#17992](https://github.com/OpenRA/OpenRA/pull/17992)]
-* Improved performance. [[#17763](https://github.com/OpenRA/OpenRA/pull/17763), [#17472](https://github.com/OpenRA/OpenRA/pull/17472)]
+* Improved performance. [[#17763](https://github.com/OpenRA/OpenRA/pull/17763), [#17472](https://github.com/OpenRA/OpenRA/pull/17472), [#18126](https://github.com/OpenRA/OpenRA/pull/18126)]
 
 **Red Alert**
 
@@ -26,6 +26,8 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Shows slightly larger explosion when hitting a surfaced sub.
   * Only plays h2obomb sound when hitting submerged sub, plays normal splash on empty water.
 * Use a modular AI in Soviet campaign mission number 5. [[#17129](https://github.com/OpenRA/OpenRA/pull/17129)]
+* Restored regular nuke damage warheads efficiency vs. trees. [[#18126](https://github.com/OpenRA/OpenRA/pull/18126)]
+* Fixed nuke damage propagation against trees. [[#18126](https://github.com/OpenRA/OpenRA/pull/18126)]
 
 **Tiberian Dawn**
 
