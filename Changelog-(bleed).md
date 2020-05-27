@@ -42,6 +42,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Made mission AIs consider Creeps an enemy faction. [[#17809](https://github.com/OpenRA/OpenRA/pull/17809)]
 * Fixed AI auto-targetting focussing on sandworms. [[#17829](https://github.com/OpenRA/OpenRA/pull/17829)]
 * Fixed the way damage is calculated. [[#18023](https://github.com/OpenRA/OpenRA/pull/18023)]
+* Fixed actor build times being off. [[#18120](https://github.com/OpenRA/OpenRA/pull/18120)]
 
 **Engine and Modding**
 
