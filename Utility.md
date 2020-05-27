@@ -1,22 +1,28 @@
 # How to use OpenRA Utility
-Linux users are normally familiar with the command line ("terminal" application), so they should simply add `mono` or `mono --debug` (additional information if something goes wrong) in front of all the following commands. Another note for Linux is that the files are normally found in `/usr/share/openra`. `cd` to there instead. 
+Linux users are normally familiar with the command line ("terminal" application). When OpenRA is installed in the classic way (in contrast to AppImage), simply add `mono` or `mono --debug` (additional information if something goes wrong) in front of all the following commands. The files are normally found in `/usr/share/openra`. `cd` to there instead. However, if the AppImage build is used, use the `--utility` argument to call the utility instead of the game. The `[MOD]` specifier mentioned below is not required for AppImage builds. Example:
+```
+./OpenRA-Red-Alert-x86_64.AppImage --utility --check-yaml /path/to/map-dir-or-file
+```
 
-Windows users should run **cmd.exe**. Simply double-clicking OpenRA.Utility.exe **will not work** as it is not a GUI-capable application. 
-
-Navigate to your OpenRA directory: `cd Program Files` `cd OpenRA`
-Execute OpenRA.Utility.exe to see a help windows with it's syntax: `OpenRA.Utility.exe ra`
+Windows users should run **cmd.exe**. Simply double-clicking OpenRA.Utility.exe **will not work** as it is not a GUI-capable application. Navigate to your OpenRA directory with e. g. `cd "Program Files"` and `cd OpenRA` and then execute `OpenRA.Utility.exe ra` to see the help output showing all available arguments:
 
 ```
 Run `OpenRA.Utility.exe [MOD]` to see a list of available commands.
 The available mods are: all, cnc, d2k, modcontent, ra, ts
 
-  --argb2hex 
+  --argb2hex
   Convert a,r,g,b legacy colors into hex colors
 
-  --check-explicit-interfaces 
+  --check-conditional-trait-interface-overrides
+  Check for incorrect interface overrides in conditional traits defined in all assemblies referenced by the specified mod.
+
+  --check-explicit-interfaces
   Check for explicit interface implementation violations in all assemblies referenced by the specified mod.
 
-  --check-sequence-sprites 
+  --check-runtime-assemblies ASSEMBLY [ASSEMBLY ...]
+  Check the runtime dependencies of the mod against a given whitelist of assembly (dll and exe) names and generate an error if any unlisted files are required.
+
+  --check-sequence-sprites
   Check the sequence definitions for missing sprite files.
 
   --check-yaml [MAPFILE]
@@ -25,16 +31,19 @@ The available mods are: all, cnc, d2k, modcontent, ra, ts
   --clear-invalid-mod-registrations (system|user|both)
   Removes invalid metadata entries for the in-game mod switcher.
 
-  --docs 
+  --debug-chrome-regions IMAGE ZOOM
+  Write a html page showing mapped chrome images.
+
+  --docs [VERSION]
   Generate trait documentation in MarkDown format.
 
   --dump-sequence-sheets PALETTE TILESET-OR-MAP
   Exports sequence texture atlas as a set of png images.
 
-  --extract 
+  --extract
   Extract files from mod packages to the current directory
 
-  --extract-language-strings 
+  --extract-language-strings
   Extract translatable strings that are not yet localized and update chrome layout.
 
   --import-ra-map FILENAME
@@ -58,10 +67,10 @@ The available mods are: all, cnc, d2k, modcontent, ra, ts
   --list-mscab ARCHIVE.CAB
   Lists the filenames contained within a MSCAB file
 
-  --lua-docs 
+  --lua-docs
   Generate Lua API documentation in MarkDown format.
 
-  --man-page 
+  --man-page
   Create a man page in troff format.
 
   --map-hash MAPFILE
@@ -78,6 +87,9 @@ The available mods are: all, cnc, d2k, modcontent, ra, ts
 
   --png-sheet-import PNGFILE
   Import yaml metadata to png
+
+  --refresh-map MAP
+  Opens and resaves a map to reformat map.yaml and regenerate the preview.
 
   --register-mod LAUNCHPATH (system|user|both)
   Generates a mod metadata entry for the in-game mod switcher.
@@ -100,7 +112,7 @@ The available mods are: all, cnc, d2k, modcontent, ra, ts
   --resolved-weapons WEAPON [PATH/TO/MAP]
   Display the finalized, merged MiniYaml tree for the given weapon. Input values are case-sensitive.
 
-  --rgba2hex 
+  --rgba2hex
   Convert r,g,b[,a] triples/quads into hex colors
 
   --rules-import RULES.INI ART.INI
@@ -109,7 +121,7 @@ The available mods are: all, cnc, d2k, modcontent, ra, ts
   --sequence-import FILENAME
   Convert ART.INI to the OpenRA sequence definition format.
 
-  --settings-docs 
+  --settings-docs [VERSION]
   Generate settings documentation in markdown format.
 
   --shp PNGFILE [PNGFILE ...]
@@ -127,10 +139,10 @@ The available mods are: all, cnc, d2k, modcontent, ra, ts
   --update-mod SOURCE [--detailed] [--apply] [--skip-maps]
   Updates a mod to the latest version. SOURCE is either a known tag or the name of an update rule.
 
-  --weapon-docs 
+  --weapon-docs [VERSION]
   Generate weaponry documentation in MarkDown format.
 
-  --zbstudio-lua-api 
+  --zbstudio-lua-api
   Generate ZeroBrane Studio Lua API and auto-complete descriptions.
 ```
 ## How to convert an icon with OpenRA Utility
