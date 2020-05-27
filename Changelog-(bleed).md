@@ -41,6 +41,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed Bots to no longer hunt down Worms. [[#17835](https://github.com/OpenRA/OpenRA/pull/17835)]
 * Made mission AIs consider Creeps an enemy faction. [[#17809](https://github.com/OpenRA/OpenRA/pull/17809)]
 * Fixed AI auto-targetting focussing on sandworms. [[#17829](https://github.com/OpenRA/OpenRA/pull/17829)]
+* Fixed the way damage is calculated. [[#18023](https://github.com/OpenRA/OpenRA/pull/18023)]
 
 **Engine and Modding**
 
@@ -59,6 +60,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added target checks for ChangeOwnerWarhead. [[#17976](https://github.com/OpenRA/OpenRA/pull/17976)]
 * Added `BounceSound` support to `Bullet` projectile. [[#18133](https://github.com/OpenRA/OpenRA/pull/18133)]
 * Added a `TurnOnIdle` trait. [[#17758](https://github.com/OpenRA/OpenRA/pull/17758)]
+* Added support for new ways to calculate damage on impact. [[#18023](https://github.com/OpenRA/OpenRA/pull/18023)]
 * Changed all the dependencies to using Nuget system. [[#17744](https://github.com/OpenRA/OpenRA/pull/17744)]
 * Changed the default value of `SpawnActorPower.EffectSequence` from "idle" to unset. [[#17953](https://github.com/OpenRA/OpenRA/pull/17953)]
 * Converted support power actor selection ranges to footprints. [[#17786](https://github.com/OpenRA/OpenRA/pull/17786)]
