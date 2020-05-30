@@ -20,7 +20,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Cleaned up target types, separated terrain and actors. [[#18068](https://github.com/OpenRA/OpenRA/pull/18068)]
 * Made fake building tags always visible (to self and allies). [[#17812](https://github.com/OpenRA/OpenRA/pull/17812)]
 * Made the Chronosphere, Iron Curtain, Nuke Silo and Allied Tech Center infiltratable to reset the support power timer. [[#17783](https://github.com/OpenRA/OpenRA/pull/17783)]
-* Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020)]
+* Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020), [#18200](https://github.com/OpenRA/OpenRA/pull/18200)]
 * Changed dying ships to show both an explosion and a splash (implying sinking). [[#18068](https://github.com/OpenRA/OpenRA/pull/18068)]
 * Changed DepthCharge effects: [[#18068](https://github.com/OpenRA/OpenRA/pull/18068)]
   * Shows slightly larger explosion when hitting a surfaced sub.
@@ -31,7 +31,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Tiberian Dawn**
 
-* Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020)]
+* Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020), [#18200](https://github.com/OpenRA/OpenRA/pull/18200)]
 * Fixed that some weapons couldn't force-fire on water. [[#18066](https://github.com/OpenRA/OpenRA/pull/18066), [#18128](https://github.com/OpenRA/OpenRA/pull/18128)]
 
 **Dune 2000**
