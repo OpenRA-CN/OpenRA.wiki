@@ -85,7 +85,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Made `GlobalLightingPaletteEffect` publicly accessible. [[#17799](https://github.com/OpenRA/OpenRA/pull/17799)]
 * Made the default player color configurable in `mod.yaml`. [[#17908](https://github.com/OpenRA/OpenRA/pull/17908)]
 * Made more target cursors customizable. [[#18110](https://github.com/OpenRA/OpenRA/pull/18110)]
-* Merged `ConditionManager` into `Actor`. [[#17959](https://github.com/OpenRA/OpenRA/pull/17959)]
+* Merged `ConditionManager` into `Actor`. [[#17959](https://github.com/OpenRA/OpenRA/pull/17959), [#18215](https://github.com/OpenRA/OpenRA/pull/18215)]
 * Refactored facing code to use `WAngle` (WIP). [[#18067](https://github.com/OpenRA/OpenRA/pull/18067), [#18211](https://github.com/OpenRA/OpenRA/pull/18211), [#18213](https://github.com/OpenRA/OpenRA/pull/18213)]
 * Moved 'UseClassicFacingFudge' to Mods.Cnc and its own traits. [[#17641](https://github.com/OpenRA/OpenRA/pull/17641)]
 * Moved `RenderJammerCircle` and `RenderShroudCircle` to Mods.Common. [[#17968](https://github.com/OpenRA/OpenRA/pull/17968)]
