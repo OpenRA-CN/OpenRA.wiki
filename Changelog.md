@@ -15,6 +15,9 @@ This is the changelog for the **current stable release**. The [[changelog for th
   * Fixed a crash when a harvester is rebuilt by the AI. [[#18152](https://github.com/OpenRA/OpenRA/pull/18152)]
   * Fixed not all harvesters being rebuilt. [[#18152](https://github.com/OpenRA/OpenRA/pull/18152)]
 
+### Red Alert
+* Fix a crash in mission Evacuation when paratroopers are deployed. [[#18204](https://github.com/OpenRA/OpenRA/pull/18204)]
+
 **Release 20200503**
 ------------------------------
 
