@@ -7,6 +7,7 @@ This is the changelog for the **current stable release**. The [[changelog for th
 ### General Improvements
 
 * Fixed a crash with attempted out-of-bounds movement. [[#18083](https://github.com/OpenRA/OpenRA/pull/18083)]
+* Fixed bots not working after game adminship in the lobby was transferred. [[#18184](https://github.com/OpenRA/OpenRA/pull/18184)]
 
 ### Tiberian Dawn
 
