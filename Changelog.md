@@ -1,24 +1,5 @@
 This is the changelog for the **current stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
-
-**Hotfix Release**
-------------------------------
-
-### General Improvements
-
-* Fixed a crash with attempted out-of-bounds movement. [[#18083](https://github.com/OpenRA/OpenRA/pull/18083)]
-* Fixed bots not working after game adminship in the lobby was transferred. [[#18184](https://github.com/OpenRA/OpenRA/pull/18184)]
-
-### Tiberian Dawn
-
-* Fixed a scripting bug in nod04b. [[#18070](https://github.com/OpenRA/OpenRA/pull/18070)]
-* N64 Special Ops - GDI 1
-  * Fixed a crash when a harvester is rebuilt by the AI. [[#18152](https://github.com/OpenRA/OpenRA/pull/18152)]
-  * Fixed not all harvesters being rebuilt. [[#18152](https://github.com/OpenRA/OpenRA/pull/18152)]
-
-### Red Alert
-* Fix a crash in mission Evacuation when paratroopers are deployed. [[#18204](https://github.com/OpenRA/OpenRA/pull/18204)]
-
 **Release 20200503**
 ------------------------------
 
