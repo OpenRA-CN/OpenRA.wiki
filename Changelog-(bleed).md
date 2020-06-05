@@ -5,6 +5,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **General Improvements**
 
+* Fixed a crash with attempted out-of-bounds movement. [[#18083](https://github.com/OpenRA/OpenRA/pull/18083)]
+* Fixed bots not working after game adminship in the lobby was transferred. [[#18184](https://github.com/OpenRA/OpenRA/pull/18184)]
 * Fixed spies ignoring the target's faction. [[#17811](https://github.com/OpenRA/OpenRA/pull/17811)]
 * Fixed aircraft not correctly staying on/re-entering map. [[#18108](https://github.com/OpenRA/OpenRA/pull/18108)]
 * Fixed unit repair/resupply orders not displaying target lines correctly [[#18141](https://github.com/OpenRA/OpenRA/pull/18141), [#18159](https://github.com/OpenRA/OpenRA/pull/18159)]
@@ -16,6 +18,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Red Alert**
 
+* Fix a crash in mission Evacuation when paratroopers are deployed. [[#18204](https://github.com/OpenRA/OpenRA/pull/18204)]
 * Cleaned up shellmap rules. [[#18049](https://github.com/OpenRA/OpenRA/pull/18049)]
 * Cleaned up target types, separated terrain and actors. [[#18068](https://github.com/OpenRA/OpenRA/pull/18068)]
 * Made fake building tags always visible (to self and allies). [[#17812](https://github.com/OpenRA/OpenRA/pull/17812)]
@@ -31,6 +34,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Tiberian Dawn**
 
+* Fixed a scripting bug in nod04b. [[#18070](https://github.com/OpenRA/OpenRA/pull/18070)]
+* N64 Special Ops - GDI 1
+  * Fixed a crash when a harvester is rebuilt by the AI. [[#18152](https://github.com/OpenRA/OpenRA/pull/18152)]
+  * Fixed not all harvesters being rebuilt. [[#18152](https://github.com/OpenRA/OpenRA/pull/18152)]
 * Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020), [#18200](https://github.com/OpenRA/OpenRA/pull/18200)]
 * Fixed that some weapons couldn't force-fire on water. [[#18066](https://github.com/OpenRA/OpenRA/pull/18066), [#18128](https://github.com/OpenRA/OpenRA/pull/18128)]
 
