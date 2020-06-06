@@ -86,7 +86,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed cell height on slopes. [[#17990](https://github.com/OpenRA/OpenRA/pull/17990), [#18209](https://github.com/OpenRA/OpenRA/pull/18209), [#18224](https://github.com/OpenRA/OpenRA/pull/18224)]
 * Fixed PNG frame count calculation [[#18021](https://github.com/OpenRA/OpenRA/pull/18021)]
 * Fixed range modifiers not being initialized by SpiceBloom. [[#18041](https://github.com/OpenRA/OpenRA/pull/18041)]
-* Implemented isometric selection boxes and overhauled decoration traits. [[#17808](https://github.com/OpenRA/OpenRA/pull/17808)] [[#17862](https://github.com/OpenRA/OpenRA/pull/17862)]
+* Implemented isometric selection boxes and overhauled decoration traits. [[#17808](https://github.com/OpenRA/OpenRA/pull/17808)] [[#17862](https://github.com/OpenRA/OpenRA/pull/17862), [#18223](https://github.com/OpenRA/OpenRA/pull/18223)]
 * Improved the AI squad behaviour. [[#17986](https://github.com/OpenRA/OpenRA/pull/17986)]
 * Made `EngineerRepairable` conditional. [[#17791](https://github.com/OpenRA/OpenRA/pull/17791)]
 * Made `GlobalLightingPaletteEffect` publicly accessible. [[#17799](https://github.com/OpenRA/OpenRA/pull/17799)]
