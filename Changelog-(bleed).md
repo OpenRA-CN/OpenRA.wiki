@@ -41,6 +41,7 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Fixed not all harvesters being rebuilt. [[#18152](https://github.com/OpenRA/OpenRA/pull/18152)]
 * Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020), [#18200](https://github.com/OpenRA/OpenRA/pull/18200)]
 * Fixed that some weapons couldn't force-fire on water. [[#18066](https://github.com/OpenRA/OpenRA/pull/18066), [#18128](https://github.com/OpenRA/OpenRA/pull/18128)]
+* Matched APC turret artwork to in-game video footage. [[#18193](https://github.com/OpenRA/OpenRA/pull/18193)]
 
 **Dune 2000**
 
