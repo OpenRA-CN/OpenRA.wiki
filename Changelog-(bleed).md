@@ -35,10 +35,11 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Tiberian Dawn**
 
-* Fixed a scripting bug in nod04b. [[#18070](https://github.com/OpenRA/OpenRA/pull/18070)]
+* Fixed a scripting bug in Nod04b. [[#18070](https://github.com/OpenRA/OpenRA/pull/18070)]
 * N64 Special Ops - GDI 1
   * Fixed a crash when a harvester is rebuilt by the AI. [[#18152](https://github.com/OpenRA/OpenRA/pull/18152)]
   * Fixed not all harvesters being rebuilt. [[#18152](https://github.com/OpenRA/OpenRA/pull/18152)]
+* Fixed the Gunboat triggers in GDI09. [[#18043](https://github.com/OpenRA/OpenRA/pull/18043)]
 * Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020), [#18200](https://github.com/OpenRA/OpenRA/pull/18200)]
 * Fixed that some weapons couldn't force-fire on water. [[#18066](https://github.com/OpenRA/OpenRA/pull/18066), [#18128](https://github.com/OpenRA/OpenRA/pull/18128)]
 * Matched APC turret artwork to in-game video footage. [[#18193](https://github.com/OpenRA/OpenRA/pull/18193)]
