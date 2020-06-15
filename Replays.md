@@ -3,8 +3,12 @@ OpenRA creates a replay for each played game. You can view them by going to `-> 
 ### Location
 
 Replays can be found at:
-* Windows: `%USERPROFILE%\Documents\OpenRA\Replays\`
+* Windows: `%AppData%\OpenRA\Replays\`
 * Mac OSX: `~/Library/Application Support/OpenRA/Replays/`
+* Linux: `~/.config/openra/Replays/`
+
+Older releases (before playtest-20190825) used different locations, which newer versions may continue to use in some circumstances:
+* Windows: `%USERPROFILE%\Documents\OpenRA\Replays\`
 * Linux: `~/.openra/Replays/`
 
 ### Online sharing
