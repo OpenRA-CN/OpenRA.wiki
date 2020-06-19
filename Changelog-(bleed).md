@@ -108,7 +108,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Made the default player color configurable in `mod.yaml`. [[#17908](https://github.com/OpenRA/OpenRA/pull/17908)]
 * Made more target cursors customizable. [[#18110](https://github.com/OpenRA/OpenRA/pull/18110)]
 * Merged `ConditionManager` into `Actor`. [[#17959](https://github.com/OpenRA/OpenRA/pull/17959), [#18215](https://github.com/OpenRA/OpenRA/pull/18215)]
-* Refactored facing code to use `WAngle` (WIP). [[#18067](https://github.com/OpenRA/OpenRA/pull/18067), [#18211](https://github.com/OpenRA/OpenRA/pull/18211), [#18213](https://github.com/OpenRA/OpenRA/pull/18213), [#18228](https://github.com/OpenRA/OpenRA/pull/18228)]
+* Refactored facing code to use `WAngle` (WIP). [[#18067](https://github.com/OpenRA/OpenRA/pull/18067), [#18211](https://github.com/OpenRA/OpenRA/pull/18211), [#18213](https://github.com/OpenRA/OpenRA/pull/18213), [#18228](https://github.com/OpenRA/OpenRA/pull/18228), [#18271](https://github.com/OpenRA/OpenRA/pull/18271)]
 * Moved 'UseClassicFacingFudge' to Mods.Cnc and its own traits. [[#17641](https://github.com/OpenRA/OpenRA/pull/17641)]
 * Moved `RenderJammerCircle` and `RenderShroudCircle` to Mods.Common. [[#17968](https://github.com/OpenRA/OpenRA/pull/17968)]
 * Renamed `WithNukeLaunchAnimation` and `WithNukeLaunchOverlay` to `WithSupportPowerActivationAnimation` and `WithSupportPowerActivationOverlay` as they now work on every support power. [[#17787](https://github.com/OpenRA/OpenRA/pull/17787)]
@@ -117,7 +117,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash when multiple `ResourceRenderer` traits are used. [[#17902](https://github.com/OpenRA/OpenRA/pull/17902)]
 * Fixed the TS/RA2 `LegacyTilesetImporter`. [[#17720](https://github.com/OpenRA/OpenRA/pull/17720)]
 * Removed update rules for releases older than `release-20191117`. [[#18038](https://github.com/OpenRA/OpenRA/pull/18038)]
-* Reworked `ActorInit` logic (WIP). [[#18123](https://github.com/OpenRA/OpenRA/pull/18123), [#18164](https://github.com/OpenRA/OpenRA/pull/18164), [#18201](https://github.com/OpenRA/OpenRA/pull/18201)]
+* Reworked `ActorInit` logic (WIP). [[#18123](https://github.com/OpenRA/OpenRA/pull/18123), [#18164](https://github.com/OpenRA/OpenRA/pull/18164), [#18201](https://github.com/OpenRA/OpenRA/pull/18201), [#18271](https://github.com/OpenRA/OpenRA/pull/18271)]
 * Reworked the warhead classes. [[#18011](https://github.com/OpenRA/OpenRA/pull/18011), [#18059](https://github.com/OpenRA/OpenRA/pull/18059), [#18054](https://github.com/OpenRA/OpenRA/pull/18054)]
 * Trait Changes:
    * `PlayerHighlightPalette`: Added `TransparentIndex` field to support artwork that uses a different transparent palette index. [#18097]
