@@ -19,7 +19,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added IPv6 support for server and direct connect. [[#18026](https://github.com/OpenRA/OpenRA/pull/18026)]
 * Added player status to the spectator visibility selector. [[#18143](https://github.com/OpenRA/OpenRA/pull/18143)]
 * Hide selection decorations when spectators zoom too far out. [[#17992](https://github.com/OpenRA/OpenRA/pull/17992)]
-* Improved performance. [[#17763](https://github.com/OpenRA/OpenRA/pull/17763), [#17472](https://github.com/OpenRA/OpenRA/pull/17472), [#18126](https://github.com/OpenRA/OpenRA/pull/18126), [#18205](https://github.com/OpenRA/OpenRA/pull/18205), [#18207](https://github.com/OpenRA/OpenRA/pull/18207)]
+* Improved performance. [[#17763](https://github.com/OpenRA/OpenRA/pull/17763), [#17472](https://github.com/OpenRA/OpenRA/pull/17472), [#18126](https://github.com/OpenRA/OpenRA/pull/18126), [#18205](https://github.com/OpenRA/OpenRA/pull/18205), [#18207](https://github.com/OpenRA/OpenRA/pull/18207), [#18180](https://github.com/OpenRA/OpenRA/pull/18180)]
 
 **Red Alert**
 
