@@ -82,6 +82,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed the default value of `SpawnActorPower.EffectSequence` from "idle" to unset. [[#17953](https://github.com/OpenRA/OpenRA/pull/17953)]
 * Converted support power actor selection ranges to footprints. [[#17786](https://github.com/OpenRA/OpenRA/pull/17786)]
 * Fixed `LeavesTrails` when out of bounds. [[#17965](https://github.com/OpenRA/OpenRA/pull/17965)]
+* Fixed `PickupUnit` not always validating cargo on first run. [[#18302](https://github.com/OpenRA/OpenRA/pull/18302)]
 * Fixed querying the PlayerActor in Created causing crashes. [[#18182](https://github.com/OpenRA/OpenRA/pull/18182)]
 * Fixed crash when putting `AmbientSound` on the World actor. [[#18148](https://github.com/OpenRA/OpenRA/pull/18148)]
 * Fixed lint checks for weapons and voicesets by ignoring OS language. [[#17957](https://github.com/OpenRA/OpenRA/pull/17957)]
