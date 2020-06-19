@@ -29,6 +29,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Made fake building tags always visible (to self and allies). [[#17812](https://github.com/OpenRA/OpenRA/pull/17812)]
 * Made the Chronosphere, Iron Curtain, Nuke Silo and Allied Tech Center infiltratable to reset the support power timer. [[#17783](https://github.com/OpenRA/OpenRA/pull/17783)]
 * Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020), [#18200](https://github.com/OpenRA/OpenRA/pull/18200)]
+* Changed submarine stances to default to `Defend` for players and `AttackAnything` for AI. [[#18237](https://github.com/OpenRA/OpenRA/pull/18237)]
 * Changed dying ships to show both an explosion and a splash (implying sinking). [[#18068](https://github.com/OpenRA/OpenRA/pull/18068)]
 * Changed DepthCharge effects: [[#18068](https://github.com/OpenRA/OpenRA/pull/18068)]
   * Shows slightly larger explosion when hitting a surfaced sub.
