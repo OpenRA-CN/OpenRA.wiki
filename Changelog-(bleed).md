@@ -27,6 +27,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fix a crash in mission Evacuation when paratroopers are deployed. [[#18204](https://github.com/OpenRA/OpenRA/pull/18204)]
 * Fixed issues in 'Soviet Soldier Volkov and Chitzkoi'. [[#18195](https://github.com/OpenRA/OpenRA/pull/18195)]
 * Fixed civilian artwork. [[#18099](https://github.com/OpenRA/OpenRA/pull/18099)]
+* Fixed Minelayers trying to lay mines outside of the map bounds. [[#18101](https://github.com/OpenRA/OpenRA/pull/18101)]
 * Cleaned up shellmap rules. [[#18049](https://github.com/OpenRA/OpenRA/pull/18049)]
 * Cleaned up target types, separated terrain and actors. [[#18068](https://github.com/OpenRA/OpenRA/pull/18068), [#18307](https://github.com/OpenRA/OpenRA/pull/18307)]
 * Made fake building tags always visible (to self and allies). [[#17812](https://github.com/OpenRA/OpenRA/pull/17812)]
