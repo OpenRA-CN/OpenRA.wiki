@@ -28,7 +28,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed issues in 'Soviet Soldier Volkov and Chitzkoi'. [[#18195](https://github.com/OpenRA/OpenRA/pull/18195)]
 * Fixed civilian artwork. [[#18099](https://github.com/OpenRA/OpenRA/pull/18099)]
 * Cleaned up shellmap rules. [[#18049](https://github.com/OpenRA/OpenRA/pull/18049)]
-* Cleaned up target types, separated terrain and actors. [[#18068](https://github.com/OpenRA/OpenRA/pull/18068)]
+* Cleaned up target types, separated terrain and actors. [[#18068](https://github.com/OpenRA/OpenRA/pull/18068), [#18307](https://github.com/OpenRA/OpenRA/pull/18307)]
 * Made fake building tags always visible (to self and allies). [[#17812](https://github.com/OpenRA/OpenRA/pull/17812)]
 * Made the Chronosphere, Iron Curtain, Nuke Silo and Allied Tech Center infiltratable to reset the support power timer. [[#17783](https://github.com/OpenRA/OpenRA/pull/17783)]
 * Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020), [#18200](https://github.com/OpenRA/OpenRA/pull/18200)]
