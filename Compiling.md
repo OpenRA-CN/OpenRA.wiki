@@ -8,8 +8,6 @@ If you have an old Git version downloaded and `make all` returns errors, execute
 
 OpenRA includes a helper script called `make.cmd` that can automatically configure and build the source code without requiring external tools.
 
-The first step to compiling OpenRA, even if you plan to use Visual Studio, is to run `make.cmd` and select the `dependencies` option at the prompt.  This command will automatically download the thirdparty libraries that are needed from nuget.
-
 You can then run `make.cmd` again and choose the `all` option to compile the code.  Run `launch-game.cmd` and select a mod to launch the game.
 
 If you download the source code using Git and want to play online you must run `make.cmd` with the `version` command to set the in-game version string.  This step is not required if you download the source tarball.
