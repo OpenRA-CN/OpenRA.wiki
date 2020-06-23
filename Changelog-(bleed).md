@@ -24,7 +24,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Red Alert**
 
-* Fix a crash in mission Evacuation when paratroopers are deployed. [[#18204](https://github.com/OpenRA/OpenRA/pull/18204)]
+* Fixed a crash in mission Evacuation when paratroopers are deployed. [[#18204](https://github.com/OpenRA/OpenRA/pull/18204)]
+* Fixed aircraft sometimes getting stuck in campaign missions. [[#18308](https://github.com/OpenRA/OpenRA/pull/18308)]
 * Fixed issues in 'Soviet Soldier Volkov and Chitzkoi'. [[#18195](https://github.com/OpenRA/OpenRA/pull/18195)]
 * Fixed civilian artwork. [[#18099](https://github.com/OpenRA/OpenRA/pull/18099)]
 * Fixed Minelayers trying to lay mines outside of the map bounds. [[#18101](https://github.com/OpenRA/OpenRA/pull/18101)]
