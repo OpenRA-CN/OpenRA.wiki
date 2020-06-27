@@ -111,6 +111,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed `DisplaySystemMessage` writing messages twice. [[#18286](https://github.com/OpenRA/OpenRA/pull/18286)]
 * Implemented isometric selection boxes and overhauled decoration traits. [[#17808](https://github.com/OpenRA/OpenRA/pull/17808)] [[#17862](https://github.com/OpenRA/OpenRA/pull/17862), [#18223](https://github.com/OpenRA/OpenRA/pull/18223)]
 * Improved the AI squad behaviour. [[#17986](https://github.com/OpenRA/OpenRA/pull/17986)]
+* Made the AI able to place plugs. [[#18196](https://github.com/OpenRA/OpenRA/pull/18196)]
 * Made `EngineerRepairable` conditional. [[#17791](https://github.com/OpenRA/OpenRA/pull/17791)]
 * Made `GlobalLightingPaletteEffect` publicly accessible. [[#17799](https://github.com/OpenRA/OpenRA/pull/17799)]
 * Made the default player color configurable in `mod.yaml`. [[#17908](https://github.com/OpenRA/OpenRA/pull/17908)]
