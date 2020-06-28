@@ -44,6 +44,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Use a modular AI in Soviet campaign mission number 5. [[#17129](https://github.com/OpenRA/OpenRA/pull/17129)]
 * Restored regular nuke damage warheads efficiency vs. trees. [[#18126](https://github.com/OpenRA/OpenRA/pull/18126)]
 * Fixed nuke damage propagation against trees. [[#18126](https://github.com/OpenRA/OpenRA/pull/18126)]
+* Removed manual paratrooper drops on Soviet01. [[#18124](https://github.com/OpenRA/OpenRA/pull/18124)]
+* Added panicing civilians leaving houses in Soviet01. [[#18124](https://github.com/OpenRA/OpenRA/pull/18124)]
 
 **Tiberian Dawn**
 
