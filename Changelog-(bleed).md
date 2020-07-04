@@ -140,4 +140,5 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Packaging**
 
+* Added automatic deployment to [itch.io](https://openra.itch.io/openra) on release. [[#18227](https://github.com/OpenRA/OpenRA/pull/18227)]
 * Removed `OpenRA.PostProcess.exe`. [[#18019](https://github.com/OpenRA/OpenRA/pull/18019)]
