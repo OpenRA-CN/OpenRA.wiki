@@ -70,6 +70,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the Death Hand launch notification to play for the enemy. [[#18214](https://github.com/OpenRA/OpenRA/pull/18214)]
 * Fixed the way damage is calculated. [[#18023](https://github.com/OpenRA/OpenRA/pull/18023)]
 * Fixed actor build times being off. [[#18120](https://github.com/OpenRA/OpenRA/pull/18120)]
+* Fixed Carryalls waiting for actors on transit-only tiles. [[#18350](https://github.com/OpenRA/OpenRA/pull/18350)]
 
 **Engine and Modding**
 
