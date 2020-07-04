@@ -4,7 +4,7 @@ The veterancy system is built out of two key [traits](Traits): *GainsExperience*
 
 XP requirements are expressed in terms of the units cost. A $300 Rocket Soldier requires 600XP -- which by default is equivalent to killing $600 worth of enemies -- in order to gain its first level. The next level is at 1200XP/$1200, 2400XP/$2400, etc.
 
-Once a unit gained the amount of XP defined on the *GainsExperience* trait, all conditions requiring equal or less XP will be applied. The default upgrades affect firepower, damage, speed, reload, inaccuracy, rank, self-healing and the ability to switch weapons. The default values for all upgrades can be found in the defaults.yaml file for each game.
+Once a unit gained the amount of XP defined on the *GainsExperience* trait, all conditions requiring equal or less XP will be applied. The default upgrades affect damage, armour, speed, reload, rank, self-healing and the ability to switch weapons. The default values for all upgrades can be found in the defaults.yaml file for each game.
 
 The sequence-set 'rank' (defined in sequences/misc.yaml) is used to show overlays for each level.
 The sequence-set 'crate-effects' is used to show the ranking up animation.
