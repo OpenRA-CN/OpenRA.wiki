@@ -97,6 +97,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `TargetTypeAir` and `AirThreshold` to weapons so that they don't ignore the altitude of the target. [[#18166](https://github.com/OpenRA/OpenRA/pull/18166)]
 * Added a damage parameter to the `Trigger.OnDamage` Lua Api callback. [[#18323](https://github.com/OpenRA/OpenRA/pull/18323)]
 * Added support for defining randomness for the interval of `WithIdleAnimation`. [[#18326](https://github.com/OpenRA/OpenRA/pull/18326)]
+* Added an `IsCloaked` actor property to the Lua API. [[#18355](https://github.com/OpenRA/OpenRA/pull/18355)]
 * Changed all the dependencies to using Nuget system. [[#17744](https://github.com/OpenRA/OpenRA/pull/17744)]
 * Changed the default value of `SpawnActorPower.EffectSequence` from "idle" to unset. [[#17953](https://github.com/OpenRA/OpenRA/pull/17953)]
 * Converted support power actor selection ranges to footprints. [[#17786](https://github.com/OpenRA/OpenRA/pull/17786)]
