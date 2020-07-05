@@ -50,6 +50,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `Soviet-08b`. [[#17973](https://github.com/OpenRA/OpenRA/pull/17973)]
 * Added `Production Disruption` from Aftermath. [[#18230](https://github.com/OpenRA/OpenRA/pull/18230)]
 * Added `Fall of Greece 1: Personal War` from Counterstrike. [[#18098](https://github.com/OpenRA/OpenRA/pull/18098)]
+* Added `Situation Critical` from Aftermath. [[#18156](https://github.com/OpenRA/OpenRA/pull/18156)] 
 
 **Tiberian Dawn**
 
