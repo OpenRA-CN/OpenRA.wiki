@@ -19,6 +19,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed AI air attacks having a bias towards targets on the top and left of the map. [[#17855](https://github.com/OpenRA/OpenRA/pull/17855)]
 * Fixed actors ending up in invalid power state when changing owner and state between ticks. [[#18303](https://github.com/OpenRA/OpenRA/pull/18303)]
 * Fixed a crash when calling an airstrike at the map edge. [[#18366](https://github.com/OpenRA/OpenRA/pull/18366)]
+* Fixed crash dialog showing the wrong path to the Logs directory. [[#18289](https://github.com/OpenRA/OpenRA/pull/18289)]
 * Increased the default UPnP device discovery timeout. [[#18216](https://github.com/OpenRA/OpenRA/pull/18216)]
 * Added IPv6 support for server and direct connect. [[#18026](https://github.com/OpenRA/OpenRA/pull/18026)]
 * Added player status to the spectator visibility selector. [[#18143](https://github.com/OpenRA/OpenRA/pull/18143)]
