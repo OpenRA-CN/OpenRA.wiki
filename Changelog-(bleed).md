@@ -27,6 +27,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved performance. [[#17763](https://github.com/OpenRA/OpenRA/pull/17763), [#17472](https://github.com/OpenRA/OpenRA/pull/17472), [#18126](https://github.com/OpenRA/OpenRA/pull/18126), [#18205](https://github.com/OpenRA/OpenRA/pull/18205), [#18207](https://github.com/OpenRA/OpenRA/pull/18207), [#18180](https://github.com/OpenRA/OpenRA/pull/18180), [#18346](https://github.com/OpenRA/OpenRA/pull/18346), [#18167](https://github.com/OpenRA/OpenRA/pull/18167)]
 * Added Undo/Redo to Flood fill brush in the Map Editor. [[#18131](https://github.com/OpenRA/OpenRA/pull/18131)]
 * Made infantry always turn in place instead of moving in a curve. [[#18293](https://github.com/OpenRA/OpenRA/pull/18293)]
+* Added button to override duplicate hotkeys. [[#17666](https://github.com/OpenRA/OpenRA/pull/17666)]
 
 **Red Alert**
 
