@@ -129,6 +129,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed PNG frame count calculation [[#18021](https://github.com/OpenRA/OpenRA/pull/18021)]
 * Fixed range modifiers not being initialized by SpiceBloom. [[#18041](https://github.com/OpenRA/OpenRA/pull/18041)]
 * Fixed `DisplaySystemMessage` writing messages twice. [[#18286](https://github.com/OpenRA/OpenRA/pull/18286)]
+* Fixed a crash when previewing an actor using WithCrateBody in the editor. [[#18377](https://github.com/OpenRA/OpenRA/pull/18377)]
 * Implemented isometric selection boxes and overhauled decoration traits. [[#17808](https://github.com/OpenRA/OpenRA/pull/17808)] [[#17862](https://github.com/OpenRA/OpenRA/pull/17862), [#18223](https://github.com/OpenRA/OpenRA/pull/18223)]
 * Improved the AI squad behaviour. [[#17986](https://github.com/OpenRA/OpenRA/pull/17986)]
 * Made the AI able to place plugs. [[#18196](https://github.com/OpenRA/OpenRA/pull/18196)]
