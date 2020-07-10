@@ -58,6 +58,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `Fall of Greece 1: Personal War` from Counterstrike. [[#18098](https://github.com/OpenRA/OpenRA/pull/18098)]
 * Added `Situation Critical` from Aftermath. [[#18156](https://github.com/OpenRA/OpenRA/pull/18156)]
 * Added `Siberian Conflict 1: Fresh Tracks` from Counterstrike. [[#18240](https://github.com/OpenRA/OpenRA/pull/18240)]
+* Added nuke flashes to the Demo Truck and crate nuke. [[#17284](https://github.com/OpenRA/OpenRA/pull/17284)]
 
 **Tiberian Dawn**
 
@@ -82,6 +83,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the way damage is calculated. [[#18023](https://github.com/OpenRA/OpenRA/pull/18023)]
 * Fixed actor build times being off. [[#18120](https://github.com/OpenRA/OpenRA/pull/18120)]
 * Fixed Carryalls waiting for actors on transit-only tiles. [[#18350](https://github.com/OpenRA/OpenRA/pull/18350)]
+* Removed the nuke flash from the Death Hand. [[#17284](https://github.com/OpenRA/OpenRA/pull/17284)]
 
 **Engine and Modding**
 
@@ -110,6 +112,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for defining randomness for the interval of `WithIdleAnimation`. [[#18326](https://github.com/OpenRA/OpenRA/pull/18326)]
 * Added an `IsCloaked` actor property to the Lua API. [[#18355](https://github.com/OpenRA/OpenRA/pull/18355)]
 * Added a configurable `InaccuracyType` (`Maximum`, `PerCellIncrement`, `Absolute`) to weapon projectiles. [[#18009](https://github.com/OpenRA/OpenRA/pull/18009)]
+* Added a `FlashPaletteEffectWarhead` and removed hardcoded nuke flashes. [[#17284](https://github.com/OpenRA/OpenRA/pull/17284)]
 * Changed all the dependencies to using Nuget system. [[#17744](https://github.com/OpenRA/OpenRA/pull/17744)]
 * Changed the default value of `SpawnActorPower.EffectSequence` from "idle" to unset. [[#17953](https://github.com/OpenRA/OpenRA/pull/17953)]
 * Converted support power actor selection ranges to footprints. [[#17786](https://github.com/OpenRA/OpenRA/pull/17786)]
