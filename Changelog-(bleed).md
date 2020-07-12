@@ -73,6 +73,18 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020), [#18200](https://github.com/OpenRA/OpenRA/pull/18200)]
 * Fixed that some weapons couldn't force-fire on water. [[#18066](https://github.com/OpenRA/OpenRA/pull/18066), [#18128](https://github.com/OpenRA/OpenRA/pull/18128)]
 * Matched APC turret artwork to in-game video footage. [[#18193](https://github.com/OpenRA/OpenRA/pull/18193)]
+* Balance Changes:
+  * Increased speed of the C17 transport plane. [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
+  * Increased prices of light and medium tanks. [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
+  * Decreased power usage of barracks and Hand of Nod. [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
+  * Changed veterancy:  [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
+    * Removed inaccuray modifiers due to veterancy.
+    * Changed self-healing at Elite veterancy to percentages instead of absolute values.
+    * Changed veterancy decorations to be visible to enemies.
+  * Decreased spread of the flame thrower.  [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
+  * Decreased delay between bursts of the flame tank, while increasing the reload delay.  [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
+  * Reduced damage of A10 gun attack against light vehicles heavily. [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
+  * Increased price of the Mammoth tank.  [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
 
 **Dune 2000**
 
