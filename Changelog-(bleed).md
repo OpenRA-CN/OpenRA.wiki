@@ -28,6 +28,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added Undo/Redo to Flood fill brush in the Map Editor. [[#18131](https://github.com/OpenRA/OpenRA/pull/18131)]
 * Made infantry always turn in place instead of moving in a curve. [[#18293](https://github.com/OpenRA/OpenRA/pull/18293)]
 * Added button to override duplicate hotkeys. [[#17666](https://github.com/OpenRA/OpenRA/pull/17666)]
+* Added support for the Discord Rich Presence. [[#17847](https://github.com/OpenRA/OpenRA/pull/17847)]
 * Changed replay filenames to be prefixed by the mod id. [[#18390](https://github.com/OpenRA/OpenRA/pull/18390)]
 
 **Red Alert**
