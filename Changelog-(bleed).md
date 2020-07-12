@@ -21,6 +21,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash when calling an airstrike at the map edge. [[#18366](https://github.com/OpenRA/OpenRA/pull/18366)]
 * Fixed crash dialog showing the wrong path to the Logs directory. [[#18289](https://github.com/OpenRA/OpenRA/pull/18289)]
 * Increased the default UPnP device discovery timeout. [[#18216](https://github.com/OpenRA/OpenRA/pull/18216)]
+* Increased the GameOverDelay for missions from 1.5 to 3 seconds. [[#18369](https://github.com/OpenRA/OpenRA/pull/18369)]
 * Added IPv6 support for server and direct connect. [[#18026](https://github.com/OpenRA/OpenRA/pull/18026)]
 * Added player status to the spectator visibility selector. [[#18143](https://github.com/OpenRA/OpenRA/pull/18143)]
 * Hide selection decorations when spectators zoom too far out. [[#17992](https://github.com/OpenRA/OpenRA/pull/17992)]
