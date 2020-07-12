@@ -115,7 +115,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added an `IsCloaked` actor property to the Lua API. [[#18355](https://github.com/OpenRA/OpenRA/pull/18355)]
 * Added a configurable `InaccuracyType` (`Maximum`, `PerCellIncrement`, `Absolute`) to weapon projectiles. [[#18009](https://github.com/OpenRA/OpenRA/pull/18009)]
 * Added a `FlashPaletteEffectWarhead` and removed hardcoded nuke flashes. [[#17284](https://github.com/OpenRA/OpenRA/pull/17284)]
-* Changed all the dependencies to using Nuget system. [[#17744](https://github.com/OpenRA/OpenRA/pull/17744)]
 * Changed the default value of `SpawnActorPower.EffectSequence` from "idle" to unset. [[#17953](https://github.com/OpenRA/OpenRA/pull/17953)]
 * Converted support power actor selection ranges to footprints. [[#17786](https://github.com/OpenRA/OpenRA/pull/17786)]
 * Fixed `LeavesTrails` when out of bounds. [[#17965](https://github.com/OpenRA/OpenRA/pull/17965)]
@@ -162,4 +161,5 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Added automatic deployment to [itch.io](https://openra.itch.io/openra) on release. [[#18227](https://github.com/OpenRA/OpenRA/pull/18227)]
 * Added support for Python 3 in launch-game.sh. [[#18375](https://github.com/OpenRA/OpenRA/pull/18375)]
+* Changed all the dependencies to using Nuget system. [[#17744](https://github.com/OpenRA/OpenRA/pull/17744), [#18393](https://github.com/OpenRA/OpenRA/pull/18393)]
 * Removed `OpenRA.PostProcess.exe`. [[#18019](https://github.com/OpenRA/OpenRA/pull/18019)]
