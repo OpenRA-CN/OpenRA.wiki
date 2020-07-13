@@ -129,6 +129,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a configurable `InaccuracyType` (`Maximum`, `PerCellIncrement`, `Absolute`) to weapon projectiles. [[#18009](https://github.com/OpenRA/OpenRA/pull/18009)]
 * Added a `FlashPaletteEffectWarhead` and removed hardcoded nuke flashes. [[#17284](https://github.com/OpenRA/OpenRA/pull/17284)]
 * Added support for granting a condition to Carryalls currently carrying units. [[#18359](https://github.com/OpenRA/OpenRA/pull/18359)]
+* Added support for TS-style terrain lighting systems. [[#18310](https://github.com/OpenRA/OpenRA/pull/18310)]
 * Changed the default value of `SpawnActorPower.EffectSequence` from "idle" to unset. [[#17953](https://github.com/OpenRA/OpenRA/pull/17953)]
 * Converted support power actor selection ranges to footprints. [[#17786](https://github.com/OpenRA/OpenRA/pull/17786)]
 * Fixed `LeavesTrails` when out of bounds. [[#17965](https://github.com/OpenRA/OpenRA/pull/17965)]
