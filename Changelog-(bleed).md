@@ -20,6 +20,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed actors ending up in invalid power state when changing owner and state between ticks. [[#18303](https://github.com/OpenRA/OpenRA/pull/18303)]
 * Fixed a crash when calling an airstrike at the map edge. [[#18366](https://github.com/OpenRA/OpenRA/pull/18366)]
 * Fixed crash dialog showing the wrong path to the Logs directory. [[#18289](https://github.com/OpenRA/OpenRA/pull/18289)]
+* Fixed target lines appearing not long enough on screen. [[#18401](https://github.com/OpenRA/OpenRA/pull/18401)]
 * Increased the default UPnP device discovery timeout. [[#18216](https://github.com/OpenRA/OpenRA/pull/18216)]
 * Increased the GameOverDelay for missions from 1.5 to 3 seconds. [[#18369](https://github.com/OpenRA/OpenRA/pull/18369)]
 * Added IPv6 support for server and direct connect. [[#18026](https://github.com/OpenRA/OpenRA/pull/18026)]
