@@ -40,12 +40,12 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Fixed a crash in mission Evacuation when paratroopers are deployed. [[#18204](https://github.com/OpenRA/OpenRA/pull/18204)]
 * Fixed aircraft sometimes getting stuck in campaign missions. [[#18308](https://github.com/OpenRA/OpenRA/pull/18308)]
-* Fixed issues in 'Soviet Soldier Volkov and Chitzkoi'. [[#18195](https://github.com/OpenRA/OpenRA/pull/18195)]
+* Fixed issues in `Soviet Soldier Volkov and Chitzkoi`. [[#18195](https://github.com/OpenRA/OpenRA/pull/18195)]
 * Fixed civilian artwork. [[#18099](https://github.com/OpenRA/OpenRA/pull/18099)]
 * Fixed Minelayers trying to lay mines outside of the map bounds. [[#18101](https://github.com/OpenRA/OpenRA/pull/18101)]
 * Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020), [#18200](https://github.com/OpenRA/OpenRA/pull/18200)]
 * Fixed nuke damage propagation against trees. [[#18126](https://github.com/OpenRA/OpenRA/pull/18126)]
-* Added panicing civilians leaving houses in Soviet01. [[#18124](https://github.com/OpenRA/OpenRA/pull/18124)]
+* Added panicing civilians leaving houses in `Soviet-01`. [[#18124](https://github.com/OpenRA/OpenRA/pull/18124)]
 * Added campaign mission `Soviet-08b`. [[#17973](https://github.com/OpenRA/OpenRA/pull/17973)]
 * Added campaign `Soviet-09`. [[#17963](https://github.com/OpenRA/OpenRA/pull/17963)]
 * Added mission `Production Disruption` from Aftermath. [[#18230](https://github.com/OpenRA/OpenRA/pull/18230)]
@@ -122,7 +122,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed `FireClusterWarhead` playing the wrong `Report` sound. [[#18398](https://github.com/OpenRA/OpenRA/pull/18398)]
 * Fixed a crash when multiple `ResourceRenderer` traits are used. [[#17902](https://github.com/OpenRA/OpenRA/pull/17902)]
 * Fixed the TS/RA2 `LegacyTilesetImporter`. [[#17720](https://github.com/OpenRA/OpenRA/pull/17720)]
-* Fixed hard-coded cursor names	in a huge number of traits. [[#18110](https://github.com/OpenRA/OpenRA/pull/18110)]
+* Fixed hard-coded cursor names in a huge number of traits. [[#18110](https://github.com/OpenRA/OpenRA/pull/18110)]
 * Fixed inconsistencies in and issues with the implementation of Warhead classes. [[#18011](https://github.com/OpenRA/OpenRA/pull/18011), [#18059](https://github.com/OpenRA/OpenRA/pull/18059), [#18054](https://github.com/OpenRA/OpenRA/pull/18054), [#17971](https://github.com/OpenRA/OpenRA/pull/17971)]
 * Added a map reveal trait. [#17718](https://github.com/OpenRA/OpenRA/pull/17718)
 * Added a shared parallel production queue. [[#17822](https://github.com/OpenRA/OpenRA/pull/17822)]
