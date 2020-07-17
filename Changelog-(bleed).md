@@ -173,6 +173,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Trait Changes:
    * `PlayerHighlightPalette`: Added `TransparentIndex` field to support artwork that uses a different transparent palette index. [#18097]
 * Changed UI chrome definitions for checkboxes, dropdown buttons, and scroll panels. [[#17663](https://github.com/OpenRA/OpenRA/pull/17663)]
+* Reworked internal handling of 3d-rotations and added support for multiplication of rotations to `WRot`. [[#18396](https://github.com/OpenRA/OpenRA/pull/18396)]
 
 **Packaging**
 
