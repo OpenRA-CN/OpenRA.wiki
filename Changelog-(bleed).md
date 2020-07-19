@@ -110,6 +110,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed support power icons not being exposed to documentation and tests. [[#17826](https://github.com/OpenRA/OpenRA/pull/17826)]
 * Fixed that `JamsMissiles` could cause crash if `Chance` was set to zero. [[#17770](https://github.com/OpenRA/OpenRA/pull/17770)]
 * Fixed `ScaredyCat`crashing when `AttackPanicChance` was set to zero. [[#17770](https://github.com/OpenRA/OpenRA/pull/17770)]
+* Fixed linter for player palettes on `Bullet` and `Missile` projectiles. [[#18399](https://github.com/OpenRA/OpenRA/pull/18399)]
 * Fixed the `AttackPanicChance` description of `ScaredyCat` and added `PanicChance`. [[#17785](https://github.com/OpenRA/OpenRA/pull/17785)]
 * Fixed selection decorations disappearing at the screen edges prematurely (included them in ScreenMap bounds calculations). [[#17991](https://github.com/OpenRA/OpenRA/pull/17991)]
 * Fixed `LeaveSmudgeWarhead` causing a crash by querying invalid targets. [[#17966](https://github.com/OpenRA/OpenRA/pull/17966)]
