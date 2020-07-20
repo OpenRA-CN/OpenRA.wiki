@@ -72,6 +72,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the Gunboat triggers in GDI09. [[#18043](https://github.com/OpenRA/OpenRA/pull/18043)]
 * Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020), [#18200](https://github.com/OpenRA/OpenRA/pull/18200)]
 * Fixed some weapons not being able to force-fire on water. [[#18066](https://github.com/OpenRA/OpenRA/pull/18066), [#18128](https://github.com/OpenRA/OpenRA/pull/18128)]
+* Added transforming blossom trees to some single-player missions. [[#16827](https://github.com/OpenRA/OpenRA/pull/16827)]
 * Balance Changes:
   * Increased speed of the C17 transport plane. [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
   * Increased prices of light and medium tanks. [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
@@ -157,6 +158,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added ability to AI to place plugs on buildings. [[#18196](https://github.com/OpenRA/OpenRA/pull/18196)]
 * Added ability to use conditions with `EngineerRepairable`. [[#17791](https://github.com/OpenRA/OpenRA/pull/17791)]
 * Added option to customize default player color in `mod.yaml`. [[#17908](https://github.com/OpenRA/OpenRA/pull/17908)]
+* Added new trait `TransformsNearResources` to facilitate blossom tree behaviour. [[#16827](https://github.com/OpenRA/OpenRA/pull/16827)]
 * Changed the default value of `SpawnActorPower.EffectSequence` from "idle" to unset. [[#17953](https://github.com/OpenRA/OpenRA/pull/17953)]
 * Changed support power actor selection ranges to footprints. [[#17786](https://github.com/OpenRA/OpenRA/pull/17786)]
 * Changed UI chrome definitions for checkboxes, dropdown buttons, and scroll panels. [[#17663](https://github.com/OpenRA/OpenRA/pull/17663)]
