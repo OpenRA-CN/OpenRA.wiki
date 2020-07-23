@@ -1,5 +1,18 @@
 # Frequently Asked Questions
 
+Table of content:
+- [My game just crashed!](#my-game-just-crashed)
+- [How can I connect OpenRA to my forum account?](#how-can-i-connect-openra-to-my-forum-account)
+- [Loading a savegame takes ages](#loading-a-savegame-takes-ages)
+- [Nobody can join my online game!](#nobody-can-join-my-online-game)
+- [Can the server and clients be running different versions?](#can-the-server-and-clients-be-running-different-versions)
+- [Where do bugs go?](#where-do-bugs-go)
+- [How can I help?](#how-can-i-help)
+- [Do I need the original RA/C&C game installed?](#do-i-need-the-original-racc-game-installed)
+- [Is that legal?](#is-that-legal)
+- [This is not true to the original!](#this-is-not-true-to-the-original)
+- [Some hotkeys do not work under Linux!](#some-hotkeys-do-not-work-under-linux)
+
 ## My game just crashed!
 We're sorry to hear that. Please have a look at the crash logs to collect the basic information we need to help you. Depending on your operating system, this will be in a different location:
 
