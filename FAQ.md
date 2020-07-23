@@ -7,7 +7,6 @@ We're sorry to hear that. Please have a look at the crash logs to collect the ba
 * Mac OSX: `~/Library/Application Support/OpenRA/Logs/`
 * Linux: `~/.config/openra/Logs` or `~/.openra/Logs/` (older installations)
 
-
 Before you post this information on the forum or IRC, please **read the first line of the `exception.log`** and **check the common issues below**. If you have a problem that is not mentioned here, please let us know at [bugs.openra.net](http://bugs.openra.net).
 
 If the exception mentions an **out of sync** error, please also post `syncreport.log`, which you will find in the same directory and get everyone else who was playing the game to post it, too. The sync log is only useful if we have multiple players submit their log. You can use, for example, [diffchecker.com](http://www.diffchecker.com/) to find and post the trait that caused the desync exception.
@@ -26,23 +25,7 @@ Please keep in mind that you also need to allow connections in your software fir
 No. While there are currently no checks in place for this except comparing version strings, it is advised that you only run identical versions of the game when playing multi-player games. While the network protocol may not change, differences in unit behavior between versions can cause desynchronization between clients.
 
 ## Where do bugs go?
-Please report yours to [issue tracker](https://github.com/OpenRA/OpenRA/issues) with the following crucial details:
-
-* What you were doing when something broke?
-* What you expected to happen?
-* What actually happened?
-* If it's a crash, the contents of `exception.log`.
-
-## My Logs files and Replays are suddenly missing!
-Recently, updates to cleaning tools, such as "CCleaner", have additions 
-which can cleanup your OpenRA Support folders. **They may delete your replays and log files!** 
-If you have one of these tools, look for "OpenRA*" in your cleaning tool's settings and uncheck it!
-
-In CCleaner you can find it under:
-- Cleaner -> Applications -> Games -> OpenRA*
-
-## When will you release the next version?
-See [[Branches and Releases]] for more information about the release process. Also, check the bug tracker for [milestones](https://github.com/OpenRA/OpenRA/milestones) that block the next release.
+Please report yours to [issue tracker](https://github.com/OpenRA/OpenRA/issues).
 
 ## How can I help?
 Get involved! There are a few ways you can do this.
