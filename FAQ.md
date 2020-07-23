@@ -14,6 +14,9 @@ If the exception mentions an **out of sync** error, please also post `syncreport
 ## How can I connect OpenRA to my forum account?
 You can find an in-depth tutorial [on our forum](https://forum.openra.net/viewtopic.php?f=82&t=20637). If you still need help, feel free to contact us on IRC or open a thread on the forum.
 
+## Loading a savegame takes ages
+This is normal and a consequence of the model we currently need to use to save games. You'll just have to be patient until we properly implement saves.
+
 ## Nobody can join my online game!
 For others to join your game, you must forward a port in your router for them to connect to. By default, OpenRA uses TCP port 1234. You can test this on sites like [canyouseeme.org](http://canyouseeme.org/) yourself.
 
