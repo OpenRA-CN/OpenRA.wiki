@@ -86,6 +86,7 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Reduced damage of A10 gun attack against light vehicles heavily. [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
   * Increased price of the Mammoth tank.  [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
 * Replaced APC turret artwork to match in-game video footage. [[#18193](https://github.com/OpenRA/OpenRA/pull/18193)]
+* Added a death animation to the visceroid. [[#18421](https://github.com/OpenRA/OpenRA/pull/18421)]
 
 **Dune 2000**
 
