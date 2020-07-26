@@ -46,6 +46,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020), [#18200](https://github.com/OpenRA/OpenRA/pull/18200)]
 * Fixed nuke damage propagation against trees. [[#18126](https://github.com/OpenRA/OpenRA/pull/18126)]
 * Added panicing civilians leaving houses in `Soviet-01`. [[#18124](https://github.com/OpenRA/OpenRA/pull/18124)]
+* Added flashes to the para-nukes in Personal War and Situation Critical. [[#18429](https://github.com/OpenRA/OpenRA/pull/18429)]
 * Added campaign mission `Soviet-08b`. [[#17973](https://github.com/OpenRA/OpenRA/pull/17973)]
 * Added campaign `Soviet-09`. [[#17963](https://github.com/OpenRA/OpenRA/pull/17963)]
 * Added mission `Production Disruption` from Aftermath. [[#18230](https://github.com/OpenRA/OpenRA/pull/18230)]
