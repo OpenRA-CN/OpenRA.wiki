@@ -159,7 +159,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a `FlashPaletteEffectWarhead` and removed hardcoded nuke flashes. [[#17284](https://github.com/OpenRA/OpenRA/pull/17284)]
 * Added support for granting a condition to Carryalls currently carrying units. [[#18359](https://github.com/OpenRA/OpenRA/pull/18359)]
 * Added support for TS-style terrain lighting systems. [[#18310](https://github.com/OpenRA/OpenRA/pull/18310)]
-* Added isometric selection boxes and overhauled decoration traits. [[#17808](https://github.com/OpenRA/OpenRA/pull/17808)] [[#17862](https://github.com/OpenRA/OpenRA/pull/17862), [#18223](https://github.com/OpenRA/OpenRA/pull/18223)]
+* Added isometric selection boxes and overhauled decoration traits. [[#17808](https://github.com/OpenRA/OpenRA/pull/17808)] [[#17862](https://github.com/OpenRA/OpenRA/pull/17862), [#18223](https://github.com/OpenRA/OpenRA/pull/18223), [#18446](https://github.com/OpenRA/OpenRA/pull/18446)]
 * Added ability to AI to place plugs on buildings. [[#18196](https://github.com/OpenRA/OpenRA/pull/18196)]
 * Added ability to use conditions with `EngineerRepairable`. [[#17791](https://github.com/OpenRA/OpenRA/pull/17791)]
 * Added option to customize default player color in `mod.yaml`. [[#17908](https://github.com/OpenRA/OpenRA/pull/17908)]
