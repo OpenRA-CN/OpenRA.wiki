@@ -182,6 +182,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `WithNukeLaunchAnimation`: Renamed to `WithSupportPowerActivationAnimation` as it now works on every support power. [[#17787](https://github.com/OpenRA/OpenRA/pull/17787)]
    * `WithNukeLaunchOverlay`: Renamed to `WithSupportPowerActivationOverlay` as it now works on every support power. [[#17787](https://github.com/OpenRA/OpenRA/pull/17787)]
    * `PlayerHighlightPalette`: Added `TransparentIndex` field to support artwork that uses a different transparent palette index. [[#18097](https://github.com/OpenRA/OpenRA/pull/18097)]
+* Refactored Burns into ChangesHealth and decorational WithIdleOverlay. [[#17987](https://github.com/OpenRA/OpenRA/pull/17987)]
 
 **Packaging**
 
