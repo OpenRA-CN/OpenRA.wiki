@@ -65,6 +65,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed dying ships to show both an explosion and a splash (implying sinking). [[#18068](https://github.com/OpenRA/OpenRA/pull/18068)]
 * Changed DepthCharge sound and explosion effects. [[#18068](https://github.com/OpenRA/OpenRA/pull/18068)]
 * Replaced spy icon with a text decoration. [[#17810](https://github.com/OpenRA/OpenRA/pull/17810)]
+* Fixed subs targeting naval structures by default. [[#18440](https://github.com/OpenRA/OpenRA/pull/18440)]
 
 
 **Tiberian Dawn**
