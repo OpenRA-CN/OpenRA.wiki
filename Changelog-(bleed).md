@@ -74,7 +74,7 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Fixed a crash in the mission `N64 Special Ops - GDI 1` when a harvester is rebuilt by the AI. [[#18152](https://github.com/OpenRA/OpenRA/pull/18152)]
   * Fixed not all harvesters being rebuilt in the mission `N64 Special Ops - GDI 1`. [[#18152](https://github.com/OpenRA/OpenRA/pull/18152)]
   * Fixed the Gunboat triggers in GDI09. [[#18043](https://github.com/OpenRA/OpenRA/pull/18043)]
-  * Added transforming blossom trees to some single-player missions. [[#16827](https://github.com/OpenRA/OpenRA/pull/16827)]
+  * Added transforming blossom trees to some single-player missions. [[#16827](https://github.com/OpenRA/OpenRA/pull/16827), [#18489](https://github.com/OpenRA/OpenRA/pull/18489)]
 * Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020), [#18200](https://github.com/OpenRA/OpenRA/pull/18200)]
 * Fixed some weapons not being able to force-fire on water. [[#18066](https://github.com/OpenRA/OpenRA/pull/18066), [#18128](https://github.com/OpenRA/OpenRA/pull/18128)]
 * Balance Changes:
