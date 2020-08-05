@@ -67,7 +67,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Replaced spy icon with a text decoration. [[#17810](https://github.com/OpenRA/OpenRA/pull/17810)]
 * Fixed subs targeting naval structures by default. [[#18440](https://github.com/OpenRA/OpenRA/pull/18440)]
 
-
 **Tiberian Dawn**
 
 * Mission fixes and additions:
@@ -132,6 +131,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the TS/RA2 `LegacyTilesetImporter`. [[#17720](https://github.com/OpenRA/OpenRA/pull/17720)]
 * Fixed hard-coded cursor names in a huge number of traits. [[#18110](https://github.com/OpenRA/OpenRA/pull/18110)]
 * Fixed inconsistencies in and issues with the implementation of Warhead classes. [[#18011](https://github.com/OpenRA/OpenRA/pull/18011), [#18059](https://github.com/OpenRA/OpenRA/pull/18059), [#18054](https://github.com/OpenRA/OpenRA/pull/18054), [#17971](https://github.com/OpenRA/OpenRA/pull/17971)]
+* Fixed the AI not working properly when no `RefineryTypes` are defined. [[#18484](https://github.com/OpenRA/OpenRA/pull/18484)]
 * Added a map reveal trait. [#17718](https://github.com/OpenRA/OpenRA/pull/17718)
 * Added a shared parallel production queue. [[#17822](https://github.com/OpenRA/OpenRA/pull/17822)]
 * Added basic frame error handling to PNG metadata writing [[#17923](https://github.com/OpenRA/OpenRA/pull/17923)]
