@@ -128,6 +128,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash when previewing an actor using WithCrateBody in the editor. [[#18377](https://github.com/OpenRA/OpenRA/pull/18377)]
 * Fixed `FireClusterWarhead` playing the wrong `Report` sound. [[#18398](https://github.com/OpenRA/OpenRA/pull/18398)]
 * Fixed a crash when multiple `ResourceRenderer` traits are used. [[#17902](https://github.com/OpenRA/OpenRA/pull/17902)]
+* Fixed a crash in `FireClusterWarhead` due to missing `CurrentMuzzleFacing`. [[#18453](https://github.com/OpenRA/OpenRA/pull/18453)]
 * Fixed the TS/RA2 `LegacyTilesetImporter`. [[#17720](https://github.com/OpenRA/OpenRA/pull/17720)]
 * Fixed hard-coded cursor names in a huge number of traits. [[#18110](https://github.com/OpenRA/OpenRA/pull/18110)]
 * Fixed inconsistencies in and issues with the implementation of Warhead classes. [[#18011](https://github.com/OpenRA/OpenRA/pull/18011), [#18059](https://github.com/OpenRA/OpenRA/pull/18059), [#18054](https://github.com/OpenRA/OpenRA/pull/18054), [#17971](https://github.com/OpenRA/OpenRA/pull/17971)]
