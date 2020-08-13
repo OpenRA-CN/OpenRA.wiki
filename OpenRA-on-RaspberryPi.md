@@ -3,7 +3,7 @@
 
 OpenRA is now playable on an unmodified Raspberry Pi 4.  Improved performance is achievable by overclocking and adjusting graphics settings.  Until an official release is made for the Pi, you will need to compile from source:
 
-1. Install the Raspbian Buster (version 10) or later.
+1. Install [Raspberry Pi OS](https://www.raspberrypi.org/downloads/raspberry-pi-os/) with desktop, Buster (version 10) or later.
 1. Install the latest Mono per [these instructions](https://mono-project.com/download/stable/#download-lin-raspbian)
 1. Install required packages per [INSTALL.md](https://github.com/OpenRA/OpenRA/blob/bleed/INSTALL.md#debianubuntu)
 1. Following the [compiling instructions](https://github.com/OpenRA/OpenRA/wiki/Compiling), focusing on the Linux/Mac section or use this quick-start:
