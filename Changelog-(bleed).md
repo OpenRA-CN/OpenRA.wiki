@@ -11,6 +11,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed aircraft not correctly staying on/re-entering map. [[#18108](https://github.com/OpenRA/OpenRA/pull/18108)]
 * Fixed airstrike and paratrooper powers not removing cameras at the map edge. [[#18294](https://github.com/OpenRA/OpenRA/pull/18294)]
 * Fixed unit repair/resupply orders not displaying target lines correctly [[#18141](https://github.com/OpenRA/OpenRA/pull/18141), [#18159](https://github.com/OpenRA/OpenRA/pull/18159)]
+* Fixed actors improperly updating power state when added to the world. [[#18457](https://github.com/OpenRA/OpenRA/pull/18457)]
 * Fixed camera issues when jumping to control group actors that are passengers. [[#18076](https://github.com/OpenRA/OpenRA/pull/18076)]
 * Fixed filters in the editor not being reset after selected text was removed. [[#18037](https://github.com/OpenRA/OpenRA/pull/18037)]
 * Fixed the public key being copied to the clipboard for already linked forum accounts. [[#18257](https://github.com/OpenRA/OpenRA/pull/18257)]
