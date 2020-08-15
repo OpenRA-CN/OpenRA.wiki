@@ -187,6 +187,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Replaced integer values with `WAngle`s to represent facing values. [[#18067](https://github.com/OpenRA/OpenRA/pull/18067), [#18211](https://github.com/OpenRA/OpenRA/pull/18211), [#18213](https://github.com/OpenRA/OpenRA/pull/18213), [#18228](https://github.com/OpenRA/OpenRA/pull/18228), [#18271](https://github.com/OpenRA/OpenRA/pull/18271), [#18279](https://github.com/OpenRA/OpenRA/pull/18279), [#18414](https://github.com/OpenRA/OpenRA/pull/18414), [#18382](https://github.com/OpenRA/OpenRA/pull/18382)]
 * Removed update rules for releases older than `release-20191117`. [[#18038](https://github.com/OpenRA/OpenRA/pull/18038)]
 * Unified the BotDebug prefixes. [[#18420](https://github.com/OpenRA/OpenRA/pull/18420)]
+* Removed editor-specific resource rendering. [[#18515](https://github.com/OpenRA/OpenRA/pull/18515)]
 * Trait Changes:
    * `Aircraft`: Added `LeaveMapAtClosestEdge` option for `IdleBehaviour`. [[#18351](https://github.com/OpenRA/OpenRA/pull/18351)]
    * `CashTricker`: Improved exception message when added to the Player actor without disabling `ShowTicks`. [[#18181](https://github.com/OpenRA/OpenRA/pull/18181)]
