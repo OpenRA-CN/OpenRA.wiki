@@ -90,7 +90,9 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Decreased spread of the flame thrower.  [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
   * Decreased delay between bursts of the flame tank, while increasing the reload delay.  [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
   * Reduced damage of A10 gun attack against light vehicles heavily. [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
-  * Increased price of the Mammoth tank.  [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
+  * Increased price of the Mammoth tank. [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
+  * Changed default starting cash to $7500. [[#18520](https://github.com/OpenRA/OpenRA/pull/18520)]
+  * Changed default starting units to MCV Only. [[#18520](https://github.com/OpenRA/OpenRA/pull/18520)] 
 * Replaced APC turret artwork to match in-game video footage. [[#18193](https://github.com/OpenRA/OpenRA/pull/18193)]
 * Added a death animation to the visceroid. [[#18421](https://github.com/OpenRA/OpenRA/pull/18421)]
 
