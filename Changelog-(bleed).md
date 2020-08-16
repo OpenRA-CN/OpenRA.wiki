@@ -69,6 +69,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed DepthCharge sound and explosion effects. [[#18068](https://github.com/OpenRA/OpenRA/pull/18068)]
 * Replaced spy icon with a text decoration. [[#17810](https://github.com/OpenRA/OpenRA/pull/17810)]
 * Fixed subs targeting naval structures by default. [[#18440](https://github.com/OpenRA/OpenRA/pull/18440)]
+* Changed the RA Phase Tank to uncloak during repair. [[#18107](https://github.com/OpenRA/OpenRA/pull/18107)]
 
 **Tiberian Dawn**
 
