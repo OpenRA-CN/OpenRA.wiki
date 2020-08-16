@@ -38,6 +38,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed replay filenames to be prefixed by the mod id. [[#18390](https://github.com/OpenRA/OpenRA/pull/18390)]
 * Changed the zoom feature so that it zooms towards the mouse pointer instead of the center of the screen, Google Maps-style. [[#18406](https://github.com/OpenRA/OpenRA/pull/18406)]
 * Changed the Cmd+Q hotkey to no longer quit the game on macOS. [[#18438](https://github.com/OpenRA/OpenRA/pull/18438)]
+* Various minor fixes and code cleanups. [[#18519](https://github.com/OpenRA/OpenRA/pull/18519)]
 
 **Red Alert**
 
