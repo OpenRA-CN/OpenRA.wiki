@@ -70,6 +70,14 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Replaced spy icon with a text decoration. [[#17810](https://github.com/OpenRA/OpenRA/pull/17810)]
 * Fixed subs targeting naval structures by default. [[#18440](https://github.com/OpenRA/OpenRA/pull/18440)]
 * Changed the RA Phase Tank to uncloak during repair. [[#18107](https://github.com/OpenRA/OpenRA/pull/18107)]
+* Balance changes [[#18236](https://github.com/OpenRA/OpenRA/pull/18236)]:
+  * Chinook HP decreased from 20000 to 14000.
+  * Light Tank HP increased from 22000 to 26000.
+  * Medium Tank HP increased from 45000 to 46000.
+  * Radar Jammer speed decreased from 85 to 78.
+  * Removed Light Tank husk.
+  * Tesla vision and weapon range decreased from 8c0 to 7c0.
+  * Turret vision and weapon range decreased from 7c0 to 6c512.
 
 **Tiberian Dawn**
 
