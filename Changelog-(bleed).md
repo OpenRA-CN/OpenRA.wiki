@@ -61,14 +61,13 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020), [#18200](https://github.com/OpenRA/OpenRA/pull/18200)]
 * Fixed nuke damage propagation against trees. [[#18126](https://github.com/OpenRA/OpenRA/pull/18126)]
 * Added nuke flashes to the Demo Truck and crate nuke. [[#17284](https://github.com/OpenRA/OpenRA/pull/17284)]
-* Changed target type setup in the YAML rules to be more forgiving against future changes. [[#18068](https://github.com/OpenRA/OpenRA/pull/18068), [#18307](https://github.com/OpenRA/OpenRA/pull/18307)]
+* Changed target type setup in the YAML rules to be more forgiving against future changes. [[#18068](https://github.com/OpenRA/OpenRA/pull/18068), [#18307](https://github.com/OpenRA/OpenRA/pull/18307), [#18440](https://github.com/OpenRA/OpenRA/pull/18440)]
 * Changed fake building tags to be always visible (to self and allies). [[#17812](https://github.com/OpenRA/OpenRA/pull/17812)]
 * Changed the Chronosphere, Iron Curtain, Nuke Silo and Allied Tech Center to be infiltratable to reset the support power timer. [[#17783](https://github.com/OpenRA/OpenRA/pull/17783)]
 * Changed submarine stances to default to `Defend` for players and `AttackAnything` for AI. [[#18237](https://github.com/OpenRA/OpenRA/pull/18237)]
 * Changed dying ships to show both an explosion and a splash (implying sinking). [[#18068](https://github.com/OpenRA/OpenRA/pull/18068)]
 * Changed DepthCharge sound and explosion effects. [[#18068](https://github.com/OpenRA/OpenRA/pull/18068)]
 * Replaced spy icon with a text decoration. [[#17810](https://github.com/OpenRA/OpenRA/pull/17810)]
-* Fixed subs targeting naval structures by default. [[#18440](https://github.com/OpenRA/OpenRA/pull/18440)]
 * Changed the RA Phase Tank to uncloak during repair. [[#18107](https://github.com/OpenRA/OpenRA/pull/18107)]
 * Balance changes [[#18236](https://github.com/OpenRA/OpenRA/pull/18236)]:
   * Chinook HP decreased from 20000 to 14000.
