@@ -151,8 +151,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a map reveal trait. [#17718](https://github.com/OpenRA/OpenRA/pull/17718)
 * Added a shared parallel production queue. [[#17822](https://github.com/OpenRA/OpenRA/pull/17822)]
 * Added basic frame error handling to PNG metadata writing [[#17923](https://github.com/OpenRA/OpenRA/pull/17923)]
-* Added Drop Pod reinforcements power to TS. [[#17876](https://github.com/OpenRA/OpenRA/pull/17876)]
-* Added visual pitching and rolling to TS aircraft. [[#18231](https://github.com/OpenRA/OpenRA/pull/18231)] 
+* Added Drop Pod reinforcements power support. [[#17876](https://github.com/OpenRA/OpenRA/pull/17876)]
+* Added visual pitching and rolling support to aircraft. [[#18231](https://github.com/OpenRA/OpenRA/pull/18231)] 
 * Added lint testing to `WithProductionDoorOverlay`'s `Sequence`. [[#17914](https://github.com/OpenRA/OpenRA/pull/17914)]
 * Added missing actor references to MPSpawn `BaseActor` and `SupportActors` fields. [[#18229](https://github.com/OpenRA/OpenRA/pull/18229)]
 * Added loadtime error message on missing production queue to `ProductionBar`. [[#17896](https://github.com/OpenRA/OpenRA/pull/17896)]
