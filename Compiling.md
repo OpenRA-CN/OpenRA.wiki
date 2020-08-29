@@ -18,6 +18,7 @@ If you'd like to edit or compile the source code using Visual Studio:
 * Right click on the OpenRA project (Solution 'OpenRA') in Solution Explorer → Properties. Change Single startup project into "OpenRA.Game".
 * Start the game by going to Debug → Start Without Debugging / Start Debugging. (F5)
 * To start a specific default mod in the Windows version, you have to right click on the OpenRA project (Solution 'OpenRA') in Solution Explorer → Properties again, open the configuration manager by clicking the button in the top right, select the dropdown ("Release") in the top left and click <New...>. Add a name for your configuration, select to copy the settings from debug and make sure to check create a new configuration. After that, open in the main menu bar Debugging → "Properties of OpenRA.Game", select the configuration you created and set Game.Mod=ra to the default mod you want to start, for example Game.Mod=cnc or Game.Mod=ts. Save the file, close it and start the mod by going to Debug.
+* If you want to run the unit tests, go to the NuGet - Solution tab, in the Browse tab, search for "Nunit3TestAdapter" and install it.
 
 ### Linux/Mac
 OpenRA uses several external libraries to provide low-level functionality.  Most systems will already include these, but if OpenRA fails to compile or run then you should make sure that these are available:
