@@ -220,6 +220,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed all the dependencies to using Nuget system. [[#17744](https://github.com/OpenRA/OpenRA/pull/17744), [#18393](https://github.com/OpenRA/OpenRA/pull/18393)]
 * Fixed the windows uninstaller registry path. [[#18537](https://github.com/OpenRA/OpenRA/pull/18537)]
 * Removed `OpenRA.PostProcess.exe`. [[#18019](https://github.com/OpenRA/OpenRA/pull/18019)]
+* Removed obsolete `DedicatedLoop` reference from FreeBSD packaging. [[#18019](https://github.com/OpenRA/OpenRA/pull/18019)]
 
 **Documentation**
 
