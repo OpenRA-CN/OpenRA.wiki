@@ -1,5 +1,8 @@
 For custom maps there is the possibility to set lobby options like fog of war or shroud to be on or off.<br>
 This article shows how to **set default options** and **lock options** (option can't be changed by players in the lobby). Adding custom options important for singleplayer missions is covered in the "Advanced" section.
+
+**Note:** Map options like the fog-of-war checkbox carry over to the next map if the map is changed. If you define that the f.o.w. checkbox should be checked, then that is only the default _suggestion_. If the f.o.w. checkbox was unchecked in the previous map, your map will also have f.o.w disabled! To _make sure_ the checkbox is always checked, you also need to _lock_ the option. (set and lock)
+
 ## Simple
 To set map options open your maps `.oramap` file and edit the `map.yaml`.<br>
 Add a line starting with `Rules:` at the end of the map file and copy-paste the appropriate options you want and set them to `true` or `false`. <br>Make sure the indentation is right (only **tabs** on line starts) and that the **hierarchy** is complete and every entry is **unique**!
@@ -11,6 +14,7 @@ Rules:
 	Player:
 		Shroud:
 			ExploredMapCheckboxEnabled: true
+			ExploredMapCheckboxLocked: true
 ```
 sets the map shroud to _off_ while
 ```salt
@@ -19,10 +23,17 @@ Player: # 1) wrong indentation
 		Shroud:
 		Shroud: # 2) same entry twice
 			ExploredMapCheckboxEnabled: true #hierarchy not complete, because of 1) and 2)
+			ExploredMapCheckboxLocked = true #wrong syntax
+
 ```
 is not correct and causes an error ("_This map is not compatible with this version of OpenRA._").
 
 **AVAILABLE OPTIONS**
+
+In general: 
+* XYZEnabled: #checked or unchecked
+* XYZLocked: #can't be changed by the players
+* XYZVisible: #is displayed in the option menu at all.
 ```salt
 Rules: 
 	World:
@@ -141,7 +152,7 @@ end
 Tick = function()
 end
 ```
-To get more space for your own options you can hide the default ones like "Fog", "Shroud" or "Game Speed". Just add an entry called `Visible: false` or `CheckboxVisible: false` or `<option>CheckBoxVisible: false`. Test it out or see the traits wiki which one is correct.
+To get more space for your own options you can hide the default ones like "Fog", "Shroud" or "Game Speed". Just add an entry called `Visible: false` or `CheckboxVisible: false` or `<option>CheckBoxVisible: false`. Test it out or see the [traits wiki](https://docs.openra.net/en/latest/release/traits) which one is correct.
 
 For developing and testing your map faster, condsider enabling cheats by default:
 ```salt
