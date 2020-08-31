@@ -171,6 +171,5 @@ Visibility: MissionSelector #show only in the missions menu
 ```
 
 ## Useful Links:
-* [[Copy-Paste Every Option Setting At Once]]
 * [[Lua API]]
-* [[Traits]]
+* [[Traits]] (or use [https://docs.openra.net/en/latest/release/traits/](https://docs.openra.net/en/latest/release/traits/))
