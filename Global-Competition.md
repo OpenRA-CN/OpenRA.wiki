@@ -1,6 +1,7 @@
 **[RA - July-September 2020, 2v2 Red Alert Team League (RATL) Season 1](https://forum.openra.net/viewtopic.php?f=85&t=21208)**
 * Support: i like men
 * Version: release-20200503
+* Maps: (All with BAIN 2.0 balance with some adjustments) [Collaboration RATL S1](https://resource.openra.net/maps/36663/), [Pitiless RATL S1](https://resource.openra.net/maps/36664/), [Ridges RATL S1](https://resource.openra.net/maps/36665/), [Teufelsberg RATL S1](https://resource.openra.net/maps/36666/), [Agenda 2v2 RATL S1](https://resource.openra.net/maps/36658/), [Black Belt RATL S1](https://resource.openra.net/maps/36694/), [Chernobyl RATL S1](https://resource.openra.net/maps/36662/), [Alpine Meadows RATL S1](https://resource.openra.net/maps/36659/)
 * Cast: [Kaution](https://www.twitch.tv/thekaution)
 * Players: 24
 * Prizes: Honour
@@ -8,6 +9,7 @@
 **[RA - May-July 2020, 1v1 Red Alert Global League (RAGL) Season 9](https://forum.openra.net/viewtopic.php?f=85&t=21136)**
 * Support: .1, anjew
 * Version: release-20200503
+* Maps: (All with BAIN balance changes) [Dual Cold Front RAGL S9](https://resource.openra.net/maps/35193/), [Mountain Ridge Redux RAGL S9](https://resource.openra.net/maps/35194/), [Trail of Thought RAGL S9](https://resource.openra.net/maps/35201/), [Shadowfiend II RAGL S9](https://resource.openra.net/maps/35196/), [Agita RAGL S9](https://resource.openra.net/maps/35191/), [Three and a half woods RAGL S9](https://resource.openra.net/maps/35200/), [Sonora RAGL S9](https://resource.openra.net/maps/35197/), [The Swamp RAGL S9](https://resource.openra.net/maps/35199/), [Ore Egano RAGL S9](https://resource.openra.net/maps/35195/), [Discovery RAGL S9](https://resource.openra.net/maps/35220/), [Teared Strait RAGL S9](https://resource.openra.net/maps/35198/), [Wetlands RAGL S9](https://resource.openra.net/maps/35202/)
 * Cast: [FiveAces](https://www.youtube.com/channel/UClQOALAB4bjaO_Q82G03wUg), [Kaution](https://www.twitch.tv/thekaution), [Biomecaman](https://www.youtube.com/channel/UCD2Mk3usfh42y3rmljeeloQ), [Lundiz](https://www.youtube.com/user/lund1z/videos)
 * Players: 33
 * Prizes: $130
