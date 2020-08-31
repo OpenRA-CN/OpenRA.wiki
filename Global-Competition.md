@@ -11,7 +11,7 @@
 * Cast: [FiveAces](https://www.youtube.com/channel/UClQOALAB4bjaO_Q82G03wUg), [Kaution](https://www.twitch.tv/thekaution), [Biomecaman](https://www.youtube.com/channel/UCD2Mk3usfh42y3rmljeeloQ), [Lundiz](https://www.youtube.com/user/lund1z/videos)
 * Players: 33
 * Prizes: $130
-* ![master](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Goat
+* ![master](http://i.imgur.com/P1sxEnN.png) ![dk](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Denmark.svg/32px-Flag_of_Denmark.svg.png) Goat
 
 **[RA - September-December 2019, 1v1 Red Alert Global League (RAGL) Season 8](https://forum.openra.net/viewtopic.php?f=85&t=20869)**
 * Support: Blackened, .1, netnazgul
