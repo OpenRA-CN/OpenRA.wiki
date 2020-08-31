@@ -1,9 +1,16 @@
+**[RA - July-September 2020, 2v2 Red Alert Team League (RATL) Season 1](https://forum.openra.net/viewtopic.php?f=85&t=21208)**
+* Support: i like men
+* Version: release-20200503
+* Cast: [Kaution](https://www.twitch.tv/thekaution)
+* Players: 24
+* Prizes: Honour
+
 **[RA - May-July 2020, 1v1 Red Alert Global League (RAGL) Season 9](https://forum.openra.net/viewtopic.php?f=85&t=21136)**
 * Support: .1, anjew
 * Version: release-20200503
 * Cast: [FiveAces](https://www.youtube.com/channel/UClQOALAB4bjaO_Q82G03wUg), [Kaution](https://www.twitch.tv/thekaution), [Biomecaman](https://www.youtube.com/channel/UCD2Mk3usfh42y3rmljeeloQ), [Lundiz](https://www.youtube.com/user/lund1z/videos)
 * Players: 33
-* Prizes: TBC
+* Prizes: $130
 * ![master](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Goat
 
 **[RA - September-December 2019, 1v1 Red Alert Global League (RAGL) Season 8](https://forum.openra.net/viewtopic.php?f=85&t=20869)**
