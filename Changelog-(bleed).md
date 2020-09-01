@@ -201,6 +201,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed update rules for releases older than `release-20191117`. [[#18038](https://github.com/OpenRA/OpenRA/pull/18038)]
 * Unified the BotDebug prefixes. [[#18420](https://github.com/OpenRA/OpenRA/pull/18420)]
 * Removed editor-specific resource rendering. [[#18515](https://github.com/OpenRA/OpenRA/pull/18515)]
+* Removed `MuzzleSplitFacings`. [[#17949](https://github.com/OpenRA/OpenRA/pull/17949)]
 * Replaced per-color font caches with tinted rendering. [[#18548](https://github.com/OpenRA/OpenRA/pull/18548)]
 * Trait Changes:
    * `Aircraft`: Added `LeaveMapAtClosestEdge` option for `IdleBehaviour`. [[#18351](https://github.com/OpenRA/OpenRA/pull/18351)]
