@@ -32,7 +32,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added player status to the spectator visibility selector. [[#18143](https://github.com/OpenRA/OpenRA/pull/18143)]
 * Added Undo/Redo to flood fill brush in the map editor. [[#18131](https://github.com/OpenRA/OpenRA/pull/18131)]
 * Added button to override duplicate hotkeys. [[#17666](https://github.com/OpenRA/OpenRA/pull/17666)]
-* Added support for the Discord Rich Presence. [[#17847](https://github.com/OpenRA/OpenRA/pull/17847), [#18469](https://github.com/OpenRA/OpenRA/pull/18469)]
+* Added support for the Discord Rich Presence. [[#17847](https://github.com/OpenRA/OpenRA/pull/17847), [#18469](https://github.com/OpenRA/OpenRA/pull/18469), [#18547](https://github.com/OpenRA/OpenRA/pull/18547)]
 * Added resetting of player Ready status in lobby when lobby options change. [[#18494](https://github.com/OpenRA/OpenRA/pull/18494)]
 * Changed the default UPnP device discovery timeout from 1 to 5 seconds. [[#18216](https://github.com/OpenRA/OpenRA/pull/18216)]
 * Changed the GameOverDelay for missions from 1.5 to 3 seconds. [[#18369](https://github.com/OpenRA/OpenRA/pull/18369)]
