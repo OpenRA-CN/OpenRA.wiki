@@ -236,4 +236,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Documentation**
 
-* Changed link to auto-generated Trait documentation to docs.openra.net. [[#18546](https://github.com/OpenRA/OpenRA/pull/18546)]
+* Changed link to auto-generated Trait documentation to docs.openra.net. [[#18175](https://github.com/OpenRA/OpenRA/pull/18175), [#18546](https://github.com/OpenRA/OpenRA/pull/18546)]
