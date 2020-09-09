@@ -5,6 +5,7 @@
 * Cast: [Kaution](https://www.twitch.tv/thekaution)
 * Players: 24
 * Prizes: Honour
+*![master](http://i.imgur.com/P1sxEnN.png) ![dk](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Denmark.svg/16px-Flag_of_Denmark.svg.png) Goat, ![uk](http://i.imgur.com/Puzr2vd.png) Happy
 
 **[RA - May-July 2020, 1v1 Red Alert Global League (RAGL) Season 9](https://forum.openra.net/viewtopic.php?f=85&t=21136)**
 * Support: .1, anjew
