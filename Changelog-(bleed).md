@@ -214,6 +214,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed editor-specific resource rendering. [[#18515](https://github.com/OpenRA/OpenRA/pull/18515)]
 * Removed `MuzzleSplitFacings`. [[#17949](https://github.com/OpenRA/OpenRA/pull/17949)]
 * Replaced per-color font caches with tinted rendering. [[#18548](https://github.com/OpenRA/OpenRA/pull/18548)]
+* Replaced `DecorationPosition` with mod-defined string ids. [[#18521](https://github.com/OpenRA/OpenRA/pull/18521)]
 * Trait Changes:
    * `Aircraft`: Added `LeaveMapAtClosestEdge` option for `IdleBehaviour`. [[#18351](https://github.com/OpenRA/OpenRA/pull/18351)]
    * `CashTricker`: Improved exception message when added to the Player actor without disabling `ShowTicks`. [[#18181](https://github.com/OpenRA/OpenRA/pull/18181)]
