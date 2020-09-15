@@ -8,6 +8,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash with attempted out-of-bounds movement. [[#18083](https://github.com/OpenRA/OpenRA/pull/18083), [#18343](https://github.com/OpenRA/OpenRA/pull/18343)]
 * Fixed a sound issue when loading savegames. [[#18593](https://github.com/OpenRA/OpenRA/pull/18593)]
 * Fixed bots not working after game adminship in the lobby was transferred. [[#18184](https://github.com/OpenRA/OpenRA/pull/18184)]
+* Fixed grouped orders not being validated correctly. [[#18512](https://github.com/OpenRA/OpenRA/pull/18512)]
 * Fixed spies ignoring the target's faction. [[#17811](https://github.com/OpenRA/OpenRA/pull/17811)]
 * Fixed walls and delivery aircraft being included in player statistics assets value. [[#18592](https://github.com/OpenRA/OpenRA/pull/18592)]
 * Fixed aircraft not correctly staying on/re-entering map. [[#18108](https://github.com/OpenRA/OpenRA/pull/18108)]
