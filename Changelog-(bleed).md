@@ -168,7 +168,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash in the `InstantHit` projectile. [[#18474](https://github.com/OpenRA/OpenRA/pull/18474)]
 * Added a map reveal trait. [[#17718](https://github.com/OpenRA/OpenRA/pull/17718)]
 * Added a shared parallel production queue. [[#17822](https://github.com/OpenRA/OpenRA/pull/17822)]
-* Added basic frame error handling to PNG metadata writing [[#17923](https://github.com/OpenRA/OpenRA/pull/17923)]
+* Added basic frame error handling to PNG metadata writing. [[#17923](https://github.com/OpenRA/OpenRA/pull/17923)]
 * Added Drop Pod reinforcements power support. [[#17876](https://github.com/OpenRA/OpenRA/pull/17876)]
 * Added `IdleSpeed` parameter to `Aircraft` trait. [[#18320](https://github.com/OpenRA/OpenRA/pull/18320)] 
 * Added visual pitching and rolling support to aircraft. [[#18231](https://github.com/OpenRA/OpenRA/pull/18231)] 
