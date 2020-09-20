@@ -81,6 +81,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed DepthCharge sound and explosion effects. [[#18068](https://github.com/OpenRA/OpenRA/pull/18068)]
 * Replaced spy icon with a text decoration. [[#17810](https://github.com/OpenRA/OpenRA/pull/17810)]
 * Changed the RA Phase Tank to uncloak during repair. [[#18107](https://github.com/OpenRA/OpenRA/pull/18107)]
+* Improved the Pillbox muzzle animation. [[#18629](https://github.com/OpenRA/OpenRA/pull/18629)]
 * Balance changes [[#18236](https://github.com/OpenRA/OpenRA/pull/18236)]:
   * Chinook HP decreased from 20000 to 14000.
   * Light Tank HP increased from 22000 to 26000.
