@@ -19,7 +19,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed filters in the editor not being reset after selected text was removed. [[#18037](https://github.com/OpenRA/OpenRA/pull/18037)]
 * Fixed the public key being copied to the clipboard for already linked forum accounts. [[#18257](https://github.com/OpenRA/OpenRA/pull/18257)]
 * Fixed a crash in the attack logic. [[#17781](https://github.com/OpenRA/OpenRA/pull/17781)]
-* Fixed AttackMove moving units while targets are in range. [[#18549](https://github.com/OpenRA/OpenRA/pull/18549)]
+* Fixed AttackMove moving units while targets are in range. [[#18549](https://github.com/OpenRA/OpenRA/pull/18549), [#18605](https://github.com/OpenRA/OpenRA/pull/18605)]
 * Fixed map editor radar ignoring color from terrain. [[#18283](https://github.com/OpenRA/OpenRA/pull/18283)]
 * Fixed AI air attacks having a bias towards targets on the top and left of the map. [[#17855](https://github.com/OpenRA/OpenRA/pull/17855)]
 * Fixed AI trying to attack invisible enemy units. [[#17986](https://github.com/OpenRA/OpenRA/pull/17986)]
