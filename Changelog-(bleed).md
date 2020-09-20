@@ -168,6 +168,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed inconsistencies in and issues with the implementation of Warhead classes. [[#18011](https://github.com/OpenRA/OpenRA/pull/18011), [#18059](https://github.com/OpenRA/OpenRA/pull/18059), [#18054](https://github.com/OpenRA/OpenRA/pull/18054), [#17971](https://github.com/OpenRA/OpenRA/pull/17971), [#18072](https://github.com/OpenRA/OpenRA/pull/18072)]
 * Fixed the AI not working properly when no `RefineryTypes` are defined. [[#18484](https://github.com/OpenRA/OpenRA/pull/18484)]
 * Fixed a crash in the `InstantHit` projectile. [[#18474](https://github.com/OpenRA/OpenRA/pull/18474)]
+* Fixed the "Furthest" battlefield camera option being displayed even if the mod disables it. [[#18627](https://github.com/OpenRA/OpenRA/pull/18627)]
 * Added dictionary support to `[ActorReference]`. [[#18572](https://github.com/OpenRA/OpenRA/pull/18572)]
 * Added a map reveal trait. [[#17718](https://github.com/OpenRA/OpenRA/pull/17718)]
 * Added a shared parallel production queue. [[#17822](https://github.com/OpenRA/OpenRA/pull/17822)]
