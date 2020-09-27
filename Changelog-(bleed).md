@@ -237,6 +237,8 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `RenderJammerCircle`: Moved to Mods.Common. [[#17968](https://github.com/OpenRA/OpenRA/pull/17968)]
    * `RenderShroudCircle`: Moved to Mods.Common. [[#17968](https://github.com/OpenRA/OpenRA/pull/17968)]
    * `HealUnitsCrateAction`: Renamed to `HealActorsCrateAction`. [[#17913](https://github.com/OpenRA/OpenRA/pull/17913)]
+   * `ShakeOnDeath`: Added `DeathTypes` to prevent the shake effect on certain damage types. [[#18632](https://github.com/OpenRA/OpenRA/pull/18632)]
+   * `SoundOnDamageTransition`: Added `DamageTypes` to prevent the sound on certain damage types. [[#18632](https://github.com/OpenRA/OpenRA/pull/18632)]
    * `WithNukeLaunchAnimation`: Renamed to `WithSupportPowerActivationAnimation` as it now works on every support power. [[#17787](https://github.com/OpenRA/OpenRA/pull/17787)]
    * `WithNukeLaunchOverlay`: Renamed to `WithSupportPowerActivationOverlay` as it now works on every support power. [[#17787](https://github.com/OpenRA/OpenRA/pull/17787)]
    * `PlayerHighlightPalette`: Added `TransparentIndex` field to support artwork that uses a different transparent palette index. [[#18097](https://github.com/OpenRA/OpenRA/pull/18097)]
