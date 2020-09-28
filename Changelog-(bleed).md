@@ -43,6 +43,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added button to override duplicate hotkeys. [[#17666](https://github.com/OpenRA/OpenRA/pull/17666)]
 * Added support for the Discord Rich Presence. [[#17847](https://github.com/OpenRA/OpenRA/pull/17847), [#18469](https://github.com/OpenRA/OpenRA/pull/18469), [#18547](https://github.com/OpenRA/OpenRA/pull/18547)]
 * Added resetting of player Ready status in lobby when lobby options change. [[#18494](https://github.com/OpenRA/OpenRA/pull/18494), [#18590](https://github.com/OpenRA/OpenRA/pull/18590)]
+* Added a text field next to the map editor actor initializer sliders. [[#18652](https://github.com/OpenRA/OpenRA/pull/18652)]
 * Changed the default UPnP device discovery timeout from 1 to 5 seconds. [[#18216](https://github.com/OpenRA/OpenRA/pull/18216)]
 * Changed the GameOverDelay for missions from 1.5 to 3 seconds. [[#18369](https://github.com/OpenRA/OpenRA/pull/18369)]
 * Changed infantry to always turn in place instead of moving in a curve. [[#18293](https://github.com/OpenRA/OpenRA/pull/18293)]
