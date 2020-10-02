@@ -177,6 +177,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added dictionary support to `[ActorReference]`. [[#18572](https://github.com/OpenRA/OpenRA/pull/18572)]
 * Added a map reveal trait. [[#17718](https://github.com/OpenRA/OpenRA/pull/17718), [#18610](https://github.com/OpenRA/OpenRA/pull/18610)]
 * Added a shared parallel production queue. [[#17822](https://github.com/OpenRA/OpenRA/pull/17822)]
+* Added support for querying the Passengers of an actor via Lua. [[#18577](https://github.com/OpenRA/OpenRA/pull/18577)]
 * Added basic frame error handling to PNG metadata writing. [[#17923](https://github.com/OpenRA/OpenRA/pull/17923)]
 * Added Drop Pod reinforcements power support. [[#17876](https://github.com/OpenRA/OpenRA/pull/17876)]
 * Added `IdleSpeed` parameter to `Aircraft` trait. [[#18320](https://github.com/OpenRA/OpenRA/pull/18320)] 
