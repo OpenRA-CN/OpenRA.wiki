@@ -145,7 +145,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Engine and Modding**
 
-* Fixed ValidStances of `RevealsMap` not working. [[#18610](https://github.com/OpenRA/OpenRA/pull/18610)]
 * Fixed `WithLandingCraftAnimation` opening on non-horizontal movement. [[#18455](https://github.com/OpenRA/OpenRA/pull/18455)]
 * Fixed `LeavesTrails` when out of bounds. [[#17965](https://github.com/OpenRA/OpenRA/pull/17965)]
 * Fixed `PickupUnit` not always validating cargo on first run. [[#18302](https://github.com/OpenRA/OpenRA/pull/18302)]
@@ -176,7 +175,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the "Furthest" battlefield camera option being displayed even if the mod disables it. [[#18627](https://github.com/OpenRA/OpenRA/pull/18627)]
 * Fixed absolute file paths being stamped into translation files. [[#18650](https://github.com/OpenRA/OpenRA/pull/18650)]
 * Added dictionary support to `[ActorReference]`. [[#18572](https://github.com/OpenRA/OpenRA/pull/18572)]
-* Added a map reveal trait. [[#17718](https://github.com/OpenRA/OpenRA/pull/17718)]
+* Added a map reveal trait. [[#17718](https://github.com/OpenRA/OpenRA/pull/17718), [#18610](https://github.com/OpenRA/OpenRA/pull/18610)]
 * Added a shared parallel production queue. [[#17822](https://github.com/OpenRA/OpenRA/pull/17822)]
 * Added basic frame error handling to PNG metadata writing. [[#17923](https://github.com/OpenRA/OpenRA/pull/17923)]
 * Added Drop Pod reinforcements power support. [[#17876](https://github.com/OpenRA/OpenRA/pull/17876)]
