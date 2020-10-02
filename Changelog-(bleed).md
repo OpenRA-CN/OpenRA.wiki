@@ -145,6 +145,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Engine and Modding**
 
+* Fixed ValidStances of `RevealsMap` not working. [[#18610](https://github.com/OpenRA/OpenRA/pull/18610)]
 * Fixed `WithLandingCraftAnimation` opening on non-horizontal movement. [[#18455](https://github.com/OpenRA/OpenRA/pull/18455)]
 * Fixed `LeavesTrails` when out of bounds. [[#17965](https://github.com/OpenRA/OpenRA/pull/17965)]
 * Fixed `PickupUnit` not always validating cargo on first run. [[#18302](https://github.com/OpenRA/OpenRA/pull/18302)]
