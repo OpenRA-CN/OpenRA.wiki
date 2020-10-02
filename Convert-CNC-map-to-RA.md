@@ -38,7 +38,7 @@
 8. open mapConvertedRA.ascii in text editor and replace all new lines with spaces
 9. `ascii2binary -b d < mapConvertedRAspaceDelimited.ascii > map.bin`
  - always backup relevant files before running utilities/scripts
- - note to install binary2ascii on Ubuntu: sudo apt-get install binary2ascii
+ - note to install ascii2binary on Ubuntu: `sudo apt-get install ascii2binary`
 10. verify that all cnc tiles have been replaced with ra tiles;
  - zip the map files including map.bin, and rename the zip file to ramap.oramap
  - open ramap.oramap in OpenRA ra map editor and verify all terrain TilesetIDs have been upgraded
