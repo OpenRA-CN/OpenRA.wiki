@@ -33,7 +33,7 @@
      - cnc TilesetIDs: 13 - 50 [total: 37]
      - cnc TilesetID to ra TilesetID offset (required modification): +122
 6. replace all cnc terrain TilesetIDs with ra terrain TilesetIDs (see above for example)
- - this can be done in Calc/Excel (e.g. cncToRaMapBinTilesetIDconversionTableExample.ods) 
+ - this can be done in Calc/Excel (e.g. cncToRaMapBinTilesetIDconversionTableExample.ods; https://gist.github.com/baxterai/70473b7728fb924450cc6ccd15fa9119) 
 7. save updated object id list as mapConvertedRA.ascii
 8. open mapConvertedRA.ascii in text editor and replace all new lines with spaces
 9. `ascii2binary -b d < mapConvertedRAspaceDelimited.ascii > map.bin`
