@@ -266,4 +266,5 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Documentation**
 
+* Fixed link in the Lua documentation. [[#18676](https://github.com/OpenRA/OpenRA/pull/18676)]
 * Changed link to auto-generated Trait documentation to docs.openra.net. [[#18175](https://github.com/OpenRA/OpenRA/pull/18175), [#18546](https://github.com/OpenRA/OpenRA/pull/18546)]
