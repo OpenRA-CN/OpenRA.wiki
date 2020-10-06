@@ -143,7 +143,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed Carryalls waiting for actors on transit-only tiles. [[#18350](https://github.com/OpenRA/OpenRA/pull/18350)]
 * Fixed turreted defenses always realigning their turret when idle. [[#18679](https://github.com/OpenRA/OpenRA/pull/18679)]
 * Added missing turret build animations. [[#17817](https://github.com/OpenRA/OpenRA/pull/17817)]
-* Added a lobby option to automatically lay Concrete beneath buildings. [[#18562](https://github.com/OpenRA/OpenRA/pull/18562)]
+* Added a lobby option to automatically lay Concrete beneath buildings. [[#18562](https://github.com/OpenRA/OpenRA/pull/18562), [#18686](https://github.com/OpenRA/OpenRA/pull/18686)]
 * Changed weapon inaccuracy and spread to better match the original game. [[#18010](https://github.com/OpenRA/OpenRA/pull/18010)]
 * Changed bots to no longer hunt down worms. [[#17835](https://github.com/OpenRA/OpenRA/pull/17835)]
 * Changed weapon inaccuracy to be more in line with the original game. [[#18009](https://github.com/OpenRA/OpenRA/pull/18009), [#18362](https://github.com/OpenRA/OpenRA/pull/18362)]
