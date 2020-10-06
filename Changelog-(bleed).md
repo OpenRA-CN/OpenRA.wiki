@@ -78,6 +78,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed nuke damage propagation against trees. [[#18126](https://github.com/OpenRA/OpenRA/pull/18126)]
 * Fixed MiG missiles damaging airborne actors. [[#18470](https://github.com/OpenRA/OpenRA/pull/18470)]
 * Fixed hijackers not being able to capture landed aircraft. [[#18432](https://github.com/OpenRA/OpenRA/pull/18432)]
+* Fixed turreted defenses always realigning their turret when idle. [[#18679](https://github.com/OpenRA/OpenRA/pull/18679)]
 * Added nuke flashes to the Demo Truck and crate nuke. [[#17284](https://github.com/OpenRA/OpenRA/pull/17284)]
 * Changed target type setup in the YAML rules to be more forgiving against future changes. [[#18068](https://github.com/OpenRA/OpenRA/pull/18068), [#18307](https://github.com/OpenRA/OpenRA/pull/18307), [#18440](https://github.com/OpenRA/OpenRA/pull/18440)]
 * Changed fake building tags to be always visible (to self and allies). [[#17812](https://github.com/OpenRA/OpenRA/pull/17812)]
@@ -108,6 +109,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added "Harvester Lost" audio notification. [[#18427](https://github.com/OpenRA/OpenRA/pull/18427)]
 * Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020), [#18200](https://github.com/OpenRA/OpenRA/pull/18200)]
 * Fixed some weapons not being able to force-fire on water. [[#18066](https://github.com/OpenRA/OpenRA/pull/18066), [#18128](https://github.com/OpenRA/OpenRA/pull/18128)]
+* Fixed turreted defenses always realigning their turret when idle. [[#18679](https://github.com/OpenRA/OpenRA/pull/18679)]
 * Balance Changes:
   * Increased speed of the C17 transport plane. [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
   * Increased prices of light and medium tanks. [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
@@ -139,6 +141,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the way damage is calculated. [[#18023](https://github.com/OpenRA/OpenRA/pull/18023)]
 * Fixed actor build times being off. [[#18120](https://github.com/OpenRA/OpenRA/pull/18120)]
 * Fixed Carryalls waiting for actors on transit-only tiles. [[#18350](https://github.com/OpenRA/OpenRA/pull/18350)]
+* Fixed turreted defenses always realigning their turret when idle. [[#18679](https://github.com/OpenRA/OpenRA/pull/18679)]
 * Added missing turret build animations. [[#17817](https://github.com/OpenRA/OpenRA/pull/17817)]
 * Changed weapon inaccuracy and spread to better match the original game. [[#18010](https://github.com/OpenRA/OpenRA/pull/18010)]
 * Changed bots to no longer hunt down worms. [[#17835](https://github.com/OpenRA/OpenRA/pull/17835)]
