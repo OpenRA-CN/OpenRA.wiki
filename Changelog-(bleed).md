@@ -272,3 +272,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Fixed link in the Lua documentation. [[#18676](https://github.com/OpenRA/OpenRA/pull/18676)]
 * Changed link to auto-generated Trait documentation to docs.openra.net. [[#18175](https://github.com/OpenRA/OpenRA/pull/18175), [#18546](https://github.com/OpenRA/OpenRA/pull/18546)]
+
+**Server**
+
+* Added support for server-side replay recording. [[#17578](https://github.com/OpenRA/OpenRA/pull/17578)]
