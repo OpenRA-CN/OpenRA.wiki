@@ -10,7 +10,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a sound issue when loading savegames. [[#18593](https://github.com/OpenRA/OpenRA/pull/18593)]
 * Fixed corrupted final frame in VQA playback. [[#18661](https://github.com/OpenRA/OpenRA/pull/18661)]
 * Fixed bots not working after game adminship in the lobby was transferred. [[#18184](https://github.com/OpenRA/OpenRA/pull/18184)]
-* Fixed bots trying to check for enough water even without naval buildings. [[#18692](https://github.com/OpenRA/OpenRA/pull/18692)]
+* Fixed bots trying to check for water even without buildable naval buildings. [[#18692](https://github.com/OpenRA/OpenRA/pull/18692)]
 * Fixed grouped orders not being validated correctly. [[#18512](https://github.com/OpenRA/OpenRA/pull/18512)]
 * Fixed spies ignoring the target's faction. [[#17811](https://github.com/OpenRA/OpenRA/pull/17811)]
 * Fixed walls and delivery aircraft being included in player statistics assets value. [[#18592](https://github.com/OpenRA/OpenRA/pull/18592)]
@@ -155,6 +155,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Fixed `WithLandingCraftAnimation` opening on non-horizontal movement. [[#18455](https://github.com/OpenRA/OpenRA/pull/18455)]
 * Fixed `LeavesTrails` when out of bounds. [[#17965](https://github.com/OpenRA/OpenRA/pull/17965)]
+* Fixed potential crash in `AIUtils.IsAreaAvailable`. [[#18697](https://github.com/OpenRA/OpenRA/pull/18697)]
 * Fixed `PickupUnit` not always validating cargo on first run. [[#18302](https://github.com/OpenRA/OpenRA/pull/18302)]
 * Fixed querying the PlayerActor in Created causing crashes. [[#18182](https://github.com/OpenRA/OpenRA/pull/18182)]
 * Fixed crash when putting `AmbientSound` on the World actor. [[#18148](https://github.com/OpenRA/OpenRA/pull/18148)]
