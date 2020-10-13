@@ -58,7 +58,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Polished the lobby option display values when clients join a server. [[#18704](https://github.com/OpenRA/OpenRA/pull/18704)]
 * Various minor fixes and code cleanups. [[#18519](https://github.com/OpenRA/OpenRA/pull/18519), [#18604](https://github.com/OpenRA/OpenRA/pull/18604), [#18606](https://github.com/OpenRA/OpenRA/pull/18606), [#18614](https://github.com/OpenRA/OpenRA/pull/18614), [#18621](https://github.com/OpenRA/OpenRA/pull/18621)]
 * Removed ingame music downloads to comply with new [C&C modding policy](https://www.ea.com/games/command-and-conquer/command-and-conquer-remastered/modding-faq). [[#18647](https://github.com/OpenRA/OpenRA/pull/18647)]
-
+* Rewrote spawn point assignment logic. [[#18672](https://github.com/OpenRA/OpenRA/pull/18672)]
 **Red Alert**
 
 * Mission fixes and additions:
