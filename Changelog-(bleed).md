@@ -83,6 +83,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed MiG missiles damaging airborne actors. [[#18470](https://github.com/OpenRA/OpenRA/pull/18470)]
 * Fixed hijackers not being able to capture landed aircraft. [[#18432](https://github.com/OpenRA/OpenRA/pull/18432)]
 * Fixed turreted defenses always realigning their turret when idle. [[#18679](https://github.com/OpenRA/OpenRA/pull/18679)]
+* Fixed units chasing newly disguised enemies. [[#18703](https://github.com/OpenRA/OpenRA/pull/18703)]
 * Added nuke flashes to the Demo Truck and crate nuke. [[#17284](https://github.com/OpenRA/OpenRA/pull/17284)]
 * Changed target type setup in the YAML rules to be more forgiving against future changes. [[#18068](https://github.com/OpenRA/OpenRA/pull/18068), [#18307](https://github.com/OpenRA/OpenRA/pull/18307), [#18440](https://github.com/OpenRA/OpenRA/pull/18440)]
 * Changed fake building tags to be always visible (to self and allies). [[#17812](https://github.com/OpenRA/OpenRA/pull/17812)]
