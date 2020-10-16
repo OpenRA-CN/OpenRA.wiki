@@ -199,6 +199,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash in the `InstantHit` projectile. [[#18474](https://github.com/OpenRA/OpenRA/pull/18474)]
 * Fixed the "Furthest" battlefield camera option being displayed even if the mod disables it. [[#18627](https://github.com/OpenRA/OpenRA/pull/18627)]
 * Fixed absolute file paths being stamped into translation files. [[#18650](https://github.com/OpenRA/OpenRA/pull/18650)]
+* Fixed UPnP port forwarding requests when creating local games. [[#18700](https://github.com/OpenRA/OpenRA/pull/18700)]
 * Added inline node inclusion support to mod.yaml. [[#18591](https://github.com/OpenRA/OpenRA/pull/18591)]
 * Added dictionary support to `[ActorReference]`. [[#18572](https://github.com/OpenRA/OpenRA/pull/18572)]
 * Added a map reveal trait. [[#17718](https://github.com/OpenRA/OpenRA/pull/17718), [#18610](https://github.com/OpenRA/OpenRA/pull/18610)]
