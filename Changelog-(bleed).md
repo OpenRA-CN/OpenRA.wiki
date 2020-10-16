@@ -115,27 +115,38 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020), [#18200](https://github.com/OpenRA/OpenRA/pull/18200)]
 * Fixed some weapons not being able to force-fire on water. [[#18066](https://github.com/OpenRA/OpenRA/pull/18066), [#18128](https://github.com/OpenRA/OpenRA/pull/18128)]
 * Fixed turreted defenses always realigning their turret when idle. [[#18679](https://github.com/OpenRA/OpenRA/pull/18679)]
-* Balance Changes:
-  * Increased speed of the C17 transport plane. [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
-  * Increased prices of light and medium tanks. [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
-  * Decreased power usage of barracks and Hand of Nod. [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
-  * Changed veterancy:  [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
-    * Removed inaccuray modifiers due to veterancy.
-    * Changed self-healing at Elite veterancy to percentages instead of absolute values.
-    * Changed veterancy decorations to be visible to enemies.
-  * Decreased spread of the flame thrower.  [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
-  * Decreased delay between bursts of the flame tank, while increasing the reload delay.  [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
-  * Reduced damage of A10 gun attack against light vehicles heavily. [[#18273](https://github.com/OpenRA/OpenRA/pull/18273)]
-  * Increased price, reduced missile range of the Mammoth tank. [[#18273](https://github.com/OpenRA/OpenRA/pull/18273), [#18427](https://github.com/OpenRA/OpenRA/pull/18427)]
-  * Changed default starting cash to $7500. [[#18520](https://github.com/OpenRA/OpenRA/pull/18520)]
-  * Changed default starting units to MCV Only. [[#18520](https://github.com/OpenRA/OpenRA/pull/18520)] 
-  * Increased APC anti-air and vision ranges, reduced build time. [[#18427](https://github.com/OpenRA/OpenRA/pull/18427)]
-  * Increased Stealth Tank minimum anti-air range. [[#18427](https://github.com/OpenRA/OpenRA/pull/18427)]
-  * Decreased SAM Site buildup speed. [[#18427](https://github.com/OpenRA/OpenRA/pull/18427)]
-  * Increased Flame Tank vision. [[#18427](https://github.com/OpenRA/OpenRA/pull/18427)]
-  * Reduced Rocket Launcher damage against light vehicles. [[#18427](https://github.com/OpenRA/OpenRA/pull/18427)]
-  * Increased Harvester vision. [[#18427](https://github.com/OpenRA/OpenRA/pull/18427)]
-  * Reduced Orca range. [[#18427](https://github.com/OpenRA/OpenRA/pull/18427)]
+* Balance Changes [[#18273](https://github.com/OpenRA/OpenRA/pull/18273), [#18427](https://github.com/OpenRA/OpenRA/pull/18427), [#18654](https://github.com/OpenRA/OpenRA/pull/18654)]:
+  * Increased speed of the C17 transport plane.
+  * Adjusted prices and build speeds of several units and structures to set a consistent relationship between cost and build time.
+  * Reduced build speed penalty when low power to 150%.
+  * Decreased power usage of barracks and Hand of Nod.
+  * Increased power usage of Helipad.
+  * Reduced vehicle husk lifetime for Rocket Launcher, Mobile SAM, Artillery, Supply truck.
+  * Increased vehicle husk lifetime for APC.
+  * Changed Bike terrain speed modifiers to match other wheeled units.
+  * Changed veterancy:
+    * Rank 1 is awarded after destroying 250% value, now gives +25% firepower.
+    * Rank 2 is awarded after destroying 500% value, now gives +25% health.
+    * Rank 3 (elite) is awarded after destroying 800% value, gives +25% speed, vision, range and self-healing.
+    * Veterancy icons are now visible to enemy players.
+    * Destroying walls no longer gives experience.
+  * Increased timers of Airstrike and superweapons.
+  * Reduced Airstrike damage against light vehicles and infantry.
+  * Decreased spread of the flame thrower, increased range.
+  * Decreased delay between bursts of the flame tank, while increasing the reload delay.
+  * Increased price, reduced missile range of the Mammoth tank.
+  * Changed default starting cash to $7500.
+  * Changed default starting units to MCV Only.
+  * Increased APC anti-air and vision ranges, reduced build time, increased anti-air damage.
+  * Increased Stealth Tank minimum anti-air range, now decloaks when damaged and repairing.
+  * Decreased SAM Site buildup speed, increased vision range.
+  * Increased Flame Tank vision.
+  * Increased Light Tank damage against structures.
+  * Increased Harvester vision.
+  * Reduced Orca range.
+  * Reduced Apache health and damage spread.
+  * Reduced Oil Derrick income.
+  * Increased Supply Truck cost and transfer amount, reduced build time.
 * Replaced APC turret artwork to match in-game video footage. [[#18193](https://github.com/OpenRA/OpenRA/pull/18193)]
 * Added a death animation to the visceroid. [[#18421](https://github.com/OpenRA/OpenRA/pull/18421)]
 
