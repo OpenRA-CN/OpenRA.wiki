@@ -241,7 +241,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added option to customize default player color in `mod.yaml`. [[#17908](https://github.com/OpenRA/OpenRA/pull/17908)]
 * Added new trait `TransformsNearResources` to facilitate blossom tree behaviour. [[#16827](https://github.com/OpenRA/OpenRA/pull/16827)]
 * Added actor experience to the Lua API. [[#18447](https://github.com/OpenRA/OpenRA/pull/18447)]
-* Added 3D orientation support to `Turreted`. [[#18418](https://github.com/OpenRA/OpenRA/pull/18418), [#18641](https://github.com/OpenRA/OpenRA/pull/18641)]
+* Added 3D orientation support to `Turreted`. [[#18418](https://github.com/OpenRA/OpenRA/pull/18418), [#18641](https://github.com/OpenRA/OpenRA/pull/18641), [#18716](https://github.com/OpenRA/OpenRA/pull/18716)]
 * Added an optional Actor parameter to `UnloadPassenger` in the Lua API. [[#18431](https://github.com/OpenRA/OpenRA/pull/18431)]
 * Added ability for mods to define their own news cache file. [[#18395](https://github.com/OpenRA/OpenRA/pull/18395)]
 * Added default values for several UI metrics to the common metrics yaml. [[#18633](https://github.com/OpenRA/OpenRA/pull/18633)]
