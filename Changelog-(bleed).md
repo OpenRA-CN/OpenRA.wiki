@@ -10,6 +10,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed para-/airdrop-produced actors not being refunded if not delivered. [[#18599](https://github.com/OpenRA/OpenRA/pull/18599)]
 * Fixed a sound issue when loading savegames. [[#18593](https://github.com/OpenRA/OpenRA/pull/18593)]
 * Fixed corrupted final frame in VQA playback. [[#18661](https://github.com/OpenRA/OpenRA/pull/18661)]
+* Fixed aspect ratio correction, scan line artifacts and opacity in VQA playback. [[#18623](https://github.com/OpenRA/OpenRA/pull/18623)]
 * Fixed bots not working after game adminship in the lobby was transferred. [[#18184](https://github.com/OpenRA/OpenRA/pull/18184)]
 * Fixed bots trying to check for water even without buildable naval buildings. [[#18692](https://github.com/OpenRA/OpenRA/pull/18692)]
 * Fixed grouped orders not being validated correctly. [[#18512](https://github.com/OpenRA/OpenRA/pull/18512)]
