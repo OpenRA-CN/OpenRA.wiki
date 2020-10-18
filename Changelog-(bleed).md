@@ -88,6 +88,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed hijackers not being able to capture landed aircraft. [[#18432](https://github.com/OpenRA/OpenRA/pull/18432)]
 * Fixed turreted defenses always realigning their turret when idle. [[#18679](https://github.com/OpenRA/OpenRA/pull/18679)]
 * Fixed units chasing newly disguised enemies. [[#18703](https://github.com/OpenRA/OpenRA/pull/18703)]
+* Fixed turret facings sometimes break during the buildup animation. [[#18738](https://github.com/OpenRA/OpenRA/pull/18738)]
+* Added a recoil animation to Gun Turrets. [[#18738](https://github.com/OpenRA/OpenRA/pull/18738)]
 * Added nuke flashes to the Demo Truck and crate nuke. [[#17284](https://github.com/OpenRA/OpenRA/pull/17284)]
 * Changed target type setup in the YAML rules to be more forgiving against future changes. [[#18068](https://github.com/OpenRA/OpenRA/pull/18068), [#18307](https://github.com/OpenRA/OpenRA/pull/18307), [#18440](https://github.com/OpenRA/OpenRA/pull/18440)]
 * Changed fake building tags to be always visible (to self and allies). [[#17812](https://github.com/OpenRA/OpenRA/pull/17812)]
@@ -118,9 +120,11 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Changed mission menu ordering to match the C&C Remastered Collection. [[#18726](https://github.com/OpenRA/OpenRA/pull/18726)]
 * Added "Harvester Lost" audio notification. [[#18427](https://github.com/OpenRA/OpenRA/pull/18427)]
 * Added "Stealth Deliveries" lobby option. [[#18687](https://github.com/OpenRA/OpenRA/pull/18687)]
+* Added a recoil animation to Gun Turrets. [[#18738](https://github.com/OpenRA/OpenRA/pull/18738)]
 * Fixed sprite facings to better match the original. [[#18020](https://github.com/OpenRA/OpenRA/pull/18020), [#18200](https://github.com/OpenRA/OpenRA/pull/18200)]
 * Fixed some weapons not being able to force-fire on water. [[#18066](https://github.com/OpenRA/OpenRA/pull/18066), [#18128](https://github.com/OpenRA/OpenRA/pull/18128)]
 * Fixed turreted defenses always realigning their turret when idle. [[#18679](https://github.com/OpenRA/OpenRA/pull/18679)]
+* Fixed turret facings sometimes break during the buildup animation. [[#18738](https://github.com/OpenRA/OpenRA/pull/18738)]
 * Balance Changes [[#18273](https://github.com/OpenRA/OpenRA/pull/18273), [#18427](https://github.com/OpenRA/OpenRA/pull/18427), [#18654](https://github.com/OpenRA/OpenRA/pull/18654)]:
   * Increased speed of the C17 transport plane.
   * Adjusted prices and build speeds of several units and structures to set a consistent relationship between cost and build time.
