@@ -32,6 +32,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed crash dialog showing the wrong path to the Logs directory. [[#18289](https://github.com/OpenRA/OpenRA/pull/18289)]
 * Fixed target lines appearing not long enough on screen. [[#18401](https://github.com/OpenRA/OpenRA/pull/18401)]
 * Fixed ill-fitting selection decorations when spectators zoom too far out by hiding them. [[#17992](https://github.com/OpenRA/OpenRA/pull/17992)]
+* Fixed visual glitches on range circles that are always visible. [[#18718](https://github.com/OpenRA/OpenRA/pull/18718)]
 * Fixed actors losing their experience points when transforming. [[#17789](https://github.com/OpenRA/OpenRA/pull/17789)]
 * Fixed an issue that could allow orders to be issues to the wrong units when using control groups. [[#18003](https://github.com/OpenRA/OpenRA/pull/18003), [#18699](https://github.com/OpenRA/OpenRA/pull/18699)]
 * Fixed a crash with buggy legacy drivers on Linux. [[#18575](https://github.com/OpenRA/OpenRA/pull/18575)]
