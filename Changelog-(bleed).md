@@ -252,6 +252,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added ability for mods to define their own news cache file. [[#18395](https://github.com/OpenRA/OpenRA/pull/18395)]
 * Added default values for several UI metrics to the common metrics yaml. [[#18633](https://github.com/OpenRA/OpenRA/pull/18633)]
 * Added `DamageTypes` support to `Demolition`. [[#18722](https://github.com/OpenRA/OpenRA/pull/18722)]
+* Added support for multiple `Replaceable` and `Replacement` traits. [[#18688](https://github.com/OpenRA/OpenRA/pull/18688)]
 * Exposed leeway range of `AttackFollow` to configuration. [[#18560](https://github.com/OpenRA/OpenRA/pull/18560)]
 * Exposed production and support power palette fonts to configuration. [[#18472](https://github.com/OpenRA/OpenRA/pull/18472), [#18501](https://github.com/OpenRA/OpenRA/pull/18501)]
 * Changed docking angle be determined by the host building. [[#18481](https://github.com/OpenRA/OpenRA/pull/18481)]
