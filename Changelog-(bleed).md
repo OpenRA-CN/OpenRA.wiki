@@ -296,6 +296,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `PortableChrono`: Added support for customizing the range circle display. [[#17919](https://github.com/OpenRA/OpenRA/pull/17919)]
    * Refactored `Burns` into `ChangesHealth` and decorational `WithIdleOverlay`. [[#17987](https://github.com/OpenRA/OpenRA/pull/17987)]
    * `SmudgeLayer`: Renamed several fields and changed the defaults to null. [[#18554](https://github.com/OpenRA/OpenRA/pull/18554)]
+   * `Minelayer`: Added valid `TerrainTypes` and a configurable deploy cursor. [[#17843](https://github.com/OpenRA/OpenRA/pull/17843)]
 
 **Packaging**
 
