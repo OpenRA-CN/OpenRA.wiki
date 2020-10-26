@@ -272,6 +272,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed editor-specific resource rendering. [[#18515](https://github.com/OpenRA/OpenRA/pull/18515)]
 * Removed unused `TerrainTemplateInfo` constructor. [[#18663](https://github.com/OpenRA/OpenRA/pull/18663)]
 * Removed `MuzzleSplitFacings`. [[#17949](https://github.com/OpenRA/OpenRA/pull/17949)]
+* Removed `BuildingInfluence`. [[#18689](https://github.com/OpenRA/OpenRA/pull/18689)]
 * Replaced per-color font caches with tinted rendering. [[#18548](https://github.com/OpenRA/OpenRA/pull/18548)]
 * Replaced `DecorationPosition` with mod-defined string ids. [[#18521](https://github.com/OpenRA/OpenRA/pull/18521)]
 * Reworked sequence linting. [[#18514](https://github.com/OpenRA/OpenRA/pull/18514)]
