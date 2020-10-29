@@ -61,6 +61,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed the zoom feature so that it zooms towards the mouse pointer instead of the center of the screen, Google Maps-style. [[#18406](https://github.com/OpenRA/OpenRA/pull/18406)]
 * Changed the Cmd+Q hotkey to no longer quit the game on macOS. [[#18438](https://github.com/OpenRA/OpenRA/pull/18438)]
 * Changed unit behaviour to attack-move to service depot and airfield rally points. [[#18161](https://github.com/OpenRA/OpenRA/pull/18161)]
+* Changed production buildings to prefer the closest available exit to a requested rally point. [[#18461](https://github.com/OpenRA/OpenRA/pull/18461)]
 * Polished the lobby option display values when clients join a server. [[#18704](https://github.com/OpenRA/OpenRA/pull/18704)]
 * Various minor fixes and code cleanups. [[#18519](https://github.com/OpenRA/OpenRA/pull/18519), [#18604](https://github.com/OpenRA/OpenRA/pull/18604), [#18606](https://github.com/OpenRA/OpenRA/pull/18606), [#18614](https://github.com/OpenRA/OpenRA/pull/18614), [#18621](https://github.com/OpenRA/OpenRA/pull/18621), [#18607](https://github.com/OpenRA/OpenRA/pull/18607)]
 * Removed ingame music downloads to comply with new [C&C modding policy](https://www.ea.com/games/command-and-conquer/command-and-conquer-remastered/modding-faq). [[#18647](https://github.com/OpenRA/OpenRA/pull/18647)]
