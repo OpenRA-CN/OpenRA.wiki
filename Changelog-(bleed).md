@@ -320,4 +320,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Server**
 
-* Added support for server-side replay recording. [[#17578](https://github.com/OpenRA/OpenRA/pull/17578), [#18715](https://github.com/OpenRA/OpenRA/pull/18715)]
+* Added support for server-side replay recording. [[#17578](https://github.com/OpenRA/OpenRA/pull/17578), [#18715](https://github.com/OpenRA/OpenRA/pull/18715), [#18696](https://github.com/OpenRA/OpenRA/pull/18696)]
