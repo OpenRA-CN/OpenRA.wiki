@@ -303,6 +303,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * Refactored `Burns` into `ChangesHealth` and decorational `WithIdleOverlay`. [[#17987](https://github.com/OpenRA/OpenRA/pull/17987)]
    * `SmudgeLayer`: Renamed several fields and changed the defaults to null. [[#18554](https://github.com/OpenRA/OpenRA/pull/18554)]
    * `Minelayer`: Added valid `TerrainTypes` and a configurable deploy cursor. [[#17843](https://github.com/OpenRA/OpenRA/pull/17843)]
+   * `Explodes`: Added support for offsets. [[#18782](https://github.com/OpenRA/OpenRA/pull/18782)]
 
 **Packaging**
 
