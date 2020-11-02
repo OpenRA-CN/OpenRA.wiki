@@ -102,6 +102,9 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Replaced spy icon with a text decoration. [[#17810](https://github.com/OpenRA/OpenRA/pull/17810)]
 * Changed the RA Phase Tank to uncloak during repair. [[#18107](https://github.com/OpenRA/OpenRA/pull/18107)]
 * Improved the Pillbox muzzle animation. [[#18629](https://github.com/OpenRA/OpenRA/pull/18629)]
+* Updated default map pool [[#18617](https://github.com/OpenRA/OpenRA/pull/18617)]:
+  * Removed Northwest Passage, Winter Storm, Poland Raid, Snow Off, Barracuda, Icy Ridge, Decrepit Isles, East vs West, Puddles Redux, Tabula Rasa, Vihaan Lunta, Cold Front, Encounter, Opposite Force, Six Below Zero, Rapa Nui, Unconventional Warfare, All Connected, Caffeinated, Centre of Attention Redux, Coastal Influence, North by Northwest, Regeneration Basin, Hypothermia, Alaska Anarchy Redux, Engagement, Tainted Peak, Mass Confliction.
+  * Added Shadowfiend 2, Marigold Town, Forgotten Plains, Blitz, Trapped, Discovery, Chernobyl, Ridges, Collaboration, Progress, Fortified, Altercation, Forward Progress, Archipelago, Ardennes, Ritual Circle, Dusttown Battle, Code 19, Europe.
 * Balance changes [[#18236](https://github.com/OpenRA/OpenRA/pull/18236)]:
   * Chinook HP decreased from 20000 to 14000.
   * Light Tank HP increased from 22000 to 26000.
