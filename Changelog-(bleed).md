@@ -98,6 +98,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed submarine stances to default to `Defend` for players and `AttackAnything` for AI. [[#18237](https://github.com/OpenRA/OpenRA/pull/18237)]
 * Changed dying ships to show both an explosion and a splash (implying sinking). [[#18068](https://github.com/OpenRA/OpenRA/pull/18068)]
 * Changed DepthCharge sound and explosion effects. [[#18068](https://github.com/OpenRA/OpenRA/pull/18068)]
+* Changed Oil Derricks to only show money indicators when captured. [[#18682](https://github.com/OpenRA/OpenRA/pull/18682)]
 * Replaced spy icon with a text decoration. [[#17810](https://github.com/OpenRA/OpenRA/pull/17810)]
 * Changed the RA Phase Tank to uncloak during repair. [[#18107](https://github.com/OpenRA/OpenRA/pull/18107)]
 * Improved the Pillbox muzzle animation. [[#18629](https://github.com/OpenRA/OpenRA/pull/18629)]
@@ -126,6 +127,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed some weapons not being able to force-fire on water. [[#18066](https://github.com/OpenRA/OpenRA/pull/18066), [#18128](https://github.com/OpenRA/OpenRA/pull/18128)]
 * Fixed turreted defenses always realigning their turret when idle. [[#18679](https://github.com/OpenRA/OpenRA/pull/18679)]
 * Fixed turret facings sometimes break during the buildup animation. [[#18738](https://github.com/OpenRA/OpenRA/pull/18738)]
+* Changed Oil Derricks to only show money indicators when captured. [[#18682](https://github.com/OpenRA/OpenRA/pull/18682)]
 * Updated default map pool [[#18752](https://github.com/OpenRA/OpenRA/pull/18752)]:
   * Removed Avocado, Contra, Dead in Motion, Letters from Lexington, Plan B, The New Mandarins, Understanding Power, Desert Lakes, Winter's End, Frostways, Thawed Front, Tiberium Canopy, Twisted peak.
   * Added African Gambit, Badland Ridges, Desert Mandarins, Reaching Out, Tiberium Rift, Deserted Outpost, Master Alert, Fight Win Prevail, Master Of The Jungle Book, Desert Invasion, Tiberium Forest, Valley of Gold (6P), Anvil of War, Elysian Expanse, Armageddon.
