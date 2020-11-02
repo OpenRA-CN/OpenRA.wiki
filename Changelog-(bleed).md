@@ -290,6 +290,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `BaseProvider`: Added support for customizing the range circle display. [[#17919](https://github.com/OpenRA/OpenRA/pull/17919)]
    * `CashTricker`: Improved exception message when added to the Player actor without disabling `ShowTicks`. [[#18181](https://github.com/OpenRA/OpenRA/pull/18181)]
    * `ConditionManager`: Removed trait and merged its functionality directly into `Actor`. [[#17959](https://github.com/OpenRA/OpenRA/pull/17959), [#18215](https://github.com/OpenRA/OpenRA/pull/18215)]
+   * `NukePower`: Added support for displaying damage range circles. [[#17920](https://github.com/OpenRA/OpenRA/pull/17920)]
    * `RenderDetectionCircle`: Added support for customizing the range circle display and moved to Mods.Common. [[#17968](https://github.com/OpenRA/OpenRA/pull/17968), [#17919](https://github.com/OpenRA/OpenRA/pull/17919)]
    * `RenderJammerCircle`: Added support for customizing the range circle display and moved to Mods.Common. [[#17968](https://github.com/OpenRA/OpenRA/pull/17968), [#17919](https://github.com/OpenRA/OpenRA/pull/17919)]
    * `RenderRangeCircle`: Added support for customizing the range circle display. [[#17919](https://github.com/OpenRA/OpenRA/pull/17919)]
