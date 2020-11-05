@@ -313,6 +313,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `SmudgeLayer`: Renamed several fields and changed the defaults to null. [[#18554](https://github.com/OpenRA/OpenRA/pull/18554)]
    * `Minelayer`: Added valid `TerrainTypes` and a configurable deploy cursor. [[#17843](https://github.com/OpenRA/OpenRA/pull/17843)]
    * `Explodes`: Added support for offsets. [[#18782](https://github.com/OpenRA/OpenRA/pull/18782)]
+   * `Missile`: Added support for range modifiers to RangeLimit. 
 
 **Packaging**
 
