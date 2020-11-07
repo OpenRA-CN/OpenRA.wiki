@@ -53,6 +53,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a text field next to the map editor actor initializer sliders. [[#18652](https://github.com/OpenRA/OpenRA/pull/18652)]
 * Added support for using ANGLE to emulate GLES and disabled the legacy GL method. [[#18666](https://github.com/OpenRA/OpenRA/pull/18666)]
 * Added a 64 players limit for multiplayer due to technical constraints. [[#18768](https://github.com/OpenRA/OpenRA/pull/18768)]
+* Added the ability to right click on spawn points to disable them. [[#18425](https://github.com/OpenRA/OpenRA/pull/18425)]
 * Changed the default UPnP device discovery timeout from 1 to 5 seconds. [[#18216](https://github.com/OpenRA/OpenRA/pull/18216)]
 * Changed the GameOverDelay for missions from 1.5 to 3 seconds. [[#18369](https://github.com/OpenRA/OpenRA/pull/18369)]
 * Changed infantry to always turn in place instead of moving in a curve. [[#18293](https://github.com/OpenRA/OpenRA/pull/18293)]
