@@ -92,6 +92,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed turreted defenses always realigning their turret when idle. [[#18679](https://github.com/OpenRA/OpenRA/pull/18679)]
 * Fixed units chasing newly disguised enemies. [[#18703](https://github.com/OpenRA/OpenRA/pull/18703)]
 * Fixed turret facings sometimes break during the buildup animation. [[#18738](https://github.com/OpenRA/OpenRA/pull/18738)]
+* Fixed missing "Select Target" audio when selecting the Chronoshift superweapon. [[#18787](https://github.com/OpenRA/OpenRA/pull/18787)]
 * Added a recoil animation to Gun Turrets. [[#18738](https://github.com/OpenRA/OpenRA/pull/18738)]
 * Added nuke flashes to the Demo Truck and crate nuke. [[#17284](https://github.com/OpenRA/OpenRA/pull/17284)]
 * Changed target type setup in the YAML rules to be more forgiving against future changes. [[#18068](https://github.com/OpenRA/OpenRA/pull/18068), [#18307](https://github.com/OpenRA/OpenRA/pull/18307), [#18440](https://github.com/OpenRA/OpenRA/pull/18440)]
