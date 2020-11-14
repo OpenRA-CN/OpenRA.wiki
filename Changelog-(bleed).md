@@ -296,6 +296,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed internal "player stance" terminology to "player relationship". [[#18677](https://github.com/OpenRA/OpenRA/pull/18677)]
 * Trait Changes:
    * `Aircraft`: Added `LeaveMapAtClosestEdge` option for `IdleBehaviour`. [[#18351](https://github.com/OpenRA/OpenRA/pull/18351)]
+   * `AttackAircraft`: Fixed aircraft with `CanSlide: true` flying backwards after an attack run. [[#17935](https://github.com/OpenRA/OpenRA/pull/17935)]
    * `AttackOrderPower`: Added support for customizing the range circle display. [[#17919](https://github.com/OpenRA/OpenRA/pull/17919)]
    * `BaseProvider`: Added support for customizing the range circle display. [[#17919](https://github.com/OpenRA/OpenRA/pull/17919)]
    * `CashTricker`: Improved exception message when added to the Player actor without disabling `ShowTicks`. [[#18181](https://github.com/OpenRA/OpenRA/pull/18181)]
