@@ -269,6 +269,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for multiple `Replaceable` and `Replacement` traits. [[#18688](https://github.com/OpenRA/OpenRA/pull/18688)]
 * Added text alignment support to `SupportPowerTimerWidget`. [[#18680](https://github.com/OpenRA/OpenRA/pull/18680)]
 * Added an `InvalidBounceTerrain` parameter to projectiles. [[#18779](https://github.com/OpenRA/OpenRA/pull/18779), [#18809](https://github.com/OpenRA/OpenRA/pull/18809)]
+* Added target line colour configuration to all traits. [[#18483](https://github.com/OpenRA/OpenRA/pull/18483)]
 * Exposed leeway range of `AttackFollow` to configuration. [[#18560](https://github.com/OpenRA/OpenRA/pull/18560)]
 * Exposed production and support power palette fonts to configuration. [[#18472](https://github.com/OpenRA/OpenRA/pull/18472), [#18501](https://github.com/OpenRA/OpenRA/pull/18501)]
 * Changed docking angle be determined by the host building. [[#18481](https://github.com/OpenRA/OpenRA/pull/18481)]
