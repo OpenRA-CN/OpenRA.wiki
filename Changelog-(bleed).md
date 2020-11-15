@@ -141,7 +141,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Updated default map pool [[#18752](https://github.com/OpenRA/OpenRA/pull/18752)]:
   * Removed Avocado, Contra, Dead in Motion, Letters from Lexington, Plan B, The New Mandarins, Understanding Power, Desert Lakes, Winter's End, Frostways, Thawed Front, Tiberium Canopy, Twisted peak.
   * Added African Gambit, Badland Ridges, Desert Mandarins, Reaching Out, Tiberium Rift, Deserted Outpost, Master Alert, Fight Win Prevail, Master Of The Jungle Book, Desert Invasion, Tiberium Forest, Valley of Gold (6P), Anvil of War, Elysian Expanse, Armageddon.
-* Balance Changes [[#18273](https://github.com/OpenRA/OpenRA/pull/18273), [#18427](https://github.com/OpenRA/OpenRA/pull/18427), [#18654](https://github.com/OpenRA/OpenRA/pull/18654), [#18830](https://github.com/OpenRA/OpenRA/pull/18830)]:
+* Balance Changes [[#18273](https://github.com/OpenRA/OpenRA/pull/18273), [#18427](https://github.com/OpenRA/OpenRA/pull/18427), [#18654](https://github.com/OpenRA/OpenRA/pull/18654), [#18830](https://github.com/OpenRA/OpenRA/pull/18830)], [#18829](https://github.com/OpenRA/OpenRA/pull/18829):
   * Increased speed of the C17 transport plane.
   * Adjusted prices and build speeds of several units and structures to set a consistent relationship between cost and build time.
   * Reduced build speed penalty when low power to 150%.
@@ -153,7 +153,7 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Changed veterancy:
     * Rank 1 is awarded after destroying 250% value, now gives +25% firepower.
     * Rank 2 is awarded after destroying 500% value, now gives +25% health.
-    * Rank 3 (elite) is awarded after destroying 800% value, gives +25% speed, vision, range and self-healing.
+    * Rank 3 (elite) is awarded after destroying 750% value, gives +25% speed, vision, range and self-healing.
     * Veterancy icons are now visible to enemy players.
     * Destroying walls no longer gives experience.
   * Increased timers of Airstrike and superweapons.
