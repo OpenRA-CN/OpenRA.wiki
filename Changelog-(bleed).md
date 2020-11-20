@@ -195,6 +195,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Engine and Modding**
 
+* Fixed `TransformsIntoAircraft transforming on all orders`. [[#18821](https://github.com/OpenRA/OpenRA/pull/18821)]
 * Fixed `WithLandingCraftAnimation` opening on non-horizontal movement. [[#18455](https://github.com/OpenRA/OpenRA/pull/18455)]
 * Fixed `LeavesTrails` when out of bounds. [[#17965](https://github.com/OpenRA/OpenRA/pull/17965)]
 * Fixed potential crash in `AIUtils.IsAreaAvailable`. [[#18697](https://github.com/OpenRA/OpenRA/pull/18697)]
