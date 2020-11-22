@@ -229,6 +229,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed UPnP port forwarding requests when creating local games. [[#18700](https://github.com/OpenRA/OpenRA/pull/18700)]
 * Fixed an issue with AI air squads on isometric maps. [[#18710](https://github.com/OpenRA/OpenRA/pull/18710)]
 * Fixed free-of-charge repairing still costing credits. [[#18748](https://github.com/OpenRA/OpenRA/pull/18748)]
+* Fixed issues with file path resolving. [[#18844](https://github.com/OpenRA/OpenRA/pull/18844)]
 * Added inline node inclusion support to mod.yaml. [[#18591](https://github.com/OpenRA/OpenRA/pull/18591)]
 * Added dictionary support to `[ActorReference]`. [[#18572](https://github.com/OpenRA/OpenRA/pull/18572)]
 * Added a map reveal trait. [[#17718](https://github.com/OpenRA/OpenRA/pull/17718), [#18610](https://github.com/OpenRA/OpenRA/pull/18610)]
