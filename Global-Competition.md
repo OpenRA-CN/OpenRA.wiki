@@ -1,3 +1,11 @@
+**[The Dark Tournament III](https://forum.openra.net/viewtopic.php?f=85&t=21312)**
+* Support: Kaution
+* Version: release-20200503
+* Cast: [Kaution](https://www.twitch.tv/thekaution)
+* Players: 8
+* Prizes: €30 and a custom t-shirt
+* ![master](http://i.imgur.com/P1sxEnN.png) ![no](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/16px-Flag_of_Norway.svg.png) Morkel
+
 **[RA - July-September 2020, 2v2 Red Alert Team League (RATL) Season 1](https://forum.openra.net/viewtopic.php?f=85&t=21208)**
 * Support: i like men
 * Version: release-20200503
