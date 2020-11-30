@@ -100,6 +100,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a recoil animation to Gun Turrets. [[#18738](https://github.com/OpenRA/OpenRA/pull/18738)]
 * Added nuke flashes to the Demo Truck and crate nuke. [[#17284](https://github.com/OpenRA/OpenRA/pull/17284)]
 * Added visual inaccuracy to light weapons. [[#18712](https://github.com/OpenRA/OpenRA/pull/18712)]
+* Changed tech buildings to spawn 'cheaper' scientists, and as result more engineers. [[#18875](https://github.com/OpenRA/OpenRA/pull/18875)]
 * Changed target type setup in the YAML rules to be more forgiving against future changes. [[#18068](https://github.com/OpenRA/OpenRA/pull/18068), [#18307](https://github.com/OpenRA/OpenRA/pull/18307), [#18440](https://github.com/OpenRA/OpenRA/pull/18440)]
 * Changed fake building tags to be always visible (to self and allies). [[#17812](https://github.com/OpenRA/OpenRA/pull/17812)]
 * Changed the Chronosphere, Iron Curtain, Nuke Silo and Allied Tech Center to be infiltratable to reset the support power timer. [[#17783](https://github.com/OpenRA/OpenRA/pull/17783)]
