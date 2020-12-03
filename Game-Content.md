@@ -4,15 +4,19 @@ Automatic installation (recommended)
 On the first run the game will ask whether you want to download a stripped down version automatically as both the full motion video and music soundtrack are optional. For the full experience you should install the complete asset set from the original game CD.
 
 -----
-Red Alert and Tiberian Dawn have been released by EA Games as freeware. You can download the CD-Images:
+### Downloading Original Game CDs
+Red Alert and Tiberian Dawn have been released by EA Games as freeware. Download the CD-Images here:
 
-* [CNCNZ.com: Freeware Classic Command & Conquer Games](http://www.cncnz.com/features/freeware-classic-command-conquer-games/)
+TD + Covert Operations (3 files), Red Alert + Aftermath + Counterstrike (4 files), Tiberian Sun + Firestorm (1 file)
+* [CNCNZ.com](http://www.cncnz.com/features/freeware-classic-command-conquer-games/)
 
-* [EA.com: Download Red Alert for free!](http://web.archive.org/web/20080913232303/http://www.ea.com/redalert/news-detail.jsp?id=62)
-* [ppmsite.com RA95 mirror](http://www.ppmsite.com/forum/viewtopic.php?t=36408)
-
-* [ModDB.com: C&C: Gold Full Game](http://www.moddb.com/games/cc-gold/downloads/cc-gold-full-game)
-* [ppmsite.com C&C Gold mirror](http://www.ppmsite.com/forum/viewtopic.php?t=36407)
+Red Alert (no expansions)
+* [Archive - EA.com](http://web.archive.org/web/20080913232303/http://www.ea.com/redalert/news-detail.jsp?id=62) (2 files)
+* [ppmsite.com](http://www.ppmsite.com/forum/viewtopic.php?t=36408) 
+  
+Tiberian Dawn (no expansion)
+* [ModDB.com](http://www.moddb.com/games/cc-gold/downloads/cc-gold-full-game) (1 file)
+* [ppmsite.com](http://www.ppmsite.com/forum/viewtopic.php?t=36407) (2 files)
 
 Please keep in mind that the CD extracting algorithm is hard-coded to those CD-Images. Localized installation CDs and expansion packs will not work. The BitLocker drive encryption feature has been reported to cause issues with the CD detection, so try removing any encrypted external drives if you encounter problems. OpenRA can also copy the assets from the games installed via EA's Origin client.
 
