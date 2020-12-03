@@ -8,11 +8,11 @@ On the first run the game will ask whether you want to download a stripped down 
 Red Alert and Tiberian Dawn have been released by EA Games as freeware. Download the CD-Images here:
 
 TD + Covert Operations (3 files), Red Alert + Aftermath + Counterstrike (4 files), Tiberian Sun + Firestorm (1 file)
-* [CNCNZ.com](http://www.cncnz.com/features/freeware-classic-command-conquer-games/)
+* [CNCNZ.com](http://www.cncnz.com/features/freeware-classic-command-conquer-games/) (8 files)
 
 Red Alert (no expansions)
 * [Archive - EA.com](http://web.archive.org/web/20080913232303/http://www.ea.com/redalert/news-detail.jsp?id=62) (2 files)
-* [ppmsite.com](http://www.ppmsite.com/forum/viewtopic.php?t=36408) 
+* [ppmsite.com](http://www.ppmsite.com/forum/viewtopic.php?t=36408) (2 files)
   
 Tiberian Dawn (no expansion)
 * [ModDB.com](http://www.moddb.com/games/cc-gold/downloads/cc-gold-full-game) (1 file)
