@@ -24,7 +24,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed filters in the editor not being reset after selected text was removed. [[#18037](https://github.com/OpenRA/OpenRA/pull/18037)]
 * Fixed the public key being copied to the clipboard for already linked forum accounts. [[#18257](https://github.com/OpenRA/OpenRA/pull/18257)]
 * Fixed a crash in the attack logic. [[#17781](https://github.com/OpenRA/OpenRA/pull/17781)]
-* Fixed AttackMove moving units while targets are in range. [[#18549](https://github.com/OpenRA/OpenRA/pull/18549), [#18605](https://github.com/OpenRA/OpenRA/pull/18605)]
+* Fixed infantry and non-turreted vehicles not attacking immediately when Attack-moving or against moving targets. [[#18549](https://github.com/OpenRA/OpenRA/pull/18549), [#18605](https://github.com/OpenRA/OpenRA/pull/18605), [#18605](https://github.com/OpenRA/OpenRA/pull/18605), [#18885](https://github.com/OpenRA/OpenRA/pull/18885)]
 * Fixed map editor radar ignoring color from terrain. [[#18283](https://github.com/OpenRA/OpenRA/pull/18283)]
 * Fixed actors ending up in invalid power state when changing owner and state between ticks. [[#18303](https://github.com/OpenRA/OpenRA/pull/18303)]
 * Fixed a crash when calling an airstrike at the map edge. [[#18366](https://github.com/OpenRA/OpenRA/pull/18366)]
