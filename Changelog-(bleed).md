@@ -271,6 +271,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * Added an optional Actor parameter to `UnloadPassenger` in the Lua API. [[#18431](https://github.com/OpenRA/OpenRA/pull/18431)]
    * Added a damage parameter to the `Trigger.OnDamage` Lua API callback. [[#18323](https://github.com/OpenRA/OpenRA/pull/18323)]
    * Added actor experience to the Lua API. [[#18447](https://github.com/OpenRA/OpenRA/pull/18447)]
+   * Added `Player.HomeLocation`. [[#18890](https://github.com/OpenRA/OpenRA/pull/18890)]
    * Fixed `DisplaySystemMessage` displaying messages twice if they do not define a prefix. [[#18286](https://github.com/OpenRA/OpenRA/pull/18286)]
 * Trait Changes:
    * `Aircraft`: Added `LeaveMapAtClosestEdge` option for `IdleBehaviour` and `IdleSpeed`. [[#18320](https://github.com/OpenRA/OpenRA/pull/18320), [#18351](https://github.com/OpenRA/OpenRA/pull/18351)]
