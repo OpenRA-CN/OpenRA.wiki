@@ -17,6 +17,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed spies ignoring the target's faction. [[#17811](https://github.com/OpenRA/OpenRA/pull/17811)]
 * Fixed walls and delivery aircraft being included in player statistics assets value. [[#18592](https://github.com/OpenRA/OpenRA/pull/18592)]
 * Fixed aircraft not correctly staying on/re-entering map. [[#18108](https://github.com/OpenRA/OpenRA/pull/18108)]
+* Fixed infantry sometimes cancelling attack animation prematurely. [[#18893](https://github.com/OpenRA/OpenRA/pull/18893)]
 * Fixed airstrike and paratrooper powers not removing cameras at the map edge. [[#18294](https://github.com/OpenRA/OpenRA/pull/18294)]
 * Fixed unit repair/resupply orders not displaying target lines correctly [[#18141](https://github.com/OpenRA/OpenRA/pull/18141), [#18159](https://github.com/OpenRA/OpenRA/pull/18159)]
 * Fixed actors improperly updating power state when added to the world. [[#18457](https://github.com/OpenRA/OpenRA/pull/18457)]
