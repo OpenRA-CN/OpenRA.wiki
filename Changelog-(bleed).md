@@ -144,6 +144,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed some weapons not being able to force-fire on water. [[#18066](https://github.com/OpenRA/OpenRA/pull/18066), [#18128](https://github.com/OpenRA/OpenRA/pull/18128)]
 * Fixed turreted defenses always realigning their turret when idle. [[#18679](https://github.com/OpenRA/OpenRA/pull/18679)]
 * Fixed turret facings sometimes break during the buildup animation. [[#18738](https://github.com/OpenRA/OpenRA/pull/18738)]
+* Fixed SAM Site facings being reset when damaged while closed. [[#18903](https://github.com/OpenRA/OpenRA/pull/18903)]
 * Changed Oil Derricks to only show money indicators when captured. [[#18682](https://github.com/OpenRA/OpenRA/pull/18682)]
 * Updated default map pool [[#18752](https://github.com/OpenRA/OpenRA/pull/18752)]:
   * Removed Avocado, Contra, Dead in Motion, Letters from Lexington, Plan B, The New Mandarins, Understanding Power, Desert Lakes, Winter's End, Frostways, Thawed Front, Tiberium Canopy, Twisted peak.
