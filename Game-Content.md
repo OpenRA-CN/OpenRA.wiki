@@ -3,6 +3,8 @@ Automatic installation (recommended)
 
 On the first run the game will ask whether you want to download a stripped down version automatically as both the full motion video and music soundtrack are optional. For the full experience you should install the complete asset set from the original game CD.
 
+OpenRA can automatically copy this additional content if you have the original games installed via C&C The Ultimate Collection on Origin (Windows only), or insert/mount a CD/DVD/disc image of the original freeware or The First Decade releases. Open "Manage Content" from the main game menu and press the "Detect Disc or Installation" button.
+
 -----
 ### Downloading Original Game CDs
 Red Alert and Tiberian Dawn have been released by EA Games as freeware. Download the CD-Images here:
