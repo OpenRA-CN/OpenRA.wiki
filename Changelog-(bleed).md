@@ -8,6 +8,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for Discord Rich Presence. [[#17847](https://github.com/OpenRA/OpenRA/pull/17847), [#18469](https://github.com/OpenRA/OpenRA/pull/18469), [#18547](https://github.com/OpenRA/OpenRA/pull/18547)]
 * Added the ability to right click on spawn points in the server lobby to disable them. [[#18425](https://github.com/OpenRA/OpenRA/pull/18425), [#18823](https://github.com/OpenRA/OpenRA/pull/18823)]
 * Added support for server-side replay recording. [[#17578](https://github.com/OpenRA/OpenRA/pull/17578), [#18672](https://github.com/OpenRA/OpenRA/pull/18672), [#18696](https://github.com/OpenRA/OpenRA/pull/18696), [#18715](https://github.com/OpenRA/OpenRA/pull/18715)]
+* Added DisplayFaction details to the replay metadata. [[#18874](https://github.com/OpenRA/OpenRA/pull/18874)]
 * Added an option for overriding duplicate hotkeys in the settings dialog. [[#17666](https://github.com/OpenRA/OpenRA/pull/17666)]
 * Added support for the macOS Dark appearance. [[#18837](https://github.com/OpenRA/OpenRA/pull/18837)]
 * Added IPv6 support for server and direct connect. [[#18026](https://github.com/OpenRA/OpenRA/pull/18026)]
