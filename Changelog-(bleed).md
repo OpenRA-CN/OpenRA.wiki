@@ -40,6 +40,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed several issues with vibility for players that have become spectators after losing (or winning) a game. [[#18772](https://github.com/OpenRA/OpenRA/pull/18772)]
 * Fixed infantry moving to the top-left instead of the center of a cell after being produced. [[#18879](https://github.com/OpenRA/OpenRA/pull/18879)]
 * Fixed vehicle turrets not rotating with their body as they turn. [[#18418](https://github.com/OpenRA/OpenRA/pull/18418), [#18679](https://github.com/OpenRA/OpenRA/pull/18679), [#18738](https://github.com/OpenRA/OpenRA/pull/18738), [#18903](https://github.com/OpenRA/OpenRA/pull/18903)]
+* Fixed restart sometimes freezing the game on a black screen. [[#18902](https://github.com/OpenRA/OpenRA/pull/18902)]
 * Changed the default UPnP device discovery timeout from 1 to 5 seconds. [[#18216](https://github.com/OpenRA/OpenRA/pull/18216)]
 * Changed the GameOverDelay for missions from 1.5 to 3 seconds. [[#18369](https://github.com/OpenRA/OpenRA/pull/18369)]
 * Changed infantry to always turn in place instead of moving in a curve. [[#18293](https://github.com/OpenRA/OpenRA/pull/18293)]
