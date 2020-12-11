@@ -239,7 +239,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Replaced `DecorationPosition` with mod-defined string ids. [[#18521](https://github.com/OpenRA/OpenRA/pull/18521)]
 * Reworked sequence linting. [[#18514](https://github.com/OpenRA/OpenRA/pull/18514)]
 * Unified the BotDebug prefixes. [[#18420](https://github.com/OpenRA/OpenRA/pull/18420)]
-* Changed internal "player stance" terminology to "player relationship". [[#18677](https://github.com/OpenRA/OpenRA/pull/18677), [#18904](https://github.com/OpenRA/OpenRA/pull/18904)]
+* Changed internal "player stance(s)" terminology to "player relationship(s)". [[#18677](https://github.com/OpenRA/OpenRA/pull/18677), [#18678](https://github.com/OpenRA/OpenRA/pull/18678), [#18904](https://github.com/OpenRA/OpenRA/pull/18904)]
 * Weapon Changes:
    * Fixed `ChangeOwnerWarhead` ignoring `InvalidTargets`. [[#17976](https://github.com/OpenRA/OpenRA/pull/17976)]
    * Added `BounceSound` support to `Bullet` projectile. [[#18133](https://github.com/OpenRA/OpenRA/pull/18133)]
