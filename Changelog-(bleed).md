@@ -18,7 +18,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed several graphical issues when playing campaign videos. [[#18623](https://github.com/OpenRA/OpenRA/pull/18623), [#18369](https://github.com/OpenRA/OpenRA/pull/18369), [#18661](https://github.com/OpenRA/OpenRA/pull/18661)]
 * Fixed non-functional AI bots in multiplayer games if the Game Admin role is tranferred between players. [[#18184](https://github.com/OpenRA/OpenRA/pull/18184)]
 * Fixed an issue that could cause aircraft to be lost outside the map. [[#18108](https://github.com/OpenRA/OpenRA/pull/18108)]
-* Fixed infantry sometimes cancelling attack animation prematurely. [[#18893](https://github.com/OpenRA/OpenRA/pull/18893)]
+* Fixed infantry sometimes cancelling attack animation prematurely. [[#18893](https://github.com/OpenRA/OpenRA/pull/18893), [#18913](https://github.com/OpenRA/OpenRA/pull/18913)]
 * Fixed an issue that could give a player permanent vision at the edge of the map when using an airstrike or paratrooper support power. [[#18294](https://github.com/OpenRA/OpenRA/pull/18294)]
 * Fixed the viewport moving to an incorrect position when jumping to a control group that contains units inside a transport. [[#18076](https://github.com/OpenRA/OpenRA/pull/18076)]
 * Fixed authentication key being copied to the clipboard at game start for user accounts that have already been linked with the OpenRA forum. [[#18257](https://github.com/OpenRA/OpenRA/pull/18257)]
