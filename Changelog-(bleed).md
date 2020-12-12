@@ -108,6 +108,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed Nod vehicles not being refunded if the Airstrip is destroyed while the plane is inbound. [[#18599](https://github.com/OpenRA/OpenRA/pull/18599)]
 * Fixed selling an Airstrip during delivery preventing the building from being sold or captured. [[#18896](https://github.com/OpenRA/OpenRA/pull/18896)]
 * Fixed missing death animation for visceroids. [[#18421](https://github.com/OpenRA/OpenRA/pull/18421)]
+* Fixed Civilians wandering onto Tiberium by themselves. [[#18912](https://github.com/OpenRA/OpenRA/pull/18912)]
 * Changed Oil Derricks to only show money indicators when captured by a player. [[#18682](https://github.com/OpenRA/OpenRA/pull/18682)]
 * Improved weapon visual effects for several units/weapons. [[#18629](https://github.com/OpenRA/OpenRA/pull/18629), [#18712](https://github.com/OpenRA/OpenRA/pull/18712), [#18738](https://github.com/OpenRA/OpenRA/pull/18738)]
 * Mission fixes and additions:
