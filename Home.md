@@ -31,9 +31,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 
 ### Status
 * [OpenHub Code Metrics](https://www.openhub.net/p/openra) ![OpenHub badge](https://www.openhub.net/p/openra/widgets/project_thin_badge?format=gif&ref=Thin+badge)
-* [Travis CI Build Status](https://travis-ci.org/OpenRA/OpenRA) ![Travis CI build status](https://travis-ci.org/OpenRA/OpenRA.svg?branch=bleed)
-* [AppVeyor CI Build Status](https://ci.appveyor.com/project/OpenRA/OpenRA) ![AppVeyor build status](https://ci.appveyor.com/api/projects/status/axc9k6jd25ej2o4w?svg=true)
-* [Coverity Scan](https://scan.coverity.com/projects/3650) ![Coverity Scan Build Status](https://scan.coverity.com/projects/3650/badge.svg)
+* [GitHub Actions](https://github.com/OpenRA/OpenRA/actions) ![Continuous Integration](https://github.com/OpenRA/OpenRA/workflows/Continuous%20Integration/badge.svg)
 
 ## Guides
 * [[Playing the game]] - Learn the basics of gameplay
