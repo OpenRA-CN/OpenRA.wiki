@@ -2,3 +2,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Development Branch**
 -------------------------
+
+**Engine and Modding**
+
+* Removed unused code from .aud reader. [[#18911](https://github.com/OpenRA/OpenRA/pull/18911)]
