@@ -3,6 +3,11 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Development Branch**
 -------------------------
 
+**General improvements**
+
+* Removed unnecessary chrome yaml declarations. [[#18436](https://github.com/OpenRA/OpenRA/pull/18436)]
+
+
 **Engine and Modding**
 
 * Removed unused code from .aud reader. [[#18911](https://github.com/OpenRA/OpenRA/pull/18911)]
