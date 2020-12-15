@@ -10,4 +10,5 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Engine and Modding**
 
+* Added a loader for MEG V3 files. [[#18443](https://github.com/OpenRA/OpenRA/pull/18443)]
 * Removed unused code from .aud reader. [[#18911](https://github.com/OpenRA/OpenRA/pull/18911)]
