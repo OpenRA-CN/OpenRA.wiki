@@ -246,6 +246,10 @@ Disable legacy OpenGL 2.1 support.
 
 **Default value:** False
 
+```yaml
+Graphics:
+	DisableLegacyGL: False
+```
 ### VideoDisplay
 Display index to use in a multi-monitor fullscreen setup.
 
