@@ -241,6 +241,11 @@ Disable operating-system provided cursor rendering.
 Graphics: 
 	DisableHardwareCursors: False
 ```
+### DisableLegacyGL
+Disable legacy OpenGL 2.1 support.
+
+**Default value:** False
+
 ### VideoDisplay
 Display index to use in a multi-monitor fullscreen setup.
 
@@ -257,7 +262,7 @@ Modern: OpenGL Core Profile 3.2 or greater.
 
 Embedded: OpenGL ES 3.0 or greater.
 
-Legacy: OpenGL 2.1 with framebuffer_object extension.
+Legacy: OpenGL 2.1 with framebuffer_object extension (requires DisableLegacyGL: False).
 
 **Default Value:** Modern
 
