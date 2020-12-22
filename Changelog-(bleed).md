@@ -9,6 +9,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 
 **Map Editor**
+
 * Fixed invalid tiles being saved to disk. [[#18927](https://github.com/OpenRA/OpenRA/pull/18927)]
 
 
@@ -17,3 +18,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a loader for MEG V3 files. [[#18443](https://github.com/OpenRA/OpenRA/pull/18443)]
 * Added a lint check for invalid tile definitions. [[#18927](https://github.com/OpenRA/OpenRA/pull/18927)]
 * Removed unused code from .aud reader. [[#18911](https://github.com/OpenRA/OpenRA/pull/18911)]
+
+**Packaging**
+
+* Switched Windows releases to .NET 5. [[#18947](https://github.com/OpenRA/OpenRA/pull/18947)]
