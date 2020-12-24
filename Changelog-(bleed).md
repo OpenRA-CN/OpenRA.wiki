@@ -6,6 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **General improvements**
 
 * Removed unnecessary chrome yaml declarations. [[#18436](https://github.com/OpenRA/OpenRA/pull/18436)]
+* Performance improvements. [[#18792](https://github.com/OpenRA/OpenRA/pull/18792)]
 
 **Dune 2000**
 
