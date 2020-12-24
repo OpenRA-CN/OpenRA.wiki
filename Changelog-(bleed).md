@@ -7,6 +7,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Removed unnecessary chrome yaml declarations. [[#18436](https://github.com/OpenRA/OpenRA/pull/18436)]
 
+**Dune 2000**
+
+* Changed "Battlefield Control" label for system messages to "Mentat". [[#18044](https://github.com/OpenRA/OpenRA/pull/18044)]
+
 
 **Map Editor**
 
