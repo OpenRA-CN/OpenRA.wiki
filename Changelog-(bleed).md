@@ -25,6 +25,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved support for zip files created by external tools. [[#18945](https://github.com/OpenRA/OpenRA/pull/18945)]
 * Improved performance of `BlankLoadScreen`. [[#18895](https://github.com/OpenRA/OpenRA/pull/18895)]
 * Improved error handling for aud files with unsupported compression modes. [[#18911](https://github.com/OpenRA/OpenRA/pull/18911), [#18937](https://github.com/OpenRA/OpenRA/pull/18937)]
+* Trait Changes:
+   * `ActorSpawnManager`: Added random range support to `SpawnInterval`. [[#18794](https://github.com/OpenRA/OpenRA/pull/18794)]
 
 **Packaging**
 
