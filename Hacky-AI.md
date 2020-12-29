@@ -36,4 +36,4 @@ However, all improvements and tweaks should follow code style standards and [[AI
 
 * (Optionally) adhere to a strict build order for improved efficiency on say money maps
 
-* Use iron curtain and crono shift in some easy way. (defensive iron curtain, crono shift enemy harvesters into base defenses)  
+* Use iron curtain and Chronoshift in some easy way. (defensive iron curtain, crono shift enemy harvesters into base defenses)  
