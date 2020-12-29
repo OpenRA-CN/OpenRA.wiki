@@ -6,6 +6,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Red Alert**
 
 * Added map Oil Spill. [[#18934](https://github.com/OpenRA/OpenRA/pull/18934)]
+* Corrected Shock Trooper move and select voices. [[#18967](https://github.com/OpenRA/OpenRA/pull/18967)]
 
 **Tiberian Dawn**
 
