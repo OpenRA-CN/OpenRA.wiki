@@ -7,7 +7,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Added map Oil Spill. [[#18934](https://github.com/OpenRA/OpenRA/pull/18934)]
 * Fixed a performance bug in the Exodus mission. [[#18979](https://github.com/OpenRA/OpenRA/pull/18979)]
-* Corrected Shock Trooper move and select voices. [[#18967](https://github.com/OpenRA/OpenRA/pull/18967)]
+* Fixed missing/incorrect Shock Trooper and Mechanic voices. [[#18967](https://github.com/OpenRA/OpenRA/pull/18967), [#18964](https://github.com/OpenRA/OpenRA/pull/18964)]
 
 **Tiberian Dawn**
 
