@@ -11,7 +11,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 **Tiberian Dawn**
 
-* Corrected the Medium Tank firing sound. [[#18960](https://github.com/OpenRA/OpenRA/pull/18960)]
+* Fixed several incorrect explosion/firing sound effects. [[#18960](https://github.com/OpenRA/OpenRA/pull/18960), [#18977](https://github.com/OpenRA/OpenRA/pull/18977)]
 
 **Packaging**
 
