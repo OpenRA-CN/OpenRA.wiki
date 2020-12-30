@@ -13,6 +13,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed several incorrect explosion/firing sound effects. [[#18960](https://github.com/OpenRA/OpenRA/pull/18960), [#18977](https://github.com/OpenRA/OpenRA/pull/18977)]
 
+**Engine and Modding**
+
+* Fixed wrong VS code launch configurations. [[#18954](https://github.com/OpenRA/OpenRA/pull/18954)]
+
 **Packaging**
 
 * Fixed an incorrect comment in `install_assemblies_mono`. [[#18953](https://github.com/OpenRA/OpenRA/pull/18953)]
