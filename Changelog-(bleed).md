@@ -36,4 +36,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Packaging**
 
-* Switched Windows releases to .NET 5. [[#18947](https://github.com/OpenRA/OpenRA/pull/18947)]
+* Switched Windows releases to .NET 5. [[#18947](https://github.com/OpenRA/OpenRA/pull/18947), [#17989](https://github.com/OpenRA/OpenRA/pull/17989)]
