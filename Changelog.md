@@ -15,8 +15,9 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 **Engine and Modding**
 
-* Fixed wrong VS code launch configurations. [[#18954](https://github.com/OpenRA/OpenRA/pull/18954)]
+* Fixed wrong VS Code launch configurations. [[#18954](https://github.com/OpenRA/OpenRA/pull/18954)]
 * Fixed checks on Windows not reporting errors properly. [[#18963](https://github.com/OpenRA/OpenRA/pull/18963)]
+* Added a friendly description for optional types to the trait documentation. [[#18991](https://github.com/OpenRA/OpenRA/pull/18991)]
 
 **Packaging**
 
