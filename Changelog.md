@@ -6,6 +6,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **General Improvements**
 
 * Fixed that rally point lines were drawn from exit cell instead of spawn position. [[#18987](https://github.com/OpenRA/OpenRA/pull/18987)]
+* Fixed exit priority ordering. [[#18988](https://github.com/OpenRA/OpenRA/pull/18988)]
 
 **Map Editor**
 
