@@ -3,6 +3,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Upcoming Playtest**
 -------------------------
 
+**General Improvements**
+
+* Fixed that rally point lines were drawn from exit cell instead of spawn position. [[#18987](https://github.com/OpenRA/OpenRA/pull/18987)]
+
 **Map Editor**
 
 * Fixed that editor would add `Health: 100` to actors when saving map. [[#18989](https://github.com/OpenRA/OpenRA/pull/18989)]
