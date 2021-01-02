@@ -3,6 +3,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Upcoming Playtest**
 -------------------------
 
+**Map Editor**
+
+* Fixed that editor would add `Health: 100` to actors when saving map. [[#18989](https://github.com/OpenRA/OpenRA/pull/18989)]
+
 **Red Alert**
 
 * Added map Oil Spill. [[#18934](https://github.com/OpenRA/OpenRA/pull/18934)]
