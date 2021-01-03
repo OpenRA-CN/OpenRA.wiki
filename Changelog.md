@@ -37,6 +37,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Packaging**
 
 * Fixed an incorrect comment in `install_assemblies_mono`. [[#18953](https://github.com/OpenRA/OpenRA/pull/18953)]
+* Fixed Nuget error `NU1101: Unable to find package`. [[#18968](https://github.com/OpenRA/OpenRA/pull/18968)]
 
 **Playtest 20201213**
 -------------------------
