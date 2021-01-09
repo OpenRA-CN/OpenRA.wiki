@@ -27,6 +27,15 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed several incorrect explosion/firing sound effects. [[#18960](https://github.com/OpenRA/OpenRA/pull/18960), [#18977](https://github.com/OpenRA/OpenRA/pull/18977)]
 * Fixed SAM Sites changing state while powered down. [[#18996](https://github.com/OpenRA/OpenRA/pull/18996)]
+* Fixed that Commandos could target visceroids despite dealing no damage. [[#19017](https://github.com/OpenRA/OpenRA/pull/19017)]
+* Balance changes [[#19017](https://github.com/OpenRA/OpenRA/pull/19017)]
+  * Bike: Reload Delay 50 -> 60
+  * Apache: Health 12000 -> 12500
+  * APC: AA Light Damage: 140 -> 125, Turn Speed: 20 -> 28
+  * Apache: Wood Damage: 50 -> 75
+  * Stealth Tank: Cost 1000 -> 900
+  * Visceroid: Wood -> Light Armor, Health: 30000 -> 40000
+  * Changed husks to be less vulnerable to weapon damage
 
 **Engine and Modding**
 
