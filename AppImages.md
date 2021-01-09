@@ -19,7 +19,7 @@ OpenRA versions `20190314` and earlier require a system installation of `mono`, 
 | Distribution | Package name |
 | ------------ | ------------ |
 | Debian or Ubuntu-based                     | `mono-complete`   |
-| RPM-based (e.g. Fedora, Mageia, openSUSE)  | `mono-devel`      |
+| RPM-based (e.g. Fedora, Mageia, openSUSE)  | `mono-complete`      |
 | Solus                                      | `mono-devel`      |
 | Void Linux                                 | `mono`            |
 | Arch Linux and derivatives (e.g. Manjaro)  | `mono`            |
