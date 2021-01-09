@@ -1,1 +1,1 @@
-**[openra.net](http://openra.net)** - [bugs.openra.net](http://bugs.openra.net) - [docs.openra.net](http://docs.openra.net) - [logs.openra.net](http://logs.openra.net) - [resource.openra.net](http://resource.openra.net) - *[wiki.openra.net](http://wiki.openra.net)*
+**[openra.net](https://openra.net)** - [bugs.openra.net](http://bugs.openra.net) - [docs.openra.net](https://docs.openra.net) - [logs.openra.net](https://logs.openra.net) - [resource.openra.net](https://resource.openra.net) - *[wiki.openra.net](https://wiki.openra.net)*
