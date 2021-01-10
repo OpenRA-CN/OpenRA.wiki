@@ -7,6 +7,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed that rally point lines were drawn from exit cell instead of spawn position. [[#18987](https://github.com/OpenRA/OpenRA/pull/18987)]
 * Fixed exit priority ordering. [[#18988](https://github.com/OpenRA/OpenRA/pull/18988)]
+* Fixed a potential crash related to production on capture. [[#19009](https://github.com/OpenRA/OpenRA/pull/19009)]
 * Fixed a crash when a non-admin player tried to switch maps in the lobby. [[#18984](https://github.com/OpenRA/OpenRA/pull/18984)]
 * Added a setting to pause the shellmap. [[#18973](https://github.com/OpenRA/OpenRA/pull/18973)]
 * Changed AI bot `AttackMove` orders to be grouped. [[#19005](https://github.com/OpenRA/OpenRA/pull/19005)]
