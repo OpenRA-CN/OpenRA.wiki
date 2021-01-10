@@ -52,6 +52,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed an incorrect comment in `install_assemblies_mono`. [[#18953](https://github.com/OpenRA/OpenRA/pull/18953)]
 * Fixed Nuget error `NU1101: Unable to find package`. [[#18968](https://github.com/OpenRA/OpenRA/pull/18968)]
 * Fixed a reference to an outdated SDL 2 nuget package. [[#19004](https://github.com/OpenRA/OpenRA/pull/19004)]
+* Fixed itch deployment downloading from the wrong URL. [[#19022](https://github.com/OpenRA/OpenRA/pull/19022)]
 
 **Playtest 20201213**
 -------------------------
