@@ -31,6 +31,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved error handling for aud files with unsupported compression modes. [[#18911](https://github.com/OpenRA/OpenRA/pull/18911), [#18937](https://github.com/OpenRA/OpenRA/pull/18937)]
 * Removed the MiniYaml based translation system. [[#18959](https://github.com/OpenRA/OpenRA/pull/18959)]
 * Removed highlight, disabled, and iron curtain palettes. [[#18550](https://github.com/OpenRA/OpenRA/pull/18550)]
+* Removed hard-coded .vqa assumptions from the engine. [[#18773](https://github.com/OpenRA/OpenRA/pull/18773)]
 * Trait Changes:
    * `ActorSpawnManager`: Added random range support to `SpawnInterval`. [[#18794](https://github.com/OpenRA/OpenRA/pull/18794)]
    * Renamed `SpawnMPUnits` to `SpawnStartingUnits`, `MPStartUnits` to `StartingUnits`, `MPStartLocations` to `MapStartingLocations`, and `CreateMPPlayers` to `CreateMapPlayers`. [[#18836](https://github.com/OpenRA/OpenRA/pull/18836)]
