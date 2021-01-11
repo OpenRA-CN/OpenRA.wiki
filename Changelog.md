@@ -48,6 +48,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed wrong VS Code launch configurations. [[#18954](https://github.com/OpenRA/OpenRA/pull/18954)]
 * Fixed checks on Windows not reporting errors properly. [[#18963](https://github.com/OpenRA/OpenRA/pull/18963)]
 * Added a friendly description for optional types to the trait documentation. [[#18991](https://github.com/OpenRA/OpenRA/pull/18991)]
+* Added death types support to the Lua `Kill()` API. [[#19038](https://github.com/OpenRA/OpenRA/pull/19038)]
 * Switched `make.ps1` to downloading from our GeoIP data mirror. [[#19031](https://github.com/OpenRA/OpenRA/pull/19031)]
 
 **Packaging**
