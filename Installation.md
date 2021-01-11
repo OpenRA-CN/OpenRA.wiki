@@ -1,4 +1,6 @@
-⇩ Download the latest installer from the [official website](http://www.openra.net/download)
+[<img align="right" src="https://repology.org/badge/vertical-allrepos/openra.svg">](https://repology.org/metapackage/openra)
+
+**⇩ Download the latest installer from the [official website](http://www.openra.net/download)**
 
 The installer will fetch everything else you need. If you have trouble, check our [FAQ](FAQ).
 
