@@ -31,7 +31,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 **Tiberian Dawn**
 
-* Fixed several incorrect explosion/firing sound effects. [[#18960](https://github.com/OpenRA/OpenRA/pull/18960), [#18977](https://github.com/OpenRA/OpenRA/pull/18977)]
+* Fixed several incorrect explosion/firing sound effects. [[#18960](https://github.com/OpenRA/OpenRA/pull/18960), [#18972](https://github.com/OpenRA/OpenRA/pull/18972), [#18977](https://github.com/OpenRA/OpenRA/pull/18977)]
 * Fixed SAM Sites changing state while powered down. [[#18996](https://github.com/OpenRA/OpenRA/pull/18996)]
 * Fixed that Commandos could target visceroids despite dealing no damage. [[#19017](https://github.com/OpenRA/OpenRA/pull/19017)]
 * Balance changes [[#19017](https://github.com/OpenRA/OpenRA/pull/19017)]
