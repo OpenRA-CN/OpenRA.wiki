@@ -43,6 +43,9 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * Visceroid: Wood -> Light Armor, Health: 30000 -> 40000
   * Changed husks to be less vulnerable to weapon damage
 
+**Dune 2000**
+* Fixed incorrect sound effects for building power down/up and radar. [[#19051](https://github.com/OpenRA/OpenRA/pull/19051)]
+
 **Engine and Modding**
 
 * Fixed wrong VS Code launch configurations. [[#18954](https://github.com/OpenRA/OpenRA/pull/18954)]
