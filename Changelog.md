@@ -63,7 +63,9 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed a reference to an outdated SDL 2 nuget package. [[#19004](https://github.com/OpenRA/OpenRA/pull/19004)]
 * Fixed itch deployment downloading from the wrong URL. [[#19022](https://github.com/OpenRA/OpenRA/pull/19022)]
 * Fixed apt metadata not getting updated before installing dependencies. [[#19041](https://github.com/OpenRA/OpenRA/pull/19041)]
-* Fixed several issues with Linux packaging. [[#19006](https://github.com/OpenRA/OpenRA/pull/19006)]
+* Fixed `DESTDIR` being not properly implemented regarding Linux packaging. [[#19006](https://github.com/OpenRA/OpenRA/pull/19006)]
+* Fixed AppStream metadata using deprecated folder and filename. [[#19006](https://github.com/OpenRA/OpenRA/pull/19006)]
+* Fixed `make check` ignoring ?TARGETPLATFORM? override. [[#19057](https://github.com/OpenRA/OpenRA/pull/19057)]
 
 **Playtest 20201213**
 -------------------------
