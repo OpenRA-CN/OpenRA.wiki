@@ -43,6 +43,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Trait Changes:
    * `ActorSpawnManager`: Added random range support to `SpawnInterval`. [[#18794](https://github.com/OpenRA/OpenRA/pull/18794)]
    * Renamed `SpawnMPUnits` to `SpawnStartingUnits`, `MPStartUnits` to `StartingUnits`, `MPStartLocations` to `MapStartingLocations`, and `CreateMPPlayers` to `CreateMapPlayers`. [[#18836](https://github.com/OpenRA/OpenRA/pull/18836)]
+   * Added condition support to `Contrail`. [[#19076](https://github.com/OpenRA/OpenRA/pull/19076)]
 
 **Packaging**
 
