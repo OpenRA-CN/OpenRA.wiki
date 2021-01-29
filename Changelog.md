@@ -11,6 +11,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed support power cursors not resetting when power cannot be activated. [[#19032](https://github.com/OpenRA/OpenRA/pull/19032)]
 * Fixed a crash when a non-admin player tried to switch maps in the lobby. [[#18984](https://github.com/OpenRA/OpenRA/pull/18984)]
 * Fixed auto targeting issues with frozen actors. [[#19030](https://github.com/OpenRA/OpenRA/pull/19030)]
+* Fixed bot-controlled aircraft stalling above cloaked targets. [[#19036](https://github.com/OpenRA/OpenRA/pull/19036)]
 * Added a per-player handicap option to the lobby in all mods. [[#18971](https://github.com/OpenRA/OpenRA/pull/18971), [#19083](https://github.com/OpenRA/OpenRA/pull/19083)]
 * Added a setting to pause the shellmap. [[#18973](https://github.com/OpenRA/OpenRA/pull/18973)]
 * Added map and server name to Discord details. [[#19010](https://github.com/OpenRA/OpenRA/pull/19010)]
