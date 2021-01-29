@@ -27,6 +27,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Added map Oil Spill. [[#18934](https://github.com/OpenRA/OpenRA/pull/18934)]
 * Added Aftermath mission Shock Therapy. [[#18943](https://github.com/OpenRA/OpenRA/pull/18943)]
+* Reduced Tanya fire rate and polished fire animation. [[#19064](https://github.com/OpenRA/OpenRA/pull/19064)]
 * Fixed a performance bug in the Exodus mission. [[#18979](https://github.com/OpenRA/OpenRA/pull/18979)]
 * Fixed missing/incorrect Shock Trooper and Mechanic voices. [[#18967](https://github.com/OpenRA/OpenRA/pull/18967), [#18964](https://github.com/OpenRA/OpenRA/pull/18964)]
 * Fixed the country palette remap for mission: [[#18950](https://github.com/OpenRA/OpenRA/pull/18950)]
@@ -60,6 +61,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed checks on Windows not reporting errors properly. [[#18963](https://github.com/OpenRA/OpenRA/pull/18963)]
 * Added a friendly description for optional types to the trait documentation. [[#18991](https://github.com/OpenRA/OpenRA/pull/18991)]
 * Added death types support to the Lua `Kill()` API. [[#19038](https://github.com/OpenRA/OpenRA/pull/19038)]
+* Added support for burst-specific infantry attack animations. [[#19064](https://github.com/OpenRA/OpenRA/pull/19064)]
 * Changed `make.ps1` clean to suppress error messages. [[#19085](https://github.com/OpenRA/OpenRA/pull/19085)]
 * Switched `make.ps1` to downloading from our GeoIP data mirror. [[#19031](https://github.com/OpenRA/OpenRA/pull/19031)]
 
