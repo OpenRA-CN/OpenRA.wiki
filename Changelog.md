@@ -57,6 +57,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed incorrect sound effects for building power down/up and radar. [[#19051](https://github.com/OpenRA/OpenRA/pull/19051)]
 * Fixed bugs caused by Sardarkaurs using wrong weapons. [[#19061](https://github.com/OpenRA/OpenRA/pull/19061)]
+* Fixed Concrete being placed on invalid terrain. [[#19100](https://github.com/OpenRA/OpenRA/pull/19100)]
 
 **Engine and Modding**
 
