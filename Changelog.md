@@ -30,6 +30,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Reduced Tanya fire rate and polished fire animation. [[#19064](https://github.com/OpenRA/OpenRA/pull/19064)]
 * Fixed a performance bug in the Exodus mission. [[#18979](https://github.com/OpenRA/OpenRA/pull/18979)]
 * Fixed missing/incorrect Shock Trooper and Mechanic voices. [[#18967](https://github.com/OpenRA/OpenRA/pull/18967), [#18964](https://github.com/OpenRA/OpenRA/pull/18964)]
+* Fixed too-fast infantry death animations. [[#19096](https://github.com/OpenRA/OpenRA/pull/19096)]
 * Fixed the country palette remap for mission: [[#18950](https://github.com/OpenRA/OpenRA/pull/18950)]
   * `Fall of Greece 1: Personal War`
   * `Siberian Conflict 1: Fresh Tracks`
