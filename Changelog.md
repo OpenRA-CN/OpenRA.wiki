@@ -76,6 +76,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed `DESTDIR` being not properly implemented regarding Linux packaging. [[#19006](https://github.com/OpenRA/OpenRA/pull/19006)]
 * Fixed AppStream metadata using deprecated folder and filename. [[#19006](https://github.com/OpenRA/OpenRA/pull/19006)]
 * Fixed `make check` ignoring ?TARGETPLATFORM? override. [[#19057](https://github.com/OpenRA/OpenRA/pull/19057)]
+* Restored the missing versioned source code package. [[#18999](https://github.com/OpenRA/OpenRA/pull/18999)]
 
 **Playtest 20201213**
 -------------------------
