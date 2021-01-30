@@ -29,6 +29,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Added map Oil Spill. [[#18934](https://github.com/OpenRA/OpenRA/pull/18934)]
 * Added Aftermath mission Shock Therapy. [[#18943](https://github.com/OpenRA/OpenRA/pull/18943)]
 * Reduced Tanya fire rate and polished fire animation. [[#19064](https://github.com/OpenRA/OpenRA/pull/19064)]
+* Removed civilians spawning from civilian buildings to avoid mission bugs. [[#19069](https://github.com/OpenRA/OpenRA/pull/19069)]
 * Fixed a performance bug in the Exodus mission. [[#18979](https://github.com/OpenRA/OpenRA/pull/18979)]
 * Fixed missing/incorrect Shock Trooper and Mechanic voices. [[#18967](https://github.com/OpenRA/OpenRA/pull/18967), [#18964](https://github.com/OpenRA/OpenRA/pull/18964)]
 * Fixed too-fast infantry death animations. [[#19096](https://github.com/OpenRA/OpenRA/pull/19096)]
