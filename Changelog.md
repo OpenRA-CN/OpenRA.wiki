@@ -80,6 +80,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed AppStream metadata using deprecated folder and filename. [[#19006](https://github.com/OpenRA/OpenRA/pull/19006)]
 * Fixed `make check` ignoring ?TARGETPLATFORM? override. [[#19057](https://github.com/OpenRA/OpenRA/pull/19057)]
 * Restored the missing versioned source code package. [[#18999](https://github.com/OpenRA/OpenRA/pull/18999)]
+* Removed obsolete `docs` target in the Windows make script. [[#19102](https://github.com/OpenRA/OpenRA/pull/19102)]
+
 
 **Playtest 20201213**
 -------------------------
