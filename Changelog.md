@@ -5,34 +5,32 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 **General Improvements**
 
-* Fixed that rally point lines were drawn from exit cell instead of spawn position. [[#18987](https://github.com/OpenRA/OpenRA/pull/18987)]
-* Fixed exit priority ordering. [[#18988](https://github.com/OpenRA/OpenRA/pull/18988)]
-* Fixed a potential crash related to production on capture. [[#19009](https://github.com/OpenRA/OpenRA/pull/19009)]
-* Fixed a potential crash in the lobby. [[#19000](https://github.com/OpenRA/OpenRA/pull/19000)]
-* Fixed support power cursors not resetting when power cannot be activated. [[#19032](https://github.com/OpenRA/OpenRA/pull/19032)]
-* Fixed Discord join button closing for spectators too once player slots were filled. [[#19007](https://github.com/OpenRA/OpenRA/pull/19007)]
+* Fixed production rally points not drawing from the building's exit point. [[#18987](https://github.com/OpenRA/OpenRA/pull/18987)]
+* Fixed production structures using the wrong exits under some situations. [[#18988](https://github.com/OpenRA/OpenRA/pull/18988)]
+* Fixed a crash when a production structure is captured at the same time it builds a unit. [[#19009](https://github.com/OpenRA/OpenRA/pull/19009)]
 * Fixed a crash when a non-admin player tried to switch maps in the lobby. [[#18984](https://github.com/OpenRA/OpenRA/pull/18984)]
-* Fixed auto targeting issues with frozen actors. [[#19030](https://github.com/OpenRA/OpenRA/pull/19030)]
-* Fixed bot-controlled aircraft stalling above cloaked targets. [[#19036](https://github.com/OpenRA/OpenRA/pull/19036)]
+* Fixed lobby options not being reported to the first player who joins a dedicated server. [[#19000](https://github.com/OpenRA/OpenRA/pull/19000)]
+* Fixed support power targetting cursor not resetting when the power cannot be activated. [[#19032](https://github.com/OpenRA/OpenRA/pull/19032)]
+* Fixed Discord join button not allowing spectators to join after player slots were filled. [[#19007](https://github.com/OpenRA/OpenRA/pull/19007)]
 * Added a per-player handicap option to the lobby in all mods. [[#18971](https://github.com/OpenRA/OpenRA/pull/18971), [#19083](https://github.com/OpenRA/OpenRA/pull/19083)]
 * Added a setting to pause the shellmap. [[#18973](https://github.com/OpenRA/OpenRA/pull/18973)]
 * Added map and server name to Discord details. [[#19010](https://github.com/OpenRA/OpenRA/pull/19010)]
-* Changed AI bot `AttackMove` orders to be grouped. [[#19005](https://github.com/OpenRA/OpenRA/pull/19005)]
-* Improved server validation when querying multiplayer servers. [[#19101](https://github.com/OpenRA/OpenRA/pull/19101)]
 
 **Map Editor**
 
-* Fixed that editor would add `Health: 100` to actors when saving map. [[#18989](https://github.com/OpenRA/OpenRA/pull/18989)]
+* Fixed the map editor adding `Health: 100` to actors that are edited. [[#18989](https://github.com/OpenRA/OpenRA/pull/18989)]
 
 **Red Alert**
 
-* Added map Oil Spill. [[#18934](https://github.com/OpenRA/OpenRA/pull/18934)]
+* Fixed infantry stopping next to buildings when attack-moving. [[#19030](https://github.com/OpenRA/OpenRA/pull/19030)]
+* Fixed bot-controlled aircraft sometimes stopping mid-air above submerged submarines. [[#19036](https://github.com/OpenRA/OpenRA/pull/19036)]
+* Added minigame Oil Spill. [[#18934](https://github.com/OpenRA/OpenRA/pull/18934)]
 * Added Aftermath mission Shock Therapy. [[#18943](https://github.com/OpenRA/OpenRA/pull/18943)]
 * Reduced Tanya fire rate and polished fire animation. [[#19064](https://github.com/OpenRA/OpenRA/pull/19064)]
 * Removed civilians spawning from civilian buildings to avoid mission bugs. [[#19069](https://github.com/OpenRA/OpenRA/pull/19069)]
 * Fixed a performance bug in the Exodus mission. [[#18979](https://github.com/OpenRA/OpenRA/pull/18979)]
 * Fixed missing/incorrect Shock Trooper and Mechanic voices. [[#18967](https://github.com/OpenRA/OpenRA/pull/18967), [#18964](https://github.com/OpenRA/OpenRA/pull/18964)]
-* Fixed too-fast infantry death animations. [[#19096](https://github.com/OpenRA/OpenRA/pull/19096)]
+* Fixed infantry death animations playing too fast. [[#19096](https://github.com/OpenRA/OpenRA/pull/19096)]
 * Fixed the country palette remap for mission: [[#18950](https://github.com/OpenRA/OpenRA/pull/18950)]
   * `Fall of Greece 1: Personal War`
   * `Siberian Conflict 1: Fresh Tracks`
@@ -63,11 +61,14 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed wrong VS Code launch configurations. [[#18954](https://github.com/OpenRA/OpenRA/pull/18954)]
 * Fixed checks on Windows not reporting errors properly. [[#18963](https://github.com/OpenRA/OpenRA/pull/18963)]
+* Fixed a crash when invalid data is returned when querying multiplayer servers. [[#19101](https://github.com/OpenRA/OpenRA/pull/19101)]
 * Added a friendly description for optional types to the trait documentation. [[#18991](https://github.com/OpenRA/OpenRA/pull/18991)]
 * Added death types support to the Lua `Kill()` API. [[#19038](https://github.com/OpenRA/OpenRA/pull/19038)]
 * Added support for burst-specific infantry attack animations. [[#19064](https://github.com/OpenRA/OpenRA/pull/19064)]
+* Fixed AI unit orders sending unnecessary amounts of network traffic. [[#19005](https://github.com/OpenRA/OpenRA/pull/19005)]
 * Changed `make.ps1` clean to suppress error messages. [[#19085](https://github.com/OpenRA/OpenRA/pull/19085)]
-* Switched `make.ps1` to downloading from our GeoIP data mirror. [[#19031](https://github.com/OpenRA/OpenRA/pull/19031)]
+* Changed `make.ps1` to download GeoIP data from OpenRA's mirror. [[#19031](https://github.com/OpenRA/OpenRA/pull/19031)]
+* Changed `make.ps1` to remove nonfunctional `docs` target. [[#19102](https://github.com/OpenRA/OpenRA/pull/19102)]
 
 **Packaging**
 
@@ -78,9 +79,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed apt metadata not getting updated before installing dependencies. [[#19041](https://github.com/OpenRA/OpenRA/pull/19041)]
 * Fixed `DESTDIR` being not properly implemented regarding Linux packaging. [[#19006](https://github.com/OpenRA/OpenRA/pull/19006)]
 * Fixed AppStream metadata using deprecated folder and filename. [[#19006](https://github.com/OpenRA/OpenRA/pull/19006)]
-* Fixed `make check` ignoring ?TARGETPLATFORM? override. [[#19057](https://github.com/OpenRA/OpenRA/pull/19057)]
+* Fixed `make check` ignoring `TARGETPLATFORM` override. [[#19057](https://github.com/OpenRA/OpenRA/pull/19057)]
 * Restored the missing versioned source code package. [[#18999](https://github.com/OpenRA/OpenRA/pull/18999)]
-* Removed obsolete `docs` target in the Windows make script. [[#19102](https://github.com/OpenRA/OpenRA/pull/19102)]
 
 
 **Playtest 20201213**
