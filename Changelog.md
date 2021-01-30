@@ -18,6 +18,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Added a setting to pause the shellmap. [[#18973](https://github.com/OpenRA/OpenRA/pull/18973)]
 * Added map and server name to Discord details. [[#19010](https://github.com/OpenRA/OpenRA/pull/19010)]
 * Changed AI bot `AttackMove` orders to be grouped. [[#19005](https://github.com/OpenRA/OpenRA/pull/19005)]
+* Improved server validation when querying multiplayer servers. [[#19101](https://github.com/OpenRA/OpenRA/pull/19101)]
 
 **Map Editor**
 
