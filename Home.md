@@ -61,8 +61,6 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * [[Veterancy]] - How the unit promotion system works
 * [[Coding Standard]] - please follow those when contributing patches
 * [[Playtest or Release Checklist]] - how to fire up the build server and quality assurance
-* [[AI Development Guidelines]] - Guidelines for developing AI in OpenRA. 
-* [[Hacky AI]] - Thoughts on OpenRA's AI and where to go next with it.
 * [[Reverse Engineering]] - Documentation on Westwood game files
 * [[Translation]] - Localisation
 * [[Glossary]] - Abbreviations and developer slang explained
