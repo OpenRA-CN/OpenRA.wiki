@@ -1,5 +1,3 @@
-An alternative method to the other tutorials - [new unit](https://github.com/OpenRA/OpenRA/wiki/Creation%20of%20a%20new%20unit%20for%20OpenRA%20(step%20by%20step)) and [infantry](https://github.com/OpenRA/OpenRA/wiki/Converting-a-3D-infantry-model-to-sprites)
-
 I'm using three programs - 3dsMax 9, [Bulk Rename Utility](http://www.bulkrenameutility.co.uk/Download.php) and [SHP Builder](http://www.ppmsite.com/?go=shpbuilderinfo)
 
 **3dsMax**: we make a model with a `shadow plane` and `sunlight`, eventually also `spotlights `from opposite sides, if some faces get too dark;
