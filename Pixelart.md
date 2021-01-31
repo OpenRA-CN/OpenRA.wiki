@@ -3,5 +3,4 @@ OpenRA comes with an easily understandable [map editor](Mapping). This tool allo
 * [Creating a new unit for OpenRA (alternative)](https://github.com/OpenRA/OpenRA/wiki/Creation-of-a-new-unit-for-OpenRA-%28alternative%29)
 * [How to use OpenRA Utility](https://github.com/OpenRA/OpenRA/wiki/Utility)
 * [How to create a new tileset using OpenRA TilesetBuilder](https://github.com/OpenRA/TilesetBuilder/wiki)
-* [Adding your own effect](https://github.com/OpenRA/OpenRA/wiki/Adding-your-own-effect)
 * [Adding custom UI cameo](https://github.com/OpenRA/OpenRA/wiki/Adding-custom-UI-cameo)
