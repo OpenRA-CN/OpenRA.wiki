@@ -28,6 +28,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * [OpenRA - Red Alert Wiki](http://openra-red-alert.wikia.com/)
 * [PC Gaming Wiki](https://pcgamingwiki.com/wiki/OpenRA)
 * [OpenRA Editing Forums](https://ppmforums.com/index.php?f=929) at Project Perfect Mod
+* [OpenRA 1v1 Ladder](http://oraladder.net/)
 
 ### Status
 * [OpenHub Code Metrics](https://www.openhub.net/p/openra) ![OpenHub badge](https://www.openhub.net/p/openra/widgets/project_thin_badge?format=gif&ref=Thin+badge)
