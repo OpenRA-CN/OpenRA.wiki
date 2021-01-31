@@ -5,7 +5,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 **Red Alert**
 
-* Fixed a crash in Allies 05a. [[#19105](https://github.com/OpenRA/OpenRA/pull/19105)]
+* Fixed scripting issues in Allies 05a. [[#19105](https://github.com/OpenRA/OpenRA/pull/19105), [#19113](https://github.com/OpenRA/OpenRA/pull/19113)]
 
 **Playtest 20210131**
 -------------------------
