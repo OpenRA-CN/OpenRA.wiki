@@ -10,7 +10,7 @@ If you want to have it in a map, open the map's `map.yaml` and scroll to `Rules:
 
 Scroll up to the start of your new code and lets get to editing it.
 
-```yaml
+```salt
 MSUB:
 	Inherits: ^Ship
 	Buildable:
@@ -56,7 +56,7 @@ Trait | Property | Description | Link |
 
 Our code should be changed to this, but of course you can change the speed and cost etc.:
 
-```yaml
+```salt
 OHIOSUB:
 	Inherits: ^Ship
 	Buildable:
@@ -93,7 +93,7 @@ You can use almost every other unit, for example `Image: JEEP`.
 Lets head on to the next step, shall we.
 Copy this part of `MSUB` and paste it below our new code.
 
-```yaml
+```salt
 	Targetable:
 		TargetTypes: Ground, Water, Repair
 		UpgradeTypes: underwater
@@ -142,7 +142,7 @@ It'll be cloaked and it can target water and ground with the weapon we copied fr
 
 We're going to the next part of our `MSUB`. Again, copy the code and paste it below the code we just added.
 
-```yaml
+```salt
 	SelectionDecorations:
 		VisualBounds: 44,44
 	AutoTarget:
@@ -174,7 +174,7 @@ Explodes | EmptyWeapon | The "Weapon" the unit uses when it explodes and has no 
 
 That's it for our code. The final code should look like this:
 
-```yaml
+```salt
 	OHIOSUB:
 		Inherits: ^Ship
 		Buildable:
@@ -236,20 +236,20 @@ The above code will work and add a ballistic submarine for the allied factions. 
 
 We can add `JamsMissiles:` to our code:
 
-```yaml
+```salt
 	JamsMissiles:
 		Range: 20c0
 		AlliedMissiles: false
 ```
 The unit will be able to deflect missiles in a range of 20 cells.
 
-```yaml
+```salt
 	RenderRangeCircle:
 ```
 This will add a range circle around your unit so you know exactly how far your unit can fire. A nice little function.
 
 Turret code example:
-```yaml
+```salt
 	Turreted:
 		ROT: 7
 		Offset: 341,0,128
@@ -270,7 +270,7 @@ Turret code example:
 
 In this example I've taken the code from the allied `Destroyer`. It has a turret, turret rotation is `7`, and the turret is offsetted by `341,0,128` from the center of the unit. Its primary weapon is a `Stinger` and the secondary weapon is a depth charge against subs. The tertiary weapon is for airunits (AA = AntiAir). 
 You have to delete our old weapon. `#` means you comment something and the game will ignore it.
-```yaml
+```salt
 	#Armament:
 	#	Weapon: SubMissile
 	#	LocalOffset: 0,-171,0, 0,171,0
@@ -284,7 +284,7 @@ Either way you're done. Save the file and close it down, test your new unit! :)
 # Creating a new unit from scratch
 The not so simple way to do it. If you want to do this use the above example code of the Ohio Ballistic Sub. But do not add this code:
 
-```yaml
+```salt
 	RenderSprites:
 		Image: MSUB
 ```
@@ -294,7 +294,7 @@ Remember if you want to create a unit from scratch you will need `.shp` files fo
 Go into your sequence folder and open the right yaml file (in this case `ships.yaml`)
 
 Search for the unit you cloned. In this case I searched for `msub` and found this, copy and paste it at the bottom (maps: `sequences`). Make the last code look like this:
-```yaml
+```salt
 	msub:
 		idle:
 			Facings: 16
