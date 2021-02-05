@@ -11,15 +11,17 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed unnecessary chrome yaml declarations. [[#18436](https://github.com/OpenRA/OpenRA/pull/18436)]
 * Performance improvements. [[#18792](https://github.com/OpenRA/OpenRA/pull/18792), [#18806](https://github.com/OpenRA/OpenRA/pull/18806), [#19056](https://github.com/OpenRA/OpenRA/pull/19056), [#19095](https://github.com/OpenRA/OpenRA/pull/19095)]
 
+**Red Alert**
+
+* Polished barrel explosions. [[#19127](https://github.com/OpenRA/OpenRA/pull/19127)]
+
 **Dune 2000**
 
 * Changed "Battlefield Control" label for system messages to "Mentat". [[#18044](https://github.com/OpenRA/OpenRA/pull/18044)]
 
-
 **Map Editor**
 
 * Fixed invalid tiles being saved to disk. [[#18927](https://github.com/OpenRA/OpenRA/pull/18927)]
-
 
 **Engine and Modding**
 
