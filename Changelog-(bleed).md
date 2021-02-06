@@ -14,6 +14,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Red Alert**
 
 * Polished barrel explosions. [[#19127](https://github.com/OpenRA/OpenRA/pull/19127)]
+* Polished several miscellaneous aspects in some missions. [[#19120](https://github.com/OpenRA/OpenRA/pull/19120)]
 
 **Dune 2000**
 
