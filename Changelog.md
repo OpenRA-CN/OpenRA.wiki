@@ -8,6 +8,11 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed scripting issues in Allies 05a. [[#19105](https://github.com/OpenRA/OpenRA/pull/19105), [#19113](https://github.com/OpenRA/OpenRA/pull/19113)]
 * Fixed Tanya's prone firing animations. [[#19118](https://github.com/OpenRA/OpenRA/pull/19118)]
 
+**Tiberian Dawn**
+
+* Balance changes [[#19142](https://github.com/OpenRA/OpenRA/pull/19142)]
+  * APC: AA Light Damage: 140 -> 125, Turn Speed: 20 -> 28
+
 **Packaging**
 
 * Fixed the version not being set properly without Git during the Linux shortcut installation. [[#19112](https://github.com/OpenRA/OpenRA/pull/19112)]
