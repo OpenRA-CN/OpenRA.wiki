@@ -112,5 +112,4 @@ Ideas and brainstorming:
 * https://forum.openra.net/viewtopic.php?f=83&t=16504
 * Death metal: Burn churces with the molotov guy from micro while death metal plays in the background
 * Hunger games; one send crates
-
-*Desert Oil War: A map that only has oil for income.
+* Desert Oil War: A map that only has oil for income.
