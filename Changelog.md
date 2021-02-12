@@ -42,10 +42,6 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed infantry stopping next to buildings when attack-moving. [[#19030](https://github.com/OpenRA/OpenRA/pull/19030)]
 * Fixed bot-controlled aircraft sometimes stopping mid-air above submerged submarines. [[#19036](https://github.com/OpenRA/OpenRA/pull/19036)]
-* Added minigame Oil Spill. [[#18934](https://github.com/OpenRA/OpenRA/pull/18934)]
-* Added Aftermath mission Shock Therapy. [[#18943](https://github.com/OpenRA/OpenRA/pull/18943)]
-* Reduced Tanya fire rate and polished fire animation. [[#19064](https://github.com/OpenRA/OpenRA/pull/19064)]
-* Removed civilians spawning from civilian buildings to avoid mission bugs. [[#19069](https://github.com/OpenRA/OpenRA/pull/19069)]
 * Fixed a performance bug in the Exodus mission. [[#18979](https://github.com/OpenRA/OpenRA/pull/18979)]
 * Fixed missing/incorrect Shock Trooper and Mechanic voices. [[#18967](https://github.com/OpenRA/OpenRA/pull/18967), [#18964](https://github.com/OpenRA/OpenRA/pull/18964)]
 * Fixed infantry death animations playing too fast. [[#19096](https://github.com/OpenRA/OpenRA/pull/19096)]
@@ -53,6 +49,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * `Fall of Greece 1: Personal War`
   * `Siberian Conflict 1: Fresh Tracks`
   * `Production Disruption` 
+* Added minigame Oil Spill. [[#18934](https://github.com/OpenRA/OpenRA/pull/18934)]
+* Added Aftermath mission Shock Therapy. [[#18943](https://github.com/OpenRA/OpenRA/pull/18943)]
+* Reduced Tanya fire rate and polished fire animation. [[#19064](https://github.com/OpenRA/OpenRA/pull/19064)]
+* Removed civilians spawning from civilian buildings to avoid mission bugs. [[#19069](https://github.com/OpenRA/OpenRA/pull/19069)]
 
 **Tiberian Dawn**
 
@@ -80,10 +80,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed wrong VS Code launch configurations. [[#18954](https://github.com/OpenRA/OpenRA/pull/18954)]
 * Fixed checks on Windows not reporting errors properly. [[#18963](https://github.com/OpenRA/OpenRA/pull/18963)]
 * Fixed a crash when invalid data is returned when querying multiplayer servers. [[#19101](https://github.com/OpenRA/OpenRA/pull/19101)]
+* Fixed AI unit orders sending unnecessary amounts of network traffic. [[#19005](https://github.com/OpenRA/OpenRA/pull/19005)]
 * Added a friendly description for optional types to the trait documentation. [[#18991](https://github.com/OpenRA/OpenRA/pull/18991)]
 * Added death types support to the Lua `Kill()` API. [[#19038](https://github.com/OpenRA/OpenRA/pull/19038)]
 * Added support for burst-specific infantry attack animations. [[#19064](https://github.com/OpenRA/OpenRA/pull/19064)]
-* Fixed AI unit orders sending unnecessary amounts of network traffic. [[#19005](https://github.com/OpenRA/OpenRA/pull/19005)]
 * Changed `make.ps1` clean to suppress error messages. [[#19085](https://github.com/OpenRA/OpenRA/pull/19085)]
 * Changed `make.ps1` to download GeoIP data from OpenRA's mirror. [[#19031](https://github.com/OpenRA/OpenRA/pull/19031)]
 * Changed `make.ps1` to remove nonfunctional `docs` target. [[#19102](https://github.com/OpenRA/OpenRA/pull/19102)]
