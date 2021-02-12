@@ -7,6 +7,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed scripting issues in Allies 05a. [[#19105](https://github.com/OpenRA/OpenRA/pull/19105), [#19113](https://github.com/OpenRA/OpenRA/pull/19113)]
 * Fixed Tanya's prone firing animations. [[#19118](https://github.com/OpenRA/OpenRA/pull/19118)]
+* Added clarifying objective to Monster Tank Madness.  [[#19145](https://github.com/OpenRA/OpenRA/pull/19145)]
 
 **Tiberian Dawn**
 
