@@ -17,6 +17,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Polished barrel explosions. [[#19127](https://github.com/OpenRA/OpenRA/pull/19127)]
 * Polished several miscellaneous aspects in some missions. [[#19120](https://github.com/OpenRA/OpenRA/pull/19120)]
 
+**Tiberian Dawn**
+
+* Improved AI responsiveness in Nod03a and 03b. [[#19139](https://github.com/OpenRA/OpenRA/pull/19139)]
+
 **Dune 2000**
 
 * Changed "Battlefield Control" label for system messages to "Mentat". [[#18044](https://github.com/OpenRA/OpenRA/pull/18044)]
