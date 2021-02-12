@@ -12,7 +12,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Tiberian Dawn**
 
 * Balance changes [[#19142](https://github.com/OpenRA/OpenRA/pull/19142)]
-  * APC: AA Light Damage: 140 -> 125, Turn Speed: 20 -> 28
+  * APC: Reverted Turn Speed: 28 -> 20
 
 **Packaging**
 
