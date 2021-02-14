@@ -14,11 +14,13 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Red Alert**
 
+* Fixed ore mines overlapping the artwork of Service Depots. [[#19137](https://github.com/OpenRA/OpenRA/pull/19137)]
 * Polished barrel explosions. [[#19127](https://github.com/OpenRA/OpenRA/pull/19127)]
 * Polished several miscellaneous aspects in some missions. [[#19120](https://github.com/OpenRA/OpenRA/pull/19120)]
 
 **Tiberian Dawn**
 
+* Fixed civilian field terrain overlapping the artwork of Repair Facilities. [[#19137](https://github.com/OpenRA/OpenRA/pull/19137)]
 * Improved AI responsiveness in Nod03a and 03b. [[#19139](https://github.com/OpenRA/OpenRA/pull/19139)]
 
 **Dune 2000**
