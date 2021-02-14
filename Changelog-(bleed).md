@@ -53,6 +53,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Moved sprite scaling support from RenderSprites to Sequences. [[#18986](https://github.com/OpenRA/OpenRA/pull/18986)]
 * Trait Changes:
    * `ActorSpawnManager`: Added random range support to `SpawnInterval`. [[#18794](https://github.com/OpenRA/OpenRA/pull/18794)]
+   * `Carryall`: Added `InitialActor` property for default cargo. [[#19068](https://github.com/OpenRA/OpenRA/pull/19068)]
    * Renamed `SpawnMPUnits` to `SpawnStartingUnits`, `MPStartUnits` to `StartingUnits`, `MPStartLocations` to `MapStartingLocations`, and `CreateMPPlayers` to `CreateMapPlayers`. [[#18836](https://github.com/OpenRA/OpenRA/pull/18836)]
    * Added condition support to `Contrail`. [[#19076](https://github.com/OpenRA/OpenRA/pull/19076)]
 
