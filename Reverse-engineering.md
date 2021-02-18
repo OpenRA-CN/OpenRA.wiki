@@ -14,6 +14,8 @@ Thanks to the community there is now an exhaustive documentation on the game fil
 * [CnC & RA Video list](https://web.archive.org/web/20070824045657/http://freecnc.org:80/dev/video-lists/)
 * [Dune 2 SHP specification](Dune-2-SHP-specification)
 * [InstallShield v3](https://github.com/ahnurmi/openiw/wiki/InstallShield-v3)
+* [UltraQ](https://github.com/ultraq/redhorizon/blob/master/redhorizon-classic/source/nz/net/ultraq/redhorizon/classic/filetypes/)
+* [EngieFileConverter](http://nyerguds.arsaneus-design.com/project_stuff/2018/EngieFileConverter/release/)
 
 ### Red Alert
 * [The Red Alert File Format Guide](http://cnc.wikia.com/wiki/Red_Alert_File_Formats_Guide)
