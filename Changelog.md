@@ -14,6 +14,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Balance changes [[#19142](https://github.com/OpenRA/OpenRA/pull/19142)]
   * APC: Reverted Turn Speed: 28 -> 20
 
+**Dune 2000**
+
+* Fixed mission briefing videos crashing the game. [[#19161](https://github.com/OpenRA/OpenRA/pull/19161)]
+
 **Packaging**
 
 * Improved AppStream metadata. [[#19110](https://github.com/OpenRA/OpenRA/pull/19110)]
