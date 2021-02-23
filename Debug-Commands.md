@@ -17,3 +17,10 @@
 * /pause: Pauses or unpauses the game.
 * /surrender: Self-destructs everything and makes you lose the game.
 * /debugcustomterrain: Toggles the custom terrain debug overlay.
+* /kill: Kills the selected actors.
+* /dispose: Disposes the selected actors.
+* /showcombatgeometry: Toggles combat geometry overlay.
+* /showrendergeometry: Toggles render geometry overlay.
+* /showscreenmap: Toggles screen map overlay.
+* /showdepthbuffer: Toggles depth buffer overlay.
+* /showactortags: Toggles actor tags overlay.
