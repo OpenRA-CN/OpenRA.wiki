@@ -21,6 +21,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Packaging**
 
 * Improved AppStream metadata. [[#19110](https://github.com/OpenRA/OpenRA/pull/19110)]
+* Fixed GeoIP database download failing on Windows 7. [[#19185](https://github.com/OpenRA/OpenRA/pull/19185)]
 * Fixed the version not being set properly without Git during the Linux shortcut installation. [[#19112](https://github.com/OpenRA/OpenRA/pull/19112)]
 
 **Playtest 20210131**
