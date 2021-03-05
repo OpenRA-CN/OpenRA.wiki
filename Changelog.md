@@ -22,7 +22,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Dune 2000**
 
 * Fixed mission briefing videos crashing the game. [[#19161](https://github.com/OpenRA/OpenRA/pull/19161)]
-* Fixed missing audio track "The Waiting Game". [[#19176](https://github.com/OpenRA/OpenRA/pull/19176)]
+* Fixed audio track "The Waiting Game" getting skipped during installation. [[#19176](https://github.com/OpenRA/OpenRA/pull/19176)]
 
 **Packaging**
 
