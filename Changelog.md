@@ -6,30 +6,6 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **General Improvements**
 
 * Fixed lobby options clickable area overlapping with scrollbars. [[#19202](https://github.com/OpenRA/OpenRA/pull/19202)]
-
-**Red Alert**
-
-* Fixed rendering artifacts with RA's video background on HiDPI displays. [[#19177](https://github.com/OpenRA/OpenRA/pull/19177)]
-* Fixed scripting issues in Allies 05a. [[#19105](https://github.com/OpenRA/OpenRA/pull/19105), [#19113](https://github.com/OpenRA/OpenRA/pull/19113)]
-* Fixed Tanya's prone firing animations. [[#19118](https://github.com/OpenRA/OpenRA/pull/19118)]
-* Added clarifying objective to Monster Tank Madness. [[#19145](https://github.com/OpenRA/OpenRA/pull/19145)]
-
-**Dune 2000**
-
-* Fixed mission briefing videos crashing the game. [[#19161](https://github.com/OpenRA/OpenRA/pull/19161)]
-* Fixed audio track "The Waiting Game" getting skipped during installation. [[#19176](https://github.com/OpenRA/OpenRA/pull/19176)]
-
-**Packaging**
-
-* Improved AppStream metadata. [[#19110](https://github.com/OpenRA/OpenRA/pull/19110)]
-* Fixed GeoIP database download failing on Windows 7. [[#19185](https://github.com/OpenRA/OpenRA/pull/19185)]
-* Fixed the version not being set properly without Git during the Linux shortcut installation. [[#19112](https://github.com/OpenRA/OpenRA/pull/19112)]
-
-**Playtest 20210131**
--------------------------
-
-**General Improvements**
-
 * Fixed production rally points not drawing from the building's exit point. [[#18987](https://github.com/OpenRA/OpenRA/pull/18987)]
 * Fixed production structures using the wrong exits under some situations. [[#18988](https://github.com/OpenRA/OpenRA/pull/18988)]
 * Fixed a crash when a production structure is captured at the same time it builds a unit. [[#19009](https://github.com/OpenRA/OpenRA/pull/19009)]
@@ -55,10 +31,13 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed the country palette remap for mission: [[#18950](https://github.com/OpenRA/OpenRA/pull/18950)]
   * `Fall of Greece 1: Personal War`
   * `Siberian Conflict 1: Fresh Tracks`
-  * `Production Disruption` 
+  * `Production Disruption`
+* Fixed rendering artifacts with RA's video background on HiDPI displays. [[#19177](https://github.com/OpenRA/OpenRA/pull/19177)]
+* Fixed scripting issues in Allies 05a. [[#19105](https://github.com/OpenRA/OpenRA/pull/19105), [#19113](https://github.com/OpenRA/OpenRA/pull/19113)]
+* Added clarifying objective to Monster Tank Madness. [[#19145](https://github.com/OpenRA/OpenRA/pull/19145)]
 * Added minigame Oil Spill. [[#18934](https://github.com/OpenRA/OpenRA/pull/18934)]
 * Added Aftermath mission `Shock Therapy`. [[#18943](https://github.com/OpenRA/OpenRA/pull/18943)]
-* Reduced Tanya fire rate and polished fire animation. [[#19064](https://github.com/OpenRA/OpenRA/pull/19064)]
+* Reduced Tanya fire rate and polished fire animation. [[#19064](https://github.com/OpenRA/OpenRA/pull/19064), [#19118](https://github.com/OpenRA/OpenRA/pull/19118)]
 * Removed civilians spawning from civilian buildings to avoid mission bugs. [[#19069](https://github.com/OpenRA/OpenRA/pull/19069)]
 
 **Tiberian Dawn**
@@ -81,6 +60,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed incorrect sound effects for building power down/up and radar. [[#19051](https://github.com/OpenRA/OpenRA/pull/19051)]
 * Fixed bugs caused by Sardaukars using wrong weapons. [[#19061](https://github.com/OpenRA/OpenRA/pull/19061)]
 * Fixed Concrete being placed on invalid terrain. [[#19100](https://github.com/OpenRA/OpenRA/pull/19100)]
+* Fixed mission briefing videos crashing the game. [[#19161](https://github.com/OpenRA/OpenRA/pull/19161)]
+* Fixed audio track "The Waiting Game" getting skipped during installation. [[#19176](https://github.com/OpenRA/OpenRA/pull/19176)]
 
 **Engine and Modding**
 
@@ -105,6 +86,9 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed `DESTDIR` being not properly implemented regarding Linux packaging. [[#19006](https://github.com/OpenRA/OpenRA/pull/19006)]
 * Fixed AppStream metadata using deprecated folder and filename. [[#19006](https://github.com/OpenRA/OpenRA/pull/19006)]
 * Fixed `make check` ignoring `TARGETPLATFORM` override. [[#19057](https://github.com/OpenRA/OpenRA/pull/19057)]
+* Fixed GeoIP database download failing on Windows 7. [[#19185](https://github.com/OpenRA/OpenRA/pull/19185)]
+* Fixed the version not being set properly without Git during the Linux shortcut installation. [[#19112](https://github.com/OpenRA/OpenRA/pull/19112)]
+* Improved AppStream metadata. [[#19110](https://github.com/OpenRA/OpenRA/pull/19110)]
 * Restored the missing versioned source code package. [[#18999](https://github.com/OpenRA/OpenRA/pull/18999)]
 
 
