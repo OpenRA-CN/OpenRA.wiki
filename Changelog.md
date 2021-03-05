@@ -12,12 +12,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed rendering artifacts with RA's video background on HiDPI displays. [[#19177](https://github.com/OpenRA/OpenRA/pull/19177)]
 * Fixed scripting issues in Allies 05a. [[#19105](https://github.com/OpenRA/OpenRA/pull/19105), [#19113](https://github.com/OpenRA/OpenRA/pull/19113)]
 * Fixed Tanya's prone firing animations. [[#19118](https://github.com/OpenRA/OpenRA/pull/19118)]
-* Added clarifying objective to Monster Tank Madness.  [[#19145](https://github.com/OpenRA/OpenRA/pull/19145)]
-
-**Tiberian Dawn**
-
-* Balance changes [[#19142](https://github.com/OpenRA/OpenRA/pull/19142)]
-  * APC: Reverted Turn Speed: 28 -> 20
+* Added clarifying objective to Monster Tank Madness. [[#19145](https://github.com/OpenRA/OpenRA/pull/19145)]
 
 **Dune 2000**
 
@@ -62,7 +57,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * `Siberian Conflict 1: Fresh Tracks`
   * `Production Disruption` 
 * Added minigame Oil Spill. [[#18934](https://github.com/OpenRA/OpenRA/pull/18934)]
-* Added Aftermath mission Shock Therapy. [[#18943](https://github.com/OpenRA/OpenRA/pull/18943)]
+* Added Aftermath mission `Shock Therapy`. [[#18943](https://github.com/OpenRA/OpenRA/pull/18943)]
 * Reduced Tanya fire rate and polished fire animation. [[#19064](https://github.com/OpenRA/OpenRA/pull/19064)]
 * Removed civilians spawning from civilian buildings to avoid mission bugs. [[#19069](https://github.com/OpenRA/OpenRA/pull/19069)]
 
@@ -72,14 +67,14 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed SAM Sites changing state while powered down. [[#18996](https://github.com/OpenRA/OpenRA/pull/18996), [#19099](https://github.com/OpenRA/OpenRA/pull/19099)]
 * Fixed that Commandos could target visceroids despite dealing no damage. [[#19017](https://github.com/OpenRA/OpenRA/pull/19017)]
 * Fixed the hospital healing the civilians in mission Nod 7b. [[#19078](https://github.com/OpenRA/OpenRA/pull/19078)]
-* Balance changes [[#19017](https://github.com/OpenRA/OpenRA/pull/19017)]
-  * Bike: Reload Delay 50 -> 60
-  * Apache: Health 12000 -> 12500
-  * APC: AA Light Damage: 140 -> 125, Turn Speed: 20 -> 28
-  * Apache: Wood Damage: 50 -> 75
-  * Stealth Tank: Cost 1000 -> 900
-  * Visceroid: Wood -> Light Armor, Health: 30000 -> 40000
-  * Changed husks to be less vulnerable to weapon damage
+* Balance changes [[#19017](https://github.com/OpenRA/OpenRA/pull/19017), [#19142](https://github.com/OpenRA/OpenRA/pull/19142)]
+  * Bike Reload Delay increased from 50 to 60.
+  * Apache HP increased from 12000 to 12500.
+  * Apache Wood Damage increased from 50 to 75.
+  * APC AA Light Damage decreased from 140 to 125.
+  * Stealth Tank Cost decreased from 1000 to 900.
+  * Visceroid armor changed from Wood to Light, HP increased from 30000 to 40000.
+  * Changed husks to be less vulnerable to weapon damage.
 
 **Dune 2000**
 
