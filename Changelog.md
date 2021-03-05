@@ -3,6 +3,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Next Release**
 -------------------------
 
+**General Improvements**
+
+* Fixed lobby options clickable area overlapping with scrollbars. [[#19202](https://github.com/OpenRA/OpenRA/pull/19202)]
+
 **Red Alert**
 
 * Fixed rendering artifacts with RA's video background on HiDPI displays. [[#19177](https://github.com/OpenRA/OpenRA/pull/19177)]
