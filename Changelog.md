@@ -33,7 +33,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed an issue that could give players permanent vision at map edge when using air-based support powers. [[#18294](https://github.com/OpenRA/OpenRA/pull/18294)]
 * Fixed clearing mission objectives sometimes not properly ending the game. [[#18892](https://github.com/OpenRA/OpenRA/pull/18892)]
 * Fixed viewport moving to incorrect position when jumping to control group that contains units inside a transport. [[#18076](https://github.com/OpenRA/OpenRA/pull/18076)]
-* Fixed auth key being copied to clipboard at game start for accounts that have already been linked to the OpenRA forum. [[#18257](https://github.com/OpenRA/OpenRA/pull/18257)]
+* Fixed authentication key being copied to clipboard at game start for accounts that have already been linked to the OpenRA forum. [[#18257](https://github.com/OpenRA/OpenRA/pull/18257)]
 * Fixed non-turreted units delaying unnecessarily when Attack-moving or attacking moving targets. [[#18549](https://github.com/OpenRA/OpenRA/pull/18549), [#18605](https://github.com/OpenRA/OpenRA/pull/18605), [#18885](https://github.com/OpenRA/OpenRA/pull/18885)]
 * Fixed issues with capturing actors not correctly updating power usage. [[#18303](https://github.com/OpenRA/OpenRA/pull/18303), [#18457](https://github.com/OpenRA/OpenRA/pull/18457)]
 * Fixed incorrect target line display for units after repairing/reloading on a repair depot [[#18141](https://github.com/OpenRA/OpenRA/pull/18141), [#18159](https://github.com/OpenRA/OpenRA/pull/18159)]
