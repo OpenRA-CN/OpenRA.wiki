@@ -97,7 +97,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   * Added campaign mission `Soviet-09`. [[#17963](https://github.com/OpenRA/OpenRA/pull/17963)]
   * Added mission `Production Disruption` from Aftermath. [[#18230](https://github.com/OpenRA/OpenRA/pull/18230)]
   * Added mission `Fall of Greece 1: Personal War` from Counterstrike. [[#18098](https://github.com/OpenRA/OpenRA/pull/18098), [#18429](https://github.com/OpenRA/OpenRA/pull/18429)]
-  * Added mission `Situation Critical` from Aftermath. [[#18156](https://github.com/OpenRA/OpenRA/pull/18156), [#18429](https://github.com/OpenRA/OpenRA/pull/18429)]
+  * Added mission `Situation Critical` from Aftermath. [[#18156](https://github.com/OpenRA/OpenRA/pull/18156), [#18429](https://github.com/OpenRA/OpenRA/pull/18429), [#19233](https://github.com/OpenRA/OpenRA/pull/19233)]
   * Added Aftermath mission `Shock Therapy`. [[#18943](https://github.com/OpenRA/OpenRA/pull/18943)]
   * Added mission `Siberian Conflict 1: Fresh Tracks` from Counterstrike. [[#18240](https://github.com/OpenRA/OpenRA/pull/18240)]
   * Added mission `Sarin Gas 3: Controlled Burn` from Counterstrike. [[#18430](https://github.com/OpenRA/OpenRA/pull/18430)]
