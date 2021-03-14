@@ -11,7 +11,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed crashes related to special unicode character and Lua scripting. [[#19160](https://github.com/OpenRA/OpenRA/pull/19160)]
 * Changed harvesters to only search for refineries when needing to unload. [[#18586](https://github.com/OpenRA/OpenRA/pull/18586)]
 * Removed unnecessary chrome yaml declarations. [[#18436](https://github.com/OpenRA/OpenRA/pull/18436)]
-* Performance improvements. [[#18792](https://github.com/OpenRA/OpenRA/pull/18792), [#18806](https://github.com/OpenRA/OpenRA/pull/18806), [#19056](https://github.com/OpenRA/OpenRA/pull/19056), [#19066](https://github.com/OpenRA/OpenRA/pull/19066), [#19095](https://github.com/OpenRA/OpenRA/pull/19095)]
+* Performance improvements. [[#18792](https://github.com/OpenRA/OpenRA/pull/18792), [#18806](https://github.com/OpenRA/OpenRA/pull/18806), [#19056](https://github.com/OpenRA/OpenRA/pull/19056), [#19066](https://github.com/OpenRA/OpenRA/pull/19066), [#19095](https://github.com/OpenRA/OpenRA/pull/19095), [#19166](https://github.com/OpenRA/OpenRA/pull/19166)]
 
 **Red Alert**
 
