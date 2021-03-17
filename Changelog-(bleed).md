@@ -55,6 +55,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Completed transition of internal "player stance" terminology to "player relationship". [[#19129](https://github.com/OpenRA/OpenRA/pull/19129)]
 * Improved support for zip files created by external tools. [[#18945](https://github.com/OpenRA/OpenRA/pull/18945)]
 * Improved performance of `BlankLoadScreen`. [[#18895](https://github.com/OpenRA/OpenRA/pull/18895)]
+* Improved performance of `FieldLoader`. [[#19205](https://github.com/OpenRA/OpenRA/pull/19205)]
 * Improved error handling for aud files with unsupported compression modes. [[#18911](https://github.com/OpenRA/OpenRA/pull/18911), [#18937](https://github.com/OpenRA/OpenRA/pull/18937)]
 * Improved UPnP port-forwarding behaviour. [[#19021](https://github.com/OpenRA/OpenRA/pull/19021)]
 * Removed unused code from .aud reader. [[#18911](https://github.com/OpenRA/OpenRA/pull/18911)]
