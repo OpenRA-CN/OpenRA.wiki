@@ -36,6 +36,6 @@ OpenRA uses several external libraries to provide low-level functionality.  Most
 Check INSTALL.md for the exact package names on a variety of distros.
 
 From a terminal in the OpenRA source directory:
-* Build the source with `make all`
+* Build the source with `make all RUNTIME=mono`
 * If you want to play online you must run `make version` to set the in-game version string.  This step is not required if you download the source tarball.
 * Run the game with `launch-game.sh`. You can also use the [MonoDevelop IDE](https://www.monodevelop.com/) to edit, build and debug much like Visual Studio.
