@@ -241,6 +241,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Added text alignment support to `SupportPowerTimerWidget`. [[#18680](https://github.com/OpenRA/OpenRA/pull/18680)]
 * Added support for customizing cursors and target line colors in all traits that use them. [[#18110](https://github.com/OpenRA/OpenRA/pull/18110), [#18483](https://github.com/OpenRA/OpenRA/pull/18483), [#18832](https://github.com/OpenRA/OpenRA/pull/18832)]
 * Added support for OPENRA_DISPLAY_SCALE environment variable on Windows. [[#18589](https://github.com/OpenRA/OpenRA/pull/18589)]
+* Added support for pool-specific ammo pips decoration. [[#19237](https://github.com/OpenRA/OpenRA/pull/19237)]
 * Fixed a crash when invalid data is returned when querying multiplayer servers. [[#19101](https://github.com/OpenRA/OpenRA/pull/19101)]
 * Fixed AI unit orders sending unnecessary amounts of network traffic. [[#19005](https://github.com/OpenRA/OpenRA/pull/19005)]
 * Fixed `TransformsIntoAircraft` transforming on all orders. [[#18821](https://github.com/OpenRA/OpenRA/pull/18821)]
