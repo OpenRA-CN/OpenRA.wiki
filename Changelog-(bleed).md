@@ -45,6 +45,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added alpha support to TerrainSpriteLayer. [[#19172](https://github.com/OpenRA/OpenRA/pull/19172)]
 * Added support for displaying voxels in the asset browser. [[#17803](https://github.com/OpenRA/OpenRA/pull/17803)]
 * Added support for custom settings panels. [[#18948](https://github.com/OpenRA/OpenRA/pull/18948)]
+* Added support to detect game installations by uninstaller location. [[#18916](https://github.com/OpenRA/OpenRA/pull/18916)]
 * Added `Cursor` override for buttons and new `ButtonCursor`, `DefaultCursor`, `WorldSelectCursor`, `WorldDefaultCursor` chrome metric properties. [[#18458](https://github.com/OpenRA/OpenRA/pull/18458)]
 * Added alpha support to sequences. [[#19122](https://github.com/OpenRA/OpenRA/pull/19122)]
 * Fixed bogus `SpriteFrameType` channel handling. [[#18938](https://github.com/OpenRA/OpenRA/pull/18938), [#18990](https://github.com/OpenRA/OpenRA/pull/18990)] 
