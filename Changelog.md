@@ -207,6 +207,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed audio track "The Waiting Game" getting skipped during installation. [[#19176](https://github.com/OpenRA/OpenRA/pull/19176)]
 * Fixed the Death Hand launch notification not playing for the enemy. [[#18214](https://github.com/OpenRA/OpenRA/pull/18214)]
 * Fixed Carryalls being unable to pick up harvesters waiting on the Repair Pad. [[#18350](https://github.com/OpenRA/OpenRA/pull/18350)]
+* Fixed incorrect damage being applied to concrete. [[#19259](https://github.com/OpenRA/OpenRA/pull/19259)]
 * Changed the way damage is calculated to match the original game. [[#18023](https://github.com/OpenRA/OpenRA/pull/18023)]
 * Changed the way actor build times are calculated to match the original game. [[#18120](https://github.com/OpenRA/OpenRA/pull/18120)]
 * Changed weapon inaccuracy and spread to better match the original game. [[#18009](https://github.com/OpenRA/OpenRA/pull/18009), [#18010](https://github.com/OpenRA/OpenRA/pull/18010), [#18362](https://github.com/OpenRA/OpenRA/pull/18362)]
