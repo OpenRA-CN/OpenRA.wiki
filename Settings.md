@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version release-20200503 of OpenRA.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version release-20210321 of OpenRA.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=ra`.
 
@@ -71,11 +71,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** 1d585e98-883c-4ad2-94ee-e0346736d1a1
+**Default Value:** 4cd57e29-923c-44bc-8c24-28c272544e75
 
 ```yaml
 Debug: 
-	UUID: 1d585e98-883c-4ad2-94ee-e0346736d1a1
+	UUID: 4cd57e29-923c-44bc-8c24-28c272544e75
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
@@ -244,11 +244,11 @@ Graphics:
 ### DisableLegacyGL
 Disable legacy OpenGL 2.1 support.
 
-**Default value:** False
+**Default Value:** True
 
 ```yaml
-Graphics:
-	DisableLegacyGL: False
+Graphics: 
+	DisableLegacyGL: True
 ```
 ### VideoDisplay
 Display index to use in a multi-monitor fullscreen setup.
@@ -266,13 +266,15 @@ Modern: OpenGL Core Profile 3.2 or greater.
 
 Embedded: OpenGL ES 3.0 or greater.
 
-Legacy: OpenGL 2.1 with framebuffer_object extension (requires DisableLegacyGL: False).
+Legacy: OpenGL 2.1 with framebuffer_object extension (requires DisableLegacyGL: False)
 
-**Default Value:** Modern
+Automatic: Use the first supported profile.
+
+**Default Value:** Automatic
 
 ```yaml
 Graphics: 
-	GLProfile: Modern
+	GLProfile: Automatic
 ```
 ## Player
 ### Name
@@ -333,11 +335,11 @@ Server:
 ### NatDiscoveryTimeout
 Time in milliseconds to search for UPnP enabled NAT devices.
 
-**Default Value:** 1000
+**Default Value:** 5000
 
 ```yaml
 Server: 
-	NatDiscoveryTimeout: 1000
+	NatDiscoveryTimeout: 5000
 ```
 ### Map
 Starts the game with a default map. Input as hash that can be obtained by the utility.
@@ -417,5 +419,14 @@ Allow clients to see the country of other clients.
 ```yaml
 Server: 
 	EnableGeoIP: True
+```
+### RecordReplays
+For dedicated servers only, save replays for all games played.
+
+**Default Value:** False
+
+```yaml
+Server: 
+	RecordReplays: False
 ```
 
