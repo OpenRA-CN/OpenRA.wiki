@@ -80,6 +80,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `Carryall`: Added `InitialActor` property for default cargo. [[#19068](https://github.com/OpenRA/OpenRA/pull/19068)]
    * `Chronoshiftable`: Restrict trait to `Mobile` and `Husk` actors. [[#19243](https://github.com/OpenRA/OpenRA/pull/19243)]
    * `GrantConditionWhileAiming`: Fixed that condition wasn't revoked after attack stopped for non-turreted actors. [[#19215](https://github.com/OpenRA/OpenRA/pull/19215)]
+   * `SmokeTrailWhenDamaged`: Trait has been removed. Use `LeavesTrails` instead. [[#19152](https://github.com/OpenRA/OpenRA/pull/19152)]
    * `WithAimAnimation`: Fixed that it would continue to aim after attack stopped. [[#19215](https://github.com/OpenRA/OpenRA/pull/19215)]
    * Renamed `SpawnMPUnits` to `SpawnStartingUnits`, `MPStartUnits` to `StartingUnits`, `MPStartLocations` to `MapStartingLocations`, and `CreateMPPlayers` to `CreateMapPlayers`. [[#18836](https://github.com/OpenRA/OpenRA/pull/18836)]
    * Added condition support to `Contrail`. [[#19076](https://github.com/OpenRA/OpenRA/pull/19076)]
