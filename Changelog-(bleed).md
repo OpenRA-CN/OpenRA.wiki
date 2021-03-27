@@ -18,6 +18,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed ore mines overlapping the artwork of Service Depots. [[#19137](https://github.com/OpenRA/OpenRA/pull/19137)]
 * Polished barrel explosions. [[#19127](https://github.com/OpenRA/OpenRA/pull/19127)]
 * Polished several miscellaneous aspects in some missions. [[#19120](https://github.com/OpenRA/OpenRA/pull/19120), [#19169](https://github.com/OpenRA/OpenRA/pull/19169)]
+* Added mission Allies 05b. [[#19119](https://github.com/OpenRA/OpenRA/pull/19119)]
 * Added Counterstrike mission `Siberian Conflict 3: Wasteland`. [[#18997](https://github.com/OpenRA/OpenRA/pull/18997)]
 
 **Tiberian Dawn**
