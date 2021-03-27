@@ -72,6 +72,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed obsolete `GenericSelectTarget` base order generator. [[#18820](https://github.com/OpenRA/OpenRA/pull/18820)]
 * Changed to use pattern matching. [[#19018](https://github.com/OpenRA/OpenRA/pull/19018), [#19200](https://github.com/OpenRA/OpenRA/pull/19200)]
 * Moved sprite scaling support from RenderSprites to Sequences. [[#18986](https://github.com/OpenRA/OpenRA/pull/18986)]
+* Made ISpriteLoader aware of the source file name. [[#19228](https://github.com/OpenRA/OpenRA/pull/19228)]
 * Updated code to C#7.3 conventions. [[#18995](https://github.com/OpenRA/OpenRA/pull/18995), [#19189](https://github.com/OpenRA/OpenRA/pull/19189), [#19199](https://github.com/OpenRA/OpenRA/pull/19199), [#19222](https://github.com/OpenRA/OpenRA/pull/19222)]
 * Trait Changes:
    * `ActorSpawnManager`: Added random range support to `SpawnInterval`. [[#18794](https://github.com/OpenRA/OpenRA/pull/18794)]
