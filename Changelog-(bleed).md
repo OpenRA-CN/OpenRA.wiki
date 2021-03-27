@@ -70,7 +70,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed highlight, disabled, and iron curtain palettes. [[#18550](https://github.com/OpenRA/OpenRA/pull/18550)]
 * Removed hard-coded .vqa assumptions from the engine. [[#18773](https://github.com/OpenRA/OpenRA/pull/18773)]
 * Removed obsolete `GenericSelectTarget` base order generator. [[#18820](https://github.com/OpenRA/OpenRA/pull/18820)]
-* Used pattern matching in FieldSaver. [[#19018](https://github.com/OpenRA/OpenRA/pull/19018)]
+* Changed to use pattern matching. [[#19018](https://github.com/OpenRA/OpenRA/pull/19018), [#19200](https://github.com/OpenRA/OpenRA/pull/19200)]
 * Moved sprite scaling support from RenderSprites to Sequences. [[#18986](https://github.com/OpenRA/OpenRA/pull/18986)]
 * Updated code to C#7.3 conventions. [[#18995](https://github.com/OpenRA/OpenRA/pull/18995), [#19189](https://github.com/OpenRA/OpenRA/pull/19189), [#19199](https://github.com/OpenRA/OpenRA/pull/19199), [#19222](https://github.com/OpenRA/OpenRA/pull/19222)]
 * Trait Changes:
