@@ -71,6 +71,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved UPnP port-forwarding behaviour. [[#19021](https://github.com/OpenRA/OpenRA/pull/19021), [#19114](https://github.com/OpenRA/OpenRA/pull/19114)]
 * Removed unused code from .aud reader. [[#18911](https://github.com/OpenRA/OpenRA/pull/18911)]
 * Removed the incomplete MiniYaml based translation system. [[#18959](https://github.com/OpenRA/OpenRA/pull/18959)]
+* Removed own implementations of ReadOnlyList and Dictionary. [[#19252](https://github.com/OpenRA/OpenRA/pull/19252)]
 * Removed highlight, disabled, and iron curtain palettes. [[#18550](https://github.com/OpenRA/OpenRA/pull/18550)]
 * Removed hard-coded .vqa assumptions from the engine. [[#18773](https://github.com/OpenRA/OpenRA/pull/18773)]
 * Removed obsolete `GenericSelectTarget` base order generator. [[#18820](https://github.com/OpenRA/OpenRA/pull/18820)]
