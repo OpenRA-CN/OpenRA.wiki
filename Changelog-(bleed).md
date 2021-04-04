@@ -24,6 +24,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed Technicians to have their own selection class. [[#19251](https://github.com/OpenRA/OpenRA/pull/19251)]
 * Lowered selection priority of Thief. [[#19301](https://github.com/OpenRA/OpenRA/pull/19301)]
 * Added naval unit rewards for crates collected in the water. [[#19266](https://github.com/OpenRA/OpenRA/pull/19266)]
+* Fixed paratroopers showing two shadows. [[#19315](https://github.com/OpenRA/OpenRA/pull/19315)]
 
 **Tiberian Dawn**
 
