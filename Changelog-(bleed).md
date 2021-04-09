@@ -71,6 +71,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved performance of `FieldLoader`. [[#19205](https://github.com/OpenRA/OpenRA/pull/19205)]
 * Improved error handling for aud files with unsupported compression modes. [[#18911](https://github.com/OpenRA/OpenRA/pull/18911), [#18937](https://github.com/OpenRA/OpenRA/pull/18937)]
 * Improved UPnP port-forwarding behaviour. [[#19021](https://github.com/OpenRA/OpenRA/pull/19021), [#19114](https://github.com/OpenRA/OpenRA/pull/19114)]
+* Improved handling of game speed options. [[#19297](https://github.com/OpenRA/OpenRA/pull/19297)]
 * Removed unused code from .aud reader. [[#18911](https://github.com/OpenRA/OpenRA/pull/18911)]
 * Removed the incomplete MiniYaml based translation system. [[#18959](https://github.com/OpenRA/OpenRA/pull/18959)]
 * Removed own implementations of ReadOnlyList and Dictionary. [[#19252](https://github.com/OpenRA/OpenRA/pull/19252)]
