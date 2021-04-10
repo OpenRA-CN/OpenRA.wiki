@@ -19,6 +19,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed paratroopers showing two shadows. [[#19315](https://github.com/OpenRA/OpenRA/pull/19315)]
 * Fixed ore mines overlapping the artwork of Service Depots. [[#19137](https://github.com/OpenRA/OpenRA/pull/19137)]
 * Added missions Allies 05b and 05c. [[#19119](https://github.com/OpenRA/OpenRA/pull/19119), [#19155](https://github.com/OpenRA/OpenRA/pull/19155)]
+* Added mission Soviet 11a. [[#19158](https://github.com/OpenRA/OpenRA/pull/19158)]
 * Added Counterstrike mission `Siberian Conflict 3: Wasteland`. [[#18997](https://github.com/OpenRA/OpenRA/pull/18997)]
 * Added naval unit rewards for crates collected in the water. [[#19266](https://github.com/OpenRA/OpenRA/pull/19266)]
 * Polished barrel explosions. [[#19127](https://github.com/OpenRA/OpenRA/pull/19127)]
