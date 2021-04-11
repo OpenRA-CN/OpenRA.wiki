@@ -48,6 +48,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a loader for Microsoft ADPCM WAV files. [[#19125](https://github.com/OpenRA/OpenRA/pull/19125)]
 * Added sprite loaders for C&C Remastered Collection. [[#18543](https://github.com/OpenRA/OpenRA/pull/18543)]
 * Added a loader for WSA files. [[#17984](https://github.com/OpenRA/OpenRA/pull/17984)]
+* Added a lint check for trait placement on hardcoded actor names. [[#19239](https://github.com/OpenRA/OpenRA/pull/19239)]
 * Added a lint check for invalid tile definitions. [[#18927](https://github.com/OpenRA/OpenRA/pull/18927)]
 * Added a lint check for invalid mouse cursor definitions. [[#17933](https://github.com/OpenRA/OpenRA/pull/17933)]
 * Added multi-sheet/palette rendering to TerrainSpriteLayer. [[#18982](https://github.com/OpenRA/OpenRA/pull/18982)]
