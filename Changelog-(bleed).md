@@ -37,6 +37,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Dune 2000**
 
 * Changed "Battlefield Control" label for system messages to "Mentat". [[#18044](https://github.com/OpenRA/OpenRA/pull/18044)]
+* Fixed a script error in Harkonnen 08. [[#19344](https://github.com/OpenRA/OpenRA/pull/19344)]
 
 **Map Editor**
 
