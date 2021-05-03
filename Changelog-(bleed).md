@@ -113,4 +113,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Packaging**
 
 * Changed script to remove rcedit after building windows packages. [[#19293](https://github.com/OpenRA/OpenRA/pull/19293)]
-* Switched release packages to .NET 5. [[#18947](https://github.com/OpenRA/OpenRA/pull/18947), [#17989](https://github.com/OpenRA/OpenRA/pull/17989), [#18955](https://github.com/OpenRA/OpenRA/pull/18955), [#19045](https://github.com/OpenRA/OpenRA/pull/19045), [#19026](https://github.com/OpenRA/OpenRA/pull/19026), [#19225](https://github.com/OpenRA/OpenRA/pull/19225), [#19325](https://github.com/OpenRA/OpenRA/pull/19325)]
+* Switched release packages to .NET 5. [[#18947](https://github.com/OpenRA/OpenRA/pull/18947), [#17989](https://github.com/OpenRA/OpenRA/pull/17989), [#18955](https://github.com/OpenRA/OpenRA/pull/18955), [#19045](https://github.com/OpenRA/OpenRA/pull/19045), [#19026](https://github.com/OpenRA/OpenRA/pull/19026), [#19225](https://github.com/OpenRA/OpenRA/pull/19225), [#19325](https://github.com/OpenRA/OpenRA/pull/19325), [#19379](https://github.com/OpenRA/OpenRA/pull/19379)]
