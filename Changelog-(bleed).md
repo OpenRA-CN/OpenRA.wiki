@@ -13,6 +13,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a rare crash if a unit is killed while collecting a level-up crate. [[#19305](https://github.com/OpenRA/OpenRA/pull/19305)]
 * Fixed Move jumpy-ness and occasional facing mismatch. [[#19220](https://github.com/OpenRA/OpenRA/pull/19220)]
 * Fixed possible endless loop in replay recorder while opening save file. [[#19209](https://github.com/OpenRA/OpenRA/pull/19209)]
+* Fixed a crash when using legacy GL. [[#19369](https://github.com/OpenRA/OpenRA/pull/19369)]
 * Changed harvesters to only search for refineries when needing to unload. [[#18586](https://github.com/OpenRA/OpenRA/pull/18586)]
 * Removed unnecessary chrome yaml declarations. [[#18436](https://github.com/OpenRA/OpenRA/pull/18436)]
 * Overhauled MapPreview rule loading. [[#19317](https://github.com/OpenRA/OpenRA/pull/19317)]
