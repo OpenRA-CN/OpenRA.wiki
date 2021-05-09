@@ -75,7 +75,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Replaced projectile, `WithParachute` and `WithShadow` shadow palettes with `ShadowColor`. [[#19012](https://github.com/OpenRA/OpenRA/pull/19012)]
 * Replaced last uses of 'seconds' with ticks in world simulation. [[#19265](https://github.com/OpenRA/OpenRA/pull/19265), [#19295](https://github.com/OpenRA/OpenRA/pull/19295)]
 * Replaced `F` extension with string interpolation. [[#19372](https://github.com/OpenRA/OpenRA/pull/19372)]
-* Refactored internal gameloop handling (WIP). [[#19398](https://github.com/OpenRA/OpenRA/pull/19398)]
+* Refactored internal game loop and netcode (WIP). [[#19398](https://github.com/OpenRA/OpenRA/pull/19398), [#19402](https://github.com/OpenRA/OpenRA/pull/19402)]
 * Randomized AI idle harvester scan intervals. [[#19194](https://github.com/OpenRA/OpenRA/pull/19194)]
 * Completed transition of internal "player stance" terminology to "player relationship". [[#19129](https://github.com/OpenRA/OpenRA/pull/19129)]
 * Improved support for zip files created by external tools. [[#18945](https://github.com/OpenRA/OpenRA/pull/18945)]
