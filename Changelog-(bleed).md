@@ -44,6 +44,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Changed "Battlefield Control" label for system messages to "Mentat". [[#18044](https://github.com/OpenRA/OpenRA/pull/18044)]
 * Fixed a script error in Harkonnen 08. [[#19344](https://github.com/OpenRA/OpenRA/pull/19344)]
+* Fixed Atreides silo using wrong frames in damaged state. [[#19409](https://github.com/OpenRA/OpenRA/pull/19409)]
 
 **Map Editor**
 
