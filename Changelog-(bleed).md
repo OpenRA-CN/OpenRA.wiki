@@ -37,7 +37,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Tiberian Dawn**
 
 * Fixed civilian field terrain overlapping the artwork of Repair Facilities. [[#19137](https://github.com/OpenRA/OpenRA/pull/19137)]
-* Improved AI responsiveness in Nod03a and 03b. [[#19139](https://github.com/OpenRA/OpenRA/pull/19139)]
+* Fixed and improved several smaller issues in various missions. [[#19139](https://github.com/OpenRA/OpenRA/pull/19139), [#19412](https://github.com/OpenRA/OpenRA/pull/19412)]
 * Removed the unused multi-directional landing craft. [[#19153](https://github.com/OpenRA/OpenRA/pull/19153)]
 * Removed 'Civilian killed' EVA notification. [[#19285](https://github.com/OpenRA/OpenRA/pull/19285)]
 
